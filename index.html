@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Less Closed</title>
+<meta name="description" content="How closed is it, exactly? A dated scoreboard. By @superpager.">
+<meta property="og:title" content="Less Closed">
+<meta property="og:description" content="How closed is it, exactly? A dated scoreboard. By @superpager.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lessclosed.com/">
+<style>
+:root{--bg:#0c0d0c;--ink:#e8e6df;--dim:#8a877c;--line:#2a2c29;--acc:#d97b2f;--ok:#7fb069;--mid:#d97b2f;--bad:#c7503f}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:0 auto;padding:0 20px 56px}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+a:hover{border-color:var(--acc);color:#fff}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+padding:16px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--dim)}
+.top a{color:var(--dim)}
+h1{font-size:clamp(52px,11vw,104px);line-height:.95;letter-spacing:-.035em;font-weight:800;margin:56px 0 0}
+h1 .dot{color:var(--acc)}
+.q{font-size:clamp(19px,3.4vw,26px);color:var(--dim);margin:18px 0 0;letter-spacing:-.01em}
+.q b{color:var(--ink);font-weight:600}
+.scale{margin:44px 0 8px}
+.scale .bar{height:6px;background:linear-gradient(90deg,var(--bad),var(--mid) 55%,var(--ok))}
+.scale .lab{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.14em;
+text-transform:uppercase;color:var(--dim);margin-top:8px}
+h2{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:600;
+margin:52px 0 0;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between}
+h2 span{letter-spacing:0;text-transform:none;font-weight:400}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.name{font-size:21px;font-weight:700;letter-spacing:-.015em}
+.name .co{font-size:13px;font-weight:400;color:var(--dim);margin-left:10px}
+.score{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:21px;font-weight:700;text-align:right}
+.score small{color:var(--dim);font-size:13px;font-weight:400}
+.meter{grid-column:1/-1;height:3px;background:var(--line);position:relative;margin-top:6px}
+.meter i{position:absolute;left:0;top:0;bottom:0}
+.fact{grid-column:1/-1;color:var(--dim);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+.fact .lic{color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.s9{color:var(--ok)}.s8{color:var(--ok)}.s5{color:var(--mid)}.s1{color:var(--bad)}
+.b9{background:var(--ok);width:90%}.b8{background:var(--ok);width:80%}.b5{background:var(--mid);width:50%}.b1{background:var(--bad);width:10%}
+.rubric{margin:34px 0 0;color:var(--dim);font-size:14px}
+.rubric b{color:var(--ink);font-weight:600}
+.cta{margin:56px 0 0;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);
+display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.cta a.big{font-size:26px;font-weight:800;letter-spacing:-.02em;border:none}
+.cta a.big:hover{color:var(--acc)}
+.cta .sub{color:var(--dim);font-size:14px}
+.posts{margin-top:18px}
+.posts a{color:var(--dim)}
+footer{margin-top:48px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+@media(max-width:560px){main{padding:0 16px 44px}h1{margin-top:40px}.name{font-size:19px}.score{font-size:19px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top mono"><span>LESSCLOSED.COM</span><span>by <a href="https://x.com/superpager">@superpager</a> &middot; 2026-12-11</span></div>
+
+<h1>less<br>closed<span class="dot">.</span></h1>
+<p class="q">How closed is it, <b>exactly?</b></p>
+
+<div class="scale"><div class="bar"></div><div class="lab"><span>Rented</span><span>Yours</span></div></div>
+
+<h2>AI models <span>licenses checked Dec 2026</span></h2>
+
+<div class="row"><div class="name">DeepSeek V4<span class="co">DeepSeek</span></div><div class="score s9">9<small>/10</small></div>
+<div class="meter"><i class="b9"></i></div><div class="fact"><span class="lic">MIT</span><span>Runs on your hardware. Keep the notice, do anything.</span></div></div>
+
+<div class="row"><div class="name">gpt-oss-120b<span class="co">OpenAI</span></div><div class="score s8">8<small>/10</small></div>
+<div class="meter"><i class="b8"></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>Open weights. Closed training data. One 80GB GPU.</span></div></div>
+
+<div class="row"><div class="name">Qwen, small<span class="co">Alibaba</span></div><div class="score s8">8<small>/10</small></div>
+<div class="meter"><i class="b8"></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>Clean at small sizes. Check the card, sizes differ.</span></div></div>
+
+<div class="row"><div class="name">Gemma 4<span class="co">Google</span></div><div class="score s8">8<small>/10</small></div>
+<div class="meter"><i class="b8"></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>First Gemma on a standard license.</span></div></div>
+
+<div class="row"><div class="name">Qwen, flagship<span class="co">Alibaba</span></div><div class="score s5">5<small>/10</small></div>
+<div class="meter"><i class="b5"></i></div><div class="fact"><span class="lic">custom</span><span>Revenue thresholds and naming rules at scale.</span></div></div>
+
+<div class="row"><div class="name">Llama 4<span class="co">Meta</span></div><div class="score s5">5<small>/10</small></div>
+<div class="meter"><i class="b5"></i></div><div class="fact"><span class="lic">community</span><span>Commercial use, on Meta's terms.</span></div></div>
+
+<div class="row"><div class="name">ChatGPT &middot; Claude<span class="co">OpenAI &middot; Anthropic</span></div><div class="score s1">1<small>/10</small></div>
+<div class="meter"><i class="b1"></i></div><div class="fact"><span class="lic">API only</span><span>Price, rules, existence: theirs to change.</span></div></div>
+
+<p class="rubric">Scored on six questions: run it yourself, sell with it, modify it, leave with your data, survive the company, standard license. <b>Six yeses is open.</b></p>
+
+<div class="cta">
+<a class="big" href="https://x.com/superpager">Follow @superpager &rarr;</a>
+<span class="sub">Score changes as they happen.</span>
+</div>
+
+<h2>Latest posts</h2>
+<div class="posts">
+<a class="twitter-timeline" data-tweet-limit="3" data-dnt="true" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/superpager">Posts by @superpager on X</a>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</div>
+
+<footer>
+<span>The policy fight: <a href="https://osaidefense.org/">osaidefense.org</a> (not affiliated, just right)</span>
+</footer>
+</main>
+</body>
+</html>
