@@ -376,5 +376,32 @@
       "definition": "No weights. Access by API or app only."
     }
   },
-  "showcases": []
+  "showcases": [
+    {
+      "model": "Apertus",
+      "title": "Canton of Ticino translates official documents in-house",
+      "problem": "Cantonal staff translate sensitive documents between Italian, German, French, Spanish, Romanian and Ukrainian. Online services meant confidential text leaving cantonal infrastructure.",
+      "outcome": "Fine-tuned Apertus 8B runs in the canton's own data centre. First operational use by a Swiss public authority, about 100 employees in the first phase.",
+      "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
+      "date": "2026-03-17",
+      "evidence": {
+        "label": "CSCS report",
+        "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
+        "primary": true
+      }
+    },
+    {
+      "model": "Apertus",
+      "title": "Proton ships Apertus 1.5 inside Lumo",
+      "problem": "A privacy-first assistant needs a model its users and researchers can inspect end to end, not a black box behind an API.",
+      "outcome": "Apertus 1.5 is a selectable model for all Lumo users, with optional anonymized feedback flowing back to the Apertus researchers.",
+      "url": "https://proton.me/blog/lumo-apertus-partnership",
+      "date": "2026-09",
+      "evidence": {
+        "label": "Proton announcement",
+        "url": "https://proton.me/blog/lumo-apertus-partnership",
+        "primary": true
+      }
+    }
+  ]
 }
