@@ -9,8 +9,10 @@ def cls(n): return "s9" if n >= 6 else "s5" if n >= 3 else "s1"
 def bar(n): return "b9" if n >= 6 else "b5" if n >= 3 else "b1"
 showcases = d.get("showcases", [])
 names = {m["name"] for m in d["models"]}
+scores = {m["name"]: sum(m["answers"]) for m in d["models"]}
 for sc in showcases:
     assert sc["model"] in names, f"showcase model not on scoreboard: {sc['model']}"
+    assert scores[sc["model"]] >= 6, f"showcases are for 6/{len(qs)} and above only: {sc['model']} is {scores[sc['model']]}/{len(qs)}"
     assert sc.get("url"), "showcase needs a url"
 by_model = {}
 for sc in showcases: by_model.setdefault(sc["model"], []).append(sc)
@@ -27,7 +29,7 @@ for m in d["models"]:
 
 '''
 rubric = ", ".join(qs)
-sc_html = ""
+sc_html = f'<h2>Showcases <span>6/{len(qs)} and above only</span></h2>\n<div class="row"><div class="fact"><span>None yet. The first one will be real, with evidence, or there will not be one.</span></div></div>\n'
 if showcases:
     items = ""
     for sc in showcases:
@@ -40,7 +42,7 @@ if showcases:
 <div class="ev">{ev_html}</div></div>
 
 '''
-    sc_html = f'<h2>Showcases <span>what the score bought</span></h2>\n{items}'
+    sc_html = f'<h2>Showcases <span>6/{len(qs)} and above only</span></h2>\n{items}'
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'

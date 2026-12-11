@@ -14,3 +14,5 @@ Showcases live in `data.json` under `showcases`: model (must match a scored
 row), title, problem, outcome, url, date, evidence. A showcase renders in
 the Showcases section and as a link under its model's row. No showcases, no
 section. Same evidence rule as models.
+Showcases are for models scoring 6/7 and above only; the generator rejects
+anything below. The empty state says so on the page.
