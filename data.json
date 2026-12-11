@@ -1,0 +1,164 @@
+{
+  "site": {
+    "title": "Less Closed",
+    "domain": "lessclosed.com",
+    "author": "@superpager",
+    "author_url": "https://x.com/superpager",
+    "updated": "2026-12-11",
+    "question": "How closed is it, exactly?",
+    "policy_link": {
+      "label": "osaidefense.org",
+      "url": "https://osaidefense.org/",
+      "note": "not affiliated, just right"
+    }
+  },
+  "questions": [
+    "run it yourself",
+    "sell with it",
+    "modify and ship it",
+    "leave with your data",
+    "survive the company",
+    "standard license",
+    "rebuild it from published data and code"
+  ],
+  "rule": "A conditional yes counts as no.",
+  "models": [
+    {
+      "name": "DeepSeek V4",
+      "company": "DeepSeek",
+      "license": "MIT",
+      "fact": "Weights and code published. Training data is not.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "evidence": {
+        "label": "DeepSeek model card (PDF)",
+        "url": "https://fe-static.deepseek.com/chat/transparency/deepseek-V4-model-card-EN.pdf",
+        "primary": true
+      }
+    },
+    {
+      "name": "gpt-oss-120b",
+      "company": "OpenAI",
+      "license": "Apache 2.0",
+      "fact": "Open weights, closed training data. One 80GB GPU.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "evidence": {
+        "label": "OpenAI model card",
+        "url": "https://huggingface.co/openai/gpt-oss-120b/blob/main/README.md",
+        "primary": true
+      }
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "company": "Alibaba",
+      "license": "Apache 2.0",
+      "fact": "The 27B is clean. The flagship below is not.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "evidence": {
+        "label": "Qwen model card",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "primary": true
+      }
+    },
+    {
+      "name": "Gemma 4",
+      "company": "Google",
+      "license": "Apache 2.0",
+      "fact": "First Gemma on a standard license.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "evidence": {
+        "primary": false,
+        "note": "model-card mirrors only"
+      }
+    },
+    {
+      "name": "Qwen3.8-2.4T",
+      "company": "Alibaba",
+      "license": "custom",
+      "fact": "Revenue thresholds and naming rules at scale.",
+      "answers": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "evidence": {
+        "primary": false,
+        "note": "secondary reporting only"
+      }
+    },
+    {
+      "name": "Llama 4",
+      "company": "Meta",
+      "license": "community",
+      "fact": "Commercial use, on Meta's terms.",
+      "answers": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "evidence": {
+        "label": "Llama 4 Community License",
+        "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE",
+        "primary": true
+      }
+    },
+    {
+      "name": "ChatGPT · Claude",
+      "company": "OpenAI · Anthropic",
+      "license": "API only",
+      "fact": "You can export your chats. Nothing else is yours.",
+      "answers": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": {
+        "primary": false,
+        "note": "help-center summaries only"
+      }
+    }
+  ]
+}
