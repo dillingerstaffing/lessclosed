@@ -29,7 +29,7 @@ for m in d["models"]:
 
 '''
 rubric = ", ".join(qs)
-sc_html = f'<h2>Showcases <span>6/{len(qs)} and above only</span></h2>\n<div class="row"><div class="fact"><span>None yet. The first one will be real, with evidence, or there will not be one.</span></div></div>\n'
+sc_html = f'<h2>Showcases</h2>\n<div class="row"><div class="fact"><span>None yet.</span></div></div>\n'
 if showcases:
     items = ""
     for sc in showcases:
@@ -42,7 +42,7 @@ if showcases:
 <div class="ev">{ev_html}</div></div>
 
 '''
-    sc_html = f'<h2>Showcases <span>6/{len(qs)} and above only</span></h2>\n{items}'
+    sc_html = f'<h2>Showcases</h2>\n{items}'
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
