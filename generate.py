@@ -48,7 +48,8 @@ legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
   + (f' <a href="{esc(v["source"]["url"])}">{esc(v["source"]["label"])}</a>' if "source" in v else "")
   + "</span></div>" for v in defs.values())
-legend += '<div class="def"><b>On this page</b><span>No row above is open source. The seventh dot is the difference.</span></div>'
+n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
+legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
        .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html))

@@ -24,6 +24,173 @@
   "rule": "A conditional yes counts as no.",
   "models": [
     {
+      "name": "OLMo 3",
+      "company": "Allen Institute for AI",
+      "license": "Apache 2.0",
+      "fact": "Weights, training data, code, checkpoints, logs. All published.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "OLMo technical report",
+        "url": "https://arxiv.org/html/2402.00838v3",
+        "primary": true
+      }
+    },
+    {
+      "name": "Pythia",
+      "company": "EleutherAI",
+      "license": "Apache 2.0",
+      "fact": "Models, Pile training data, and code publicly released for reproducibility.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "EleutherAI Pythia repository",
+        "url": "https://github.com/EleutherAI/pythia",
+        "primary": true
+      }
+    },
+    {
+      "name": "Amber",
+      "company": "LLM360",
+      "license": "Apache 2.0",
+      "fact": "Training code, data, and 360 intermediate checkpoints released.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "LLM360 technical report",
+        "url": "https://arxiv.org/pdf/2312.06550",
+        "primary": true
+      }
+    },
+    {
+      "name": "CrystalCoder",
+      "company": "LLM360",
+      "license": "Apache 2.0",
+      "fact": "Training code, data, and 143 intermediate checkpoints released.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "LLM360 technical report",
+        "url": "https://arxiv.org/pdf/2312.06550",
+        "primary": true
+      }
+    },
+    {
+      "name": "K2",
+      "company": "LLM360",
+      "license": "Apache 2.0",
+      "fact": "65B model with code, exact pretraining data, logs, and checkpoints.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "K2 technical report",
+        "url": "https://arxiv.org/pdf/2501.07124",
+        "primary": true
+      }
+    },
+    {
+      "name": "SmolLM3",
+      "company": "Hugging Face",
+      "license": "Apache 2.0",
+      "fact": "Weights, data mixtures, and training recipe published.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "SmolLM3 model card",
+        "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B",
+        "primary": true
+      }
+    },
+    {
+      "name": "Apertus",
+      "company": "Swiss AI Initiative",
+      "license": "Apache 2.0",
+      "fact": "Source code, weights, and open training data published.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "label": "Apertus project overview",
+        "url": "https://github.com/swiss-ai/www-apertus/blob/HEAD/content/docs/overview.md",
+        "primary": true
+      }
+    },
+    {
+      "name": "T5",
+      "company": "Google",
+      "license": "Apache 2.0",
+      "fact": "Checkpoints, code, and C4 training corpus released.",
+      "answers": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "class": "open source",
+      "evidence": {
+        "primary": false,
+        "note": "primary release page not yet verified"
+      }
+    },
+    {
       "name": "DeepSeek V4",
       "company": "DeepSeek",
       "license": "MIT",
@@ -105,6 +272,26 @@
         "note": "model-card mirrors only"
       },
       "class": "open weights"
+    },
+    {
+      "name": "BLOOM",
+      "company": "BigScience",
+      "license": "RAIL v1.0",
+      "fact": "Weights, code, and ROOTS corpus published. License restricts uses.",
+      "answers": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "class": "open weights, conditional",
+      "evidence": {
+        "primary": false,
+        "note": "primary license text not yet verified"
+      }
     },
     {
       "name": "Qwen3.8-2.4T",
