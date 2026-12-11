@@ -9,3 +9,8 @@ To change anything: edit `data.json`, run `python3 generate.py`, commit.
 Every model row must carry primary-source evidence, or it renders a visible
 LACKS PRIMARY EVIDENCE flag. Scores are computed from the seven yes/no
 answers; a conditional yes counts as no.
+
+Showcases live in `data.json` under `showcases`: model (must match a scored
+row), title, problem, outcome, url, date, evidence. A showcase renders in
+the Showcases section and as a link under its model's row. No showcases, no
+section. Same evidence rule as models.

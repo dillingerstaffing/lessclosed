@@ -7,6 +7,13 @@ s, qs = d["site"], d["questions"]
 def esc(x): return html.escape(str(x))
 def cls(n): return "s9" if n >= 6 else "s5" if n >= 3 else "s1"
 def bar(n): return "b9" if n >= 6 else "b5" if n >= 3 else "b1"
+showcases = d.get("showcases", [])
+names = {m["name"] for m in d["models"]}
+for sc in showcases:
+    assert sc["model"] in names, f"showcase model not on scoreboard: {sc['model']}"
+    assert sc.get("url"), "showcase needs a url"
+by_model = {}
+for sc in showcases: by_model.setdefault(sc["model"], []).append(sc)
 rows = ""
 for m in d["models"]:
     n = sum(m["answers"]); assert len(m["answers"]) == len(qs), m["name"]
@@ -16,10 +23,24 @@ for m in d["models"]:
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row"><div class="name">{esc(m["name"])}<span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
-<div class="ev">{ev_html}</div></div>
+<div class="ev">{ev_html}</div>''' + ''.join(f'<div class="ev">showcase: <a href="{esc(sc["url"])}">{esc(sc["title"])}</a></div>' for sc in by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
+sc_html = ""
+if showcases:
+    items = ""
+    for sc in showcases:
+        ev = sc.get("evidence", {})
+        ev_html = (f'evidence: <a href="{esc(ev["url"])}">{esc(ev["label"])}</a>' if ev.get("primary")
+                   else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
+        items += f'''<div class="row"><div class="name"><a href="{esc(sc["url"])}">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
+<div class="fact"><span>{esc(sc["problem"])}</span></div>
+<div class="fact"><span><b>{esc(sc["outcome"])}</b></span></div>
+<div class="ev">{ev_html}</div></div>
+
+'''
+    sc_html = f'<h2>Showcases <span>what the score bought</span></h2>\n{items}'
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
@@ -28,6 +49,6 @@ legend = "".join(
 legend += '<div class="def"><b>On this page</b><span>No row above is open source. The seventh dot is the difference.</span></div>'
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html))
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")
