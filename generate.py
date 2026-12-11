@@ -37,7 +37,7 @@ if showcases:
         ev = sc.get("evidence", {})
         ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary")
                    else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-        items += f'''<div class="row" id="showcase-{slug(sc["title"])}"><div class="name"><a href="#showcase-{slug(sc["title"])}" class="permalink" aria-label="Permalink to this showcase">#</a> <a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
+        items += f'''<div class="row" id="showcase-{slug(sc["title"])}"><div class="name"><button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button> <a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
 <div class="fact"><span>{esc(sc["problem"])}</span></div>
 <div class="fact"><span><b>{esc(sc["outcome"])}</b></span></div>
 <div class="ev">{ev_html}</div></div>

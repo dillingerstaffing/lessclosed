@@ -50,7 +50,8 @@ margin:52px 0 0;padding-bottom:10px;border-bottom:1px solid var(--ink);display:f
 h2 span{letter-spacing:0;text-transform:none;font-weight:400}
 .row{scroll-margin-top:24px}
 .row:target{background:rgba(217,123,47,.07);box-shadow:inset 2px 0 0 var(--accent)}
-.permalink{color:var(--dim);text-decoration:none}
+.copylink{background:none;border:1px solid var(--line);color:var(--dim);font:inherit;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;cursor:pointer;border-radius:2px}
+.copylink:hover{color:var(--ink);border-color:var(--dim)}
 .row{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .name{font-size:21px;font-weight:700;letter-spacing:-.015em}
 .name .co{font-size:13px;font-weight:400;color:var(--dim);margin-left:10px}
@@ -115,5 +116,16 @@ footer a{color:var(--dim)}
 <span>Data: <a href="/data.json">/data.json</a></span>
 </footer>
 </main>
+<script>
+document.querySelectorAll(".copylink").forEach(function(b){
+  b.addEventListener("click",function(){
+    var url=location.origin+location.pathname+"#"+b.dataset.anchor;
+    history.replaceState(null,"","#"+b.dataset.anchor);
+    function done(){b.textContent="copied";setTimeout(function(){b.textContent="copy link"},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done,function(){fallback()})}else{fallback()}
+    function fallback(){var i=document.createElement("input");i.value=url;document.body.appendChild(i);i.select();try{document.execCommand("copy")}catch(e){}i.remove();done()}
+  });
+});
+</script>
 </body>
 </html>
