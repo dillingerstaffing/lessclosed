@@ -39,8 +39,8 @@
       ],
       "class": "open source",
       "evidence": {
-        "label": "OLMo technical report",
-        "url": "https://arxiv.org/html/2402.00838v3",
+        "label": "Ai2 Olmo 3 release",
+        "url": "https://allenai.org/blog/olmo3",
         "primary": true
       }
     },
@@ -186,8 +186,9 @@
       ],
       "class": "open source",
       "evidence": {
-        "primary": false,
-        "note": "primary release page not yet verified"
+        "label": "google-t5 model card",
+        "url": "https://huggingface.co/google-t5/t5-base/blob/main/README.md",
+        "primary": true
       }
     },
     {
@@ -268,8 +269,9 @@
         0
       ],
       "evidence": {
-        "primary": false,
-        "note": "model-card mirrors only"
+        "label": "Google Gemma 4 model card",
+        "url": "https://ai.google.dev/gemma/docs/core/model_card_4",
+        "primary": true
       },
       "class": "open weights"
     },
@@ -289,8 +291,9 @@
       ],
       "class": "open weights, conditional",
       "evidence": {
-        "primary": false,
-        "note": "primary license text not yet verified"
+        "label": "BigScience RAIL License v1.0",
+        "url": "https://huggingface.co/bigscience/bloom-560m/blob/de26ece04b13edce498b6e5efd56f0851fa0981e/LICENSE",
+        "primary": true
       }
     },
     {
