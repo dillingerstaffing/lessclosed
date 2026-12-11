@@ -50,6 +50,15 @@ margin:52px 0 0;padding-bottom:10px;border-bottom:1px solid var(--ink);display:f
 h2 span{letter-spacing:0;text-transform:none;font-weight:400}
 .row{scroll-margin-top:24px}
 .row:target{background:rgba(217,123,47,.07);box-shadow:inset 2px 0 0 var(--accent)}
+.scbox{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.scbox summary{cursor:pointer;color:var(--accent);font-size:12px;letter-spacing:.1em;text-transform:uppercase;list-style:none}
+.scbox summary::-webkit-details-marker{display:none}
+.scbox summary span{color:var(--dim);text-transform:none;letter-spacing:0}
+.scbox summary::after{content:" +";color:var(--dim)}
+.scbox[open] summary::after{content:" \2212"}
+.scitem{padding:8px 0 2px 14px;border-left:2px solid var(--accent);margin:8px 0}
+.scitem a{color:var(--ink);text-decoration:none;font-weight:600}
+.scitem span{display:block;color:var(--dim);font-size:13px;margin-top:2px}
 .copylink{background:none;border:1px solid var(--line);color:var(--dim);font:inherit;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;cursor:pointer;border-radius:2px}
 .copylink:hover{color:var(--ink);border-color:var(--dim)}
 .row{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
