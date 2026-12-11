@@ -9,14 +9,17 @@
 <meta property="og:description" content="How closed is it, exactly? A dated scoreboard. By @superpager.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lessclosed.com/">
+<link rel="canonical" href="https://lessclosed.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230c0d0c'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23e8e6df'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23d97b2f'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#0c0d0c;--ink:#e8e6df;--dim:#8a877c;--line:#2a2c29;--acc:#d97b2f;--ok:#7fb069;--mid:#d97b2f;--bad:#c7503f}
+:root{--bg:#0c0d0c;--ink:#e8e6df;--dim:#a09c8f;--line:#2a2c29;--acc:#d97b2f;--ok:#7fb069;--mid:#d97b2f;--bad:#c7503f}
 *{box-sizing:border-box}
 html,body{overflow-x:clip;margin:0;background:var(--bg);color:var(--ink);
 font:15px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 main{max-width:880px;margin:0 auto;padding:0 20px 56px}
 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
 a:hover{border-color:var(--acc);color:#fff}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
 padding:16px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--dim)}
@@ -42,7 +45,10 @@ h2 span{letter-spacing:0;text-transform:none;font-weight:400}
 .fact{grid-column:1/-1;color:var(--dim);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
 .fact .lic{color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
 .s9{color:var(--ok)}.s8{color:var(--ok)}.s5{color:var(--mid)}.s1{color:var(--bad)}
-.b9{background:var(--ok);width:90%}.b8{background:var(--ok);width:80%}.b5{background:var(--mid);width:50%}.b1{background:var(--bad);width:10%}
+.b9{background:var(--ok);width:86%}.b8{background:var(--ok);width:86%}.b5{background:var(--mid);width:43%}.b1{background:var(--bad);width:14%}
+.dots{grid-column:1/-1;display:flex;gap:7px;margin-top:2px}
+.dots i{width:9px;height:9px;border-radius:50%;border:1px solid var(--dim)}
+.dots i.on{background:var(--ink);border-color:var(--ink)}
 .rubric{margin:34px 0 0;color:var(--dim);font-size:14px}
 .rubric b{color:var(--ink);font-weight:600}
 .cta{margin:56px 0 0;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);
@@ -68,28 +74,28 @@ footer a{color:var(--dim)}
 
 <h2>AI models <span>licenses checked Dec 2026</span></h2>
 
-<div class="row"><div class="name">DeepSeek V4<span class="co">DeepSeek</span></div><div class="score s9">9<small>/10</small></div>
-<div class="meter"><i class="b9"></i></div><div class="fact"><span class="lic">MIT</span><span>Runs on your hardware. Keep the notice, do anything.</span></div></div>
+<div class="row"><div class="name">DeepSeek V4<span class="co">DeepSeek</span></div><div class="score s9">6<small>/7</small></div>
+<div class="meter"><i class="b9"></i></div><div class="dots" aria-label="6 of 7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="fact"><a class="lic" href="https://fe-static.deepseek.com/chat/transparency/deepseek-V4-model-card-EN.pdf">MIT</a><span>Weights and code published. Training data is not.</span></div></div>
 
-<div class="row"><div class="name">gpt-oss-120b<span class="co">OpenAI</span></div><div class="score s8">8<small>/10</small></div>
-<div class="meter"><i class="b8"></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>Open weights. Closed training data. One 80GB GPU.</span></div></div>
+<div class="row"><div class="name">gpt-oss-120b<span class="co">OpenAI</span></div><div class="score s8">6<small>/7</small></div>
+<div class="meter"><i class="b8"></i></div><div class="dots" aria-label="6 of 7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="fact"><a class="lic" href="https://huggingface.co/openai/gpt-oss-120b/blob/main/README.md">Apache 2.0</a><span>Open weights, closed training data. One 80GB GPU.</span></div></div>
 
-<div class="row"><div class="name">Qwen, small<span class="co">Alibaba</span></div><div class="score s8">8<small>/10</small></div>
-<div class="meter"><i class="b8"></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>Clean at small sizes. Check the card, sizes differ.</span></div></div>
+<div class="row"><div class="name">Qwen3.8-27B<span class="co">Alibaba</span></div><div class="score s8">6<small>/7</small></div>
+<div class="meter"><i class="b8"></i></div><div class="dots" aria-label="6 of 7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>The 27B is clean. The flagship below is not.</span></div></div>
 
-<div class="row"><div class="name">Gemma 4<span class="co">Google</span></div><div class="score s8">8<small>/10</small></div>
-<div class="meter"><i class="b8"></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>First Gemma on a standard license.</span></div></div>
+<div class="row"><div class="name">Gemma 4<span class="co">Google</span></div><div class="score s8">6<small>/7</small></div>
+<div class="meter"><i class="b8"></i></div><div class="dots" aria-label="6 of 7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="fact"><span class="lic">Apache 2.0</span><span>First Gemma on a standard license.</span></div></div>
 
-<div class="row"><div class="name">Qwen, flagship<span class="co">Alibaba</span></div><div class="score s5">5<small>/10</small></div>
-<div class="meter"><i class="b5"></i></div><div class="fact"><span class="lic">custom</span><span>Revenue thresholds and naming rules at scale.</span></div></div>
+<div class="row"><div class="name">Qwen3.8-2.4T<span class="co">Alibaba</span></div><div class="score s5">3<small>/7</small></div>
+<div class="meter"><i class="b5"></i></div><div class="dots" aria-label="3 of 7"><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></div><div class="fact"><span class="lic">custom</span><span>Revenue thresholds and naming rules at scale.</span></div></div>
 
-<div class="row"><div class="name">Llama 4<span class="co">Meta</span></div><div class="score s5">5<small>/10</small></div>
-<div class="meter"><i class="b5"></i></div><div class="fact"><span class="lic">community</span><span>Commercial use, on Meta's terms.</span></div></div>
+<div class="row"><div class="name">Llama 4<span class="co">Meta</span></div><div class="score s5">3<small>/7</small></div>
+<div class="meter"><i class="b5"></i></div><div class="dots" aria-label="3 of 7"><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></div><div class="fact"><span class="lic">community</span><span>Commercial use, on Meta's terms.</span></div></div>
 
-<div class="row"><div class="name">ChatGPT &middot; Claude<span class="co">OpenAI &middot; Anthropic</span></div><div class="score s1">1<small>/10</small></div>
-<div class="meter"><i class="b1"></i></div><div class="fact"><span class="lic">API only</span><span>Price, rules, existence: theirs to change.</span></div></div>
+<div class="row"><div class="name">ChatGPT &middot; Claude<span class="co">OpenAI &middot; Anthropic</span></div><div class="score s1">1<small>/7</small></div>
+<div class="meter"><i class="b1"></i></div><div class="dots" aria-label="1 of 7"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div><div class="fact"><span class="lic">API only</span><span>You can export your chats. Nothing else is yours.</span></div></div>
 
-<p class="rubric">Scored on six questions: run it yourself, sell with it, modify it, leave with your data, survive the company, standard license. <b>Six yeses is open.</b></p>
+<p class="rubric">Seven questions, one dot each: run it yourself, sell with it, modify and ship it, leave with your data, survive the company, standard license, rebuild it from published data and code. A conditional yes counts as no. <b>Seven dots is open.</b></p>
 
 <div class="cta">
 <a class="big" href="https://x.com/superpager">Follow @superpager &rarr;</a>
