@@ -31,6 +31,7 @@ font:15px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-s
 main{max-width:880px;margin:0 auto;padding:0 20px 56px}
 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
 a:hover{border-color:var(--acc);color:#fff}
+a[target="_blank"]::after{content:" \2197";font-size:.82em;color:var(--dim)}
 a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
@@ -84,7 +85,7 @@ footer a{color:var(--dim)}
 </head>
 <body>
 <main>
-<div class="top mono"><span>LESSCLOSED.COM</span><span>by <a href="https://x.com/superpager">@superpager</a> &middot; {{UPDATED}}</span></div>
+<div class="top mono"><span>LESSCLOSED.COM</span><span>by <a href="https://x.com/superpager" target="_blank" rel="noopener">@superpager</a> &middot; {{UPDATED}}</span></div>
 
 <h1>less<br>closed<span class="dot">.</span></h1>
 <p class="q">How closed is it, <b>exactly?</b></p>
@@ -97,7 +98,7 @@ footer a{color:var(--dim)}
 <p class="rubric">{{N}} questions, one dot each: {{RUBRIC}}. A conditional yes counts as no. <b>{{N}} dots is open.</b></p>
 
 {{SHOWCASES}}<div class="cta">
-<a class="big" href="https://x.com/superpager">Follow @superpager &rarr;</a>
+<a class="big" href="https://x.com/superpager" target="_blank" rel="noopener">Follow @superpager &rarr;</a>
 <span class="sub">Score changes as they happen.</span>
 </div>
 
