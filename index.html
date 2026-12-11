@@ -48,6 +48,9 @@ text-transform:uppercase;color:var(--dim);margin-top:8px}
 h2{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:600;
 margin:52px 0 0;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between}
 h2 span{letter-spacing:0;text-transform:none;font-weight:400}
+.row{scroll-margin-top:24px}
+.row:target{background:rgba(217,123,47,.07);box-shadow:inset 2px 0 0 var(--accent)}
+.permalink{color:var(--dim);text-decoration:none}
 .row{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .name{font-size:21px;font-weight:700;letter-spacing:-.015em}
 .name .co{font-size:13px;font-weight:400;color:var(--dim);margin-left:10px}
@@ -120,7 +123,7 @@ footer a{color:var(--dim)}
 
 <div class="row"><div class="name">Apertus<span class="co">Swiss AI Initiative</span></div><div class="score s9">7<small>/7</small></div>
 <div class="meter"><i class="b9" style="width:100%"></i></div><div class="dots" aria-label="7 of 7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="fact"><span class="lic">open source</span><span class="lic">Apache 2.0</span><span>Source code, weights, and open training data published.</span></div>
-<div class="ev">evidence: <a href="https://github.com/swiss-ai/www-apertus/blob/HEAD/content/docs/overview.md" target="_blank" rel="noopener">Apertus project overview</a></div><div class="ev">showcase: <a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">Canton of Ticino translates official documents in-house</a></div><div class="ev">showcase: <a href="https://proton.me/blog/lumo-apertus-partnership" target="_blank" rel="noopener">Proton ships Apertus 1.5 inside Lumo</a></div><div class="ev">showcase: <a href="https://publicai.co/stories/apertus-1-5" target="_blank" rel="noopener">Public AI Inference Utility serves Apertus free to anyone</a></div></div>
+<div class="ev">evidence: <a href="https://github.com/swiss-ai/www-apertus/blob/HEAD/content/docs/overview.md" target="_blank" rel="noopener">Apertus project overview</a></div><div class="ev">showcase: <a href="#showcase-canton-of-ticino-translates-official-documents-in-house">Canton of Ticino translates official documents in-house</a></div><div class="ev">showcase: <a href="#showcase-proton-ships-apertus-1-5-inside-lumo">Proton ships Apertus 1.5 inside Lumo</a></div><div class="ev">showcase: <a href="#showcase-public-ai-inference-utility-serves-apertus-free-to-anyone">Public AI Inference Utility serves Apertus free to anyone</a></div></div>
 
 <div class="row"><div class="name">T5<span class="co">Google</span></div><div class="score s9">7<small>/7</small></div>
 <div class="meter"><i class="b9" style="width:100%"></i></div><div class="dots" aria-label="7 of 7"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="fact"><span class="lic">open source</span><span class="lic">Apache 2.0</span><span>Checkpoints, code, and C4 training corpus released.</span></div>
@@ -162,17 +165,17 @@ footer a{color:var(--dim)}
 <p class="rubric">7 questions, one dot each: run it yourself, sell with it, modify and ship it, leave with your data, survive the company, standard license, rebuild it from published data and code. A conditional yes counts as no. <b>7 dots is open.</b></p>
 
 <h2>Showcases</h2>
-<div class="row"><div class="name"><a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">Canton of Ticino translates official documents in-house</a><span class="co">Apertus</span></div><div class="score">2026-03-17</div>
+<div class="row" id="showcase-canton-of-ticino-translates-official-documents-in-house"><div class="name"><a href="#showcase-canton-of-ticino-translates-official-documents-in-house" class="permalink" aria-label="Permalink to this showcase">#</a> <a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">Canton of Ticino translates official documents in-house</a><span class="co">Apertus</span></div><div class="score">2026-03-17</div>
 <div class="fact"><span>Cantonal staff translate sensitive documents between Italian, German, French, Spanish, Romanian and Ukrainian. Online services meant confidential text leaving cantonal infrastructure.</span></div>
 <div class="fact"><span><b>Fine-tuned Apertus 8B runs in the canton&#x27;s own data centre. First operational use by a Swiss public authority, about 100 employees in the first phase.</b></span></div>
 <div class="ev">evidence: <a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">CSCS report</a></div></div>
 
-<div class="row"><div class="name"><a href="https://proton.me/blog/lumo-apertus-partnership" target="_blank" rel="noopener">Proton ships Apertus 1.5 inside Lumo</a><span class="co">Apertus</span></div><div class="score">2026-09</div>
+<div class="row" id="showcase-proton-ships-apertus-1-5-inside-lumo"><div class="name"><a href="#showcase-proton-ships-apertus-1-5-inside-lumo" class="permalink" aria-label="Permalink to this showcase">#</a> <a href="https://proton.me/blog/lumo-apertus-partnership" target="_blank" rel="noopener">Proton ships Apertus 1.5 inside Lumo</a><span class="co">Apertus</span></div><div class="score">2026-09</div>
 <div class="fact"><span>A privacy-first assistant needs a model its users and researchers can inspect end to end, not a black box behind an API.</span></div>
 <div class="fact"><span><b>Apertus 1.5 is a selectable model for all Lumo users, with optional anonymized feedback flowing back to the Apertus researchers.</b></span></div>
 <div class="ev">evidence: <a href="https://proton.me/blog/lumo-apertus-partnership" target="_blank" rel="noopener">Proton announcement</a></div></div>
 
-<div class="row"><div class="name"><a href="https://publicai.co/stories/apertus-1-5" target="_blank" rel="noopener">Public AI Inference Utility serves Apertus free to anyone</a><span class="co">Apertus</span></div><div class="score">2026-07-24</div>
+<div class="row" id="showcase-public-ai-inference-utility-serves-apertus-free-to-anyone"><div class="name"><a href="#showcase-public-ai-inference-utility-serves-apertus-free-to-anyone" class="permalink" aria-label="Permalink to this showcase">#</a> <a href="https://publicai.co/stories/apertus-1-5" target="_blank" rel="noopener">Public AI Inference Utility serves Apertus free to anyone</a><span class="co">Apertus</span></div><div class="score">2026-07-24</div>
 <div class="fact"><span>A fully open model still needs compute to run. Without it, openness is theoretical for people and institutions with no GPU budget.</span></div>
 <div class="fact"><span><b>A nonprofit utility serves Apertus free, no login for the 8B chat, as public infrastructure alongside other public models.</b></span></div>
 <div class="ev">evidence: <a href="https://publicai.co/stories/apertus-1-5" target="_blank" rel="noopener">Public AI announcement</a></div></div>
