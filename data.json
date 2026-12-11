@@ -41,7 +41,8 @@
         "label": "DeepSeek model card (PDF)",
         "url": "https://fe-static.deepseek.com/chat/transparency/deepseek-V4-model-card-EN.pdf",
         "primary": true
-      }
+      },
+      "class": "open weights"
     },
     {
       "name": "gpt-oss-120b",
@@ -61,7 +62,8 @@
         "label": "OpenAI model card",
         "url": "https://huggingface.co/openai/gpt-oss-120b/blob/main/README.md",
         "primary": true
-      }
+      },
+      "class": "open weights"
     },
     {
       "name": "Qwen3.8-27B",
@@ -81,7 +83,8 @@
         "label": "Qwen model card",
         "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
         "primary": true
-      }
+      },
+      "class": "open weights"
     },
     {
       "name": "Gemma 4",
@@ -100,7 +103,8 @@
       "evidence": {
         "primary": false,
         "note": "model-card mirrors only"
-      }
+      },
+      "class": "open weights"
     },
     {
       "name": "Qwen3.8-2.4T",
@@ -119,7 +123,8 @@
       "evidence": {
         "primary": false,
         "note": "secondary reporting only"
-      }
+      },
+      "class": "open weights, conditional"
     },
     {
       "name": "Llama 4",
@@ -139,7 +144,8 @@
         "label": "Llama 4 Community License",
         "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE",
         "primary": true
-      }
+      },
+      "class": "open weights, conditional"
     },
     {
       "name": "ChatGPT · Claude",
@@ -158,7 +164,26 @@
       "evidence": {
         "primary": false,
         "note": "help-center summaries only"
-      }
+      },
+      "class": "closed"
     }
-  ]
+  ],
+  "definitions": {
+    "open_source": {
+      "term": "Open source",
+      "definition": "Weights, training code, and data information, under terms granting use, study, modify, and share for any purpose.",
+      "source": {
+        "label": "OSI Open Source AI Definition 1.0",
+        "url": "https://opensource.org/ai/open-source-ai-definition"
+      }
+    },
+    "open_weights": {
+      "term": "Open weights",
+      "definition": "Weights downloadable and runnable. Training code and data information not published."
+    },
+    "closed": {
+      "term": "Closed",
+      "definition": "No weights. Access by API or app only."
+    }
+  }
 }

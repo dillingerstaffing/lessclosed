@@ -52,6 +52,10 @@ h2 span{letter-spacing:0;text-transform:none;font-weight:400}
 .ev{grid-column:1/-1;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--dim)}
 .ev a{color:var(--dim)}
 .flag{color:var(--acc);letter-spacing:.06em}
+.defs{margin:30px 0 0;border-top:1px solid var(--line)}
+.def{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--dim)}
+.def b{color:var(--ink)}
+@media(max-width:560px){.def{grid-template-columns:1fr;gap:2px}}
 .rubric{margin:34px 0 0;color:var(--dim);font-size:14px}
 .rubric b{color:var(--ink);font-weight:600}
 .cta{margin:56px 0 0;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);
@@ -77,7 +81,8 @@ footer a{color:var(--dim)}
 
 <h2>AI models <span>licenses checked Dec 2026</span></h2>
 
-{{ROWS}}<p class="rubric">{{N}} questions, one dot each: {{RUBRIC}}. A conditional yes counts as no. <b>{{N}} dots is open.</b></p>
+{{ROWS}}<div class="defs">{{LEGEND}}</div>
+<p class="rubric">{{N}} questions, one dot each: {{RUBRIC}}. A conditional yes counts as no. <b>{{N}} dots is open.</b></p>
 
 <div class="cta">
 <a class="big" href="https://x.com/superpager">Follow @superpager &rarr;</a>
