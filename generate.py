@@ -21,11 +21,11 @@ for m in d["models"]:
     n = sum(m["answers"]); assert len(m["answers"]) == len(qs), m["name"]
     dots = "".join('<i class="on"></i>' if a else "<i></i>" for a in m["answers"])
     ev = m["evidence"]
-    ev_html = (f'evidence: <a href="{esc(ev["url"])}">{esc(ev["label"])}</a>' if ev.get("primary")
+    ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary")
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row"><div class="name">{esc(m["name"])}<span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
-<div class="ev">{ev_html}</div>''' + ''.join(f'<div class="ev">showcase: <a href="{esc(sc["url"])}">{esc(sc["title"])}</a></div>' for sc in by_model.get(m["name"], [])) + '''</div>
+<div class="ev">{ev_html}</div>''' + ''.join(f'<div class="ev">showcase: <a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a></div>' for sc in by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
@@ -34,9 +34,9 @@ if showcases:
     items = ""
     for sc in showcases:
         ev = sc.get("evidence", {})
-        ev_html = (f'evidence: <a href="{esc(ev["url"])}">{esc(ev["label"])}</a>' if ev.get("primary")
+        ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary")
                    else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-        items += f'''<div class="row"><div class="name"><a href="{esc(sc["url"])}">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
+        items += f'''<div class="row"><div class="name"><a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
 <div class="fact"><span>{esc(sc["problem"])}</span></div>
 <div class="fact"><span><b>{esc(sc["outcome"])}</b></span></div>
 <div class="ev">{ev_html}</div></div>
