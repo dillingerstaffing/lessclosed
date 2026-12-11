@@ -24,13 +24,13 @@ for m in d["models"]:
     ev = m["evidence"]
     ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary")
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
-    rows += f'''<div class="row"><div class="name">{esc(m["name"])}<span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
+    rows += f'''<div class="row" id="model-{slug(m["name"])}"><div class="name">{esc(m["name"])} <button class="copylink" data-anchor="model-{slug(m["name"])}" type="button">copy link</button><span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
 <div class="ev">{ev_html}</div>''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '</details>') if scs else '')(by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
-sc_html = f'<h2>Showcases</h2>\n<div class="row"><div class="fact"><span>None yet.</span></div></div>\n'
+sc_html = f'<h2 id="showcases">Showcases <button class="copylink" data-anchor="showcases" type="button">copy link</button></h2>\n<div class="row"><div class="fact"><span>None yet.</span></div></div>\n'
 if showcases:
     items = ""
     for sc in showcases:
@@ -43,7 +43,7 @@ if showcases:
 <div class="ev">{ev_html}</div></div>
 
 '''
-    sc_html = f'<h2>Showcases</h2>\n{items}'
+    sc_html = f'<h2 id="showcases">Showcases <button class="copylink" data-anchor="showcases" type="button">copy link</button></h2>\n{items}'
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
