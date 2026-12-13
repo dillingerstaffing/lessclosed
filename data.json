@@ -4,7 +4,7 @@
     "domain": "lessclosed.com",
     "author": "@superpager",
     "author_url": "https://x.com/superpager",
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "question": "How closed is it, exactly?",
     "policy_link": {
       "label": "osaidefense.org",
@@ -299,7 +299,7 @@
     {
       "name": "Qwen3.8-2.4T",
       "company": "Alibaba",
-      "license": "custom",
+      "license": "Qwen3.8-Max License",
       "fact": "Revenue thresholds and naming rules at scale.",
       "answers": [
         1,
@@ -311,8 +311,9 @@
         0
       ],
       "evidence": {
-        "primary": false,
-        "note": "secondary reporting only"
+        "label": "Qwen3.8-Max License",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE",
+        "primary": true
       },
       "class": "open weights, conditional"
     },
