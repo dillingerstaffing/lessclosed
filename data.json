@@ -339,8 +339,8 @@
       "class": "open weights, conditional"
     },
     {
-      "name": "ChatGPT · Claude",
-      "company": "OpenAI · Anthropic",
+      "name": "ChatGPT",
+      "company": "OpenAI",
       "license": "API only",
       "fact": "You can export your chats. Nothing else is yours.",
       "answers": [
@@ -353,8 +353,30 @@
         0
       ],
       "evidence": {
-        "primary": false,
-        "note": "help-center summaries only"
+        "label": "OpenAI export documentation",
+        "url": "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data",
+        "primary": true
+      },
+      "class": "closed"
+    },
+    {
+      "name": "Claude",
+      "company": "Anthropic",
+      "license": "API only",
+      "fact": "You can export your chats. Nothing else is yours.",
+      "answers": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": {
+        "label": "Anthropic export documentation",
+        "url": "https://support.claude.com/en/articles/9450526-export-your-claude-data",
+        "primary": true
       },
       "class": "closed"
     }
