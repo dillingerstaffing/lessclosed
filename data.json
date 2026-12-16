@@ -3534,6 +3534,129 @@
     "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The SAFE AI Act discussion draft would let a federal findings letter bar the release of open model weights in a way the developer cannot recall, and it lets the government move the compute threshold down over time. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new draft would let the government bar the release of open models in a way the developer cannot recall, and it lets the government move the compute threshold down over time. Please oppose it unless it clearly protects open source AI. Thank you."
    }
+  },
+  {
+   "title": "Oppose the FAIR Act plan for a federal license to publish general purpose models",
+   "decision": "Ensure",
+   "featured": true,
+   "capital": "Financial, Social bonding, Health, Moral",
+   "why": "Rep. Greg Landsman introduced the Federal AI Regulator Act, called the FAIR Act, on December 16, 2026, by secondary reporting. No bill text sits on a primary page yet, so this card carries a flag until the text appears. The reported plan creates a five member federal commission. The commission could license general purpose models, require registration before public release, revoke a license, and levy civil penalties up to $10 million. A license to publish puts federal permission before you or anyone else shares a model. This Congress ends on January 3, 2027, so the plan would need reintroduction to move. You call your representative now and ask them to oppose it unless it clearly protects creating, using, and distributing open source AI with no federal license to publish a model.",
+   "url": "https://www.house.gov/representatives/find-your-representative",
+   "evidence": {
+    "label": "bill text not on a primary page yet",
+    "primary": false,
+    "url": "https://landsman.house.gov/",
+    "note": "secondary reporting only, bill text not on a primary page yet"
+   },
+   "date": "2026-12-16",
+   "question_type": "warning",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the FAIR Act unless it clearly protects creating, using, and distributing open source AI with no federal license to publish a model.",
+   "confidence": "low, based on secondary reporting tracing to one CNBC account of the December 16, 2026 introduction, with bill text, coverage lines, and any open source carve-out still unseen in primary text",
+   "grades": [
+    {
+     "claim": "Secondary reporting on December 16, 2026 says Rep. Greg Landsman introduced the Federal AI Regulator Act, called the FAIR Act, to create a five member federal commission for general purpose AI models.",
+     "source": "C",
+     "information": "3",
+     "source_name": "secondary reporting tracing to one CNBC account of the December 16, 2026 introduction, with no bill text on a primary page yet"
+    },
+    {
+     "claim": "Secondary reporting says the commission could issue and revoke licenses for general purpose models, require registration before public release, and levy civil penalties up to $10 million.",
+     "source": "C",
+     "information": "3",
+     "source_name": "secondary reporting tracing to one CNBC account, with no bill text on a primary page yet"
+    },
+    {
+     "claim": "Secondary reporting says this Congress ends on January 3, 2027, so the plan would need reintroduction in the next Congress to move.",
+     "source": "C",
+     "information": "3",
+     "source_name": "secondary reporting on the December 16, 2026 introduction and the end of this Congress"
+    },
+    {
+     "claim": "A federal license to publish a general purpose model puts permission before publication, so the gain for you is keeping model publishing open with no license step for the models you build on or publish.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the reported license and registration powers"
+    },
+    {
+     "claim": "Your representative will hear a constituent concern about open source AI before any reintroduction.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the FAIR Act unless it clearly protects creating, using, and distributing open source AI with no federal license to publish a model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the house.gov representative finder page"
+    }
+   ],
+   "indicators": [
+    "Bill text appears on congress.gov or the sponsor page",
+    "The plan is reintroduced in the next Congress with a bill number",
+    "A stated open source carve-out enters the text",
+    "A committee hearing or markup is scheduled"
+   ],
+   "reroute_if": "Bill text appears and confirms a license to publish: stay Ensure and oppose that text by number. A clear open source carve-out enters the text: move to Share and send this card to one peer. No reintroduction and no hearing by 2027-04-01: move to Ignore with indicators standing. A hearing is scheduled: stay Ensure and call again before the hearing.",
+   "impacts": {
+    "Financial": "If you and others stop a federal license to publish models, you keep building and selling work on open models with no license step before anyone shares them. You keep your money for the work itself instead of a permission process.",
+    "Social": "You compare notes with one independent publisher who shares small models in public. If that publisher replies, you build a bonding tie with someone who would face a license step first.",
+    "Health": "You make one call now and then stop checking this plan until it returns with a bill number. You keep your evenings until that indicator fires, and you sleep without a daily bill watch.",
+    "Moral": "You defend publishing a model without federal permission first. You keep faith with creating, using, and distributing open source AI even before any license could reach you."
+   },
+   "sourced_from": "secondary reporting on the December 16, 2026 introduction",
+   "claims": [
+    {
+     "text": "Secondary reporting on December 16, 2026 says Rep. Greg Landsman introduced the Federal AI Regulator Act, called the FAIR Act, to create a five member federal commission for general purpose AI models.",
+     "type": "fact"
+    },
+    {
+     "text": "Secondary reporting says the commission could issue and revoke licenses for general purpose models, require registration before public release, and levy civil penalties up to $10 million.",
+     "type": "fact"
+    },
+    {
+     "text": "Secondary reporting says this Congress ends on January 3, 2027, so the plan would need reintroduction in the next Congress to move.",
+     "type": "fact"
+    },
+    {
+     "text": "A federal license to publish a general purpose model puts permission before publication, so the gain for you is keeping model publishing open with no license step for the models you build on or publish.",
+     "type": "judgment"
+    },
+    {
+     "text": "Your representative will hear a constituent concern about open source AI before any reintroduction.",
+     "type": "assumption"
+    },
+    {
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the FAIR Act unless it clearly protects creating, using, and distributing open source AI with no federal license to publish a model.",
+     "type": "judgment"
+    }
+   ],
+   "hypotheses": [
+    "The plan returns in the next Congress with a federal license to publish general purpose models, and open publishing slows under a permission step.",
+    "The plan stalls, or the text gains a clear open source carve-out with no license step for publishing open models."
+   ],
+   "assumptions": [
+    {
+     "text": "Your representative will hear a constituent concern about open source AI before any reintroduction.",
+     "test": "Call or write your representative today and record the date and any reply. If reintroduction happens first, or no reply arrives by 2027-02-01, treat the assumption as untested and call again before any hearing.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "diagnostic_evidence": "Bill text with a license to publish and no open source carve-out supports the first hypothesis. A clear carve-out, or no reintroduction by April 2027, supports the second. A hearing alone keeps the card at Ensure while you watch the text.",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Read the sponsor site",
+     "url": "https://landsman.house.gov/"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the FAIR Act, the Federal AI Regulator Act introduced on December 16. I build with open source AI that anyone can download, study, modify, and share. As reported, the plan would let a federal commission license general purpose models and require registration before public release. Please oppose it unless it clearly protects creating, using, and distributing open source AI, with no federal license to publish a model. Thank you.",
+    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The FAIR Act would, as reported, let a federal commission license general purpose models before anyone publishes them. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new plan would let the government license models before anyone publishes them. Please oppose it unless it clearly protects open source AI. Thank you."
+   }
   }
  ],
  "capital_definitions": {
