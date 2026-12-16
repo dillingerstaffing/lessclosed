@@ -77,6 +77,26 @@ tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
        .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav))
 import os
+from PIL import Image, ImageDraw, ImageFont
+import textwrap
+def og_image(o,path):
+    img=Image.new("RGB",(1200,630),"white"); dr=ImageDraw.Draw(img)
+    try:
+        fb=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",44)
+        f=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",30)
+        fs=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",26)
+    except: fb=f=fs=ImageFont.load_default()
+    y=40
+    dr.text((60,y),o['decision'].upper(),font=fb,fill=(247,147,26)); y+=70
+    for line in textwrap.wrap(o['title'],34): dr.text((60,y),line,font=fb,fill="black"); y+=54
+    y+=10
+    lines=[f"Probability: {o['likelihood']}"]+[f"{k}: {v}" for k,v in o['impacts'].items()]
+    for t in lines:
+        for line in textwrap.wrap(t,62)[:2]:
+            if y<560: dr.text((60,y),line,font=fs,fill=(60,60,60)); y+=34
+        y+=6
+    dr.text((60,580),"lessclosed.com",font=f,fill="black")
+    img.save(path)
 for o in opps:
     desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -86,10 +106,10 @@ for o in opps:
 <meta property="og:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="article"><meta property="og:url" content="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<meta property="og:site_name" content="Less Closed"><meta property="og:image" content="https://lessclosed.com/og.png?v=3">
+<meta property="og:site_name" content="Less Closed"><meta property="og:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager">
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
-<meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/og.png?v=3">
+<meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og.png">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
 <style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}</style>
 </head><body><main>
@@ -104,6 +124,6 @@ for o in opps:
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main></body></html>"""
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
-    (p/"index.html").write_text(page)
+    (p/"index.html").write_text(page); og_image(o,p/"og.png")
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")
