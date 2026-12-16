@@ -125,6 +125,12 @@ for o in opps:
     assert any(c["type"]=="judgment" and c["text"]==o["likelihood"] for c in o["claims"]), f"likelihood must be a labeled judgment claim: {o['title']}"
     for lnk in o.get("links",[]):
         assert lnk.get("label") and lnk.get("url","").startswith("https://"), f"link needs label and https url: {o['title']}"
+        # One act link: a Link row never repeats the act location.
+        assert lnk["url"].rstrip("/")!=o["url"].rstrip("/"), f"link duplicates act location: {o['title']}"
+    # Supplement rule: a card sourced from osaidefense.org links back
+    # there (bill review, forum) beside its one act link.
+    if "osaidefense" in o.get("sourced_from",""):
+        assert o.get("links"), f"osaidefense-sourced card needs links back: {o['title']}"
 for dec in order:
     group=[o for o in opps if o["decision"]==dec]
     if not group: continue
@@ -194,10 +200,17 @@ def og_image(o,path):
         cap_lines=[wrap_px(f"{k}: {v}",font(sz),500) for k,v in caps]
         assert all(dr.textlength(l,font=font(sz))<=1080 for w in top_lines for l in w), f"preview line too wide: {o['title']}"
         assert all(dr.textlength(l,font=font(sz))<=500 for w in cap_lines for l in w), f"preview capital line too wide: {o['title']}"
+        # The first line draws its label bold, wider than the regular
+        # wrap measured. Fit and assert on the drawn width, not the wrap.
+        def bold_first_w(line):
+            lab,rest=line.split(": ",1)
+            return dr.textlength(lab+": ",font=font(sz,True))+dr.textlength(rest,font=font(sz))
+        bold_ok=all(bold_first_w(w[0])<=1080 for w in top_lines) and all(bold_first_w(w[0])<=500 for w in cap_lines)
         top_h=sum(len(w)*lh+8 for w in top_lines)
         grid_h=max(len(cap_lines[0]),len(cap_lines[1]))*lh+10+max(len(cap_lines[2]),len(cap_lines[3]))*lh
-        if y+top_h+grid_h<=550: break
+        if y+top_h+grid_h<=550 and bold_ok: break
     assert y+top_h+grid_h<=550, f"preview text does not fit: {o['title']}"
+    assert bold_ok, f"preview bold label line too wide: {o['title']}"
     def draw_block(x,yy,wrapped):
         for i,line in enumerate(wrapped):
             if i==0 and ": " in line:
@@ -259,7 +272,7 @@ for o in opps:
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#f7931a}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \2197";font-size:.8em;color:#6f6f6f}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#f7931a}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>

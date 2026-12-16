@@ -445,7 +445,7 @@
       "title": "Oppose registration for covered model downloads (TRACE Act, H.R. 11301)",
       "decision": "Ensure",
       "capital": "Moral, Financial, Social bonding",
-      "why": "Sponsors introduced the TRACE Act in Congress on December 9, 2026. Congress may pass this bill, or sponsors may reintroduce it in January 2027 and Congress may pass that bill. A platform would then register you before you download a covered model, including a model derived from a covered model. You would give the platform your name, your country, and your affiliation. You would also give an email address and a phone number, and the platform would check both. You would give payment information when payment applies. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You contact your representative through osaidefense.org now and ask them to oppose the bill.",
+      "why": "Sponsors introduced the TRACE Act in Congress on December 9, 2026. If Congress passes this bill, or passes a reintroduced version in January 2027, a platform would register you before you download a covered model. A covered model comes from a foreign entity of concern, or derives from that entity's foundation model, and it meets a size level, a designation, or a covered-use declaration. You would give the platform your name, your country, and your affiliation. You would also give an email address and a phone number, and the platform would check both. You would give payment information when payment applies. An individual who uploads a covered model would give a government ID. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You contact your representative through osaidefense.org now and ask them to oppose the bill.",
       "url": "https://osaidefense.org/take-action/find-your-representatives/",
       "evidence": {
         "primary": true,
@@ -458,7 +458,7 @@
       "confidence": "medium, based on the bill text for the registration terms and the action page for how to contact your representative",
       "grades": [
         {
-          "claim": "Sponsors introduced the TRACE Act, and the bill text requires registration, with checked email and phone details and payment information when payment applies, before you download a covered model or a model derived from one.",
+          "claim": "Sponsors introduced the TRACE Act, and the bill text requires registration, with checked email and phone details and payment information when payment applies, before you download a covered model from a foreign entity of concern or a model derived from one.",
           "source": "A",
           "information": "2",
           "source_name": "TRACE Act bill text"
@@ -504,7 +504,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "Sponsors introduced the TRACE Act, and the bill text requires registration, with checked email and phone details and payment information when payment applies, before you download a covered model or a model derived from one."
+          "text": "Sponsors introduced the TRACE Act, and the bill text requires registration, with checked email and phone details and payment information when payment applies, before you download a covered model from a foreign entity of concern or a model derived from one."
         },
         {
           "type": "judgment",
@@ -540,19 +540,28 @@
         }
       ],
       "diagnostic_evidence": "A reintroduced bill with a committee markup scheduled supports the first hypothesis and weakens the second. No reintroduction by spring 2027 supports the second.",
-      "links": [],
+      "links": [
+        {
+          "label": "Read the bill review at osaidefense.org",
+          "url": "https://osaidefense.org/policy-tracker/us-119-hr-11301/"
+        },
+        {
+          "label": "Join the OSAIDefense forum",
+          "url": "https://forum.osaidefense.org"
+        }
+      ],
       "scripts": {
-        "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about H.R. 11301, the TRACE Act. I build and use open source AI. This bill would make platforms check government ID before people download covered models. That burdens lawful American builders and pushes development overseas. Please oppose H.R. 11301 as written. Thank you.",
-        "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. A House bill, H.R. 11301, would require ID registration to download certain AI models. If it reaches the Senate, please oppose it. It restricts lawful access to open technology without stopping determined foreign actors. Thank you.",
-        "State legislator": "Hi, my name is [name] from [town]. I support open source AI and oppose ID registration for downloading models. Please keep state policy open for lawful builders and small businesses. Thank you.",
-        "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I do not work in tech, but I use open tools and I do not want to show government ID to download software. Please oppose H.R. 11301. Thank you."
+        "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about H.R. 11301, the TRACE Act. I build and use open source AI. This bill would make platforms collect your name, country, affiliation, checked email and phone details, and payment information when payment applies, before you download a covered model. An individual who uploads a covered model would give a government ID. That burdens lawful American builders and pushes development overseas. Please oppose H.R. 11301 as written. Thank you.",
+        "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. A House bill, H.R. 11301, would require registration, with checked email and phone details, before people download certain AI models. If it reaches the Senate, please oppose it. It restricts lawful access to open technology without stopping determined foreign actors. Thank you.",
+        "State legislator": "Hi, my name is [name] from [town]. I support open source AI and oppose registration checks for downloading models. Please keep state policy open for lawful builders and small businesses. Thank you.",
+        "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I do not work in tech, but I use open tools and I do not want to hand over checked email, phone, and payment details to download software. Please oppose H.R. 11301. Thank you."
       }
     },
     {
       "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
       "decision": "Exploit",
       "capital": "Financial, Moral, Social bonding",
-      "why": "Qwen released Qwen4-35B-A3B under Apache 2.0. You can download it today. You need a machine with enough memory to hold the whole model, so check the model card for the memory size before you start. Its weights are open under Apache 2.0. Qwen has not published its training data, so you cannot rebuild it from published data today.",
+      "why": "As of December 16, 2026, Qwen lists Qwen4-35B-A3B under Apache 2.0, and you can download it today. The model card lists 35B parameters with 3B activated, plus 20B n-gram embedding and 2B MTP. You need a machine with enough memory to hold the whole model, so check your machine before you start. Its weights are open under Apache 2.0. As of December 16, 2026, Qwen has not published its training data, so you cannot rebuild it from published data today.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "evidence": {
         "primary": true,
@@ -651,7 +660,7 @@
       "title": "Wait for OpenEuroLLM Prelude 9B final data and chat version",
       "decision": "Ignore",
       "capital": "Financial, Moral, Social bonding",
-      "why": "The OpenEuroLLM consortium published Prelude 9B base weights and its warmup training data. The consortium has not published the final annealing data. The consortium has not finished a chat version. You cannot rebuild the model exactly today. You also cannot offer it as a chat product today without more work of your own.",
+      "why": "The OpenEuroLLM consortium published Prelude 9B base weights and its warmup training data. As of December 16, 2026, the consortium has not published the final annealing data, and it has not finished a chat version. You cannot rebuild the model exactly today. You also cannot offer it as a chat product today without more work of your own.",
       "url": "https://huggingface.co/openeurollm/prelude-base",
       "evidence": {
         "primary": true,
@@ -703,7 +712,7 @@
         "Financial": "You keep your paid hours for models you can use or sell today. You revisit Prelude with fresh eyes when the consortium publishes the final data and a chat version.",
         "Social": "You tell early users plainly that Prelude is not ready for chat yet. You keep their trust for your next recommendation, and you keep bonding ties inside that group.",
         "Health": "You skip late-night fixes for a chat version the consortium has not finished. You spend those evenings on rest or work you choose.",
-        "Moral": "You save your endorsement for the complete release and say why in plain words. You reward the consortium for publishing a model that anyone can rebuild."
+        "Moral": "You save your endorsement for the complete release and say why in plain words. You reward the consortium when it publishes the final data and a chat version that anyone can rebuild."
       },
       "sourced_from": "OpenEuroLLM model card",
       "claims": [
@@ -759,8 +768,8 @@
       },
       "date": "2026-12-16",
       "question_type": "estimative",
-      "likelihood": "Very unlikely (about 10%) you can exploit this today by signing a paying client before you build the reference deployment, so the Ensure build comes first.",
-      "confidence": "low, based on the CSCS Ticino report for one authority and its stated need, with no client-signing evidence yet",
+      "likelihood": "Likely (about 70%) you can complete the Ensure step by building one private Apertus deployment for document translation that you can show to law offices, clinics, and local authorities.",
+      "confidence": "low, based on the CSCS Ticino report for one authority and its stated need, with your build and client demand still untested",
       "grades": [
         {
           "claim": "CSCS reported in March 2026 that Ticino installed in-house Apertus translation for sensitive documents and planned a test with about 100 employees.",
@@ -769,7 +778,7 @@
           "source_name": "CSCS Ticino report"
         },
         {
-          "claim": "A reference deployment raises your chance of signing a client that cannot send documents out.",
+          "claim": "A reference deployment gives a client that cannot send documents out a working demo to judge before signing.",
           "source": "B",
           "information": "3",
           "source_name": "CSCS Ticino report"
@@ -787,7 +796,7 @@
           "source_name": "no source, analyst assumption in the register"
         },
         {
-          "claim": "Very unlikely (about 10%) you can exploit this today by signing a paying client before you build the reference deployment, so the Ensure build comes first.",
+          "claim": "Likely (about 70%) you can complete the Ensure step by building one private Apertus deployment for document translation that you can show to law offices, clinics, and local authorities.",
           "source": "B",
           "information": "4",
           "source_name": "CSCS Ticino report"
@@ -812,7 +821,7 @@
         },
         {
           "type": "judgment",
-          "text": "A reference deployment raises your chance of signing a client that cannot send documents out."
+          "text": "A reference deployment gives a client that cannot send documents out a working demo to judge before signing."
         },
         {
           "type": "assumption",
@@ -824,7 +833,7 @@
         },
         {
           "type": "judgment",
-          "text": "Very unlikely (about 10%) you can exploit this today by signing a paying client before you build the reference deployment, so the Ensure build comes first."
+          "text": "Likely (about 70%) you can complete the Ensure step by building one private Apertus deployment for document translation that you can show to law offices, clinics, and local authorities."
         }
       ],
       "hypotheses": [
@@ -849,29 +858,29 @@
       "title": "Send this NLnet supply-chain grant to a team in Europe",
       "decision": "Share",
       "capital": "Social bridging, Moral",
-      "why": "NLnet offers 5,000 to 50,000 EUR for open source tools that handle software package metadata, provenance, licensing, and vulnerability data. NLnet wants a European team. People in Horizon Europe eligible countries should receive at least 60% of the funds. A person must write the proposal, because NLnet bars generative AI for writing it. NLnet allows a narrow exception for accessibility, and the team must disclose that use. You pick one team that fits those rules. You send this grant to that team before January 3, 2027 at noon CET.",
+      "why": "NLnet offers 5,000 to 50,000 EUR for open source tools that handle software package metadata, provenance, licensing, and vulnerability data. NLnet wants a European team. A team meets the European dimension rule most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds. NLnet says do not use generative AI to write the proposal. A team that uses generative AI must disclose that use in the proposal and explain why it was necessary, or the proposal faces rejection. You pick one team that fits those rules. You send this grant to that team before January 3, 2027 at noon CET.",
       "url": "https://nlnet.nl/codesupply/eligibility/",
       "evidence": {
         "primary": true,
         "url": "https://nlnet.nl/codesupply/",
-        "label": "NLnet"
+        "label": "NLnet CodeSupply"
       },
       "date": "2026-12-16",
       "question_type": "estimative",
       "likelihood": "Likely (about 70%) you can complete the Share step today by sending this grant to a team that fits the rules, well before the January 3, 2027 deadline.",
-      "confidence": "low, based on the NLnet eligibility and AI policy pages for the grant terms and the deadline, with no named fitting team yet",
+      "confidence": "low, based on the NLnet eligibility and FAQ pages for the grant terms and the deadline, with no named fitting team yet",
       "grades": [
         {
-          "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with a narrow accessibility exception that the team must disclose.",
+          "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use.",
           "source": "A",
           "information": "2",
-          "source_name": "NLnet CodeSupply and AI policy pages"
+          "source_name": "NLnet CodeSupply, eligibility, and FAQ pages"
         },
         {
           "claim": "A well-matched send earns goodwill whether the team wins or loses.",
           "source": "A",
           "information": "3",
-          "source_name": "NLnet CodeSupply and AI policy pages"
+          "source_name": "NLnet CodeSupply, eligibility, and FAQ pages"
         },
         {
           "claim": "You know a team that fits the European-dimension rule.",
@@ -889,7 +898,7 @@
           "claim": "Likely (about 70%) you can complete the Share step today by sending this grant to a team that fits the rules, well before the January 3, 2027 deadline.",
           "source": "A",
           "information": "4",
-          "source_name": "NLnet CodeSupply and AI policy pages"
+          "source_name": "NLnet CodeSupply, eligibility, and FAQ pages"
         }
       ],
       "indicators": [
@@ -903,11 +912,11 @@
         "Health": "You send one short note and close the task. You keep your attention for your own work for the rest of the day.",
         "Moral": "You earn moral capital when you pass this grant to a team that can win it. You put a real funding chance in the hands of people who can use it."
       },
-      "sourced_from": "NLnet CodeSupply and AI policy pages",
+      "sourced_from": "NLnet CodeSupply, eligibility, and FAQ pages",
       "claims": [
         {
           "type": "fact",
-          "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with a narrow accessibility exception that the team must disclose."
+          "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use."
         },
         {
           "type": "judgment",
@@ -967,7 +976,7 @@
           "source_name": "Public AI pricing page"
         },
         {
-          "claim": "You earn $100 for one billion input tokens and $200 for one billion output tokens at those prices, before you pay for a GPU or support.",
+          "claim": "At those prices, one billion input tokens bring in $100 and one billion output tokens bring in $200, before you pay for a GPU or support.",
           "source": "B",
           "information": "2",
           "source_name": "Public AI pricing page"
@@ -979,7 +988,7 @@
           "source_name": "no source, analyst assumption in the register"
         },
         {
-          "claim": "Posted prices stay near $0.10 per million tokens.",
+          "claim": "Posted input prices stay near $0.10 per million input tokens.",
           "source": "F",
           "information": "6",
           "source_name": "no source, analyst assumption in the register"
@@ -997,7 +1006,7 @@
       ],
       "reroute_if": "Either indicator fires: move to Ensure as an add-on to private deployment, never standalone. Neither fires by the 2027-03-16 review: stay Ignore.",
       "impacts": {
-        "Financial": "You keep your hardware money for private deployments with a named buyer. You earn only $100 for one billion input tokens at the cheapest posted price, and you earn only $200 for one billion output tokens.",
+        "Financial": "You keep your hardware money for private deployments with a named buyer. You give that money a job with a buyer you can name.",
         "Social": "You spend your evenings with people you already know. You keep bonding ties strong by showing up, not by answering support tickets.",
         "Health": "You protect your sleep when you skip overnight outage calls and support tickets for a token business. You keep your nights for rest and your days for work that pays.",
         "Moral": "You keep your word clean by selling only control and support you actually deliver. You save your endorsement for private deployments where buyers gain real control."
@@ -1009,8 +1018,8 @@
           "text": "Public AI lists Apertus 8B at $0.10 per million input tokens and $0.20 per million output tokens as of 2026-12-16."
         },
         {
-          "type": "fact",
-          "text": "You earn $100 for one billion input tokens and $200 for one billion output tokens at those prices, before you pay for a GPU or support."
+          "type": "judgment",
+          "text": "At those prices, one billion input tokens bring in $100 and one billion output tokens bring in $200, before you pay for a GPU or support."
         },
         {
           "type": "assumption",
@@ -1018,7 +1027,7 @@
         },
         {
           "type": "assumption",
-          "text": "Posted prices stay near $0.10 per million tokens."
+          "text": "Posted input prices stay near $0.10 per million input tokens."
         },
         {
           "type": "judgment",
@@ -1036,7 +1045,7 @@
           "review_date": "2027-03-16"
         },
         {
-          "text": "Posted prices stay near $0.10 per million tokens.",
+          "text": "Posted input prices stay near $0.10 per million input tokens.",
           "test": "Recheck the Public AI pricing page each quarter.",
           "review_date": "2027-03-16"
         }
@@ -1047,7 +1056,7 @@
       "title": "Check Molmo3 files before you repeat the fully-open claim",
       "decision": "Share",
       "capital": "Moral, Social bonding, Financial",
-      "why": "Ai2 calls Molmo3 fully open. You can download the weights today. On December 11, 2026, you could not download the new training datasets. You could not download the training code either. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
+      "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either. Ai2 licenses the model under Apache 2.0 for research and educational use, and third-party training datasets carry academic and non-commercial limits. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
       "url": "https://allenai.org/blog/molmo3",
       "evidence": {
         "primary": true,
@@ -1060,7 +1069,7 @@
       "confidence": "medium, based on the Ai2 model card and the December 11, 2026 download check for the file status behind this share",
       "grades": [
         {
-          "claim": "Ai2 calls Molmo3 fully open, its weights download today, and the new training datasets and training code did not download on December 11, 2026.",
+          "claim": "Ai2 calls Molmo3 fully open, its weights downloaded on December 11, 2026, and the new training datasets and training code did not download on December 11, 2026.",
           "source": "B",
           "information": "3",
           "source_name": "Ai2 model card and the December 11, 2026 download check"
@@ -1097,7 +1106,7 @@
       "reroute_if": "Artifacts download and licenses clear: move to Exploit and regrade the model as open source. Files still missing at the next check: stay Share.",
       "impacts": {
         "Financial": "You keep your paid hours for models with complete downloads today. You price Molmo3 audit work when Ai2 publishes the data and code with licenses.",
-        "Social": "You send one builder a check you both can run in minutes. You build a bonding tie when that builder replies with the links they found.",
+        "Social": "You and one builder run the same file check side by side. You build a bonding tie when you compare the links you each found.",
         "Health": "You settle one nagging question before you speak in public. You sleep without rehearsing a correction you may owe readers.",
         "Moral": "You earn moral capital when you check the download links before you repeat Ai2's fully open claim. You show readers that you checked the files before you spoke, even when a large lab makes the claim."
       },
@@ -1105,7 +1114,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "Ai2 calls Molmo3 fully open, its weights download today, and the new training datasets and training code did not download on December 11, 2026."
+          "text": "Ai2 calls Molmo3 fully open, its weights downloaded on December 11, 2026, and the new training datasets and training code did not download on December 11, 2026."
         },
         {
           "type": "judgment",
@@ -1145,22 +1154,22 @@
     {
       "title": "Check the OSAIDefense policy tracker before you build your own",
       "decision": "Ensure",
-      "why": "OSAIDefense says it tracks AI bills in Congress and the states. OSAIDefense says it uses official records. OSAIDefense last checked the tracker on December 14, 2026. You check their tracker before you build your own, and you credit OSAIDefense when you rely on an entry. You save the hours you would spend building your own tracker.",
-      "likelihood": "Likely (about 70%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you, then use this tracker instead of building your own.",
+      "why": "OSAIDefense says it tracks AI bills in Congress and the states. OSAIDefense says it uses official records. OSAIDefense last checked its records against official sources on December 14, 2026. You check their tracker before you build your own, and you credit OSAIDefense when you rely on an entry. You save the hours you would spend building your own tracker.",
+      "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you against the official record.",
       "confidence": "low, based on the OSAIDefense homepage claim and its December 14, 2026 check date",
       "question_type": "estimative",
       "grades": [
         {
-          "claim": "The OSAIDefense homepage says it tracks AI bills in Congress and the states from official records, and OSAIDefense last checked the tracker on December 14, 2026.",
+          "claim": "The OSAIDefense homepage says it tracks AI bills in Congress and the states from official records, and it says records were last checked against official sources on December 14, 2026.",
           "source": "C",
           "information": "2",
-          "source_name": "osaidefense.org policy tracker"
+          "source_name": "OSAIDefense homepage and policy tracker"
         },
         {
           "claim": "Checking their tracker saves you the hours of building your own, after you spot-check an entry that matters.",
           "source": "C",
           "information": "3",
-          "source_name": "osaidefense.org policy tracker"
+          "source_name": "OSAIDefense homepage and policy tracker"
         },
         {
           "claim": "Tracker entries stay accurate enough to act on after a spot check.",
@@ -1175,10 +1184,10 @@
           "source_name": "no source, analyst assumption in the register"
         },
         {
-          "claim": "Likely (about 70%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you, then use this tracker instead of building your own.",
+          "claim": "Almost certain (over 95%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you against the official record.",
           "source": "C",
           "information": "4",
-          "source_name": "osaidefense.org policy tracker"
+          "source_name": "OSAIDefense homepage and policy tracker"
         }
       ],
       "indicators": [
@@ -1204,7 +1213,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "The OSAIDefense homepage says it tracks AI bills in Congress and the states from official records, and OSAIDefense last checked the tracker on December 14, 2026."
+          "text": "The OSAIDefense homepage says it tracks AI bills in Congress and the states from official records, and it says records were last checked against official sources on December 14, 2026."
         },
         {
           "type": "judgment",
@@ -1220,7 +1229,7 @@
         },
         {
           "type": "judgment",
-          "text": "Likely (about 70%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you, then use this tracker instead of building your own."
+          "text": "Almost certain (over 95%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you against the official record."
         }
       ],
       "hypotheses": [
@@ -1242,10 +1251,6 @@
       "diagnostic_evidence": "Fresh check dates and spot-checked entries matching official records support the first hypothesis. A stale check date or a mismatched entry supports the second.",
       "links": [
         {
-          "label": "Check the tracker at osaidefense.org",
-          "url": "https://osaidefense.org/policy-tracker/"
-        },
-        {
           "label": "Join the OSAIDefense forum",
           "url": "https://forum.osaidefense.org"
         }
@@ -1254,13 +1259,13 @@
     {
       "title": "Seed open models so they stay downloadable",
       "decision": "Ensure",
-      "why": "Pirate Face lists open models as torrents. You must check each model license before you share that model. You keep a copy on your machine. You share that copy when the license allows sharing. You join the places where seeders talk. A host may remove a model you seed. You and other seeders can keep serving complete copies, so downloaders can still get the model from you.",
+      "why": "As of December 16, 2026, Pirate Face lists open models as torrents. You must check each model license before you share that model. You keep a copy on your machine. You share that copy when the license allows sharing. You join the model discussions. If a host removes a model you seed, you and other seeders can keep serving complete copies, so downloaders can still get the model from you.",
       "likelihood": "Likely (about 70%) you can complete the Ensure step today by seeding one licensed model and helping keep it downloadable for later use.",
       "confidence": "low, based on the Pirate Face how-it-works page for the seeding tool, with the model license and other seeders still untested",
       "question_type": "warning",
       "grades": [
         {
-          "claim": "Pirate Face lists open models as torrents with a seeding tool.",
+          "claim": "As of December 16, 2026, Pirate Face lists open models as torrents with a seeding tool.",
           "source": "B",
           "information": "2",
           "source_name": "Pirate Face how-it-works page"
@@ -1298,7 +1303,7 @@
       "capital": "Moral, Social bridging, Financial",
       "impacts": {
         "Financial": "You hold a licensed copy you can install for paid work the day a host removes the model. You keep client deadlines calm because your copy already sits on your machine.",
-        "Social": "You build bridging ties when you join the places where seeders talk and help other seeders keep models online. You meet people who already preserve open models and who can answer when a swarm needs help.",
+        "Social": "You build bridging ties when you join the model discussions and help other seeders keep models online. You meet people who already preserve open models and who can answer when a swarm needs help.",
         "Health": "You set seeding up once and let your machine work while you sleep. You check the swarm in one short sitting and then forget it.",
         "Moral": "You earn moral capital when you use your own machine and bandwidth to keep an open model downloadable for strangers. You defend the right to download and share open models, whether or not anyone thanks you."
       },
@@ -1313,7 +1318,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "Pirate Face lists open models as torrents with a seeding tool."
+          "text": "As of December 16, 2026, Pirate Face lists open models as torrents with a seeding tool."
         },
         {
           "type": "judgment",
