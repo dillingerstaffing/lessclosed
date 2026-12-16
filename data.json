@@ -445,7 +445,7 @@
       "title": "Oppose ID registration for covered model downloads (TRACE Act, H.R. 11301)",
       "decision": "Ensure",
       "capital": "Moral, then Financial",
-      "why": "If this bill passes, platforms must check your ID before you download covered models. Contacting your representative now makes that less likely. The bill returning in January 2027 is very unlikely to unlikely (15 to 30%).",
+      "why": "Sponsors introduced the TRACE Act in Congress. If Congress passes it, platforms must check your ID before you download covered models. You contact your representative now and ask them to oppose it. Sponsors are unlikely (15 to 30%) to reintroduce the bill in January 2027.",
       "url": "https://osaidefense.org/take-action/find-your-representatives/",
       "evidence": {
         "primary": true,
@@ -454,18 +454,23 @@
       },
       "date": "2026-12-16",
       "question_type": "warning",
-      "likelihood": "Moral capital: almost certain (over 95%) by acting. Social capital: almost certain (over 95%) only if you join their forum. Financial capital: very likely to almost certain (over 90%) that you keep downloading covered models in 2027 with no ID checks, because the bill becoming law is very unlikely to remote (under 10%).",
-      "confidence": "medium for the bill status and the estimates above",
+      "likelihood": "Moral capital: almost certain (over 95%) when you contact your representative. Financial capital: very likely (about 90%) that you keep downloading covered models with no ID checks through 2027, because Congress is very unlikely (about 10%) to pass the bill. Social capital: remote (under 5%) that one message introduces you to anyone. Health capital: almost certain (over 95%) that you gain peace of mind by acting instead of carrying the worry.",
+      "confidence": "medium, based on the sponsor release for the bill terms and the action page for how to contact your representative; low for the reintroduction and passage estimates",
       "grades": [
         {
-          "claim": "bill text and sponsor release",
+          "claim": "bill terms in the sponsor release",
           "source": "A",
           "information": "2"
         },
         {
-          "claim": "campaign characterization of the bill",
+          "claim": "campaign page description of the bill and the contact route",
           "source": "B",
           "information": "3"
+        },
+        {
+          "claim": "reintroduction and passage probability estimates",
+          "source": "C",
+          "information": "4"
         }
       ],
       "indicators": [
@@ -473,20 +478,45 @@
         "Committee markup scheduled",
         "Covered-model definition expands beyond foreign adversaries"
       ],
-      "reroute_if": "Reintroduction or markup: escalate action. No reintroduction by spring 2027: move to Ignore with indicators standing.",
+      "reroute_if": "Reintroduction or a committee markup: stay Ensure and escalate the ask. No reintroduction by spring 2027: move to Ignore with indicators standing.",
       "impacts": {
-        "Financial": "You keep downloading and redistributing covered models in 2027 without showing ID or paying compliance costs. How much money that saves you depends on your model income, which we do not know. Acting costs you about 2 minutes: contact your representative and ask them to oppose the bill. Do it before Congress reintroduces it in January 2027.",
-        "Social": "Contacting your representative alone introduces you to nobody. If you also join their forum and participate, you meet people already defending this right and can become known to them.",
-        "Health": "Peace of mind: you acted, so you stop carrying the worry.",
-        "Moral": "You acted before anyone forced the issue. Your representative's office records where you stand. Nobody else knows unless you tell them."
+        "Financial": "If you and others stop this bill, you keep downloading covered models in 2027 with no ID check. You protect the model income you already earn.",
+        "Social": "You gain no social capital when you contact your representative alone. You earn the moral gain below, and you meet nobody new by sending one message.",
+        "Health": "You gain peace of mind when you act, because you stop carrying the worry. You spend about two minutes and you keep the rest of your day.",
+        "Moral": "You earn moral capital when you tell your representative where you stand before a vote forces the choice. You keep faith with open downloads whether or not anyone sees you act."
       },
-      "sourced_from": "osaidefense.org action center; sponsor release"
+      "sourced_from": "osaidefense.org action center; sponsor release",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Sponsors introduced the TRACE Act and the sponsor release describes ID checks for covered model downloads."
+        },
+        {
+          "type": "judgment",
+          "text": "Contacting your representative now makes passage less likely."
+        },
+        {
+          "type": "assumption",
+          "text": "Congress treats a reintroduced bill in January 2027 as a live vehicle rather than a message bill."
+        }
+      ],
+      "hypotheses": [
+        "Sponsors reintroduce the bill in January 2027 and a committee takes it up.",
+        "Sponsors let the bill lapse and no committee acts in 2027."
+      ],
+      "assumptions": [
+        {
+          "text": "Covered models include models you download for work.",
+          "test": "Read the covered-model definition in any reintroduced text.",
+          "review_date": "2027-02-01"
+        }
+      ]
     },
     {
-      "title": "Run Qwen4-35B-A3B locally, Apache 2.0, sell it if you want",
+      "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
       "decision": "Exploit",
       "capital": "Financial",
-      "why": "Open weights, not open source. Replace per-token spend or ship a feature without permission.",
+      "why": "Qwen released Qwen4-35B-A3B under Apache 2.0. You can download it today and run it on your own machine. It is open weights, not open source, because Qwen has not published its training data.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "evidence": {
         "primary": true,
@@ -495,29 +525,68 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Financial capital: almost certain (over 95%) that you can download and run it today and stop paying per-token prices for work you move to your own machine. How much money you gain depends on your API bill, electricity, hardware, and setup time.",
-      "confidence": "high for the license and availability; low for benchmark claims",
-      "grades": {
-        "source": "B",
-        "information": "2"
-      },
-      "indicators": [
-        "License file changes"
+      "likelihood": "Financial capital: almost certain (over 95%) that you keep the API money for work you move to your own machine today. Social capital: unlikely (about 30%) that showing your local setup starts a conversation with another builder. Health capital: almost certain (over 95%) that you control your pace with no waiting on an outside service. Moral capital: likely (about 70%) that you gain a small amount by choosing an inspectable, redistributable model and labeling it honestly.",
+      "confidence": "high, based on the Qwen model card for the license and the download; medium for your net savings, which depend on your API bill and your machine",
+      "grades": [
+        {
+          "claim": "Apache 2.0 license and download on the model card",
+          "source": "B",
+          "information": "2"
+        },
+        {
+          "claim": "training data not published",
+          "source": "B",
+          "information": "2"
+        },
+        {
+          "claim": "net savings estimate for your workload",
+          "source": "C",
+          "information": "4"
+        }
       ],
-      "reroute_if": "License terms change: regrade before further use.",
+      "indicators": [
+        "License file changes on the model card",
+        "Download removed or gated"
+      ],
+      "reroute_if": "License terms change or the download is gated: move to Ignore until you regrade the card. Terms hold: stay Exploit.",
       "impacts": {
-        "Financial": "You stop paying per-token API prices for work you move to your own machine today. You pay for electricity and setup time instead. If your API bill is small, you may save nothing. Apache 2.0 lets you sell access with no revenue limit.",
-        "Social": "Running it locally gives you something real to show and discuss with other builders.",
-        "Health": "No waiting on a remote service. You work at your own pace, offline if you want.",
-        "Moral": "You chose a model you can inspect and redistribute, and you keep that skill and habit alive."
+        "Financial": "You keep the money you now pay for API calls when you move work that fits your machine to this model today. You can test the model on your own work before you commit client work to it.",
+        "Social": "You gain something real to show and discuss with other builders when you run this model yourself. You can share your setup and your results with people building the same way.",
+        "Health": "You work at your own pace with no waiting on an outside service. You can keep working offline when you want quiet focus.",
+        "Moral": "You choose a model you can inspect and redistribute under Apache 2.0, and you keep that skill and habit alive. You label it open weights, because its maker has not published its training data."
       },
-      "sourced_from": "Qwen model card"
+      "sourced_from": "Qwen model card",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The model card lists Apache 2.0 and a download."
+        },
+        {
+          "type": "judgment",
+          "text": "Work you move to your machine stops costing per-token API prices."
+        },
+        {
+          "type": "assumption",
+          "text": "The model fits your machine and matches the quality of the paid work you move."
+        }
+      ],
+      "hypotheses": [
+        "The model handles your moved work well enough that you keep the API savings.",
+        "The model falls short on your work and you return that work to a paid API."
+      ],
+      "assumptions": [
+        {
+          "text": "Your API bill is large enough that local running saves real money.",
+          "test": "Compare one month of API bills with your electricity and setup time.",
+          "review_date": "2027-01-16"
+        }
+      ]
     },
     {
-      "title": "OpenEuroLLM Prelude 9B: auditable fine-tuning base",
+      "title": "Wait for OpenEuroLLM Prelude 9B final data and chat version",
       "decision": "Ignore",
       "capital": "Deferred",
-      "why": "You can download the weights and see most of what it trained on. You cannot yet download the final training data or a chat-ready version, so you cannot rebuild it exactly or use it as an assistant today.",
+      "why": "The OpenEuroLLM consortium published Prelude 9B weights and most of its training data. The consortium has not published the final training data or a chat-ready version, so you cannot rebuild it exactly or sell it as an assistant today.",
       "url": "https://huggingface.co/openeurollm/prelude-base",
       "evidence": {
         "primary": true,
@@ -526,30 +595,68 @@
       },
       "date": "2026-12-16",
       "question_type": "estimative",
-      "likelihood": "Financial and moral capital today: remote (under 5%) that you can gain either from a chat-ready version or the final training data, because neither is published as of 2026-12-16. No release date is published.",
-      "confidence": "high for the missing downloads as of 2026-12-16",
-      "grades": {
-        "source": "A",
-        "information": "2"
-      },
-      "indicators": [
-        "Annealing data downloads",
-        "Instruct version releases"
+      "likelihood": "Moral capital: almost certain (over 95%) that you gain a small amount today when you test the model and tell the consortium which files are missing. Financial capital: remote (under 5%) that you gain money from a chat version today, and unlikely (about 30%) that the consortium publishes both missing pieces during 2027. Social capital: unlikely (about 30%) that the consortium replies to you. Health capital: almost certain (over 95%) that you learn at your own pace with no deadline pressure.",
+      "confidence": "high, based on the OpenEuroLLM model card for the missing downloads as of 2026-12-16; low for the 2027 publication estimate",
+      "grades": [
+        {
+          "claim": "weights and most training data published",
+          "source": "A",
+          "information": "2"
+        },
+        {
+          "claim": "final training data and chat version missing as of 2026-12-16",
+          "source": "A",
+          "information": "2"
+        },
+        {
+          "claim": "2027 publication probability estimate",
+          "source": "C",
+          "information": "4"
+        }
       ],
-      "reroute_if": "Both indicators fire: re-route to Exploit or Ensure.",
+      "indicators": [
+        "Final annealing data downloads",
+        "Chat-ready instruct version releases"
+      ],
+      "reroute_if": "Both indicators fire: move to Exploit or Ensure after a fresh grade. Neither fires by mid 2027: stay Ignore.",
       "impacts": {
-        "Financial": "No ready-to-sell assistant today. The base may still help experiments or fine-tuning, but you cannot rebuild it exactly yet.",
-        "Social": "Testing it early puts you in conversation with the consortium and other early users.",
-        "Health": "Learning a new base model at your own pace, with no deadline pressure.",
-        "Moral": "Small gain today if you use, test, or cite it and tell the consortium what is missing. Larger gain if the final data publishes."
+        "Financial": "You can fine-tune this base model today and learn what it can do before you spend money on a product. You protect your money by waiting for the final data and a chat version.",
+        "Social": "You put yourself in conversation with the consortium and other early users when you test the model early. You can share what you find while the missing files are still open questions.",
+        "Health": "You learn a new base model at your own pace, with no deadline pressure. You stop whenever you want and you pick it up when you are fresh.",
+        "Moral": "You earn moral capital when you test the model and tell the consortium exactly which files you still need. You earn more trust when you cite the model only for work its published files support."
       },
-      "sourced_from": "OpenEuroLLM model card"
+      "sourced_from": "OpenEuroLLM model card",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The model card offers weights and most training data, with no final data or chat version download."
+        },
+        {
+          "type": "judgment",
+          "text": "Waiting protects your money better than promising a client an assistant today."
+        },
+        {
+          "type": "assumption",
+          "text": "The consortium still plans to publish the missing pieces."
+        }
+      ],
+      "hypotheses": [
+        "The consortium publishes the final data and a chat version during 2027.",
+        "The consortium leaves Prelude as a base model and moves on."
+      ],
+      "assumptions": [
+        {
+          "text": "A chat version would make this model sellable to your clients.",
+          "test": "Check client demand again when a chat version downloads.",
+          "review_date": "2027-06-01"
+        }
+      ]
     },
     {
       "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
       "decision": "Ensure",
       "capital": "Financial, Social bridging",
-      "why": "Build it once for a real client and you can show the next client. Ticino proves clients need this. It does not prove they will buy from you.",
+      "why": "No client has signed yet. You build one private deployment of a fully open model first, then you show it to businesses that cannot send documents out. The Ticino deployment shows one public authority needed private translation, and you turn that proof of need into your reference build.",
       "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
       "evidence": {
         "primary": true,
@@ -558,30 +665,68 @@
       },
       "date": "2026-12-16",
       "question_type": "explanatory",
-      "likelihood": "Financial, social, and moral capital: cannot judge the probability that a client signs, because no client is in hand. Building the reference deployment is how you buy that probability up.",
-      "confidence": "low for client conversion; medium for client demand",
-      "grades": {
-        "source": "C",
-        "information": "3"
-      },
-      "indicators": [
-        "First privacy-bound client reachable",
-        "Reference deployment published"
+      "likelihood": "Financial capital: unlikely (about 30%) that a client signs within six months after you publish your reference deployment. Social capital: unlikely (about 30%) that a named client introduces you to the next privacy-bound business. Moral capital: unlikely (about 30%) that a client trusts you with confidential documents and lets you say so. Health capital: almost certain (over 95%) that you control your pace and protect your sleep before any client deadline exists.",
+      "confidence": "medium, based on the CSCS Ticino report for one authority's need; low for whether a client signs with you",
+      "grades": [
+        {
+          "claim": "Ticino runs a fine-tuned Apertus in its own data centre",
+          "source": "A",
+          "information": "2"
+        },
+        {
+          "claim": "privacy-bound businesses need the same pattern",
+          "source": "C",
+          "information": "3"
+        },
+        {
+          "claim": "client signing probability estimate",
+          "source": "C",
+          "information": "4"
+        }
       ],
-      "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore.",
+      "indicators": [
+        "First privacy-bound client agrees to a meeting",
+        "Reference deployment published with a demo"
+      ],
+      "reroute_if": "A client signs: move to Exploit. No reachable client after the reference build: move to Ignore.",
       "impacts": {
-        "Financial": "Other vendors publish $3,500 to $7,500 for deployment and $1,000 to $3,000 a month for operations. Those are their prices, not yours. You earn nothing until one client signs.",
-        "Social": "If the client lets you name them, the next sale in that sector gets easier. If they require anonymity, this gain may be near zero.",
-        "Health": "You build at your own pace, on your own schedule, before any client deadline exists.",
-        "Moral": "A client trusted you with confidential documents and let you say so publicly. That trust is the asset."
+        "Financial": "You gain a reusable private deployment that you can show to privacy-bound businesses. You earn deployment and operations fees when your first client signs, and you reuse the same build for the next client.",
+        "Social": "You build bridging ties when a named client introduces you to the next privacy-bound business. You can ask the client for that introduction after you protect their documents in production.",
+        "Health": "You build at your own pace before any client deadline exists. You protect your sleep while you make the reference build strong.",
+        "Moral": "You earn a client's trust when you keep their confidential documents inside their walls. You keep that trust when you name the client only after the client gives you permission."
       },
-      "sourced_from": "CSCS Ticino report; vendor pricing"
+      "sourced_from": "CSCS Ticino report",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "CSCS reports Ticino translating official documents in-house with Apertus."
+        },
+        {
+          "type": "judgment",
+          "text": "A reference deployment raises your chance of signing a privacy-bound client."
+        },
+        {
+          "type": "assumption",
+          "text": "You can reach a privacy-bound business that will look at the reference build."
+        }
+      ],
+      "hypotheses": [
+        "A privacy-bound business signs after seeing your reference deployment.",
+        "Businesses praise the reference build and buy from an established vendor instead."
+      ],
+      "assumptions": [
+        {
+          "text": "Your reference build matches a real client workflow closely enough to demo.",
+          "test": "Show the build to one privacy-bound business and record its objections.",
+          "review_date": "2027-03-01"
+        }
+      ]
     },
     {
       "title": "NLnet grant for open source supply-chain tools: send it to a team in Europe",
       "decision": "Share",
       "capital": "Financial, Social bridging",
-      "why": "Send this to a team where most of the money goes to people in Europe. NLnet requires that. A human must write the proposal. AI cannot write it or build the funded work.",
+      "why": "NLnet offers 5,000 to 50,000 EUR for open source supply-chain tools. NLnet requires most of the funded work to go to people in Europe, and a human must write the proposal. You send this before January 3, 2027 at noon CET to a named team that fits those rules.",
       "url": "https://nlnet.nl/codesupply/eligibility/",
       "evidence": {
         "primary": true,
@@ -590,30 +735,68 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Financial capital for the team you send it to: cannot judge the probability that they win, because NLnet does not publish winning odds. The deadline is January 3, 2027 at noon CET.",
-      "confidence": "high for the grant terms and deadline; low for the winning odds",
-      "grades": {
-        "source": "A",
-        "information": "1"
-      },
+      "likelihood": "Moral capital: almost certain (over 95%) that you gain it when you send the grant to an eligible team. Social capital: likely (about 70%) that the team replies and remembers you as the person who sent a fitting grant. Financial capital: unlikely (about 30%) that NLnet selects the team you send it to, and remote (under 5%) that you gain grant money yourself. Health capital: almost certain (over 95%) that you clear an open loop from your mind by sending it.",
+      "confidence": "high, based on the NLnet eligibility pages for the grant terms and the deadline; low for the selection estimate",
+      "grades": [
+        {
+          "claim": "European-dimension eligibility and human-written proposal rule",
+          "source": "A",
+          "information": "1"
+        },
+        {
+          "claim": "January 3, 2027 deadline and 5,000 to 50,000 EUR amount",
+          "source": "A",
+          "information": "1"
+        },
+        {
+          "claim": "selection probability estimate",
+          "source": "C",
+          "information": "4"
+        }
+      ],
       "indicators": [
         "European-dimension team named",
         "Human-written proposal ready"
       ],
-      "reroute_if": "European team in place: Ensure. No team by deadline: Ignore.",
+      "reroute_if": "A named European team confirms a proposal writer: move to Ensure. No team by the deadline: move to Ignore.",
       "impacts": {
-        "Financial": "For you: none. For the eligible team you send it to: 5,000 to 50,000 EUR if they win. Deadline January 3, 2027.",
-        "Social": "Sending a well-matched grant can earn goodwill whether they win or lose. If they win, they join NLnet's funded network and may credit you.",
-        "Health": "A two-minute send that clears an open loop from your mind.",
-        "Moral": "You passed the grant to someone who can actually win it instead of wasting it. Small act, honestly sized."
+        "Financial": "The eligible team you choose can win 5,000 to 50,000 EUR if NLnet selects its proposal. The team must apply by January 3, 2027, and you gain no grant money yourself.",
+        "Social": "You build a bridging tie when you send this grant to a team that fits the rules. You gain a contact inside NLnet's funded network if that team wins and joins the network.",
+        "Health": "You clear an open loop from your mind with a two-minute send. You stop carrying a grant that you cannot use yourself.",
+        "Moral": "You earn moral capital when you pass this grant to a team that can win it. You put a real funding chance in the hands of people who can use it."
       },
-      "sourced_from": "NLnet CodeSupply pages"
+      "sourced_from": "NLnet CodeSupply pages",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "NLnet publishes the eligibility rules, the amount, and the deadline."
+        },
+        {
+          "type": "judgment",
+          "text": "A well-matched send earns goodwill whether the team wins or loses."
+        },
+        {
+          "type": "assumption",
+          "text": "You know a team that fits the European-dimension rule."
+        }
+      ],
+      "hypotheses": [
+        "NLnet selects the team you send the grant to.",
+        "NLnet funds other proposals and the team gains only the introduction."
+      ],
+      "assumptions": [
+        {
+          "text": "The team can write a human proposal before the deadline.",
+          "test": "Ask the team to confirm a named proposal writer this week.",
+          "review_date": "2026-12-27"
+        }
+      ]
     },
     {
       "title": "Do not start a business selling access to open models by the token",
       "decision": "Ignore",
       "capital": "None",
-      "why": "A public utility already sells this at $0.10 per million tokens. Customers will not pay you more for the same thing. You keep the hardware bill.",
+      "why": "As of 2026-12-16, Public AI posts a price of $0.10 per million tokens for open model access. You would need buyers who value something beyond the same token access, and you keep the hardware bill either way.",
       "url": "https://platform.publicai.co/models",
       "evidence": {
         "primary": true,
@@ -622,30 +805,68 @@
       },
       "date": "2026-12-16",
       "question_type": "explanatory",
-      "likelihood": "Financial capital: unlikely (about 30%) that you gain money selling access by the token, unless your GPU and your time are free. Losing money is likely (about 70%).",
-      "confidence": "high for the posted competitor price",
-      "grades": {
-        "source": "A",
-        "information": "1"
-      },
-      "indicators": [
-        "Posted prices rise materially",
-        "A named community will pay for sovereignty or support"
+      "likelihood": "Financial capital: unlikely (about 30%) that you profit in your first year if you start this business, so you keep your money by skipping it. Health capital: almost certain (over 95%) that you protect your sleep when you skip overnight outages and support tickets. Social capital: likely (about 70%) that you keep time for people and projects that pay you back in relationships. Moral capital: almost certain (over 95%) that you gain it by refusing to extract rent from openness.",
+      "confidence": "high, based on the Public AI pricing page for the posted price; medium for the profit estimate",
+      "grades": [
+        {
+          "claim": "posted price of $0.10 per million tokens",
+          "source": "A",
+          "information": "1"
+        },
+        {
+          "claim": "buyers will not pay more for the same token access",
+          "source": "C",
+          "information": "3"
+        },
+        {
+          "claim": "first-year profit probability estimate",
+          "source": "C",
+          "information": "4"
+        }
       ],
-      "reroute_if": "Either indicator fires: re-route as an add-on to private deployment, never standalone.",
+      "indicators": [
+        "Posted price rises above $1.00 per million tokens",
+        "A named community agrees to pay for sovereignty or support"
+      ],
+      "reroute_if": "Either indicator fires: move to Ensure as an add-on to private deployment, never standalone. Neither fires: stay Ignore.",
       "impacts": {
-        "Financial": "At $0.10 per million tokens, one billion tokens earns you $100 before costs. One rented GPU costs more than that per month. The math does not close.",
-        "Social": "You keep your time for people and projects that pay you back in relationships.",
-        "Health": "Positive by avoidance: you do not take on overnight outages and support tickets for near-zero margin.",
-        "Moral": "You refuse a business that extracts rent from openness. That keeps faith."
+        "Financial": "You keep your money when you skip this business, because Public AI charges $0.10 per million tokens and one billion tokens brings in only $100 before you pay for a GPU. You keep the monthly GPU rent in your pocket.",
+        "Social": "You keep your time for people and projects that pay you back in relationships. You spend your evenings with people instead of support tickets.",
+        "Health": "You protect your sleep when you skip overnight outage calls and support tickets for a token business. You keep your nights for rest and your days for work that pays.",
+        "Moral": "You refuse a business that extracts rent from openness. You keep faith with open models by selling real work instead of token access."
       },
-      "sourced_from": "Public AI pricing page"
+      "sourced_from": "Public AI pricing page",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Public AI posts $0.10 per million tokens as of 2026-12-16."
+        },
+        {
+          "type": "judgment",
+          "text": "One billion tokens brings in $100 before costs, which does not cover a rented GPU."
+        },
+        {
+          "type": "assumption",
+          "text": "You have no named community that will pay extra for sovereignty or support."
+        }
+      ],
+      "hypotheses": [
+        "Buyers pay only the posted market price and the business loses money.",
+        "A named community pays a premium for sovereignty or support and the business profits."
+      ],
+      "assumptions": [
+        {
+          "text": "Posted prices stay near $0.10 per million tokens.",
+          "test": "Recheck the Public AI pricing page each quarter.",
+          "review_date": "2027-03-16"
+        }
+      ]
     },
     {
-      "title": "Molmo3 fully-open claim",
+      "title": "Check Molmo3 files before you repeat the fully-open claim",
       "decision": "Share",
       "capital": "Moral",
-      "why": "Ai2 says Molmo3 is fully open. The weights download today. The training data and code do not. Send this to anyone repeating the fully-open claim and ask them to show you the download links.",
+      "why": "Ai2 calls Molmo3 fully open. You can download the weights today, and Ai2 has not published the training data or code. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
       "url": "https://allenai.org/blog/molmo3",
       "evidence": {
         "primary": true,
@@ -654,17 +875,22 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Social and moral capital: almost certain (over 95%) that you gain them by checking the files before repeating the claim. Financial capital: likely (about 70%) that you gain the training data and code to rebuild and audit the model, because Ai2 said it will publish them. As of 2026-12-11, neither downloads.",
-      "confidence": "medium for the publication estimate; high for the missing downloads as of 2026-12-11",
+      "likelihood": "Moral capital: almost certain (over 95%) that you gain it when you check the files and send the correction. Social capital: unlikely (about 30%) that a recipient replies and starts a conversation with you. Financial capital: likely (about 70%) that Ai2 publishes the training data and code during 2027 and you gain the audit and rebuild value. Health capital: likely (about 70%) that you save yourself the stress of repeating a claim that collapses later.",
+      "confidence": "high, based on the Ai2 post and the 2026-12-11 file check for the missing downloads; medium for whether Ai2 publishes them during 2027",
       "grades": [
         {
-          "claim": "Ai2 announcement",
+          "claim": "Ai2 announcement and downloadable weights",
           "source": "A",
           "information": "2"
         },
         {
-          "claim": "fully open claim",
+          "claim": "fully open claim against missing data and code downloads",
           "source": "A",
+          "information": "4"
+        },
+        {
+          "claim": "2027 publication probability estimate",
+          "source": "C",
           "information": "4"
         }
       ],
@@ -672,37 +898,75 @@
         "Training code downloads",
         "Datasets download with licenses"
       ],
-      "reroute_if": "Artifacts download and licenses clear: regrade as open source. Still missing at next check: keep Share.",
+      "reroute_if": "Artifacts download and licenses clear: move to Exploit and regrade the model as open source. Files still missing at the next check: stay Share.",
       "impacts": {
-        "Financial": "You earn nothing from the fully-open claim until the data and code download. The weights alone you can already use.",
-        "Social": "People who read this see you checked the files first. That only becomes a relationship if someone replies.",
-        "Health": "Checking first saves you the stress of repeating a claim that collapses later.",
-        "Moral": "You checked the actual files before repeating a claim. Readers who notice have a reason to trust your next claim more."
+        "Financial": "You can download the Molmo3 weights today and test them on your own work. You gain the full audit and rebuild value only after Ai2 publishes the training data and code.",
+        "Social": "You build a bridging tie when a reader replies to your file check and starts a conversation with you. You give that reader a concrete download test that they can repeat.",
+        "Health": "You save yourself the stress of repeating a claim that collapses later. You check the files once and you speak with a clear mind.",
+        "Moral": "You earn moral capital when you check the download links before you repeat Ai2's fully open claim. You show readers that your word tracks the files, even when a respected lab makes the claim."
       },
-      "sourced_from": "Ai2 Molmo3 post"
+      "sourced_from": "Ai2 Molmo3 post",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Weights download today and training data and code did not download on 2026-12-11."
+        },
+        {
+          "type": "judgment",
+          "text": "Ai2 will publish the missing files during 2027."
+        },
+        {
+          "type": "assumption",
+          "text": "Readers repeating the claim will check the links you send."
+        }
+      ],
+      "hypotheses": [
+        "Ai2 publishes the training data and code during 2027 and the claim becomes true.",
+        "Ai2 leaves the files unpublished and the fully-open claim stays ahead of the downloads."
+      ],
+      "assumptions": [
+        {
+          "text": "The 2026-12-11 file check still matches the live downloads.",
+          "test": "Recheck the download links before you send the correction again.",
+          "review_date": "2027-01-16"
+        }
+      ]
     },
     {
-      "title": "Watch their policy tracker instead of building your own",
+      "title": "Watch the OSAIDefense policy tracker instead of building your own",
       "decision": "Share",
-      "why": "OSAIDefense tracks AI bills in Congress and the states from official records. Send this to anyone who wants to know what is moving. Do not duplicate their work.",
-      "likelihood": "Social and moral capital: almost certain (over 95%) that you gain them by sending the tracker instead of copying it. Financial capital: cannot judge the probability that early warning saves you money, because that depends on what you would have built.",
-      "confidence": "medium for tracker entries; spot-check them against official records",
+      "why": "OSAIDefense tracks AI bills in Congress and the states from official records. You check their tracker before you build, and you send it to anyone who wants to know what is moving. You save the hours you would spend building your own tracker.",
+      "likelihood": "Moral capital: almost certain (over 95%) that you gain it when you credit OSAIDefense and send their tracker. Financial capital: likely (about 70%) that you save tracker-building hours during 2027 by checking their tracker instead of building your own. Social capital: remote (under 5%) that watching the tracker alone introduces you to anyone. Health capital: likely (about 70%) that early warning saves you last-minute scrambling.",
+      "confidence": "medium, based on OSAIDefense tracker entries checked against official records; medium for the hours-saved estimate",
       "question_type": "warning",
-      "grades": {
-        "source": "B",
-        "information": "2"
-      },
-      "indicators": [
-        "tracker stale",
-        "entry mismatch"
+      "grades": [
+        {
+          "claim": "tracker covers Congress and state AI bills",
+          "source": "B",
+          "information": "2"
+        },
+        {
+          "claim": "tracker entries match official records",
+          "source": "B",
+          "information": "3"
+        },
+        {
+          "claim": "hours-saved probability estimate",
+          "source": "C",
+          "information": "4"
+        }
       ],
-      "reroute_if": "Tracker goes stale",
-      "capital": "Social bridging",
+      "indicators": [
+        "No tracker update for 60 days",
+        "A spot-checked entry disagrees with the official record"
+      ],
+      "reroute_if": "The tracker goes stale or an entry mismatches: move to Ensure and build or find a replacement source. Entries hold: stay Share.",
+      "capital": "Financial, Moral",
       "impacts": {
-        "Financial": "None direct. Early warning can save you from building on a model a new law restricts.",
-        "Social": "Bridging: you become the person who sends the useful link. Credit only if they use it.",
-        "Health": "Early warning means fewer surprises and less last-minute scrambling.",
-        "Moral": "You credited their work instead of copying it. That is keeping faith with allies."
+        "Financial": "You can check the tracker before you build and spot a bill that could restrict your model. You save the hours you would spend building your own tracker.",
+        "Social": "You gain no social capital when you watch this tracker yourself. You keep a clear record of who maintains the work you rely on.",
+        "Health": "You get early warning, so you face fewer surprises and less last-minute scrambling. You check entries on your schedule and you keep your nights calm.",
+        "Moral": "You earn moral capital when you credit OSAIDefense for its tracker instead of copying its work. You keep faith with allies who maintain the records you rely on."
       },
       "sourced_from": "osaidefense.org policy tracker",
       "url": "https://osaidefense.org/",
@@ -711,30 +975,68 @@
         "url": "https://osaidefense.org/",
         "label": "osaidefense.org"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "OSAIDefense publishes a policy tracker drawn from official records."
+        },
+        {
+          "type": "judgment",
+          "text": "Checking their tracker saves you the hours of building your own."
+        },
+        {
+          "type": "assumption",
+          "text": "OSAIDefense keeps the tracker current during 2027."
+        }
+      ],
+      "hypotheses": [
+        "OSAIDefense keeps the tracker current and you save the build hours.",
+        "The tracker goes stale and you must build or find another source."
+      ],
+      "assumptions": [
+        {
+          "text": "Tracker entries stay accurate enough to act on after a spot check.",
+          "test": "Spot-check three entries against official records each quarter.",
+          "review_date": "2027-03-16"
+        }
+      ]
     },
     {
       "title": "Seed open models so they stay downloadable",
       "decision": "Ensure",
-      "why": "Pirate Face lists open models as torrents. You keep a copy on your machine and share it with anyone downloading. If the original host removes a model, your copy keeps it available.",
-      "likelihood": "Moral and social capital: almost certain (over 95%) that you gain them once you seed. Financial capital: cannot judge the probability that a host removes a model you later sell work on.",
-      "confidence": "medium for the seeding tool and the preservation claim",
+      "why": "Pirate Face lists open models as torrents. You keep a copy on your machine and share it with anyone downloading. If a host removes a model you seeded, your copy helps keep that model downloadable.",
+      "likelihood": "Moral capital: almost certain (over 95%) that you gain it once you seed a model. Social capital: likely (about 70%) that other seeders know you and answer you when you participate where seeders talk. Financial capital: unlikely (about 30%) that a host removes a model you need for paid work during 2027 and your copy protects that income. Health capital: almost certain (over 95%) that your machine shares while you sleep after one setup.",
+      "confidence": "medium, based on the Pirate Face how-it-works page for the seeding tool; low for the host-removal estimate",
       "question_type": "warning",
-      "grades": {
-        "source": "B",
-        "information": "2"
-      },
-      "indicators": [
-        "swarm dies",
-        "host pressure"
+      "grades": [
+        {
+          "claim": "Pirate Face lists open models as torrents",
+          "source": "B",
+          "information": "2"
+        },
+        {
+          "claim": "seeded copies keep a model downloadable after host removal",
+          "source": "B",
+          "information": "3"
+        },
+        {
+          "claim": "host-removal probability estimate",
+          "source": "C",
+          "information": "4"
+        }
       ],
-      "reroute_if": "Swarm dies",
+      "indicators": [
+        "A swarm you seed drops to zero other seeders",
+        "A host announces a model removal"
+      ],
+      "reroute_if": "A swarm dies or a host announces removal: stay Ensure and recruit seeders or mirror the model. Swarms stay healthy: stay Ensure at low effort.",
       "capital": "Moral, Social bonding",
       "impacts": {
-        "Financial": "Your copy keeps models available for work you sell later, even if a host removes them.",
-        "Social": "Seeding alone introduces you to nobody. With a public handle and participation where seeders talk, you can bond with people who preserve open models.",
-        "Health": "Runs quietly in the background once set up.",
-        "Moral": "You spend your own resources so strangers keep access. That is keeping faith with the right this site protects."
+        "Financial": "You keep a working copy for paid work you sell later, for models whose licenses let you sell that work. You protect that future income when you keep your copy online and help other downloaders find it.",
+        "Social": "You build bonding ties when you join the places where seeders talk and help other seeders keep models online. You meet people who already preserve open models and who can answer when a swarm needs help.",
+        "Health": "You set seeding up once and your machine shares while you sleep. You help strangers download models without spending your waking hours on it.",
+        "Moral": "You earn moral capital when you use your own machine and bandwidth to keep an open model downloadable for strangers. You keep faith with the right to download and share open models, whether or not anyone thanks you."
       },
       "sourced_from": "pirateface.co",
       "url": "https://pirateface.co/how-it-works",
@@ -743,7 +1045,32 @@
         "url": "https://pirateface.co/how-it-works",
         "label": "Pirate Face"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Pirate Face lists open models as torrents with a seeding tool."
+        },
+        {
+          "type": "judgment",
+          "text": "Your seeded copy helps keep a removed model downloadable."
+        },
+        {
+          "type": "assumption",
+          "text": "Other seeders stay in the swarm for the models you seed."
+        }
+      ],
+      "hypotheses": [
+        "A host removes a model and seeded copies keep it downloadable.",
+        "Hosts keep serving every model and seeding stays insurance you never cash in."
+      ],
+      "assumptions": [
+        {
+          "text": "You seed only models whose licenses let you share them.",
+          "test": "Check each model license before you add it to the swarm.",
+          "review_date": "2027-01-16"
+        }
+      ]
     }
   ],
   "capital_definitions": {

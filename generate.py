@@ -62,8 +62,20 @@ for o in opps:
     # is its own field and its own row everywhere. Grades are never collapsed:
     # one source grade (A to F) and one information grade (1 to 6) per claim.
     lik=o["likelihood"].lower()
+    assert "cannot judge" not in lik, f"likelihood needs a calibrated estimate, not cannot judge: {o['title']}"
+    for cap in ("financial","social","health","moral"):
+        assert cap+" capital" in lik, f"likelihood missing {cap} capital probability: {o['title']}"
+    assert isinstance(o["grades"],list) and len(o["grades"])>=2, f"grades must be per claim, at least two claims: {o['title']}"
+    assert all(g.get("claim") for g in o["grades"]), f"every grade names its claim: {o['title']}"
+    assert o.get("claims") and all(c.get("type") in ("fact","judgment","assumption") and c.get("text") for c in o["claims"]), f"claims need fact, judgment, or assumption labels: {o['title']}"
+    assert len(o.get("hypotheses",[]))>=2, f"two competing hypotheses required: {o['title']}"
+    assert o.get("assumptions") and all(a.get("text") and a.get("test") and a.get("review_date") for a in o["assumptions"]), f"assumptions need text, test, review date: {o['title']}"
+    assert any(x in o["reroute_if"] for x in ("Exploit","Ensure","Share","Ignore")), f"reroute must name a destination decision: {o['title']}"
+    assert len(o["indicators"])>=2, f"at least two indicators: {o['title']}"
+    for cap,v in o["impacts"].items():
+        assert v.strip()!="None." and len(v.split())>=6 and v.strip().endswith("."), f"capital line must be a plain full sentence: {o['title']} {cap}"
     labels=("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote")
-    assert ("cannot judge" in lik) or ("%" in lik and any(t in lik for t in labels)), f"likelihood not calibrated: {o['title']}"
+    assert "%" in lik and any(t in lik for t in labels), f"likelihood not calibrated: {o['title']}"
     # Consistent format everywhere: every percentage carries its label
     # immediately before it, and every label carries its percentage.
     for m in re.finditer(r"\d+(?:\s*to\s*\d+)?%",lik):
@@ -79,8 +91,8 @@ for o in opps:
     copy=" ".join([o["why"],o["likelihood"],o["confidence"]]+list(o["impacts"].values())).lower()
     for word in ("reliable","reliability","credible","credibility","verified"):
         assert not re.search(r"\b"+word+r"\b",copy), f"ungraded {word} in copy: {o['title']}"
-    assert o["confidence"].split()[0] in ("low","medium","high"), f"confidence must start low, medium, or high: {o['title']}"
-    grades=o["grades"] if isinstance(o["grades"],list) else [o["grades"]]
+    assert o["confidence"].split()[0].strip(",;:") in ("low","medium","high"), f"confidence must start low, medium, or high: {o['title']}"
+    grades=o["grades"]
     for g in grades:
         assert g["source"] in "ABCDEF" and len(g["source"])==1, f"source grade must be one letter A to F: {o['title']}"
         assert g["information"] in "123456" and len(g["information"])==1, f"information grade must be one digit 1 to 6: {o['title']}"
@@ -93,8 +105,7 @@ for dec in order:
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])}</span></div>
-<div class="fact"><span class="cap">Confidence</span><span>{esc(o['confidence'])}</span></div>
+<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
@@ -103,7 +114,7 @@ for dec in order:
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
-  + (f' <a href="{esc(v["source"]["url"])}">{esc(v["source"]["label"])}</a>' if "source" in v else "")
+  + (f' <a href="{esc(v["source"]["url"])}" target="_blank" rel="noopener">{esc(v["source"]["label"])}</a>' if "source" in v else "")
   + "</span></div>" for v in defs.values())
 n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
 legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
@@ -123,38 +134,56 @@ def og_image(o,path):
     dr.ellipse([60,48,84,72],fill=(247,147,26))
     dr.text((96,44),"lessclosed.",font=font(30,True),fill="black")
     dr.text((W-60-dr.textlength(o['decision'].upper(),font=font(30,True)),44),o['decision'].upper(),font=font(30,True),fill=(247,147,26))
-    title_lines=textwrap.wrap(o['title'],30)
-    title_sz=44 if len(title_lines)<=2 else 38
-    y=110
+    def wrap_px(text,fnt,width):
+        lines=[]; cur=""
+        for w in text.split():
+            t=(cur+" "+w).strip()
+            if cur and dr.textlength(t,font=fnt)>width: lines.append(cur); cur=w
+            else: cur=t
+        if cur: lines.append(cur)
+        return lines
+    title_sz=40
+    title_lines=wrap_px(o['title'],font(title_sz,True),1080)
+    if len(title_lines)>3:
+        title_sz=34; title_lines=wrap_px(o['title'],font(title_sz,True),1080)
+    y=92
     for line in title_lines:
         dr.text((60,y),line,font=font(title_sz,True),fill="black"); y+=int(title_sz*1.23)
-    y+=14; dr.line([60,y,W-60,y],fill="black",width=2); y+=22
-    top=[("Probability",o['likelihood']),("Confidence",o['confidence'])]
+    y+=10; dr.line([60,y,W-60,y],fill="black",width=2); y+=16
+    top=[("Probability",o['likelihood']+" Confidence: "+o['confidence']+".")]
     caps=list(o['impacts'].items())
     # Probability and confidence full width, four capitals in a 2 by 2 grid.
     # Auto-fit: shrink until everything ends above the footer rule at 556.
     for sz in (23,21,19,17,16,15,14):
-        lh=int(sz*1.28)
+        lh=int(sz*1.22)
         top_lines=[textwrap.wrap(f"{k}: {v}",int(1040/(sz*0.58))) for k,v in top]
         cap_lines=[textwrap.wrap(f"{k}: {v}",int(500/(sz*0.58))) for k,v in caps]
         top_h=sum(len(w)*lh+8 for w in top_lines)
         grid_h=max(len(cap_lines[0]),len(cap_lines[1]))*lh+10+max(len(cap_lines[2]),len(cap_lines[3]))*lh
-        if y+top_h+grid_h<=540: break
-    assert y+top_h+grid_h<=540, f"preview text does not fit: {o['title']}"
-    for wrapped in top_lines:
+        if y+top_h+grid_h<=550: break
+    assert y+top_h+grid_h<=550, f"preview text does not fit: {o['title']}"
+    def draw_block(x,yy,wrapped):
         for i,line in enumerate(wrapped):
-            dr.text((60,y),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); y+=lh
-        y+=8
+            if i==0 and ": " in line:
+                lab,rest=line.split(": ",1); lab+=": "
+                dr.text((x,yy),lab,font=font(sz,True),fill="black")
+                dr.text((x+dr.textlength(lab,font=font(sz,True)),yy),rest,font=font(sz),fill=(70,70,70))
+            else:
+                dr.text((x,yy),line,font=font(sz),fill=(70,70,70))
+            yy+=lh
+        return yy
+    for wrapped in top_lines:
+        y=draw_block(60,y,wrapped); y+=8
     for r in (0,1):
         row_y=y
         for c in (0,1):
-            yy=row_y
-            for i,line in enumerate(cap_lines[r*2+c]):
-                dr.text((60+c*540,yy),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); yy+=lh
+            draw_block(60+c*540,row_y,cap_lines[r*2+c])
         y=row_y+max(len(cap_lines[r*2]),len(cap_lines[r*2+1]))*lh+10
-    dr.line([60,556,W-60,556],fill=(220,220,220),width=1)
-    dr.text((60,572),f"Source: {o['sourced_from']}",font=font(24),fill=(110,110,110))
+    dr.line([60,560,W-60,560],fill=(220,220,220),width=1)
     act=f"Act: {o['url'].split('/')[2]}"
+    src=f"Source: {o['sourced_from']}"
+    assert 60+dr.textlength(src,font=font(24))+20 < W-60-dr.textlength(act,font=font(24,True)), f"preview footer overlap: {o['title']}"
+    dr.text((60,572),src,font=font(24),fill=(110,110,110))
     dr.text((W-60-dr.textlength(act,font=font(24,True)),572),act,font=font(24,True),fill="black")
     img.save(path)
 for o in opps:
@@ -172,17 +201,17 @@ for o in opps:
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og.png">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}</style>
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}a[target="_blank"]::after{{content:" \2197";font-size:.8em;color:#6f6f6f}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
 <p>{esc(o['why'])}</p>
-<div class="row"><b>Probability</b><span>{esc(o['likelihood'])}</span></div>
-<div class="row"><b>Confidence</b><span>{esc(o['confidence'])}</span></div>
+<div class="row"><b>Probability</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
+<p><button class="copylink" type="button" onclick="navigator.clipboard.writeText(location.href).then(function(){{this.textContent='copied'}}.bind(this))">copy link</button></p>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main></body></html>"""
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
@@ -194,8 +223,12 @@ redirects={
  "generic-hosted-inference-for-open-models":"do-not-start-a-business-selling-access-to-open-models-by-the-token",
  "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe",
  "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
- "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want",
+ "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
  "tell-congress-to-keep-ai-open":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
+ "molmo3-fully-open-claim":"check-molmo3-files-before-you-repeat-the-fully-open-claim",
+ "watch-their-policy-tracker-instead-of-building-your-own":"watch-the-osaidefense-policy-tracker-instead-of-building-your-own",
+ "openeurollm-prelude-9b-auditable-fine-tuning-base":"wait-for-openeurollm-prelude-9b-final-data-and-chat-version",
+ "run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
 }
 current={slug(o['title']) for o in opps}
 for old,new in redirects.items():
