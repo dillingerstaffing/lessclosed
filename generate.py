@@ -143,7 +143,7 @@ for dec in order:
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
-{''.join(f'<div class="fact"><span class="cap">Call script: {esc(k)}</span><span>{esc(v)}</span></div>' for k,v in o.get('scripts',{}).items())}
+{''.join(f'<details class="more script"><summary>Call script: {esc(k)} <span>+</span></summary><div class="fact"><span>{esc(v)}</span></div></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
@@ -281,7 +281,7 @@ for o in opps:
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
-{''.join(f'<div class="row"><b>Call script: {esc(k)}</b><span>{esc(v)}</span></div>' for k,v in o.get('scripts',{}).items())}
+{''.join(f'<details class="script"><summary>Call script: {esc(k)} +</summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
 <p><button class="copylink" type="button" id="copylink">copy link</button></p>
