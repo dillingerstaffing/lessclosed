@@ -89,24 +89,27 @@ def og_image(o,path):
     dr.ellipse([60,48,84,72],fill=(247,147,26))
     dr.text((96,44),"lessclosed.",font=font(30,True),fill="black")
     dr.text((W-60-dr.textlength(o['decision'].upper(),font=font(30,True)),44),o['decision'].upper(),font=font(30,True),fill=(247,147,26))
+    title_lines=textwrap.wrap(o['title'],30)
+    title_sz=44 if len(title_lines)<=2 else 38
     y=110
-    for line in textwrap.wrap(o['title'],30):
-        dr.text((60,y),line,font=font(44,True),fill="black"); y+=54
+    for line in title_lines:
+        dr.text((60,y),line,font=font(title_sz,True),fill="black"); y+=int(title_sz*1.23)
     y+=14; dr.line([60,y,W-60,y],fill="black",width=2); y+=22
     rows=[("Probability",o['likelihood'])]+[(k,v) for k,v in o['impacts'].items()]
-    # auto-fit: shrink until all rows fit above footer
-    for sz in (24,22,20,18,16):
+    # auto-fit: shrink until all rows end above the footer rule at 556
+    for sz in (24,22,20,18,16,15):
         lines=[]
         for k,v in rows:
             wrapped=textwrap.wrap(f"{k}: {v}",int(1000/(sz*0.58)))
             lines.append((k,wrapped))
         total=sum(len(w)*int(sz*1.28)+8 for k,w in lines)
-        if y+total<515: break
+        if y+total<=540: break
+    assert y+total<=540, f"preview text does not fit: {o['title']}"
     for k,wrapped in lines:
         for i,line in enumerate(wrapped):
             dr.text((60,y),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); y+=int(sz*1.28)
         y+=8
-    dr.line([60,556,W-60,536],fill=(220,220,220),width=1)
+    dr.line([60,556,W-60,556],fill=(220,220,220),width=1)
     dr.text((60,572),f"Source: {o['sourced_from']}",font=font(24),fill=(110,110,110))
     act=f"Act: {o['url'].split('/')[2]}"
     dr.text((W-60-dr.textlength(act,font=font(24,True)),572),act,font=font(24,True),fill="black")
