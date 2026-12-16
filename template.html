@@ -108,6 +108,7 @@ h1{font-size:84px;margin-top:56px}
 .script summary{justify-content:space-between;border-top:1px solid var(--line);padding:6px 0}.script[open] summary span{transform:rotate(45deg)}
 .share{grid-column:1/-1;display:block;margin-top:24px;padding:16px 0 4px;border-top:2px solid var(--ink);font-size:24px;font-weight:700;letter-spacing:-.02em}.share::after{content:" \2192";color:var(--acc)}
 .legend{margin:48px 0 0;display:grid;gap:0}.legend div{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}.legend b{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);min-width:76px}.legend span{font-size:16px;line-height:1.35}
+#featured{margin:48px 0 0}#featured .feat-h{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}.feat{display:block;font-size:28px;font-weight:700;letter-spacing:-.02em;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}.feat span{color:var(--acc)}#hidefeat{background:none;border:1px solid var(--line);padding:10px 16px;font:inherit;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;min-height:44px;margin-top:16px}
 </style>
 </head>
 <body>
@@ -126,6 +127,7 @@ h1{font-size:84px;margin-top:56px}
 <nav class="dec" aria-label="Filter by decision">{{DECNAV}}</nav>
 <p class="howto" aria-live="polite" id="count"></p>
 
+<section id="featured"><h2 class="feat-h">Featured</h2><a class="feat" href="/opportunity/oppose-registration-for-covered-model-downloads-trace-act-h-r-11301/">Oppose registration for covered model downloads (TRACE Act, H.R. 11301) <span>→</span></a><a class="feat" href="/opportunity/oppose-the-house-ai-bill-of-rights-framework/">Oppose the House AI Bill of Rights framework <span>→</span></a><button id="hidefeat" type="button">Hide featured</button></section>
 {{OPPORTUNITIES}}
 
 <h2 id="models">The evidence <button class="copylink" data-anchor="models" type="button">copy link</button> <span>how closed is it, exactly?</span></h2>
@@ -174,6 +176,7 @@ chips.forEach(function(c){c.addEventListener("click",function(){
 })});
 var clearBtn=document.querySelector(".dec .clear");
 if(clearBtn)clearBtn.addEventListener("click",function(){var y=window.scrollY;chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter();window.scrollTo(0,y)});
+document.getElementById("hidefeat").addEventListener("click",function(){document.getElementById("featured").style.display="none"});
 </script>
 </body>
 </html>

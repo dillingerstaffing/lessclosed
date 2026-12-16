@@ -2031,7 +2031,7 @@
    "title": "Oppose the House AI Bill of Rights framework",
    "decision": "Ensure",
    "capital": "Moral, Financial, Social bridging",
-   "why": "House Democrats released an AI Bill of Rights framework on December 16, 2026. The House will vote on a resolution early in the 120th Congress, and leaders say bills will follow starting January 3, 2027. The framework calls for a mandatory federal review before frontier models are deployed. It calls for developers to keep the ability to pause or shut down models and agents. It calls for token fees on AI systems, with no stated exemption for open source or self hosted use. It keeps state consumer protection layers beside federal rules. The framework states no protection for creating, using, or distributing open source AI. Without that protection, the framework would reduce competition and limit opportunities for independent innovators. Only large incumbents could afford that compliance work. That result would protect incumbents, not the public. You read the framework text, you join the OSAIDefense forum, and you contact your representative through osaidefense.org now. If this framework reflects priorities you usually support, your representative may especially value hearing how to make it work for open source. Anyone who supports open source can call.",
+   "why": "House Democrats released an AI Bill of Rights framework on December 16, 2026. House leaders say the House will vote on a resolution early in the 120th Congress and that legislation will advance starting January 3, 2027. The resolution text is not yet published. The framework calls for a mandatory, time-bound federal review before frontier models are deployed. It calls for developers to maintain the ability to control, slow down, pause, or shut down models and agents that pose unacceptable risks or behave in unintended ways that can cause catastrophic harm. It proposes token fees on AI systems as a possible revenue source. It does not state the rate, who would pay, or whether open source or self-hosted use would be exempt. It says states must retain the ability to enact strong consumer protections beside federal safeguards. The framework says innovation should not be concentrated among a handful of frontier developers, but it states no protection for creating, using, or distributing open source or open-weight AI. If those duties reach open releases, small businesses, schools, hospitals, startups, researchers, independent developers, and open-source volunteers could face compliance costs that large companies can absorb more easily. That could reserve capable AI for a few large providers and weaken competition. You can support evidence-based safety rules for harmful conduct and high-risk uses while asking that publishing open models not require licensing or pre-approval. You read the framework text, you join the OSAIDefense forum, and you contact your representative through osaidefense.org now. If this framework reflects priorities you usually support, your representative may especially value hearing how to make it work for open source. Anyone who supports open source can call.",
    "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/",
    "evidence": {
     "primary": true,
@@ -2040,29 +2040,29 @@
    },
    "date": "2026-12-16",
    "question_type": "warning",
-   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to keep mandatory pre-deployment review, pause or shutdown requirements, and token fees from applying to open source AI.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose the resolution unless it clearly protects creating, using, and distributing open source AI.",
    "confidence": "medium, based on the framework text for the provisions, the House announcement for the early resolution vote, and the osaidefense.org campaign page for contacting your representative, with the resolution text still unpublished",
    "grades": [
     {
-     "claim": "House Democrats released an AI Bill of Rights framework on December 16, 2026, and the House announcement says the House will vote on a resolution early in the 120th Congress.",
+     "claim": "House Democrats released an AI Bill of Rights framework on December 16, 2026, and House leaders say the House will vote on a resolution early in the 120th Congress.",
      "source": "A",
      "information": "2",
      "source_name": "House announcement of the framework release"
     },
     {
-     "claim": "Leaders say bills will follow starting January 3, 2027.",
+     "claim": "House leaders say legislation will advance starting January 3, 2027, and the resolution text is not yet published.",
      "source": "A",
      "information": "2",
      "source_name": "House announcement of the framework release"
     },
     {
-     "claim": "The framework states no protection for creating, using, or distributing open source AI.",
+     "claim": "The framework says innovation should not be concentrated among a handful of frontier developers, but it states no protection for creating, using, or distributing open source or open-weight AI.",
      "source": "A",
      "information": "2",
-     "source_name": "framework text"
+     "source_name": "analyst judgment based on the framework text"
     },
     {
-     "claim": "The framework calls for a mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, token fees on AI systems, and state consumer protection layers beside federal rules, with no stated exemption for open source or self hosted use, and state consumer protection layers beside federal rules.",
+     "claim": "The framework calls for a mandatory, time-bound federal review before frontier models are deployed, developer ability to control, slow down, pause, or shut down models and agents that pose unacceptable risks or behave in unintended ways that can cause catastrophic harm, token fees on AI systems as a possible revenue source with no stated rate, payer, or open source or self-hosted exemption, and state consumer protections beside federal safeguards.",
      "source": "A",
      "information": "2",
      "source_name": "framework text"
@@ -2074,16 +2074,16 @@
      "source_name": "analyst judgment based on the framework text"
     },
     {
-     "claim": "Without that protection, the framework would reduce competition and limit opportunities for independent innovators.",
+     "claim": "If those duties reach open releases, small businesses, schools, hospitals, startups, researchers, independent developers, and open-source volunteers could face compliance costs that large companies can absorb more easily.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on the osaidefense.org campaign page"
+     "source_name": "analyst judgment applying OSAIDefense competition and compliance principles to the framework text, the linked campaign page predates the framework"
     },
     {
-     "claim": "Only large incumbents could afford that compliance work, and that result would protect incumbents, not the public.",
+     "claim": "That could reserve capable AI for a few large providers and weaken competition.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on the osaidefense.org campaign page"
+     "source_name": "analyst judgment applying OSAIDefense competition and compliance principles to the framework text, the linked campaign page predates the framework"
     },
     {
      "claim": "Your representative will hear a constituent concern about open source AI before the resolution vote.",
@@ -2092,10 +2092,10 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to keep mandatory pre-deployment review, pause or shutdown requirements, and token fees from applying to open source AI.",
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose the resolution unless it clearly protects creating, using, and distributing open source AI.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on osaidefense.org campaign page"
+     "source_name": "analyst judgment based on the osaidefense.org campaign page"
     }
    ],
    "indicators": [
@@ -2105,28 +2105,28 @@
    ],
    "reroute_if": "Bill text carries mandatory review, shutdown duties, or token fees: stay Ensure and oppose that bill by number. No resolution vote and no bill text by 2027-03-01: move to Ignore with indicators standing. The resolution passes but no bill text appears by 2027-03-01: stay Ensure and watch for bill text until 2027-06-01, then move to Ignore with indicators standing if no bill text has appeared. A representative replies without committing to protect open source AI: stay Ensure and ask for that commitment before the resolution vote.",
    "impacts": {
-    "Financial": "If you and others stop these provisions, you keep selling open source AI with no approval step and no token fee.",
-    "Social": "You ask one peer who usually supports the framework authors to call with you. If that peer calls, you build a bridging tie across a shared open source position.",
+    "Financial": "If you and others stop these provisions, you keep building and selling with open models. You keep that work free of a pre-deployment approval step and a token fee for open releases.",
+    "Social": "You ask one peer who shares some of the framework goals to call with you about protecting open source. If that peer calls, you build a bridging tie across a shared open source position.",
     "Health": "You make one planned call and you write down the reply you receive. You close the task in one sitting and keep your evening free.",
-    "Moral": "You oppose token fees and pre-deployment review for open source releases in your own name. You defend creating, using, and distributing open source AI without a permission step."
+    "Moral": "You oppose the resolution in your own name unless it clearly protects open source AI. You defend creating, using, and distributing open source AI without a permission step."
    },
    "sourced_from": "osaidefense.org",
    "claims": [
     {
      "type": "fact",
-     "text": "House Democrats released an AI Bill of Rights framework on December 16, 2026, and the House announcement says the House will vote on a resolution early in the 120th Congress."
+     "text": "House Democrats released an AI Bill of Rights framework on December 16, 2026, and House leaders say the House will vote on a resolution early in the 120th Congress."
     },
     {
      "type": "fact",
-     "text": "Leaders say bills will follow starting January 3, 2027."
+     "text": "House leaders say legislation will advance starting January 3, 2027, and the resolution text is not yet published."
+    },
+    {
+     "type": "judgment",
+     "text": "The framework says innovation should not be concentrated among a handful of frontier developers, but it states no protection for creating, using, or distributing open source or open-weight AI."
     },
     {
      "type": "fact",
-     "text": "The framework states no protection for creating, using, or distributing open source AI."
-    },
-    {
-     "type": "fact",
-     "text": "The framework calls for a mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, token fees on AI systems, and state consumer protection layers beside federal rules, with no stated exemption for open source or self hosted use, and state consumer protection layers beside federal rules."
+     "text": "The framework calls for a mandatory, time-bound federal review before frontier models are deployed, developer ability to control, slow down, pause, or shut down models and agents that pose unacceptable risks or behave in unintended ways that can cause catastrophic harm, token fees on AI systems as a possible revenue source with no stated rate, payer, or open source or self-hosted exemption, and state consumer protections beside federal safeguards."
     },
     {
      "type": "judgment",
@@ -2134,11 +2134,11 @@
     },
     {
      "type": "judgment",
-     "text": "Without that protection, the framework would reduce competition and limit opportunities for independent innovators."
+     "text": "If those duties reach open releases, small businesses, schools, hospitals, startups, researchers, independent developers, and open-source volunteers could face compliance costs that large companies can absorb more easily."
     },
     {
      "type": "judgment",
-     "text": "Only large incumbents could afford that compliance work, and that result would protect incumbents, not the public."
+     "text": "That could reserve capable AI for a few large providers and weaken competition."
     },
     {
      "type": "assumption",
@@ -2146,7 +2146,7 @@
     },
     {
      "type": "judgment",
-     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to keep mandatory pre-deployment review, pause or shutdown requirements, and token fees from applying to open source AI."
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose the resolution unless it clearly protects creating, using, and distributing open source AI."
     }
    ],
    "hypotheses": [
@@ -2172,10 +2172,10 @@
     }
    ],
    "scripts": {
-    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the AI Bill of Rights framework and the resolution vote early in the new Congress. I support open source AI that anyone can download, study, modify, and share. The framework calls for mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, and token fees on AI systems. It states no protection for open source. A person who releases an open model cannot shut down copies other people hold. Please do not support the resolution unless it clearly protects creating, using, and distributing open source AI. Thank you.",
-    "If your representative helped write the framework": "Hi, my name is [name] from [town], ZIP [zip]. I appreciate the work on AI policy, and I am asking you to hear a concern from home before the resolution vote. Open source AI lets small builders and neighbors create, use, and share models without needing a large company to provide them. As written, mandatory review, pause or shutdown requirements, and token fees could reach that open work because the framework states no open source protection. Please protect open source AI in the resolution and in any bill that follows. Thank you.",
-    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The House AI Bill of Rights framework calls for mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, and token fees on AI systems. If bills with those provisions reach the Senate, please keep them from applying to open source AI. Open models keep AI in many hands instead of a few. Thank you.",
-    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. The framework calls for mandatory review, pause or shutdown requirements, and token fees, and it states no protection for open source. Please do not support the resolution unless it clearly protects open source AI. Thank you."
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the AI Bill of Rights framework and the resolution vote early in the new Congress. I support open source AI that anyone can download, study, modify, and share. The framework calls for mandatory, time-bound federal review before frontier models are deployed. It calls for developers to maintain the ability to control, slow down, pause, or shut down models and agents that pose unacceptable risks. It proposes token fees on AI systems. It states no protection for open source. A person who releases an open model cannot shut down copies other people hold. Please do not support the resolution unless it clearly protects creating, using, and distributing open source AI. Thank you.",
+    "If your representative helped write the framework": "Hi, my name is [name] from [town], ZIP [zip]. I appreciate the work on AI policy, and I am asking you to hear a concern from home before the resolution vote. Open source AI lets small businesses, schools, hospitals, startups, researchers, and neighbors create, use, and share models without needing a large company to provide them. I support evidence-based safety rules for harmful conduct and high-risk uses. As written, mandatory review before frontier models are deployed, pause or shutdown duties, and token fees could reach open work because the framework states no open source protection. Please protect open source AI in the resolution and in any bill that follows, and keep publishing open models free of licensing or pre-approval. Thank you.",
+    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The House AI Bill of Rights framework calls for mandatory, time-bound federal review before frontier models are deployed. It calls for developers to maintain the ability to pause or shut down models and agents that pose unacceptable risks. It proposes token fees on AI systems. If bills with those provisions reach the Senate, please oppose them unless they clearly protect creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. The framework calls for mandatory review before frontier models are deployed, pause or shutdown duties for risky models, and token fees. It states no protection for open source. Please do not support the resolution unless it clearly protects open source AI. Thank you."
    }
   },
   {
