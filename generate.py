@@ -60,7 +60,10 @@ for dec in order:
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">{esc(o['capital'])}</span><span>{esc(o['likelihood'])}</span></div>
+<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
+<div class="fact"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
+{''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
+<div class="fact"><span class="cap">Share</span><span><a href="/opportunity/{slug(o['title'])}/">lessclosed.com/opportunity/{slug(o['title'])}/</a></span></div>
 <div class="ev">{ev_html}</div></div>
 
 """
@@ -74,5 +77,34 @@ legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open sou
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
        .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav))
+import os
+for o in opps:
+    desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
+    page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
+<meta name="description" content="{esc(desc)}">
+<meta property="og:title" content="{esc(o['decision'])}: {esc(o['title'])}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:type" content="article"><meta property="og:url" content="https://lessclosed.com/opportunity/{slug(o['title'])}/">
+<meta property="og:site_name" content="Less Closed"><meta property="og:image" content="https://lessclosed.com/og.png?v=3">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager">
+<meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
+<meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/og.png?v=3">
+<link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}</style>
+</head><body><main>
+<p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
+<h1>{esc(o['title'])}</h1>
+<p>{esc(o['why'])}</p>
+<div class="row"><b>Probability</b><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
+<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
+{''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
+<div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
+<div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
+<p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
+</main></body></html>"""
+    p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
+    (p/"index.html").write_text(page)
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")

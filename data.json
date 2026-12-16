@@ -465,7 +465,14 @@
         "Committee markup scheduled",
         "Covered-model definition expands beyond foreign adversaries"
       ],
-      "reroute_if": "Reintroduction or markup: escalate action. No reintroduction by spring 2027: move to Ignore with indicators standing."
+      "reroute_if": "Reintroduction or markup: escalate action. No reintroduction by spring 2027: move to Ignore with indicators standing.",
+      "impacts": {
+        "Financial": "Protects future income from distributing models",
+        "Social": "Bridging: joins a public defense others can see",
+        "Health": "None",
+        "Moral": "Defends the right itself, visibly"
+      },
+      "sourced_from": "osaidefense.org action center; sponsor release"
     },
     {
       "title": "Run Qwen4-35B-A3B locally, Apache 2.0, no ceiling",
@@ -489,7 +496,14 @@
       "indicators": [
         "License file changes"
       ],
-      "reroute_if": "License terms change: regrade before further use."
+      "reroute_if": "License terms change: regrade before further use.",
+      "impacts": {
+        "Financial": "Replaces per-token API spend; sellable with no ceiling",
+        "Social": "None direct",
+        "Health": "None",
+        "Moral": "None: open weights, not open source"
+      },
+      "sourced_from": "Qwen model card"
     },
     {
       "title": "OpenEuroLLM Prelude 9B: auditable fine-tuning base",
@@ -514,7 +528,14 @@
         "Annealing data downloads",
         "Instruct version releases"
       ],
-      "reroute_if": "Both indicators fire: re-route to Exploit or Ensure."
+      "reroute_if": "Both indicators fire: re-route to Exploit or Ensure.",
+      "impacts": {
+        "Financial": "Deferred until instruct version lands",
+        "Social": "None",
+        "Health": "None",
+        "Moral": "Auditable training is the standard to reward later"
+      },
+      "sourced_from": "OpenEuroLLM model card"
     },
     {
       "title": "Build one private 7/7 deployment, then sell it to privacy-bound businesses",
@@ -539,7 +560,14 @@
         "First privacy-bound client reachable",
         "Reference deployment published"
       ],
-      "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore."
+      "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore.",
+      "impacts": {
+        "Financial": "Deployment fees once a reference exists",
+        "Social": "Bridging into law, medical, finance, local government",
+        "Health": "None",
+        "Moral": "Data sovereignty demonstrated, not claimed"
+      },
+      "sourced_from": "CSCS Ticino report; vendor pricing"
     },
     {
       "title": "NLnet CodeSupply grant, 5,000 to 50,000 EUR, deadline 2027-01-03",
@@ -564,7 +592,14 @@
         "European-dimension team named",
         "Human-written proposal ready"
       ],
-      "reroute_if": "European team in place: Ensure. No team by deadline: Ignore."
+      "reroute_if": "European team in place: Ensure. No team by deadline: Ignore.",
+      "impacts": {
+        "Financial": "5,000 to 50,000 EUR to the eligible team",
+        "Social": "Bridging into European open-infrastructure community",
+        "Health": "None",
+        "Moral": "Funds license-compliance tooling"
+      },
+      "sourced_from": "NLnet CodeSupply pages"
     },
     {
       "title": "Generic hosted inference for open models",
@@ -589,7 +624,14 @@
         "Posted prices rise materially",
         "A named community will pay for sovereignty or support"
       ],
-      "reroute_if": "Either indicator fires: re-route as an add-on to private deployment, never standalone."
+      "reroute_if": "Either indicator fires: re-route as an add-on to private deployment, never standalone.",
+      "impacts": {
+        "Financial": "Negative after GPU and support costs",
+        "Social": "None",
+        "Health": "None",
+        "Moral": "None"
+      },
+      "sourced_from": "Public AI pricing page"
     },
     {
       "title": "Molmo3 fully-open claim",
@@ -614,7 +656,14 @@
         "Training code downloads",
         "Datasets download with licenses"
       ],
-      "reroute_if": "Artifacts download and licenses clear: regrade as open source. Still missing at next check: keep Share."
+      "reroute_if": "Artifacts download and licenses clear: regrade as open source. Still missing at next check: keep Share.",
+      "impacts": {
+        "Financial": "None until artifacts download",
+        "Social": "Bonding: keeps the community honest",
+        "Health": "None",
+        "Moral": "Claims checked against artifacts, not announcements"
+      },
+      "sourced_from": "Ai2 Molmo3 post"
     }
   ]
 }
