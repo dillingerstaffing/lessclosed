@@ -139,13 +139,14 @@ for dec in order:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="/opportunity/{slug(o['title'])}/">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
+<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 {''.join(f'<details class="more script"><summary>Call script: {esc(k)} <span>+</span></summary><div class="fact"><span>{esc(v)}</span></div></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
-<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a> &middot; <a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a></span></div>
+<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a></span></div>
+<a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a>
 </div>
 
 """
@@ -158,7 +159,7 @@ n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
 legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{OPPCOUNT}}", str(len(opps))))
 import os
 from PIL import Image, ImageDraw, ImageFont
 import textwrap
@@ -169,9 +170,9 @@ def og_image(o,path):
         p="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
         return ImageFont.truetype(p,sz)
     # orange dot + wordmark
-    dr.ellipse([60,48,84,72],fill=(247,147,26))
+    dr.ellipse([60,48,84,72],fill=(194,65,12))
     dr.text((96,44),"lessclosed.",font=font(30,True),fill="black")
-    dr.text((W-60-dr.textlength(o['decision'].upper(),font=font(30,True)),44),o['decision'].upper(),font=font(30,True),fill=(247,147,26))
+    dr.text((W-60-dr.textlength(o['decision'].upper(),font=font(30,True)),44),o['decision'].upper(),font=font(30,True),fill=(194,65,12))
     def wrap_px(text,fnt,width):
         lines=[]; cur=""
         for w in text.split():
@@ -272,13 +273,13 @@ for o in opps:
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#f7931a}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#c2410c;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#c2410c}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.script{{border-top:1px solid #e6e6e6}}.script summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
+<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <p>{esc(o['why'])}</p>
 <div class="row"><b>Likelihood</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
-<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} +</summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
