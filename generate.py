@@ -26,7 +26,7 @@ for m in d["models"]:
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row" id="model-{slug(m["name"])}"><div class="name">{esc(m["name"])} <button class="copylink" data-anchor="model-{slug(m["name"])}" type="button">copy link</button><span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
-<div class="ev">{ev_html}</div>''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '</details>') if scs else '')(by_model.get(m["name"], [])) + '''</div>
+<div class="ev">{ev_html}</div>''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '') if scs else '')(by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
@@ -135,7 +135,7 @@ for dec in order:
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="/opportunity/{slug(o['title'])}/">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
-<details class="more"><summary>Capital gains</summary>{''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}</details>
+{''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="fact"><span class="cap">Call script: {esc(k)}</span><span>{esc(v)}</span></div>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
