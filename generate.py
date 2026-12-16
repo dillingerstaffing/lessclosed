@@ -292,6 +292,7 @@ for o in opps:
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main></body></html>"""
+    assert ev_html in page, f"share page provenance is not this card's evidence: {o['title']}"
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
     (p/"index.html").write_text(page); og_image(o,p/"og.png")
 # Old slugs from renamed titles redirect to the current page, so an old
@@ -325,5 +326,9 @@ for old,new in redirects.items():
     (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{thead}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og.png"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
     stale=p/"og.png"
     if stale.exists(): stale.unlink()
+# Main preview stays in sync: its filename carries the opportunity count,
+# so adding or removing a card fails here until a matching preview exists.
+assert f"og-main-{len(opps)}.png" in out, "main preview image filename does not match opportunity count"
+assert pathlib.Path(f"og-main-{len(opps)}.png").exists(), "main preview image missing for opportunity count"
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")

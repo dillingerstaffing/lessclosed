@@ -1687,6 +1687,105 @@
      "source_name": "osaidefense.org tracker review"
     }
    ]
+  },
+  {
+   "title": "Apply to Sentient Foundation for a grant to build open AI people can run themselves",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Moral",
+   "why": "Sentient Foundation says it has committed $42M to keep AI open. The foundation takes applications on a rolling basis and sets no deadline. Its grant track serves open-source maintainers, researchers, and public-goods builders. The foundation takes no equity and makes no claim on your work. It wants a personal AI that runs on your own device. It also wants proof that a model is what it claims and did what it says. The page states no country limit, so you check eligibility in the application before you count on it. You apply with a public repository that shows open work people can run, inspect, and build on.",
+   "url": "https://sentient.foundation/grants",
+   "evidence": {
+    "primary": true,
+    "url": "https://sentient.foundation/grants",
+    "label": "Sentient Foundation grants page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can apply today with a public repository of open AI work.",
+   "confidence": "low, based on the Sentient Foundation grants page for the money, the rolling applications, and the grant terms, with your project fit and country eligibility still untested",
+   "grades": [
+    {
+     "claim": "Sentient Foundation says it has committed $42M, takes applications on a rolling basis with no deadlines, and runs a grant track for open-source maintainers, researchers, and public-goods builders with no equity and no claim on your work.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sentient Foundation grants page"
+    },
+    {
+     "claim": "A public repository that shows a working open tool gives the panel a concrete reason to reply.",
+     "source": "A",
+     "information": "3",
+     "source_name": "Sentient Foundation grants page"
+    },
+    {
+     "claim": "Your project fits the public-goods grant track.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Sentient Foundation accepts an applicant in the United States.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can apply today with a public repository of open AI work.",
+     "source": "A",
+     "information": "4",
+     "source_name": "Sentient Foundation grants page"
+    }
+   ],
+   "indicators": [
+    "The panel replies and asks for a fuller proposal",
+    "Applications close or the grant terms add a claim on your work"
+   ],
+   "reroute_if": "The panel asks for a fuller proposal: stay Exploit and send it. Applications close or the grant terms add a claim on your work: move to Ignore.",
+   "impacts": {
+    "Financial": "You gain grant money from Sentient Foundation if its panel selects you. You keep everything you make and gain compute credits.",
+    "Social": "You join the foundation community of open-source AI builders. You build bonding ties with peers who ship open tools.",
+    "Health": "You put one project on a funded path with a clear scope. You spend building hours on one chosen tool.",
+    "Moral": "You build AI that anyone can run, inspect, and build on. You defend open creation, use, and distribution."
+   },
+   "sourced_from": "Sentient Foundation grants page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Sentient Foundation says it has committed $42M, takes applications on a rolling basis with no deadlines, and runs a grant track for open-source maintainers, researchers, and public-goods builders with no equity and no claim on your work."
+    },
+    {
+     "type": "judgment",
+     "text": "A public repository that shows a working open tool gives the panel a concrete reason to reply."
+    },
+    {
+     "type": "assumption",
+     "text": "Your project fits the public-goods grant track."
+    },
+    {
+     "type": "assumption",
+     "text": "Sentient Foundation accepts an applicant in the United States."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can apply today with a public repository of open AI work."
+    }
+   ],
+   "hypotheses": [
+    "The panel sees a fitting public-goods project in your repository and replies with a next step.",
+    "The panel passes, or country eligibility stops the application before review."
+   ],
+   "assumptions": [
+    {
+     "text": "Your project fits the public-goods grant track.",
+     "test": "Match your repository against the grant track and the build list on the grants page before you apply.",
+     "review_date": "2026-12-27"
+    },
+    {
+     "text": "Sentient Foundation accepts an applicant in the United States.",
+     "test": "Check the application form for a country limit before you submit.",
+     "review_date": "2026-12-27"
+    }
+   ],
+   "diagnostic_evidence": "A panel reply that asks for a fuller proposal supports the first hypothesis. A rejection, a country limit in the form, or silence by 2027-01-16 supports the second. A reply that only confirms receipt leaves the card as Exploit while you wait."
   }
  ],
  "capital_definitions": {
