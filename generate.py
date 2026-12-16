@@ -268,6 +268,7 @@ for o in opps:
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
+{''.join(f'<div class="row"><b>Call script: {esc(k)}</b><span>{esc(v)}</span></div>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
 <p><button class="copylink" type="button" id="copylink">copy link</button></p>
