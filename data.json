@@ -732,7 +732,7 @@
     {
       "title": "Seed open models so they stay downloadable",
       "decision": "Ensure",
-      "why": "Pirate Face lists open models as torrents. You keep a copy on your machine and share it with anyone downloading. If the original host removes a model, your copy keeps it available. Only seed models whose license allows sharing.",
+      "why": "Pirate Face lists open models as torrents. You keep a copy on your machine and share it with anyone downloading. If the original host removes a model, your copy keeps it available.",
       "likelihood": "The tool works today and needs no account. Whether the swarm stays alive depends on seeders like you.",
       "confidence": "medium",
       "question_type": "warning",
@@ -744,7 +744,7 @@
         "swarm dies",
         "host pressure"
       ],
-      "reroute_if": "Seeding becomes legally risky",
+      "reroute_if": "Swarm dies",
       "capital": "Moral, Social bonding",
       "impacts": {
         "Financial": "Costs you disk space and bandwidth. Earns nothing directly. It protects models you may later sell work on.",
