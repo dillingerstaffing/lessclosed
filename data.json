@@ -664,6 +664,70 @@
         "Moral": "You checked the actual files before repeating a claim. People who value that will trust your next claim more."
       },
       "sourced_from": "Ai2 Molmo3 post"
+    },
+    {
+      "title": "Tell Congress to keep AI open",
+      "decision": "Ensure",
+      "why": "OSAIDefense runs the campaign and the contact tool. Go there, enter your ZIP code, and send the message. We do not run our own campaign.",
+      "likelihood": "The tool works today. Whether Congress listens is unknown.",
+      "confidence": "high the tool works",
+      "question_type": "warning",
+      "grades": {
+        "source": "B",
+        "information": "2"
+      },
+      "indicators": [
+        "campaign closes",
+        "bill moves"
+      ],
+      "reroute_if": "Campaign ends",
+      "capital": "Moral, then Financial",
+      "impacts": {
+        "Financial": "You keep building and selling with open models if openness survives. Dollar value depends on your income, unknown.",
+        "Social": "You will not meet anyone new by sending a message. Join their forum if you want people.",
+        "Health": "None.",
+        "Moral": "You acted while it was cheap to act. Your representative knows. Nobody else knows unless you tell them."
+      },
+      "sourced_from": "osaidefense.org campaign",
+      "url": "https://osaidefense.org/take-action/find-your-representatives/",
+      "evidence": {
+        "primary": true,
+        "url": "https://osaidefense.org/",
+        "label": "osaidefense.org"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Watch their policy tracker instead of building your own",
+      "decision": "Share",
+      "why": "OSAIDefense tracks AI bills in Congress and the states from official records. Send this to anyone who wants to know what is moving. Do not duplicate their work.",
+      "likelihood": "Tracker live today, 20 items at launch.",
+      "confidence": "medium; spot-check entries against official records",
+      "question_type": "warning",
+      "grades": {
+        "source": "B",
+        "information": "2"
+      },
+      "indicators": [
+        "tracker stale",
+        "entry mismatch"
+      ],
+      "reroute_if": "Tracker goes stale",
+      "capital": "Social bridging",
+      "impacts": {
+        "Financial": "None direct. Early warning can save you from building on a model a new law restricts.",
+        "Social": "Bridging: you become the person who sends the useful link. Credit only if they use it.",
+        "Health": "None.",
+        "Moral": "You credited their work instead of copying it. That is keeping faith with allies."
+      },
+      "sourced_from": "osaidefense.org policy tracker",
+      "url": "https://osaidefense.org/",
+      "evidence": {
+        "primary": true,
+        "url": "https://osaidefense.org/",
+        "label": "osaidefense.org"
+      },
+      "date": "2026-12-16"
     }
   ],
   "capital_definitions": {
