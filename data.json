@@ -708,7 +708,7 @@
     "Signed paid pilot",
     "Build failure or 8B quality test failure"
    ],
-   "reroute_if": "A client signs by 2027-03-01: move to Exploit. No reachable client after the reference build by 2027-03-01: move to Ignore. A first meeting or a published reference deployment: stay Ensure and ask for a paid pilot. The build or the 8B quality test fails by 2027-03-01: stay Ensure with a smaller scope, or move to Ignore if no smaller scope passes your test.",
+   "reroute_if": "A client signs by 2027-03-01: move to Exploit. No reachable client after the reference build by 2027-03-01: move to Ignore. A first meeting or a published reference deployment: stay Ensure and ask for a paid pilot. The build or the 8B quality test fails by 2027-03-01: stay Ensure with a smaller scope, or move to Ignore if no smaller scope passes your test. A meeting but no signed paid pilot by 2027-03-01: move to Ignore.",
    "impacts": {
     "Financial": "You own a demo you can show in one meeting. You earn deployment and setup fees when your first privacy-bound client signs, and operations fees each month after.",
     "Social": "You meet owners at law offices, clinics, and local authorities while you show the demo. Each owner who takes a meeting gives you a bridging contact in a new buyer group.",
@@ -810,10 +810,10 @@
    ],
    "reroute_if": "A named European team confirms a proposal writer: stay Share, then check by 2027-01-03 that the team submitted. No team by the deadline: move to Ignore. NLnet publishes the funded list by 2027-04-01: stay Share if your team is funded and ask what it learns; move to Ignore for this call if no team you sent it to is funded.",
    "impacts": {
-    "Financial": "If the team leader replies, you learn which supply chain problems the team sees. You use that reply to spot paid work you can offer later.",
+    "Financial": "If the team leader replies, you learn which supply chain problems block their releases. You use that reply to name a paid provenance check you can offer.",
     "Social": "If a team outside your usual circle replies to your send, you gain a bridging contact. You gain a named contact you can ask about European open source work.",
     "Health": "You send the NLnet link in one short note during the day. You keep the January 3 deadline out of your evening.",
-    "Moral": "You earn moral capital when you pass this grant to a team that can win it. You put a real funding chance in the hands of people who can use it."
+    "Moral": "You pass this grant to a team that can win it. That team can build provenance and licensing tools that open source AI distributors use to share models lawfully."
    },
    "sourced_from": "NLnet CodeSupply, eligibility, and FAQ pages",
    "claims": [
@@ -912,7 +912,7 @@
     "Financial": "You keep your hardware money for private deployments with a named buyer. You give that money a job with a buyer you can name.",
     "Social": "You keep your evenings free for people you already know. You can show up for them and keep bonding ties strong instead of answering support tickets.",
     "Health": "You protect your sleep when you skip overnight outage calls and support tickets for a token business. You keep your nights for rest and your days for work that pays.",
-    "Moral": "You save your endorsement for offers that give buyers the model and control. You treat hosted access as a convenience, never as the only path."
+    "Moral": "You endorse offers that give buyers a fully open 7/7 model they can rebuild. You treat hosted access as a convenience, never the only path."
    },
    "sourced_from": "Public AI pricing page",
    "claims": [
@@ -959,7 +959,7 @@
    "title": "Check Molmo3 files before you repeat the fully-open claim",
    "decision": "Share",
    "capital": "Moral, Social bonding, Financial",
-   "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either, and inference code is a different artifact from training code. Ai2 licenses the weights under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only. You also check the models and datasets Ai2 started from. Their licenses must allow the rebuild too. You send this check to anyone repeating the fully-open claim and ask them to show you the download links. Molmo3 is 6/7 open weights today, a subset of open source, and not 7/7 fully open source. You cannot rebuild it until Ai2 publishes the training data and training code with licenses that allow the rebuild.",
+   "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either, and inference code is a different artifact from training code. Ai2 licenses the weights under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only. You also check the models and datasets Ai2 started from. Their licenses must allow the rebuild too. You send this check to anyone repeating the fully-open claim and ask them to show you the download links. Molmo3 weights are 6/7 open weights today, a subset of open source, and not 7/7 fully open source. You cannot rebuild it until Ai2 publishes the training data and training code with licenses that allow the rebuild.",
    "url": "https://huggingface.co/allenai/Molmo3-8B",
    "evidence": {
     "primary": true,
@@ -1205,8 +1205,8 @@
    "reroute_if": "A swarm dies or a host announces removal: stay Ensure and recruit seeders or mirror the model. One to four other seeders: stay Ensure and recruit seeders. Every model you seed keeps at least five other seeders for six months from your recorded start date, reviewed 2027-06-16: move to Ignore with indicators standing.",
    "capital": "Moral, Social bridging, Financial",
    "impacts": {
-    "Financial": "You keep a licensed local copy ready on your own disk. You can start paid work without waiting for a fresh download.",
-    "Social": "You build bridging ties when you join the model discussions and help other seeders keep models online. You meet people who already preserve open models and who can answer when a swarm needs help.",
+    "Financial": "You keep a licensed local copy of a fully open 7/7 model on your own disk. You can start paid work without waiting for a fresh download.",
+    "Social": "You build bridging ties when you join the model discussions and help other seeders keep models online. You meet people who already preserve fully open 7/7 models and who can answer when a swarm needs help.",
     "Health": "You set seeding up once in a short sitting. Your machine then serves files without nightly work from you, and you sleep.",
     "Moral": "You earn moral capital when you use your own machine and bandwidth to keep a fully open 7/7 model downloadable for strangers. You defend the right to download and share open models, whether or not anyone thanks you."
    },
@@ -1275,7 +1275,8 @@
    "confidence": "low, based on the Mozilla Foundation fellowship and call pages for the amount, focus areas, and deadline, with your fit untested",
    "indicators": [
     "Mozilla invites you to the next round in early 2027",
-    "Mozilla publishes the 2027 cohort"
+    "Mozilla publishes the 2027 cohort",
+    "Mozilla rejects your letter"
    ],
    "reroute_if": "Letters close on December 17, 2026 with no submission from you: move to Ignore for this cycle. Mozilla invites you forward: stay Exploit and write the full application. Mozilla publishes the cohort with no invitation to you: move to Ignore for this cycle. No invitation and no cohort published by 2027-03-01: move to Ignore with indicators standing.",
    "impacts": {
@@ -1462,7 +1463,7 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "A panel reply that asks for a fuller proposal supports the first hypothesis. A rejection, a country limit in the form, or silence by 2027-01-16 supports the second. A reply that only confirms receipt leaves the card as Exploit while you wait."
+   "diagnostic_evidence": "A panel reply that asks for a fuller proposal supports the first hypothesis. A rejection, a country limit in the form, or silence 30 days after your recorded submission date supports the second. A reply that only confirms receipt leaves the card as Exploit while you wait."
   },
   {
    "title": "Apply to Spiral for a grant to build open source AI",
@@ -1487,7 +1488,7 @@
      "source_name": "Spiral grant post"
     },
     {
-     "claim": "A proposal that names a 7/7 rebuildable target, or a 6/7 target with the missing piece named, fits the openness Spiral says it wants.",
+     "claim": "A proposal that names a 7/7 rebuildable open source target fits the openness Spiral says it wants.",
      "source": "A",
      "information": "3",
      "source_name": "Spiral grant post"
@@ -1521,7 +1522,7 @@
     "Financial": "You gain about $100K from Spiral over 12 months if Spiral selects you. You fund a year of open building with a named payer.",
     "Social": "If Spiral selects you, you join a network of almost a hundred former Spiral grantees. You build bridging ties with builders who shipped open work.",
     "Health": "If Spiral selects you, you work remotely on one project with a clear scope for a year. You plan your weeks around building instead of scattered unpaid hours.",
-    "Moral": "If Spiral selects you, you build open source AI in the open and you ask Spiral for a standard license. Other people can then create, use, and distribute your work, and you defend that right with shipped work."
+    "Moral": "If Spiral selects you, you build open source AI in the open and you ask Spiral for a standard license that lets other people sell with your work. You state the selling bar plainly until Spiral lifts it."
    },
    "sourced_from": "Spiral grant post",
    "claims": [
@@ -1531,7 +1532,7 @@
     },
     {
      "type": "judgment",
-     "text": "A proposal that names a 7/7 rebuildable target, or a 6/7 target with the missing piece named, fits the openness Spiral says it wants."
+     "text": "A proposal that names a 7/7 rebuildable open source target fits the openness Spiral says it wants."
     },
     {
      "type": "assumption",
@@ -1562,7 +1563,7 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "A Spiral reply that asks for a call supports the first hypothesis. A rejection, a closing note on the post, or silence by 2027-01-16 supports the second. A reply that only confirms receipt or asks for information leaves the card at Exploit while you wait."
+   "diagnostic_evidence": "A Spiral reply that asks for a call supports the first hypothesis. A rejection, a closing note on the post, or silence 30 days after your recorded submission date supports the second. A reply that only confirms receipt or asks for information leaves the card at Exploit while you wait."
   },
   {
    "title": "Send this UNICEF Venture Fund call to an open source AI startup in a programme country",
@@ -1617,9 +1618,9 @@
     "Application confirmed by the startup",
     "No fitting startup named by 2027-01-10"
    ],
-   "reroute_if": "The startup applies: stay Share and ask what it learns. The deadline passes with no fitting startup named: move to Ignore for this call. The startup replies it will apply: stay Share until the deadline. The terms drop the open source commitment: move to Ignore for this call. You recheck the terms on 2027-01-24, before the January 31 deadline.",
+   "reroute_if": "The startup applies: stay Share and ask what it learns. The deadline passes with no fitting startup named: move to Ignore for this call. The startup replies it will apply: stay Share until the deadline. The terms drop the open source commitment: move to Ignore for this call. You recheck the terms on 2027-01-24, before the January 31 deadline. The startup does not submit by January 31, 2027: move to Ignore for this call.",
    "impacts": {
-    "Financial": "If the startup replies, you learn what open source work it needs. You use that reply to spot paid work you can offer later.",
+    "Financial": "If the startup replies, you learn what open AI work it plans to ship. You use that reply to name a paid deployment check you can offer.",
     "Social": "If a founder outside your usual circle replies, you gain a bridging contact. You can ask that founder about open source work for children.",
     "Health": "You send the UNICEF link in one short note during the day. You keep the January 31 deadline out of your evening.",
     "Moral": "You pass a funded call to a startup that can win it. You help open source work reach a builder in a programme country."
@@ -1685,7 +1686,7 @@
     "Your cited comment gets a reply in the forum",
     "An article test changes after discussion"
    ],
-   "reroute_if": "Draft 2 posts: stay Ensure and check whether your point changed a test, then comment on draft 2. No draft 2 by 2027-03-01: move to Ignore with indicators standing. A test changes after discussion: move to Share so readers see the win. A reply alone: stay Ensure until draft 2.",
+   "reroute_if": "Draft 2 posts: stay Ensure and check whether your point changed a test, then comment on draft 2. No draft 2 by 2027-03-01: move to Ignore with indicators standing. A test changes after discussion: move to Share so readers see the win. A reply alone: stay Ensure until draft 2. If draft 2 posts and a test changes, move to Share.",
    "impacts": {
     "Financial": "You help sharpen a public test for a compliant release. You use that sharper test when you sell work that depends on a release staying open.",
     "Social": "You post one cited point where builders already gather. If a maintainer or builder replies to your point, you gain a bridging contact.",
@@ -1851,7 +1852,7 @@
      "review_date": "2026-12-31"
     }
    ],
-   "diagnostic_evidence": "A funding offer by mid-March 2027 supports the first hypothesis. A rejection by mid-March 2027 supports the second. A request to revise leaves the card at Exploit while you revise.",
+   "diagnostic_evidence": "A funding offer by mid-March 2027 supports the first hypothesis. A rejection by mid-March 2027 supports the second. A request to revise leaves the card at Exploit while you revise. Silence with no decision by 2027-03-15 supports the second hypothesis.",
    "indicators": [
     "The fund confirms your submission before December 31, 2026",
     "The panel asks you to revise, or funds you, by mid-March 2027",
@@ -1946,7 +1947,7 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "A reply that repeats or corrects your trace supports the first hypothesis. Silence by 2027-01-16, or artifacts that fail to download, supports the second. A reply that only thanks you leaves the card at Share while you wait for a checker.",
+   "diagnostic_evidence": "A reply that repeats or corrects your trace supports the first hypothesis. Silence by 2027-01-16, or artifacts that fail to download, supports the second. A thank-you-only reply leaves the card at Share until 2027-01-16, then moves it to Ignore if no repeat or correction has arrived.",
    "indicators": [
     "A forum reader repeats your trace or corrects one layer",
     "Ai2 publishes new checkpoints or logs you can trace",
@@ -1975,7 +1976,7 @@
    "title": "Keep AI open in the House AI proposal",
    "decision": "Ensure",
    "capital": "Moral, Financial, Social bonding",
-   "why": "House Democrats released an AI Bill of Rights framework on December 16, 2026. The House will vote on a resolution early in the 120th Congress, and leaders say bills will follow starting January 3, 2027. The framework calls for a mandatory federal review before frontier models are deployed. It calls for developers to keep the ability to pause or shut down models and agents. It calls for token fees on AI systems, with no stated exemption for open source or self hosted use. It keeps state consumer protection layers beside federal rules. The framework states no protection for creating, using, or distributing open source AI. Without that protection, the framework would reduce competition and limit opportunities for independent innovators. Compliance only incumbents can afford is regulatory capture, not safety. You read the framework text, you join the OSAIDefense forum, and you contact your representative through osaidefense.org now. If you usually vote with the party that wrote this framework, your call carries special weight, and anyone who supports open source can call.",
+   "why": "House Democrats released an AI Bill of Rights framework on December 16, 2026. The House will vote on a resolution early in the 120th Congress, and leaders say bills will follow starting January 3, 2027. The framework calls for a mandatory federal review before frontier models are deployed. It calls for developers to keep the ability to pause or shut down models and agents. It calls for token fees on AI systems, with no stated exemption for open source or self hosted use. It keeps state consumer protection layers beside federal rules. The framework states no protection for creating, using, or distributing open source AI. Without that protection, the framework would reduce competition and limit opportunities for independent innovators. Compliance only incumbents can afford is regulatory capture, not safety. You read the framework text, you join the OSAIDefense forum, and you contact your representative through osaidefense.org now. If this framework reflects priorities you usually support, your representative may especially value hearing how to make it work for open source. Anyone who supports open source can call.",
    "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/",
    "evidence": {
     "primary": true,
@@ -1984,14 +1985,26 @@
    },
    "date": "2026-12-16",
    "question_type": "warning",
-   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose government approval for open source AI.",
-   "confidence": "medium, based on the framework text for the provisions and the House announcement for the early resolution vote, with the resolution text still unpublished",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to keep mandatory pre-deployment review, pause or shutdown requirements, and token fees from applying to open source AI.",
+   "confidence": "medium, based on the framework text for the provisions, the House announcement for the early resolution vote, and the osaidefense.org campaign page for contacting your representative, with the resolution text still unpublished",
    "grades": [
     {
      "claim": "House Democrats released an AI Bill of Rights framework on December 16, 2026, and the House will vote on a resolution early in the 120th Congress.",
      "source": "A",
      "information": "2",
      "source_name": "House announcement of the framework release"
+    },
+    {
+     "claim": "Leaders say bills will follow starting January 3, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "House announcement of the framework release"
+    },
+    {
+     "claim": "The framework states no protection for creating, using, or distributing open source AI.",
+     "source": "A",
+     "information": "2",
+     "source_name": "framework text"
     },
     {
      "claim": "The framework calls for a mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, token fees on AI systems, and state consumer protection layers beside federal rules.",
@@ -2001,9 +2014,9 @@
     },
     {
      "claim": "A developer who releases a fully open model cannot pause or shut down copies other people already hold, so that duty fits closed services and burdens open distribution.",
-     "source": "B",
+     "source": "A",
      "information": "3",
-     "source_name": "framework text"
+     "source_name": "analyst judgment based on the framework text"
     },
     {
      "claim": "Your representative will hear a constituent concern about open source AI before the resolution vote.",
@@ -2012,7 +2025,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose government approval for open source AI.",
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to keep mandatory pre-deployment review, pause or shutdown requirements, and token fees from applying to open source AI.",
      "source": "B",
      "information": "3",
      "source_name": "osaidefense.org campaign page"
@@ -2023,18 +2036,26 @@
     "Bill text carries mandatory pre-deployment review or token fees",
     "A representative replies on open source AI"
    ],
-   "reroute_if": "Bill text carries mandatory review, shutdown duties, or token fees: stay Ensure and oppose that bill by number. No resolution vote and no bill text by 2027-03-01: move to Ignore with indicators standing.",
+   "reroute_if": "Bill text carries mandatory review, shutdown duties, or token fees: stay Ensure and oppose that bill by number. No resolution vote and no bill text by 2027-03-01: move to Ignore with indicators standing. The resolution passes but no bill text appears by 2027-03-01: stay Ensure and watch for bill text. A representative replies without committing to protect open source AI: stay Ensure and ask for that commitment before the resolution vote.",
    "impacts": {
     "Financial": "If you and others stop these provisions, you keep selling open source AI with no approval step and no token fee.",
-    "Social": "You ask one peer what their representative said. If that peer replies, you build a bonding tie.",
-    "Health": "You make one short call in a planned sitting during the day. You close the task and keep your evening free from framework news.",
-    "Moral": "You tell your representative where you stand before a vote forces the choice. You defend the right to create, use, and distribute open source AI in plain words."
+    "Social": "You ask one peer who usually supports the framework authors to call with you. If that peer calls, you build a bonding tie across a shared open source position.",
+    "Health": "You make one planned call and you write down the reply you receive. You close the task in one sitting and keep your evening free.",
+    "Moral": "You oppose token fees and pre-deployment review for open source releases in your own name. You defend creating, using, and distributing open source AI without a permission step."
    },
    "sourced_from": "osaidefense.org",
    "claims": [
     {
      "type": "fact",
      "text": "House Democrats released an AI Bill of Rights framework on December 16, 2026, and the House will vote on a resolution early in the 120th Congress."
+    },
+    {
+     "type": "fact",
+     "text": "Leaders say bills will follow starting January 3, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "The framework states no protection for creating, using, or distributing open source AI."
     },
     {
      "type": "fact",
@@ -2050,7 +2071,7 @@
     },
     {
      "type": "judgment",
-     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose government approval for open source AI."
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to keep mandatory pre-deployment review, pause or shutdown requirements, and token fees from applying to open source AI."
     }
    ],
    "hypotheses": [
@@ -2076,10 +2097,10 @@
     }
    ],
    "scripts": {
-    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the AI Bill of Rights framework and the resolution vote early in the new Congress. I support open source AI that anyone can download, study, modify, and share. The framework calls for federal review before deployment, shutdown duties, and token fees, and it states no protection for open source. A person who releases an open model cannot shut down copies other people hold. Please vote no on the resolution as written, and please keep approval duties and token fees off open source AI. Thank you.",
-    "If your representative helped write the framework": "Hi, my name is [name] from [town], ZIP [zip]. I appreciate the work on AI policy, and I am asking you to hear a concern from home before the resolution vote. Open source AI lets small builders and neighbors create, use, and share models without asking a large company for permission. Mandatory review, shutdown duties, and token fees would burden that open work first. Please protect open source AI in the resolution and in any bill that follows. Thank you.",
-    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The House AI Bill of Rights framework calls for federal review before deployment, shutdown duties, and token fees on AI systems. If bills with those provisions reach the Senate, please oppose them as applied to open source AI. Open models keep AI in many hands instead of a few. Thank you.",
-    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI without government approval or a fee on every use. Please vote no on the AI framework resolution as written. Thank you."
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the AI Bill of Rights framework and the resolution vote early in the new Congress. I support open source AI that anyone can download, study, modify, and share. The framework calls for mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, and token fees on AI systems. It states no protection for open source. A person who releases an open model cannot shut down copies other people hold. Please do not support the resolution unless it clearly protects creating, using, and distributing open source AI. Thank you.",
+    "If your representative helped write the framework": "Hi, my name is [name] from [town], ZIP [zip]. I appreciate the work on AI policy, and I am asking you to hear a concern from home before the resolution vote. Open source AI lets small builders and neighbors create, use, and share models without needing a large company to provide them. As written, mandatory review, pause or shutdown requirements, and token fees could reach that open work because the framework states no open source protection. Please protect open source AI in the resolution and in any bill that follows. Thank you.",
+    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The House AI Bill of Rights framework calls for mandatory federal review before frontier models are deployed, developer ability to pause or shut down models and agents, and token fees on AI systems. If bills with those provisions reach the Senate, please keep them from applying to open source AI. Open models keep AI in many hands instead of a few. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. The framework calls for mandatory review, pause or shutdown requirements, and token fees, and it states no protection for open source. Please do not support the resolution unless it clearly protects open source AI. Thank you."
    }
   },
   {
@@ -2096,7 +2117,7 @@
    "date": "2026-12-16",
    "question_type": "estimative",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step by January 11, 2027 by building one small open agentic website and submitting it to the challenge.",
-   "confidence": "medium, based on the challenge rules for the deadline, prizes, and submission parts, with your build still untested",
+   "confidence": "low, based on the challenge rules for the deadline, prizes, and submission parts, with your build still untested",
    "claims": [
     {
      "type": "fact",
@@ -2134,9 +2155,9 @@
     },
     {
      "claim": "A small site built on a fully open 7/7 model such as Apertus 8B, where a model is needed, shows open building blocks in public and keeps your entry free of a closed provider.",
-     "source": "B",
+     "source": "A",
      "information": "3",
-     "source_name": "challenge rules"
+     "source_name": "analyst judgment based on the challenge rules"
     },
     {
      "claim": "You can keep the entry small enough to finish, test, and record before January 11, 2027.",
@@ -2146,9 +2167,9 @@
     },
     {
      "claim": "Even chance (about 50%) you can complete the Exploit step by January 11, 2027 by building one small open agentic website and submitting it to the challenge.",
-     "source": "B",
+     "source": "A",
      "information": "4",
-     "source_name": "challenge rules"
+     "source_name": "analyst judgment based on the challenge rules"
     }
    ],
    "hypotheses": [
@@ -2168,7 +2189,7 @@
     "Submission confirmed before January 11, 2027",
     "Winners announced around January 19, 2027"
    ],
-   "reroute_if": "You submit by January 11, 2027: stay Exploit until winners are announced, then move to Share and post what you built. No public page by 2027-01-04: cut scope at once or move to Ignore. You win a prize: move to Share so other builders see the open entry.",
+   "reroute_if": "You submit by January 11, 2027: stay Exploit until winners are announced, then move to Share and post what you built. No public page by 2027-01-04: cut scope at once or move to Ignore. You win a prize: move to Share so other builders see the open entry. No submission by January 11, 2027: move to Ignore.",
    "impacts": {
     "Financial": "If judges pick your entry, Cognizant pays you $5,000 cash for first prize, $3,000 for second, or $2,000 for third. You keep your open code either way.",
     "Social": "You meet judges and builders in the open agentic web community through your public entry. If a builder replies or reuses your code, you gain a bridging contact.",
@@ -2180,6 +2201,293 @@
     {
      "label": "Read the challenge rules",
      "url": "https://cognizant-agenticweb.devpost.com/rules"
+    }
+   ]
+  },
+  {
+   "title": "Apply by January 6 for Changemakers support to build open source AI infrastructure",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral, Health",
+   "why": "ChangemakerXchange seeks founders and decision-making leaders aged 18 to 35 who already run an initiative. The programme names initiatives building open-source or public-interest AI infrastructure. Applications close on January 6, 2027. Each participant receives a 1,200 euro stipend, and the programme covers core summit costs. You apply only if you lead an initiative that is already running, and you state your bar plainly: fully open source AI at 7/7, rebuildable by the people who use it. If you sit outside the age or leadership fit, you send this call to a founder who fits.",
+   "url": "https://changemakerxchange.org/ai/",
+   "evidence": {
+    "primary": true,
+    "url": "https://changemakerxchange.org/ai/",
+    "label": "ChangemakerXchange programme page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can submit a fitting application by January 6, 2027.",
+   "confidence": "low, based on the programme page for eligibility and deadline, with your fit untested",
+   "indicators": [
+    "ChangemakerXchange shortlists you in January or February 2027",
+    "ChangemakerXchange announces the February 2027 cohort"
+   ],
+   "reroute_if": "Applications close on January 6, 2027 with no submission from you: move to Ignore for this cycle. ChangemakerXchange shortlists you: stay Exploit and prepare for the interview. The cohort is announced with no place for you: move to Share and send the next call to a fitting founder.",
+   "impacts": {
+    "Financial": "You gain a 1,200 euro stipend if the programme selects you. You spend it on capacity your initiative needs.",
+    "Social": "If selected, you join a regional cohort of builders. You build bridging ties with peers who ship open technology.",
+    "Health": "You can spend part of the stipend on wellbeing support. You keep building with support instead of carrying every cost alone.",
+    "Moral": "You put a running open source AI initiative in public view. You defend open source AI with work people can inspect."
+   },
+   "sourced_from": "ChangemakerXchange programme page",
+   "hypotheses": [
+    "ChangemakerXchange shortlists your running open source AI initiative.",
+    "ChangemakerXchange passes on your application, whether or not another open source AI initiative is selected."
+   ],
+   "assumptions": [
+    {
+     "text": "You lead a running initiative and you fit the age and region rules.",
+     "test": "Check your age, region, and leadership role against the programme page before you apply.",
+     "review_date": "2027-01-06"
+    }
+   ],
+   "diagnostic_evidence": "A shortlist invitation supports the first hypothesis. A cohort announcement with no place for you supports the second. Silence after the February 2027 announcement supports the second hypothesis and moves the card to Share.",
+   "links": [],
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Applications close on January 6, 2027, each participant receives a 1,200 euro stipend, and the programme names initiatives building open-source or public-interest AI infrastructure."
+    },
+    {
+     "type": "fact",
+     "text": "Applicants are founders or decision-making leaders aged 18 to 35 who already run an initiative in an eligible region."
+    },
+    {
+     "type": "judgment",
+     "text": "A running initiative that ships fully open source AI at 7/7 fits the open-source AI infrastructure example the programme names."
+    },
+    {
+     "type": "assumption",
+     "text": "You lead a running initiative and you fit the age and region rules."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit a fitting application by January 6, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Applications close on January 6, 2027, each participant receives a 1,200 euro stipend, and the programme names initiatives building open-source or public-interest AI infrastructure.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ChangemakerXchange programme page"
+    },
+    {
+     "claim": "Applicants are founders or decision-making leaders aged 18 to 35 who already run an initiative in an eligible region.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ChangemakerXchange programme page"
+    },
+    {
+     "claim": "A running initiative that ships fully open source AI at 7/7 fits the open-source AI infrastructure example the programme names.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the ChangemakerXchange programme page"
+    },
+    {
+     "claim": "You lead a running initiative and you fit the age and region rules.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit a fitting application by January 6, 2027.",
+     "source": "A",
+     "information": "4",
+     "source_name": "analyst judgment based on the ChangemakerXchange programme page"
+    }
+   ]
+  },
+  {
+   "title": "Build a PubMed search tool with a fully open model for the NIH SPARK prize",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "The National Institutes of Health will pay a $250,000 prize pool across two PubMed and PubMed Central search tasks. Each task pays $100,000 for first place and $25,000 for second place. Code upload closes on January 15, 2027, and submissions close on January 31, 2027. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 or Apertus, so your entry keeps the rebuild right and still fits the rules. Individual prize winners must be United States citizens or permanent residents and at least 18 years old.",
+   "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-pubmedpmc-challenge",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-pubmedpmc-challenge",
+    "label": "NIH SPARK challenge page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you can submit a working entry by January 31, 2027.",
+   "confidence": "low, based on the NIH challenge page for prizes and rules, with your system unbuilt",
+   "indicators": [
+    "Your system returns cited PubMed results on a test set you build",
+    "NIH announces winners on March 30, 2027"
+   ],
+   "reroute_if": "Code upload closes on January 15, 2027 with no code from you: move to Ignore for this prize. You submit a working entry by January 31, 2027: stay Exploit until NIH announces winners. NIH announces winners with no prize for you: move to Share and publish your open entry for other builders.",
+   "impacts": {
+    "Financial": "You gain $100,000 for first place, or $25,000 for second, if NIH selects your entry.",
+    "Social": "You meet biomedical builders who need cited search. You build bridging ties with researchers outside your circle.",
+    "Health": "You bound the build to one task and one test set. You stop at the deadline and keep your evenings after it.",
+    "Moral": "You show a fully open 7/7 model doing cited public work. You defend open source AI by shipping a checkable entry."
+   },
+   "sourced_from": "NIH SPARK challenge page",
+   "hypotheses": [
+    "Your fully open entry places first or second on one task.",
+    "Your entry does not place, whether or not another open entry wins."
+   ],
+   "assumptions": [
+    {
+     "text": "You can build a cited retrieval system on a fully open 7/7 model before the code deadline.",
+     "test": "Run one cited search end to end on your chosen model before January 15, 2027.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "diagnostic_evidence": "A working cited search on your test set supports the first hypothesis. No working search by January 15, 2027 supports the second. A submitted entry with no prize supports the second hypothesis and moves the card to Share.",
+   "links": [],
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NIH will pay a $250,000 prize pool across two tasks, with $100,000 for first place and $25,000 for second place on each task, code upload closing January 15, 2027 and submissions closing January 31, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open source 7/7 model fits the open-weight rule and keeps the rebuild right, while a 6/7 open weights model gives you no rebuild."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build a cited retrieval system on a fully open 7/7 model before the code deadline."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can submit a working entry by January 31, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NIH will pay a $250,000 prize pool across two tasks, with $100,000 for first place and $25,000 for second place on each task, code upload closing January 15, 2027 and submissions closing January 31, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NIH SPARK challenge page"
+    },
+    {
+     "claim": "Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NIH SPARK challenge page"
+    },
+    {
+     "claim": "A fully open source 7/7 model fits the open-weight rule and keeps the rebuild right, while a 6/7 open weights model gives you no rebuild.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIH SPARK challenge page"
+    },
+    {
+     "claim": "You can build a cited retrieval system on a fully open 7/7 model before the code deadline.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can submit a working entry by January 31, 2027.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIH SPARK challenge page"
+    }
+   ]
+  },
+  {
+   "title": "Submit your real open source AI story so lawmakers hear a named use",
+   "decision": "Share",
+   "capital": "Moral, Social bridging",
+   "why": "OSAIDefense asks people to submit a story about how access to AI tools affects their work, business, or community. OSAIDefense says real experiences persuade lawmakers, nothing is published without your approval of the final text, and you can stay anonymous. You name the fully open source 7/7 model you actually use, the concrete work it enables, and what losing download access would cost you. You submit your story through osaidefense.org, and you send this card to one other builder with a story to tell.",
+   "url": "https://osaidefense.org/join/",
+   "evidence": {
+    "primary": true,
+    "url": "https://osaidefense.org/join/",
+    "label": "osaidefense.org join page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by submitting your story.",
+   "confidence": "medium, based on the osaidefense.org join page, with publication in their hands",
+   "indicators": [
+    "OSAIDefense replies about your story",
+    "A builder you send this card to submits a story"
+   ],
+   "reroute_if": "OSAIDefense publishes or uses your approved story: stay Share and send this card to another builder. No reply and no second story by 2027-02-01: move to Ignore. A bill threatens model downloads: move to Ensure and contact your representative through osaidefense.org.",
+   "impacts": {
+    "Financial": "You keep a record of what open access saves your work. You use it when a client asks why you build open.",
+    "Social": "You send this card to one builder with a story. If that builder submits, you build a bridging tie.",
+    "Health": "You write your story once in a planned sitting. You close the task and keep your evening free.",
+    "Moral": "You put a named use of open source AI on the record. You defend open source AI with a real case."
+   },
+   "sourced_from": "osaidefense.org",
+   "hypotheses": [
+    "OSAIDefense uses approved stories when it speaks to lawmakers.",
+    "Stories are collected and never used, so your submission changes nothing."
+   ],
+   "assumptions": [
+    {
+     "text": "You use a fully open source 7/7 model in work you can describe plainly.",
+     "test": "Name the model, one task, and one cost of losing access before you submit.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "diagnostic_evidence": "A reply or a published approved story supports the first hypothesis. Silence by 2027-02-01 supports the second. A second builder submitting supports the first hypothesis even before publication.",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OSAIDefense asks for stories about how access to AI tools affects work, business, or community, and says nothing is published without approval of the final text and you can stay anonymous."
+    },
+    {
+     "type": "judgment",
+     "text": "A story that names a fully open source 7/7 model, one concrete task, and one cost of losing access gives lawmakers a case they can repeat."
+    },
+    {
+     "type": "assumption",
+     "text": "You use a fully open source 7/7 model in work you can describe plainly."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by submitting your story."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OSAIDefense asks for stories about how access to AI tools affects work, business, or community, and says nothing is published without approval of the final text and you can stay anonymous.",
+     "source": "B",
+     "information": "2",
+     "source_name": "osaidefense.org join page"
+    },
+    {
+     "claim": "A story that names a fully open source 7/7 model, one concrete task, and one cost of losing access gives lawmakers a case they can repeat.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org join page"
+    },
+    {
+     "claim": "You use a fully open source 7/7 model in work you can describe plainly.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by submitting your story.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org join page"
     }
    ]
   }
