@@ -137,6 +137,7 @@ h1{font-size:84px;margin-top:56px}
 </footer>
 </main>
 <script>
+if(performance.getEntriesByType("navigation")[0]&&performance.getEntriesByType("navigation")[0].type==="reload"){history.replaceState(null,"",location.pathname);window.scrollTo(0,0)}
 document.querySelectorAll(".copylink").forEach(function(b){
   b.addEventListener("click",function(){
     var url=b.dataset.url?location.origin+b.dataset.url:location.origin+location.pathname+"#"+b.dataset.anchor;
