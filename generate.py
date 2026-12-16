@@ -48,6 +48,9 @@ opps=d.get("opportunities",[])
 order=["Exploit","Ensure","Share","Ignore"]
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
 opp_html=""
+for o in opps:
+    for k in ("question_type","likelihood","confidence","grades","indicators","reroute_if"):
+        assert o.get(k), f"opportunity missing {k}: {o['title']}"
 for dec in order:
     group=[o for o in opps if o["decision"]==dec]
     if not group: continue
@@ -57,7 +60,7 @@ for dec in order:
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">{esc(o['capital'])}</span><span>{esc(o['probability'])}</span></div>
+<div class="fact"><span class="cap">{esc(o['capital'])}</span><span>{esc(o['likelihood'])}</span></div>
 <div class="ev">{ev_html}</div></div>
 
 """

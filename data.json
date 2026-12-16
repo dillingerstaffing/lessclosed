@@ -444,7 +444,6 @@
     {
       "title": "Oppose ID checks for model downloads (TRACE Act, H.R. 11301)",
       "decision": "Ensure",
-      "probability": "15-30% reintroduced in 2027; under 10% enacted",
       "capital": "Moral, then Social bridging, then Financial",
       "why": "Registration gates distribution. Contacting lawmakers now raises the chance the right survives.",
       "url": "https://osaidefense.org/take-action/find-your-representatives/",
@@ -453,12 +452,24 @@
         "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
         "label": "sponsor release"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "warning",
+      "likelihood": "15-30% reintroduced in 2027; under 10% enacted",
+      "confidence": "medium",
+      "grades": {
+        "source": "A/B",
+        "information": "2/3"
+      },
+      "indicators": [
+        "Reintroduced in January 2027",
+        "Committee markup scheduled",
+        "Covered-model definition expands beyond foreign adversaries"
+      ],
+      "reroute_if": "Reintroduction or markup: escalate action. No reintroduction by spring 2027: move to Ignore with indicators standing."
     },
     {
       "title": "Run Qwen4-35B-A3B locally, Apache 2.0, no ceiling",
       "decision": "Exploit",
-      "probability": "Available now",
       "capital": "Financial",
       "why": "Open weights, not open source. Replace per-token spend or ship a feature without permission.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -467,54 +478,97 @@
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "label": "model card"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "descriptive",
+      "likelihood": "Available now",
+      "confidence": "high for license and availability; benchmarks unverified",
+      "grades": {
+        "source": "B",
+        "information": "2"
+      },
+      "indicators": [
+        "License file changes"
+      ],
+      "reroute_if": "License terms change: regrade before further use."
     },
     {
       "title": "OpenEuroLLM Prelude 9B: auditable fine-tuning base",
-      "decision": "Ensure",
-      "probability": "Instruct version and annealing data pending",
+      "decision": "Ignore",
       "capital": "Financial, Moral",
-      "why": "Weights, code, logs, data catalogue published. The missing annealing data is the gap to watch.",
+      "why": "Weights, code, logs, and data catalogue published. No action until annealing data and an instruct version land.",
       "url": "https://huggingface.co/openeurollm/prelude-base",
       "evidence": {
         "primary": true,
         "url": "https://huggingface.co/openeurollm/prelude-base",
         "label": "model card"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "estimative",
+      "likelihood": "Instruct version and annealing data pending",
+      "confidence": "high that the gap exists today",
+      "grades": {
+        "source": "A",
+        "information": "2"
+      },
+      "indicators": [
+        "Annealing data downloads",
+        "Instruct version releases"
+      ],
+      "reroute_if": "Both indicators fire: re-route to Exploit or Ensure."
     },
     {
-      "title": "Sell private deployment of a 7/7 model to privacy-bound businesses",
-      "decision": "Exploit",
-      "probability": "Demand proven by Ticino precedent",
+      "title": "Build one private 7/7 deployment, then sell it to privacy-bound businesses",
+      "decision": "Ensure",
       "capital": "Financial, Social bridging",
-      "why": "Confidential documents cannot leave the building. Open source is the only model that stays.",
+      "why": "Confidential documents cannot leave the building. One reference deployment makes the offer sellable; the Ticino precedent proves the need, not your conversion.",
       "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
       "evidence": {
         "primary": true,
         "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
         "label": "CSCS report"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "explanatory",
+      "likelihood": "One public precedent; no client in hand",
+      "confidence": "low for conversion, medium for demand",
+      "grades": {
+        "source": "C",
+        "information": "3"
+      },
+      "indicators": [
+        "First privacy-bound client reachable",
+        "Reference deployment published"
+      ],
+      "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore."
     },
     {
       "title": "NLnet CodeSupply grant, 5,000 to 50,000 EUR, deadline 2027-01-03",
-      "decision": "Ensure",
-      "probability": "Raised only by writing the proposal",
+      "decision": "Share",
       "capital": "Financial, Social bridging",
-      "why": "Funds license-compliance and supply-chain tooling. A machine-readable openness dataset fits.",
-      "url": "https://nlnet.nl/codesupply/",
+      "why": "Share with a European-dimension team: at least 60% of funds to Horizon Europe-eligible people, or exceptional quality from outside. Proposal must be human-written; generative AI cannot write it or produce funded artifacts.",
+      "url": "https://nlnet.nl/codesupply/eligibility/",
       "evidence": {
         "primary": true,
         "url": "https://nlnet.nl/codesupply/",
         "label": "NLnet"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "descriptive",
+      "likelihood": "Deadline 2027-01-03 12:00 CET",
+      "confidence": "high on terms; award odds unknown",
+      "grades": {
+        "source": "A",
+        "information": "1"
+      },
+      "indicators": [
+        "European-dimension team named",
+        "Human-written proposal ready"
+      ],
+      "reroute_if": "European team in place: Ensure. No team by deadline: Ignore."
     },
     {
       "title": "Generic hosted inference for open models",
       "decision": "Ignore",
-      "probability": "Margin near zero at $0.10 per 1M tokens",
       "capital": "None",
       "why": "Subsidized public infrastructure sets the price. No payer path for a small operator.",
       "url": "https://platform.publicai.co/models",
@@ -523,21 +577,44 @@
         "url": "https://platform.publicai.co/models",
         "label": "Public AI pricing"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "explanatory",
+      "likelihood": "Margin near zero at $0.10 per 1M tokens",
+      "confidence": "high on posted price",
+      "grades": {
+        "source": "A",
+        "information": "1"
+      },
+      "indicators": [
+        "Posted prices rise materially",
+        "A named community will pay for sovereignty or support"
+      ],
+      "reroute_if": "Either indicator fires: re-route as an add-on to private deployment, never standalone."
     },
     {
       "title": "Molmo3 fully-open claim",
       "decision": "Share",
-      "probability": "Data and training code announced, not yet downloadable at last check",
       "capital": "Moral",
-      "why": "Weights are Apache 2.0. Share the receipt-pending status until artifacts download.",
+      "why": "Weights are Apache 2.0. Delegate verification to Ai2 and the community: publish the data and training code, or the fully-open claim stays receipt-pending.",
       "url": "https://allenai.org/blog/molmo3",
       "evidence": {
         "primary": true,
         "url": "https://allenai.org/blog/molmo3",
         "label": "Ai2"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "question_type": "descriptive",
+      "likelihood": "Data and training code announced, not yet downloadable at last check",
+      "confidence": "medium; last check 2026-12-11",
+      "grades": {
+        "source": "A",
+        "information": "4 for the fully-open claim"
+      },
+      "indicators": [
+        "Training code downloads",
+        "Datasets download with licenses"
+      ],
+      "reroute_if": "Artifacts download and licenses clear: regrade as open source. Still missing at next check: keep Share."
     }
   ]
 }
