@@ -150,6 +150,7 @@ for dec in order:
     for o in group:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
+        act_html='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])}>{esc(act_label(o["url"]))}</a></span></div>'
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br>{esc(o['title'])} <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
@@ -157,7 +158,7 @@ for dec in order:
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="more script"><summary>Call script: {esc(k)} <span>+</span></summary><div class="fact"><span>{esc(v)}</span></div></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
-<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}"{act_attrs(o['url'])}>{esc(act_label(o['url']))}</a></span></div>
+{act_html}
 <a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a>
 </div>
 
@@ -274,6 +275,7 @@ for o in opps:
     # The full copy stays on the page and the preview image.
     desc=f"Source: {sent(o['sourced_from'])} Act: {o['url']} {o['decision']}: {sent(o['title'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
     descs[slug(o['title'])]=desc
+    act_row='' if o['decision']=='Ignore' else f'<div class="row"><b>Act</b><span><a href="{esc(o["url"])}"{act_attrs(o["url"])}>{esc(o["url"])}</a></span></div>'
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -300,7 +302,7 @@ for o in opps:
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} <span>+</span></summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
-<div class="row"><b>Act</b><span><a href="{esc(o['url'])}"{act_attrs(o['url'])}>{esc(o['url'])}</a></span></div>
+{act_row}
 <p><button class="copylink" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>

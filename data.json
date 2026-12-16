@@ -656,7 +656,7 @@
      "source_name": "analyst judgment based on this board's Prelude 9B row"
     },
     {
-     "claim": "You use Apertus 8B Instruct, a fully open 7/7 chat model, for chat work today.",
+     "claim": "Apertus 8B Instruct is a fully open 7/7 chat model you can use for chat work today.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on this board's Apertus 8B row"
@@ -669,7 +669,7 @@
    "reroute_if": "Both indicators fire and the chat version passes your own test: move to Exploit. Both indicators fire and you have not tested it yet: move to Ensure. Both indicators fire and the chat version fails your own test: stay Ignore with indicators standing. Only one indicator fires, or neither fires by 2027-06-01: stay Ignore.",
    "impacts": {
     "Financial": "You keep your paid hours for models you can use or sell today. You revisit Prelude with fresh eyes when the consortium publishes the final data and a chat version.",
-    "Social": "If people ask you about Prelude, you tell them it is not ready for chat yet. Your plain answer keeps their trust and your bonding ties inside that group.",
+    "Social": "If people ask you about Prelude, you tell them it is not ready for chat yet. You keep their trust and your bonding ties inside that group when you answer plainly.",
     "Health": "You skip late-night fixes for a chat version the consortium has not finished. You spend those evenings on rest or work you choose.",
     "Moral": "You use Apertus 8B Instruct, a fully open 7/7 model people can rebuild today. You revisit Prelude when the consortium finishes the release."
    },
@@ -705,7 +705,7 @@
     },
     {
      "type": "judgment",
-     "text": "You use Apertus 8B Instruct, a fully open 7/7 chat model, for chat work today."
+     "text": "Apertus 8B Instruct is a fully open 7/7 chat model you can use for chat work today."
     }
    ],
    "hypotheses": [
@@ -730,7 +730,7 @@
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
-   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. If no client has signed with you yet. You build one private Apertus 8B deployment for document translation first: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to law offices, clinics, and local authorities that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs.",
+   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. You build one private Apertus 8B deployment for document translation before a client signs: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to law offices, clinics, and local authorities that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs.",
    "url": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509",
    "evidence": {
     "primary": true,
@@ -770,7 +770,7 @@
      "claim": "Apertus 70B is a fallback only when its quantization and serving cost fit the deployment.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on this board's Apertus row"
+     "source_name": "analyst judgment based on your Apertus 8B quality test and the client hardware budget"
     },
     {
      "claim": "Even chance (about 50%) you can complete the Ensure step by 2027-03-01 by building one private Apertus deployment for document translation that you can show to law offices, clinics, and local authorities.",
@@ -779,7 +779,7 @@
      "source_name": "analyst judgment based on CSCS Ticino report"
     },
     {
-     "claim": "If no client has signed with you yet.",
+     "claim": "No client has signed with you yet.",
      "source": "F",
      "information": "6",
      "source_name": "no source, analyst assumption in the register"
@@ -832,7 +832,7 @@
     },
     {
      "type": "assumption",
-     "text": "If no client has signed with you yet."
+     "text": "No client has signed with you yet."
     },
     {
      "type": "judgment",
@@ -855,7 +855,7 @@
      "review_date": "2027-03-01"
     },
     {
-     "text": "If no client has signed with you yet.",
+     "text": "No client has signed with you yet.",
      "test": "Record the first signed paid pilot, or record no signing at the 2027-03-01 review.",
      "review_date": "2027-03-01"
     }
@@ -879,7 +879,7 @@
    "confidence": "low, based on the NLnet eligibility and FAQ pages for the grant terms and the deadline, with no named fitting team yet",
    "grades": [
     {
-     "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use. NLnet may consider an exceptional project from outside those countries. You send this grant to that team before January 3, 2027 at noon CET.",
+     "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use. NLnet may consider an exceptional project from outside those countries.",
      "source": "A",
      "information": "2",
      "source_name": "NLnet CodeSupply, eligibility, and FAQ pages"
@@ -922,7 +922,7 @@
    ],
    "reroute_if": "A named European team confirms a proposal writer: stay Share, then check by 2027-01-03 that the team submitted. No team by the deadline: move to Ignore. NLnet publishes the funded list by 2027-04-01: stay Share if your team is funded and ask what it learns; move to Ignore for this call if no team you sent it to is funded. A confirming team does not submit by January 3, 2027: move to Ignore for this call. No funded list by 2027-04-01: stay Share until NLnet publishes it, then apply the funded-list rule.",
    "impacts": {
-    "Financial": "You send one short note instead of writing a proposal for a team that fits the European rules. You keep your proposal hours for grants you can win yourself.",
+    "Financial": "You spend one short note on this grant. You keep your paid hours for grants you can win yourself.",
     "Social": "If a team outside your usual circle replies to your send, you gain a bridging contact. You gain a named contact you can ask about European open source work.",
     "Health": "You send the NLnet link in one short note during the day. You keep the January 3 deadline out of your evening.",
     "Moral": "You pass this grant to a team that can win it. That team can build provenance and licensing tools that open source AI distributors use to share models lawfully."
@@ -931,7 +931,7 @@
    "claims": [
     {
      "type": "fact",
-     "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use. NLnet may consider an exceptional project from outside those countries. You send this grant to that team before January 3, 2027 at noon CET."
+     "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use. NLnet may consider an exceptional project from outside those countries."
     },
     {
      "type": "judgment",
@@ -1085,7 +1085,7 @@
    "title": "Check Molmo3 files before you repeat the fully-open claim",
    "decision": "Share",
    "capital": "Moral, Social bonding, Financial",
-   "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either, and inference code is a different artifact from training code. Ai2 licenses the weights under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only. You also check the models and datasets Ai2 started from. Their licenses must allow the rebuild too. You read the Responsible Use Guidelines before you sell with Molmo3, because Ai2 states research intent and dataset limits beside the Apache 2.0 weights license. You send this check to anyone repeating the fully-open claim and ask them to show you the download links. Molmo3 weights are 6/7 open weights today, a subset of open source, and not 7/7 fully open source. You cannot rebuild it until Ai2 publishes the training data and training code with licenses that allow the rebuild.",
+   "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either, and inference code does not let you train the model again. Ai2 licenses the weights under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only. You also check the models and datasets Ai2 started from. Their licenses must allow the rebuild too. You read the Responsible Use Guidelines before you sell with Molmo3, because Ai2 states research intent and dataset limits beside the Apache 2.0 weights license. You send this check to anyone repeating the fully-open claim and ask them to show you the download links. Molmo3 weights are 6/7 open weights today, a subset of open source, and not 7/7 fully open source. You cannot rebuild it until Ai2 publishes the training data and training code with licenses that allow the rebuild.",
    "url": "https://huggingface.co/allenai/Molmo3-8B",
    "evidence": {
     "primary": true,
@@ -1150,7 +1150,7 @@
     "Training code downloads",
     "Datasets download with licenses"
    ],
-   "reroute_if": "Artifacts download and licenses clear by 2027-06-01: move to Exploit, offer Molmo3 in client work, and regrade the model as open source. Files still missing on 2027-06-01: stay Share. Only training code or only datasets downloading by 2027-06-01 weakens both hypotheses and keeps the card at Share.",
+   "reroute_if": "Artifacts download and licenses clear by 2027-06-01: move to Exploit, offer Molmo3 in client work, and regrade the model as open source. Files still missing on 2027-06-01: stay Share. Only training code or only datasets downloading by 2027-06-01 weakens both hypotheses and keeps the card at Share. Artifacts download and licenses clear after 2027-06-01: move to Exploit and offer Molmo3 in client work. Only training code or only datasets downloading after 2027-06-01: stay Share.",
    "impacts": {
     "Financial": "You quote only models you can download and check today. You save the hours you would spend on a model you cannot rebuild.",
     "Social": "You send one builder the missing-link check. If that builder replies with a link or a correction, you build a bonding tie.",
@@ -1215,7 +1215,7 @@
    "decision": "Ensure",
    "why": "OSAIDefense says it tracks AI bills in Congress and the states. OSAIDefense says it uses official records. OSAIDefense last checked its records against official sources on December 14, 2026. You check their tracker before you build your own, and you credit OSAIDefense when you rely on an entry. You save the hours you would spend building your own tracker. You join the OSAIDefense forum from the link on this card.",
    "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you against the official record.",
-   "confidence": "low, based on the OSAIDefense homepage claim and its December 14, 2026 check date for tracker accuracy",
+   "confidence": "high, based on the OSAIDefense policy tracker entry and the official record you compare it with today",
    "question_type": "estimative",
    "grades": [
     {
@@ -1336,7 +1336,7 @@
      "source_name": "analyst judgment based on Pirate Face how-it-works page"
     },
     {
-     "claim": "You seed only models whose licenses let you share them.",
+     "claim": "At least one model you want to seed has a license that lets you share it.",
      "source": "F",
      "information": "6",
      "source_name": "no source, analyst assumption in the register"
@@ -1385,7 +1385,7 @@
     },
     {
      "type": "assumption",
-     "text": "You seed only models whose licenses let you share them."
+     "text": "At least one model you want to seed has a license that lets you share it."
     },
     {
      "type": "assumption",
@@ -1402,7 +1402,7 @@
    ],
    "assumptions": [
     {
-     "text": "You seed only models whose licenses let you share them.",
+     "text": "At least one model you want to seed has a license that lets you share it.",
      "test": "Record the license for every model you seed and confirm each license allows sharing.",
      "review_date": "2026-12-16"
     },
@@ -1438,7 +1438,7 @@
    "impacts": {
     "Financial": "You gain up to $125,000 from Mozilla Foundation for 12 months of work if Mozilla selects you. You fund open AI work with a named payer instead of unpaid nights.",
     "Social": "If Mozilla selects you, you join a cohort of fellows building in public. You build bridging ties with peers who ship open technology.",
-    "Health": "If Mozilla selects you, you keep one funded year with a clear scope. You plan your weeks around the fellowship project.",
+    "Health": "If Mozilla selects you, you keep one funded year with a clear scope. You plan your weeks around the fellowship project and keep your evenings for rest.",
     "Moral": "If Mozilla selects you, you ship rebuildable open source AI in public for a year. You defend the right to create and distribute open source AI with shipped work."
    },
    "sourced_from": "Mozilla Foundation fellowship and call pages",
@@ -1589,7 +1589,7 @@
    "impacts": {
     "Financial": "You gain grant money from Sentient Foundation if its panel selects you. You keep your work free of any equity claim from Sentient Foundation. ",
     "Social": "If Sentient Foundation selects you, you join its community of open-source AI builders. You build bridging ties with peers who ship open tools.",
-    "Health": "If Sentient Foundation selects you, you put one project on a funded path with a clear scope. You spend building hours on one chosen tool.",
+    "Health": "If Sentient Foundation selects you, you put one project on a funded path with a clear scope. You spend building hours on one chosen tool and keep your evenings for rest.",
     "Moral": "If Sentient Foundation selects you, you build AI at 7/7 that anyone can run, inspect, rebuild, and share. You defend open creation, use, and distribution."
    },
    "sourced_from": "Sentient Foundation grants page",
@@ -1715,7 +1715,7 @@
    "impacts": {
     "Financial": "You gain about $100K from Spiral over 12 months if Spiral selects you. You fund a year of open building with a named payer.",
     "Social": "If Spiral selects you, you join a network of almost a hundred former Spiral grantees. You build bridging ties with builders who shipped open work.",
-    "Health": "If Spiral selects you, you work remotely on one project for a year. You plan your weeks around building that project.",
+    "Health": "If Spiral selects you, you work remotely on one project for a year. You plan your weeks around building that project and keep your evenings for rest.",
     "Moral": "If Spiral selects you, you ship work under a standard license. Other people can build and sell with your work even though you cannot sell the funded work."
    },
    "sourced_from": "Spiral grant post",
@@ -1827,7 +1827,7 @@
    ],
    "reroute_if": "The startup applies: stay Share and ask what it learns. The deadline passes with no fitting startup named: move to Ignore for this call. The startup replies it will apply: stay Share until the deadline. The terms drop the open source commitment: move to Ignore for this call. The startup does not submit by January 31, 2027: move to Ignore for this call. No fitting startup named by 2027-01-10: move to Ignore for this call, unless a named startup is already checking eligibility. Terms rechecked on 2027-01-24 still carry the open source commitment: stay Share until January 31, 2027.",
    "impacts": {
-    "Financial": "You send one short note instead of preparing an application you cannot submit. You keep your application hours for calls you can win yourself.",
+    "Financial": "You spend one short note on this call. You keep your paid hours for calls you can win yourself.",
     "Social": "If a founder outside your usual circle replies, you gain a bridging contact. You can ask that founder about open source work for children.",
     "Health": "You send the UNICEF link in one short note during the day. You keep the January 31 deadline out of your evening.",
     "Moral": "You pass a funded call to a startup that can win it. You help open source work reach a builder in a programme country."
@@ -2065,7 +2065,7 @@
      "claim": "Your checker shows which files exist and match. It does not retrain the model.",
      "source": "A",
      "information": "3",
-     "source_name": "analyst judgment based on the Catalyst Fund what-we-fund page"
+     "source_name": "analyst judgment based on your proposed checker design"
     }
    ],
    "hypotheses": [
@@ -2094,7 +2094,7 @@
    "impacts": {
     "Financial": "You gain up to $50,000 from the Catalyst Fund if the panel selects you. You fund three to six months of open building with a named payer.",
     "Social": "If the panel selects you, you work with research software reviewers and users. You build bridging ties with people who check AI tools for a living.",
-    "Health": "If the panel selects you, you work one funded project for up to six months. You plan your weeks around shipping the checker.",
+    "Health": "If the panel selects you, you work one funded project for up to six months. You plan your weeks around shipping the checker and keep your evenings for rest.",
     "Moral": "If the panel selects you, you ship a checker under an open license that anyone can run. You defend the right to create, use, and distribute open source AI with shipped work."
    },
    "sourced_from": "Research Software Catalyst Fund apply and what-we-fund pages"
@@ -2185,7 +2185,7 @@
      "claim": "The 7B size is cheap to run and inspect, and it is weaker than a 32B or closed frontier model.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on this board's Olmo 3 row"
+     "source_name": "analyst judgment based on the Ai2 Olmo 3 release model sizes"
     }
    ],
    "hypotheses": [
@@ -2205,7 +2205,7 @@
     "Ai2 publishes new checkpoints or logs you can trace",
     "Artifacts stop downloading"
    ],
-   "reroute_if": "Readers repeat your trace: stay Share and post the next layer. No repeat or correction by 2027-01-16, including thank-you-only replies: move to Ignore. Ai2 publishes new checkpoints or logs you can trace before 2027-01-16: stay Share and trace the new layer. After 2027-01-16 with no repeat or correction, stay Ignore with indicators standing and trace the new layer. The artifacts stop downloading: move to Ensure and seed the licensed files you hold.",
+   "reroute_if": "Readers repeat your trace: stay Share and post the next layer. No repeat or correction by 2027-01-16, including thank-you-only replies: move to Ignore. Ai2 publishes new checkpoints or logs you can trace before 2027-01-16: stay Share and trace the new layer. After 2027-01-16, Ai2 publishes new checkpoints or logs you can trace: move to Share and trace the new layer. After 2027-01-16 with no repeat, correction, or new traceable layer: stay Ignore with indicators standing. The artifacts stop downloading: move to Ensure and seed the licensed files you hold.",
    "impacts": {
     "Financial": "If a client needs an audit, you show that client your trace. You quote that same check as paid work.",
     "Social": "If forum readers reply, you gain bridging contacts who check releases. You meet builders outside your usual circle.",
@@ -2472,7 +2472,7 @@
      "claim": "Apertus 8B is cheap to host and weaker at multi step tool use, so you keep each task small.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on this board's Apertus 8B row"
+     "source_name": "analyst judgment based on the Apertus 8B size"
     }
    ],
    "hypotheses": [
@@ -2495,7 +2495,7 @@
    "reroute_if": "You submit by January 11, 2027: stay Exploit until winners are announced, then move to Share and post what you built. No public page by 2027-01-04: cut scope at once or move to Ignore. You win a prize: move to Share so other builders see the open entry. No submission by January 11, 2027: move to Ignore. You submit a site judges cannot run: move to Ignore when winners are announced, around January 19, 2027. You submit a site that runs with an incomplete JSON description or demo video: move to Ignore when winners are announced, around January 19, 2027, unless you win a prize.",
    "impacts": {
     "Financial": "If judges pick your entry, Cognizant pays you $5,000 cash for first prize, $3,000 for second, or $2,000 for third. First prize also pays $1,500 in credits. You keep your open code either way.",
-    "Social": "You meet judges and builders in the open agentic web community through your public entry. If a builder replies or reuses your code, you gain a bridging contact.",
+    "Social": "You put your public entry where judges and builders in the open agentic web community can see it. If a builder replies or reuses your code, you gain a bridging contact.",
     "Health": "You bound the build to one small site with a fixed deadline. You finish, submit, and keep your evenings after January 11, 2027.",
     "Moral": "You ship open building blocks anyone can reuse under your license. You show that agents can run on open code and a fully open model."
    },
@@ -2531,7 +2531,7 @@
     "Financial": "You gain a 1,200 euro stipend if the programme selects you. You spend it on hosting, travel, or help your initiative needs.",
     "Social": "If the programme selects you, you join a cohort of builders. You build bridging ties with peers who ship open technology.",
     "Health": "You apply once by January 6, 2027, then stop checking the call. You keep your evenings after you submit.",
-    "Moral": "If ChangemakerXchange selects you, you ship a running open source AI initiative in public view. You defend open source AI with work people can inspect and rebuild."
+    "Moral": "If ChangemakerXchange selects you, you show your running open source AI initiative in public view. You defend open source AI with work people can inspect and rebuild."
    },
    "sourced_from": "ChangemakerXchange programme page",
    "hypotheses": [
@@ -2622,7 +2622,7 @@
     "Your system returns cited PubMed results on a test set you build",
     "NIH announces winners on March 30, 2027"
    ],
-   "reroute_if": "Code upload closes on January 15, 2027 with no code from you: move to Ignore for this prize. You submit a working entry by January 31, 2027: stay Exploit until NIH announces winners. NIH announces winners on March 30, 2027 with no prize for you: move to Share and publish your open entry for other builders. Your entry places first or second on March 30, 2027: move to Share and publish your open entry and your test set for other builders. No working submission by January 31, 2027: move to Ignore for this prize.",
+   "reroute_if": "Code upload closes on January 15, 2027 with no code from you: move to Ignore for this prize. You submit a working entry by January 31, 2027: stay Exploit until NIH announces winners. NIH announces winners on March 30, 2027 with no prize for you: move to Share and publish your open entry for other builders. Your entry places first or second on March 30, 2027: move to Share and publish your open entry and your test set for other builders. No working submission by January 31, 2027: move to Ignore for this prize. Your test set returns cited PubMed results by 2027-01-15: stay Exploit and upload the code. Your test set returns no cited results by 2027-01-15: move to Ignore for this prize.",
    "impacts": {
     "Financial": "You gain $100,000 for first place, or $25,000 for second, if NIH selects your entry.",
     "Social": "You post your open entry where biomedical builders gather. If a researcher replies, you build a bridging tie outside your circle.",
@@ -2676,7 +2676,7 @@
     },
     {
      "type": "judgment",
-     "text": "You name your embedding and reranking models in the entry and keep both under open licenses, and retrieval quality and citation accuracy decide this prize."
+     "text": "Retrieval quality and citation accuracy decide this prize."
     },
     {
      "type": "judgment",
@@ -2721,7 +2721,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "You name your embedding and reranking models in the entry and keep both under open licenses, and retrieval quality and citation accuracy decide this prize.",
+     "claim": "Retrieval quality and citation accuracy decide this prize.",
      "source": "A",
      "information": "3",
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
@@ -2850,9 +2850,9 @@
    ],
    "reroute_if": "Applications close on January 7, 2027 with no submission from you: move to Ignore for this cohort. Astera invites you to talk: stay Exploit and prepare your detailed proposal. Astera passes on your application: move to Share and send the next call to a fitting builder. No offer and no pass by 2027-03-15: move to Share and send the next call to a fitting builder. Astera offers a place but will not agree in writing to publish your project under a permissive license: move to Ignore for this cohort and do not accept on closed terms.",
    "impacts": {
-    "Financial": "Astera pays your salary and compute if Astera selects you. You also gain up to $2M for project costs over 12 to 18 months.",
+    "Financial": "Astera pays your salary and compute if Astera selects you. If Astera selects you, you also hold up to $2M for project costs over 12 to 18 months.",
     "Social": "If Astera selects you, you join a resident cohort in Emeryville. You build bridging ties with builders outside your circle.",
-    "Health": "If Astera selects you, you move to Emeryville and work on one funded project full time. You plan your weeks around that project in one place.",
+    "Health": "If Astera selects you, you work on one funded project full time in Emeryville. You keep a steady weekly rhythm in one place and protect your sleep.",
     "Moral": "You propose a fully open source AI project at 7/7 and ask Astera to publish it under a permissive license. You defend creating, using, and distributing open source AI if Astera agrees in writing."
    },
    "sourced_from": "Astera Residency application page",
@@ -2952,7 +2952,7 @@
     "Financial": "You gain up to $20,000 in Templar compute credits if Templar selects you. You spend those credits on H100 and A100 rentals instead of your own hardware money.",
     "Social": "If Templar selects you, you join a public list of awardees and projects. You build bridging ties with researchers outside your circle.",
     "Health": "If Templar selects you, you run long training jobs on rented machines and check them at planned times. You keep your nights for sleep instead of watching a local run.",
-    "Moral": "You publish your code and findings openly, including a negative result. You defend creating, using, and distributing open source AI with work anyone can rerun."
+    "Moral": "If Templar selects you, you publish your code and findings openly, including a negative result. You then defend creating, using, and distributing open source AI with work anyone can rerun."
    },
    "sourced_from": "Templar Community Grants page",
    "evidence": {
@@ -3107,11 +3107,11 @@
     "RJI invites you to the second round in February 2027",
     "RJI lists finalists after interviews on April 5 to 23, 2027"
    ],
-   "reroute_if": "No first-round submission by January 8, 2027: move to Ignore for this cycle. RJI invites you to the second round: stay Exploit and submit the fuller application within the window RJI gives you. RJI passes on your proposal: move to Share and send the next fellowship call to a fitting builder. No invitation and no pass by 2027-03-01: move to Share and send the next call to a fitting builder.",
+   "reroute_if": "No first-round submission by January 8, 2027: move to Ignore for this cycle. RJI invites you to the second round: stay Exploit and submit the fuller application within the window RJI gives you. RJI passes on your proposal: move to Share and send the next fellowship call to a fitting builder. No invitation and no pass by 2027-03-01: move to Share and send the next call to a fitting builder. RJI lists finalists on April 5 to 23, 2027 with no place for you: move to Share and send the next fellowship call to a fitting builder. You are invited to the second round and RJI lists no finalists by 2027-04-23: move to Share and send the next fellowship call to a fitting builder.",
    "impacts": {
     "Financial": "You gain a $100,000 stipend if RJI selects you. You receive it in three payments as you finish deliverables.",
     "Social": "If RJI selects you, you work with newsrooms outside your circle. You build bridging ties with your tool users.",
-    "Health": "If RJI selects you, you work remotely on one project for eight months. You plan your weeks around that tool.",
+    "Health": "If RJI selects you, you work remotely on one project for eight months. You plan your weeks around that tool and keep your evenings for rest.",
     "Moral": "If RJI selects you, you ship a free tool any newsroom can rebuild. You defend open source AI in public work."
    },
    "sourced_from": "rjionline.org",
@@ -3139,7 +3139,7 @@
    ],
    "hypotheses": [
     "RJI selects your proposal and funds the tool.",
-    "RJI passes and another fellow builds the funded tool."
+    "RJI passes on your proposal."
    ],
    "assumptions": [
     {
@@ -3150,6 +3150,117 @@
    ],
    "diagnostic_evidence": "A second-round invitation supports the first hypothesis and weakens the second. A pass supports the second. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by January 8, 2027 supports neither hypothesis and moves the card per its reroute rule. Silence by 2027-03-01 with no invitation weakens both hypotheses and keeps the card at Exploit until that date.",
    "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Claim a tinygrad cash bounty and land a tested pull request in the MIT deep learning stack",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "tinygrad is an end-to-end deep learning stack under the MIT license. The project offers cash bounties for certain improvements to the library. The bounty sheet lists bounties from $200 to $2,000 for emulator, GPU backend, USB, and model speed work. Uncolored bounties are up for grabs, and you lock one by submitting a good work in progress pull request. You check the row color in the sheet before you start, because yellow rows are locked to an owner. All bounties pay at geohot discretion by USDC on Ethereum or PayPal. You write clean, tested code you understand line by line, and you disclose any AI use. A new contributor pull request that looks AI written gets closed and may draw a ban, so you submit only work you can defend.",
+   "url": "https://docs.google.com/spreadsheets/d/1WKHbT-7KOgjEawq5h5Ic1qUWzpfAzuD_J06N1JwOCGs/edit?usp=sharing",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.google.com/spreadsheets/d/1WKHbT-7KOgjEawq5h5Ic1qUWzpfAzuD_J06N1JwOCGs/edit?usp=sharing",
+    "label": "tinygrad bounty sheet"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you lock an uncolored bounty and land a merged pull request that earns its payment.",
+   "confidence": "low, based on the tinygrad bounty sheet and the tinygrad repository README, with your pull request untested",
+   "grades": [
+    {
+     "claim": "tinygrad is an end-to-end deep learning stack under the MIT license, and the project offers cash bounties for certain improvements to the library.",
+     "source": "B",
+     "information": "2",
+     "source_name": "tinygrad repository README"
+    },
+    {
+     "claim": "The bounty sheet lists bounties from $200 to $2,000, uncolored bounties are up for grabs, and you lock one by submitting a good work in progress pull request.",
+     "source": "B",
+     "information": "2",
+     "source_name": "tinygrad bounty sheet"
+    },
+    {
+     "claim": "All bounties pay at geohot discretion by USDC on Ethereum or PayPal, and the code must be clean and maintainable without serious hacks.",
+     "source": "B",
+     "information": "2",
+     "source_name": "tinygrad bounty sheet"
+    },
+    {
+     "claim": "A small emulator or backend bounty fits a systems builder who writes and tests every line by hand.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the tinygrad bounty sheet"
+    },
+    {
+     "claim": "You can read every line of your pull request and vouch that it is ready to merge.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you lock an uncolored bounty and land a merged pull request that earns its payment.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the tinygrad bounty sheet"
+    }
+   ],
+   "indicators": [
+    "The bounty row turns yellow with your name as owner",
+    "A maintainer merges your pull request"
+   ],
+   "reroute_if": "A maintainer merges your pull request and geohot pays the bounty: stay Exploit and claim the next uncolored bounty. A maintainer closes your pull request: move to Ignore for this bounty and pick a smaller one. No merged pull request by 2027-03-01: move to Share and send the bounty sheet to a systems builder who fits it.",
+   "impacts": {
+    "Financial": "You earn the listed bounty, from $200 to $2,000, if a maintainer merges your pull request and geohot pays it. You gain paid work with a named payer and no application round.",
+    "Social": "If a maintainer merges your pull request, you join the tinygrad contributor circle in public. You build bridging ties with builders outside your circle.",
+    "Health": "You work one small bounty with a clear finish line. You keep your evenings for rest while the pull request waits for review.",
+    "Moral": "You strengthen an MIT licensed training and inference stack anyone can run and rebuild. You defend creating, using, and distributing open source AI with merged code."
+   },
+   "sourced_from": "tinygrad bounty sheet and repository README",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "tinygrad is an end-to-end deep learning stack under the MIT license, and the project offers cash bounties for certain improvements to the library."
+    },
+    {
+     "type": "fact",
+     "text": "The bounty sheet lists bounties from $200 to $2,000, uncolored bounties are up for grabs, and you lock one by submitting a good work in progress pull request."
+    },
+    {
+     "type": "fact",
+     "text": "All bounties pay at geohot discretion by USDC on Ethereum or PayPal, and the code must be clean and maintainable without serious hacks."
+    },
+    {
+     "type": "judgment",
+     "text": "A small emulator or backend bounty fits a systems builder who writes and tests every line by hand."
+    },
+    {
+     "type": "assumption",
+     "text": "You can read every line of your pull request and vouch that it is ready to merge."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you lock an uncolored bounty and land a merged pull request that earns its payment."
+    }
+   ],
+   "hypotheses": [
+    "A maintainer merges your pull request and geohot pays the bounty.",
+    "Your pull request stalls or closes and another builder claims the bounty."
+   ],
+   "assumptions": [
+    {
+     "text": "You can read every line of your pull request and vouch that it is ready to merge.",
+     "test": "Run the full test suite and read your diff line by line before you submit.",
+     "review_date": "2027-03-01"
+    }
+   ],
+   "diagnostic_evidence": "Your name as owner on a yellow row supports the first hypothesis. A closed pull request supports the second. Review comments with no merge keep the card at Exploit until its dated backstop. Silence by 2027-03-01 weakens the first hypothesis and moves the card per its reroute rule.",
+   "links": [
+    {
+     "label": "Read the tinygrad repository",
+     "url": "https://github.com/tinygrad/tinygrad"
+    }
+   ],
    "scripts": {}
   }
  ],
