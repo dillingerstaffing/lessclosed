@@ -69,7 +69,7 @@
    "name": "Amber",
    "company": "LLM360",
    "license": "Apache 2.0",
-   "fact": "Training code, data, and 360 intermediate checkpoints released.",
+   "fact": "Training code, data, and 360 checkpoints released.",
    "answers": [
     1,
     1,
@@ -129,27 +129,6 @@
    }
   },
   {
-   "name": "SmolLM3",
-   "company": "Hugging Face",
-   "license": "Apache 2.0",
-   "fact": "Weights, data mixtures, and training recipe published.",
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "class": "open source",
-   "evidence": {
-    "label": "SmolLM3 model card",
-    "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B",
-    "primary": true
-   }
-  },
-  {
    "name": "Apertus",
    "company": "Swiss AI Initiative",
    "license": "Apache 2.0",
@@ -171,10 +150,10 @@
    }
   },
   {
-   "name": "T5",
-   "company": "Google",
+   "name": "SmolLM3",
+   "company": "Hugging Face",
    "license": "Apache 2.0",
-   "fact": "Checkpoints, code, and C4 training corpus released.",
+   "fact": "Weights, pretraining data, and recipe published. Mid-training and post-training data still to come, so no rebuild yet.",
    "answers": [
     1,
     1,
@@ -182,9 +161,30 @@
     1,
     1,
     1,
-    1
+    0
    ],
-   "class": "open source",
+   "class": "open weights",
+   "evidence": {
+    "label": "SmolLM3 model card",
+    "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B",
+    "primary": true
+   }
+  },
+  {
+   "name": "T5",
+   "company": "Google",
+   "license": "Apache 2.0",
+   "fact": "Checkpoints and C4 released. Full supervised mixture rebuild not shown, so no rebuild claim.",
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "class": "open weights",
    "evidence": {
     "label": "google-t5 model card",
     "url": "https://huggingface.co/google-t5/t5-base/blob/main/README.md",
@@ -216,7 +216,7 @@
    "name": "gpt-oss-120b",
    "company": "OpenAI",
    "license": "Apache 2.0",
-   "fact": "Open weights, closed training data. One 80GB GPU.",
+   "fact": "Open weights, closed training data. MXFP4 build fits one 80GB GPU.",
    "answers": [
     1,
     1,
@@ -237,7 +237,7 @@
    "name": "Qwen3.8-27B",
    "company": "Alibaba",
    "license": "Apache 2.0",
-   "fact": "The 27B is clean. The flagship below is not.",
+   "fact": "Apache 2.0 weights. Training data not published, so 6/7, not rebuildable.",
    "answers": [
     1,
     1,
@@ -258,7 +258,7 @@
    "name": "Gemma 4",
    "company": "Google",
    "license": "Apache 2.0",
-   "fact": "First Gemma on a standard license.",
+   "fact": "First Gemma under Apache 2.0. Weights only, training data not published.",
    "answers": [
     1,
     1,
@@ -279,7 +279,7 @@
    "name": "BLOOM",
    "company": "BigScience",
    "license": "RAIL v1.0",
-   "fact": "Weights, code, and ROOTS corpus published. License restricts uses.",
+   "fact": "Weights, code, and ROOTS corpus published. RAIL restricts uses, so not open source here.",
    "answers": [
     1,
     0,
@@ -289,7 +289,7 @@
     0,
     1
    ],
-   "class": "open weights, conditional",
+   "class": "rebuildable artifacts, conditional license",
    "evidence": {
     "label": "BigScience RAIL License v1.0",
     "url": "https://huggingface.co/bigscience/bloom-560m/blob/de26ece04b13edce498b6e5efd56f0851fa0981e/LICENSE",
@@ -341,8 +341,8 @@
   {
    "name": "ChatGPT",
    "company": "OpenAI",
-   "license": "API only",
-   "fact": "You can export your chats. Nothing else is yours.",
+   "license": "proprietary service",
+   "fact": "Chat export only on this rubric. No weights, no rebuild.",
    "answers": [
     0,
     0,
@@ -362,8 +362,8 @@
   {
    "name": "Claude",
    "company": "Anthropic",
-   "license": "API only",
-   "fact": "You can export your chats. Nothing else is yours.",
+   "license": "proprietary service",
+   "fact": "Chat export only on this rubric. No weights, no rebuild.",
    "answers": [
     0,
     0,
@@ -392,7 +392,7 @@
   },
   "open_weights": {
    "term": "Open weights",
-   "definition": "Weights downloadable and runnable. Training code and data information not published."
+   "definition": "Weights downloadable and runnable, a subset of open source. Published data and code do not let you rebuild it, so it is not fully open source at 7/7."
   },
   "closed": {
    "term": "Closed",
@@ -561,7 +561,7 @@
    "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
    "decision": "Exploit",
    "capital": "Financial, Moral, Social bonding",
-   "why": "As of December 16, 2026, Qwen lists Qwen4-35B-A3B under Apache 2.0, and you can download it today. You check the model size and hardware needs on the model card before you download it. You need a machine and inference setup that can run this model at a useful speed, so check your machine before you start. Its weights are open under Apache 2.0. As of December 16, 2026, Qwen has not published its training data, so you cannot rebuild it from published data today.",
+   "why": "As of December 16, 2026, Qwen lists Qwen4-35B-A3B under Apache 2.0, and you can download it today. A3B is activated compute, not memory: you store 35B of model plus 20B of n-gram embedding and 2B of MTP, so memory is the cost and quantization or paging is the tradeoff. You budget KV cache at your real context length, not the full 1,048,576 tokens. Its weights are open under Apache 2.0. As of December 16, 2026, Qwen has not published its training data, so you cannot rebuild it from published data today. You test it on your ten paid tasks before you count any API savings.",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "evidence": {
     "primary": true,
@@ -613,7 +613,7 @@
     "Financial": "You keep most API dollars for work this model handles well on your machine, after electricity and setup time. You turn one recurring bill into a setup you own and reuse.",
     "Social": "You post your setup and one result for other builders to copy. You build a bonding tie when one builder replies with a result from their machine.",
     "Health": "You run work at your pace with no provider queue or rate limit in your way. You work offline in a quiet place when you want focus without messages.",
-    "Moral": "You put daily work on open weights, a subset of open source. You signal demand for downloadable models and for the training data a rebuild needs."
+    "Moral": "You put daily work on open weights, a subset of open source, at 6/7 and not 7/7 fully open source. You signal demand for downloadable models and for the training data a rebuild needs."
    },
    "sourced_from": "Qwen model card",
    "claims": [
@@ -660,7 +660,7 @@
    "title": "Wait for OpenEuroLLM Prelude 9B final data and chat version",
    "decision": "Ignore",
    "capital": "Financial, Moral, Social bonding",
-   "why": "The OpenEuroLLM consortium published Prelude 9B base weights and early training data. As of December 16, 2026, the consortium has not published the final training data, and it has not finished a chat version. You cannot rebuild the model exactly today. You also cannot offer it as a chat product today without more work of your own.",
+   "why": "The OpenEuroLLM consortium published Prelude 9B base weights and early training data. As of December 16, 2026, the consortium has not published the final training data, and it has not finished a chat version. You cannot rebuild the model exactly today, so it is not 7/7 today. Prelude is a 9B base model with no instruction tuning, so waiting saves you the fine-tuning, evaluation, and safety work a chat product needs. You also cannot offer it as a chat product today without that work of your own.",
    "url": "https://huggingface.co/openeurollm/prelude-base",
    "evidence": {
     "primary": true,
@@ -712,7 +712,7 @@
     "Financial": "You keep your paid hours for models you can use or sell today. You revisit Prelude with fresh eyes when the consortium publishes the final data and a chat version.",
     "Social": "You tell early users plainly that Prelude is not ready for chat yet. You keep their trust for your next recommendation, and you keep bonding ties inside that group.",
     "Health": "You skip late-night fixes for a chat version the consortium has not finished. You spend those evenings on rest or work you choose.",
-    "Moral": "You save your endorsement for the complete release and say why in plain words. You praise the consortium in public after it publishes the final data and a chat version anyone can rebuild."
+    "Moral": "You save your endorsement for the complete release and say why in plain words. You praise the consortium in public after final data, chat data, code, configs, and dataset licenses all check out for a rebuild."
    },
    "sourced_from": "OpenEuroLLM model card",
    "claims": [
@@ -759,7 +759,7 @@
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
-   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino planned a test with about 100 employees. No client has signed with you yet. You build one private deployment of Apertus for document translation first. You then show it to law offices, clinics, and local authorities that cannot send documents out. You can copy that pattern for your first build.",
+   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino fine-tuned Apertus 8B, the 7/7 open source model, for translation and planned a test with about 100 employees. No client has signed with you yet. You build one private Apertus 8B deployment for document translation first: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to law offices, clinics, and local authorities that cannot send documents out, and you sell access control, logging, retention, backups, and updates with it, because local inference alone is not compliance.",
    "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
    "evidence": {
     "primary": true,
@@ -957,7 +957,7 @@
    "title": "Do not start a business selling access to open models by the token",
    "decision": "Ignore",
    "capital": "Financial, Health, Social bonding",
-   "why": "As of 2026-12-16, Public AI lists three Apertus 8B variants at $0.10 per million input tokens and $0.20 per million output tokens. The other models in this catalog cost more. You need buyers who will pay you for support or control, not only for token access. You pay the hardware bill even if those buyers never arrive.",
+   "why": "As of 2026-12-16, Public AI lists three Apertus 8B variants at $0.10 per million input tokens and $0.20 per million output tokens. The other models in this catalog cost more. You need buyers who will pay you for support or control, not only for token access. You pay the hardware bill even if those buyers never arrive. Selling tokens sells access, whether the model under it is 7/7 open source or 6/7 open weights. You price break-even tokens per GPU-hour at your real batch size, context length, and uptime before you buy hardware.",
    "url": "https://platform.publicai.co/models",
    "evidence": {
     "primary": true,
@@ -1056,7 +1056,7 @@
    "title": "Check Molmo3 files before you repeat the fully-open claim",
    "decision": "Share",
    "capital": "Moral, Social bonding, Financial",
-   "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either. Ai2 licenses the model under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
+   "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either, and inference code is a different artifact from training code. Ai2 licenses the weights under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only, and a rebuild claim must also cover its upstream starting points. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
    "url": "https://allenai.org/blog/molmo3",
    "evidence": {
     "primary": true,
@@ -1259,7 +1259,7 @@
   {
    "title": "Seed open models so they stay downloadable",
    "decision": "Ensure",
-   "why": "As of December 16, 2026, Pirate Face lists open models as torrents. You must check each model license before you share that model. You keep a copy on your machine. You share that copy when the license allows sharing. You sign in to Pirate Face and join the model discussions. No host removal is named in this card. If a host later removes a model you seed, you and other seeders can keep serving complete copies, so downloaders can still get the model from you.",
+   "why": "As of December 16, 2026, Pirate Face lists open models as torrents. You seed only a model whose license clearly allows redistribution, and you prefer 7/7 models when your goal is preserving rebuildable open source. You budget disk and upload bandwidth, verify hashes, and keep a complete copy, because a torrent survives only while complete seeders remain. You sign in to Pirate Face only if you want the model discussions. No host removal is named in this card. If a host later removes a model you seed, you and other seeders can keep serving complete copies, so downloaders can still get the model from you.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step today by seeding one model whose license allows sharing.",
    "confidence": "low, based on the Pirate Face how-it-works page for the seeding tool, with the model license and other seeders still untested",
    "question_type": "warning",
@@ -1359,7 +1359,7 @@
    "title": "Apply for a Mozilla Foundation fellowship to build sovereign open AI, letters close December 17",
    "decision": "Exploit",
    "capital": "Financial, Social bonding, Moral",
-   "why": "Mozilla Foundation will award 10 fellowships for 2027 to 2028. Each fellowship pays up to $125,000 over 12 months. One focus area funds sovereign AI, public infrastructure, and maintenance. Mozilla describes that area as AI people can own, run, and keep running. Letters of intent close on December 17, 2026 at 11:59 PM Pacific. You link work people can open, such as a repository, a demo, or a deployment. You submit your letter today.",
+   "why": "Mozilla Foundation will award 10 fellowships for 2027 to 2028. Each fellowship pays up to $125,000 over 12 months. One focus area funds sovereign AI, public infrastructure, and maintenance. Mozilla describes that area as AI people can own, run, and keep running. Letters of intent close on December 17, 2026 at 11:59 PM Pacific. You link work people can open, such as a repository, a demo, or a deployment. You submit your letter today. In your letter, you state the bar plainly: 7/7 rebuildable open source, or 6/7 open weights with the missing piece named.",
    "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
    "evidence": {
     "primary": true,
@@ -1486,7 +1486,7 @@
     "Financial": "You help keep a small builder outside compliance duties written for frontier labs. You keep paid open model work cheap to offer in your state.",
     "Social": "You compare lawmaker replies with peers in your state. You build bonding ties when one peer shares what an office said.",
     "Health": "You close one two minute task today. You carry one less open worry into session season.",
-    "Moral": "You tell your state lawmakers where you stand before a vote. You defend publishing open source software and open models in your own state."
+    "Moral": "You tell your state lawmakers where you stand before a vote. You defend publishing open source software and clearly licensed open models, with 7/7 and 6/7 named separately, in your own state."
    },
    "sourced_from": "osaidefense.org",
    "hypotheses": [
@@ -1579,7 +1579,7 @@
    "title": "Ask your representative to support H.R. 10152, the Open-Source AI Leadership Act",
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
-   "why": "H.R. 10152 sits in committee in the 119th Congress. The bill directs the Secretary of Commerce to support adoption and use of qualified open models made available by United States persons. Commerce would name a single point of contact and address barriers to adoption. The bill text bars Commerce from banning or restricting an open model. Commerce would also publish annual risk reports on open models from covered nations for 10 years. Models from outside the United States, such as Apertus, sit outside the support side. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You ask your representative through osaidefense.org to support the bill and keep the no ban rule.",
+   "why": "H.R. 10152 sits in committee in the 119th Congress. The bill directs the Secretary of Commerce to support adoption and use of qualified open models made available by United States persons. Commerce would name a single point of contact and address barriers to adoption. The bill text bars Commerce from banning or restricting an open model. Commerce would also publish annual risk reports on open models from covered nations for 10 years. Models from outside the United States, such as Apertus, sit outside the support side. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You ask your representative through osaidefense.org to support the bill and keep the no ban rule. Qualified in the bill does not by itself mean 7/7 on this site, so you name 7/7 and 6/7 separately when you ask.",
    "url": "https://osaidefense.org/take-action/",
    "evidence": {
     "primary": true,
@@ -1692,7 +1692,7 @@
    "title": "Apply to Sentient Foundation for a grant to build open AI people can run themselves",
    "decision": "Exploit",
    "capital": "Financial, Social bonding, Moral",
-   "why": "Sentient Foundation says it has committed $42M to keep AI open. The foundation takes applications on a rolling basis and sets no deadline. Its grant track serves open-source maintainers, researchers, and public-goods builders. The foundation takes no equity and makes no claim on your work. It wants a personal AI that runs on your own device. It also wants proof that a model is what it claims and did what it says. The page states no country limit, so you check eligibility in the application before you count on it. You apply with a public repository that shows open work people can run, inspect, and build on.",
+   "why": "Sentient Foundation says it has committed $42M to keep AI open. The foundation takes applications on a rolling basis and sets no deadline. Its grant track serves open-source maintainers, researchers, and public-goods builders. The foundation takes no equity and makes no claim on your work. It wants a personal AI that runs on your own device. It also wants proof that a model is what it claims and did what it says. The page states no country limit, so you check eligibility in the application before you count on it. You apply with a public repository that shows open work people can run, inspect, and build on, and you label it 7/7 rebuildable or 6/7 with the missing training data or code named.",
    "url": "https://sentient.foundation/grants",
    "evidence": {
     "primary": true,
@@ -1741,7 +1741,7 @@
    ],
    "reroute_if": "The panel asks for a fuller proposal: stay Exploit and send it. Applications close or the grant terms add a claim on your work: move to Ignore.",
    "impacts": {
-    "Financial": "You gain grant money from Sentient Foundation if its panel selects you. You keep everything you make and gain compute credits.",
+    "Financial": "You gain grant money from Sentient Foundation if its panel selects you. You keep everything you make.",
     "Social": "You join the foundation community of open-source AI builders. You build bonding ties with peers who ship open tools.",
     "Health": "You put one project on a funded path with a clear scope. You spend building hours on one chosen tool.",
     "Moral": "You build AI that anyone can run, inspect, and build on. You defend open creation, use, and distribution."
@@ -1786,6 +1786,303 @@
     }
    ],
    "diagnostic_evidence": "A panel reply that asks for a fuller proposal supports the first hypothesis. A rejection, a country limit in the form, or silence by 2027-01-16 supports the second. A reply that only confirms receipt leaves the card as Exploit while you wait."
+  },
+  {
+   "title": "Apply to Spiral for a grant to build open source AI",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Moral",
+   "why": "Spiral says it is earmarking millions of dollars for open source AI grants. A Spiral grant typically pays $100K USD over 12 months, remote and worldwide, for a unique, impactful, non-commercial, long-term open source AI project, with travel stipend eligibility and a network of almost a hundred former grantees. The tradeoff is plain: you give up selling the funded work and you gain a paid year to build it in the open. You state your bar in the proposal, 7/7 rebuildable open source or 6/7 open weights with the missing piece named. You send a detailed proposal to grants@spiral.xyz.",
+   "url": "https://spiralxyz.substack.com/p/spiral-wants-to-fund-your-open-intelligence",
+   "evidence": {
+    "primary": true,
+    "url": "https://spiralxyz.substack.com/p/spiral-wants-to-fund-your-open-intelligence",
+    "label": "Spiral grant post"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can send a detailed proposal today for a non-commercial open source AI project.",
+   "confidence": "low, based on the Spiral grant post for the amount, the 12 months, and the non-commercial terms, with your project fit still untested",
+   "grades": [
+    {
+     "claim": "Spiral says it is earmarking millions for open source AI grants, typically $100K USD over 12 months, remote and worldwide, for non-commercial long-term projects.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Spiral grant post"
+    },
+    {
+     "claim": "A proposal that names a 7/7 rebuildable target, or a 6/7 target with the missing piece named, fits the openness Spiral says it wants.",
+     "source": "A",
+     "information": "3",
+     "source_name": "Spiral grant post"
+    },
+    {
+     "claim": "Your project is non-commercial and long-term enough for Spiral.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Spiral is still accepting proposals when you send yours.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can send a detailed proposal today for a non-commercial open source AI project.",
+     "source": "A",
+     "information": "4",
+     "source_name": "Spiral grant post"
+    }
+   ],
+   "indicators": [
+    "Spiral replies and asks for a call or a fuller proposal",
+    "The grant post closes or the terms turn commercial"
+   ],
+   "reroute_if": "Spiral replies with a next step: stay Exploit and take it. Applications close or the terms turn commercial: move to Ignore.",
+   "impacts": {
+    "Financial": "You gain about $100K from Spiral over 12 months if Spiral selects you. You fund a year of open building with a named payer.",
+    "Social": "You join a network of almost a hundred former Spiral grantees. You build bonding ties with builders who shipped open work.",
+    "Health": "You work remotely on one project with a clear scope for a year. You plan your weeks around building instead of scattered unpaid hours.",
+    "Moral": "You build open source AI that stays open and non-commercial. You defend the right to create, use, and distribute it with shipped work."
+   },
+   "sourced_from": "Spiral grant post",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Spiral says it is earmarking millions for open source AI grants, typically $100K USD over 12 months, remote and worldwide, for non-commercial long-term projects."
+    },
+    {
+     "type": "judgment",
+     "text": "A proposal that names a 7/7 rebuildable target, or a 6/7 target with the missing piece named, fits the openness Spiral says it wants."
+    },
+    {
+     "type": "assumption",
+     "text": "Your project is non-commercial and long-term enough for Spiral."
+    },
+    {
+     "type": "assumption",
+     "text": "Spiral is still accepting proposals when you send yours."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can send a detailed proposal today for a non-commercial open source AI project."
+    }
+   ],
+   "hypotheses": [
+    "Spiral sees a fitting non-commercial project in your proposal and replies with a next step.",
+    "Spiral passes, or your project reads as commercial and stops before review."
+   ],
+   "assumptions": [
+    {
+     "text": "Your project is non-commercial and long-term enough for Spiral.",
+     "test": "Match your proposal against the non-commercial and long-term terms in the grant post before you send it.",
+     "review_date": "2026-12-27"
+    },
+    {
+     "text": "Spiral is still accepting proposals when you send yours.",
+     "test": "Recheck the grant post for a closing note before you send the proposal.",
+     "review_date": "2026-12-27"
+    }
+   ],
+   "diagnostic_evidence": "A Spiral reply that asks for a call supports the first hypothesis. A rejection, a closing note on the post, or silence by 2027-01-16 supports the second."
+  },
+  {
+   "title": "Run Cohere Transcribe 2 locally under Apache 2.0 and keep transcription private",
+   "decision": "Exploit",
+   "capital": "Financial, Moral, Social bonding",
+   "why": "Cohere lists Transcribe 2 as an open-weight 2B speech recognition model for 14 languages under Apache 2.0, with word-level timestamps, and you can run it offline in Transformers. The card offers weights and no training data download, so you cannot rebuild it today: 6/7 open weights, not 7/7 fully open source. Its Nano sibling has 450M parameters and the same features for smaller hardware, and Cohere reports worse far-field error for Nano, so you pick the 2B model when your machine holds it and Nano when it does not. You test it on your own recordings before you sell a private transcription setup.",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "label": "model card"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can download Cohere Transcribe 2 today and run it offline on your machine for transcription you now send out.",
+   "confidence": "low, based on the Cohere model card for the license and sizes, with your machine fit still untested",
+   "grades": [
+    {
+     "claim": "Cohere lists Transcribe 2 as a 2B open-weight speech model for 14 languages under Apache 2.0, with a 450M Nano sibling and offline Transformers support.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cohere model card"
+    },
+    {
+     "claim": "Local transcription keeps spoken documents off a third-party API, which a clinic, law office, or journalist can judge in one demo.",
+     "source": "A",
+     "information": "3",
+     "source_name": "Cohere model card"
+    },
+    {
+     "claim": "The 2B model fits your machine at a speed your work accepts.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Transcription accuracy on your recordings matches the quality you now pay for.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can download Cohere Transcribe 2 today and run it offline on your machine for transcription you now send out.",
+     "source": "A",
+     "information": "4",
+     "source_name": "Cohere model card"
+    }
+   ],
+   "indicators": [
+    "License file changes on the model card",
+    "Download removed or gated"
+   ],
+   "reroute_if": "License terms change or the download is gated: keep using your downloaded copy under its terms, and move new downloads to Ignore until you regrade the card. Terms hold: stay Exploit.",
+   "impacts": {
+    "Financial": "You keep transcription fees for work this model handles well. You gain a private setup you can sell to offices that cannot send recordings out.",
+    "Social": "You show one local transcript with word timestamps that any builder can copy. You build a bonding tie when one builder replies with a result from their machine.",
+    "Health": "You keep sensitive spoken health information on your own machine. You work offline at your pace with no provider queue in your way.",
+    "Moral": "You put work on open weights, a subset of open source, at 6/7 and not 7/7. You signal demand for the training data a rebuild needs."
+   },
+   "sourced_from": "Cohere model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cohere lists Transcribe 2 as a 2B open-weight speech model for 14 languages under Apache 2.0, with a 450M Nano sibling and offline Transformers support."
+    },
+    {
+     "type": "judgment",
+     "text": "Local transcription keeps spoken documents off a third-party API, which a clinic, law office, or journalist can judge in one demo."
+    },
+    {
+     "type": "assumption",
+     "text": "The 2B model fits your machine at a speed your work accepts."
+    },
+    {
+     "type": "assumption",
+     "text": "Transcription accuracy on your recordings matches the quality you now pay for."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can download Cohere Transcribe 2 today and run it offline on your machine for transcription you now send out."
+    }
+   ],
+   "hypotheses": [
+    "The model transcribes your recordings well enough that you keep the fee savings and the privacy pitch.",
+    "The model falls short on your recordings and you return that work to a paid API."
+   ],
+   "assumptions": [
+    {
+     "text": "The 2B model fits your machine at a speed your work accepts.",
+     "test": "Run one hour of your recordings locally and record speed and memory use.",
+     "review_date": "2027-01-16"
+    },
+    {
+     "text": "Transcription accuracy on your recordings matches the quality you now pay for.",
+     "test": "Compare local transcripts with your current transcripts on ten recordings and count the fixes each one needs.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "diagnostic_evidence": "Your ten-recording local test passing at your quality bar supports the first hypothesis. The same test failing on accuracy or speed supports the second."
+  },
+  {
+   "title": "Send this UNICEF Venture Fund call to an open source AI startup in a programme country",
+   "decision": "Share",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "The UNICEF Venture Fund offers up to US$100K in equity-free funding for early-stage, ready-to-deploy for-profit startups that improve the lives of children with AI, machine learning, or blockchain. The startup must register in a UNICEF programme country, show a working prototype, and commit to open source licensing and practices. Applications go in English by January 31, 2027 at 11:59 PM CET. Most readers in the United States cannot apply, so you pick one startup that fits those rules and you send this call to that startup.",
+   "url": "https://form.jotform.com/263164435118354",
+   "evidence": {
+    "primary": true,
+    "url": "https://form.jotform.com/263164435118354",
+    "label": "UNICEF Venture Fund application form"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can name a fitting startup in a UNICEF programme country and send this call to it today, well before January 31, 2027.",
+   "confidence": "low, based on the UNICEF Venture Fund application form for the amount, the eligibility rules, and the deadline, with no named fitting startup yet",
+   "grades": [
+    {
+     "claim": "The UNICEF Venture Fund offers up to US$100K equity-free to early-stage for-profit startups in programme countries with a working prototype and a commitment to open source licensing, by January 31, 2027 at 11:59 PM CET.",
+     "source": "A",
+     "information": "2",
+     "source_name": "UNICEF Venture Fund application form"
+    },
+    {
+     "claim": "A founder who receives a fitting, dated funding call from you has a concrete reason to reply.",
+     "source": "A",
+     "information": "3",
+     "source_name": "UNICEF Venture Fund application form"
+    },
+    {
+     "claim": "You can name a startup in a programme country that fits the rules.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "That startup can apply in English before the deadline.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can name a fitting startup in a UNICEF programme country and send this call to it today, well before January 31, 2027.",
+     "source": "A",
+     "information": "4",
+     "source_name": "UNICEF Venture Fund application form"
+    }
+   ],
+   "indicators": [
+    "The startup replies and says it will apply",
+    "The deadline passes or the terms drop the open source commitment"
+   ],
+   "reroute_if": "The startup applies: stay Share and ask what it learns. The deadline passes with no fitting startup named: move to Ignore for this call.",
+   "impacts": {
+    "Financial": "You learn the name of one startup leader in a programme country. You keep that name for a later paid-work conversation.",
+    "Social": "You open a bridging tie when a founder outside your usual circle replies to your send. You gain a named contact you can ask about open source work for children.",
+    "Health": "You send one short note and close the task. You keep your attention for your own work for the rest of the day.",
+    "Moral": "You earn moral capital when you pass this call to a startup that can win it. You put equity-free money behind open source licensing for work that helps children."
+   },
+   "sourced_from": "UNICEF Venture Fund application form",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The UNICEF Venture Fund offers up to US$100K equity-free to early-stage for-profit startups in programme countries with a working prototype and a commitment to open source licensing, by January 31, 2027 at 11:59 PM CET."
+    },
+    {
+     "type": "judgment",
+     "text": "A founder who receives a fitting, dated funding call from you has a concrete reason to reply."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name a startup in a programme country that fits the rules."
+    },
+    {
+     "type": "assumption",
+     "text": "That startup can apply in English before the deadline."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can name a fitting startup in a UNICEF programme country and send this call to it today, well before January 31, 2027."
+    }
+   ],
+   "hypotheses": [
+    "A fitting startup applies before January 31, 2027 and tells you so.",
+    "No fitting startup replies, or eligibility stops the application before review."
+   ],
+   "assumptions": [
+    {
+     "text": "You can name a startup in a programme country that fits the rules.",
+     "test": "Name one startup and check its registration country and prototype against the form before you send.",
+     "review_date": "2027-01-10"
+    },
+    {
+     "text": "That startup can apply in English before the deadline.",
+     "test": "Ask the startup to confirm it can submit in English by January 31, 2027.",
+     "review_date": "2027-01-10"
+    }
+   ],
+   "diagnostic_evidence": "A reply that confirms an application supports the first hypothesis. Silence, an eligibility block, or a missed deadline supports the second."
   }
  ],
  "capital_definitions": {
