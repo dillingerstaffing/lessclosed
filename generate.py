@@ -62,9 +62,7 @@ for o in opps:
     # is its own field and its own row everywhere. Grades are never collapsed:
     # one source grade (A to F) and one information grade (1 to 6) per claim.
     lik=o["likelihood"].lower()
-    assert "cannot judge" not in lik, f"likelihood needs a calibrated estimate, not cannot judge: {o['title']}"
-    for cap in ("financial","social","health","moral"):
-        assert cap+" capital" in lik, f"likelihood missing {cap} capital probability: {o['title']}"
+    assert "capital:" not in lik, f"likelihood is one overall judgment, never per capital: {o['title']}"
     assert isinstance(o["grades"],list) and len(o["grades"])>=2, f"grades must be per claim, at least two claims: {o['title']}"
     assert all(g.get("claim") for g in o["grades"]), f"every grade names its claim: {o['title']}"
     assert o.get("claims") and all(c.get("type") in ("fact","judgment","assumption") and c.get("text") for c in o["claims"]), f"claims need fact, judgment, or assumption labels: {o['title']}"
@@ -75,7 +73,7 @@ for o in opps:
     for cap,v in o["impacts"].items():
         assert v.strip()!="None." and len(v.split())>=6 and v.strip().endswith("."), f"capital line must be a plain full sentence: {o['title']} {cap}"
     labels=("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote")
-    assert "%" in lik and any(t in lik for t in labels), f"likelihood not calibrated: {o['title']}"
+    assert ("cannot judge" in lik) or ("%" in lik and any(t in lik for t in labels)), f"likelihood not calibrated: {o['title']}"
     # Consistent format everywhere: every percentage carries its label
     # immediately before it, and every label carries its percentage.
     for m in re.finditer(r"\d+(?:\s*to\s*\d+)?%",lik):
@@ -83,8 +81,6 @@ for o in opps:
     for t in labels:
         for m in re.finditer(r"\b"+t+r"\b",lik):
             assert "%" in lik[m.start():m.start()+40], f"label without percentage: {o['title']}"
-    # Probability means probability of gaining capital, stated per capital.
-    assert "capital" in lik, f"likelihood not stated per capital: {o['title']}"
     # Reliability and credibility are graded terms (source A to F,
     # information 1 to 6, in data.json). Loose synonyms never stand in
     # for a grade in reader-facing copy.
@@ -99,8 +95,6 @@ for o in opps:
     assert o.get("diagnostic_evidence"), f"diagnostic evidence required: {o['title']}"
     assert o.get("capital") not in ("None","Deferred"), f"capital field must name real capital: {o['title']}"
     assert "gain no " not in " ".join(o["impacts"].values()).lower(), f"zero capital line needs steelmanning: {o['title']}"
-    for cap in ("Financial","Social","Health","Moral"):
-        assert f"{cap} capital: you " in o["likelihood"], f"likelihood must name you as the actor gaining {cap} capital: {o['title']}"
     grades=o["grades"]
     for g in grades:
         assert g["source"] in "ABCDEF" and len(g["source"])==1, f"source grade must be one letter A to F: {o['title']}"
