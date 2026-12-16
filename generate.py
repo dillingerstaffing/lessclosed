@@ -92,6 +92,15 @@ for o in opps:
     for word in ("reliable","reliability","credible","credibility","verified"):
         assert not re.search(r"\b"+word+r"\b",copy), f"ungraded {word} in copy: {o['title']}"
     assert o["confidence"].split()[0].strip(",;:") in ("low","medium","high"), f"confidence must start low, medium, or high: {o['title']}"
+    assert len(re.findall(r"\b(low|medium|high)\b", o["confidence"].lower()))==1, f"confidence must state one level only: {o['title']}"
+    claim_texts={c["text"] for c in o["claims"]}
+    assert all(gr["claim"] in claim_texts for gr in o["grades"]), f"every grade must quote a labeled claim verbatim: {o['title']}"
+    assert {c["text"] for c in o["claims"] if c["type"]=="assumption"} <= {a["text"] for a in o["assumptions"]}, f"claim assumption missing from register: {o['title']}"
+    assert o.get("diagnostic_evidence"), f"diagnostic evidence required: {o['title']}"
+    assert o.get("capital") not in ("None","Deferred"), f"capital field must name real capital: {o['title']}"
+    assert "gain no " not in " ".join(o["impacts"].values()).lower(), f"zero capital line needs steelmanning: {o['title']}"
+    for cap in ("Financial","Social","Health","Moral"):
+        assert f"{cap} capital: you " in o["likelihood"], f"likelihood must name you as the actor gaining {cap} capital: {o['title']}"
     grades=o["grades"]
     for g in grades:
         assert g["source"] in "ABCDEF" and len(g["source"])==1, f"source grade must be one letter A to F: {o['title']}"
@@ -107,7 +116,8 @@ for dec in order:
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
+<div class="fact"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
+<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
 
 """
@@ -150,7 +160,7 @@ def og_image(o,path):
     for line in title_lines:
         dr.text((60,y),line,font=font(title_sz,True),fill="black"); y+=int(title_sz*1.23)
     y+=10; dr.line([60,y,W-60,y],fill="black",width=2); y+=16
-    top=[("Probability",o['likelihood']+" Confidence: "+o['confidence']+".")]
+    top=[("Likelihood",o['likelihood']+" Confidence: "+o['confidence']+".")]
     caps=list(o['impacts'].items())
     # Probability and confidence full width, four capitals in a 2 by 2 grid.
     # Auto-fit: shrink until everything ends above the footer rule at 556.
@@ -180,11 +190,19 @@ def og_image(o,path):
             draw_block(60+c*540,row_y,cap_lines[r*2+c])
         y=row_y+max(len(cap_lines[r*2]),len(cap_lines[r*2+1]))*lh+10
     dr.line([60,560,W-60,560],fill=(220,220,220),width=1)
-    act=f"Act: {o['url'].split('/')[2]}"
     src=f"Source: {o['sourced_from']}"
-    assert 60+dr.textlength(src,font=font(24))+20 < W-60-dr.textlength(act,font=font(24,True)), f"preview footer overlap: {o['title']}"
-    dr.text((60,572),src,font=font(24),fill=(110,110,110))
-    dr.text((W-60-dr.textlength(act,font=font(24,True)),572),act,font=font(24,True),fill="black")
+    full_act="Act: "+o['url'].split('://',1)[1].rstrip('/')
+    act=full_act
+    for fsz in (24,21,18):
+        if 60+dr.textlength(src,font=font(fsz))+20 < W-60-dr.textlength(act,font=font(fsz,True)): break
+    else:
+        act=f"Act: {o['url'].split('/')[2]}"
+        for fsz in (24,21,18,16):
+            if 60+dr.textlength(src,font=font(fsz))+20 < W-60-dr.textlength(act,font=font(fsz,True)): break
+        else:
+            raise AssertionError(f"preview footer overlap: {o['title']}")
+    dr.text((60,572),src,font=font(fsz),fill=(110,110,110))
+    dr.text((W-60-dr.textlength(act,font=font(fsz,True)),572),act,font=font(fsz,True),fill="black")
     img.save(path)
 for o in opps:
     def sent(x): return x.rstrip().rstrip(".")+"."
@@ -200,8 +218,12 @@ for o in opps:
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager">
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}">
+<meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}a[target="_blank"]::after{{content:" \2197";font-size:.8em;color:#6f6f6f}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#f7931a;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{grid-template-columns:104px 1fr;gap:12px}}main{{padding:36px 20px 72px}}}}a[target="_blank"]::after{{content:" \2197";font-size:.8em;color:#6f6f6f}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
@@ -211,7 +233,8 @@ for o in opps:
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
-<p><button class="copylink" type="button" onclick="navigator.clipboard.writeText(location.href).then(function(){{this.textContent='copied'}}.bind(this))">copy link</button></p>
+<p><button class="copylink" type="button" id="copylink">copy link</button></p>
+<script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main></body></html>"""
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
@@ -222,11 +245,13 @@ redirects={
  "build-one-private-7-7-deployment-then-sell-it-to-privacy-bound-businesses":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
  "generic-hosted-inference-for-open-models":"do-not-start-a-business-selling-access-to-open-models-by-the-token",
  "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe",
- "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
+ "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
- "tell-congress-to-keep-ai-open":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
+ "tell-congress-to-keep-ai-open":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "molmo3-fully-open-claim":"check-molmo3-files-before-you-repeat-the-fully-open-claim",
- "watch-their-policy-tracker-instead-of-building-your-own":"watch-the-osaidefense-policy-tracker-instead-of-building-your-own",
+ "watch-their-policy-tracker-instead-of-building-your-own":"check-the-osaidefense-policy-tracker-before-you-build-your-own",
+ "oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
+ "watch-the-osaidefense-policy-tracker-instead-of-building-your-own":"check-the-osaidefense-policy-tracker-before-you-build-your-own",
  "openeurollm-prelude-9b-auditable-fine-tuning-base":"wait-for-openeurollm-prelude-9b-final-data-and-chat-version",
  "run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
 }
@@ -236,7 +261,7 @@ for old,new in redirects.items():
     assert old not in current, f"redirect source is a live slug: {old}"
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
     target=f"https://lessclosed.com/opportunity/{new}/"
-    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Less Closed</title><link rel="canonical" href="{target}"><meta property="og:url" content="{target}"><meta property="og:image" content="{target}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{target}og.png"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
+    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="This opportunity moved to a new address on Less Closed."><link rel="canonical" href="{target}"><meta property="og:title" content="Less Closed"><meta property="og:description" content="This opportunity moved to a new address on Less Closed."><meta property="og:url" content="{target}"><meta property="og:image" content="{target}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="This opportunity moved to a new address on Less Closed."><meta name="twitter:image" content="{target}og.png"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
     stale=p/"og.png"
     if stale.exists(): stale.unlink()
 pathlib.Path("index.html").write_text(out)
