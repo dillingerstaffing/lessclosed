@@ -251,6 +251,10 @@ def og_image(o,path):
     img.save(path)
 descs={}
 for o in opps:
+    # Provenance on the share page is this card's own evidence, never a
+    # leftover from the index loop.
+    ev=o.get("evidence",{})
+    ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
     def sent(x): return x.rstrip().rstrip(".")+"."
     # Source and act location come first, so a truncated text preview still
     # shows both. Decision and title ride in og:title and twitter:title.
@@ -277,11 +281,10 @@ for o in opps:
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
-<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
+<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; evidence: <a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
 <p>{esc(o['why'])}</p>
 <div class="row"><b>Likelihood</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-<div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} +</summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
