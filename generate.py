@@ -26,7 +26,7 @@ for m in d["models"]:
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row" id="model-{slug(m["name"])}"><div class="name">{esc(m["name"])} <button class="copylink" data-anchor="model-{slug(m["name"])}" type="button">copy link</button><span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
-''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '') if scs else '')(by_model.get(m["name"], [])) + '''</div>
+''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '</details>') if scs else '')(by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
@@ -68,7 +68,7 @@ for o in opps:
     assert isinstance(o["grades"],list) and len(o["grades"])>=2, f"grades must be per claim, at least two claims: {o['title']}"
     assert all(g.get("claim") for g in o["grades"]), f"every grade names its claim: {o['title']}"
     assert o.get("claims") and all(c.get("type") in ("fact","judgment","assumption") and c.get("text") for c in o["claims"]), f"claims need fact, judgment, or assumption labels: {o['title']}"
-    assert len(o.get("hypotheses",[]))>=2, f"two competing hypotheses required: {o['title']}"
+    assert len(o.get("hypotheses",[]))==2, f"two competing hypotheses required: {o['title']}"
     assert o.get("assumptions") and all(a.get("text") and a.get("test") and a.get("review_date") for a in o["assumptions"]), f"assumptions need text, test, review date: {o['title']}"
     assert any(x in o["reroute_if"] for x in ("Exploit","Ensure","Share","Ignore")), f"reroute must name a destination decision: {o['title']}"
     assert len(o["indicators"])>=2, f"at least two indicators: {o['title']}"
@@ -93,7 +93,7 @@ for o in opps:
     assert not re.search(r"\b(almost certain|very likely|likely|even chance|unlikely|very unlikely|remote)\b[^.]{0,40}%",o["why"].lower()), f"calibrated estimate in why competes with likelihood: {o['title']}"
     band=re.search(r"\b(almost certain|very likely|even chance|very unlikely|unlikely|likely|remote)\b[^%]{0,20}?(\d+)%",lik)
     assert band, f"likelihood label and percentage not paired: {o['title']}"
-    bands={"almost certain":(95,100),"very likely":(80,94),"likely":(60,79),"even chance":(40,59),"unlikely":(20,39),"very unlikely":(5,19),"remote":(0,5)}
+    bands={"almost certain":(95,99),"very likely":(80,94),"likely":(60,79),"even chance":(40,59),"unlikely":(20,39),"very unlikely":(5,19),"remote":(0,5)}
     lo,hi=bands[band.group(1)]
     assert lo<=int(band.group(2))<=hi, f"likelihood label does not match its percentage band: {o['title']}"
     assert "based on" in o["confidence"].lower(), f"confidence must name its source: {o['title']}"
@@ -109,6 +109,11 @@ for o in opps:
     assert [gr["claim"] for gr in o["grades"]]==[c["text"] for c in o["claims"]], f"every labeled claim needs exactly one grade, in order: {o['title']}"
     assert {c["text"] for c in o["claims"] if c["type"]=="assumption"} <= {a["text"] for a in o["assumptions"]}, f"claim assumption missing from register: {o['title']}"
     assert o.get("diagnostic_evidence"), f"diagnostic evidence required: {o['title']}"
+    assert o["question_type"] in ("descriptive","explanatory","estimative","warning"), f"question type must be labeled: {o['title']}"
+    if o["decision"] in ("Ensure","Share"):
+        assert f"{o['decision']} step" in o["likelihood"], f"likelihood must name the routed step: {o['title']}"
+    assert " you " in " "+o["likelihood"].lower()+" ", f"likelihood needs a named actor: {o['title']}"
+    assert [a["text"] for a in o["assumptions"]]==[c["text"] for c in o["claims"] if c["type"]=="assumption"], f"register must match labeled assumptions in order: {o['title']}"
     assert o.get("capital") not in ("None","Deferred"), f"capital field must name real capital: {o['title']}"
     assert "gain no " not in " ".join(o["impacts"].values()).lower(), f"zero capital line needs steelmanning: {o['title']}"
     grades=o["grades"]
@@ -122,6 +127,7 @@ for o in opps:
         assert g.get("source_name") and g["source_name"] not in ("judgment from the cited source","assumption, tested in the register"), f"grade must name its source: {o['title']}"
         if c["type"]=="assumption":
             assert (g["source"],g["information"])==("F","6"), f"assumption with no source grades F/6: {o['title']}"
+            assert g["source_name"]=="no source, analyst assumption in the register", f"assumption source name: {o['title']}"
     assert any(c["type"]=="judgment" and c["text"]==o["likelihood"] for c in o["claims"]), f"likelihood must be a labeled judgment claim: {o['title']}"
     for lnk in o.get("links",[]):
         assert lnk.get("label") and lnk.get("url","").startswith("https://"), f"link needs label and https url: {o['title']}"
@@ -156,7 +162,8 @@ legend = "".join(
   + (f' <a href="{esc(v["source"]["url"])}" target="_blank" rel="noopener">{esc(v["source"]["label"])}</a>' if "source" in v else "")
   + "</span></div>" for v in defs.values())
 n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
-legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
+n_weights = sum(1 for m in d['models'] if m.get('class')=='open weights')
+legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are fully open source at 7/7 and rebuildable. {n_weights} more rows are open weights at 6/7, a subset of open source, with no rebuild. The seventh dot is the rebuild difference.</span></div>'
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
        .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{OPPCOUNT}}", str(len(opps))))
@@ -277,15 +284,15 @@ for o in opps:
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#c2410c;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#c2410c}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.script{{border-top:1px solid #e6e6e6}}.script summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#c2410c;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#c2410c}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.script{{border-top:1px solid #e6e6e6}}.script summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;color:#c2410c;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;list-style:none}}.script summary::-webkit-details-marker{{display:none}}.script[open] summary span{{transform:rotate(45deg)}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
-<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; evidence: <a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
+<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <p>{esc(o['why'])}</p>
 <div class="row"><b>Likelihood</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-{''.join(f'<details class="script"><summary>Call script: {esc(k)} +</summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
+{''.join(f'<details class="script"><summary>Call script: {esc(k)} <span>+</span></summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
 <p><button class="copylink" type="button" id="copylink">copy link</button></p>
@@ -309,13 +316,24 @@ redirects={
  "oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "watch-the-osaidefense-policy-tracker-instead-of-building-your-own":"check-the-osaidefense-policy-tracker-before-you-build-your-own",
  "openeurollm-prelude-9b-auditable-fine-tuning-base":"wait-for-openeurollm-prelude-9b-final-data-and-chat-version",
+ "ask-your-representative-to-support-h-r-10152-the-open-source-ai-leadership-act":"",
+ "run-cohere-transcribe-2-locally-under-apache-2-0-and-keep-transcription-private":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
+ "run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
+ "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
+ "run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
 }
 current={slug(o['title']) for o in opps}
 by_slug={slug(o['title']):o for o in opps}
 for old,new in redirects.items():
-    assert new in current, f"redirect target missing: {new}"
+    assert new in current or new=="", f"redirect target missing: {new}"
     assert old not in current, f"redirect source is a live slug: {old}"
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
+    if new=="":
+        p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
+        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/og-main-{len(opps)}.png"><meta name="twitter:card" content="summary_large_image"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/"></head><body><p><a href="https://lessclosed.com/">All opportunities.</a></p></body></html>')
+        stale=p/"og.png"
+        if stale.exists(): stale.unlink()
+        continue
     target=f"https://lessclosed.com/opportunity/{new}/"
     tgt=by_slug[new]
     # Redirect previews carry the target card in full: decision, title,
@@ -324,6 +342,8 @@ for old,new in redirects.items():
     (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{thead}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og.png"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
     stale=p/"og.png"
     if stale.exists(): stale.unlink()
+dirs={p.name for p in pathlib.Path("opportunity").iterdir() if p.is_dir()}
+assert dirs==current|set(redirects), f"opportunity directories must be live slugs or listed redirects: {dirs^(current|set(redirects))}"
 # Main preview stays in sync: its filename carries the opportunity count,
 # so adding or removing a card fails here until a matching preview exists.
 assert f"og-main-{len(opps)}.png" in out, "main preview image filename does not match opportunity count"
