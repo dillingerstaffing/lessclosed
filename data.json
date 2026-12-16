@@ -442,10 +442,10 @@
   ],
   "opportunities": [
     {
-      "title": "Oppose ID checks for model downloads (TRACE Act, H.R. 11301)",
+      "title": "Oppose ID registration for covered model downloads (TRACE Act, H.R. 11301)",
       "decision": "Ensure",
-      "capital": "Moral, then Social bridging, then Financial",
-      "why": "Registration gates distribution. Contacting lawmakers now raises the chance the right survives.",
+      "capital": "Moral, then Financial",
+      "why": "If this bill passes, platforms must check your ID before you download covered models. Contacting your representative now makes that less likely.",
       "url": "https://osaidefense.org/take-action/find-your-representatives/",
       "evidence": {
         "primary": true,
@@ -454,7 +454,7 @@
       },
       "date": "2026-12-16",
       "question_type": "warning",
-      "likelihood": "15-30% reintroduced in 2027; under 10% enacted",
+      "likelihood": "Our estimate, no track record yet: 15 to 30% chance it returns in January 2027, under 10% chance it becomes law in 2027. Bipartisan sponsors raise the odds. Congress ending January 3 lowers them.",
       "confidence": "medium",
       "grades": {
         "source": "A/B",
@@ -470,12 +470,12 @@
         "Financial": "You keep downloading and redistributing covered models in 2027 without showing ID or paying compliance costs. How much money that saves you depends on your model income, which we do not know. Acting costs you about 2 minutes: contact your representative and ask them to oppose the bill. Do it before Congress reintroduces it in January 2027.",
         "Social": "You will not meet anyone new by doing this. You only meet people if you join their forum and talk there.",
         "Health": "None.",
-        "Moral": "You did the right thing before anyone forced the issue. Your representative knows where you stand. So do the people who share this value with you."
+        "Moral": "You acted before anyone forced the issue. Your representative knows where you stand. Nobody else knows unless you tell them."
       },
       "sourced_from": "osaidefense.org action center; sponsor release"
     },
     {
-      "title": "Run Qwen4-35B-A3B locally, Apache 2.0, no ceiling",
+      "title": "Run Qwen4-35B-A3B locally, Apache 2.0, sell it if you want",
       "decision": "Exploit",
       "capital": "Financial",
       "why": "Open weights, not open source. Replace per-token spend or ship a feature without permission.",
@@ -498,7 +498,7 @@
       ],
       "reroute_if": "License terms change: regrade before further use.",
       "impacts": {
-        "Financial": "You stop paying per-token API prices (hosted rate reported $0.06/$0.36 per 1M tokens) for workloads moved local today, on 24 to 32GB hardware. Apache 2.0 lets you sell access, no ceiling.",
+        "Financial": "You stop paying per-token API prices for work you move to your own machine today. You pay for electricity and setup time instead. If your API bill is small, you may save nothing. Apache 2.0 lets you sell access with no revenue limit.",
         "Social": "None.",
         "Health": "None.",
         "Moral": "None. This model is open weights only. Its training data is secret, so using it does not help fully open source AI."
@@ -508,8 +508,8 @@
     {
       "title": "OpenEuroLLM Prelude 9B: auditable fine-tuning base",
       "decision": "Ignore",
-      "capital": "Financial, Moral",
-      "why": "Weights, code, logs, and data catalogue published. No action until annealing data and an instruct version land.",
+      "capital": "Deferred",
+      "why": "You can download the weights and see most of what it trained on. You cannot yet download the final training data or a chat-ready version, so you cannot rebuild it exactly or use it as an assistant today.",
       "url": "https://huggingface.co/openeurollm/prelude-base",
       "evidence": {
         "primary": true,
@@ -518,7 +518,7 @@
       },
       "date": "2026-12-16",
       "question_type": "estimative",
-      "likelihood": "Instruct version and annealing data pending",
+      "likelihood": "No release date published as of 2026-12-16. We check monthly.",
       "confidence": "high that the gap exists today",
       "grades": {
         "source": "A",
@@ -530,18 +530,18 @@
       ],
       "reroute_if": "Both indicators fire: re-route to Exploit or Ensure.",
       "impacts": {
-        "Financial": "Zero until instruct version and annealing data publish. Revisit that date.",
+        "Financial": "Zero today. Revisit when the chat-ready version and final data publish.",
         "Social": "None.",
         "Health": "None.",
-        "Moral": "Zero today. When the data lands, using Prelude rewards the consortium that published its training."
+        "Moral": "Zero today. If the missing data publishes, using and citing Prelude gives the consortium users and credit, which helps them fund the next model."
       },
       "sourced_from": "OpenEuroLLM model card"
     },
     {
-      "title": "Build one private 7/7 deployment, then sell it to privacy-bound businesses",
+      "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
       "decision": "Ensure",
       "capital": "Financial, Social bridging",
-      "why": "Confidential documents cannot leave the building. One reference deployment makes the offer sellable; the Ticino precedent proves the need, not your conversion.",
+      "why": "Build it once for a real client and you can show the next client. Ticino proves clients need this. It does not prove they will buy from you.",
       "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
       "evidence": {
         "primary": true,
@@ -550,7 +550,7 @@
       },
       "date": "2026-12-16",
       "question_type": "explanatory",
-      "likelihood": "One public precedent; no client in hand",
+      "likelihood": "Conversion odds unknown. That unknown is the risk you are buying down by building the reference.",
       "confidence": "low for conversion, medium for demand",
       "grades": {
         "source": "C",
@@ -562,18 +562,18 @@
       ],
       "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore.",
       "impacts": {
-        "Financial": "First reference, then fees: comparable vendors publish $3,500 to $7,500 deployment, $1,000 to $3,000/mo operations. No revenue until one privacy-bound client signs.",
-        "Social": "One signed client who lets you name them gives you a way into their whole sector. Until then, you have no reference.",
+        "Financial": "Other vendors publish $3,500 to $7,500 for deployment and $1,000 to $3,000 a month for operations. Those are their prices, not yours. You earn nothing until one client signs.",
+        "Social": "One named client makes the next sale in that sector easier. It does not open the whole sector.",
         "Health": "None.",
         "Moral": "A client trusted you with confidential documents and let you say so publicly. That trust is the asset."
       },
       "sourced_from": "CSCS Ticino report; vendor pricing"
     },
     {
-      "title": "NLnet CodeSupply grant, 5,000 to 50,000 EUR, deadline 2027-01-03",
+      "title": "NLnet grant for open source supply-chain tools: send it to a team in Europe",
       "decision": "Share",
       "capital": "Financial, Social bridging",
-      "why": "Share with a European-dimension team: at least 60% of funds to Horizon Europe-eligible people, or exceptional quality from outside. Proposal must be human-written; generative AI cannot write it or produce funded artifacts.",
+      "why": "Send this to a team where most of the money goes to people in Europe. NLnet requires that. A human must write the proposal. AI cannot write it or build the funded work.",
       "url": "https://nlnet.nl/codesupply/eligibility/",
       "evidence": {
         "primary": true,
@@ -582,7 +582,7 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Deadline 2027-01-03 12:00 CET",
+      "likelihood": "Winning odds unknown. NLnet does not publish them. The deadline is certain: January 3, 2027 at noon CET.",
       "confidence": "high on terms; award odds unknown",
       "grades": {
         "source": "A",
@@ -595,17 +595,17 @@
       "reroute_if": "European team in place: Ensure. No team by deadline: Ignore.",
       "impacts": {
         "Financial": "5,000 to 50,000 EUR to the eligible European-dimension team, not to you. Deadline 2027-01-03.",
-        "Social": "The team you send this to joins NLnet's funded network. You get credit only if they say you sent them.",
+        "Social": "If the team wins, they join NLnet's funded network. You get credit only if they say you sent them. If they lose, nothing happens.",
         "Health": "None.",
-        "Moral": "You sent the money to someone who can legally take it instead of grabbing it yourself. That is keeping faith."
+        "Moral": "You passed the grant to someone who can actually win it instead of wasting it. Small act, honestly sized."
       },
       "sourced_from": "NLnet CodeSupply pages"
     },
     {
-      "title": "Generic hosted inference for open models",
+      "title": "Do not start a business selling access to open models by the token",
       "decision": "Ignore",
       "capital": "None",
-      "why": "Subsidized public infrastructure sets the price. No payer path for a small operator.",
+      "why": "A public utility already sells this at $0.10 per million tokens. Customers will not pay you more for the same thing. You keep the hardware bill.",
       "url": "https://platform.publicai.co/models",
       "evidence": {
         "primary": true,
@@ -614,7 +614,7 @@
       },
       "date": "2026-12-16",
       "question_type": "explanatory",
-      "likelihood": "Margin near zero at $0.10 per 1M tokens",
+      "likelihood": "You will probably lose money, unless your GPU and your time are free.",
       "confidence": "high on posted price",
       "grades": {
         "source": "A",
@@ -626,7 +626,7 @@
       ],
       "reroute_if": "Either indicator fires: re-route as an add-on to private deployment, never standalone.",
       "impacts": {
-        "Financial": "Negative: at $0.10 per 1M input tokens, GPU and support costs exceed revenue for a small operator.",
+        "Financial": "At $0.10 per million tokens, one billion tokens earns you $100 before costs. One rented GPU costs more than that per month. The math does not close.",
         "Social": "None.",
         "Health": "None.",
         "Moral": "None."
@@ -637,7 +637,7 @@
       "title": "Molmo3 fully-open claim",
       "decision": "Share",
       "capital": "Moral",
-      "why": "Weights are Apache 2.0. Delegate verification to Ai2 and the community: publish the data and training code, or the fully-open claim stays receipt-pending.",
+      "why": "Ai2 says Molmo3 is fully open. The weights download today. The training data and code do not. Send this to anyone repeating the fully-open claim and ask them to show you the download links.",
       "url": "https://allenai.org/blog/molmo3",
       "evidence": {
         "primary": true,
@@ -646,7 +646,7 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Data and training code announced, not yet downloadable at last check",
+      "likelihood": "Ai2 will probably publish the data and code. They announced both. As of 2026-12-11, neither downloads. Recheck before you repeat the claim.",
       "confidence": "medium; last check 2026-12-11",
       "grades": {
         "source": "A",
@@ -658,8 +658,8 @@
       ],
       "reroute_if": "Artifacts download and licenses clear: regrade as open source. Still missing at next check: keep Share.",
       "impacts": {
-        "Financial": "Zero until training data and code download.",
-        "Social": "Readers see that we checked before repeating the claim. Nobody owes you anything for it unless they respond.",
+        "Financial": "You earn nothing from the fully-open claim until the data and code download. The weights alone you can already use.",
+        "Social": "People who read this see you checked the files first. That only becomes a relationship if someone replies.",
         "Health": "None.",
         "Moral": "You checked the actual files before repeating a claim. People who value that will trust your next claim more."
       },
