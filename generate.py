@@ -3,6 +3,7 @@
 Edit data.json, run: python3 generate.py"""
 import json, pathlib, html, re
 def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+def act_label(u): return u[7:] if u.startswith("mailto:") else u.split("://",1)[1].rstrip("/")
 d = json.loads(pathlib.Path("data.json").read_text())
 s, qs = d["site"], d["questions"]
 def esc(x): return html.escape(str(x))
@@ -153,7 +154,7 @@ for dec in order:
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="more script"><summary>Call script: {esc(k)} <span>+</span></summary><div class="fact"><span>{esc(v)}</span></div></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
-<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a></span></div>
+<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(act_label(o['url']))}</a></span></div>
 <a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a>
 </div>
 
@@ -245,7 +246,7 @@ def og_image(o,path):
         dr.text((x+dr.textlength(lab,font=font(fsz,True)),yy),val,font=font(fsz),fill=fill)
     def labeled_w(lab,val,fsz):
         return dr.textlength(lab,font=font(fsz,True))+dr.textlength(val,font=font(fsz))
-    src_val=o['sourced_from']; act_val=o['url'].split('://',1)[1].rstrip('/')
+    src_val=o['sourced_from']; act_val=act_label(o['url'])
     for fsz in (24,21,18):
         if 60+labeled_w("Source: ",src_val,fsz)+20 < W-60-labeled_w("Act: ",act_val,fsz): break
     else:
@@ -350,6 +351,28 @@ for old,new in redirects.items():
     if stale.exists(): stale.unlink()
 dirs={p.name for p in pathlib.Path("opportunity").iterdir() if p.is_dir()}
 assert dirs==current|set(redirects), f"opportunity directories must be live slugs or listed redirects: {dirs^(current|set(redirects))}"
+# Main preview is rendered from data.json, so its count and decision
+# counts can never go stale at the same total. Stale count files go away.
+def og_main(path):
+    from collections import Counter
+    counts=Counter(o["decision"] for o in opps)
+    W,H=1200,630
+    img=Image.new("RGB",(W,H),"white"); dr=ImageDraw.Draw(img)
+    def font(sz,bold=False):
+        p="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+        return ImageFont.truetype(p,sz)
+    dr.ellipse([60,60,108,108],fill=(194,65,12))
+    dr.text((128,62),"lessclosed.",font=font(44,True),fill="black")
+    dr.text((60,215),f"{len(opps)} opportunities",font=font(84,True),fill="black")
+    dr.text((60,340),"Gain financial, social, health,",font=font(46),fill=(70,70,70))
+    dr.text((60,402),"and moral capital",font=font(46),fill=(70,70,70))
+    dr.line([60,505,W-60,505],fill="black",width=2)
+    dr.text((60,525),f"Exploit {counts['Exploit']}   Ensure {counts['Ensure']}   Share {counts['Share']}   Ignore {counts['Ignore']}",font=font(38,True),fill=(194,65,12))
+    dr.text((60,580),"Protect the right to create, use, and distribute open source AI.",font=font(28),fill=(110,110,110))
+    img.save(path)
+og_main(pathlib.Path(f"og-main-{len(opps)}.png"))
+for stale in pathlib.Path(".").glob("og-main-*.png"):
+    if stale.name!=f"og-main-{len(opps)}.png": stale.unlink()
 # Main preview stays in sync: its filename carries the opportunity count,
 # so adding or removing a card fails here until a matching preview exists.
 assert f"og-main-{len(opps)}.png" in out, "main preview image filename does not match opportunity count"

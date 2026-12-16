@@ -50,8 +50,8 @@ h2 span{letter-spacing:0;text-transform:none;font-weight:400;margin-left:auto}
 .row:target{background:#fff7ec;box-shadow:-24px 0 0 #fff7ec,24px 0 0 #fff7ec}
 .copylink{background:none;border:none;color:#6f6f6f;font:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:10px 4px;min-height:44px;cursor:pointer;vertical-align:middle}
 .copylink:hover{color:var(--acc)}
-.row{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:36px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.name{font-size:28px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:36px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.name{min-width:0;overflow-wrap:anywhere;font-size:28px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
 .name .co{display:block;font-size:14px;font-weight:400;color:var(--dim);margin-top:4px;letter-spacing:0}
 .score{font-size:56px;font-weight:200;letter-spacing:-.04em;line-height:1;text-align:right;font-variant-numeric:tabular-nums}
 .score small{color:var(--dim);font-size:18px;font-weight:300}
