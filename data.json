@@ -728,6 +728,38 @@
         "label": "osaidefense.org"
       },
       "date": "2026-12-16"
+    },
+    {
+      "title": "Seed open models so they stay downloadable",
+      "decision": "Ensure",
+      "why": "Pirate Face lists open models as torrents. You keep a copy on your machine and share it with anyone downloading. If the original host removes a model, your copy keeps it available. Only seed models whose license allows sharing.",
+      "likelihood": "The tool works today and needs no account. Whether the swarm stays alive depends on seeders like you.",
+      "confidence": "medium",
+      "question_type": "warning",
+      "grades": {
+        "source": "B",
+        "information": "2"
+      },
+      "indicators": [
+        "swarm dies",
+        "host pressure"
+      ],
+      "reroute_if": "Seeding becomes legally risky",
+      "capital": "Moral, Social bonding",
+      "impacts": {
+        "Financial": "Costs you disk space and bandwidth. Earns nothing directly. It protects models you may later sell work on.",
+        "Social": "Bonding with people who preserve open models. A public handle makes you known as a reliable seeder.",
+        "Health": "None.",
+        "Moral": "You spend your own resources so strangers keep access. That is keeping faith with the right this site protects."
+      },
+      "sourced_from": "pirateface.co",
+      "url": "https://pirateface.co/how-it-works",
+      "evidence": {
+        "primary": true,
+        "url": "https://pirateface.co/how-it-works",
+        "label": "Pirate Face"
+      },
+      "date": "2026-12-16"
     }
   ],
   "capital_definitions": {
