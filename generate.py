@@ -105,7 +105,7 @@ for dec in order:
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
+<div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
@@ -188,7 +188,7 @@ def og_image(o,path):
     img.save(path)
 for o in opps:
     def sent(x): return x.rstrip().rstrip(".")+"."
-    desc=f"{o['decision']}: {sent(o['why'])} Probability: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])} Source: {sent(o['sourced_from'])}"
+    desc=f"{o['decision']}: {sent(o['why'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])} Source: {sent(o['sourced_from'])}"
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -206,7 +206,7 @@ for o in opps:
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
 <p>{esc(o['why'])}</p>
-<div class="row"><b>Probability</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
+<div class="row"><b>Likelihood</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
