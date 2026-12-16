@@ -26,7 +26,7 @@ for m in d["models"]:
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row" id="model-{slug(m["name"])}"><div class="name">{esc(m["name"])} <button class="copylink" data-anchor="model-{slug(m["name"])}" type="button">copy link</button><span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
-<div class="ev">{ev_html}</div>''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '') if scs else '')(by_model.get(m["name"], [])) + '''</div>
+''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '') if scs else '')(by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
@@ -40,7 +40,7 @@ if showcases:
         items += f'''<div class="row" id="showcase-{slug(sc["title"])}"><div class="name"><button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button> <a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
 <div class="fact"><span>{esc(sc["problem"])}</span></div>
 <div class="fact"><span><b>{esc(sc["outcome"])}</b></span></div>
-<div class="ev">{ev_html}</div></div>
+</div>
 
 '''
     sc_html = f'<h2 id="showcases">Showcases <button class="copylink" data-anchor="showcases" type="button">copy link</button></h2>\n{items}'
@@ -142,11 +142,11 @@ for dec in order:
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
+<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 {''.join(f'<details class="more script"><summary>Call script: {esc(k)} <span>+</span></summary><div class="fact"><span>{esc(v)}</span></div></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a> &middot; <a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a></span></div>
-<div class="ev">{ev_html}</div></div>
+</div>
 
 """
 defs = d["definitions"]
@@ -278,7 +278,7 @@ for o in opps:
 <h1>{esc(o['title'])}</h1>
 <p>{esc(o['why'])}</p>
 <div class="row"><b>Likelihood</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
-<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
+<div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} +</summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
