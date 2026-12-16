@@ -45,6 +45,11 @@ if showcases:
 '''
     sc_html = f'<h2 id="showcases">Showcases <button class="copylink" data-anchor="showcases" type="button">copy link</button></h2>\n{items}'
 opps=d.get("opportunities",[])
+# Duplicate gate: same act link means same action, so it is one opportunity.
+act_urls=[o["url"] for o in opps]
+assert len(act_urls)==len(set(act_urls)), "duplicate opportunity: two cards share one act link"
+titles=[o["title"] for o in opps]
+assert len(titles)==len(set(titles)), "duplicate opportunity title"
 order=["Exploit","Ensure","Share","Ignore"]
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
 opp_html=""
@@ -57,7 +62,23 @@ for o in opps:
     # is its own field and its own row everywhere. Grades are never collapsed:
     # one source grade (A to F) and one information grade (1 to 6) per claim.
     lik=o["likelihood"].lower()
-    assert ("cannot judge" in lik) or ("%" in lik and any(t in lik for t in ("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote"))), f"likelihood not calibrated: {o['title']}"
+    labels=("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote")
+    assert ("cannot judge" in lik) or ("%" in lik and any(t in lik for t in labels)), f"likelihood not calibrated: {o['title']}"
+    # Consistent format everywhere: every percentage carries its label
+    # immediately before it, and every label carries its percentage.
+    for m in re.finditer(r"\d+(?:\s*to\s*\d+)?%",lik):
+        assert any(t in lik[max(0,m.start()-40):m.start()] for t in labels), f"percentage without label: {o['title']}"
+    for t in labels:
+        for m in re.finditer(r"\b"+t+r"\b",lik):
+            assert "%" in lik[m.start():m.start()+40], f"label without percentage: {o['title']}"
+    # Probability means probability of gaining capital, stated per capital.
+    assert "capital" in lik, f"likelihood not stated per capital: {o['title']}"
+    # Reliability and credibility are graded terms (source A to F,
+    # information 1 to 6, in data.json). Loose synonyms never stand in
+    # for a grade in reader-facing copy.
+    copy=" ".join([o["why"],o["likelihood"],o["confidence"]]+list(o["impacts"].values())).lower()
+    for word in ("reliable","reliability","credible","credibility","verified"):
+        assert not re.search(r"\b"+word+r"\b",copy), f"ungraded {word} in copy: {o['title']}"
     assert o["confidence"].split()[0] in ("low","medium","high"), f"confidence must start low, medium, or high: {o['title']}"
     grades=o["grades"] if isinstance(o["grades"],list) else [o["grades"]]
     for g in grades:
@@ -137,7 +158,8 @@ def og_image(o,path):
     dr.text((W-60-dr.textlength(act,font=font(24,True)),572),act,font=font(24,True),fill="black")
     img.save(path)
 for o in opps:
-    desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']} Confidence: {o['confidence']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
+    def sent(x): return x.rstrip().rstrip(".")+"."
+    desc=f"{o['decision']}: {sent(o['why'])} Probability: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])} Source: {sent(o['sourced_from'])}"
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -173,6 +195,7 @@ redirects={
  "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe",
  "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want",
+ "tell-congress-to-keep-ai-open":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
 }
 current={slug(o['title']) for o in opps}
 for old,new in redirects.items():
