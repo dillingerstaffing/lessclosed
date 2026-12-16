@@ -173,5 +173,23 @@ for o in opps:
 </main></body></html>"""
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
     (p/"index.html").write_text(page); og_image(o,p/"og.png")
+# Old slugs from renamed titles redirect to the current page, so an old
+# shared link never shows superseded copy or an old preview.
+redirects={
+ "build-one-private-7-7-deployment-then-sell-it-to-privacy-bound-businesses":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
+ "generic-hosted-inference-for-open-models":"do-not-start-a-business-selling-access-to-open-models-by-the-token",
+ "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe",
+ "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301",
+ "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want",
+}
+current={slug(o['title']) for o in opps}
+for old,new in redirects.items():
+    assert new in current, f"redirect target missing: {new}"
+    assert old not in current, f"redirect source is a live slug: {old}"
+    p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
+    target=f"https://lessclosed.com/opportunity/{new}/"
+    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Less Closed</title><link rel="canonical" href="{target}"><meta property="og:url" content="{target}"><meta property="og:image" content="{target}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{target}og.png"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
+    stale=p/"og.png"
+    if stale.exists(): stale.unlink()
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")
