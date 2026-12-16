@@ -307,6 +307,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "oppose-government-approval-for-open-source-ai-in-the-house-framework":"keep-open-source-ai-workable-in-the-house-framework",
  "build-one-private-7-7-deployment-then-sell-it-to-privacy-bound-businesses":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
  "generic-hosted-inference-for-open-models":"do-not-start-a-business-selling-access-to-open-models-by-the-token",
  "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"send-this-nlnet-supply-chain-grant-to-a-team-in-europe",
