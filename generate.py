@@ -80,23 +80,68 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 import textwrap
 def og_image(o,path):
-    img=Image.new("RGB",(1200,630),"white"); dr=ImageDraw.Draw(img)
-    try:
-        fb=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",44)
-        f=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",30)
-        fs=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",26)
-    except: fb=f=fs=ImageFont.load_default()
-    y=40
-    dr.text((60,y),o['decision'].upper(),font=fb,fill=(247,147,26)); y+=70
-    for line in textwrap.wrap(o['title'],34): dr.text((60,y),line,font=fb,fill="black"); y+=54
-    y+=10
-    lines=[f"Probability: {o['likelihood']}"]+[f"{k}: {v}" for k,v in o['impacts'].items()]
-    for t in lines:
-        for line in textwrap.wrap(t,62)[:2]:
-            if y<560: dr.text((60,y),line,font=fs,fill=(60,60,60)); y+=34
-        y+=6
-    dr.text((60,580),"lessclosed.com",font=f,fill="black")
+    W,H=1200,630
+    img=Image.new("RGB",(W,H),"white"); dr=ImageDraw.Draw(img)
+    def font(sz,bold=False):
+        p="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+        return ImageFont.truetype(p,sz)
+    # orange dot + wordmark
+    dr.ellipse([60,48,84,72],fill=(247,147,26))
+    dr.text((96,44),"lessclosed.",font=font(30,True),fill="black")
+    dr.text((W-60-dr.textlength(o['decision'].upper(),font=font(30,True)),44),o['decision'].upper(),font=font(30,True),fill=(247,147,26))
+    y=110
+    for line in textwrap.wrap(o['title'],30):
+        dr.text((60,y),line,font=font(44,True),fill="black"); y+=54
+    y+=14; dr.line([60,y,W-60,y],fill="black",width=2); y+=22
+    rows=[("Probability",o['likelihood'])]+[(k,v) for k,v in o['impacts'].items()]
+    # auto-fit: shrink until all rows fit above footer
+    for sz in (24,22,20,18,16):
+        lines=[]
+        for k,v in rows:
+            wrapped=textwrap.wrap(f"{k}: {v}",int(1000/(sz*0.58)))
+            lines.append((k,wrapped))
+        total=sum(len(w)*int(sz*1.28)+8 for k,w in lines)
+        if y+total<515: break
+    for k,wrapped in lines:
+        for i,line in enumerate(wrapped):
+            dr.text((60,y),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); y+=int(sz*1.28)
+        y+=8
+    dr.line([60,556,W-60,536],fill=(220,220,220),width=1)
+    dr.text((60,572),f"Source: {o['sourced_from']}",font=font(24),fill=(110,110,110))
+    act=f"Act: {o['url'].split('/')[2]}"
+    dr.text((W-60-dr.textlength(act,font=font(24,True)),572),act,font=font(24,True),fill="black")
     img.save(path)
+for o in opps:
+    for k in ("question_type","likelihood","confidence","grades","indicators","reroute_if"):
+        assert o.get(k), f"opportunity missing {k}: {o['title']}"
+for dec in order:
+    group=[o for o in opps if o["decision"]==dec]
+    if not group: continue
+    opp_html+=f'<h2 id="{dec.lower()}" data-dec="{dec}">{dec} <button class="copylink" data-anchor="{dec.lower()}" type="button">copy link</button> <span>{len(group)}</span></h2>\n'
+    for o in group:
+        ev=o.get("evidence",{})
+        ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
+        opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
+<div class="fact"><span>{esc(o['why'])}</span></div>
+<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
+{''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
+<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
+<div class="ev">{ev_html}</div></div>
+
+"""
+defs = d["definitions"]
+legend = "".join(
+  f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
+  + (f' <a href="{esc(v["source"]["url"])}">{esc(v["source"]["label"])}</a>' if "source" in v else "")
+  + "</span></div>" for v in defs.values())
+n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
+legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
+tpl = pathlib.Path("template.html").read_text()
+out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav))
+import os
+from PIL import Image, ImageDraw, ImageFont
+import textwrap
 for o in opps:
     desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
