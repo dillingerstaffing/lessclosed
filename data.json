@@ -553,7 +553,13 @@
           "label": "Contact your representative through osaidefense.org",
           "url": "https://osaidefense.org/take-action/find-your-representatives/"
         }
-      ]
+      ],
+      "scripts": {
+        "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about H.R. 11301, the TRACE Act. I build and use open source AI. This bill would make platforms check government ID before people download covered models. That burdens lawful American builders and pushes development overseas. Please oppose H.R. 11301 as written. Thank you.",
+        "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. A House bill, H.R. 11301, would require ID registration to download certain AI models. If it reaches the Senate, please oppose it. It restricts lawful access to open technology without stopping determined foreign actors. Thank you.",
+        "State legislator": "Hi, my name is [name] from [town]. I support open source AI and oppose ID registration for downloading models. Please keep state policy open for lawful builders and small businesses. Thank you.",
+        "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I do not work in tech, but I use open tools and I do not want to show government ID to download software. Please oppose H.R. 11301. Thank you."
+      }
     },
     {
       "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
