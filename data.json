@@ -4459,6 +4459,311 @@
      "source_name": "analyst judgment based on the Twilio Devpost hackathon page"
     }
    ]
+  },
+  {
+   "title": "Oppose the Frontier Model Visibility Act unless no order can delay a public model release",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Senators Jim Banks and Andy Kim introduced the Frontier Model Visibility Act on December 14, 2026. The sponsor release says the bill applies only to closed models and explicitly excludes open weight models. The draft text still leaves open weight model undefined, covers a company rather than one model, and lets Commerce issue a temporary order against providing access to a model. You read the bill page at osaidefense.org first, then you ask both of your senators to oppose the bill unless it adds one sentence: no order may prevent or delay the public release of model weights.",
+   "url": "https://osaidefense.org/policy-tracker/us-119-s-frontier-model-visibility/",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+    "label": "sponsor release"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org bill page and asking both of your senators to oppose the bill unless no order can delay a public model release.",
+   "confidence": "medium, based on the sponsor release and the osaidefense.org reading of the draft text, with the bill number still pending",
+   "hypotheses": [
+    "You and others persuade the sponsors to add a sentence that no order may prevent or delay the public release of model weights.",
+    "The bill moves as drafted and a temporary order can still reach a model before its weights are public."
+   ],
+   "assumptions": [
+    {
+     "text": "Your senators will hear a constituent concern about public model releases before any committee vote.",
+     "test": "You send the message through osaidefense.org and you keep the confirmation.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "diagnostic_evidence": "A changed draft with the public release sentence supports the first hypothesis. A committee markup without that sentence supports the second.",
+   "indicators": [
+    "OSAIDefense finishes its review of the bill",
+    "The bill gets a number and a committee",
+    "A changed draft adds the public release sentence"
+   ],
+   "reroute_if": "The sponsors add the public release sentence: move to Share and send the win to one builder. The bill moves as drafted: stay Ensure and call both senators again before the committee vote.",
+   "impacts": {
+    "Financial": "You protect the free model releases your work depends on. You keep building on models you can download without asking a company or an agency first.",
+    "Social": "You join the readers who track this bill at osaidefense.org. If one builder replies to your post, you build a bridging tie outside your usual circle.",
+    "Health": "You send one message today and stop checking the bill every night. You let the osaidefense.org tracker carry the watching for you.",
+    "Moral": "You defend creating, using, and distributing open source AI before a gap in the draft can close a public release. You act while the text can still change."
+   },
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Read the sponsor release",
+     "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+    }
+   ],
+   "sourced_from": "Banks sponsor release; action routed through osaidefense.org",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senators Jim Banks and Andy Kim introduced the Frontier Model Visibility Act, and the sponsor release says it applies only to closed models and explicitly excludes open weight models."
+    },
+    {
+     "type": "fact",
+     "text": "The osaidefense.org reading of the draft says open weight model is undefined, coverage runs by company, and a temporary order can reach providing access to a model."
+    },
+    {
+     "type": "judgment",
+     "text": "One sentence barring any order that prevents or delays the public release of model weights would close the clearest gap for open releases."
+    },
+    {
+     "type": "assumption",
+     "text": "Your senators will hear a constituent concern about public model releases before any committee vote."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org bill page and asking both of your senators to oppose the bill unless no order can delay a public model release."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senators Jim Banks and Andy Kim introduced the Frontier Model Visibility Act, and the sponsor release says it applies only to closed models and explicitly excludes open weight models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Banks sponsor release"
+    },
+    {
+     "claim": "The osaidefense.org reading of the draft says open weight model is undefined, coverage runs by company, and a temporary order can reach providing access to a model.",
+     "source": "B",
+     "information": "2",
+     "source_name": "osaidefense.org bill page"
+    },
+    {
+     "claim": "One sentence barring any order that prevents or delays the public release of model weights would close the clearest gap for open releases.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org bill page"
+    },
+    {
+     "claim": "Your senators will hear a constituent concern about public model releases before any committee vote.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org bill page and asking both of your senators to oppose the bill unless no order can delay a public model release.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org bill page"
+    }
+   ],
+   "scripts": {
+    "U.S. Senator": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the Frontier Model Visibility Act. I build with open source AI that anyone can download, study, modify, and share. The sponsors say the bill excludes open weight models, but the draft never defines that term and a temporary order could still delay a public release. Please oppose the bill unless it adds one sentence: no order may prevent or delay the public release of model weights. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new bill could let an agency order delay a model before the public can get it. Please oppose the Frontier Model Visibility Act unless it clearly protects public model releases. Thank you."
+   },
+   "featured": true
+  },
+  {
+   "title": "Build one live web app on a fully open model by January 15 for up to $15,000 from AWS",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Amazon Web Services runs the Amplify Your Ideas Hackathon with a $100,000 cash prize pool. Five category champions each win $15,000 cash plus $5,000 in AWS credits, and five runners up each win $5,000 cash plus $5,000 in credits. Projects are due January 15, 2027. You ship a live web app on the Amplify free tier, you publish your code in a GitHub repo, and you write a 500 word article about the build. You put a fully open 7/7 model such as Apertus or Olmo 3 behind the one AI feature, so anyone can rebuild the model your app depends on.",
+   "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae",
+   "evidence": {
+    "primary": true,
+    "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae",
+    "label": "hackathon page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you complete the Exploit step by submitting a live app by January 15, 2027 if you start this week and keep the app to one job.",
+   "confidence": "medium, based on the AWS hackathon page for prizes, deadline, and submission parts, with your build time still untested",
+   "hypotheses": [
+    "You submit a live app on a fully open model and AWS judges pay you a prize.",
+    "You submit and win no prize, and you keep a live public app you can sell or reuse."
+   ],
+   "assumptions": [
+    {
+     "text": "You can give this build a few focused sessions before January 15, 2027 and keep the app to one job.",
+     "test": "Name the one job and the fully open model in writing this week, then deploy a blank Amplify app before you build the feature.",
+     "review_date": "2027-01-05"
+    }
+   ],
+   "diagnostic_evidence": "A live public URL with a submitted project by January 15, 2027 keeps the card at Exploit. A prize supports the first hypothesis. No prize with a reusable public app supports the second.",
+   "indicators": [
+    "You deploy a first Amplify page by 2027-01-05",
+    "You submit the project by January 15, 2027",
+    "AWS announces winners the week of February 22, 2027"
+   ],
+   "reroute_if": "AWS pays you a prize: stay Exploit and sell the app to one business with the same job. You win no prize: move to Share and send the public repo to one builder. You cannot start by 2027-01-05: move to Ignore for this round.",
+   "impacts": {
+    "Financial": "If AWS judges pick your app, you gain $15,000 cash as a category champion or $5,000 as a runner up, plus $5,000 in AWS credits either way. You also keep a live app you can sell.",
+    "Social": "You show your live app and article to builders in the AWS Builder Center. If one builder replies, you build a bridging tie outside your usual circle.",
+    "Health": "You build one small app in planned sessions and stop at the January 15 deadline. You keep your evenings after you submit.",
+    "Moral": "You prove a fully open model can power a real public app in front of AWS judges. You keep faith with creating, using, and distributing open source AI by shipping it."
+   },
+   "links": [],
+   "sourced_from": "AWS Builder Center hackathon page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AWS runs the Amplify Your Ideas Hackathon with a $100,000 cash prize pool, five category champions at $15,000 each, five runners up at $5,000 each, and projects due January 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "The hackathon page requires a live Amplify app, a GitHub repo, a demo video under three minutes, and a 500 word article."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open 7/7 model fits this build better than a 6/7 open weights model, because you can rebuild and keep serving the exact model after the hackathon ends."
+    },
+    {
+     "type": "assumption",
+     "text": "You can give this build a few focused sessions before January 15, 2027 and keep the app to one job."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Exploit step by submitting a live app by January 15, 2027 if you start this week and keep the app to one job."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AWS runs the Amplify Your Ideas Hackathon with a $100,000 cash prize pool, five category champions at $15,000 each, five runners up at $5,000 each, and projects due January 15, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AWS Builder Center hackathon page"
+    },
+    {
+     "claim": "The hackathon page requires a live Amplify app, a GitHub repo, a demo video under three minutes, and a 500 word article.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AWS Builder Center hackathon page"
+    },
+    {
+     "claim": "A fully open 7/7 model fits this build better than a 6/7 open weights model, because you can rebuild and keep serving the exact model after the hackathon ends.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the AWS hackathon page"
+    },
+    {
+     "claim": "You can give this build a few focused sessions before January 15, 2027 and keep the app to one job.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Exploit step by submitting a live app by January 15, 2027 if you start this week and keep the app to one job.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the AWS hackathon page"
+    }
+   ]
+  },
+  {
+   "title": "Comment by December 18 so the NIST agent attack list counts auditable open models",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "NIST takes public comments on draft SP 2400-102e2026 through December 18, 2026. The draft names attacks on agentic systems and the mitigations that answer them, and NIST asks readers for the latest attacks, the latest effective mitigations, and new terms that need standard names. You send one short comment that names a real attack you can test on a fully open 7/7 model, the mitigation you ran, and the result you measured. You show that an auditable open model lets anyone rerun the test, while a black box model asks you to trust the vendor.",
+   "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd",
+   "evidence": {
+    "primary": true,
+    "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd",
+    "label": "NIST draft page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Very likely (about 90%) you can complete the Ensure step by sending one short comment by December 18, 2026 if you write it today from one test you already ran.",
+   "confidence": "medium, based on the NIST draft page for the deadline and the three questions NIST asks, with your comment still unwritten",
+   "hypotheses": [
+    "NIST prints your comment in the public record and the final draft names auditable open model testing as a mitigation.",
+    "NIST prints your comment and the final draft stays silent on open model testing, and you keep a public comment you can cite."
+   ],
+   "assumptions": [
+    {
+     "text": "You have one agent attack test you already ran on a fully open model, or you can run one small test today.",
+     "test": "Write the attack, the mitigation, and the measured result in three sentences before you open the comment form.",
+     "review_date": "2026-12-18"
+    }
+   ],
+   "diagnostic_evidence": "A submitted comment by December 18, 2026 keeps the card at Ensure. A final draft that names open model testing supports the first hypothesis. Silence in the final draft supports the second.",
+   "indicators": [
+    "You send the comment by December 18, 2026",
+    "NIST publishes the comment record",
+    "NIST publishes the final draft"
+   ],
+   "reroute_if": "The final draft names open model testing: move to Share and send the citation to one builder. The final draft stays silent: stay Ensure and comment again on the next draft. You miss December 18: move to Ignore for this draft.",
+   "impacts": {
+    "Financial": "You put your name on a public NIST comment record that buyers of security work can check. You carry that record into paid agent security work.",
+    "Social": "You join the named commenters on a federal draft that agent builders read. If one commenter replies, you build a bridging tie outside your usual circle.",
+    "Health": "You write one short comment today and stop at the December 18 deadline. You keep your evenings after you send it.",
+    "Moral": "You show that a fully open model anyone can audit is safer to test than a black box model no one can inspect. You defend creating, using, and distributing open source AI with measured evidence."
+   },
+   "links": [],
+   "sourced_from": "NIST CSRC draft page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NIST takes public comments on draft SP 2400-102e2026 through December 18, 2026, and NIST asks for the latest attacks, the latest effective mitigations, and new terms that need standard names."
+    },
+    {
+     "type": "fact",
+     "text": "The draft focuses on attacks on agentic systems and the mitigations that answer them."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open 7/7 model fits this comment better than a 6/7 open weights model, because anyone can rebuild the model and rerun your exact test."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one agent attack test you already ran on a fully open model, or you can run one small test today."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ensure step by sending one short comment by December 18, 2026 if you write it today from one test you already ran."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NIST takes public comments on draft SP 2400-102e2026 through December 18, 2026, and NIST asks for the latest attacks, the latest effective mitigations, and new terms that need standard names.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST CSRC draft page"
+    },
+    {
+     "claim": "The draft focuses on attacks on agentic systems and the mitigations that answer them.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST CSRC draft page"
+    },
+    {
+     "claim": "A fully open 7/7 model fits this comment better than a 6/7 open weights model, because anyone can rebuild the model and rerun your exact test.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIST draft page"
+    },
+    {
+     "claim": "You have one agent attack test you already ran on a fully open model, or you can run one small test today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ensure step by sending one short comment by December 18, 2026 if you write it today from one test you already ran.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIST draft page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
