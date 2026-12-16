@@ -129,6 +129,8 @@ for o in opps:
             assert (g["source"],g["information"])==("F","6"), f"assumption with no source grades F/6: {o['title']}"
             assert g["source_name"]=="no source, analyst assumption in the register", f"assumption source name: {o['title']}"
     assert any(c["type"]=="judgment" and c["text"]==o["likelihood"] for c in o["claims"]), f"likelihood must be a labeled judgment claim: {o['title']}"
+    lik_grade=[g for c,g in zip(o["claims"],grades) if c["text"]==o["likelihood"]][0]
+    assert "even chance" in lik or lik_grade["information"]!="4", f"likelihood judgment graded doubtful: {o['title']}"
     for lnk in o.get("links",[]):
         assert lnk.get("label") and lnk.get("url","").startswith("https://"), f"link needs label and https url: {o['title']}"
         # One act link: a Link row never repeats the act location.
@@ -331,7 +333,7 @@ for old,new in redirects.items():
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
     if new=="":
         p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
-        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/og-main-{len(opps)}.png"><meta name="twitter:card" content="summary_large_image"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/"></head><body><p><a href="https://lessclosed.com/">All opportunities.</a></p></body></html>')
+        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/og-main-{len(opps)}.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:image" content="https://lessclosed.com/og-main-{len(opps)}.png"><meta name="twitter:creator" content="@superpager"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/"></head><body><p><a href="https://lessclosed.com/">All opportunities.</a></p></body></html>')
         stale=p/"og.png"
         if stale.exists(): stale.unlink()
         continue
