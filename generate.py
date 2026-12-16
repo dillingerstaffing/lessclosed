@@ -150,6 +150,11 @@ for o in opps:
         assert lnk.get("label") and lnk.get("url","").startswith("https://"), f"link needs label and https url: {o['title']}"
         # One act link: a Link row never repeats the act location.
         assert lnk["url"].rstrip("/")!=o["url"].rstrip("/"), f"link duplicates act location: {o['title']}"
+    _link_urls=[lnk["url"].rstrip("/") for lnk in o.get("links",[])]
+    assert len(_link_urls)==len(set(_link_urls)), f"duplicate link row: {o['title']}"
+    if o.get("scripts"):
+        assert o["url"].startswith("https://osaidefense.org/"), f"government call card act must route to osaidefense.org: {o['title']}"
+    assert "\u2014" not in copy and "\u2014" not in o["title"], f"em dash in copy: {o['title']}"
     # Supplement rule: a card sourced from osaidefense.org links back
     # there (bill review, forum) beside its one act link.
     if "osaidefense" in o.get("sourced_from",""):
@@ -163,13 +168,16 @@ for dec in order:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener" aria-label="{esc(ev["label"])} (opens in new tab)">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         act_html='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{act_aria(o["url"])}">{esc(act_label(o["url"]))}</a></span></div>'
-        why_short=" ".join(re.split(r"(?<=[.!?])\s+",o["why"])[:1 if o["decision"]=="Ignore" else 2])
+        _why=o["why"]
+        for _ab in ("Rep.","Reps.","Sen.","U.S.","H.R.","e.g.","i.e."):
+            _why=_why.replace(_ab,_ab.replace(".","\u0001"))
+        why_short=" ".join(re.split(r"(?<=[.!?])\s+",_why)[:1 if o["decision"]=="Ignore" else 2]).replace("\u0001",".")
         body=f"""<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <div class="fact"><span>{esc(why_short)}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])}</span><div class="confidence">Confidence: {esc(o['confidence'])}.</div></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} <span>+</span></summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
-{''.join(f'<div class="fact ev"><span class="cap">{esc(l["label"])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener" aria-label="{esc(l["label"])} (opens in new tab)">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
+{''.join(f'<div class="fact ev"><span class="cap">{esc(l["url"].split("://",1)[1].split("/")[0])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener" aria-label="{esc(l["label"])} (opens in new tab)">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 {act_html}"""
         inert=' inert' if o.get("review") else ''
         opp_html+=f"""<article class="opp{' compact' if o['decision']=='Ignore' else ''}{' taped' if o.get('review') else ''}" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span>{kind_html(o)}<br>{esc(o['title'])}</div>
@@ -366,7 +374,7 @@ for o in opps:
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])}</span><div class="confidence">Confidence: {esc(o['confidence'])}.</div></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} <span>+</span></summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
-{''.join(f'<div class="fact ev"><span class="cap">{esc(l["label"])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener" aria-label="{esc(l["label"])} (opens in new tab)">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
+{''.join(f'<div class="fact ev"><span class="cap">{esc(l["url"].split("://",1)[1].split("/")[0])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener" aria-label="{esc(l["label"])} (opens in new tab)">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 {act_row}
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value="https://lessclosed.com/opportunity/{slug(o['title'])}/";document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText("https://lessclosed.com/opportunity/{slug(o['title'])}/").then(done,fallback)}}else{{fallback()}}}});</script>

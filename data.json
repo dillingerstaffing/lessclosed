@@ -594,14 +594,6 @@
      "url": "https://forum.osaidefense.org"
     },
     {
-     "label": "Read and discuss at OSAI Defense",
-     "url": "https://osaidefense.org/"
-    },
-    {
-     "label": "Forum",
-     "url": "https://forum.osaidefense.org/"
-    },
-    {
      "label": "Policy tracker",
      "url": "https://osaidefense.org/policy-tracker/"
     }
@@ -2397,14 +2389,6 @@
     {
      "label": "Check the policy tracker at osaidefense.org",
      "url": "https://osaidefense.org/policy-tracker/"
-    },
-    {
-     "label": "Read and discuss at OSAI Defense",
-     "url": "https://osaidefense.org/"
-    },
-    {
-     "label": "Forum",
-     "url": "https://forum.osaidefense.org/"
     }
    ],
    "scripts": {
@@ -3578,10 +3562,6 @@
      "url": "https://osaidefense.org/policy-tracker/"
     },
     {
-     "label": "Read and discuss at OSAI Defense",
-     "url": "https://osaidefense.org/"
-    },
-    {
      "label": "Forum",
      "url": "https://forum.osaidefense.org/"
     }
@@ -3599,7 +3579,7 @@
    "featured": true,
    "capital": "Financial, Social bonding, Health, Moral",
    "why": "Rep. Greg Landsman introduced the Federal AI Regulator Act, called the FAIR Act, on December 16, 2026, by secondary reporting. No bill text sits on a primary page yet, so this card carries a flag until the text appears. The reported plan creates a five member federal commission. The commission could license general purpose models, require registration before public release, revoke a license, and levy civil penalties up to $10 million. A license to publish puts federal permission before you or anyone else shares a model. This Congress ends on January 3, 2027, so the plan would need reintroduction to move. You call your representative now and ask them to oppose it unless it clearly protects creating, using, and distributing open source AI with no federal license to publish a model.",
-   "url": "https://osaidefense.org/take-action/?campaign=fair-act",
+   "url": "https://osaidefense.org/take-action/#fair-act",
    "evidence": {
     "label": "bill text not on a primary page yet",
     "primary": false,
@@ -3645,7 +3625,7 @@
      "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the FAIR Act unless it clearly protects creating, using, and distributing open source AI with no federal license to publish a model.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on the house.gov representative finder page"
+     "source_name": "analyst judgment based on the osaidefense.org take-action page"
     }
    ],
    "indicators": [
@@ -3708,10 +3688,6 @@
     {
      "label": "Read the sponsor site",
      "url": "https://landsman.house.gov/"
-    },
-    {
-     "label": "Read and discuss at OSAI Defense",
-     "url": "https://osaidefense.org/"
     },
     {
      "label": "Forum",
@@ -3922,6 +3898,228 @@
     }
    ],
    "openness": "both"
+  },
+  {
+   "title": "Apply by March 2 for NSF PESOSE money to build an open source AI ecosystem",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "open source",
+   "why": "The U.S. National Science Foundation runs PESOSE, a program that funds ecosystems around existing open-source products, including machine learning models and AI tools. Track 1 pays up to $300,000 to scope and plan an ecosystem. Tracks 2 and 3 pay up to $1,500,000 each to expand an ecosystem or improve its safety, security, and privacy. Full proposals are due March 2, 2027. U.S. small businesses with strong research or engineering capability may submit, and Track 1 and Track 2 winners must join mandatory I-Corps for PESOSE activities. You propose an ecosystem around a fully open 7/7 model or tool, such as Olmo 3 or Apertus, so anyone can rebuild what you build. You never make a 6/7 open weights model the pick.",
+   "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
+    "label": "NSF PESOSE solicitation NSF 26-506"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you submit a competitive PESOSE proposal by March 2, 2027 with an eligible organization and an existing open source product.",
+   "confidence": "low, based on the NSF PESOSE solicitation, with your eligible organization and existing product still untested",
+   "grades": [
+    {
+     "claim": "NSF PESOSE Track 1 pays up to $300,000 to scope and plan an open source ecosystem, and Tracks 2 and 3 pay up to $1,500,000 each to expand an ecosystem or improve its safety, security, and privacy.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF PESOSE solicitation NSF 26-506"
+    },
+    {
+     "claim": "Full proposals are due March 2, 2027 by 5 p.m. submitting organization local time, and U.S. for-profit organizations including small businesses with strong scientific or engineering research or education capability may submit.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF PESOSE solicitation NSF 26-506"
+    },
+    {
+     "claim": "PESOSE ecosystems are built around existing open-source products, explicitly including machine learning models and AI tools, and Track 1 and Track 2 awardees must join mandatory I-Corps for PESOSE activities.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF PESOSE solicitation NSF 26-506"
+    },
+    {
+     "claim": "A Track 1 proposal around a fully open 7/7 model or tool fits this call better than a 6/7 open weights pick, because the funded ecosystem must stay rebuildable by anyone.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NSF PESOSE solicitation"
+    },
+    {
+     "claim": "You have, or can partner with, an eligible U.S. organization and an existing open source product with real users by March 2, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you submit a competitive PESOSE proposal by March 2, 2027 with an eligible organization and an existing open source product.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NSF PESOSE solicitation"
+    }
+   ],
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NSF PESOSE Track 1 pays up to $300,000 to scope and plan an open source ecosystem, and Tracks 2 and 3 pay up to $1,500,000 each to expand an ecosystem or improve its safety, security, and privacy."
+    },
+    {
+     "type": "fact",
+     "text": "Full proposals are due March 2, 2027 by 5 p.m. submitting organization local time, and U.S. for-profit organizations including small businesses with strong scientific or engineering research or education capability may submit."
+    },
+    {
+     "type": "fact",
+     "text": "PESOSE ecosystems are built around existing open-source products, explicitly including machine learning models and AI tools, and Track 1 and Track 2 awardees must join mandatory I-Corps for PESOSE activities."
+    },
+    {
+     "type": "judgment",
+     "text": "A Track 1 proposal around a fully open 7/7 model or tool fits this call better than a 6/7 open weights pick, because the funded ecosystem must stay rebuildable by anyone."
+    },
+    {
+     "type": "assumption",
+     "text": "You have, or can partner with, an eligible U.S. organization and an existing open source product with real users by March 2, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you submit a competitive PESOSE proposal by March 2, 2027 with an eligible organization and an existing open source product."
+    }
+   ],
+   "hypotheses": [
+    "NSF funds your Track 1 plan and you build the managing organization for a fully open ecosystem.",
+    "NSF passes, or you cannot field an eligible organization and existing product in time."
+   ],
+   "assumptions": [
+    {
+     "text": "You have, or can partner with, an eligible U.S. organization and an existing open source product with real users by March 2, 2027.",
+     "test": "Name the eligible organization, the existing product, and its users in writing before you draft the proposal.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "diagnostic_evidence": "A submitted proposal by March 2, 2027 keeps the card at Exploit. An award supports the first hypothesis. A rejection supports the second. No eligible organization named by 2027-02-01 supports the second and moves the card per its reroute rule.",
+   "indicators": [
+    "You name an eligible organization and existing product by 2027-02-01",
+    "NSF confirms your submission by March 2, 2027",
+    "NSF awards or rejects the proposal"
+   ],
+   "reroute_if": "NSF awards you: stay Exploit and build the ecosystem in public. NSF rejects you: move to Ignore for this round and watch the September cycle. No eligible organization by 2027-02-01: move to Share and send this card to a team that has one.",
+   "impacts": {
+    "Financial": "If NSF selects you, you gain up to $300,000 on Track 1 from a named payer. You fund ecosystem work instead of unpaid maintenance.",
+    "Social": "If NSF selects you, you work with maintainers and users across organizations. You build bridging ties with people who keep open tools alive.",
+    "Health": "If NSF selects you, you plan funded work in set weeks. You keep your evenings for rest while ecosystem work gets paid time.",
+    "Moral": "If NSF selects you, you build governance around a fully open 7/7 model. You defend creating, using, and distributing open source AI."
+   },
+   "sourced_from": "NSF PESOSE solicitation NSF 26-506"
+  },
+  {
+   "title": "Oppose the AI Safety Commission Act (H.R. 11453) before it burdens open developers",
+   "decision": "Ensure",
+   "featured": true,
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Rep. Rob Menendez introduced the AI Safety Commission Act, H.R. 11453, on December 15, 2026. The bill creates a five-member federal commission for artificial intelligence. The commission could set and enforce safety requirements, stop practices, fine companies, keep public registries of covered systems, and authorize emergency restrictions. The sponsor release names no open source carve-out. This Congress ends on January 3, 2027, so the bill would need reintroduction to move. You read and discuss at osaidefense.org. You contact your representative through osaidefense.org now and ask them to oppose the bill unless it clearly protects creating, using, and distributing open source AI.",
+   "url": "https://osaidefense.org/take-action/#hr-11453",
+   "evidence": {
+    "primary": true,
+    "url": "https://menendez.house.gov/imo/media/doc/ai_safety_commission_bill_text.pdf",
+    "label": "bill text"
+   },
+   "date": "2026-12-16",
+   "question_type": "warning",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose H.R. 11453 unless it clearly protects creating, using, and distributing open source AI.",
+   "confidence": "medium, based on the sponsor release and bill text, with committee movement still unconfirmed",
+   "grades": [
+    {
+     "claim": "Rep. Rob Menendez introduced the AI Safety Commission Act, H.R. 11453, on December 15, 2026, and the House referred it to committees including Energy and Commerce.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Congressional Record for December 15, 2026 and the sponsor release"
+    },
+    {
+     "claim": "The sponsor release says the bill creates a five-member federal commission that can set and enforce AI safety requirements, stop harmful practices, fine companies, keep public registries, and authorize emergency restrictions on systems that pose catastrophic risks.",
+     "source": "A",
+     "information": "2",
+     "source_name": "sponsor release for H.R. 11453"
+    },
+    {
+     "claim": "The sponsor release names no open source carve-out, so a small developer who publishes open models could face commission duties written for large companies.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the sponsor release and bill text"
+    },
+    {
+     "claim": "Your representative will hear a constituent concern about open source AI before any hearing or reintroduction.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose H.R. 11453 unless it clearly protects creating, using, and distributing open source AI.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org take-action page"
+    }
+   ],
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Rep. Rob Menendez introduced the AI Safety Commission Act, H.R. 11453, on December 15, 2026, and the House referred it to committees including Energy and Commerce."
+    },
+    {
+     "type": "fact",
+     "text": "The sponsor release says the bill creates a five-member federal commission that can set and enforce AI safety requirements, stop harmful practices, fine companies, keep public registries, and authorize emergency restrictions on systems that pose catastrophic risks."
+    },
+    {
+     "type": "judgment",
+     "text": "The sponsor release names no open source carve-out, so a small developer who publishes open models could face commission duties written for large companies."
+    },
+    {
+     "type": "assumption",
+     "text": "Your representative will hear a constituent concern about open source AI before any hearing or reintroduction."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose H.R. 11453 unless it clearly protects creating, using, and distributing open source AI."
+    }
+   ],
+   "hypotheses": [
+    "The bill returns in the 120th Congress with commission duties and no open source carve-out, and open developers carry new compliance costs.",
+    "The bill stalls, or sponsors add a clear open source carve-out before it moves."
+   ],
+   "assumptions": [
+    {
+     "text": "Your representative will hear a constituent concern about open source AI before any hearing or reintroduction.",
+     "test": "Call or write through osaidefense.org today and record the date and any reply. If a hearing happens first, or no reply arrives by 2027-02-01, call again before any markup.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "diagnostic_evidence": "Reintroduction with commission duties and no carve-out supports the first hypothesis. A stated open source carve-out, or no reintroduction and no hearing by April 2027, supports the second. A hearing alone keeps the card at Ensure while you watch the text.",
+   "indicators": [
+    "The bill is reintroduced in the 120th Congress",
+    "A committee hearing or markup is scheduled",
+    "A stated open source carve-out enters the text"
+   ],
+   "reroute_if": "Reintroduced without a carve-out: stay Ensure and oppose that bill by number. A clear open source carve-out enters the text: move to Share and send this card to one peer. No reintroduction and no hearing by 2027-04-01: move to Ignore with indicators standing.",
+   "impacts": {
+    "Financial": "If you and others stop this bill, you keep selling work on open models. You keep your money for building, not registries and lawyers.",
+    "Social": "You compare notes with one builder who publishes open models. If that builder replies, you build a bonding tie with someone who faces the same commission duties.",
+    "Health": "You make one call now, while the text can still change. You keep your evenings until the bill returns or gets a hearing.",
+    "Moral": "You defend publishing open models before a federal commission becomes the gatekeeper. You keep faith with creating, using, and distributing open source AI at small cost to yourself."
+   },
+   "sourced_from": "sponsor release and bill text; action routed through osaidefense.org",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Read the sponsor release",
+     "url": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about H.R. 11453, the AI Safety Commission Act. I build with open source AI that anyone can download, study, modify, and share. The bill creates a federal commission that can set requirements, keep registries, fine companies, and restrict systems in an emergency, and the sponsor release names no open source carve-out. Please oppose the bill unless it clearly protects creating, using, and distributing open source AI. Thank you.",
+    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. H.R. 11453 would create a federal AI commission with enforcement, registry, and emergency restriction powers, and no named open source carve-out. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new bill would create a federal commission over AI with no named protection for open source. Please oppose it unless it clearly protects open source AI. Thank you."
+   }
   }
  ],
  "capital_definitions": {
