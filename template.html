@@ -122,7 +122,7 @@ footer a{color:var(--dim)}
 <script>
 document.querySelectorAll(".copylink").forEach(function(b){
   b.addEventListener("click",function(){
-    var url=location.origin+location.pathname+"#"+b.dataset.anchor;
+    var url=b.dataset.url?location.origin+b.dataset.url:location.origin+location.pathname+"#"+b.dataset.anchor;
     history.replaceState(null,"","#"+b.dataset.anchor);
     function done(){b.textContent="copied";setTimeout(function(){b.textContent="copy link"},1600)}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done,function(){fallback()})}else{fallback()}

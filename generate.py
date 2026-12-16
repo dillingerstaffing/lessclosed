@@ -74,6 +74,10 @@ for o in opps:
     assert len(o["indicators"])>=2, f"at least two indicators: {o['title']}"
     for cap,v in o["impacts"].items():
         assert v.strip()!="None." and len(v.split())>=6 and v.strip().endswith("."), f"capital line must be a plain full sentence: {o['title']} {cap}"
+        # Plain language gate: a named actor and a verb, not a noun pile.
+        assert re.search(r"\byou\b",v.lower()), f"capital line needs a named actor: {o['title']} {cap}"
+        assert re.search(r"\b(gain|keep|earn|build|avoid|protect|spend|save|finish|check|join|show|send|meet|start|leave|hold|defend|credit|preserve|stay|return|price|tell|discuss|introduce|reply|replies|answer|trust|use|run|download|seed|serve|contact|give|take|pay|work|sleep|name|ask|help|pass|put|close|set|watch|scan)\b",v.lower()), f"capital line needs a verb: {o['title']} {cap}"
+    assert re.search(r"\b(bonding|bridging)\b",o["impacts"]["Social"].lower()), f"social line must name bonding or bridging: {o['title']}"
     labels=("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote")
     assert "%" in lik and any(t in lik for t in labels), f"likelihood not calibrated: {o['title']}"
     # Consistent format everywhere: every percentage carries its label
@@ -118,7 +122,7 @@ for dec in order:
     for o in group:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-        opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
+        opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
@@ -158,22 +162,26 @@ def og_image(o,path):
             else: cur=t
         if cur: lines.append(cur)
         return lines
-    title_sz=40
-    title_lines=wrap_px(o['title'],font(title_sz,True),1080)
-    if len(title_lines)>3:
-        title_sz=34; title_lines=wrap_px(o['title'],font(title_sz,True),1080)
+    title_sz=40; title_lines=wrap_px(o['title'],font(title_sz,True),1080)
+    while len(title_lines)>3 and title_sz>26:
+        title_sz-=2; title_lines=wrap_px(o['title'],font(title_sz,True),1080)
+    assert len(title_lines)<=3, f"preview title does not fit: {o['title']}"
+    assert all(dr.textlength(l,font=font(title_sz,True))<=1080 for l in title_lines), f"preview title line too wide: {o['title']}"
     y=92
     for line in title_lines:
         dr.text((60,y),line,font=font(title_sz,True),fill="black"); y+=int(title_sz*1.23)
     y+=10; dr.line([60,y,W-60,y],fill="black",width=2); y+=16
-    top=[("Likelihood",o['likelihood']+" Confidence: "+o['confidence']+".")]
+    top=[("Likelihood",o['likelihood']),("Confidence",o['confidence']+".")]
     caps=list(o['impacts'].items())
-    # Probability and confidence full width, four capitals in a 2 by 2 grid.
-    # Auto-fit: shrink until everything ends above the footer rule at 556.
+    # Likelihood and confidence full width as separate labeled blocks, four
+    # capitals in a 2 by 2 grid. Wrap by pixel width, like the title, and
+    # auto-fit: shrink until everything ends above the footer rule at 556.
     for sz in (23,21,19,17,16,15,14):
         lh=int(sz*1.22)
-        top_lines=[textwrap.wrap(f"{k}: {v}",int(1040/(sz*0.58))) for k,v in top]
-        cap_lines=[textwrap.wrap(f"{k}: {v}",int(500/(sz*0.58))) for k,v in caps]
+        top_lines=[wrap_px(f"{k}: {v}",font(sz),1080) for k,v in top]
+        cap_lines=[wrap_px(f"{k}: {v}",font(sz),500) for k,v in caps]
+        assert all(dr.textlength(l,font=font(sz))<=1080 for w in top_lines for l in w), f"preview line too wide: {o['title']}"
+        assert all(dr.textlength(l,font=font(sz))<=500 for w in cap_lines for l in w), f"preview capital line too wide: {o['title']}"
         top_h=sum(len(w)*lh+8 for w in top_lines)
         grid_h=max(len(cap_lines[0]),len(cap_lines[1]))*lh+10+max(len(cap_lines[2]),len(cap_lines[3]))*lh
         if y+top_h+grid_h<=550: break
@@ -196,25 +204,33 @@ def og_image(o,path):
             draw_block(60+c*540,row_y,cap_lines[r*2+c])
         y=row_y+max(len(cap_lines[r*2]),len(cap_lines[r*2+1]))*lh+10
     dr.line([60,560,W-60,560],fill=(220,220,220),width=1)
-    src=f"Source: {o['sourced_from']}"
-    act="Act: "+o['url'].split('://',1)[1].rstrip('/')
+    # Only labels are bold, in the footer as in the body blocks.
+    def labeled(x,yy,lab,val,fsz,fill):
+        dr.text((x,yy),lab,font=font(fsz,True),fill="black")
+        dr.text((x+dr.textlength(lab,font=font(fsz,True)),yy),val,font=font(fsz),fill=fill)
+    def labeled_w(lab,val,fsz):
+        return dr.textlength(lab,font=font(fsz,True))+dr.textlength(val,font=font(fsz))
+    src_val=o['sourced_from']; act_val=o['url'].split('://',1)[1].rstrip('/')
     for fsz in (24,21,18):
-        if 60+dr.textlength(src,font=font(fsz))+20 < W-60-dr.textlength(act,font=font(fsz,True)): break
+        if 60+labeled_w("Source: ",src_val,fsz)+20 < W-60-labeled_w("Act: ",act_val,fsz): break
     else:
         # Full act location on its own line; never truncate it to the domain.
-        assert dr.textlength(act,font=font(16,True))<=W-120, f"preview act location does not fit: {o['title']}"
-        assert dr.textlength(src,font=font(18))<=W-120, f"preview source does not fit: {o['title']}"
-        dr.text((60,566),src,font=font(18),fill=(110,110,110))
-        dr.text((60,594),act,font=font(16,True),fill="black")
+        assert labeled_w("Act: ",act_val,16)<=W-120, f"preview act location does not fit: {o['title']}"
+        assert labeled_w("Source: ",src_val,18)<=W-120, f"preview source does not fit: {o['title']}"
+        labeled(60,566,"Source: ",src_val,18,(110,110,110))
+        labeled(60,594,"Act: ",act_val,16,"black")
         img.save(path); return
-    dr.text((60,572),src,font=font(fsz),fill=(110,110,110))
-    dr.text((W-60-dr.textlength(act,font=font(fsz,True)),572),act,font=font(fsz,True),fill="black")
+    labeled(60,572,"Source: ",src_val,fsz,(110,110,110))
+    labeled(W-60-labeled_w("Act: ",act_val,fsz),572,"Act: ",act_val,fsz,"black")
     img.save(path)
+descs={}
 for o in opps:
     def sent(x): return x.rstrip().rstrip(".")+"."
     # Source and act location come first, so a truncated text preview still
-    # shows both. The full copy stays on the page and the preview image.
-    desc=f"{o['decision']}: {sent(o['title'])} Source: {sent(o['sourced_from'])} Act: {o['url']} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
+    # shows both. Decision and title ride in og:title and twitter:title.
+    # The full copy stays on the page and the preview image.
+    desc=f"Source: {sent(o['sourced_from'])} Act: {o['url']} {o['decision']}: {sent(o['title'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
+    descs[slug(o['title'])]=desc
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -252,7 +268,8 @@ for o in opps:
 redirects={
  "build-one-private-7-7-deployment-then-sell-it-to-privacy-bound-businesses":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
  "generic-hosted-inference-for-open-models":"do-not-start-a-business-selling-access-to-open-models-by-the-token",
- "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe",
+ "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"send-this-nlnet-supply-chain-grant-to-a-team-in-europe",
+ "nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe":"send-this-nlnet-supply-chain-grant-to-a-team-in-europe",
  "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
  "tell-congress-to-keep-ai-open":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
@@ -271,7 +288,10 @@ for old,new in redirects.items():
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
     target=f"https://lessclosed.com/opportunity/{new}/"
     tgt=by_slug[new]
-    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="This opportunity moved to a new address on Less Closed."><link rel="canonical" href="{target}"><meta property="og:title" content="{esc(tgt["decision"])}: {esc(tgt["title"])}"><meta property="og:description" content="This opportunity moved to a new address on Less Closed."><meta property="og:url" content="{target}"><meta property="og:image" content="{target}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(tgt["decision"])}: {esc(tgt["title"])}"><meta name="twitter:description" content="This opportunity moved to a new address on Less Closed."><meta name="twitter:image" content="{target}og.png"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
+    # Redirect previews carry the target card in full: decision, title,
+    # source, act location, likelihood, confidence, and capitals.
+    tdesc=esc(descs[new]); thead=f'{esc(tgt["decision"])}: {esc(tgt["title"])}'
+    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{thead}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og.png"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
     stale=p/"og.png"
     if stale.exists(): stale.unlink()
 pathlib.Path("index.html").write_text(out)
