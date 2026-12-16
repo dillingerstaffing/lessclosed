@@ -124,10 +124,10 @@ h1{font-size:84px;margin-top:56px}
 <div><b>Share</b><span>Send it to someone who can use it.</span></div>
 <div><b>Ignore</b><span>Skip it. Here is why.</span></div>
 </div>
-<nav class="dec" aria-label="Filter by decision"><button type="button" data-dec="Exploit" aria-pressed="false">Exploit <b>9</b></button><button type="button" data-dec="Ensure" aria-pressed="false">Ensure <b>6</b></button><button type="button" data-dec="Share" aria-pressed="false">Share <b>5</b></button><button type="button" data-dec="Ignore" aria-pressed="false">Ignore <b>2</b></button><button type="button" class="clear">Clear</button></nav>
+<nav class="dec" aria-label="Filter by decision"><button type="button" data-dec="Exploit" aria-pressed="false">Exploit <b>9</b></button><button type="button" data-dec="Ensure" aria-pressed="false">Ensure <b>6</b></button><button type="button" data-dec="Share" aria-pressed="false">Share <b>5</b></button><button type="button" data-dec="Ignore" aria-pressed="false">Ignore <b>2</b></button><button type="button" class="clear">Clear</button><button id="hidefeat" type="button" aria-pressed="false">Hide featured</button></nav>
 <p class="howto" aria-live="polite" id="count"></p>
 
-<section id="featured"><h2 class="feat-h">Featured</h2><a class="feat" href="/opportunity/oppose-registration-for-covered-model-downloads-trace-act-h-r-11301/">Oppose registration for covered model downloads (TRACE Act, H.R. 11301) <span>→</span></a><a class="feat" href="/opportunity/oppose-the-house-ai-bill-of-rights-framework/">Oppose the House AI Bill of Rights framework <span>→</span></a><button id="hidefeat" type="button">Hide featured</button></section>
+<section id="featured"><h2 class="feat-h">Featured</h2><a class="feat" href="/opportunity/oppose-registration-for-covered-model-downloads-trace-act-h-r-11301/">Oppose registration for covered model downloads (TRACE Act, H.R. 11301) <span>→</span></a><a class="feat" href="/opportunity/oppose-the-house-ai-bill-of-rights-framework/">Oppose the House AI Bill of Rights framework <span>→</span></a></section>
 <h2 id="exploit" data-dec="Exploit">Exploit <button class="copylink" data-anchor="exploit" type="button">copy link</button> <span>9</span></h2>
 <div class="row opp" data-dec="Exploit" id="opportunity-apply-for-a-mozilla-foundation-fellowship-to-build-sovereign-open-ai-letters-close-december-17"><div class="name"><span class="tag">Exploit</span><br>Apply for a Mozilla Foundation fellowship to build sovereign open AI, letters close December 17 <button class="copylink" data-anchor="opportunity-apply-for-a-mozilla-foundation-fellowship-to-build-sovereign-open-ai-letters-close-december-17" data-url="/opportunity/apply-for-a-mozilla-foundation-fellowship-to-build-sovereign-open-ai-letters-close-december-17/" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact ev"><span class="cap">Sourced from</span><span>Mozilla Foundation fellowship and call pages &middot; evidence: <a href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/" target="_blank" rel="noopener">Mozilla Foundation fellowship page</a></span></div>
@@ -506,7 +506,7 @@ chips.forEach(function(c){c.addEventListener("click",function(){
 })});
 var clearBtn=document.querySelector(".dec .clear");
 if(clearBtn)clearBtn.addEventListener("click",function(){var y=window.scrollY;chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter();window.scrollTo(0,y)});
-document.getElementById("hidefeat").addEventListener("click",function(){document.getElementById("featured").style.display="none"});
+document.getElementById("hidefeat").addEventListener("click",function(){var f=document.getElementById("featured");var hidden=f.style.display==="none";f.style.display=hidden?"":"none";this.setAttribute("aria-pressed",hidden?"false":"true");this.textContent=hidden?"Hide featured":"Show featured"});
 </script>
 </body>
 </html>
