@@ -3252,6 +3252,116 @@
     }
    ],
    "scripts": {}
+  },
+  {
+   "title": "Apply by December 17 for the OpenSSF mentorship and build an open AI system that finds flaws in open source code",
+   "decision": "Exploit",
+   "capital": "Social bridging, Moral, Financial",
+   "why": "OpenSSF takes mentee applications from December 4 to December 17, 2026 for a 12-week program that runs January 18 to April 9, 2027. Nine open source security projects seek mentees. The OSS-CRS project seeks two mentees to build a new cyber reasoning system for a chosen domain or open source project. OSS-CRS is an open framework for agentic systems that pair AI reasoning with security techniques to find and fix software defects. You apply through LFX Mentorship with a cover letter written for the project you choose. You can hold up to three applications at a time. OpenSSF sends accept or decline notices on January 8, 2027. The OpenSSF page states no stipend amount, so you treat any payment as unconfirmed until the program page states it.",
+   "url": "https://mentorship.linuxfoundation.org/programs/d2a8ede8-0b4e-485d-aaae-6c15a33cdb00",
+   "evidence": {
+    "primary": true,
+    "url": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/",
+    "label": "OpenSSF mentorship call"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you submit a fitting OSS-CRS application by December 17, 2026 with a cover letter written for that project.",
+   "confidence": "low, based on the OpenSSF mentorship call for the dates, projects, and application steps, with your fit and any stipend still untested",
+   "grades": [
+    {
+     "claim": "OpenSSF takes mentee applications from December 4 to December 17, 2026 for a 12-week program that runs January 18 to April 9, 2027, and nine projects seek mentees.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenSSF mentorship call"
+    },
+    {
+     "claim": "OSS-CRS is an open framework for agentic systems that pair AI reasoning with security techniques to find and fix software defects, and its mentee builds a new system for a chosen domain or project.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenSSF mentorship call"
+    },
+    {
+     "claim": "You apply through LFX Mentorship with a project-specific cover letter, you can hold up to three applications at a time, and notices arrive January 8, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenSSF mentorship call"
+    },
+    {
+     "claim": "A systems builder with Python, Docker, and Git skills fits the OSS-CRS mentee work.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenSSF mentorship call"
+    },
+    {
+     "claim": "You can write a cover letter that names one domain, one baseline agent, and one evaluation you will run.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you submit a fitting OSS-CRS application by December 17, 2026 with a cover letter written for that project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenSSF mentorship call"
+    }
+   ],
+   "indicators": [
+    "LFX Mentorship shows your OSS-CRS application as submitted before December 17, 2026",
+    "OpenSSF sends your accept or decline notice on January 8, 2027"
+   ],
+   "reroute_if": "OpenSSF accepts you on January 8, 2027: stay Exploit and start the 12-week program on January 18. OpenSSF declines you: move to Share and send the next mentorship call to a builder who fits it. You miss December 17, 2026: move to Ignore for this cycle and watch for the next call.",
+   "impacts": {
+    "Financial": "You gain hands-on work on real security tooling with the maintainers who build it. You carry that record into paid software and security work after April 9, 2027.",
+    "Social": "You work with an OpenSSF mentor and present your system to the OpenSSF community. You build bridging ties with maintainers outside your circle.",
+    "Health": "You take one bounded 12-week project with set evaluation dates. You keep a clear finish line on April 9, 2027 while you build.",
+    "Moral": "You build an open AI system that finds and fixes flaws in open source code. You defend creating, using, and distributing open source AI with public work."
+   },
+   "sourced_from": "OpenSSF mentorship call",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenSSF takes mentee applications from December 4 to December 17, 2026 for a 12-week program that runs January 18 to April 9, 2027, and nine projects seek mentees."
+    },
+    {
+     "type": "fact",
+     "text": "OSS-CRS is an open framework for agentic systems that pair AI reasoning with security techniques to find and fix software defects, and its mentee builds a new system for a chosen domain or project."
+    },
+    {
+     "type": "fact",
+     "text": "You apply through LFX Mentorship with a project-specific cover letter, you can hold up to three applications at a time, and notices arrive January 8, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "A systems builder with Python, Docker, and Git skills fits the OSS-CRS mentee work."
+    },
+    {
+     "type": "assumption",
+     "text": "You can write a cover letter that names one domain, one baseline agent, and one evaluation you will run."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you submit a fitting OSS-CRS application by December 17, 2026 with a cover letter written for that project."
+    }
+   ],
+   "hypotheses": [
+    "OpenSSF accepts you and you build a cyber reasoning system with a mentor for 12 weeks.",
+    "Another applicant takes the OSS-CRS seat and you gain only the application record."
+   ],
+   "assumptions": [
+    {
+     "text": "You can write a cover letter that names one domain, one baseline agent, and one evaluation you will run.",
+     "test": "Draft the letter, name the domain and baseline, and check each claim against the OSS-CRS project description before you submit.",
+     "review_date": "2026-12-17"
+    }
+   ],
+   "diagnostic_evidence": "An accept notice on January 8, 2027 supports the first hypothesis.",
+   "links": [
+    {
+     "label": "Read the OpenSSF mentorship call",
+     "url": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/"
+    }
+   ]
   }
  ],
  "capital_definitions": {
