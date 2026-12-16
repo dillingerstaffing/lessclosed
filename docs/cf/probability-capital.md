@@ -1,0 +1,2 @@
+# Invariants
+Probability means probability of gaining each capital; label plus percentage always; confidence separate inline; source reliability and information credibility graded separately in data.json only. Capital lines gains-framed, optimistic, realistic, named actor. Same action plus same capital is a duplicate. Preview image carries decision, probability, capitals, source, act location, nothing cut off. Never name derivation sources publicly. No em dashes.
