@@ -5,6 +5,7 @@ import json, pathlib, html, re, hashlib
 def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
 def act_label(u): return u[7:] if u.startswith("mailto:") else u.split("://",1)[1].rstrip("/")
 def act_attrs(u): return "" if u.startswith("mailto:") else ' target="_blank" rel="noopener"'
+def act_aria(u): return esc(act_label(u)) if u.startswith("mailto:") else esc(act_label(u))+" (opens in new tab)"
 d = json.loads(pathlib.Path("data.json").read_text())
 s, qs = d["site"], d["questions"]
 def esc(x): return html.escape(str(x))
@@ -142,7 +143,7 @@ for dec in order:
     for o in group:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-        act_html='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{esc(act_label(o["url"]))} (opens in new tab)">{esc(act_label(o["url"]))}</a></span></div>'
+        act_html='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{act_aria(o["url"])}">{esc(act_label(o["url"]))}</a></span></div>'
         why_short=" ".join(re.split(r"(?<=[.!?])\s+",o["why"])[:1 if o["decision"]=="Ignore" else 2])
         body=f"""<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <div class="fact"><span>{esc(why_short)}</span></div>
@@ -167,7 +168,7 @@ legend = "".join(
 n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
 n_weights = sum(1 for m in d['models'] if m.get('class')=='open weights')
 legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are fully open source at 7/7 and rebuildable. {n_weights} more rows are open weights at 6/7, a subset of open source, with no rebuild. The seventh bar is the rebuild difference.</span></div>'
-og_hash={slug(o["title"]):hashlib.sha256(json.dumps(o,sort_keys=True).encode()).hexdigest()[:8] for o in opps}
+og_hash={slug(o["title"]):hashlib.sha256(("preview-v2"+json.dumps(o,sort_keys=True)).encode()).hexdigest()[:8] for o in opps}
 og_main_name=f"og-main-{len(opps)}-{hashlib.sha256(json.dumps(opps,sort_keys=True).encode()).hexdigest()[:8]}.png"
 tpl = pathlib.Path("template.html").read_text()
 shared_css=re.search(r"<style>.*?</style>",tpl,re.S).group(0)
@@ -254,6 +255,9 @@ def og_image(o,path):
     def labeled_w(lab,val,fsz):
         return dr.textlength(lab,font=font(fsz,True))+dr.textlength(val,font=font(fsz))
     src_val=o['sourced_from']; act_val=act_label(o['url'])
+    if o['decision']=='Ignore':
+        assert labeled_w("Source: ",src_val,18)<=W-120, f"preview source does not fit: {o['title']}"
+        labeled(60,572,"Source: ",src_val,18,(110,110,110)); img.save(path); return
     for fsz in (24,21,18):
         if 60+labeled_w("Source: ",src_val,fsz)+20 < W-60-labeled_w("Act: ",act_val,fsz): break
     else:
@@ -276,7 +280,8 @@ for o in opps:
     # Source and act location come first, so a truncated text preview still
     # shows both. Decision and title ride in og:title and twitter:title.
     # The full copy stays on the page and the preview image.
-    desc=f"Source: {sent(o['sourced_from'])} Act: {o['url']} {o['decision']}: {sent(o['title'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
+    act_part="" if o['decision']=='Ignore' else f"Act: {o['url']} "
+    desc=f"Source: {sent(o['sourced_from'])} {act_part}{o['decision']}: {sent(o['title'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
     descs[slug(o['title'])]=desc
     act_row='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])}>{esc(o["url"])}</a></span></div>'
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -291,7 +296,7 @@ for o in opps:
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og-{og_hash[slug(o['title'])]}.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}. Act: {esc(act_label(o['url']))}.">
+<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}">
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
