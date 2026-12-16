@@ -61,9 +61,8 @@ for dec in order:
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
-<div class="fact"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-<div class="fact"><span class="cap">Share</span><span><a href="/opportunity/{slug(o['title'])}/">lessclosed.com/opportunity/{slug(o['title'])}/</a></span></div>
+<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
 
 """
