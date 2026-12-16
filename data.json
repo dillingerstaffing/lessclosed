@@ -3362,6 +3362,158 @@
      "url": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/"
     }
    ]
+  },
+  {
+   "title": "Oppose the SAFE AI Act draft before introduction",
+   "decision": "Ensure",
+   "featured": true,
+   "capital": "Financial, Social bonding, Health, Moral",
+   "why": "Reps. Sara Jacobs, Celeste Maloy, and Don Beyer released the SAFE AI Act as a discussion draft on December 2, 2026. The draft has no bill number. It covers a developer that trained a frontier model and spent at least $100 million on training in the prior year. It also covers a person that spent at least $10 million producing a model derived from a frontier model. Those lines leave a solo builder outside coverage today. The danger to you sits upstream and later. A covered developer must give notice before release, and after a federal findings letter it may not release model weights until the Director accepts a fix. The Director must review the compute line every year and may move it down. If you and others stop the draft before introduction, the open models you build on keep flowing with no federal release freeze, and no adjustable line sits ready to move down toward small builders. You call your representative now, while the text can still change.",
+   "url": "https://osaidefense.org/take-action/",
+   "evidence": {
+    "label": "discussion draft text",
+    "primary": true,
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+   },
+   "date": "2026-12-16",
+   "question_type": "warning",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the SAFE AI Act draft unless it clearly protects creating, using, and distributing open source AI.",
+   "confidence": "medium, based on the discussion draft text for coverage, notice, weight release, and threshold adjustment, and the sponsor release for the December 2, 2026 release, with introduction timing still unconfirmed in primary text",
+   "grades": [
+    {
+     "claim": "Reps. Sara Jacobs, Celeste Maloy, and Don Beyer released the SAFE AI Act discussion draft earlier in December 2026, and the sponsor page links the draft text.",
+     "information": "2",
+     "source": "B",
+     "source_name": "sponsor release, December 11, 2026"
+    },
+    {
+     "claim": "The draft covers a developer that trained a frontier model and spent at least $100 million on training in the prior 12 months, and a person that spent at least $10 million producing a derived frontier model.",
+     "information": "2",
+     "source": "A",
+     "source_name": "SAFE AI Act discussion draft, section 4(b)"
+    },
+    {
+     "claim": "A model produced by modifying a frontier model, including by fine-tuning, distillation, quantization, pruning, or merging, is itself a frontier model unless its maker proves it sits below every capability threshold.",
+     "information": "2",
+     "source": "A",
+     "source_name": "SAFE AI Act discussion draft, section 4(a)(3)"
+    },
+    {
+     "claim": "After a federal findings letter, a covered developer may not release model weights in a way it cannot recall until the Director accepts a remediation plan.",
+     "information": "2",
+     "source": "A",
+     "source_name": "SAFE AI Act discussion draft, section 703"
+    },
+    {
+     "claim": "The Director must review the compute threshold at least every 12 months and may adjust it upward or downward by rule.",
+     "information": "2",
+     "source": "A",
+     "source_name": "SAFE AI Act discussion draft, section 6(1)"
+    },
+    {
+     "claim": "Those lines leave a solo builder outside coverage today, so the personal gain is keeping upstream open releases flowing and stopping an adjustable line before it can move down, not avoiding a fee you owe today.",
+     "information": "3",
+     "source": "B",
+     "source_name": "analyst judgment based on the discussion draft thresholds"
+    },
+    {
+     "claim": "Sponsors plan to introduce the draft in the 120th Congress.",
+     "information": "3",
+     "source": "C",
+     "source_name": "secondary reporting, not confirmed in the sponsor release read for this card"
+    },
+    {
+     "claim": "Your representative will hear a constituent concern about open source AI before introduction.",
+     "information": "6",
+     "source": "F",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the SAFE AI Act draft unless it clearly protects creating, using, and distributing open source AI.",
+     "information": "3",
+     "source": "B",
+     "source_name": "analyst judgment based on the osaidefense.org take-action page"
+    }
+   ],
+   "indicators": [
+    "Draft introduced with a bill number in the 120th Congress",
+    "Committee hearing or markup scheduled",
+    "Coverage thresholds lowered in a revised draft",
+    "A stated open source carve-out added to the text"
+   ],
+   "reroute_if": "Introduced with a bill number: stay Ensure and oppose that bill by number. A clear open source carve-out enters the text: move to Share and send this card to one peer. No introduction and no hearing by 2027-04-01: move to Ignore with indicators standing. Thresholds lowered toward small builders: stay Ensure and call again before any markup.",
+   "impacts": {
+    "Financial": "You keep building and selling work on open models that other people can still publish. You avoid a future where a release freeze upstream, or a lowered coverage line, adds evaluation and legal costs only large labs can absorb, so small businesses pay more or stop publishing.",
+    "Social": "You ask one other small builder what their representative said about the draft. If that builder replies, you compare replies and build a bonding tie with someone facing the same line.",
+    "Health": "You spend one planned call now, while the text can still change. You close the task in one sitting instead of tracking a moving draft for months.",
+    "Moral": "You defend publishing open models before a federal freeze becomes normal. You keep faith with creating, using, and distributing open source AI even though the draft does not cover you today."
+   },
+   "sourced_from": "sponsor release and discussion draft text",
+   "claims": [
+    {
+     "text": "Reps. Sara Jacobs, Celeste Maloy, and Don Beyer released the SAFE AI Act discussion draft earlier in December 2026, and the sponsor page links the draft text.",
+     "type": "fact"
+    },
+    {
+     "text": "The draft covers a developer that trained a frontier model and spent at least $100 million on training in the prior 12 months, and a person that spent at least $10 million producing a derived frontier model.",
+     "type": "fact"
+    },
+    {
+     "text": "A model produced by modifying a frontier model, including by fine-tuning, distillation, quantization, pruning, or merging, is itself a frontier model unless its maker proves it sits below every capability threshold.",
+     "type": "fact"
+    },
+    {
+     "text": "After a federal findings letter, a covered developer may not release model weights in a way it cannot recall until the Director accepts a remediation plan.",
+     "type": "fact"
+    },
+    {
+     "text": "The Director must review the compute threshold at least every 12 months and may adjust it upward or downward by rule.",
+     "type": "fact"
+    },
+    {
+     "text": "Those lines leave a solo builder outside coverage today, so the personal gain is keeping upstream open releases flowing and stopping an adjustable line before it can move down, not avoiding a fee you owe today.",
+     "type": "judgment"
+    },
+    {
+     "text": "Sponsors plan to introduce the draft in the 120th Congress.",
+     "type": "judgment"
+    },
+    {
+     "text": "Your representative will hear a constituent concern about open source AI before introduction.",
+     "type": "assumption"
+    },
+    {
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose the SAFE AI Act draft unless it clearly protects creating, using, and distributing open source AI.",
+     "type": "judgment"
+    }
+   ],
+   "hypotheses": [
+    "The draft enters the 120th Congress with the weight-release freeze and adjustable thresholds intact, and open releases slow upstream.",
+    "The draft stalls, or sponsors add a clear open source carve-out and fixed high thresholds before introduction."
+   ],
+   "assumptions": [
+    {
+     "review_date": "2027-04-01",
+     "test": "Call or write through the take-action page and keep the reply you receive.",
+     "text": "Your representative will hear a constituent concern about open source AI before introduction."
+    }
+   ],
+   "diagnostic_evidence": "Introduction with the freeze and adjustable thresholds intact supports the first hypothesis. A stated open source carve-out, or no introduction by April 2027, supports the second. A hearing alone keeps the card at Ensure while you watch the text.",
+   "links": [
+    {
+     "label": "Read the sponsor release",
+     "url": "https://sarajacobs.house.gov/news/press-releases/icymi-support-mounts-for-safe-ai-act"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the SAFE AI Act discussion draft. I build with open source AI that anyone can download, study, modify, and share. The draft does not cover a solo builder today. It covers large frontier developers, and after a federal findings letter it bars them from releasing model weights until the government accepts a fix. It also lets the government move the coverage line down over time. Please oppose the draft unless it clearly protects creating, using, and distributing open source AI, with no federal freeze on publishing open models. Thank you.",
+    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The SAFE AI Act discussion draft would let a federal findings letter freeze the release of open model weights, and it lets the coverage line move down over time. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new draft would let the government freeze the release of open models and move its coverage line down toward smaller builders over time. Please oppose it unless it clearly protects open source AI. Thank you."
+   }
   }
  ],
  "capital_definitions": {
