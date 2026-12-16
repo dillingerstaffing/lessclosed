@@ -338,6 +338,9 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "apply-for-a-mozilla-foundation-fellowship-to-build-sovereign-open-ai-letters-close-december-17":"apply-by-december-17-for-a-mozilla-fellowship-up-to-125-000-to-build-open-ai-people-can-own-and-run",
+ "apply-by-january-6-for-changemakers-support-to-build-open-source-ai-infrastructure":"apply-by-january-6-for-changemakers-support-if-you-already-lead-an-open-source-ai-initiative",
+ "build-a-pubmed-search-tool-with-a-fully-open-model-for-the-nih-spark-prize":"build-a-pubmed-search-tool-with-a-fully-open-model-by-january-15-for-the-100-000-nih-spark-first-prize",
  "keep-ai-open-in-the-house-ai-proposal":"oppose-the-house-ai-bill-of-rights-framework",
  "keep-open-source-ai-workable-in-the-house-ai-proposal":"oppose-the-house-ai-bill-of-rights-framework",
  "keep-open-source-ai-workable-in-the-house-framework":"oppose-the-house-ai-bill-of-rights-framework",

@@ -517,7 +517,7 @@
     "Committee markup scheduled",
     "Covered-model definition expands beyond foreign adversaries"
    ],
-   "reroute_if": "Reintroduction or a committee markup: stay Ensure and ask your representative to oppose the reintroduced bill by number. A wider covered-model definition with no reintroduction: stay Ensure and keep watching for reintroduction. No reintroduction by 2027-04-01: move to Ignore with indicators standing.",
+   "reroute_if": "Reintroduction or a committee markup: stay Ensure and ask your representative to oppose the reintroduced bill by number. A wider covered-model definition with no reintroduction: stay Ensure and keep watching for reintroduction. Reintroduced with no hearing or markup by 2027-04-01: stay Ensure until 2027-07-01, then move to Ignore with indicators standing if no hearing or markup has happened. No reintroduction by 2027-04-01: move to Ignore with indicators standing.",
    "impacts": {
     "Financial": "If you and others stop this bill, you keep downloading covered models for paid work with no registration step. You save the work time you would spend proving your email, phone, and payment details to a platform.",
     "Social": "You ask one peer what their representative said about registration. If that peer replies, you compare replies and build a bonding tie.",
@@ -770,19 +770,13 @@
      "claim": "Apertus 70B is a fallback only when its quantization and serving cost fit the deployment.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on your Apertus 8B quality test and the client hardware budget"
+     "source_name": "analyst judgment based on the CSCS Ticino report and this board's Apertus row"
     },
     {
      "claim": "Even chance (about 50%) you can complete the Ensure step by 2027-03-01 by building one private Apertus deployment for document translation that you can show to law offices, clinics, and local authorities.",
      "source": "B",
      "information": "4",
      "source_name": "analyst judgment based on CSCS Ticino report"
-    },
-    {
-     "claim": "No client has signed with you yet.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
     },
     {
      "claim": "Running the model locally alone does not make a client compliant.",
@@ -831,10 +825,6 @@
      "text": "Even chance (about 50%) you can complete the Ensure step by 2027-03-01 by building one private Apertus deployment for document translation that you can show to law offices, clinics, and local authorities."
     },
     {
-     "type": "assumption",
-     "text": "No client has signed with you yet."
-    },
-    {
      "type": "judgment",
      "text": "Running the model locally alone does not make a client compliant."
     }
@@ -852,11 +842,6 @@
     {
      "text": "Your reference build matches a real client workflow closely enough to demo.",
      "test": "Show the build to one privacy-bound business and record its objections.",
-     "review_date": "2027-03-01"
-    },
-    {
-     "text": "No client has signed with you yet.",
-     "test": "Record the first signed paid pilot, or record no signing at the 2027-03-01 review.",
      "review_date": "2027-03-01"
     }
    ],
@@ -876,7 +861,7 @@
    "date": "2026-12-16",
    "question_type": "estimative",
    "likelihood": "Even chance (about 50%) you can complete the Share step today by naming a team that fits the rules and sending this grant to that team, well before the January 3, 2027 deadline.",
-   "confidence": "low, based on the NLnet eligibility and FAQ pages for the grant terms and the deadline, with no named fitting team yet",
+   "confidence": "low, based on the NLnet CodeSupply, eligibility, and FAQ pages for the grant terms and the deadline, with no named fitting team yet",
    "grades": [
     {
      "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount for tools that handle software package metadata, provenance, licensing, and vulnerability data, the January 3, 2027 deadline, a European dimension rule that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with disclosure and a stated reason required for any use. NLnet may consider an exceptional project from outside those countries.",
@@ -1215,13 +1200,13 @@
    "decision": "Ensure",
    "why": "OSAIDefense says it tracks AI bills in Congress and the states. OSAIDefense says it uses official records. OSAIDefense last checked its records against official sources on December 14, 2026. You check their tracker before you build your own, and you credit OSAIDefense when you rely on an entry. You save the hours you would spend building your own tracker. You join the OSAIDefense forum from the link on this card.",
    "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by spot-checking one tracker entry that matters to you against the official record.",
-   "confidence": "high, based on the OSAIDefense policy tracker entry and the official record you compare it with today",
+   "confidence": "high for completing your spot-check today, based on the OSAIDefense policy tracker entry and the official record you compare it with today",
    "question_type": "estimative",
    "grades": [
     {
      "claim": "The OSAIDefense homepage says it tracks AI bills in Congress and the states from official records, and it says records were last checked against official sources on December 14, 2026.",
      "source": "C",
-     "information": "3",
+     "information": "2",
      "source_name": "OSAIDefense homepage and policy tracker"
     },
     {
@@ -1358,7 +1343,7 @@
     "A swarm you seed drops to zero other seeders",
     "A host announces a model removal"
    ],
-   "reroute_if": "A swarm you seed drops to zero other seeders, or a host announces removal: stay Ensure and recruit seeders or mirror the model. One to four other seeders: stay Ensure and recruit seeders. Every model you seed keeps at least five other seeders for six months from your recorded start date, reviewed six months after that start date: move to Ignore with indicators standing.",
+   "reroute_if": "A swarm you seed drops to zero other seeders, or a host announces removal: stay Ensure and recruit seeders or mirror the model. One to four other seeders: stay Ensure and recruit seeders. Every model you seed keeps at least five other seeders through 2027-06-16: move to Ignore with indicators standing.",
    "capital": "Moral, Social bridging, Financial",
    "impacts": {
     "Financial": "You keep a complete local copy, so you skip a fresh multi gigabyte download when a host is slow or gone. You start paid work from the copy you hold.",
@@ -1412,10 +1397,10 @@
      "review_date": "2027-06-16"
     }
    ],
-   "diagnostic_evidence": "After a host removal, a complete-copy download from the swarm with other seeders present supports the first hypothesis. A stalled download with zero or one other seeder supports the second. A slow or partial download with two to four other seeders weakens both hypotheses and keeps the card at Ensure. If no host removal occurs by 2027-06-16, both hypotheses stay untested: zero to four other seeders keep the card at Ensure, and at least five other seeders for six months move it to Ignore with indicators standing."
+   "diagnostic_evidence": "After a host removal, a complete-copy download from the swarm with other seeders present supports the first hypothesis. A stalled download with zero or one other seeder supports the second. A slow or partial download with two to four other seeders weakens both hypotheses and keeps the card at Ensure. If no host removal occurs by 2027-06-16, both hypotheses stay untested: zero to four other seeders keep the card at Ensure, and at least five other seeders through 2027-06-16 move it to Ignore with indicators standing."
   },
   {
-   "title": "Apply for a Mozilla Foundation fellowship to build sovereign open AI, letters close December 17",
+   "title": "Apply by December 17 for a Mozilla fellowship up to $125,000 to build open AI people can own and run",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
    "why": "Mozilla Foundation will award 10 fellowships for 2027 to 2028. Each fellowship pays up to $125,000 over 12 months. One focus area funds AI people can own, run, and keep running, plus public infrastructure and maintenance. Letters of intent close on December 17, 2026 at 11:59 PM Pacific. You link work people can open, such as a repository, a demo, or a deployment. You submit your letter today. In your letter, you state the bar plainly: 7/7 rebuildable open source.",
@@ -1585,7 +1570,7 @@
     "Applications close or the grant terms add a claim on your work",
     "Rejection or silence 30 days after you submit"
    ],
-   "reroute_if": "The panel asks for a fuller proposal: stay Exploit and send it. Applications close or the grant terms add a claim on your work: move to Ignore. A rejection, a country limit in the form, or silence 30 days after your recorded submission date: move to Ignore for this application. If you have not submitted by 2027-01-16, move to Ignore with indicators standing.",
+   "reroute_if": "The panel asks for a fuller proposal: stay Exploit and send it. Applications close or the grant terms add a claim on your work: move to Ignore. A rejection or a country limit in the form: move to Ignore for this application. Silence 30 days after your most recent submission at any stage: move to Ignore for this application. The panel awards you a grant: stay Exploit and build in the open. If you have not submitted by 2027-01-16, move to Ignore with indicators standing.",
    "impacts": {
     "Financial": "You gain grant money from Sentient Foundation if its panel selects you. You keep your work free of any equity claim from Sentient Foundation. ",
     "Social": "If Sentient Foundation selects you, you join its community of open-source AI builders. You build bridging ties with peers who ship open tools.",
@@ -1711,7 +1696,7 @@
     "The grant post closes or the terms turn commercial",
     "Rejection or silence 30 days after you submit"
    ],
-   "reroute_if": "Spiral replies with a next step: stay Exploit and take it. Applications close or the terms turn commercial: move to Ignore. A rejection or silence 30 days after your recorded submission date: move to Ignore for this application. If you have not sent a proposal by 2027-01-16, move to Ignore with indicators standing.",
+   "reroute_if": "Spiral replies with a next step: stay Exploit and take it. Applications close or the terms turn commercial: move to Ignore. A rejection: move to Ignore for this application. Silence 30 days after your most recent submission at any stage: move to Ignore for this application. Spiral awards you a grant: stay Exploit and build in the open. If you have not sent a proposal by 2027-01-16, move to Ignore with indicators standing.",
    "impacts": {
     "Financial": "You gain about $100K from Spiral over 12 months if Spiral selects you. You fund a year of open building with a named payer.",
     "Social": "If Spiral selects you, you join a network of almost a hundred former Spiral grantees. You build bridging ties with builders who shipped open work.",
@@ -2020,7 +2005,7 @@
      "text": "Even chance (about 50%) you can submit a five-page proposal as an individual by December 31, 2026."
     },
     {
-     "type": "judgment",
+     "type": "assumption",
      "text": "Your checker shows which files exist and match. It does not retrain the model."
     }
    ],
@@ -2063,9 +2048,9 @@
     },
     {
      "claim": "Your checker shows which files exist and match. It does not retrain the model.",
-     "source": "A",
-     "information": "3",
-     "source_name": "analyst judgment based on your proposed checker design"
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
     }
    ],
    "hypotheses": [
@@ -2081,6 +2066,11 @@
     {
      "text": "Your proposal benefits the research community beyond you, so it clears the fund bar on private benefit.",
      "test": "Name the outside users and the open output in the first page before you submit.",
+     "review_date": "2026-12-31"
+    },
+    {
+     "text": "Your checker shows which files exist and match. It does not retrain the model.",
+     "test": "Run your checker on one fully open 7/7 model and record which files it verifies and which it cannot.",
      "review_date": "2026-12-31"
     }
    ],
@@ -2185,7 +2175,7 @@
      "claim": "The 7B size is cheap to run and inspect, and it is weaker than a 32B or closed frontier model.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on the Ai2 Olmo 3 release model sizes"
+     "source_name": "analyst judgment based on the Ai2 Olmo 3 release"
     }
    ],
    "hypotheses": [
@@ -2199,13 +2189,13 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "A reply that repeats or corrects your trace supports the first hypothesis. Silence by 2027-01-16, or artifacts that fail to download, supports the second. A thank-you-only reply leaves the card at Share until 2027-01-16, then moves it to Ignore if no repeat or correction has arrived.",
+   "diagnostic_evidence": "A reply that repeats or corrects your trace supports the first hypothesis. Silence by 2027-01-30, or artifacts that fail to download, supports the second. A thank-you-only reply leaves the card at Share until 2027-01-30, then moves it to Ignore if no repeat or correction has arrived.",
    "indicators": [
     "A forum reader repeats your trace or corrects one layer",
     "Ai2 publishes new checkpoints or logs you can trace",
     "Artifacts stop downloading"
    ],
-   "reroute_if": "Readers repeat your trace: stay Share and post the next layer. No repeat or correction by 2027-01-16, including thank-you-only replies: move to Ignore. Ai2 publishes new checkpoints or logs you can trace before 2027-01-16: stay Share and trace the new layer. After 2027-01-16, Ai2 publishes new checkpoints or logs you can trace: move to Share and trace the new layer. After 2027-01-16 with no repeat, correction, or new traceable layer: stay Ignore with indicators standing. The artifacts stop downloading: move to Ensure and seed the licensed files you hold.",
+   "reroute_if": "Readers repeat your trace: stay Share and post the next layer. No repeat or correction by 2027-01-30, including thank-you-only replies: move to Ignore. Ai2 publishes new checkpoints or logs you can trace before 2027-01-30: stay Share and trace the new layer. After 2027-01-30, Ai2 publishes new checkpoints or logs you can trace: move to Share and trace the new layer. After 2027-01-30 with no repeat, correction, or new traceable layer: stay Ignore with indicators standing. The artifacts stop downloading: move to Ensure and seed the licensed files you hold.",
    "impacts": {
     "Financial": "If a client needs an audit, you show that client your trace. You quote that same check as paid work.",
     "Social": "If forum readers reply, you gain bridging contacts who check releases. You meet builders outside your usual circle.",
@@ -2219,8 +2209,8 @@
      "url": "https://forum.osaidefense.org/posts/g6THZWh32yjWcLeZo/toward-an-open-source-ai-bill-of-rights"
     },
     {
-     "label": "Policy tracker, osaidefense.org",
-     "url": "https://osaidefense.org/policy-tracker/"
+     "label": "Olmo 3 7B checkpoints and files, Ai2 on Hugging Face",
+     "url": "https://huggingface.co/allenai/Olmo-3-1025-7B"
     }
    ]
   },
@@ -2306,7 +2296,7 @@
     "Bill text carries mandatory review, shutdown duties, or token fees",
     "A representative replies on open source AI"
    ],
-   "reroute_if": "Bill text carries mandatory review, shutdown duties, or token fees: stay Ensure and oppose that bill by number. No resolution vote and no bill text by 2027-03-01: move to Ignore with indicators standing. The resolution passes but no bill text appears by 2027-03-01: stay Ensure and watch for bill text until 2027-06-01, then move to Ignore with indicators standing if no bill text has appeared. A resolution vote is scheduled: stay Ensure and call before the vote. A representative replies and commits to protect open source AI: move to Share and send this card to one peer. A representative replies without committing to protect open source AI: stay Ensure and ask for that commitment before the resolution vote.",
+   "reroute_if": "Bill text carries mandatory review, shutdown duties, or token fees: stay Ensure and oppose that bill by number. No resolution vote and no bill text by 2027-03-01: move to Ignore with indicators standing. The resolution passes but no bill text appears by 2027-03-01: stay Ensure and watch for bill text until 2027-06-01, then move to Ignore with indicators standing if no bill text has appeared. A resolution vote is scheduled: stay Ensure and call before the vote. A representative replies and commits to protect open source AI: move to Share and send this card to one peer. A representative replies without committing to protect open source AI: stay Ensure and ask for that commitment before the resolution vote. No reply by the scheduled resolution vote or by 2027-03-01, whichever comes first: stay Ensure, call again before any vote, and move to Ignore with indicators standing if no vote and no bill text appear by 2027-03-01.",
    "impacts": {
     "Financial": "If you and others stop these provisions, you keep building and selling with open models. You keep that work free of a pre-deployment approval step and a token fee for open releases.",
     "Social": "You ask one peer who shares some of the framework goals to call with you about protecting open source. If that peer calls, you build a bridging tie across a shared open source position.",
@@ -2364,10 +2354,10 @@
     {
      "text": "Your representative will hear a constituent concern about open source AI before the resolution vote.",
      "test": "Call or write through the campaign page and keep the reply you receive.",
-     "review_date": "2027-01-03"
+     "review_date": "2027-03-01"
     }
    ],
-   "diagnostic_evidence": "Bill text carrying the review, shutdown, and token fee provisions after a resolution vote supports the first hypothesis. A delayed vote, or bill text without those provisions, supports the second. A resolution vote alone, or a partial bill with token fees only and no review, with no full bill text by 2027-03-01, weakens both hypotheses and keeps the card at Ensure while you watch for bills.",
+   "diagnostic_evidence": "Bill text carrying the review, shutdown, and token fee provisions after a resolution vote supports the first hypothesis. A delayed vote, or bill text without those provisions, supports the second. A resolution vote alone weakens both hypotheses and keeps the card at Ensure while you watch for bills. A partial bill with token fees only and no review still carries token fees, so you oppose that bill by number.",
    "links": [
     {
      "label": "Join the OSAIDefense forum",
@@ -2446,7 +2436,7 @@
     },
     {
      "claim": "A small site built on a fully open 7/7 model such as Apertus 8B, where a model is needed, shows open building blocks in public and keeps your entry free of a closed provider.",
-     "source": "A",
+     "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the challenge rules and this board's Apertus 8B row"
     },
@@ -2472,7 +2462,7 @@
      "claim": "Apertus 8B is cheap to host and weaker at multi step tool use, so you keep each task small.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on the Apertus 8B size"
+     "source_name": "analyst judgment based on this board's Apertus row"
     }
    ],
    "hypotheses": [
@@ -2486,7 +2476,7 @@
      "review_date": "2027-01-04"
     }
    ],
-   "diagnostic_evidence": "A public conforming page by 2027-01-04 supports the first hypothesis. No public page by that date supports the second. A submitted site that judges cannot run weakens the first hypothesis and keeps the card at Exploit only until judging ends. A submitted site that runs in a browser but has an incomplete JSON description or demo video weakens both hypotheses and stays Exploit only until judging ends.",
+   "diagnostic_evidence": "A public conforming page by 2027-01-04 supports the first hypothesis. No public page by that date weakens the first hypothesis, and you cut scope and still submit by January 11, 2027. A submitted site that judges cannot run weakens the first hypothesis and keeps the card at Exploit only until judging ends. A submitted site that runs in a browser but has an incomplete JSON description or demo video weakens both hypotheses and stays Exploit only until judging ends.",
    "indicators": [
     "Public site with JSON description and runtime by 2027-01-04",
     "Submission confirmed before January 11, 2027",
@@ -2508,7 +2498,7 @@
    ]
   },
   {
-   "title": "Apply by January 6 for Changemakers support to build open source AI infrastructure",
+   "title": "Apply by January 6 for Changemakers support if you already lead an open source AI initiative",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
    "why": "ChangemakerXchange seeks founders and decision-making leaders aged 18 to 35 who already run an initiative. The programme names initiatives building open-source or public-interest AI infrastructure. Your initiative must sit in a region the programme lists as eligible. Applications close on January 6, 2027. Each participant receives a 1,200 euro stipend, and the programme covers core summit costs. You apply only if you lead an initiative that is already running, and you state your bar plainly: fully open source AI at 7/7, rebuildable by the people who use it.",
@@ -2526,7 +2516,7 @@
     "ChangemakerXchange shortlists you in January or February 2027",
     "ChangemakerXchange announces the February 2027 cohort"
    ],
-   "reroute_if": "Applications close on January 6, 2027 with no submission from you: move to Ignore for this cycle. ChangemakerXchange shortlists you: stay Exploit and prepare for the interview. No cohort place for you by 2027-03-01: move to Share and send the next call to a fitting founder. If you sit outside the age, leadership, or region fit: move to Share and send this call to a founder who fits.",
+   "reroute_if": "Applications close on January 6, 2027 with no submission from you: move to Ignore for this cycle. ChangemakerXchange shortlists you: stay Exploit and prepare for the interview. ChangemakerXchange gives you a cohort place: stay Exploit and build in public with the cohort. No cohort place for you by 2027-03-01: move to Share and send the next call to a fitting founder. If you sit outside the age, leadership, or region fit: move to Share and send this call to a founder who fits.",
    "impacts": {
     "Financial": "You gain a 1,200 euro stipend if the programme selects you. You spend it on hosting, travel, or help your initiative needs.",
     "Social": "If the programme selects you, you join a cohort of builders. You build bridging ties with peers who ship open technology.",
@@ -2604,10 +2594,10 @@
    ]
   },
   {
-   "title": "Build a PubMed search tool with a fully open model for the NIH SPARK prize",
+   "title": "Build a PubMed search tool with a fully open model by January 15 for the $100,000 NIH SPARK first prize",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "The National Institutes of Health will pay a $250,000 prize pool across two PubMed and PubMed Central search tasks. Each task pays $100,000 for first place and $25,000 for second place. Code upload closes on January 15, 2027, and submissions close on January 31, 2027. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 7B or Apertus 8B. You name your embedding and reranking models in the entry and you keep both under open licenses. Your 7/7 model also gives you downloadable weights, so your entry fits the open weights rule and keeps the rebuild right. Retrieval quality and citation accuracy decide this prize, so you test cited answers before you tune the model. You post your open entry where biomedical builders gather after you submit. Individual prize winners must be United States citizens or permanent residents and at least 18 years old.",
+   "why": "The National Institutes of Health will pay a $250,000 prize pool across two PubMed and PubMed Central search tasks. Each task pays $100,000 for first place and $25,000 for second place. Code upload closes on January 15, 2027, and submissions close on January 31, 2027. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 7B or Apertus 8B. You name your embedding and reranking models in the entry and you pick both at 7/7, so every model in your tool keeps the rebuild right. Your 7/7 model also gives you downloadable weights, so your entry fits the open weights rule and keeps the rebuild right. Retrieval quality and citation accuracy decide this prize, so you test cited answers before you tune the model. You post your open entry where biomedical builders gather after you submit. Individual prize winners must be United States citizens or permanent residents and at least 18 years old.",
    "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-pubmedpmc-challenge",
    "evidence": {
     "primary": true,
@@ -2646,7 +2636,7 @@
      "review_date": "2027-01-15"
     }
    ],
-   "diagnostic_evidence": "A working cited search on your test set weakens the second hypothesis and keeps the card at Exploit. A submitted entry that runs but scores below the placed entries weakens both hypotheses and moves the card to Share. No working search by January 15, 2027 supports the second. NIH announcing your entry in first or second place on March 30, 2027 supports the first hypothesis.",
+   "diagnostic_evidence": "A working cited search on your test set weakens the second hypothesis and keeps the card at Exploit. A submitted entry that runs but scores below the placed entries supports the second hypothesis and moves the card to Share. No working search by January 15, 2027 supports the second. NIH announcing your entry in first or second place on March 30, 2027 supports the first hypothesis.",
    "links": [],
    "scripts": {},
    "claims": [
@@ -2748,7 +2738,7 @@
    "date": "2026-12-16",
    "question_type": "estimative",
    "likelihood": "Even chance (about 50%) you can complete the Share step today by submitting your story about a fully open source 7/7 model you use in work you can describe plainly.",
-   "confidence": "low, based on the osaidefense.org story page for the submission ask, with your story unwritten and your model use untested",
+   "confidence": "low, based on the osaidefense.org join page for the submission ask, with your story unwritten and your model use untested",
    "indicators": [
     "OSAIDefense replies about your story",
     "A builder you send this card to submits a story"
@@ -2848,9 +2838,9 @@
     "Astera invites you to an introductory conversation",
     "Astera makes final offers by early March 2027"
    ],
-   "reroute_if": "Applications close on January 7, 2027 with no submission from you: move to Ignore for this cohort. Astera invites you to talk: stay Exploit and prepare your detailed proposal. Astera passes on your application: move to Share and send the next call to a fitting builder. No offer and no pass by 2027-03-15: move to Share and send the next call to a fitting builder. Astera offers a place but will not agree in writing to publish your project under a permissive license: move to Ignore for this cohort and do not accept on closed terms.",
+   "reroute_if": "Applications close on January 7, 2027 with no submission from you: move to Ignore for this cohort. Astera invites you to talk: stay Exploit and prepare your detailed proposal. Astera passes on your application: move to Share and send the next call to a fitting builder. No offer and no pass by 2027-03-15: move to Share and send the next call to a fitting builder. Astera offers you a place and agrees in writing to publish your project under a permissive license: stay Exploit and accept. Astera offers a place but will not agree in writing to publish your project under a permissive license: move to Ignore for this cohort and do not accept on closed terms.",
    "impacts": {
-    "Financial": "Astera pays your salary and compute if Astera selects you. If Astera selects you, you also hold up to $2M for project costs over 12 to 18 months.",
+    "Financial": "Astera will pay your salary and compute if Astera selects you. Astera will also pay up to $2M of project costs over 12 to 18 months, and that money stays with the project.",
     "Social": "If Astera selects you, you join a resident cohort in Emeryville. You build bridging ties with builders outside your circle.",
     "Health": "If Astera selects you, you work on one funded project full time in Emeryville. You keep a steady weekly rhythm in one place and protect your sleep.",
     "Moral": "You propose a fully open source AI project at 7/7 and ask Astera to publish it under a permissive license. You defend creating, using, and distributing open source AI if Astera agrees in writing."
@@ -3060,7 +3050,7 @@
    "title": "Apply by January 8 for a $100,000 RJI fellowship to build open source AI for newsrooms",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "The Reynolds Journalism Institute will pay a $100,000 stipend to one Emerging Technology Fellow, in three payments based on deliverables. First-round applications close on January 8, 2027. The fellowship begins on June 28, 2027, runs eight months, and stays remote with a couple of visits to RJI, and RJI covers the cost of those trips. Anyone can apply, anywhere, at any age or background, and you need not be a journalist. Your project must solve a journalism problem in a way that would not be possible without the emerging technology. You build, test, and launch the tool during the fellowship. The tool must be free, accessible, and open-source for journalists, newsrooms, and the public, and any journalist in the US must be able to use it at launch. A tool for only one city or state is unlikely to be funded. You build with a fully open source model at 7/7, such as Apertus 8B or Olmo 3 7B, so a newsroom can run private document search on its own machines, inspect the model, and rebuild it. A 6/7 open weights model gives a newsroom downloadable weights with no rebuild, so you do not pick it here. You name your model, its size, and your serving cost in the proposal, and you keep reader and source documents inside the newsroom.",
+   "why": "The Reynolds Journalism Institute will pay a $100,000 stipend to one Emerging Technology Fellow, in three payments based on deliverables. First-round applications close on January 8, 2027. The fellowship begins on June 28, 2027, runs eight months, and stays remote with a couple of visits to RJI, and RJI covers the cost of those trips. Anyone can apply, anywhere, at any age or background, and you need not be a journalist. Your project must solve a journalism problem in a way that would not be possible without the emerging technology. You build, test, and launch the tool during the fellowship. The tool must be free, accessible, and open-source for journalists, newsrooms, and the public, and any journalist in the US must be able to use it at launch. You build with a fully open source model at 7/7, such as Apertus 8B or Olmo 3 7B, so a newsroom can run private document search on its own machines, inspect the model, and rebuild it. A 6/7 open weights model gives a newsroom downloadable weights with no rebuild, so you do not pick it here. You name your model, its size, and your serving cost in the proposal, and you keep reader and source documents inside the newsroom.",
    "url": "https://rjionline.org/about-rji-fellowships/",
    "evidence": {
     "primary": true,
@@ -3107,7 +3097,7 @@
     "RJI invites you to the second round in February 2027",
     "RJI lists finalists after interviews on April 5 to 23, 2027"
    ],
-   "reroute_if": "No first-round submission by January 8, 2027: move to Ignore for this cycle. RJI invites you to the second round: stay Exploit and submit the fuller application within the window RJI gives you. RJI passes on your proposal: move to Share and send the next fellowship call to a fitting builder. No invitation and no pass by 2027-03-01: move to Share and send the next call to a fitting builder. RJI lists finalists on April 5 to 23, 2027 with no place for you: move to Share and send the next fellowship call to a fitting builder. You are invited to the second round and RJI lists no finalists by 2027-04-23: move to Share and send the next fellowship call to a fitting builder.",
+   "reroute_if": "No first-round submission by January 8, 2027: move to Ignore for this cycle. RJI invites you to the second round: stay Exploit and submit the fuller application within the window RJI gives you. RJI passes on your proposal: move to Share and send the next fellowship call to a fitting builder. No invitation and no pass by 2027-03-01: move to Share and send the next call to a fitting builder. RJI lists finalists on April 5 to 23, 2027 with no place for you: move to Share and send the next fellowship call to a fitting builder. You are invited to the second round and RJI lists no finalists by 2027-04-23: move to Share and send the next fellowship call to a fitting builder. RJI names you a finalist or the fellow: stay Exploit and build the tool in the open.",
    "impacts": {
     "Financial": "You gain a $100,000 stipend if RJI selects you. You receive it in three payments as you finish deliverables.",
     "Social": "If RJI selects you, you work with newsrooms outside your circle. You build bridging ties with your tool users.",
@@ -3148,7 +3138,7 @@
      "review_date": "2027-01-08"
     }
    ],
-   "diagnostic_evidence": "A second-round invitation supports the first hypothesis and weakens the second. A pass supports the second. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by January 8, 2027 supports neither hypothesis and moves the card per its reroute rule. Silence by 2027-03-01 with no invitation weakens both hypotheses and keeps the card at Exploit until that date.",
+   "diagnostic_evidence": "A second-round invitation supports the first hypothesis and weakens the second. A pass supports the second. An invitation followed by no finalist place weakens the first hypothesis and supports the second. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by January 8, 2027 supports neither hypothesis and moves the card per its reroute rule. Silence by 2027-03-01 with no invitation weakens both hypotheses and keeps the card at Exploit until that date.",
    "links": [],
    "scripts": {}
   },
@@ -3165,7 +3155,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Unlikely (about 30%) you lock an uncolored bounty and land a merged pull request that earns its payment.",
+   "likelihood": "Unlikely (about 30%) you lock an uncolored bounty by submitting a tested work in progress pull request you can defend line by line.",
    "confidence": "low, based on the tinygrad bounty sheet and the tinygrad repository README, with your pull request untested",
    "grades": [
     {
@@ -3199,7 +3189,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you lock an uncolored bounty and land a merged pull request that earns its payment.",
+     "claim": "Unlikely (about 30%) you lock an uncolored bounty by submitting a tested work in progress pull request you can defend line by line.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the tinygrad bounty sheet"
@@ -3209,7 +3199,7 @@
     "The bounty row turns yellow with your name as owner",
     "A maintainer merges your pull request"
    ],
-   "reroute_if": "A maintainer merges your pull request and geohot pays the bounty: stay Exploit and claim the next uncolored bounty. A maintainer closes your pull request: move to Ignore for this bounty and pick a smaller one. No merged pull request by 2027-03-01: move to Share and send the bounty sheet to a systems builder who fits it.",
+   "reroute_if": "A maintainer merges your pull request and geohot pays the bounty: stay Exploit and claim the next uncolored bounty. A maintainer merges your pull request with no payment by 2027-03-01: stay Exploit, ask once about payment, then move to Share and send the bounty sheet to a systems builder who fits it. A maintainer closes your pull request: move to Ignore for this bounty and pick a smaller one. No merged pull request by 2027-03-01: move to Share and send the bounty sheet to a systems builder who fits it.",
    "impacts": {
     "Financial": "You earn the listed bounty, from $200 to $2,000, if a maintainer merges your pull request and geohot pays it. You gain paid work with a named payer and no application round.",
     "Social": "If a maintainer merges your pull request, you join the tinygrad contributor circle in public. You build bridging ties with builders outside your circle.",
@@ -3240,7 +3230,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you lock an uncolored bounty and land a merged pull request that earns its payment."
+     "text": "Unlikely (about 30%) you lock an uncolored bounty by submitting a tested work in progress pull request you can defend line by line."
     }
    ],
    "hypotheses": [
@@ -3251,7 +3241,7 @@
     {
      "text": "You can read every line of your pull request and vouch that it is ready to merge.",
      "test": "Run the full test suite and read your diff line by line before you submit.",
-     "review_date": "2027-03-01"
+     "review_date": "2027-01-16"
     }
    ],
    "diagnostic_evidence": "Your name as owner on a yellow row supports the first hypothesis. A closed pull request supports the second. Review comments with no merge keep the card at Exploit until its dated backstop. Silence by 2027-03-01 weakens the first hypothesis and moves the card per its reroute rule.",
