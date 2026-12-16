@@ -52,6 +52,8 @@ assert len(act_urls)==len(set(act_urls)), "duplicate opportunity: two cards shar
 titles=[o["title"] for o in opps]
 assert len(titles)==len(set(titles)), "duplicate opportunity title"
 order=["Exploit","Ensure","Share","Ignore"]
+featured_html="".join(f'<a class="feat" href="/opportunity/{slug(o["title"])}/">{esc(o["title"])} <span>&rarr;</span></a>' for o in opps if o.get("featured"))
+assert featured_html, "featured section needs at least one featured opportunity in data.json"
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
 opp_html=""
 for o in opps:
@@ -169,7 +171,7 @@ n_weights = sum(1 for m in d['models'] if m.get('class')=='open weights')
 legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are fully open source at 7/7 and rebuildable. {n_weights} more rows are open weights at 6/7, a subset of open source, with no rebuild. The seventh dot is the rebuild difference.</span></div>'
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{OPPCOUNT}}", str(len(opps))))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))))
 import os
 from PIL import Image, ImageDraw, ImageFont
 import textwrap

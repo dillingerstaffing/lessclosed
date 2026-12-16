@@ -128,7 +128,7 @@ h1{font-size:84px;margin-top:56px}
 <nav class="dec" aria-label="Filter by decision">{{DECNAV}}<button id="hidefeat" type="button" aria-pressed="false">Hide featured</button></nav>
 <p class="howto" aria-live="polite" id="count"></p>
 
-<section id="featured"><h2 class="feat-h">Featured</h2><a class="feat" href="/opportunity/oppose-registration-for-covered-model-downloads-trace-act-h-r-11301/">Oppose registration for covered model downloads (TRACE Act, H.R. 11301) <span>→</span></a><a class="feat" href="/opportunity/oppose-the-house-ai-bill-of-rights-framework/">Oppose the House AI Bill of Rights framework <span>→</span></a></section>
+<section id="featured"><h2 class="feat-h">Featured</h2>{{FEATURED}}</section>
 {{OPPORTUNITIES}}
 
 <h2 id="models">The evidence <button class="copylink" data-anchor="models" type="button">copy link</button> <span>how closed is it, exactly?</span></h2>
@@ -168,6 +168,7 @@ function applyFilter(){
     h.classList.toggle("hide",!!active.length&&active.indexOf(h.dataset.dec)<0);
   });
   document.getElementById("count").textContent=active.length?shown+" shown":"";
+  document.getElementById("featured").style.display=(active.length||window.__featHidden)?"none":"";
   history.replaceState(null,"",active.length?"#"+active.join(","):location.pathname);
 }
 chips.forEach(function(c){c.addEventListener("click",function(){
@@ -177,7 +178,7 @@ chips.forEach(function(c){c.addEventListener("click",function(){
 })});
 var clearBtn=document.querySelector(".dec .clear");
 if(clearBtn)clearBtn.addEventListener("click",function(){var y=window.scrollY;chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter();window.scrollTo(0,y)});
-document.getElementById("hidefeat").addEventListener("click",function(){var f=document.getElementById("featured");var hidden=f.style.display==="none";f.style.display=hidden?"":"none";this.setAttribute("aria-pressed",hidden?"false":"true");this.textContent=hidden?"Hide featured":"Show featured"});
+document.getElementById("hidefeat").addEventListener("click",function(){window.__featHidden=!window.__featHidden;this.setAttribute("aria-pressed",window.__featHidden?"true":"false");this.textContent=window.__featHidden?"Show featured":"Hide featured";applyFilter()});
 </script>
 </body>
 </html>
