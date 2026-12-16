@@ -160,7 +160,7 @@ var chips=[].slice.call(document.querySelectorAll(".dec button[data-dec]"));
 function applyFilter(){
   var active=chips.filter(function(c){return c.getAttribute("aria-pressed")==="true"}).map(function(c){return c.dataset.dec});
   var shown=0;
-  document.querySelectorAll(".opp").forEach(function(r){
+  document.querySelectorAll(".opp,.feat").forEach(function(r){
     var show=!active.length||active.indexOf(r.dataset.dec)>-1;
     r.classList.toggle("hide",!show); if(show)shown++;
   });
@@ -180,7 +180,7 @@ var clearBtn=document.querySelector(".dec .clear");
 if(clearBtn)clearBtn.addEventListener("click",function(){var y=window.scrollY;chips.forEach(function(c){c.setAttribute("aria-pressed","false")});window.__featHidden=false;document.getElementById("hidefeat").setAttribute("aria-pressed","false");applyFilter();window.scrollTo(0,y)});
 document.getElementById("hidefeat").addEventListener("click",function(){var y=window.scrollY;window.__featHidden=!window.__featHidden;this.setAttribute("aria-pressed",window.__featHidden?"true":"false");applyFilter();window.scrollTo(0,y)});
 (function(){var h=location.hash.slice(1).split(",");if(h.length&&h.every(function(x){return ["Exploit","Ensure","Share","Ignore"].indexOf(x)>-1})){chips.forEach(function(c){c.setAttribute("aria-pressed",h.indexOf(c.dataset.dec)>-1?"true":"false")});applyFilter()}})();
-document.querySelectorAll(".opp").forEach(function(r){if(r.textContent.indexOf("House AI Bill of Rights")>-1){var d=document.createElement("div");d.className="tape";d.textContent="Uncertain direction: needs review";r.classList.add("taped");r.appendChild(d)}});
+document.querySelectorAll(".opp,.feat").forEach(function(r){if(r.textContent.indexOf("House AI Bill of Rights")>-1){var d=document.createElement("div");d.className="tape";d.textContent="Uncertain direction: needs review";r.classList.add("taped");r.appendChild(d)}});
 </script>
 </body>
 </html>
