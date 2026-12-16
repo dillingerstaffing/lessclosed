@@ -454,7 +454,7 @@
       },
       "date": "2026-12-16",
       "question_type": "warning",
-      "likelihood": "Moral and social capital: almost certain (over 95%) that you gain them by acting. Financial capital: you gain it only if you and others succeed in stopping the bill. The bill returning in January 2027 is very unlikely to unlikely (15 to 30%). The bill becoming law in 2027 is very unlikely to remote (under 10%).",
+      "likelihood": "Moral capital: almost certain (over 95%) by acting. Social capital: almost certain (over 95%) only if you join and participate in their forum. Financial capital: only if you and others succeed in stopping the bill. Very unlikely to unlikely (15 to 30%) it returns in January 2027, very unlikely (under 10%) it becomes law in 2027.",
       "confidence": "medium for the bill status and the estimates above",
       "grades": [
         {
@@ -476,9 +476,9 @@
       "reroute_if": "Reintroduction or markup: escalate action. No reintroduction by spring 2027: move to Ignore with indicators standing.",
       "impacts": {
         "Financial": "You keep downloading and redistributing covered models in 2027 without showing ID or paying compliance costs. How much money that saves you depends on your model income, which we do not know. Acting costs you about 2 minutes: contact your representative and ask them to oppose the bill. Do it before Congress reintroduces it in January 2027.",
-        "Social": "You join the people already defending this right. Their forum is where you meet them and become known.",
+        "Social": "Contacting your representative alone introduces you to nobody. If you also join their forum and participate, you meet people already defending this right and can become known to them.",
         "Health": "None.",
-        "Moral": "You acted before anyone forced the issue. Your representative knows where you stand. Nobody else knows unless you tell them."
+        "Moral": "You acted before anyone forced the issue. Your representative's office records where you stand. Nobody else knows unless you tell them."
       },
       "sourced_from": "osaidefense.org action center; sponsor release"
     },
@@ -495,7 +495,7 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Financial capital: almost certain (over 95%) that you can download and run it today and stop paying per-token prices for work you move to your own machine. How much you save depends on your current API bill.",
+      "likelihood": "You can almost certainly (over 95%) download and run it today. Whether you gain money depends on your API bill, electricity, hardware, and setup time.",
       "confidence": "high for the license and availability; low for benchmark claims",
       "grades": {
         "source": "B",
@@ -538,10 +538,10 @@
       ],
       "reroute_if": "Both indicators fire: re-route to Exploit or Ensure.",
       "impacts": {
-        "Financial": "Zero today. Revisit when the chat-ready version and final data publish.",
+        "Financial": "No ready-to-sell assistant today. The base may still help experiments or fine-tuning, but you cannot rebuild it exactly yet.",
         "Social": "None.",
         "Health": "None.",
-        "Moral": "Zero today. If the missing data publishes, using and citing Prelude gives the consortium users and credit, which helps them fund the next model."
+        "Moral": "Small gain today if you use, test, or cite it and tell the consortium what is missing. Larger gain if the final data publishes."
       },
       "sourced_from": "OpenEuroLLM model card"
     },
@@ -571,8 +571,8 @@
       "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore.",
       "impacts": {
         "Financial": "Other vendors publish $3,500 to $7,500 for deployment and $1,000 to $3,000 a month for operations. Those are their prices, not yours. You earn nothing until one client signs.",
-        "Social": "One named client makes the next sale in that sector easier. It does not open the whole sector.",
-        "Health": "None.",
+        "Social": "If the client lets you name them, the next sale in that sector gets easier. If they require anonymity, this gain may be near zero.",
+        "Health": "Negative if you build it unpaid at night: you spend time and sleep before any client signs. Cap the build hours first.",
         "Moral": "A client trusted you with confidential documents and let you say so publicly. That trust is the asset."
       },
       "sourced_from": "CSCS Ticino report; vendor pricing"
@@ -602,8 +602,8 @@
       ],
       "reroute_if": "European team in place: Ensure. No team by deadline: Ignore.",
       "impacts": {
-        "Financial": "5,000 to 50,000 EUR to the eligible European-dimension team, not to you. Deadline 2027-01-03.",
-        "Social": "If the team wins, they join NLnet's funded network. You get credit only if they say you sent them. If they lose, nothing happens.",
+        "Financial": "For you: none. For the eligible team you send it to: 5,000 to 50,000 EUR if they win. Deadline January 3, 2027.",
+        "Social": "Sending a well-matched grant can earn goodwill whether they win or lose. If they win, they join NLnet's funded network and may credit you.",
         "Health": "None.",
         "Moral": "You passed the grant to someone who can actually win it instead of wasting it. Small act, honestly sized."
       },
@@ -636,7 +636,7 @@
       "impacts": {
         "Financial": "At $0.10 per million tokens, one billion tokens earns you $100 before costs. One rented GPU costs more than that per month. The math does not close.",
         "Social": "None.",
-        "Health": "None.",
+        "Health": "Positive by avoidance: you do not take on overnight outages and support tickets for near-zero margin.",
         "Moral": "None."
       },
       "sourced_from": "Public AI pricing page"
@@ -654,7 +654,7 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Social and moral capital: almost certain (over 95%) that you gain them by checking the files before repeating the claim. Financial capital from the fully open claim: likely (about 70%) that Ai2 publishes the data and code, as announced. As of 2026-12-11, neither downloads.",
+      "likelihood": "Social and moral capital: almost certain (over 95%) that you gain them by checking the files before repeating the claim. Financial capital: likely (about 70%) that you gain the training data and code to rebuild and audit the model, because Ai2 said it will publish them. As of 2026-12-11, neither downloads.",
       "confidence": "medium for the publication estimate; high for the missing downloads as of 2026-12-11",
       "grades": [
         {
@@ -677,7 +677,7 @@
         "Financial": "You earn nothing from the fully-open claim until the data and code download. The weights alone you can already use.",
         "Social": "People who read this see you checked the files first. That only becomes a relationship if someone replies.",
         "Health": "None.",
-        "Moral": "You checked the actual files before repeating a claim. People who value that will trust your next claim more."
+        "Moral": "You checked the actual files before repeating a claim. Readers who notice have a reason to trust your next claim more."
       },
       "sourced_from": "Ai2 Molmo3 post"
     },
@@ -732,8 +732,8 @@
       "capital": "Moral, Social bonding",
       "impacts": {
         "Financial": "Costs you disk space and bandwidth. Earns nothing directly. It protects models you may later sell work on.",
-        "Social": "Bonding with people who preserve open models. A public handle makes you known as a reliable seeder.",
-        "Health": "None.",
+        "Social": "Seeding alone introduces you to nobody. With a public handle and participation where seeders talk, you can bond with people who preserve open models.",
+        "Health": "Near none after setup. You spend setup time and occasional attention keeping the client running.",
         "Moral": "You spend your own resources so strangers keep access. That is keeping faith with the right this site protects."
       },
       "sourced_from": "pirateface.co",
