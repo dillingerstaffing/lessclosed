@@ -8,6 +8,21 @@ def act_attrs(u): return "" if u.startswith("mailto:") else ' target="_blank" re
 def act_aria(u): return esc(act_label(u)) if u.startswith("mailto:") else esc(act_label(u))+" (opens in new tab)"
 d = json.loads(pathlib.Path("data.json").read_text())
 s, qs = d["site"], d["questions"]
+# Cache busting for live readers (Chris, 2026-12-16): GitHub Pages sends
+# its own cache headers and a meta tag cannot override them, so every
+# page carries this build id and checks /version.json with no-store on
+# load, on back-forward restore, and when the reader returns to the tab.
+# A stale page reloads itself once to the current build, keeping scroll
+# position, then cleans the version query out of the address bar. It
+# never reloads while someone is reading in the foreground.
+BUILD_ID = hashlib.sha256(pathlib.Path("data.json").read_bytes() + pathlib.Path("template.html").read_bytes() + pathlib.Path(__file__).read_bytes()).hexdigest()[:12]
+CACHE_META = '<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">'
+FRESH_JS = """<script>(function(){var build="__BUILD__";try{
+var u=new URL(location.href);
+if(u.searchParams.get("v")===build){u.searchParams.delete("v");var q=u.searchParams.toString();history.replaceState(null,"",u.pathname+(q?"?"+q:"")+u.hash);var sy=sessionStorage.getItem("lc-scroll-"+build);if(sy&&!u.hash){sessionStorage.removeItem("lc-scroll-"+build);requestAnimationFrame(function(){scrollTo(0,parseInt(sy,10)||0)})}}
+function check(){fetch("/version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(!v.build||v.build===build)return;var k="lc-fresh-"+v.build;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");sessionStorage.setItem("lc-scroll-"+v.build,String(scrollY));var n=new URL(location.href);n.searchParams.set("v",v.build);location.replace(n.toString())}).catch(function(){})}
+check();addEventListener("pageshow",function(e){if(e.persisted)check()});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});
+}catch(e){}})();</script>""".replace("__BUILD__", BUILD_ID)
 def esc(x): return html.escape(str(x))
 def cls(n): return "s9" if n >= 6 else "s5" if n >= 3 else "s1"
 def bar(n): return "b9" if n >= 6 else "b5" if n >= 3 else "b1"
@@ -173,7 +188,7 @@ og_main_name=f"og-main-{len(opps)}-{hashlib.sha256(json.dumps(opps,sort_keys=Tru
 tpl = pathlib.Path("template.html").read_text()
 shared_css=re.search(r"<style>.*?</style>",tpl,re.S).group(0)
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))).replace("{{OGMAIN}}", og_main_name))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))).replace("{{OGMAIN}}", og_main_name).replace("{{BUILD}}", BUILD_ID).replace("{{FRESH}}", FRESH_JS))
 import os
 from PIL import Image, ImageDraw, ImageFont
 import textwrap
@@ -285,7 +300,7 @@ for o in opps:
     descs[slug(o['title'])]=desc
     act_row='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])}>{esc(o["url"])}</a></span></div>'
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
 <meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(o['decision'])}: {esc(o['title'])}">
@@ -314,7 +329,7 @@ for o in opps:
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
-</main></body></html>"""
+</main>{FRESH_JS}</body></html>"""
     assert ev_html in page, f"share page provenance is not this card's evidence: {o['title']}"
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
     (p/"index.html").write_text(page); og_image(o,p/f"og-{og_hash[slug(o['title'])]}.png")
@@ -353,7 +368,7 @@ for old,new in redirects.items():
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
     if new=="":
         p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
-        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:creator" content="@superpager"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/"></head><body><p><a href="https://lessclosed.com/">All opportunities.</a></p></body></html>')
+        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8">{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:creator" content="@superpager"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/?v={BUILD_ID}"></head><body><p><a href="https://lessclosed.com/?v={BUILD_ID}">All opportunities.</a></p></body></html>')
         stale=None
         for stale in p.glob("og*.png"): stale.unlink()
         continue
@@ -362,7 +377,7 @@ for old,new in redirects.items():
     # Redirect previews carry the target card in full: decision, title,
     # source, act location, likelihood, confidence, and capitals.
     tdesc=esc(descs[new]); thead=f'{esc(tgt["decision"])}: {esc(tgt["title"])}'
-    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og-{og_hash[new]}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{thead}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og-{og_hash[new]}.png"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}">{shared_css}</head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div><p>This opportunity moved. <a href="{target}">Open it</a>.</p></main></body></html>')
+    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8">{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og-{og_hash[new]}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{thead}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og-{og_hash[new]}.png"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}?v={BUILD_ID}">{shared_css}</head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div><p>This opportunity moved. <a href="{target}?v={BUILD_ID}">Open it</a>.</p></main></body></html>')
     stale=None
     for stale in p.glob("og*.png"): stale.unlink()
 dirs={p.name for p in pathlib.Path("opportunity").iterdir() if p.is_dir()}
@@ -401,4 +416,13 @@ for o in opps:
     for cap in ("Financial","Social","Health","Moral"):
         assert esc(o["impacts"][cap]) in out, f"capital line not visible on index: {o['title']} {cap}"
 pathlib.Path("index.html").write_text(out)
-print("index.html rendered from data.json:", len(d["models"]), "models")
+# Freshness contract: version.json names the current build, and every
+# page a reader can land on carries that build and the check that
+# reloads a stale copy. A page without either fails the build.
+pathlib.Path("version.json").write_text(json.dumps({"build": BUILD_ID, "opportunities": len(opps)}) + "\n")
+assert f'<meta name="build" content="{BUILD_ID}">' in out and "/version.json" in out, "index missing build id or freshness check"
+for page in pathlib.Path("opportunity").glob("*/index.html"):
+    text = page.read_text()
+    assert f'<meta name="build" content="{BUILD_ID}">' in text, f"page missing build id: {page}"
+    assert "no-store" in text, f"page missing cache meta: {page}"
+print("index.html rendered from data.json:", len(d["models"]), "models, build", BUILD_ID)

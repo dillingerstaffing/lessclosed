@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="{{BUILD}}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Less Closed</title>
 <meta name="description" content="Protect the right to create, use, and distribute open source AI. {{OPPCOUNT}} opportunities to gain financial, social, health, and moral capital, each routed: Exploit, Ensure, Share, or Ignore.">
 <meta property="og:title" content="Less Closed">
@@ -137,5 +137,6 @@ document.getElementById("hidefeat").addEventListener("click",function(){var y=wi
 (function(){var h=location.hash.slice(1).split(",");if(h.length&&h.every(function(x){return ["Exploit","Ensure","Share","Ignore"].indexOf(x)>-1})){chips.forEach(function(c){c.setAttribute("aria-pressed",h.indexOf(c.dataset.dec)>-1?"true":"false")});applyFilter()}})();
 var ec=document.getElementById("emptyclear");if(ec)ec.addEventListener("click",function(){chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter()});
 </script>
+{{FRESH}}
 </body>
 </html>
