@@ -89,7 +89,7 @@ h2 span{letter-spacing:0;text-transform:none;font-weight:400;margin-left:auto}
 footer{margin-top:96px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--dim)}
 @media(max-width:560px){main{padding:0 20px 72px}h1{margin-top:64px}.name{font-size:24px}.score{font-size:44px}.row{padding:28px 0}h2{margin-top:72px}}
-.dec{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 0}.dec a{border:1px solid var(--ink);padding:10px 16px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}.dec a:hover{background:var(--ink);color:#fff;text-decoration:none}.dec a b{color:var(--acc)}.opp .name{font-size:24px}.opp .score{font-size:14px;color:var(--dim);font-weight:400;padding-top:8px}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:700}.cap{color:var(--ink);font-weight:600}
+.dec{position:sticky;top:0;background:var(--bg);z-index:5;display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 0;padding:12px 0;border-bottom:1px solid var(--line)}.dec button{border:1px solid var(--ink);background:none;padding:12px 16px;font:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;min-height:44px}.dec button[aria-pressed="true"]{background:var(--ink);color:#fff}.dec button b{color:var(--acc)}.dec .clear{border-color:var(--line);color:var(--dim)}details.term{display:inline}details.term summary{display:inline;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px;list-style:none}details.term summary::-webkit-details-marker{display:none}details.term .defn{display:block;color:var(--dim);font-size:14px;margin:6px 0}.howto{margin:24px 0 0;color:var(--dim);font-size:15px}.howto summary{cursor:pointer;color:var(--ink)}.hide{display:none}.opp .name{font-size:24px}.opp .score{font-size:14px;color:var(--dim);font-weight:400;padding-top:8px}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:700}.cap{color:var(--ink);font-weight:600}
 </style>
 </head>
 <body>
@@ -99,43 +99,47 @@ footer a{color:var(--dim)}
 <h1>less<br>closed<span class="dot">.</span></h1>
 <p class="q">Protect the right to create, use, and distribute <b>open source AI.</b></p>
 
-<nav class="dec" aria-label="Decisions"><a href="#exploit">Exploit <b>2</b></a><a href="#ensure">Ensure <b>3</b></a><a href="#share">Share <b>1</b></a><a href="#ignore">Ignore <b>1</b></a></nav>
+<details class="howto"><summary>How to read this</summary>
+<p>An <b>opportunity</b> is an event, its probability, and its impact. Impact is capital gained: <b>financial</b> money, <b>social</b> bonding within a group and bridging across groups, <b>health</b>, <b>moral</b> standing from doing the right thing visibly. Capital converts: moral can enable social, social can enable financial.</p>
+<p><b>Exploit</b> probability near certain, take the reward. <b>Ensure</b> probability not yet certain, act to raise it to 100%. <b>Share</b> delegate the decision to whoever holds the position. <b>Ignore</b> no action, with the broken link stated. Every item names its source.</p></details>
+<nav class="dec" aria-label="Filter by decision"><button type="button" data-dec="Exploit" aria-pressed="false">Exploit <b>2</b></button><button type="button" data-dec="Ensure" aria-pressed="false">Ensure <b>3</b></button><button type="button" data-dec="Share" aria-pressed="false">Share <b>1</b></button><button type="button" data-dec="Ignore" aria-pressed="false">Ignore <b>1</b></button><button type="button" class="clear">Clear</button></nav>
+<p class="howto" aria-live="polite" id="count"></p>
 
-<h2 id="exploit">Exploit <button class="copylink" data-anchor="exploit" type="button">copy link</button> <span>2</span></h2>
-<div class="row opp" id="opportunity-run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling"><div class="name"><span class="tag">Exploit</span><br><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Run Qwen4-35B-A3B locally, Apache 2.0, no ceiling</a> <button class="copylink" data-anchor="opportunity-run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<h2 id="exploit" data-dec="Exploit">Exploit <button class="copylink" data-anchor="exploit" type="button">copy link</button> <span>2</span></h2>
+<div class="row opp" data-dec="Exploit" id="opportunity-run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling"><div class="name"><span class="tag">Exploit</span><br><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Run Qwen4-35B-A3B locally, Apache 2.0, no ceiling</a> <button class="copylink" data-anchor="opportunity-run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Open weights, not open source. Replace per-token spend or ship a feature without permission.</span></div>
 <div class="fact"><span class="cap">Financial</span><span>Available now</span></div>
 <div class="ev">evidence: <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">model card</a></div></div>
 
-<div class="row opp" id="opportunity-sell-private-deployment-of-a-7-7-model-to-privacy-bound-businesses"><div class="name"><span class="tag">Exploit</span><br><a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">Sell private deployment of a 7/7 model to privacy-bound businesses</a> <button class="copylink" data-anchor="opportunity-sell-private-deployment-of-a-7-7-model-to-privacy-bound-businesses" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<div class="row opp" data-dec="Exploit" id="opportunity-sell-private-deployment-of-a-7-7-model-to-privacy-bound-businesses"><div class="name"><span class="tag">Exploit</span><br><a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">Sell private deployment of a 7/7 model to privacy-bound businesses</a> <button class="copylink" data-anchor="opportunity-sell-private-deployment-of-a-7-7-model-to-privacy-bound-businesses" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Confidential documents cannot leave the building. Open source is the only model that stays.</span></div>
 <div class="fact"><span class="cap">Financial, Social bridging</span><span>Demand proven by Ticino precedent</span></div>
 <div class="ev">evidence: <a href="https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino" target="_blank" rel="noopener">CSCS report</a></div></div>
 
-<h2 id="ensure">Ensure <button class="copylink" data-anchor="ensure" type="button">copy link</button> <span>3</span></h2>
-<div class="row opp" id="opportunity-oppose-id-checks-for-model-downloads-trace-act-h-r-11301"><div class="name"><span class="tag">Ensure</span><br><a href="https://osaidefense.org/take-action/find-your-representatives/" target="_blank" rel="noopener">Oppose ID checks for model downloads (TRACE Act, H.R. 11301)</a> <button class="copylink" data-anchor="opportunity-oppose-id-checks-for-model-downloads-trace-act-h-r-11301" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<h2 id="ensure" data-dec="Ensure">Ensure <button class="copylink" data-anchor="ensure" type="button">copy link</button> <span>3</span></h2>
+<div class="row opp" data-dec="Ensure" id="opportunity-oppose-id-checks-for-model-downloads-trace-act-h-r-11301"><div class="name"><span class="tag">Ensure</span><br><a href="https://osaidefense.org/take-action/find-your-representatives/" target="_blank" rel="noopener">Oppose ID checks for model downloads (TRACE Act, H.R. 11301)</a> <button class="copylink" data-anchor="opportunity-oppose-id-checks-for-model-downloads-trace-act-h-r-11301" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Registration gates distribution. Contacting lawmakers now raises the chance the right survives.</span></div>
 <div class="fact"><span class="cap">Moral, then Social bridging, then Financial</span><span>15-30% reintroduced in 2027; under 10% enacted</span></div>
 <div class="ev">evidence: <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools" target="_blank" rel="noopener">sponsor release</a></div></div>
 
-<div class="row opp" id="opportunity-openeurollm-prelude-9b-auditable-fine-tuning-base"><div class="name"><span class="tag">Ensure</span><br><a href="https://huggingface.co/openeurollm/prelude-base" target="_blank" rel="noopener">OpenEuroLLM Prelude 9B: auditable fine-tuning base</a> <button class="copylink" data-anchor="opportunity-openeurollm-prelude-9b-auditable-fine-tuning-base" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<div class="row opp" data-dec="Ensure" id="opportunity-openeurollm-prelude-9b-auditable-fine-tuning-base"><div class="name"><span class="tag">Ensure</span><br><a href="https://huggingface.co/openeurollm/prelude-base" target="_blank" rel="noopener">OpenEuroLLM Prelude 9B: auditable fine-tuning base</a> <button class="copylink" data-anchor="opportunity-openeurollm-prelude-9b-auditable-fine-tuning-base" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Weights, code, logs, data catalogue published. The missing annealing data is the gap to watch.</span></div>
 <div class="fact"><span class="cap">Financial, Moral</span><span>Instruct version and annealing data pending</span></div>
 <div class="ev">evidence: <a href="https://huggingface.co/openeurollm/prelude-base" target="_blank" rel="noopener">model card</a></div></div>
 
-<div class="row opp" id="opportunity-nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03"><div class="name"><span class="tag">Ensure</span><br><a href="https://nlnet.nl/codesupply/" target="_blank" rel="noopener">NLnet CodeSupply grant, 5,000 to 50,000 EUR, deadline 2027-01-03</a> <button class="copylink" data-anchor="opportunity-nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<div class="row opp" data-dec="Ensure" id="opportunity-nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03"><div class="name"><span class="tag">Ensure</span><br><a href="https://nlnet.nl/codesupply/" target="_blank" rel="noopener">NLnet CodeSupply grant, 5,000 to 50,000 EUR, deadline 2027-01-03</a> <button class="copylink" data-anchor="opportunity-nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Funds license-compliance and supply-chain tooling. A machine-readable openness dataset fits.</span></div>
 <div class="fact"><span class="cap">Financial, Social bridging</span><span>Raised only by writing the proposal</span></div>
 <div class="ev">evidence: <a href="https://nlnet.nl/codesupply/" target="_blank" rel="noopener">NLnet</a></div></div>
 
-<h2 id="share">Share <button class="copylink" data-anchor="share" type="button">copy link</button> <span>1</span></h2>
-<div class="row opp" id="opportunity-molmo3-fully-open-claim"><div class="name"><span class="tag">Share</span><br><a href="https://allenai.org/blog/molmo3" target="_blank" rel="noopener">Molmo3 fully-open claim</a> <button class="copylink" data-anchor="opportunity-molmo3-fully-open-claim" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<h2 id="share" data-dec="Share">Share <button class="copylink" data-anchor="share" type="button">copy link</button> <span>1</span></h2>
+<div class="row opp" data-dec="Share" id="opportunity-molmo3-fully-open-claim"><div class="name"><span class="tag">Share</span><br><a href="https://allenai.org/blog/molmo3" target="_blank" rel="noopener">Molmo3 fully-open claim</a> <button class="copylink" data-anchor="opportunity-molmo3-fully-open-claim" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Weights are Apache 2.0. Share the receipt-pending status until artifacts download.</span></div>
 <div class="fact"><span class="cap">Moral</span><span>Data and training code announced, not yet downloadable at last check</span></div>
 <div class="ev">evidence: <a href="https://allenai.org/blog/molmo3" target="_blank" rel="noopener">Ai2</a></div></div>
 
-<h2 id="ignore">Ignore <button class="copylink" data-anchor="ignore" type="button">copy link</button> <span>1</span></h2>
-<div class="row opp" id="opportunity-generic-hosted-inference-for-open-models"><div class="name"><span class="tag">Ignore</span><br><a href="https://platform.publicai.co/models" target="_blank" rel="noopener">Generic hosted inference for open models</a> <button class="copylink" data-anchor="opportunity-generic-hosted-inference-for-open-models" type="button">copy link</button></div><div class="score">2026-12-16</div>
+<h2 id="ignore" data-dec="Ignore">Ignore <button class="copylink" data-anchor="ignore" type="button">copy link</button> <span>1</span></h2>
+<div class="row opp" data-dec="Ignore" id="opportunity-generic-hosted-inference-for-open-models"><div class="name"><span class="tag">Ignore</span><br><a href="https://platform.publicai.co/models" target="_blank" rel="noopener">Generic hosted inference for open models</a> <button class="copylink" data-anchor="opportunity-generic-hosted-inference-for-open-models" type="button">copy link</button></div><div class="score">2026-12-16</div>
 <div class="fact"><span>Subsidized public infrastructure sets the price. No payer path for a small operator.</span></div>
 <div class="fact"><span class="cap">None</span><span>Margin near zero at $0.10 per 1M tokens</span></div>
 <div class="ev">evidence: <a href="https://platform.publicai.co/models" target="_blank" rel="noopener">Public AI pricing</a></div></div>
@@ -250,6 +254,27 @@ document.querySelectorAll(".copylink").forEach(function(b){
     function fallback(){var i=document.createElement("input");i.value=url;document.body.appendChild(i);i.select();try{document.execCommand("copy")}catch(e){}i.remove();done()}
   });
 });
+var chips=[].slice.call(document.querySelectorAll(".dec button[data-dec]"));
+function applyFilter(){
+  var active=chips.filter(function(c){return c.getAttribute("aria-pressed")==="true"}).map(function(c){return c.dataset.dec});
+  var shown=0;
+  document.querySelectorAll(".opp").forEach(function(r){
+    var show=!active.length||active.indexOf(r.dataset.dec)>-1;
+    r.classList.toggle("hide",!show); if(show)shown++;
+  });
+  document.querySelectorAll("h2[data-dec]").forEach(function(h){
+    h.classList.toggle("hide",!!active.length&&active.indexOf(h.dataset.dec)<0);
+  });
+  document.getElementById("count").textContent=active.length?shown+" shown":"";
+  history.replaceState(null,"",active.length?"#"+active.join(","):location.pathname);
+}
+chips.forEach(function(c){c.addEventListener("click",function(){
+  var y=window.scrollY;
+  c.setAttribute("aria-pressed",c.getAttribute("aria-pressed")==="true"?"false":"true");
+  applyFilter(); window.scrollTo(0,y);
+})});
+var clearBtn=document.querySelector(".dec .clear");
+if(clearBtn)clearBtn.addEventListener("click",function(){var y=window.scrollY;chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter();window.scrollTo(0,y)});
 </script>
 </body>
 </html>

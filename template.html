@@ -89,7 +89,7 @@ h2 span{letter-spacing:0;text-transform:none;font-weight:400;margin-left:auto}
 footer{margin-top:96px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--dim)}
 @media(max-width:560px){main{padding:0 20px 72px}h1{margin-top:64px}.name{font-size:24px}.score{font-size:44px}.row{padding:28px 0}h2{margin-top:72px}}
-.dec{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 0}.dec a{border:1px solid var(--ink);padding:10px 16px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}.dec a:hover{background:var(--ink);color:#fff;text-decoration:none}.dec a b{color:var(--acc)}.opp .name{font-size:24px}.opp .score{font-size:14px;color:var(--dim);font-weight:400;padding-top:8px}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:700}.cap{color:var(--ink);font-weight:600}
+.dec{position:sticky;top:0;background:var(--bg);z-index:5;display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 0;padding:12px 0;border-bottom:1px solid var(--line)}.dec button{border:1px solid var(--ink);background:none;padding:12px 16px;font:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;min-height:44px}.dec button[aria-pressed="true"]{background:var(--ink);color:#fff}.dec button b{color:var(--acc)}.dec .clear{border-color:var(--line);color:var(--dim)}details.term{display:inline}details.term summary{display:inline;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px;list-style:none}details.term summary::-webkit-details-marker{display:none}details.term .defn{display:block;color:var(--dim);font-size:14px;margin:6px 0}.howto{margin:24px 0 0;color:var(--dim);font-size:15px}.howto summary{cursor:pointer;color:var(--ink)}.hide{display:none}.opp .name{font-size:24px}.opp .score{font-size:14px;color:var(--dim);font-weight:400;padding-top:8px}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:700}.cap{color:var(--ink);font-weight:600}
 </style>
 </head>
 <body>
@@ -99,7 +99,11 @@ footer a{color:var(--dim)}
 <h1>less<br>closed<span class="dot">.</span></h1>
 <p class="q">Protect the right to create, use, and distribute <b>open source AI.</b></p>
 
-<nav class="dec" aria-label="Decisions">{{DECNAV}}</nav>
+<details class="howto"><summary>How to read this</summary>
+<p>An <b>opportunity</b> is an event, its probability, and its impact. Impact is capital gained: <b>financial</b> money, <b>social</b> bonding within a group and bridging across groups, <b>health</b>, <b>moral</b> standing from doing the right thing visibly. Capital converts: moral can enable social, social can enable financial.</p>
+<p><b>Exploit</b> probability near certain, take the reward. <b>Ensure</b> probability not yet certain, act to raise it to 100%. <b>Share</b> delegate the decision to whoever holds the position. <b>Ignore</b> no action, with the broken link stated. Every item names its source.</p></details>
+<nav class="dec" aria-label="Filter by decision">{{DECNAV}}</nav>
+<p class="howto" aria-live="polite" id="count"></p>
 
 {{OPPORTUNITIES}}
 
@@ -127,6 +131,27 @@ document.querySelectorAll(".copylink").forEach(function(b){
     function fallback(){var i=document.createElement("input");i.value=url;document.body.appendChild(i);i.select();try{document.execCommand("copy")}catch(e){}i.remove();done()}
   });
 });
+var chips=[].slice.call(document.querySelectorAll(".dec button[data-dec]"));
+function applyFilter(){
+  var active=chips.filter(function(c){return c.getAttribute("aria-pressed")==="true"}).map(function(c){return c.dataset.dec});
+  var shown=0;
+  document.querySelectorAll(".opp").forEach(function(r){
+    var show=!active.length||active.indexOf(r.dataset.dec)>-1;
+    r.classList.toggle("hide",!show); if(show)shown++;
+  });
+  document.querySelectorAll("h2[data-dec]").forEach(function(h){
+    h.classList.toggle("hide",!!active.length&&active.indexOf(h.dataset.dec)<0);
+  });
+  document.getElementById("count").textContent=active.length?shown+" shown":"";
+  history.replaceState(null,"",active.length?"#"+active.join(","):location.pathname);
+}
+chips.forEach(function(c){c.addEventListener("click",function(){
+  var y=window.scrollY;
+  c.setAttribute("aria-pressed",c.getAttribute("aria-pressed")==="true"?"false":"true");
+  applyFilter(); window.scrollTo(0,y);
+})});
+var clearBtn=document.querySelector(".dec .clear");
+if(clearBtn)clearBtn.addEventListener("click",function(){var y=window.scrollY;chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter();window.scrollTo(0,y)});
 </script>
 </body>
 </html>
