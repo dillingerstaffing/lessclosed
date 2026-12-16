@@ -135,7 +135,7 @@ for o in opps:
     if "osaidefense" in o.get("sourced_from",""):
         assert o.get("links"), f"osaidefense-sourced card needs links back: {o['title']}"
 for dec in order:
-    group=[o for o in opps if o["decision"]==dec]
+    group=[o for o in reversed(opps) if o["decision"]==dec]
     if not group: continue
     meaning={"Exploit":"Take it now.","Ensure":"Act now so you can take it later.","Share":"Send it to someone who can use it.","Ignore":"Skip it. Here is why."}[dec]
     opp_html+=f'<h2 id="{dec.lower()}" data-dec="{dec}">{dec} <span>{meaning}</span> <button class="copylink" aria-live="polite" data-anchor="{dec.lower()}" type="button">copy link</button> <span class="count">{len(group)}</span></h2>\n'
