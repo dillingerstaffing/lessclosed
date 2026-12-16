@@ -40,11 +40,11 @@ for m in d["models"]:
     n = sum(m["answers"]); assert len(m["answers"]) == len(qs), m["name"]
     dots = "".join('<i class="on"></i>' if a else "<i></i>" for a in m["answers"])
     ev = m["evidence"]
-    ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary")
+    ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener" aria-label="{esc(ev["label"])} (opens in new tab)">{esc(ev["label"])}</a>' if ev.get("primary")
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row" id="model-{slug(m["name"])}"><div class="name">{esc(m["name"])} <button class="copylink" aria-live="polite" data-anchor="model-{slug(m["name"])}" type="button">copy link</button><span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
 <div class="dots" role="img" aria-label="{n} of {len(qs)}">{dots}</div><div class="model-meta">{esc(m["class"])}. {esc(m["license"])}.</div><div class="model-fact">{esc(m["fact"])}</div><div class="model-meta ev">{ev_html}</div>
-''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '</details>') if scs else '')(by_model.get(m["name"], [])) + '''</div>
+''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="{esc(sc["url"])}" target="_blank" rel="noopener" aria-label="{esc(sc["title"])} (opens in new tab)">{esc(sc["title"])}</a><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '</details>') if scs else '')(by_model.get(m["name"], [])) + '''</div>
 
 '''
 rubric = ", ".join(qs)
@@ -60,7 +60,7 @@ def tape_html(o):
 def feat_item(o):
     meta=esc(o["decision"])+(". "+esc(o["review"])+"." if o.get("review") else ".")
     return f'<div class="feat-wrap{" taped" if o.get("review") else ""}"><a class="feat" href="/opportunity/{slug(o["title"])}/">{esc(o["title"])} <span>&rarr;</span></a><div class="feat-meta">{meta}</div>{tape_html(o)}</div>'
-featured_html="".join(feat_item(o) for o in opps if o.get("featured"))
+featured_html="".join(feat_item(o) for o in reversed(opps) if o.get("featured"))
 assert featured_html, "featured section needs at least one featured opportunity in data.json"
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
 opp_html=""
@@ -157,7 +157,7 @@ for dec in order:
     opp_html+=f'<h2 id="{dec.lower()}" data-dec="{dec}">{dec} <span>{meaning}</span> <button class="copylink" aria-live="polite" data-anchor="{dec.lower()}" type="button">copy link</button> <span class="count">{len(group)}</span></h2>\n'
     for o in group:
         ev=o.get("evidence",{})
-        ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
+        ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener" aria-label="{esc(ev["label"])} (opens in new tab)">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         act_html='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{act_aria(o["url"])}">{esc(act_label(o["url"]))}</a></span></div>'
         why_short=" ".join(re.split(r"(?<=[.!?])\s+",o["why"])[:1 if o["decision"]=="Ignore" else 2])
         body=f"""<div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
@@ -178,7 +178,7 @@ for dec in order:
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
-  + (f' <a href="{esc(v["source"]["url"])}" target="_blank" rel="noopener">{esc(v["source"]["label"])}</a>' if "source" in v else "")
+  + (f' <a href="{esc(v["source"]["url"])}" target="_blank" rel="noopener" aria-label="{esc(v["source"]["label"])} (opens in new tab)">{esc(v["source"]["label"])}</a>' if "source" in v else "")
   + "</span></div>" for v in defs.values())
 n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
 n_weights = sum(1 for m in d['models'] if m.get('class')=='open weights')
@@ -290,7 +290,7 @@ for o in opps:
     # Provenance on the share page is this card's own evidence, never a
     # leftover from the index loop.
     ev=o.get("evidence",{})
-    ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
+    ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener" aria-label="{esc(ev["label"])} (opens in new tab)">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
     def sent(x): return x.rstrip().rstrip(".")+"."
     # Source and act location come first, so a truncated text preview still
     # shows both. Decision and title ride in og:title and twitter:title.
@@ -298,7 +298,7 @@ for o in opps:
     act_part="" if o['decision']=='Ignore' else f"Act: {o['url']} "
     desc=f"Source: {sent(o['sourced_from'])} {act_part}{o['decision']}: {sent(o['title'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
     descs[slug(o['title'])]=desc
-    act_row='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])}>{esc(o["url"])}</a></span></div>'
+    act_row='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{act_aria(o["url"])}">{esc(o["url"])}</a></span></div>'
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -311,7 +311,7 @@ for o in opps:
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og-{og_hash[slug(o['title'])]}.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}">
+<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}"><meta name="twitter:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}">
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
@@ -324,10 +324,10 @@ for o in opps:
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])}</span><div class="confidence">Confidence: {esc(o['confidence'])}.</div></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} <span>+</span></summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
-{''.join(f'<div class="fact ev"><span class="cap">{esc(l["label"])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
+{''.join(f'<div class="fact ev"><span class="cap">{esc(l["label"])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener" aria-label="{esc(l["label"])} (opens in new tab)">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 {act_row}
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
-<script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
+<script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value="https://lessclosed.com/opportunity/{slug(o['title'])}/";document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText("https://lessclosed.com/opportunity/{slug(o['title'])}/").then(done,fallback)}}else{{fallback()}}}});</script>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main>{FRESH_JS}</body></html>"""
     assert ev_html in page, f"share page provenance is not this card's evidence: {o['title']}"
@@ -371,7 +371,7 @@ for old,new in redirects.items():
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
     if new=="":
         p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
-        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8">{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:creator" content="@superpager"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/?v={BUILD_ID}"></head><body><p><a href="https://lessclosed.com/?v={BUILD_ID}">All opportunities.</a></p></body></html>')
+        (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8">{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><link rel="canonical" href="https://lessclosed.com/"><meta property="og:title" content="Less Closed"><meta property="og:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/"><meta property="og:image" content="https://lessclosed.com/{og_main_name}"><meta property="og:image:alt" content="Less Closed. {len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="{len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:image" content="https://lessclosed.com/{og_main_name}"><meta name="twitter:image:alt" content="Less Closed. {len(opps)} opportunities to gain financial, social, health, and moral capital."><meta name="twitter:creator" content="@superpager"><meta http-equiv="refresh" content="0; url=https://lessclosed.com/?v={BUILD_ID}"></head><body><p><a href="https://lessclosed.com/?v={BUILD_ID}">All opportunities.</a></p></body></html>')
         stale=None
         for stale in p.glob("og*.png"): stale.unlink()
         continue
@@ -380,7 +380,8 @@ for old,new in redirects.items():
     # Redirect previews carry the target card in full: decision, title,
     # source, act location, likelihood, confidence, and capitals.
     tdesc=esc(descs[new]); thead=f'{esc(tgt["decision"])}: {esc(tgt["title"])}'
-    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8">{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og-{og_hash[new]}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{thead}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og-{og_hash[new]}.png"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}?v={BUILD_ID}">{shared_css}</head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div><p>This opportunity moved. <a href="{target}?v={BUILD_ID}">Open it</a>.</p></main></body></html>')
+    talt=thead+f'. Source: {esc(tgt["sourced_from"])}.'+('' if tgt['decision']=='Ignore' else f' Act: {esc(act_label(tgt["url"]))}.')
+    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8">{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>{thead} | Less Closed</title><meta name="description" content="{tdesc}"><link rel="canonical" href="{target}"><meta property="og:title" content="{thead}"><meta property="og:description" content="{tdesc}"><meta property="og:type" content="article"><meta property="og:url" content="{target}"><meta property="og:site_name" content="Less Closed"><meta property="og:image" content="{target}og-{og_hash[new]}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{talt}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:title" content="{thead}"><meta name="twitter:description" content="{tdesc}"><meta name="twitter:image" content="{target}og-{og_hash[new]}.png"><meta name="twitter:image:alt" content="{talt}"><meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff"><meta http-equiv="refresh" content="0; url={target}?v={BUILD_ID}">{shared_css}</head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div><p>This opportunity moved. <a href="{target}?v={BUILD_ID}">Open it</a>.</p></main></body></html>')
     stale=None
     for stale in p.glob("og*.png"): stale.unlink()
 dirs={p.name for p in pathlib.Path("opportunity").iterdir() if p.is_dir()}
