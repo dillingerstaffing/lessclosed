@@ -51,6 +51,18 @@ opp_html=""
 for o in opps:
     for k in ("question_type","likelihood","confidence","grades","indicators","reroute_if"):
         assert o.get(k), f"opportunity missing {k}: {o['title']}"
+    # Likelihood, confidence, source reliability, and information credibility
+    # are four separate things. Likelihood carries a calibrated label with a
+    # percentage, or says cannot judge with no invented percentage. Confidence
+    # is its own field and its own row everywhere. Grades are never collapsed:
+    # one source grade (A to F) and one information grade (1 to 6) per claim.
+    lik=o["likelihood"].lower()
+    assert ("cannot judge" in lik) or ("%" in lik and any(t in lik for t in ("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote"))), f"likelihood not calibrated: {o['title']}"
+    assert o["confidence"].split()[0] in ("low","medium","high"), f"confidence must start low, medium, or high: {o['title']}"
+    grades=o["grades"] if isinstance(o["grades"],list) else [o["grades"]]
+    for g in grades:
+        assert g["source"] in "ABCDEF" and len(g["source"])==1, f"source grade must be one letter A to F: {o['title']}"
+        assert g["information"] in "123456" and len(g["information"])==1, f"information grade must be one digit 1 to 6: {o['title']}"
 for dec in order:
     group=[o for o in opps if o["decision"]==dec]
     if not group: continue
@@ -60,7 +72,8 @@ for dec in order:
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
+<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])}</span></div>
+<div class="fact"><span class="cap">Confidence</span><span>{esc(o['confidence'])}</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
@@ -95,20 +108,29 @@ def og_image(o,path):
     for line in title_lines:
         dr.text((60,y),line,font=font(title_sz,True),fill="black"); y+=int(title_sz*1.23)
     y+=14; dr.line([60,y,W-60,y],fill="black",width=2); y+=22
-    rows=[("Probability",o['likelihood'])]+[(k,v) for k,v in o['impacts'].items()]
-    # auto-fit: shrink until all rows end above the footer rule at 556
-    for sz in (24,22,20,18,16,15):
-        lines=[]
-        for k,v in rows:
-            wrapped=textwrap.wrap(f"{k}: {v}",int(1000/(sz*0.58)))
-            lines.append((k,wrapped))
-        total=sum(len(w)*int(sz*1.28)+8 for k,w in lines)
-        if y+total<=540: break
-    assert y+total<=540, f"preview text does not fit: {o['title']}"
-    for k,wrapped in lines:
+    top=[("Probability",o['likelihood']),("Confidence",o['confidence'])]
+    caps=list(o['impacts'].items())
+    # Probability and confidence full width, four capitals in a 2 by 2 grid.
+    # Auto-fit: shrink until everything ends above the footer rule at 556.
+    for sz in (23,21,19,17,16,15,14):
+        lh=int(sz*1.28)
+        top_lines=[textwrap.wrap(f"{k}: {v}",int(1040/(sz*0.58))) for k,v in top]
+        cap_lines=[textwrap.wrap(f"{k}: {v}",int(500/(sz*0.58))) for k,v in caps]
+        top_h=sum(len(w)*lh+8 for w in top_lines)
+        grid_h=max(len(cap_lines[0]),len(cap_lines[1]))*lh+10+max(len(cap_lines[2]),len(cap_lines[3]))*lh
+        if y+top_h+grid_h<=540: break
+    assert y+top_h+grid_h<=540, f"preview text does not fit: {o['title']}"
+    for wrapped in top_lines:
         for i,line in enumerate(wrapped):
-            dr.text((60,y),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); y+=int(sz*1.28)
+            dr.text((60,y),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); y+=lh
         y+=8
+    for r in (0,1):
+        row_y=y
+        for c in (0,1):
+            yy=row_y
+            for i,line in enumerate(cap_lines[r*2+c]):
+                dr.text((60+c*540,yy),line,font=font(sz,i==0),fill="black" if i==0 else (70,70,70)); yy+=lh
+        y=row_y+max(len(cap_lines[r*2]),len(cap_lines[r*2+1]))*lh+10
     dr.line([60,556,W-60,556],fill=(220,220,220),width=1)
     dr.text((60,572),f"Source: {o['sourced_from']}",font=font(24),fill=(110,110,110))
     act=f"Act: {o['url'].split('/')[2]}"
@@ -126,7 +148,8 @@ for dec in order:
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
+<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])}</span></div>
+<div class="fact"><span class="cap">Confidence</span><span>{esc(o['confidence'])}</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
@@ -146,7 +169,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 import textwrap
 for o in opps:
-    desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
+    desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']} Confidence: {o['confidence']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -164,7 +187,8 @@ for o in opps:
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
 <h1>{esc(o['title'])}</h1>
 <p>{esc(o['why'])}</p>
-<div class="row"><b>Probability</b><span>{esc(o['likelihood'])} (confidence: {esc(o['confidence'])})</span></div>
+<div class="row"><b>Probability</b><span>{esc(o['likelihood'])}</span></div>
+<div class="row"><b>Confidence</b><span>{esc(o['confidence'])}</span></div>
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
