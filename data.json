@@ -467,10 +467,10 @@
       ],
       "reroute_if": "Reintroduction or markup: escalate action. No reintroduction by spring 2027: move to Ignore with indicators standing.",
       "impacts": {
-        "Financial": "Protects future income from distributing models",
-        "Social": "Bridging: joins a public defense others can see",
-        "Health": "None",
-        "Moral": "Defends the right itself, visibly"
+        "Financial": "You keep downloading and redistributing covered models in 2027 without ID registration or compliance costs. Dollar value depends on your model income, amount unknown. Cost: one contact, about 2 minutes, before January reintroduction.",
+        "Social": "Bridging: your contact is counted by the campaign and seen by your representative's office. No tie forms unless you join their forum.",
+        "Health": "None.",
+        "Moral": "Trust earned by keeping faith with the right to distribute, on record before any vote, at small cost to you. Audience: your representative and your people."
       },
       "sourced_from": "osaidefense.org action center; sponsor release"
     },
@@ -498,10 +498,10 @@
       ],
       "reroute_if": "License terms change: regrade before further use.",
       "impacts": {
-        "Financial": "Replaces per-token API spend; sellable with no ceiling",
-        "Social": "None direct",
-        "Health": "None",
-        "Moral": "None: open weights, not open source"
+        "Financial": "You stop paying per-token API prices (hosted rate reported $0.06/$0.36 per 1M tokens) for workloads moved local today, on 24 to 32GB hardware. Apache 2.0 lets you sell access, no ceiling.",
+        "Social": "None.",
+        "Health": "None.",
+        "Moral": "None. Open weights, data undisclosed; using it does not advance fully open source AI."
       },
       "sourced_from": "Qwen model card"
     },
@@ -530,10 +530,10 @@
       ],
       "reroute_if": "Both indicators fire: re-route to Exploit or Ensure.",
       "impacts": {
-        "Financial": "Deferred until instruct version lands",
-        "Social": "None",
-        "Health": "None",
-        "Moral": "Auditable training is the standard to reward later"
+        "Financial": "Zero until instruct version and annealing data publish. Revisit that date.",
+        "Social": "None.",
+        "Health": "None.",
+        "Moral": "Zero today. When the data lands, using Prelude rewards the consortium that published its training."
       },
       "sourced_from": "OpenEuroLLM model card"
     },
@@ -562,10 +562,10 @@
       ],
       "reroute_if": "Client in hand: Exploit. No reachable client after reference build: Ignore.",
       "impacts": {
-        "Financial": "Deployment fees once a reference exists",
-        "Social": "Bridging into law, medical, finance, local government",
-        "Health": "None",
-        "Moral": "Data sovereignty demonstrated, not claimed"
+        "Financial": "First reference, then fees: comparable vendors publish $3,500 to $7,500 deployment, $1,000 to $3,000/mo operations. No revenue until one privacy-bound client signs.",
+        "Social": "Bridging: one signed client in law, medical, finance, or government is a reference into that sector, if named.",
+        "Health": "None.",
+        "Moral": "Trust earned when a named client lets you process confidential documents inside their building and lets you publish it."
       },
       "sourced_from": "CSCS Ticino report; vendor pricing"
     },
@@ -594,10 +594,10 @@
       ],
       "reroute_if": "European team in place: Ensure. No team by deadline: Ignore.",
       "impacts": {
-        "Financial": "5,000 to 50,000 EUR to the eligible team",
-        "Social": "Bridging into European open-infrastructure community",
-        "Health": "None",
-        "Moral": "Funds license-compliance tooling"
+        "Financial": "5,000 to 50,000 EUR to the eligible European-dimension team, not to you. Deadline 2027-01-03.",
+        "Social": "Bridging: the team enters NLnet's funded network; you gain a tie only if they credit the referral.",
+        "Health": "None.",
+        "Moral": "Keeping faith by routing money to who can lawfully take it, instead of claiming it yourself."
       },
       "sourced_from": "NLnet CodeSupply pages"
     },
@@ -626,10 +626,10 @@
       ],
       "reroute_if": "Either indicator fires: re-route as an add-on to private deployment, never standalone.",
       "impacts": {
-        "Financial": "Negative after GPU and support costs",
-        "Social": "None",
-        "Health": "None",
-        "Moral": "None"
+        "Financial": "Negative: at $0.10 per 1M input tokens, GPU and support costs exceed revenue for a small operator.",
+        "Social": "None.",
+        "Health": "None.",
+        "Moral": "None."
       },
       "sourced_from": "Public AI pricing page"
     },
@@ -658,12 +658,18 @@
       ],
       "reroute_if": "Artifacts download and licenses clear: regrade as open source. Still missing at next check: keep Share.",
       "impacts": {
-        "Financial": "None until artifacts download",
-        "Social": "Bonding: keeps the community honest",
-        "Health": "None",
-        "Moral": "Claims checked against artifacts, not announcements"
+        "Financial": "Zero until training data and code download.",
+        "Social": "Bonding: readers see the claim marked receipt-pending here; tie only if Ai2 or community responds.",
+        "Health": "None.",
+        "Moral": "Trust earned by checking artifacts before repeating a fully-open claim, judged the day they download or do not."
       },
       "sourced_from": "Ai2 Molmo3 post"
     }
-  ]
+  ],
+  "capital_definitions": {
+    "Financial": "Money in, money kept, or costs avoided, in dollars and dates.",
+    "Social": "People who answer when you call: bonding inside your group, bridging into others.",
+    "Health": "Sleep, body, and mind you get back or stop spending.",
+    "Moral": "Trust earned by keeping faith with what your people hold sacred, at cost to yourself, seen or not; lost fastest by trading the sacred for money or applause."
+  }
 }
