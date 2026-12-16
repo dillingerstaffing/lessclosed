@@ -144,7 +144,7 @@ for dec in order:
     for o in group:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-        opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="/opportunity/{slug(o['title'])}/">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
+        opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br>{esc(o['title'])} <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
@@ -317,6 +317,7 @@ redirects={
  "watch-the-osaidefense-policy-tracker-instead-of-building-your-own":"check-the-osaidefense-policy-tracker-before-you-build-your-own",
  "openeurollm-prelude-9b-auditable-fine-tuning-base":"wait-for-openeurollm-prelude-9b-final-data-and-chat-version",
  "ask-your-representative-to-support-h-r-10152-the-open-source-ai-leadership-act":"",
+ "ask-your-state-lawmakers-to-protect-open-source-developers-before-2027-sessions":"",
  "run-cohere-transcribe-2-locally-under-apache-2-0-and-keep-transcription-private":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
  "run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
  "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"build-one-private-deployment-of-a-fully-open-model-then-sell-it-to-businesses-that-cannot-send-documents-out",
