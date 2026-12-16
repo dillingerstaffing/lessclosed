@@ -115,6 +115,16 @@ for o in opps:
     for g in grades:
         assert g["source"] in "ABCDEF" and len(g["source"])==1, f"source grade must be one letter A to F: {o['title']}"
         assert g["information"] in "123456" and len(g["information"])==1, f"information grade must be one digit 1 to 6: {o['title']}"
+    # Every grade names its source. An analyst assumption has no source,
+    # so it grades F/6, cannot judge, never a templated C4. The likelihood
+    # sentence itself is a labeled, graded judgment claim.
+    for c,g in zip(o["claims"],grades):
+        assert g.get("source_name") and g["source_name"] not in ("judgment from the cited source","assumption, tested in the register"), f"grade must name its source: {o['title']}"
+        if c["type"]=="assumption":
+            assert (g["source"],g["information"])==("F","6"), f"assumption with no source grades F/6: {o['title']}"
+    assert any(c["type"]=="judgment" and c["text"]==o["likelihood"] for c in o["claims"]), f"likelihood must be a labeled judgment claim: {o['title']}"
+    for lnk in o.get("links",[]):
+        assert lnk.get("label") and lnk.get("url","").startswith("https://"), f"link needs label and https url: {o['title']}"
 for dec in order:
     group=[o for o in opps if o["decision"]==dec]
     if not group: continue
@@ -127,6 +137,7 @@ for dec in order:
 <div class="fact"><span class="cap">Likelihood</span><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="fact"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])}</span></div>
+{''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('://',1)[1].rstrip('/'))}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
 <div class="ev">{ev_html}</div></div>
 
@@ -256,6 +267,7 @@ for o in opps:
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])}</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 <div class="row"><b>Evidence</b><span><a href="{esc(o['evidence']['url'])}" target="_blank" rel="noopener">{esc(o['evidence']['label'])}</a></span></div>
+{''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 <div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
 <p><button class="copylink" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
