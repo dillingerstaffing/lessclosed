@@ -607,7 +607,8 @@
     "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. A House bill, H.R. 11301, would require registration, with checked email and phone details, before people download certain AI models. If it reaches the Senate, please oppose it. It restricts lawful access to open technology without stopping determined foreign actors. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I do not work in tech, but I use open tools and I do not want to hand over checked email, phone, and payment details to download software. Please oppose H.R. 11301. Thank you."
    },
-   "featured": true
+   "featured": true,
+   "openness": "both"
   },
   {
    "title": "Wait for OpenEuroLLM Prelude 9B final data and chat version",
@@ -736,7 +737,8 @@
      "review_date": "2027-06-01"
     }
    ],
-   "diagnostic_evidence": "Final annealing data and a chat version downloading from the model card support the first hypothesis. Only one of those downloads appearing by mid 2027 weakens both hypotheses and keeps the card at Ignore. No new downloads by mid 2027 supports the second."
+   "diagnostic_evidence": "Final annealing data and a chat version downloading from the model card support the first hypothesis. Only one of those downloads appearing by mid 2027 weakens both hypotheses and keeps the card at Ignore. No new downloads by mid 2027 supports the second.",
+   "openness": "open weights"
   },
   {
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
@@ -857,7 +859,8 @@
      "review_date": "2027-03-01"
     }
    ],
-   "diagnostic_evidence": "A signed paid pilot with one privacy-bound business supports the first hypothesis. A written refusal naming an established vendor as the chosen supplier supports the second. No signed paid pilot by 2027-03-01 weakens both hypotheses and triggers the Ignore reroute. Only a written refusal naming an established vendor supports the second. A meeting or demo praise without a signed pilot before 2027-03-01 weakens both hypotheses and keeps the card at Ensure until that date."
+   "diagnostic_evidence": "A signed paid pilot with one privacy-bound business supports the first hypothesis. A written refusal naming an established vendor as the chosen supplier supports the second. No signed paid pilot by 2027-03-01 weakens both hypotheses and triggers the Ignore reroute. Only a written refusal naming an established vendor supports the second. A meeting or demo praise without a signed pilot before 2027-03-01 weakens both hypotheses and keeps the card at Ensure until that date.",
+   "openness": "open source"
   },
   {
    "title": "Send this NLnet supply-chain grant to a team in Europe",
@@ -967,7 +970,8 @@
      "review_date": "2026-12-23"
     }
    ],
-   "diagnostic_evidence": "A named team confirming this week that it fits the European rule and has a human proposal writer, then submitting before the deadline, supports the first hypothesis. No such team confirming before the deadline, or a confirming team failing to submit, supports the second. A team that fits the rule but has no named human writer yet, or confirms too late to write well, weakens both hypotheses and keeps the card at Share until 2027-01-03."
+   "diagnostic_evidence": "A named team confirming this week that it fits the European rule and has a human proposal writer, then submitting before the deadline, supports the first hypothesis. No such team confirming before the deadline, or a confirming team failing to submit, supports the second. A team that fits the rule but has no named human writer yet, or confirms too late to write well, weakens both hypotheses and keeps the card at Share until 2027-01-03.",
+   "openness": "open source"
   },
   {
    "title": "Do not start a business selling access to open models by the token",
@@ -1076,7 +1080,8 @@
      "review_date": "2027-03-16"
     }
    ],
-   "diagnostic_evidence": "A named community agreeing this quarter to pay a premium for sovereignty or support supports the second hypothesis. Posted prices staying near $0.10 to $0.20 per million tokens, with no premium buyer, supports the first. A price rise above $1.00 with no premium buyer, or a premium too small to cover GPU and support costs, weakens both hypotheses and keeps the card at Ignore. Silence by 2027-03-16 supports the first hypothesis."
+   "diagnostic_evidence": "A named community agreeing this quarter to pay a premium for sovereignty or support supports the second hypothesis. Posted prices staying near $0.10 to $0.20 per million tokens, with no premium buyer, supports the first. A price rise above $1.00 with no premium buyer, or a premium too small to cover GPU and support costs, weakens both hypotheses and keeps the card at Ignore. Silence by 2027-03-16 supports the first hypothesis.",
+   "openness": "both"
   },
   {
    "title": "Check Molmo3 files before you repeat the fully-open claim",
@@ -1205,7 +1210,8 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "Training data and code downloading with licenses by 2027-06-01 supports the first hypothesis. No such downloads by 2027-06-01 supports the second. Only training code or only datasets downloading by 2027-06-01 weakens both hypotheses and keeps the card at Share."
+   "diagnostic_evidence": "Training data and code downloading with licenses by 2027-06-01 supports the first hypothesis. No such downloads by 2027-06-01 supports the second. Only training code or only datasets downloading by 2027-06-01 weakens both hypotheses and keeps the card at Share.",
+   "openness": "open weights"
   },
   {
    "title": "Check the OSAIDefense policy tracker before you build your own",
@@ -1310,7 +1316,8 @@
      "label": "Join the OSAIDefense forum",
      "url": "https://forum.osaidefense.org"
     }
-   ]
+   ],
+   "openness": "both"
   },
   {
    "title": "Seed open models so they stay downloadable",
@@ -1409,7 +1416,8 @@
      "review_date": "2027-06-16"
     }
    ],
-   "diagnostic_evidence": "After a host removal, a complete-copy download from the swarm with other seeders present supports the first hypothesis. A stalled download with zero or one other seeder supports the second. A slow or partial download with two to four other seeders weakens both hypotheses and keeps the card at Ensure. If no host removal occurs by 2027-06-16, both hypotheses stay untested: zero to four other seeders keep the card at Ensure, and at least five other seeders through 2027-06-16 move it to Ignore with indicators standing."
+   "diagnostic_evidence": "After a host removal, a complete-copy download from the swarm with other seeders present supports the first hypothesis. A stalled download with zero or one other seeder supports the second. A slow or partial download with two to four other seeders weakens both hypotheses and keeps the card at Ensure. If no host removal occurs by 2027-06-16, both hypotheses stay untested: zero to four other seeders keep the card at Ensure, and at least five other seeders through 2027-06-16 move it to Ignore with indicators standing.",
+   "openness": "open source"
   },
   {
    "title": "Apply by December 17 for a Mozilla fellowship up to $125,000 to build open AI people can own and run",
@@ -1516,7 +1524,8 @@
      "information": "4",
      "source_name": "analyst judgment based on Mozilla Foundation fellowship and call pages"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Apply to Sentient Foundation for a grant to build open AI people can run themselves",
@@ -1636,7 +1645,8 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "A panel reply that asks for a fuller proposal supports the first hypothesis. A rejection, a country limit in the form, or silence 30 days after your recorded submission date supports the second. A reply that only confirms receipt leaves the card as Exploit while you wait. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by 2027-01-16 supports neither hypothesis and moves the card per its reroute rule."
+   "diagnostic_evidence": "A panel reply that asks for a fuller proposal supports the first hypothesis. A rejection, a country limit in the form, or silence 30 days after your recorded submission date supports the second. A reply that only confirms receipt leaves the card as Exploit while you wait. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by 2027-01-16 supports neither hypothesis and moves the card per its reroute rule.",
+   "openness": "open source"
   },
   {
    "title": "Apply to Spiral for a grant to build open source AI",
@@ -1766,7 +1776,8 @@
      "review_date": "2027-01-16"
     }
    ],
-   "diagnostic_evidence": "A Spiral reply that asks for a call supports the first hypothesis. A rejection, a closing note on the post, or silence 30 days after your recorded submission date supports the second. A reply that only confirms receipt or asks for information leaves the card at Exploit while you wait. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by 2027-01-16 supports neither hypothesis and moves the card per its reroute rule."
+   "diagnostic_evidence": "A Spiral reply that asks for a call supports the first hypothesis. A rejection, a closing note on the post, or silence 30 days after your recorded submission date supports the second. A reply that only confirms receipt or asks for information leaves the card at Exploit while you wait. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by 2027-01-16 supports neither hypothesis and moves the card per its reroute rule.",
+   "openness": "open source"
   },
   {
    "title": "Send this UNICEF Venture Fund call to an open source AI startup in a programme country",
@@ -1868,7 +1879,8 @@
      "review_date": "2027-01-10"
     }
    ],
-   "diagnostic_evidence": "A reply that confirms an application supports the first hypothesis. Silence, an eligibility block, or a missed deadline supports the second. A startup that replies it will apply but does not submit by January 31, 2027 supports the second hypothesis. A reply that asks questions, confirms eligibility, or says the startup may apply weakens both hypotheses and keeps the card at Share until January 31, 2027."
+   "diagnostic_evidence": "A reply that confirms an application supports the first hypothesis. Silence, an eligibility block, or a missed deadline supports the second. A startup that replies it will apply but does not submit by January 31, 2027 supports the second hypothesis. A reply that asks questions, confirms eligibility, or says the startup may apply weakens both hypotheses and keeps the card at Share until January 31, 2027.",
+   "openness": "open source"
   },
   {
    "title": "Comment on draft 1 of the Open Source AI Bill of Rights before draft 2",
@@ -1974,7 +1986,8 @@
      "information": "4",
      "source_name": "analyst judgment based on OSAIDefense forum draft post"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Apply to the Research Software Catalyst Fund for up to $50,000, proposals due December 31",
@@ -2099,7 +2112,8 @@
     "Health": "If the panel selects you, you work one funded project for up to six months. You plan your weeks around shipping the checker and keep your evenings for rest.",
     "Moral": "If the panel selects you, you ship a checker under an open license that anyone can run. You defend the right to create, use, and distribute open source AI with shipped work."
    },
-   "sourced_from": "Research Software Catalyst Fund apply and what-we-fund pages"
+   "sourced_from": "Research Software Catalyst Fund apply and what-we-fund pages",
+   "openness": "open source"
   },
   {
    "title": "Spot audit one fully open model end to end, then share the check",
@@ -2224,7 +2238,8 @@
      "label": "Olmo 3 7B checkpoints and files, Ai2 on Hugging Face",
      "url": "https://huggingface.co/allenai/Olmo-3-1025-7B"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Oppose the House AI Bill of Rights framework",
@@ -2394,7 +2409,8 @@
     "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The House AI Bill of Rights framework calls for mandatory, time-bound federal review before frontier models are deployed. It calls for developers to maintain the ability to pause or shut down models and agents that pose unacceptable risks. It proposes token fees on AI systems. If bills with those provisions reach the Senate, please oppose them unless they clearly protect creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. The framework calls for mandatory review before frontier models are deployed, pause or shutdown duties for risky models, and token fees. It states no protection for open source. Please do not support the resolution unless it clearly protects open source AI. Thank you."
    },
-   "featured": true
+   "featured": true,
+   "openness": "both"
   },
   {
    "title": "Build one small open agentic website and submit it by January 11 for a $5,000 first prize",
@@ -2515,7 +2531,8 @@
      "label": "Read the challenge rules",
      "url": "https://cognizant-agenticweb.devpost.com/rules"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Apply by January 6 for Changemakers support if you already lead an open source AI initiative",
@@ -2611,7 +2628,8 @@
      "information": "4",
      "source_name": "analyst judgment based on the ChangemakerXchange programme page"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Build a PubMed search tool with a fully open model by January 15 for the $100,000 NIH SPARK first prize",
@@ -2742,7 +2760,8 @@
      "information": "3",
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
     }
-   ]
+   ],
+   "openness": "both"
   },
   {
    "title": "Submit your real open source AI story so lawmakers hear a named use",
@@ -2837,7 +2856,8 @@
      "information": "4",
      "source_name": "analyst judgment based on the osaidefense.org join page"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Apply by January 7 for the Astera Residency to build open source AI in public",
@@ -2948,7 +2968,8 @@
      "information": "3",
      "source_name": "analyst judgment based on the Astera Residency application page"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Apply by January 15 for Templar compute credits to train open source AI in public",
@@ -3064,7 +3085,8 @@
     "Templar replies to your proposal",
     "Templar lists awardees after January 15, 2027"
    ],
-   "reroute_if": "Applications close on January 15, 2027 with no submission from you: move to Ignore for this round. Templar selects you: stay Exploit and publish your code and findings openly. Templar passes on your proposal: move to Share and send the next call to a fitting builder. No award and no pass by 2027-03-01: move to Share and send the next call to a fitting builder. Early access with no credits: move to Share and send the next call to a fitting builder."
+   "reroute_if": "Applications close on January 15, 2027 with no submission from you: move to Ignore for this round. Templar selects you: stay Exploit and publish your code and findings openly. Templar passes on your proposal: move to Share and send the next call to a fitting builder. No award and no pass by 2027-03-01: move to Share and send the next call to a fitting builder. Early access with no credits: move to Share and send the next call to a fitting builder.",
+   "openness": "open source"
   },
   {
    "title": "Apply by January 8 for a $100,000 RJI fellowship to build open source AI for newsrooms",
@@ -3160,7 +3182,8 @@
    ],
    "diagnostic_evidence": "A second-round invitation supports the first hypothesis and weakens the second. A pass supports the second. An invitation followed by no finalist place weakens the first hypothesis and supports the second. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by January 8, 2027 supports neither hypothesis and moves the card per its reroute rule. Silence with no invitation before 2027-03-01 weakens both hypotheses and keeps the card at Exploit. Silence with no invitation and no pass on 2027-03-01 moves the card to Share per its reroute rule.",
    "links": [],
-   "scripts": {}
+   "scripts": {},
+   "openness": "open source"
   },
   {
    "title": "Claim a tinygrad cash bounty and land a tested pull request in the MIT deep learning stack",
@@ -3271,7 +3294,8 @@
      "url": "https://github.com/tinygrad/tinygrad"
     }
    ],
-   "scripts": {}
+   "scripts": {},
+   "openness": "open source"
   },
   {
    "title": "Apply by December 17 for the OpenSSF mentorship and build an open AI system that finds flaws in open source code",
@@ -3391,7 +3415,8 @@
      "label": "Read the OpenSSF mentorship call",
      "url": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/"
     }
-   ]
+   ],
+   "openness": "open source"
   },
   {
    "title": "Oppose the SAFE AI Act draft before introduction",
@@ -3561,7 +3586,8 @@
     "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the SAFE AI Act discussion draft. I build with open source AI that anyone can download, study, modify, and share. The draft does not cover a solo builder today. It covers large frontier developers, and after a federal findings letter it bars them from releasing model weights in a way they cannot recall until the government accepts a fix. It also lets the government move the compute threshold down over time. Please oppose the draft unless it clearly protects creating, using, and distributing open source AI, with no federal freeze on publishing open models. Thank you.",
     "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The SAFE AI Act discussion draft would let a federal findings letter bar the release of open model weights in a way the developer cannot recall, and it lets the government move the compute threshold down over time. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new draft would let the government bar the release of open models in a way the developer cannot recall, and it lets the government move the compute threshold down over time. Please oppose it unless it clearly protects open source AI. Thank you."
-   }
+   },
+   "openness": "both"
   },
   {
    "title": "Oppose the FAIR Act plan for a federal license to publish general purpose models",
@@ -3692,7 +3718,8 @@
     "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the FAIR Act, the Federal AI Regulator Act introduced on December 16. I build with open source AI that anyone can download, study, modify, and share. As reported, the plan would let a federal commission license general purpose models and require registration before public release. Please oppose it unless it clearly protects creating, using, and distributing open source AI, with no federal license to publish a model. Thank you.",
     "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The FAIR Act would, as reported, let a federal commission license general purpose models before anyone publishes them. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new plan would let the government license models before anyone publishes them. Please oppose it unless it clearly protects open source AI. Thank you."
-   }
+   },
+   "openness": "both"
   }
  ],
  "capital_definitions": {

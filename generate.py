@@ -57,9 +57,13 @@ assert len(titles)==len(set(titles)), "duplicate opportunity title"
 order=["Exploit","Ensure","Share","Ignore"]
 def tape_html(o):
     return f'<div class="tape" aria-hidden="true">{esc(o["review"])}</div>' if o.get("review") else ""
+OPENNESS_LABELS={"open source":"Open source","open weights":"Open weights","both":"Open source + open weights"}
+def kind_html(o):
+    assert o.get("openness") in OPENNESS_LABELS, f"opportunity needs openness open source, open weights, or both: {o['title']}"
+    return f'<span class="kind-tape">{OPENNESS_LABELS[o["openness"]]}</span>'
 def feat_item(o):
     meta=esc(o["decision"])+(". "+esc(o["review"])+"." if o.get("review") else ".")
-    return f'<div class="feat-wrap{" taped" if o.get("review") else ""}"><a class="feat" href="/opportunity/{slug(o["title"])}/">{esc(o["title"])} <span>&rarr;</span></a><div class="feat-meta">{meta}</div>{tape_html(o)}</div>'
+    return f'<div class="feat-wrap{" taped" if o.get("review") else ""}"><a class="feat" href="/opportunity/{slug(o["title"])}/">{esc(o["title"])} <span>&rarr;</span></a><div class="feat-meta">{meta}{kind_html(o)}</div>{tape_html(o)}</div>'
 featured_html="".join(feat_item(o) for o in reversed(opps) if o.get("featured"))
 assert featured_html, "featured section needs at least one featured opportunity in data.json"
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
@@ -168,7 +172,7 @@ for dec in order:
 {''.join(f'<div class="fact ev"><span class="cap">{esc(l["label"])}</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener" aria-label="{esc(l["label"])} (opens in new tab)">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
 {act_html}"""
         inert=' inert' if o.get("review") else ''
-        opp_html+=f"""<article class="opp{' compact' if o['decision']=='Ignore' else ''}{' taped' if o.get('review') else ''}" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br>{esc(o['title'])}</div>
+        opp_html+=f"""<article class="opp{' compact' if o['decision']=='Ignore' else ''}{' taped' if o.get('review') else ''}" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span>{kind_html(o)}<br>{esc(o['title'])}</div>
 {tape_html(o)}
 <div class="card-body"{inert}>{body}</div>
 <div class="share-row"><a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a><button class="copylink" aria-live="polite" data-anchor="opportunity-{slug(o['title'])}" data-url="/opportunity/{slug(o['title'])}/" type="button">copy link</button></div>
@@ -202,6 +206,10 @@ def og_image(o,path):
     dr.ellipse([60,48,84,72],fill=(194,65,12))
     dr.text((96,44),"lessclosed.",font=font(30,True),fill="black")
     dr.text((W-60-dr.textlength(o['decision'].upper(),font=font(30,True)),44),o['decision'].upper(),font=font(30,True),fill=(194,65,12))
+    kind_label=OPENNESS_LABELS[o["openness"]].upper(); kind_w=int(dr.textlength(kind_label,font=font(17,True)))+28
+    kind_tape=Image.new("RGBA",(kind_w,34),(247,147,26,72)); kd=ImageDraw.Draw(kind_tape)
+    kd.text((kind_w/2,17),kind_label,font=font(17,True),fill=(124,45,18,255),anchor="mm")
+    kind_tape=kind_tape.rotate(1,expand=True); img.paste(kind_tape,(int(600-kind_w/2),42),kind_tape)
     def wrap_px(text,fnt,width):
         lines=[]; cur=""
         for w in text.split():
@@ -296,7 +304,7 @@ for o in opps:
     # shows both. Decision and title ride in og:title and twitter:title.
     # The full copy stays on the page and the preview image.
     act_part="" if o['decision']=='Ignore' else f"Act: {o['url']} "
-    desc=f"Source: {sent(o['sourced_from'])} {act_part}{o['decision']}: {sent(o['title'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
+    desc=f"Source: {sent(o['sourced_from'])} {act_part}{o['decision']}: {sent(o['title'])} {OPENNESS_LABELS[o['openness']]} opportunity. Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
     descs[slug(o['title'])]=desc
     act_row='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{act_aria(o["url"])}">{esc(o["url"])}</a></span></div>'
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -311,13 +319,13 @@ for o in opps:
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og-{og_hash[slug(o['title'])]}.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}"><meta name="twitter:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}">
+<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. {OPENNESS_LABELS[o['openness']]} opportunity. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}"><meta name="twitter:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. {OPENNESS_LABELS[o['openness']]} opportunity. Source: {esc(o['sourced_from'])}.{'' if o['decision']=='Ignore' else ' Act: '+esc(act_label(o['url']))+'.'}">
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
 {shared_css}
 </head><body><main class="deep{' taped' if o.get('review') else '' }"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div>
-<p class="tag">{esc(o['decision'])}</p>
+<p class="tag">{esc(o['decision'])}{kind_html(o)}</p>
 <h1>{esc(o['title'])}</h1>{tape_html(o)}
 <div class="fact ev"><span class="cap">Sourced from</span><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <p>{esc(o['why'])}</p>
@@ -417,6 +425,7 @@ assert pathlib.Path(f"{og_main_name}").exists(), "main preview image missing for
 assert "capital gains" not in out.lower(), "banned phrase in index"
 assert "capital gains" not in pathlib.Path("data.json").read_text().lower(), "banned phrase in data"
 for o in opps:
+    assert kind_html(o) in out, f"openness tag not visible on index: {o['title']}"
     for cap in ("Financial","Social","Health","Moral"):
         assert esc(o["impacts"][cap]) in out, f"capital line not visible on index: {o['title']} {cap}"
 pathlib.Path("index.html").write_text(out)
