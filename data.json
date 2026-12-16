@@ -1961,6 +1961,120 @@
      "url": "https://osaidefense.org/policy-tracker/"
     }
    ]
+  },
+  {
+   "title": "Oppose government approval for open source AI in the House framework",
+   "decision": "Ensure",
+   "capital": "Moral, Financial, Social bonding",
+   "why": "House Democrats proposed an AI Bill of Rights framework on December 16, 2026. OSAIDefense warns the framework could require government approval before deployment, mandatory shutdown powers, AI taxes, and compliance only large companies can afford. Open source models anyone can download, modify, and redistribute cannot work under approval and shutdown rules. If you support open source, you can bring this up to your representatives before any bill is written.",
+   "url": "https://osaidefense.org/",
+   "evidence": {
+    "primary": true,
+    "url": "https://x.com/osaidefense/status/2133279986438078938",
+    "label": "OSAIDefense post"
+   },
+   "date": "2026-12-16",
+   "question_type": "warning",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose registration for covered model downloads.",
+   "confidence": "medium, based on the bill text for the registration terms and the action page for how to contact your representative",
+   "grades": [
+    {
+     "claim": "If enacted, the bill text would require registration before you download a covered model, with registration due within one year of enactment.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TRACE Act bill text"
+    },
+    {
+     "claim": "Contacting your representative now records your constituent objection before any vote.",
+     "source": "A",
+     "information": "3",
+     "source_name": "TRACE Act bill text and representative action page"
+    },
+    {
+     "claim": "Covered models include models you download for work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Congress treats a reintroduced bill in January 2027 as a live vehicle rather than a message bill.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose registration for covered model downloads.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TRACE Act bill text and representative action page"
+    }
+   ],
+   "indicators": [
+    "Reintroduced in January 2027",
+    "Committee markup scheduled",
+    "Covered-model definition expands beyond foreign adversaries"
+   ],
+   "reroute_if": "Reintroduction, a committee markup, or a wider covered-model definition: stay Ensure and ask your representative to oppose the reintroduced bill by number. No reintroduction by 2027-04-01: move to Ignore with indicators standing.",
+   "impacts": {
+    "Financial": "If you and others stop this bill, you keep downloading covered models for paid work with no registration step. You save the work time you would spend proving your email, phone, and payment details to each platform.",
+    "Social": "You ask one peer what their representative said about registration. If that peer replies, you compare replies and build a bonding tie.",
+    "Health": "You send the TRACE Act message in about two minutes during the day. You keep your evening free from bill news.",
+    "Moral": "You earn moral capital when you tell your representative where you stand before a vote forces the choice. You defend open downloads with this message, and you keep faith even if no one else sees it."
+   },
+   "sourced_from": "osaidefense.org",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "If enacted, the bill text would require registration before you download a covered model, with registration due within one year of enactment."
+    },
+    {
+     "type": "judgment",
+     "text": "Contacting your representative now records your constituent objection before any vote."
+    },
+    {
+     "type": "assumption",
+     "text": "Covered models include models you download for work."
+    },
+    {
+     "type": "assumption",
+     "text": "Congress treats a reintroduced bill in January 2027 as a live vehicle rather than a message bill."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and asking them to oppose registration for covered model downloads."
+    }
+   ],
+   "hypotheses": [
+    "Sponsors reintroduce the bill in January 2027 and a committee takes it up.",
+    "Sponsors let the bill lapse and no committee acts in 2027."
+   ],
+   "assumptions": [
+    {
+     "text": "Covered models include models you download for work.",
+     "test": "Read the covered-model definition in any reintroduced text.",
+     "review_date": "2027-02-01"
+    },
+    {
+     "text": "Congress treats a reintroduced bill in January 2027 as a live vehicle rather than a message bill.",
+     "test": "Check whether a reintroduced bill gets a committee hearing or markup by spring 2027.",
+     "review_date": "2027-04-01"
+    }
+   ],
+   "diagnostic_evidence": "A reintroduced bill with a committee markup scheduled supports the first hypothesis and weakens the second. Reintroduction without a hearing or markup by spring 2027 weakens both hypotheses and keeps the card at Ensure. No reintroduction by spring 2027 supports the second. A wider covered-model definition alone supports the first hypothesis and keeps the card at Ensure.",
+   "links": [
+    {
+     "label": "Read the bill review at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/us-119-hr-11301/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hello, I am a constituent. I support open source AI that anyone can download, modify, and share. I am concerned the proposed AI framework could require government approval before deployment and shutdown powers that open source cannot meet. Please protect open source developers in any AI legislation. Thank you.",
+    "U.S. Senator": "Hello, I am a constituent. I support open source AI. Please make sure any AI legislation protects independent developers and does not require approval or shutdown controls that only large companies can meet. Thank you."
+   }
   }
  ],
  "capital_definitions": {
