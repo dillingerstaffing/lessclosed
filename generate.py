@@ -57,10 +57,11 @@ for o in opps:
     for k in ("question_type","likelihood","confidence","grades","indicators","reroute_if"):
         assert o.get(k), f"opportunity missing {k}: {o['title']}"
     # Likelihood, confidence, source reliability, and information credibility
-    # are four separate things. Likelihood carries a calibrated label with a
-    # percentage, or says cannot judge with no invented percentage. Confidence
-    # is its own field and its own row everywhere. Grades are never collapsed:
-    # one source grade (A to F) and one information grade (1 to 6) per claim.
+    # are four separate things. Likelihood is one overall calibrated label
+    # with a percentage, never cannot judge and never per capital. Confidence
+    # is a separate field, rendered inline after likelihood, naming its
+    # source. Grades are never collapsed: one source grade (A to F) and one
+    # information grade (1 to 6) per labeled claim.
     lik=o["likelihood"].lower()
     assert "capital:" not in lik, f"likelihood is one overall judgment, never per capital: {o['title']}"
     assert "cannot judge" not in lik, f"likelihood needs a calibrated estimate, not cannot judge: {o['title']}"
@@ -82,6 +83,17 @@ for o in opps:
     for t in labels:
         for m in re.finditer(r"\b"+t+r"\b",lik):
             assert "%" in lik[m.start():m.start()+40], f"label without percentage: {o['title']}"
+    # Exactly one calibrated judgment per card, in likelihood only. A second
+    # percentage in why would compete with the one overall likelihood.
+    assert len(re.findall(r"\d+(?:\s*to\s*\d+)?%",lik))==1, f"likelihood must carry exactly one percentage: {o['title']}"
+    assert not re.search(r"\b(almost certain|very likely|likely|even chance|unlikely|very unlikely|remote)\b[^.]{0,40}%",o["why"].lower()), f"calibrated estimate in why competes with likelihood: {o['title']}"
+    band=re.search(r"\b(almost certain|very likely|even chance|very unlikely|unlikely|likely|remote)\b[^%]{0,20}?(\d+)%",lik)
+    assert band, f"likelihood label and percentage not paired: {o['title']}"
+    bands={"almost certain":(95,100),"very likely":(80,94),"likely":(60,79),"even chance":(40,59),"unlikely":(20,39),"very unlikely":(5,19),"remote":(0,5)}
+    lo,hi=bands[band.group(1)]
+    assert lo<=int(band.group(2))<=hi, f"likelihood label does not match its percentage band: {o['title']}"
+    assert "based on" in o["confidence"].lower(), f"confidence must name its source: {o['title']}"
+    assert list(o["impacts"])==["Financial","Social","Health","Moral"], f"impacts must carry the four capitals in order: {o['title']}"
     # Reliability and credibility are graded terms (source A to F,
     # information 1 to 6, in data.json). Loose synonyms never stand in
     # for a grade in reader-facing copy.
@@ -90,8 +102,7 @@ for o in opps:
         assert not re.search(r"\b"+word+r"\b",copy), f"ungraded {word} in copy: {o['title']}"
     assert o["confidence"].split()[0].strip(",;:") in ("low","medium","high"), f"confidence must start low, medium, or high: {o['title']}"
     assert len(re.findall(r"\b(low|medium|high)\b", o["confidence"].lower()))==1, f"confidence must state one level only: {o['title']}"
-    claim_texts={c["text"] for c in o["claims"]}
-    assert all(gr["claim"] in claim_texts for gr in o["grades"]), f"every grade must quote a labeled claim verbatim: {o['title']}"
+    assert [gr["claim"] for gr in o["grades"]]==[c["text"] for c in o["claims"]], f"every labeled claim needs exactly one grade, in order: {o['title']}"
     assert {c["text"] for c in o["claims"] if c["type"]=="assumption"} <= {a["text"] for a in o["assumptions"]}, f"claim assumption missing from register: {o['title']}"
     assert o.get("diagnostic_evidence"), f"diagnostic evidence required: {o['title']}"
     assert o.get("capital") not in ("None","Deferred"), f"capital field must name real capital: {o['title']}"
@@ -192,6 +203,7 @@ def og_image(o,path):
     else:
         # Full act location on its own line; never truncate it to the domain.
         assert dr.textlength(act,font=font(16,True))<=W-120, f"preview act location does not fit: {o['title']}"
+        assert dr.textlength(src,font=font(18))<=W-120, f"preview source does not fit: {o['title']}"
         dr.text((60,566),src,font=font(18),fill=(110,110,110))
         dr.text((60,594),act,font=font(16,True),fill="black")
         img.save(path); return
@@ -200,7 +212,9 @@ def og_image(o,path):
     img.save(path)
 for o in opps:
     def sent(x): return x.rstrip().rstrip(".")+"."
-    desc=f"{o['decision']}: {sent(o['why'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])} Source: {sent(o['sourced_from'])} Act: {o['url']}"
+    # Source and act location come first, so a truncated text preview still
+    # shows both. The full copy stays on the page and the preview image.
+    desc=f"{o['decision']}: {sent(o['title'])} Source: {sent(o['sourced_from'])} Act: {o['url']} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} {sent(o['why'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])}"
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>
@@ -250,12 +264,14 @@ redirects={
  "run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
 }
 current={slug(o['title']) for o in opps}
+by_slug={slug(o['title']):o for o in opps}
 for old,new in redirects.items():
     assert new in current, f"redirect target missing: {new}"
     assert old not in current, f"redirect source is a live slug: {old}"
     p=pathlib.Path("opportunity")/old; p.mkdir(parents=True,exist_ok=True)
     target=f"https://lessclosed.com/opportunity/{new}/"
-    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="This opportunity moved to a new address on Less Closed."><link rel="canonical" href="{target}"><meta property="og:title" content="Less Closed"><meta property="og:description" content="This opportunity moved to a new address on Less Closed."><meta property="og:url" content="{target}"><meta property="og:image" content="{target}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Less Closed"><meta name="twitter:description" content="This opportunity moved to a new address on Less Closed."><meta name="twitter:image" content="{target}og.png"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
+    tgt=by_slug[new]
+    (p/"index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><title>Less Closed</title><meta name="description" content="This opportunity moved to a new address on Less Closed."><link rel="canonical" href="{target}"><meta property="og:title" content="{esc(tgt["decision"])}: {esc(tgt["title"])}"><meta property="og:description" content="This opportunity moved to a new address on Less Closed."><meta property="og:url" content="{target}"><meta property="og:image" content="{target}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(tgt["decision"])}: {esc(tgt["title"])}"><meta name="twitter:description" content="This opportunity moved to a new address on Less Closed."><meta name="twitter:image" content="{target}og.png"><meta http-equiv="refresh" content="0; url={target}"></head><body><p><a href="{target}">This opportunity moved.</a></p></body></html>')
     stale=p/"og.png"
     if stale.exists(): stale.unlink()
 pathlib.Path("index.html").write_text(out)

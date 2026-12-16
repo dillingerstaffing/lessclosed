@@ -445,7 +445,7 @@
       "title": "Oppose registration for covered model downloads (TRACE Act, H.R. 11301)",
       "decision": "Ensure",
       "capital": "Moral, Health, Financial",
-      "why": "Sponsors introduced the TRACE Act in Congress on December 9, 2026. If Congress passes it, platforms must register you before you download a covered model from a foreign entity of concern, and you must give your name, country, affiliation, and an email and phone number the platform checks. You contact your representative now and ask them to oppose it. Sponsors are unlikely (about 30%) to reintroduce the bill in January 2027, and Congress is very unlikely (about 10%) to pass it during 2027.",
+      "why": "Sponsors introduced the TRACE Act in Congress on December 9, 2026. If Congress passes it, platforms must register you before you download a covered model from a foreign entity of concern, and you must give your name, country, affiliation, and an email and phone number the platform checks. You contact your representative now and ask them to oppose it before sponsors bring the bill back.",
       "url": "https://osaidefense.org/take-action/find-your-representatives/",
       "evidence": {
         "primary": true,
@@ -454,8 +454,8 @@
       },
       "date": "2026-12-16",
       "question_type": "warning",
-      "likelihood": "Unlikely (about 30%) sponsors reintroduce the bill in January 2027 and threaten your downloads, so you act now to keep distribution open.",
-      "confidence": "medium, based on the bill text for the registration terms and the action page for how to contact your representative, with weaker support for the reintroduction and passage estimates",
+      "likelihood": "Almost certain (over 95%) you can contact your representative today and ask them to oppose registration for covered model downloads.",
+      "confidence": "medium, based on the bill text for the registration terms and the action page for how to contact your representative",
       "grades": [
         {
           "claim": "Sponsors introduced the TRACE Act, and the bill text requires registration before you download a covered model from a foreign entity of concern.",
@@ -478,7 +478,7 @@
         "Committee markup scheduled",
         "Covered-model definition expands beyond foreign adversaries"
       ],
-      "reroute_if": "Reintroduction or a committee markup: stay Ensure and escalate the ask. No reintroduction by spring 2027: move to Ignore with indicators standing.",
+      "reroute_if": "Reintroduction, a committee markup, or a wider covered-model definition: stay Ensure and escalate the ask. No reintroduction by spring 2027: move to Ignore with indicators standing.",
       "impacts": {
         "Financial": "If you and others stop this bill, you keep downloading covered models in 2027 with no registration step. You keep a free route to models for paid work and future work.",
         "Social": "You gain a small social tie when your representative's office records your position and replies to you. You also gain a concrete action that you can discuss with peers who use open models.",
@@ -522,7 +522,7 @@
       "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
       "decision": "Exploit",
       "capital": "Financial, Health, Moral",
-      "why": "Qwen released Qwen4-35B-A3B under Apache 2.0. You can download it today and run it on a machine with enough memory for the full checkpoint, which lists more than the 35B model alone. Its weights are open under Apache 2.0. Qwen has not published its training data.",
+      "why": "Qwen released Qwen4-35B-A3B under Apache 2.0. You can download it today and run it on a machine with enough memory for the full checkpoint. Its weights are open under Apache 2.0. Qwen has not published its training data.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "evidence": {
         "primary": true,
@@ -535,7 +535,7 @@
       "confidence": "medium, based on the Qwen model card for the license and the download, with your net savings depending on your API bill and your machine",
       "grades": [
         {
-          "claim": "The model card lists Apache 2.0 and a download.",
+          "claim": "The model card lists Apache 2.0 and a download, and Qwen has not published its training data.",
           "source": "B",
           "information": "2"
         },
@@ -557,15 +557,15 @@
       "reroute_if": "License terms change or the download is gated: keep using your downloaded copy under its terms, and move new downloads to Ignore until you regrade the card. Terms hold: stay Exploit.",
       "impacts": {
         "Financial": "You keep the money you now pay for API calls when you move work that fits your machine to this model today. You can test the model on your own work before you commit client work to it.",
-        "Social": "You gain something real to show other builders when you run this model yourself. You start a conversation when another builder replies to your setup and your results.",
+        "Social": "You gain a working local setup that you can show other builders when you run this model yourself. You start a conversation when another builder replies to your setup and your results.",
         "Health": "You can pause local work and resume it on your schedule when the model runs well on your machine. You can also work offline when you want quiet focus.",
-        "Moral": "You gain by running a model on your own machine, under your own control, with no one able to revoke your access. That is the right this site protects, exercised."
+        "Moral": "You gain control of a model that runs on your own machine, and no provider can revoke your access. You exercise your right to use these open weights today, and a fully open model would also let you rebuild it."
       },
       "sourced_from": "Qwen model card",
       "claims": [
         {
           "type": "fact",
-          "text": "The model card lists Apache 2.0 and a download."
+          "text": "The model card lists Apache 2.0 and a download, and Qwen has not published its training data."
         },
         {
           "type": "judgment",
@@ -630,7 +630,7 @@
         "Final annealing data downloads",
         "Chat-ready instruct version releases"
       ],
-      "reroute_if": "Both indicators fire: move to Exploit or Ensure after a fresh grade. Neither fires by mid 2027: stay Ignore.",
+      "reroute_if": "Both indicators fire and the chat version passes your own test: move to Exploit. Both indicators fire and you have not tested it yet: move to Ensure. Only one indicator fires, or neither fires by mid 2027: stay Ignore.",
       "impacts": {
         "Financial": "You keep your money unspent while you wait for the final data and a chat version. You can fine-tune this base model today and learn what it can do before you spend money on a product.",
         "Social": "You put a concrete question in front of the consortium and other early users when you post which files are missing. You gain a conversation when one of them replies.",
@@ -750,7 +750,7 @@
       "title": "NLnet grant for open source supply-chain tools: send it to a team in Europe",
       "decision": "Share",
       "capital": "Social bridging, Moral, Health",
-      "why": "NLnet offers 5,000 to 50,000 EUR for open source supply-chain tools. Under the obvious route, people in Horizon Europe eligible countries must receive at least 60% of the funds, and NLnet bars generative AI for writing the proposal, with a narrow accessibility exception. You send this before January 3, 2027 at noon CET to a named team that fits those rules.",
+      "why": "NLnet offers 5,000 to 50,000 EUR for open source supply-chain tools. NLnet asks for a strong European dimension, and a team meets it most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds. NLnet bars generative AI for writing the proposal, with a narrow accessibility exception. You send this before January 3, 2027 at noon CET to a named team that fits those rules.",
       "url": "https://nlnet.nl/codesupply/eligibility/",
       "evidence": {
         "primary": true,
@@ -763,7 +763,7 @@
       "confidence": "medium, based on the NLnet eligibility and AI policy pages for the grant terms and the deadline, with no basis for a selection estimate",
       "grades": [
         {
-          "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, and a bar on generative AI writing proposals, with a narrow accessibility exception.",
+          "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, a strong European dimension requirement that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with a narrow accessibility exception.",
           "source": "A",
           "information": "2"
         },
@@ -784,16 +784,16 @@
       ],
       "reroute_if": "A named European team confirms a proposal writer: move to Ensure. No team by the deadline: move to Ignore.",
       "impacts": {
-        "Financial": "The eligible team you choose can win 5,000 to 50,000 EUR if NLnet selects its proposal after the January 3, 2027 submission deadline. You gain a small chance that the team sends paid work, a subcontract, or a useful introduction back to you.",
+        "Financial": "You gain a small chance that the team sends paid work, a subcontract, or a useful introduction back to you. You also gain a reason to follow up with the team after NLnet announces its selections.",
         "Social": "You build a bridging tie when you send this grant to a team that fits the rules. You gain a contact inside NLnet's funded network if that team wins and joins the network.",
-        "Health": "You clear an open loop from your mind with a two-minute send. You stop carrying a grant that you cannot use yourself.",
+        "Health": "You feel calmer after you send the grant in about two minutes. You give the chance to a team that can use it, and you return to your own work.",
         "Moral": "You earn moral capital when you pass this grant to a team that can win it. You put a real funding chance in the hands of people who can use it."
       },
       "sourced_from": "NLnet CodeSupply and AI policy pages",
       "claims": [
         {
           "type": "fact",
-          "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, and a bar on generative AI writing proposals, with a narrow accessibility exception."
+          "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, a strong European dimension requirement that a team meets most clearly when people in Horizon Europe eligible countries receive at least 60% of the funds, and a bar on generative AI writing proposals, with a narrow accessibility exception."
         },
         {
           "type": "judgment",
@@ -844,7 +844,7 @@
           "information": "2"
         },
         {
-          "claim": "One billion tokens at those prices brings in $100 to $200 before costs, which does not cover a rented GPU.",
+          "claim": "One billion tokens at those prices brings in $100 to $200 before you pay for a GPU or support.",
           "source": "C",
           "information": "3"
         },
@@ -863,7 +863,7 @@
         "Financial": "You keep your money when you skip this business, because one billion input tokens at the cheapest posted price brings in only $100, and one billion output tokens brings in $200, before you pay for a GPU. You keep that money for private deployment work or other paid work you can sell.",
         "Social": "You keep your time for people and projects that pay you back in relationships. You can spend your evenings with people instead of support tickets.",
         "Health": "You protect your sleep when you skip overnight outage calls and support tickets for a token business. You keep your nights for rest and your days for work that pays.",
-        "Moral": "You refuse a business that extracts rent from openness. You keep faith with open models by selling real work instead of token access."
+        "Moral": "You earn moral capital when you sell deployment and support work that helps people use open models. You help more people run open models under their own control."
       },
       "sourced_from": "Public AI pricing page",
       "claims": [
@@ -873,7 +873,7 @@
         },
         {
           "type": "judgment",
-          "text": "One billion tokens at those prices brings in $100 to $200 before costs, which does not cover a rented GPU."
+          "text": "One billion tokens at those prices brings in $100 to $200 before you pay for a GPU or support."
         },
         {
           "type": "assumption",
@@ -902,7 +902,7 @@
       "title": "Check Molmo3 files before you repeat the fully-open claim",
       "decision": "Share",
       "capital": "Moral, Financial",
-      "why": "Ai2 calls Molmo3 fully open. You can download the weights today, and the new training datasets and training code did not download from the checked locations on 2026-12-11. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
+      "why": "Ai2 calls Molmo3 fully open. You can download the weights today. A file check on December 11, 2026 found no working download for the new training datasets or the training code. You send this check to anyone repeating the fully-open claim and ask them to show you the download links.",
       "url": "https://allenai.org/blog/molmo3",
       "evidence": {
         "primary": true,
@@ -911,11 +911,11 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Likely (about 70%) Ai2 publishes the missing artifacts during 2027, so you share the file check until the downloads appear.",
+      "likelihood": "Almost certain (over 95%) you can share this file check today and ask anyone repeating the fully-open claim to show the download links.",
       "confidence": "medium, based on the Ai2 model card and the 2026-12-11 file check for the missing downloads, with weaker support for any 2027 publication date",
       "grades": [
         {
-          "claim": "Molmo3 weights download today, and the new training datasets and training code did not download from the checked locations on 2026-12-11.",
+          "claim": "Ai2 calls Molmo3 fully open, its weights download today, and the new training datasets and training code did not download in the December 11, 2026 file check.",
           "source": "B",
           "information": "3"
         },
@@ -936,8 +936,8 @@
       ],
       "reroute_if": "Artifacts download and licenses clear: move to Exploit and regrade the model as open source. Files still missing at the next check: stay Share.",
       "impacts": {
-        "Financial": "You can download the Molmo3 weights today and test them on your own work. You gain the full audit and rebuild value only after Ai2 publishes the new training datasets and training code.",
-        "Social": "You gain a small bonding tie when you ask another builder to repeat your download check with you. You both gain a concrete test that you can use on the next fully-open claim.",
+        "Financial": "You learn today which Molmo3 files you can use in paid work. After Ai2 publishes the new training datasets and training code, you can audit and rebuild the model yourself.",
+        "Social": "You build a small bonding tie when another builder agrees to repeat your download check with you. You both gain a concrete test that you can use on the next fully-open claim.",
         "Health": "You save yourself the stress of repeating a claim that collapses later. You check the files once and you speak with a clear mind.",
         "Moral": "You earn moral capital when you check the download links before you repeat Ai2's fully open claim. You show readers that your word tracks the files, even when a large lab makes the claim."
       },
@@ -945,7 +945,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "Molmo3 weights download today, and the new training datasets and training code did not download from the checked locations on 2026-12-11."
+          "text": "Ai2 calls Molmo3 fully open, its weights download today, and the new training datasets and training code did not download in the December 11, 2026 file check."
         },
         {
           "type": "judgment",
@@ -1002,11 +1002,11 @@
         "No tracker update for 60 days",
         "A spot-checked entry disagrees with the official record"
       ],
-      "reroute_if": "The tracker goes stale or an entry mismatches the official record: stay Ensure and build or find a replacement source. Entries hold: stay Ensure and keep checking the tracker first.",
+      "reroute_if": "The tracker goes stale or an entry mismatches the official record: move to Ignore and build or find a replacement source. Entries hold: stay Ensure and keep checking the tracker first.",
       "capital": "Moral, Financial, Health",
       "impacts": {
         "Financial": "If you would otherwise build your own tracker, you save those building hours by checking this tracker first. You can also spot a bill early enough to protect work that depends on open models.",
-        "Social": "You gain a small bridging tie when you learn which OSAIDefense maintainers cover the bills that affect your work. You gain a named person you can ask a focused question when an entry matters.",
+        "Social": "You start a small bridging tie when an OSAIDefense maintainer replies to a focused question from you. You gain a named contact for the bills that affect your work.",
         "Health": "You get early warning when the tracker lists a bill before it moves, so you face fewer surprises and less last-minute scrambling. You check entries on your schedule and you keep your nights calm.",
         "Moral": "You earn moral capital when you credit OSAIDefense for its tracker instead of copying its work. You keep faith with allies who maintain the records you rely on."
       },
@@ -1121,7 +1121,7 @@
         {
           "text": "Other seeders stay in the swarm for the models you seed.",
           "test": "Record the seeder count for each model you seed each month.",
-          "review_date": "2027-01-16"
+          "review_date": "2027-06-16"
         }
       ],
       "diagnostic_evidence": "A host removal with seeded copies still serving complete downloads supports the first hypothesis. Hosts serving every model through 2027 supports the second."
