@@ -394,9 +394,13 @@
    "term": "Open weights",
    "definition": "Weights downloadable and runnable at 6/7, a subset of open source. Published data and code do not let you rebuild it, so it is not fully open source at 7/7. A conditional download below 6/7 is not open weights here."
   },
+  "conditional": {
+   "term": "Conditional",
+   "definition": "Weights download, but the terms block a use such as selling, modifying, or shipping. Below 6/7 here. Conditional weights are not open weights on this page."
+  },
   "closed": {
    "term": "Closed",
-   "definition": "No weights. Access by API or app only."
+   "definition": "No downloadable weights. You reach the model through the company, by API or app, and the company can change or revoke access."
   }
  },
  "showcases": [
@@ -3719,6 +3723,204 @@
     "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. The FAIR Act would, as reported, let a federal commission license general purpose models before anyone publishes them. If a bill like that reaches the Senate, please oppose it unless it clearly protects creating, using, and distributing open source AI. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new plan would let the government license models before anyone publishes them. Please oppose it unless it clearly protects open source AI. Thank you."
    },
+   "openness": "both"
+  },
+  {
+   "title": "Incorporate, then join NVIDIA Inception for free credits, training, and pricing",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "NVIDIA Inception is free, with no application fee, membership fee, or equity. Members get free self-paced training, preferred pricing on select hardware and software, and free cloud credits from NVIDIA and partners. NVIDIA does not publish credit amounts or acceptance rates, so you claim no dollar figure until the portal shows one. You must be officially incorporated, employ at least one developer, maintain a working website, and be under 10 years old. Consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify. You build with a fully open 7/7 model such as Apertus or Olmo 3 on NVIDIA tools, so the model stays yours to run, sell, modify, and rebuild.",
+   "url": "https://www.nvidia.com/en-in/startups/",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nvidia.com/en-in/startups/",
+    "label": "NVIDIA Inception program page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step by incorporating, putting up a working website, and applying to NVIDIA Inception with a clear use case.",
+   "confidence": "medium, based on the NVIDIA Inception program page for terms and gates, with no published acceptance rate or credit amount",
+   "grades": [
+    {
+     "claim": "NVIDIA Inception is free, with no application fee, membership fee, or equity, and members get free self-paced training, preferred pricing on select hardware and software, and free cloud credits from NVIDIA and partners.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Inception program page"
+    },
+    {
+     "claim": "Members must be officially incorporated, employ at least one developer, maintain a working website, and be under 10 years old, and consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Inception program page"
+    },
+    {
+     "claim": "NVIDIA does not publish credit amounts or acceptance rates on the program page, so no dollar figure is claimable until the portal shows one.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Inception program page"
+    },
+    {
+     "claim": "Your company is a product builder, not a consulting firm, reseller, cloud provider, crypto company, or public company.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step by incorporating, putting up a working website, and applying to NVIDIA Inception with a clear use case.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Inception program page"
+    }
+   ],
+   "indicators": [
+    "Your incorporation receipt arrives",
+    "NVIDIA accepts your application and the portal shows credit offers",
+    "NVIDIA rejects the application or names an exclusion"
+   ],
+   "reroute_if": "NVIDIA accepts you and the portal shows usable credits: move to Exploit and claim them. NVIDIA rejects you or names an exclusion that fits your company: move to Ignore. No incorporation by 2027-06-01: stay Ensure and name the filing date.",
+   "impacts": {
+    "Financial": "You save on cloud GPUs, training, and select hardware while you build the deployment you sell. You keep cash for the work itself.",
+    "Social": "You meet other Inception builders and investors in the NVIDIA network. You build bridging ties with people outside your usual circle who answer when you call.",
+    "Health": "You spend one application instead of hunting separate credit programs every month. You keep your evenings for building and rest.",
+    "Moral": "You build on a fully open 7/7 model with NVIDIA tools and keep the model free for anyone to run. You defend creating, using, and distributing open source AI by shipping it."
+   },
+   "sourced_from": "NVIDIA Inception page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA Inception is free, with no application fee, membership fee, or equity, and members get free self-paced training, preferred pricing on select hardware and software, and free cloud credits from NVIDIA and partners."
+    },
+    {
+     "type": "fact",
+     "text": "Members must be officially incorporated, employ at least one developer, maintain a working website, and be under 10 years old, and consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify."
+    },
+    {
+     "type": "fact",
+     "text": "NVIDIA does not publish credit amounts or acceptance rates on the program page, so no dollar figure is claimable until the portal shows one."
+    },
+    {
+     "type": "assumption",
+     "text": "Your company is a product builder, not a consulting firm, reseller, cloud provider, crypto company, or public company."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step by incorporating, putting up a working website, and applying to NVIDIA Inception with a clear use case."
+    }
+   ],
+   "hypotheses": [
+    "You incorporate as a product builder, apply with a clear use case, and NVIDIA accepts you.",
+    "An exclusion fits your company, or incorporation stalls, and the gate stays shut."
+   ],
+   "assumptions": [
+    {
+     "text": "Your company is a product builder, not a consulting firm, reseller, cloud provider, crypto company, or public company.",
+     "test": "Check your planned company against the exclusion list on the NVIDIA Inception page before you file.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "diagnostic_evidence": "An acceptance notice with portal credit offers supports the first hypothesis. A rejection naming an exclusion, or no incorporation by 2027-06-01, supports the second. Acceptance with no usable credits weakens both and keeps the card at Ensure until a credit offer appears.",
+   "openness": "open source"
+  },
+  {
+   "title": "Prototype free on NVIDIA NIM endpoints, then ship on a model you own",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "The free NVIDIA Developer Program gives you access to NIM microservices and the NVIDIA API Catalog. You prototype against hosted endpoints today with no GPU purchase. Developer program software covers internal evaluation, development, and test use, not production deployment. The trial is a workbench, never the product. You ship on a fully open 7/7 model such as Apertus or Olmo 3 on hardware you control, so no trial term can revoke your product.",
+   "url": "https://build.nvidia.com/explore/discover",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.nvidia.com/nim/large-language-models/1.2.0/introduction.html",
+    "label": "NVIDIA NIM introduction"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Very likely (about 90%) you join the free Developer Program and run a working NIM prototype today.",
+   "confidence": "medium, based on the NVIDIA NIM introduction and NVIDIA software license terms, with rate limits unpublished",
+   "grades": [
+    {
+     "claim": "The free NVIDIA Developer Program gives access to self-hosting NIM microservices on up to 16 GPUs and to NIMs through the NVIDIA API Catalog.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA NIM introduction"
+    },
+    {
+     "claim": "Developer program software covers internal evaluation, development, and test non-production use, and it is not for use, distribution, or deployment in production.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA software license terms in the NIM documentation"
+    },
+    {
+     "claim": "A hosted trial prototype answers whether your idea works before you spend money on GPUs.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA NIM introduction"
+    },
+    {
+     "claim": "You ship the finished product on a fully open 7/7 model on hardware you control, not on the trial endpoints.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you join the free Developer Program and run a working NIM prototype today.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA NIM introduction"
+    }
+   ],
+   "indicators": [
+    "Your first NIM API call returns a completion",
+    "NVIDIA changes Developer Program or trial terms",
+    "Your prototype moves to a 7/7 model on your own hardware"
+   ],
+   "reroute_if": "Your prototype works and you ship on a 7/7 model you control: stay Exploit and build the next feature. NVIDIA ends free Developer Program access: move to Ignore. You start serving real users on trial endpoints: move to Ensure and move production to your own hardware first.",
+   "impacts": {
+    "Financial": "You test your idea for free before you spend money on GPUs. You keep your cash until a working demo earns it.",
+    "Social": "You show other builders a working demo instead of a slide. You build bridging ties with builders who can run what you made.",
+    "Health": "You learn in one afternoon whether the idea works. You sleep without carrying the open question into your evenings.",
+    "Moral": "You use the free trial to build toward a model anyone can run and rebuild. You defend open source AI by shipping on a 7/7 model you own."
+   },
+   "sourced_from": "NVIDIA NIM docs",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The free NVIDIA Developer Program gives access to self-hosting NIM microservices on up to 16 GPUs and to NIMs through the NVIDIA API Catalog."
+    },
+    {
+     "type": "fact",
+     "text": "Developer program software covers internal evaluation, development, and test non-production use, and it is not for use, distribution, or deployment in production."
+    },
+    {
+     "type": "judgment",
+     "text": "A hosted trial prototype answers whether your idea works before you spend money on GPUs."
+    },
+    {
+     "type": "assumption",
+     "text": "You ship the finished product on a fully open 7/7 model on hardware you control, not on the trial endpoints."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you join the free Developer Program and run a working NIM prototype today."
+    }
+   ],
+   "hypotheses": [
+    "You get a working prototype today and move production to a 7/7 model you control.",
+    "Trial limits or terms block the prototype, or production stays on rented endpoints."
+   ],
+   "assumptions": [
+    {
+     "text": "You ship the finished product on a fully open 7/7 model on hardware you control, not on the trial endpoints.",
+     "test": "Name the 7/7 model and the hardware before you show the demo to a customer.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "diagnostic_evidence": "A returned completion today, then a production run on your own hardware, supports the first hypothesis. Blocked access, or real users served on trial endpoints, supports the second. A working prototype with no named 7/7 model weakens both and keeps the card at Exploit for prototyping only.",
+   "links": [
+    {
+     "label": "Read the NVIDIA NIM introduction",
+     "url": "https://docs.nvidia.com/nim/large-language-models/1.2.0/introduction.html"
+    }
+   ],
    "openness": "both"
   }
  ],
