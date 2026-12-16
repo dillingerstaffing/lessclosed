@@ -137,38 +137,6 @@ def og_image(o,path):
     dr.text((W-60-dr.textlength(act,font=font(24,True)),572),act,font=font(24,True),fill="black")
     img.save(path)
 for o in opps:
-    for k in ("question_type","likelihood","confidence","grades","indicators","reroute_if"):
-        assert o.get(k), f"opportunity missing {k}: {o['title']}"
-for dec in order:
-    group=[o for o in opps if o["decision"]==dec]
-    if not group: continue
-    opp_html+=f'<h2 id="{dec.lower()}" data-dec="{dec}">{dec} <button class="copylink" data-anchor="{dec.lower()}" type="button">copy link</button> <span>{len(group)}</span></h2>\n'
-    for o in group:
-        ev=o.get("evidence",{})
-        ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-        opp_html+=f"""<div class="row opp" data-dec="{esc(o['decision'])}" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
-<div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span class="cap">Probability</span><span>{esc(o['likelihood'])}</span></div>
-<div class="fact"><span class="cap">Confidence</span><span>{esc(o['confidence'])}</span></div>
-{''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
-<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'].split('/')[2])}</a> &middot; <a href="/opportunity/{slug(o['title'])}/">share this</a></span></div>
-<div class="ev">{ev_html}</div></div>
-
-"""
-defs = d["definitions"]
-legend = "".join(
-  f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
-  + (f' <a href="{esc(v["source"]["url"])}">{esc(v["source"]["label"])}</a>' if "source" in v else "")
-  + "</span></div>" for v in defs.values())
-n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
-legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
-tpl = pathlib.Path("template.html").read_text()
-out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav))
-import os
-from PIL import Image, ImageDraw, ImageFont
-import textwrap
-for o in opps:
     desc=f"{o['decision']}: {o['why']} Probability: {o['likelihood']} Confidence: {o['confidence']}. Financial: {o['impacts']['Financial']}. Social: {o['impacts']['Social']}. Health: {o['impacts']['Health']}. Moral: {o['impacts']['Moral']}. Source: {o['sourced_from']}."
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
