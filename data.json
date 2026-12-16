@@ -561,7 +561,7 @@
    "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
    "decision": "Exploit",
    "capital": "Financial, Moral, Social bonding",
-   "why": "As of December 16, 2026, Qwen lists Qwen4-35B-A3B under Apache 2.0, and you can download it today. A3B is activated compute, not memory: you store 35B of model plus 20B of n-gram embedding and 2B of MTP, so memory is the cost and quantization or paging is the tradeoff. You budget KV cache at your real context length, not the full 1,048,576 tokens. Its weights are open under Apache 2.0. As of December 16, 2026, Qwen has not published its training data, so you cannot rebuild it from published data today. You test it on your ten paid tasks before you count any API savings.",
+   "why": "Qwen4-35B-A3B is open weights, a subset of open source: you run, modify, and sell with it under Apache 2.0, but you cannot rebuild it because Qwen has not published the training data. Pick it when you want strong local quality now and accept that limit. Pick a fully open source model like Apertus or OLMo when rebuilding and audit matter more than raw quality.",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "evidence": {
     "primary": true,
