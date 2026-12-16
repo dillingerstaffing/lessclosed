@@ -45,18 +45,22 @@ if showcases:
 '''
     sc_html = f'<h2 id="showcases">Showcases <button class="copylink" data-anchor="showcases" type="button">copy link</button></h2>\n{items}'
 opps=d.get("opportunities",[])
-opp_items=""
-for o in opps:
-    assert o["decision"] in ("Exploit","Ensure","Share","Ignore"), o
-    ev=o.get("evidence",{})
-    ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
-    opp_items+=f"""<div class="row" id="opportunity-{slug(o['title'])}"><div class="name"><button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button> <a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a><span class="co">{esc(o['decision'])}</span></div><div class="score">{esc(o.get('date',''))}</div>
+order=["Exploit","Ensure","Share","Ignore"]
+decnav="".join(f'<a href="#{x.lower()}">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></a>' for x in order)
+opp_html=""
+for dec in order:
+    group=[o for o in opps if o["decision"]==dec]
+    if not group: continue
+    opp_html+=f'<h2 id="{dec.lower()}">{dec} <button class="copylink" data-anchor="{dec.lower()}" type="button">copy link</button> <span>{len(group)}</span></h2>\n'
+    for o in group:
+        ev=o.get("evidence",{})
+        ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
+        opp_html+=f"""<div class="row opp" id="opportunity-{slug(o['title'])}"><div class="name"><span class="tag">{esc(o['decision'])}</span><br><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['title'])}</a> <button class="copylink" data-anchor="opportunity-{slug(o['title'])}" type="button">copy link</button></div><div class="score">{esc(o.get('date',''))}</div>
 <div class="fact"><span>{esc(o['why'])}</span></div>
-<div class="fact"><span><b>{esc(o['capital'])}</b> &middot; {esc(o['probability'])}</span></div>
+<div class="fact"><span class="cap">{esc(o['capital'])}</span><span>{esc(o['probability'])}</span></div>
 <div class="ev">{ev_html}</div></div>
 
 """
-opp_html=f'<h2 id="opportunities">Opportunities <button class="copylink" data-anchor="opportunities" type="button">copy link</button></h2>\n{opp_items}' if opps else ""
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
@@ -66,6 +70,6 @@ n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
 legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are open source. The seventh dot is the difference.</span></div>'
 tpl = pathlib.Path("template.html").read_text()
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{SHOWCASES}}", sc_html).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav))
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")
