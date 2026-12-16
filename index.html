@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="b93d56f3f709"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="bbd5df8e7fdd"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Less Closed</title>
 <meta name="description" content="Protect the right to create, use, and distribute open source AI. 31 opportunities to gain financial, social, health, and moral capital, each routed: Exploit, Ensure, Share, or Ignore.">
 <meta property="og:title" content="Less Closed">
@@ -475,12 +475,12 @@ footer{margin-top:64px;color:var(--dim);font-size:13px;display:flex;justify-cont
 </div>
 
 <footer>
-<span><a href="/evidence/">The evidence</a></span><span>Data: <a href="/data.json">/data.json</a></span><span>Corrections: <a href="https://x.com/superpager" target="_blank" rel="noopener" aria-label="@superpager (opens in new tab)">@superpager</a></span>
+<span><a href="/evidence/">How open is it exactly</a></span><span>Data: <a href="/data.json">/data.json</a></span><span>Corrections: <a href="https://x.com/superpager" target="_blank" rel="noopener" aria-label="@superpager (opens in new tab)">@superpager</a></span>
 </footer>
 <section id="definitions" class="defs-bottom"><h2 class="feat-h">Definitions</h2>
 <p class="rubric">7 questions, one bar each: run it yourself, sell with it, modify and ship it, leave with your data, survive the company, standard license, rebuild it from published data and code. A conditional yes counts as no. <b>7/7 is fully open source and rebuildable. 6/7 is open weights, a subset of open source, with no rebuild. The seventh bar is the rebuild difference.</b></p>
 <div class="defs"><div class="def"><b>Open source</b><span>Weights, training code, and data information, under terms granting use, study, modify, and share for any purpose. At 7/7, published data and code also let you rebuild it. <a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener" aria-label="OSI Open Source AI Definition 1.0 (opens in new tab)">OSI Open Source AI Definition 1.0</a></span></div><div class="def"><b>Open weights</b><span>Weights downloadable and runnable at 6/7, a subset of open source. Published data and code do not let you rebuild it, so it is not fully open source at 7/7. A conditional download below 6/7 is not open weights here.</span></div><div class="def"><b>Conditional</b><span>Weights download, but the terms block a use such as selling, modifying, or shipping. Below 6/7 here. Conditional weights are not open weights on this page.</span></div><div class="def"><b>Closed</b><span>No downloadable weights. You reach the model through the company, by API or app, and the company can change or revoke access.</span></div><div class="def"><b>On this page</b><span>6 rows are fully open source at 7/7 and rebuildable. 6 more rows are open weights at 6/7, a subset of open source, with no rebuild. The seventh bar is the rebuild difference.</span></div></div>
-<p><a class="share" href="/evidence/">See the evidence scoreboard</a> <button class="copylink" aria-live="polite" data-url="/evidence/" type="button">copy link</button></p>
+<p><a class="share" href="/evidence/">How open is it exactly</a> <button class="copylink" aria-live="polite" data-url="/evidence/" type="button">copy link</button></p>
 </section>
 </main>
 <script>
@@ -520,7 +520,7 @@ document.getElementById("hidefeat").addEventListener("click",function(){var y=wi
 (function(){var h=location.hash.slice(1).split(",");if(h.length&&h.every(function(x){return ["Exploit","Ensure","Share","Ignore"].indexOf(x)>-1})){chips.forEach(function(c){c.setAttribute("aria-pressed",h.indexOf(c.dataset.dec)>-1?"true":"false")});applyFilter()}})();
 var ec=document.getElementById("emptyclear");if(ec)ec.addEventListener("click",function(){chips.forEach(function(c){c.setAttribute("aria-pressed","false")});applyFilter()});
 </script>
-<script>(function(){var build="b93d56f3f709";try{
+<script>(function(){var build="bbd5df8e7fdd";try{
 var u=new URL(location.href);
 if(u.searchParams.get("v")===build){u.searchParams.delete("v");var q=u.searchParams.toString();history.replaceState(null,"",u.pathname+(q?"?"+q:"")+u.hash);var sy=sessionStorage.getItem("lc-scroll-"+build);if(sy&&!u.hash){sessionStorage.removeItem("lc-scroll-"+build);requestAnimationFrame(function(){scrollTo(0,parseInt(sy,10)||0)})}}
 function check(){fetch("/version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(!v.build||v.build===build)return;var k="lc-fresh-"+v.build;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");sessionStorage.setItem("lc-scroll-"+v.build,String(scrollY));var n=new URL(location.href);n.searchParams.set("v",v.build);location.replace(n.toString())}).catch(function(){})}

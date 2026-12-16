@@ -206,24 +206,24 @@ out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
 # with tiny definitions at the very bottom as the doorway here. Old
 # anchors (#models, #model-..., #definitions) redirect from the index
 # script, hash intact, so shared links keep landing on the right row.
-evidence_desc=f"The evidence: {len(d['models'])} models scored on {len(qs)} questions. 7/7 is fully open source and rebuildable. 6/7 is open weights, a subset of open source, with no rebuild."
+evidence_desc=f"How open is it exactly: {len(d['models'])} models scored on {len(qs)} questions. 7/7 is fully open source and rebuildable. 6/7 is open weights, a subset of open source, with no rebuild."
 evidence_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>The evidence | Less Closed</title>
+<title>How open is it exactly | Less Closed</title>
 <meta name="description" content="{esc(evidence_desc)}">
-<meta property="og:title" content="The evidence | Less Closed">
+<meta property="og:title" content="How open is it exactly | Less Closed">
 <meta property="og:description" content="{esc(evidence_desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/evidence/">
 <meta property="og:site_name" content="Less Closed"><meta property="og:image" content="https://lessclosed.com/{og_main_name}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(evidence_desc)}"><meta name="twitter:image:alt" content="{esc(evidence_desc)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:creator" content="@superpager">
-<meta name="twitter:title" content="The evidence | Less Closed">
+<meta name="twitter:title" content="How open is it exactly | Less Closed">
 <meta name="twitter:description" content="{esc(evidence_desc)}"><meta name="twitter:image" content="https://lessclosed.com/{og_main_name}">
 <meta name="theme-color" content="#ffffff"><link rel="canonical" href="https://lessclosed.com/evidence/">
 {shared_css}
 </head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div>
-<h1>The evidence</h1>
+<h1>How open is it exactly</h1>
 <p class="rubric">{len(qs)} questions, one bar each: {esc(rubric)}. A conditional yes counts as no. <b>7/7 is fully open source and rebuildable. 6/7 is open weights, a subset of open source, with no rebuild. The seventh bar is the rebuild difference.</b></p>
 <div class="defs" id="definitions">{{{{LEGEND}}}}</div>
 <h2 id="models">Models <span>how closed is it, exactly?</span> <button class="copylink" aria-live="polite" data-anchor="models" type="button">copy link</button> <span class="count">{len(d['models'])}</span></h2>
@@ -378,7 +378,7 @@ for o in opps:
 {act_row}
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value="https://lessclosed.com/opportunity/{slug(o['title'])}/";document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText("https://lessclosed.com/opportunity/{slug(o['title'])}/").then(done,fallback)}}else{{fallback()}}}});</script>
-<p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; <a href="/evidence/">The evidence</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
+<p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; <a href="/evidence/">How open is it exactly</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main>{FRESH_JS}</body></html>"""
     assert ev_html in page, f"share page provenance is not this card's evidence: {o['title']}"
     p=pathlib.Path("opportunity")/slug(o['title']); p.mkdir(parents=True,exist_ok=True)
