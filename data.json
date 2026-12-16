@@ -4,7 +4,7 @@
     "domain": "lessclosed.com",
     "author": "@superpager",
     "author_url": "https://x.com/superpager",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "question": "How closed is it, exactly?",
     "policy_link": {
       "label": "osaidefense.org",
@@ -438,6 +438,106 @@
         "url": "https://publicai.co/stories/apertus-1-5",
         "primary": true
       }
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Oppose ID checks for model downloads (TRACE Act, H.R. 11301)",
+      "decision": "Ensure",
+      "probability": "15-30% reintroduced in 2027; under 10% enacted",
+      "capital": "Moral, then Social bridging, then Financial",
+      "why": "Registration gates distribution. Contacting lawmakers now raises the chance the right survives.",
+      "url": "https://osaidefense.org/take-action/find-your-representatives/",
+      "evidence": {
+        "primary": true,
+        "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+        "label": "sponsor release"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Run Qwen4-35B-A3B locally, Apache 2.0, no ceiling",
+      "decision": "Exploit",
+      "probability": "Available now",
+      "capital": "Financial",
+      "why": "Open weights, not open source. Replace per-token spend or ship a feature without permission.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "evidence": {
+        "primary": true,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "label": "model card"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "OpenEuroLLM Prelude 9B: auditable fine-tuning base",
+      "decision": "Ensure",
+      "probability": "Instruct version and annealing data pending",
+      "capital": "Financial, Moral",
+      "why": "Weights, code, logs, data catalogue published. The missing annealing data is the gap to watch.",
+      "url": "https://huggingface.co/openeurollm/prelude-base",
+      "evidence": {
+        "primary": true,
+        "url": "https://huggingface.co/openeurollm/prelude-base",
+        "label": "model card"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Sell private deployment of a 7/7 model to privacy-bound businesses",
+      "decision": "Exploit",
+      "probability": "Demand proven by Ticino precedent",
+      "capital": "Financial, Social bridging",
+      "why": "Confidential documents cannot leave the building. Open source is the only model that stays.",
+      "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
+      "evidence": {
+        "primary": true,
+        "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
+        "label": "CSCS report"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "NLnet CodeSupply grant, 5,000 to 50,000 EUR, deadline 2027-01-03",
+      "decision": "Ensure",
+      "probability": "Raised only by writing the proposal",
+      "capital": "Financial, Social bridging",
+      "why": "Funds license-compliance and supply-chain tooling. A machine-readable openness dataset fits.",
+      "url": "https://nlnet.nl/codesupply/",
+      "evidence": {
+        "primary": true,
+        "url": "https://nlnet.nl/codesupply/",
+        "label": "NLnet"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Generic hosted inference for open models",
+      "decision": "Ignore",
+      "probability": "Margin near zero at $0.10 per 1M tokens",
+      "capital": "None",
+      "why": "Subsidized public infrastructure sets the price. No payer path for a small operator.",
+      "url": "https://platform.publicai.co/models",
+      "evidence": {
+        "primary": true,
+        "url": "https://platform.publicai.co/models",
+        "label": "Public AI pricing"
+      },
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Molmo3 fully-open claim",
+      "decision": "Share",
+      "probability": "Data and training code announced, not yet downloadable at last check",
+      "capital": "Moral",
+      "why": "Weights are Apache 2.0. Share the receipt-pending status until artifacts download.",
+      "url": "https://allenai.org/blog/molmo3",
+      "evidence": {
+        "primary": true,
+        "url": "https://allenai.org/blog/molmo3",
+        "label": "Ai2"
+      },
+      "date": "2026-12-16"
     }
   ]
 }
