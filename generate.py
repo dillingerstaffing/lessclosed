@@ -303,14 +303,12 @@ redirects={
  "nlnet-codesupply-grant-5-000-to-50-000-eur-deadline-2027-01-03":"send-this-nlnet-supply-chain-grant-to-a-team-in-europe",
  "nlnet-grant-for-open-source-supply-chain-tools-send-it-to-a-team-in-europe":"send-this-nlnet-supply-chain-grant-to-a-team-in-europe",
  "oppose-id-checks-for-model-downloads-trace-act-h-r-11301":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
- "run-qwen4-35b-a3b-locally-apache-2-0-no-ceiling":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
  "tell-congress-to-keep-ai-open":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "molmo3-fully-open-claim":"check-molmo3-files-before-you-repeat-the-fully-open-claim",
  "watch-their-policy-tracker-instead-of-building-your-own":"check-the-osaidefense-policy-tracker-before-you-build-your-own",
  "oppose-id-registration-for-covered-model-downloads-trace-act-h-r-11301":"oppose-registration-for-covered-model-downloads-trace-act-h-r-11301",
  "watch-the-osaidefense-policy-tracker-instead-of-building-your-own":"check-the-osaidefense-policy-tracker-before-you-build-your-own",
  "openeurollm-prelude-9b-auditable-fine-tuning-base":"wait-for-openeurollm-prelude-9b-final-data-and-chat-version",
- "run-qwen4-35b-a3b-locally-apache-2-0-sell-it-if-you-want":"run-qwen4-35b-a3b-locally-under-apache-2-0-and-keep-your-api-money",
 }
 current={slug(o['title']) for o in opps}
 by_slug={slug(o['title']):o for o in opps}
