@@ -4764,6 +4764,103 @@
      "source_name": "analyst judgment based on the NIST draft page"
     }
    ]
+  },
+  {
+   "title": "Apply on a rolling basis for up to $10,000 in Inference.net compute for open source AI",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "open source",
+   "why": "Inference.net offers up to $10,000 in free compute resources, not cash, to developers and researchers building open-source AI projects. Inference.net reviews and awards grants on a rolling basis, with no fixed application deadline. Eligible work includes novel LLM applications, inference performance optimization, and developer tools. You submit the application form on the grants page and propose a fully open source AI project at 7/7, rebuildable by the people who use it, with your code published openly. The page states no license requirement, decision timeline, or credit expiry, so you ask for those terms in your application.",
+   "likelihood": "Even chance (about 50%) you can submit a fitting application this week with a public repository and a clear compute plan.",
+   "confidence": "low, based on the Inference.net grants page for the amount, eligible work, and rolling review, with your project fit and award terms still untested",
+   "impacts": {
+    "Financial": "You gain up to $10,000 in Inference.net compute if Inference.net selects you. You spend that compute on building and testing instead of your own money.",
+    "Social": "If Inference.net selects you, your project joins the builders Inference.net funds and lists. If another recipient replies to your project post, you build a bridging tie outside your usual circle.",
+    "Health": "If Inference.net selects you, you run long jobs on grant compute and check them at planned times. You keep your nights for sleep instead of watching a local run.",
+    "Moral": "If Inference.net selects you, you publish your code openly and show a fully open model anyone can rebuild. You defend creating, using, and distributing open source AI with work anyone can rerun."
+   },
+   "sourced_from": "Inference.net grants page",
+   "evidence": {
+    "label": "Inference.net grants page",
+    "primary": true,
+    "url": "https://inference.net/grants/"
+   },
+   "url": "https://inference.net/grants/",
+   "links": [],
+   "scripts": {},
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Inference.net offers up to $10,000 in free compute resources to developers and researchers building open-source AI projects, and reviews and awards grants on a rolling basis with no fixed deadline."
+    },
+    {
+     "type": "fact",
+     "text": "Eligible work includes novel LLM applications, inference performance optimization, and developer tools."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open source AI project at 7/7, rebuildable by its users, fits the open-source project terms Inference.net states."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a public repository and a compute plan you can describe in one page."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit a fitting application this week with a public repository and a clear compute plan."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Inference.net offers up to $10,000 in free compute resources to developers and researchers building open-source AI projects, and reviews and awards grants on a rolling basis with no fixed deadline.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Inference.net grants page"
+    },
+    {
+     "claim": "Eligible work includes novel LLM applications, inference performance optimization, and developer tools.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Inference.net grants page"
+    },
+    {
+     "claim": "A fully open source AI project at 7/7, rebuildable by its users, fits the open-source project terms Inference.net states.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Inference.net grants page"
+    },
+    {
+     "claim": "You have a public repository and a compute plan you can describe in one page.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit a fitting application this week with a public repository and a clear compute plan.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Inference.net grants page"
+    }
+   ],
+   "hypotheses": [
+    "Inference.net selects your fully open source AI project and awards compute.",
+    "Inference.net passes on your project, whether or not another open source AI project is selected."
+   ],
+   "diagnostic_evidence": "A reply asking for detail, or an award of compute, supports the first hypothesis. A pass, or silence by 2027-02-16 after you apply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a public repository and a compute plan you can describe in one page.",
+     "test": "Draft the project, the compute you need, and the open license before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Inference.net replies to your application",
+    "Inference.net lists new grant recipients"
+   ],
+   "reroute_if": "Inference.net selects you: stay Exploit and publish your code openly. Inference.net passes: move to Share and send this grant to a fitting builder. No reply by 2027-02-16: move to Share and send this grant to a fitting builder."
   }
  ],
  "capital_definitions": {
