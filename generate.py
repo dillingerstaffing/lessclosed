@@ -4,6 +4,7 @@ Edit data.json, run: python3 generate.py"""
 import json, pathlib, html, re
 def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
 def act_label(u): return u[7:] if u.startswith("mailto:") else u.split("://",1)[1].rstrip("/")
+def act_attrs(u): return "" if u.startswith("mailto:") else ' target="_blank" rel="noopener"'
 d = json.loads(pathlib.Path("data.json").read_text())
 s, qs = d["site"], d["questions"]
 def esc(x): return html.escape(str(x))
@@ -26,7 +27,7 @@ for m in d["models"]:
     ev_html = (f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener">{esc(ev["label"])}</a>' if ev.get("primary")
                else f'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span> ({esc(ev["note"])})')
     rows += f'''<div class="row" id="model-{slug(m["name"])}"><div class="name">{esc(m["name"])} <button class="copylink" data-anchor="model-{slug(m["name"])}" type="button">copy link</button><span class="co">{esc(m["company"])}</span></div><div class="score {cls(n)}">{n}<small>/{len(qs)}</small></div>
-<div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div>
+<div class="meter"><i class="{bar(n)}" style="width:{round(n/len(qs)*100)}%"></i></div><div class="dots" aria-label="{n} of {len(qs)}">{dots}</div><div class="fact"><span class="lic">{esc(m["class"])}</span><span class="lic">{esc(m["license"])}</span><span>{esc(m["fact"])}</span></div><div class="fact ev"><span>{ev_html}</span></div>
 ''' + (lambda scs: (f'<details class="scbox"><summary>{len(scs)} showcase{"s" if len(scs)!=1 else ""} <span>what this score bought</span></summary>' + ''.join(f'<div class="scitem"><a href="#showcase-{slug(sc["title"])}">{esc(sc["title"])}</a> <button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button><span>{esc(sc["outcome"])}</span></div>' for sc in scs) + '</details>') if scs else '')(by_model.get(m["name"], [])) + '''</div>
 
 '''
@@ -40,7 +41,7 @@ if showcases:
                    else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         items += f'''<div class="row" id="showcase-{slug(sc["title"])}"><div class="name"><button class="copylink" data-anchor="showcase-{slug(sc["title"])}" type="button">copy link</button> <a href="{esc(sc["url"])}" target="_blank" rel="noopener">{esc(sc["title"])}</a><span class="co">{esc(sc["model"])}</span></div><div class="score">{esc(sc.get("date",""))}</div>
 <div class="fact"><span>{esc(sc["problem"])}</span></div>
-<div class="fact"><span><b>{esc(sc["outcome"])}</b></span></div>
+<div class="fact"><span><b>{esc(sc["outcome"])}</b></span></div><div class="fact ev"><span>{ev_html}</span></div>
 </div>
 
 '''
@@ -156,7 +157,7 @@ for dec in order:
 {''.join(f'<div class="fact"><span class="cap">{k}</span><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="more script"><summary>Call script: {esc(k)} <span>+</span></summary><div class="fact"><span>{esc(v)}</span></div></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="fact"><span class="cap">Link</span><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
-<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(act_label(o['url']))}</a></span></div>
+<div class="fact"><span class="cap">Act here</span><span><a href="{esc(o['url'])}"{act_attrs(o['url'])}>{esc(act_label(o['url']))}</a></span></div>
 <a class="share" href="/opportunity/{slug(o['title'])}/">Open this opportunity</a>
 </div>
 
@@ -285,21 +286,21 @@ for o in opps:
 <meta name="twitter:title" content="{esc(o['decision'])}: {esc(o['title'])}">
 <meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://lessclosed.com/opportunity/{slug(o['title'])}/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}">
+<meta property="og:image:alt" content="{esc(o['decision'])}: {esc(o['title'])}. Source: {esc(o['sourced_from'])}. Act: {esc(act_label(o['url']))}.">
 <meta name="twitter:creator" content="@superpager"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Ctext x='8' y='72' font-size='72' font-family='Helvetica,Arial' font-weight='800' fill='%23000000'%3El%3C/text%3E%3Crect x='52' y='58' width='16' height='16' fill='%23f7931a'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://lessclosed.com/opportunity/{slug(o['title'])}/">
-<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#c2410c;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#c2410c}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.script{{border-top:1px solid #e6e6e6}}.script summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;color:#c2410c;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;list-style:none}}.script summary::-webkit-details-marker{{display:none}}.script[open] summary span{{transform:rotate(45deg)}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
+<style>html,body{{overflow-x:clip;margin:0;background:#fff;color:#000;font:16px/1.55 -apple-system,Helvetica,Arial,sans-serif}}main{{max-width:720px;margin:0 auto;padding:48px 24px 96px}}a{{color:#000}}.tag{{color:#c2410c;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px}}h1{{font-size:clamp(34px,7vw,52px);letter-spacing:-.03em;line-height:1.05}}.row{{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e6e6e6}}.row b{{text-transform:uppercase;font-size:13px;letter-spacing:.08em}}.row span{{min-width:0;overflow-wrap:anywhere}}@media(max-width:560px){{.row{{display:block;padding:18px 0;font-size:17px;line-height:1.55}}.row b{{display:block;margin-bottom:6px;color:#c2410c}}main{{padding:36px 20px 80px}}h1{{font-size:38px}}}}a[target="_blank"]::after{{content:" \\2197";font-size:.8em;color:#6f6f6f}}.script{{border-top:1px solid #e6e6e6}}.script summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;color:#c2410c;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;list-style:none}}.script summary::-webkit-details-marker{{display:none}}.script[open] summary span{{transform:rotate(45deg)}}.tape{{position:fixed;left:-4%;right:-4%;top:38%;transform:rotate(-4deg);background:rgba(247,147,26,.92);color:#000;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:18px 12px;font-size:20px;box-shadow:0 2px 12px rgba(0,0,0,.18);z-index:4;pointer-events:none}}.copylink{{background:none;border:1px solid #000;font:inherit;font-size:13px;padding:10px 14px;cursor:pointer;min-height:44px}}</style>
 </head><body><main>
 <p class="tag">{esc(o['decision'])} &middot; {esc(o['date'])}</p>
-<h1>{esc(o['title'])}</h1>
+<h1>{esc(o['title'])}</h1>{'<div class="tape">Uncertain direction: needs review</div>' if 'House AI Bill of Rights' in o['title'] else '' }
 <div class="row"><b>Sourced from</b><span>{esc(o['sourced_from'])} &middot; {ev_html}</span></div>
 <p>{esc(o['why'])}</p>
 <div class="row"><b>Likelihood</b><span>{esc(o['likelihood'])} Confidence: {esc(o['confidence'])}.</span></div>
 {''.join(f'<div class="row"><b>{k}</b><span>{esc(v)}</span></div>' for k,v in o['impacts'].items())}
 {''.join(f'<details class="script"><summary>Call script: {esc(k)} <span>+</span></summary><p>{esc(v)}</p></details>' for k,v in o.get('scripts',{}).items())}
 {''.join(f'<div class="row"><b>Link</b><span><a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])}</a></span></div>' for l in o.get('links',[]))}
-<div class="row"><b>Act</b><span><a href="{esc(o['url'])}" target="_blank" rel="noopener">{esc(o['url'])}</a></span></div>
+<div class="row"><b>Act</b><span><a href="{esc(o['url'])}"{act_attrs(o['url'])}>{esc(o['url'])}</a></span></div>
 <p><button class="copylink" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}function fallback(){{var i=document.createElement("input");i.value=location.href;document.body.appendChild(i);i.select();try{{document.execCommand("copy")}}catch(e){{}}i.remove();done()}}if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(location.href).then(done,fallback)}}else{{fallback()}}}});</script>
 <p><a href="/#opportunity-{slug(o['title'])}">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
@@ -372,6 +373,8 @@ def og_main(path):
     dr.line([60,505,W-60,505],fill="black",width=2)
     dr.text((60,525),f"Exploit {counts['Exploit']}   Ensure {counts['Ensure']}   Share {counts['Share']}   Ignore {counts['Ignore']}",font=font(38,True),fill=(194,65,12))
     dr.text((60,580),"Protect the right to create, use, and distribute open source AI.",font=font(28),fill=(110,110,110))
+    for txt,sz,bold in [(f"{len(opps)} opportunities",84,True),("Gain financial, social, health,",46,False),("and moral capital",46,False),(f"Exploit {counts['Exploit']}   Ensure {counts['Ensure']}   Share {counts['Share']}   Ignore {counts['Ignore']}",38,True),("Protect the right to create, use, and distribute open source AI.",28,False)]:
+        assert 60+dr.textlength(txt,font=font(sz,bold))<=W-60, f"main preview line too wide: {txt}"
     img.save(path)
 og_main(pathlib.Path(f"og-main-{len(opps)}.png"))
 for stale in pathlib.Path(".").glob("og-main-*.png"):
@@ -380,5 +383,10 @@ for stale in pathlib.Path(".").glob("og-main-*.png"):
 # so adding or removing a card fails here until a matching preview exists.
 assert f"og-main-{len(opps)}.png" in out, "main preview image filename does not match opportunity count"
 assert pathlib.Path(f"og-main-{len(opps)}.png").exists(), "main preview image missing for opportunity count"
+assert "capital gains" not in out.lower(), "banned phrase in index"
+assert "capital gains" not in pathlib.Path("data.json").read_text().lower(), "banned phrase in data"
+for o in opps:
+    for cap in ("Financial","Social","Health","Moral"):
+        assert esc(o["impacts"][cap]) in out, f"capital line not visible on index: {o['title']} {cap}"
 pathlib.Path("index.html").write_text(out)
 print("index.html rendered from data.json:", len(d["models"]), "models")
