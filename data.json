@@ -661,7 +661,7 @@
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
    "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino fine-tuned Apertus 8B, the 7/7 open source model, for translation and planned a test with about 100 employees. No client has signed with you yet. You build one private Apertus 8B deployment for document translation first: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to law offices, clinics, and local authorities that cannot send documents out, and you sell access control, logging, retention, backups, and updates with it, because local inference alone is not compliance. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs.",
-   "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
+   "url": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509",
    "evidence": {
     "primary": true,
     "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
