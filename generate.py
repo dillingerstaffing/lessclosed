@@ -226,7 +226,7 @@ evidence_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <h1>How open is it exactly</h1>
 <p class="rubric">{len(qs)} questions, one bar each: {esc(rubric)}. A conditional yes counts as no. <b>7/7 is fully open source and rebuildable. 6/7 is open weights, a subset of open source, with no rebuild. The seventh bar is the rebuild difference.</b></p>
 <div class="defs" id="definitions">{{{{LEGEND}}}}</div>
-<h2 id="models">Models <span>how closed is it, exactly?</span> <button class="copylink" aria-live="polite" data-anchor="models" type="button">copy link</button> <span class="count">{len(d['models'])}</span></h2>
+<h2 id="models">Models <span>how open is it, exactly?</span> <button class="copylink" aria-live="polite" data-anchor="models" type="button">copy link</button> <span class="count">{len(d['models'])}</span></h2>
 {{{{ROWS}}}}
 <p><a href="/">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
 </main>
