@@ -63,6 +63,7 @@ for o in opps:
     # one source grade (A to F) and one information grade (1 to 6) per claim.
     lik=o["likelihood"].lower()
     assert "capital:" not in lik, f"likelihood is one overall judgment, never per capital: {o['title']}"
+    assert "cannot judge" not in lik, f"likelihood needs a calibrated estimate, not cannot judge: {o['title']}"
     assert isinstance(o["grades"],list) and len(o["grades"])>=2, f"grades must be per claim, at least two claims: {o['title']}"
     assert all(g.get("claim") for g in o["grades"]), f"every grade names its claim: {o['title']}"
     assert o.get("claims") and all(c.get("type") in ("fact","judgment","assumption") and c.get("text") for c in o["claims"]), f"claims need fact, judgment, or assumption labels: {o['title']}"
@@ -73,7 +74,7 @@ for o in opps:
     for cap,v in o["impacts"].items():
         assert v.strip()!="None." and len(v.split())>=6 and v.strip().endswith("."), f"capital line must be a plain full sentence: {o['title']} {cap}"
     labels=("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote")
-    assert ("cannot judge" in lik) or ("%" in lik and any(t in lik for t in labels)), f"likelihood not calibrated: {o['title']}"
+    assert "%" in lik and any(t in lik for t in labels), f"likelihood not calibrated: {o['title']}"
     # Consistent format everywhere: every percentage carries its label
     # immediately before it, and every label carries its percentage.
     for m in re.finditer(r"\d+(?:\s*to\s*\d+)?%",lik):
@@ -185,22 +186,21 @@ def og_image(o,path):
         y=row_y+max(len(cap_lines[r*2]),len(cap_lines[r*2+1]))*lh+10
     dr.line([60,560,W-60,560],fill=(220,220,220),width=1)
     src=f"Source: {o['sourced_from']}"
-    full_act="Act: "+o['url'].split('://',1)[1].rstrip('/')
-    act=full_act
+    act="Act: "+o['url'].split('://',1)[1].rstrip('/')
     for fsz in (24,21,18):
         if 60+dr.textlength(src,font=font(fsz))+20 < W-60-dr.textlength(act,font=font(fsz,True)): break
     else:
-        act=f"Act: {o['url'].split('/')[2]}"
-        for fsz in (24,21,18,16):
-            if 60+dr.textlength(src,font=font(fsz))+20 < W-60-dr.textlength(act,font=font(fsz,True)): break
-        else:
-            raise AssertionError(f"preview footer overlap: {o['title']}")
+        # Full act location on its own line; never truncate it to the domain.
+        assert dr.textlength(act,font=font(16,True))<=W-120, f"preview act location does not fit: {o['title']}"
+        dr.text((60,566),src,font=font(18),fill=(110,110,110))
+        dr.text((60,594),act,font=font(16,True),fill="black")
+        img.save(path); return
     dr.text((60,572),src,font=font(fsz),fill=(110,110,110))
     dr.text((W-60-dr.textlength(act,font=font(fsz,True)),572),act,font=font(fsz,True),fill="black")
     img.save(path)
 for o in opps:
     def sent(x): return x.rstrip().rstrip(".")+"."
-    desc=f"{o['decision']}: {sent(o['why'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])} Source: {sent(o['sourced_from'])}"
+    desc=f"{o['decision']}: {sent(o['why'])} Likelihood: {sent(o['likelihood'])} Confidence: {sent(o['confidence'])} Financial: {sent(o['impacts']['Financial'])} Social: {sent(o['impacts']['Social'])} Health: {sent(o['impacts']['Health'])} Moral: {sent(o['impacts']['Moral'])} Source: {sent(o['sourced_from'])} Act: {o['url']}"
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>{esc(o['decision'])}: {esc(o['title'])} | Less Closed</title>

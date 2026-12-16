@@ -449,18 +449,18 @@
       "url": "https://osaidefense.org/take-action/find-your-representatives/",
       "evidence": {
         "primary": true,
-        "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-        "label": "sponsor release"
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
+        "label": "bill text"
       },
       "date": "2026-12-16",
       "question_type": "warning",
-      "likelihood": "Unlikely (about 30%) the bill returns and threatens distribution in 2027, so acting now is Ensure work before the threat is exploitable against you.",
-      "confidence": "medium, based on the sponsor release for the bill terms and the action page for how to contact your representative, with weaker support for the reintroduction and passage estimates",
+      "likelihood": "Unlikely (about 30%) sponsors reintroduce the bill in January 2027 and threaten your downloads, so you act now to keep distribution open.",
+      "confidence": "medium, based on the bill text for the registration terms and the action page for how to contact your representative, with weaker support for the reintroduction and passage estimates",
       "grades": [
         {
-          "claim": "Sponsors introduced the TRACE Act, and the sponsor release describes registration before you download a covered model from a foreign entity of concern.",
-          "source": "B",
-          "information": "2"
+          "claim": "Sponsors introduced the TRACE Act, and the bill text requires registration before you download a covered model from a foreign entity of concern.",
+          "source": "A",
+          "information": "1"
         },
         {
           "claim": "Contacting your representative now makes passage less likely.",
@@ -485,11 +485,11 @@
         "Health": "You gain peace of mind when you act, because you stop carrying the worry. You spend about two minutes and you keep the rest of your day.",
         "Moral": "You earn moral capital when you tell your representative where you stand before a vote forces the choice. You keep faith with open downloads whether or not anyone sees you act."
       },
-      "sourced_from": "sponsor release; representative finder",
+      "sourced_from": "bill text; representative finder",
       "claims": [
         {
           "type": "fact",
-          "text": "Sponsors introduced the TRACE Act, and the sponsor release describes registration before you download a covered model from a foreign entity of concern."
+          "text": "Sponsors introduced the TRACE Act, and the bill text requires registration before you download a covered model from a foreign entity of concern."
         },
         {
           "type": "judgment",
@@ -522,7 +522,7 @@
       "title": "Run Qwen4-35B-A3B locally under Apache 2.0 and keep your API money",
       "decision": "Exploit",
       "capital": "Financial, Health, Moral",
-      "why": "Qwen released Qwen4-35B-A3B under Apache 2.0. You can download it today and run it on a machine with enough memory for a 35B model. It is open weights, not open source, because Qwen has not published its training data.",
+      "why": "Qwen released Qwen4-35B-A3B under Apache 2.0. You can download it today and run it on a machine with enough memory for the full checkpoint, which lists more than the 35B model alone. It is open weights, not open source, because Qwen has not published its training data.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "evidence": {
         "primary": true,
@@ -554,7 +554,7 @@
         "License file changes on the model card",
         "Download removed or gated"
       ],
-      "reroute_if": "License terms change or the download is gated: move to Ignore until you regrade the card. Terms hold: stay Exploit.",
+      "reroute_if": "License terms change or the download is gated: keep using your downloaded copy under its terms, and move new downloads to Ignore until you regrade the card. Terms hold: stay Exploit.",
       "impacts": {
         "Financial": "You keep the money you now pay for API calls when you move work that fits your machine to this model today. You can test the model on your own work before you commit client work to it.",
         "Social": "You gain something real to show other builders when you run this model yourself. You start a conversation when another builder replies to your setup and your results.",
@@ -607,7 +607,7 @@
       },
       "date": "2026-12-16",
       "question_type": "estimative",
-      "likelihood": "Very unlikely (about 10%) this is exploitable as a finished product today; Ensure means waiting for the missing pieces.",
+      "likelihood": "Very unlikely (about 10%) you can exploit this as a finished product today, so you ignore it until the missing pieces publish.",
       "confidence": "medium, based on the OpenEuroLLM model card for the missing downloads as of 2026-12-16, with weaker support for any 2027 publication date",
       "grades": [
         {
@@ -674,7 +674,7 @@
       "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
       "decision": "Ensure",
       "capital": "Financial, Health, Social bridging",
-      "why": "No client has signed yet. You build one private deployment of Apertus for document translation first, then you show it to law offices, clinics, and local authorities that cannot send documents out. CSCS reported in March 2026 that Ticino planned a test of private Apertus translation for sensitive documents, and you turn that proof of need into your reference build.",
+      "why": "No client has signed yet. You build one private deployment of Apertus for document translation first, then you show it to law offices, clinics, and local authorities that cannot send documents out. CSCS reported in March 2026 that Ticino installed private Apertus translation for sensitive documents and planned a test with about 100 employees, and you turn that proof of need into your reference build.",
       "url": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino",
       "evidence": {
         "primary": true,
@@ -682,12 +682,12 @@
         "label": "CSCS report"
       },
       "date": "2026-12-16",
-      "question_type": "explanatory",
-      "likelihood": "Unlikely (about 30%) a paying client signs without you first building the reference; that build is the Ensure work.",
+      "question_type": "estimative",
+      "likelihood": "Unlikely (about 30%) a paying client signs before you build the reference deployment, so you build it first.",
       "confidence": "medium, based on the CSCS Ticino report for one authority's stated need, with weaker support for whether a client signs with you",
       "grades": [
         {
-          "claim": "CSCS reported in March 2026 that Ticino planned a test of in-house Apertus translation for sensitive documents.",
+          "claim": "CSCS reported in March 2026 that Ticino installed in-house Apertus translation for sensitive documents and planned a test with about 100 employees.",
           "source": "B",
           "information": "2"
         },
@@ -717,7 +717,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "CSCS reported in March 2026 that Ticino planned a test of in-house Apertus translation for sensitive documents."
+          "text": "CSCS reported in March 2026 that Ticino installed in-house Apertus translation for sensitive documents and planned a test with about 100 employees."
         },
         {
           "type": "judgment",
@@ -750,7 +750,7 @@
       "title": "NLnet grant for open source supply-chain tools: send it to a team in Europe",
       "decision": "Share",
       "capital": "Social bridging, Moral, Health",
-      "why": "NLnet offers 5,000 to 50,000 EUR for open source supply-chain tools. Under the obvious route, people in Horizon Europe eligible countries must receive at least 60% of the funds, and NLnet bars generative AI for writing the proposal. You send this before January 3, 2027 at noon CET to a named team that fits those rules.",
+      "why": "NLnet offers 5,000 to 50,000 EUR for open source supply-chain tools. Under the obvious route, people in Horizon Europe eligible countries must receive at least 60% of the funds, and NLnet bars generative AI for writing the proposal, with a narrow accessibility exception. You send this before January 3, 2027 at noon CET to a named team that fits those rules.",
       "url": "https://nlnet.nl/codesupply/eligibility/",
       "evidence": {
         "primary": true,
@@ -759,11 +759,11 @@
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Cannot judge winning odds; the deadline is certain. Share it to someone eligible.",
-      "confidence": "medium, based on the NLnet eligibility and AI policy pages for the grant terms and the deadline, with weaker support for the selection estimate",
+      "likelihood": "Almost certain (over 95%) you can share this today with a team that fits the rules before the January 3, 2027 deadline.",
+      "confidence": "medium, based on the NLnet eligibility and AI policy pages for the grant terms and the deadline, with no basis for a selection estimate",
       "grades": [
         {
-          "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, and a bar on generative AI writing proposals.",
+          "claim": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, and a bar on generative AI writing proposals, with a narrow accessibility exception.",
           "source": "A",
           "information": "2"
         },
@@ -784,7 +784,7 @@
       ],
       "reroute_if": "A named European team confirms a proposal writer: move to Ensure. No team by the deadline: move to Ignore.",
       "impacts": {
-        "Financial": "The eligible team you choose can win 5,000 to 50,000 EUR if NLnet selects its proposal by the January 3, 2027 deadline. You gain a small chance that the team sends paid work, a subcontract, or a useful introduction back to you.",
+        "Financial": "The eligible team you choose can win 5,000 to 50,000 EUR if NLnet selects its proposal after the January 3, 2027 submission deadline. You gain a small chance that the team sends paid work, a subcontract, or a useful introduction back to you.",
         "Social": "You build a bridging tie when you send this grant to a team that fits the rules. You gain a contact inside NLnet's funded network if that team wins and joins the network.",
         "Health": "You clear an open loop from your mind with a two-minute send. You stop carrying a grant that you cannot use yourself.",
         "Moral": "You earn moral capital when you pass this grant to a team that can win it. You put a real funding chance in the hands of people who can use it."
@@ -793,7 +793,7 @@
       "claims": [
         {
           "type": "fact",
-          "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, and a bar on generative AI writing proposals."
+          "text": "NLnet publishes the eligibility rules, the 5,000 to 50,000 EUR amount, the January 3, 2027 deadline, and a bar on generative AI writing proposals, with a narrow accessibility exception."
         },
         {
           "type": "judgment",
@@ -835,7 +835,7 @@
       },
       "date": "2026-12-16",
       "question_type": "explanatory",
-      "likelihood": "Almost certain (over 95%) this loses money for a small operator. Ignore.",
+      "likelihood": "Remote (under 5%) you can exploit this profitably as a small operator today, so you ignore it.",
       "confidence": "medium, based on the Public AI pricing page for the posted prices, with weaker support for the profit estimate",
       "grades": [
         {
@@ -906,13 +906,13 @@
       "url": "https://allenai.org/blog/molmo3",
       "evidence": {
         "primary": true,
-        "url": "https://allenai.org/blog/molmo3",
-        "label": "Ai2"
+        "url": "https://huggingface.co/allenai/Molmo3-8B",
+        "label": "model card"
       },
       "date": "2026-12-16",
       "question_type": "descriptive",
-      "likelihood": "Likely (about 70%) the missing artifacts publish; until then Share the check.",
-      "confidence": "medium, based on the Ai2 post and the 2026-12-11 file check for the missing downloads, with weaker support for any 2027 publication date",
+      "likelihood": "Likely (about 70%) Ai2 publishes the missing artifacts during 2027, so you share the file check until the downloads appear.",
+      "confidence": "medium, based on the Ai2 model card and the 2026-12-11 file check for the missing downloads, with weaker support for any 2027 publication date",
       "grades": [
         {
           "claim": "Molmo3 weights download today, and the new training datasets and training code did not download from the checked locations on 2026-12-11.",
@@ -941,7 +941,7 @@
         "Health": "You save yourself the stress of repeating a claim that collapses later. You check the files once and you speak with a clear mind.",
         "Moral": "You earn moral capital when you check the download links before you repeat Ai2's fully open claim. You show readers that your word tracks the files, even when a large lab makes the claim."
       },
-      "sourced_from": "Ai2 Molmo3 post",
+      "sourced_from": "Ai2 model card",
       "claims": [
         {
           "type": "fact",
@@ -978,9 +978,9 @@
       "title": "Check the OSAIDefense policy tracker before you build your own",
       "decision": "Ensure",
       "why": "OSAIDefense says it tracks AI bills in Congress and the states from official records, last checked on December 14, 2026. You check their tracker before you build, and you credit OSAIDefense when you rely on an entry. You save the hours you would spend building your own tracker.",
-      "likelihood": "Almost certain (over 95%) the tracker is live and usable today.",
+      "likelihood": "Very likely (about 90%) you can use the tracker today instead of building your own.",
       "confidence": "low, based on the OSAIDefense homepage claim and its December 14, 2026 check date, with no independent spot check in this card yet",
-      "question_type": "warning",
+      "question_type": "estimative",
       "grades": [
         {
           "claim": "The OSAIDefense homepage says it tracks AI bills in Congress and the states from official records, last checked on December 14, 2026.",
@@ -1002,7 +1002,7 @@
         "No tracker update for 60 days",
         "A spot-checked entry disagrees with the official record"
       ],
-      "reroute_if": "The tracker goes stale or an entry mismatches: move to Ensure and build or find a replacement source. Entries hold: stay Share.",
+      "reroute_if": "The tracker goes stale or an entry mismatches the official record: stay Ensure and build or find a replacement source. Entries hold: stay Ensure and keep checking the tracker first.",
       "capital": "Moral, Financial, Health",
       "impacts": {
         "Financial": "If you would otherwise build your own tracker, you save those building hours by checking this tracker first. You can also spot a bill early enough to protect work that depends on open models.",
@@ -1053,8 +1053,8 @@
     {
       "title": "Seed open models so they stay downloadable",
       "decision": "Ensure",
-      "why": "Pirate Face lists open models as torrents for eligible licenses. You keep a copy on your machine, share it with anyone downloading, and join the places where seeders talk. If a host removes a model you seeded, your copy helps keep that model downloadable while peers hold complete copies.",
-      "likelihood": "Almost certain (over 95%) you can seed today; Ensure work that keeps models exploitable later.",
+      "why": "Pirate Face lists open models as torrents for eligible licenses. You keep a copy on your machine, share it with downloaders where the license allows, and join the places where seeders talk. If a host removes a model you seeded, your copy helps keep that model downloadable while peers hold complete copies.",
+      "likelihood": "Almost certain (over 95%) you can seed a model today and help keep it downloadable for later use.",
       "confidence": "medium, based on the Pirate Face how-it-works page for the seeding tool, with weaker support for the host-removal estimate",
       "question_type": "warning",
       "grades": [
