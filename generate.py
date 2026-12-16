@@ -150,6 +150,9 @@ for o in opps:
         assert lnk.get("label") and lnk.get("url","").startswith("https://"), f"link needs label and https url: {o['title']}"
         # One act link: a Link row never repeats the act location.
         assert lnk["url"].rstrip("/")!=o["url"].rstrip("/"), f"link duplicates act location: {o['title']}"
+        # The sourced-from row already links the evidence; a Link row
+        # repeating it is the same door twice.
+        assert lnk["url"].rstrip("/")!=o.get("evidence",{}).get("url","").rstrip("/"), f"link duplicates evidence: {o['title']}"
     _link_urls=[lnk["url"].rstrip("/") for lnk in o.get("links",[])]
     assert len(_link_urls)==len(set(_link_urls)), f"duplicate link row: {o['title']}"
     if o.get("scripts"):
