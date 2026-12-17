@@ -17299,6 +17299,590 @@
      "source_name": "analyst judgment based on the senator press release"
     }
    ]
+  },
+  {
+   "title": "Ask Congress to pass H.R. 10152 with its no-ban protection for open models kept",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Representative Evans introduced H.R. 10152, the Open-Source AI Leadership Act, on August 27, 2026. The bill directs the Secretary of Commerce to support adoption and use of qualified open models. The bill states that nothing in the Act authorizes the Secretary to ban, restrict, or make unavailable an open artificial intelligence model. The bill places no duty on you for releasing or using an open model. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You contact your representative through osaidefense.org and ask them to pass the bill with the no-ban protection kept in plain words.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to pass H.R. 10152 with its no-ban protection kept.",
+   "confidence": "high, based on the H.R. 10152 bill text for the Commerce duties, the open model definition, and the no-ban rule",
+   "impacts": {
+    "Financial": "You gain a federal adoption push for open models you can build on and sell services around. You keep releasing and using open models with no new duty from this bill.",
+    "Social": "You contact Congress beside other open builders who want adoption without bans. You build a bonding tie with publishers who read the same bill text.",
+    "Health": "You send one message today and settle your position in one sitting. You keep your evening free from bill news.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words to your representative. You stand for adoption help that never turns into a ban."
+   },
+   "sourced_from": "H.R. 10152 bill text",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/xhtml/BILLS-119hr10152ih.html",
+    "label": "bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#hr-10152",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Congress passes the bill with the no-ban rule kept, and Commerce helps buyers adopt qualified open models.",
+    "The bill stalls in committee, or amended text adds duties on open model publishers."
+   ],
+   "diagnostic_evidence": "Amended text keeping the no-ban rule supports the first hypothesis. Amended text adding publisher duties supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, sell, host, or use open models that wider adoption would help.",
+     "test": "You name one open model or service you build, sell, host, or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Committee markup scheduled",
+    "Amendments keep the no-ban rule",
+    "Amendments add publisher duties"
+   ],
+   "reroute_if": "Text adds publisher duties: move to Ensure against the amended bill and say so plainly. The bill passes with the no-ban rule kept: move to Share and send the text to open builders. The bill dies with the Congress: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "H.R. 10152 directs the Secretary of Commerce to support adoption and use of qualified open models."
+    },
+    {
+     "type": "fact",
+     "text": "H.R. 10152 states that nothing in the Act authorizes the Secretary to ban, restrict, or make unavailable an open artificial intelligence model."
+    },
+    {
+     "type": "fact",
+     "text": "H.R. 10152 defines an open model by public weights for download or an open license for use, modification, and redistribution."
+    },
+    {
+     "type": "judgment",
+     "text": "Wider adoption of qualified open models grows the buyer pool for services a small builder can sell around models anyone can run."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, sell, host, or use open models that wider adoption would help."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to pass H.R. 10152 with its no-ban protection kept."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "H.R. 10152 directs the Secretary of Commerce to support adoption and use of qualified open models.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 10152 bill text"
+    },
+    {
+     "claim": "H.R. 10152 states that nothing in the Act authorizes the Secretary to ban, restrict, or make unavailable an open artificial intelligence model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 10152 bill text"
+    },
+    {
+     "claim": "H.R. 10152 defines an open model by public weights for download or an open license for use, modification, and redistribution.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 10152 bill text"
+    },
+    {
+     "claim": "Wider adoption of qualified open models grows the buyer pool for services a small builder can sell around models anyone can run.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on H.R. 10152 bill text"
+    },
+    {
+     "claim": "You build, sell, host, or use open models that wider adoption would help.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to pass H.R. 10152 with its no-ban protection kept.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on H.R. 10152 bill text"
+    }
+   ],
+   "scripts": {
+    "Your representative": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. H.R. 10152 directs Commerce to support adoption of qualified open models, and the bill states that nothing in it authorizes banning, restricting, or making unavailable an open model. Please pass H.R. 10152 with that no-ban protection kept in plain words, and please add no duties on people who release open models. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run. H.R. 10152 helps people adopt those tools and says the government may not use the bill to ban them. Please support the bill and keep that protection. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Ask the Senate to pass the CREATE AI Act with its open source guideline and free tier kept",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The House passed H.R. 2385, the CREATE AI Act of 2026. The Senate received the bill on December 15, 2026 and referred it to the Committee on Commerce, Science, and Transportation. The bill would establish the National Artificial Intelligence Research Resource if the National Science Foundation director finds the pilot successful. The bill would provision compute, data, software, and models, with a free access tier. The bill directs guidelines that encourage NAIRR resources to be open source and interoperable where practicable. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You contact your senators through osaidefense.org and ask them to pass the bill with the open source guideline and the free tier kept.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass H.R. 2385 with its open source guideline and free tier kept.",
+   "confidence": "high, based on the H.R. 2385 referred-in-Senate text for NAIRR establishment, resources, and the December 15, 2026 referral",
+   "impacts": {
+    "Financial": "You gain a path to free or low cost compute, data, and testbeds for open source AI work. You spend your budget on building instead of renting every GPU hour.",
+    "Social": "You contact the Senate beside researchers and small builders who share the same public resource. You build a bridging tie to teams you can later join for NAIRR calls.",
+    "Health": "You send one message today and settle your position in one sitting. You keep local open tools available for private work while public compute grows.",
+    "Moral": "You defend open source AI by asking that public resources stay open source where practicable. You stand for shared compute that small builders can actually use."
+   },
+   "sourced_from": "H.R. 2385 referred-in-Senate text",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rfs/html/BILLS-119hr2385rfs.htm",
+    "label": "bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#hr-2385",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The Senate passes the bill with the open source guideline and free tier kept, and NAIRR becomes permanent.",
+    "The bill lapses with the Congress on January 3, 2027, or amended text drops the open source guideline."
+   ],
+   "diagnostic_evidence": "A Senate vote keeping the guideline supports the first hypothesis. Amended text dropping the guideline supports the second.",
+   "assumptions": [
+    {
+     "text": "You could use NAIRR compute, data, or testbeds for open source AI work.",
+     "test": "You name one training or evaluation job you would run on NAIRR before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Senate committee markup scheduled",
+    "Amendments keep the open source guideline",
+    "The bill lapses on January 3, 2027"
+   ],
+   "reroute_if": "Text drops the open source guideline: stay Ensure and ask senators to restore it. The bill passes with the guideline kept: move to Exploit and apply for NAIRR access. The bill lapses: move to Ignore until sponsors reintroduce it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Senate received H.R. 2385 on December 15, 2026 and referred it to the Committee on Commerce, Science, and Transportation."
+    },
+    {
+     "type": "fact",
+     "text": "H.R. 2385 would establish NAIRR if the National Science Foundation director determines the pilot program is successful."
+    },
+    {
+     "type": "fact",
+     "text": "H.R. 2385 would provision computational resources, data, software, and models through NAIRR."
+    },
+    {
+     "type": "judgment",
+     "text": "Permanent NAIRR compute with an open source guideline lowers the cost for a small builder to create open source AI."
+    },
+    {
+     "type": "assumption",
+     "text": "You could use NAIRR compute, data, or testbeds for open source AI work."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass H.R. 2385 with its open source guideline and free tier kept."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Senate received H.R. 2385 on December 15, 2026 and referred it to the Committee on Commerce, Science, and Transportation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 2385 referred-in-Senate text"
+    },
+    {
+     "claim": "H.R. 2385 would establish NAIRR if the National Science Foundation director determines the pilot program is successful.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 2385 referred-in-Senate text"
+    },
+    {
+     "claim": "H.R. 2385 would provision computational resources, data, software, and models through NAIRR.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 2385 referred-in-Senate text"
+    },
+    {
+     "claim": "Permanent NAIRR compute with an open source guideline lowers the cost for a small builder to create open source AI.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on H.R. 2385 referred-in-Senate text"
+    },
+    {
+     "claim": "You could use NAIRR compute, data, or testbeds for open source AI work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass H.R. 2385 with its open source guideline and free tier kept.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on H.R. 2385 referred-in-Senate text"
+    }
+   ],
+   "scripts": {
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. The Senate received H.R. 2385, the CREATE AI Act, on December 15. The bill would make NAIRR permanent, with compute, data, software, and models, a free access tier, and guidelines encouraging open source resources where practicable. Please pass the bill with the open source guideline and the free tier kept. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run. H.R. 2385 keeps shared public compute and data available, with a free tier for small users. Please support the bill and keep the free tier. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Oppose the No AI Chips to China Act unless publicly available open source releases are exempt",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senator Hawley introduced the No AI Chips to China Act on December 14, 2026. The sponsor release says the bill would prohibit the export or diversion of artificial intelligence intellectual property and technology, including chips, to China. The release names no exception for publicly available open source code, weights, or data. A public release that anyone can download could face export questions with no plain exemption. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You contact your senators through osaidefense.org and ask them to exempt publicly available open source releases in plain words, or vote no.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to exempt publicly available open source releases, or vote no.",
+   "confidence": "medium, based on the sponsor release for the December 14, 2026 introduction and the export prohibition, with no bill number in the release",
+   "impacts": {
+    "Financial": "You keep publishing open code, weights, and data with no export review on every public release. You spend your budget on building instead of legal checks for downloads.",
+    "Social": "You contact the Senate beside open publishers who depend on public downloads. You build a bonding tie with builders who release in the open.",
+    "Health": "You send one message today and settle your position in one sitting. You keep your evening free from bill news.",
+    "Moral": "You defend distributing open source AI to the public without permission first. You stand for a plain exemption for work anyone can already download."
+   },
+   "sourced_from": "Senator Hawley sponsor release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+    "label": "sponsor release"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#no-ai-chips-to-china-act",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Amended text exempts publicly available open source code, weights, and data in plain words.",
+    "The export prohibition advances with no open source exemption, and public releases face export questions."
+   ],
+   "diagnostic_evidence": "Amended text naming the exemption supports the first hypothesis. A committee vote with no exemption supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish or use open source code, weights, or data that anyone can download.",
+     "test": "You name one public release you publish or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "A bill number and full text publish",
+    "Amendments name a public open source exemption",
+    "Committee markup scheduled"
+   ],
+   "reroute_if": "Text exempts public open source releases: move to Share and send the language to other publishers. The bill dies with the Congress: move to Ignore. The prohibition advances with no exemption: stay Ensure and call before the floor vote.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator Hawley introduced the No AI Chips to China Act on December 14, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The sponsor release says the bill would prohibit the export or diversion of artificial intelligence intellectual property and technology, including chips, to China."
+    },
+    {
+     "type": "fact",
+     "text": "The sponsor release names no exception for publicly available open source code, weights, or data."
+    },
+    {
+     "type": "judgment",
+     "text": "An export prohibition with no public release exemption can chill lawful open publication by small builders."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish or use open source code, weights, or data that anyone can download."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to exempt publicly available open source releases, or vote no."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator Hawley introduced the No AI Chips to China Act on December 14, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator Hawley sponsor release"
+    },
+    {
+     "claim": "The sponsor release says the bill would prohibit the export or diversion of artificial intelligence intellectual property and technology, including chips, to China.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator Hawley sponsor release"
+    },
+    {
+     "claim": "The sponsor release names no exception for publicly available open source code, weights, or data.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator Hawley sponsor release"
+    },
+    {
+     "claim": "An export prohibition with no public release exemption can chill lawful open publication by small builders.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Senator Hawley sponsor release"
+    },
+    {
+     "claim": "You publish or use open source code, weights, or data that anyone can download.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to exempt publicly available open source releases, or vote no.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Senator Hawley sponsor release"
+    }
+   ],
+   "scripts": {
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I build and publish open source AI. The No AI Chips to China Act would prohibit exporting AI intellectual property and technology to China, and the sponsor release names no exception for publicly available open source code, weights, or data. Please exempt publicly available open source releases in plain words, or vote no. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can download and inspect. This bill could make publishing those tools an export question. Please protect public open source releases in plain words. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Claim $1,000 in Lambda Cloud credits as an NVIDIA Inception member and train a fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Lambda offers NVIDIA Inception members $1,000 in Lambda Cloud credits. Lambda limits the offer to one grant per company. Lambda requires a work email on your company domain and a valid credit card. Lambda states that credits stay valid for 12 months from the date Lambda applies them. Lambda lists on-demand NVIDIA B200, H100, and A100 GPUs, plus NVIDIA GH200 Grace Hopper Superchips. You apply through Lambda after you join NVIDIA Inception. You spend the credits training or fine-tuning a fully open source model whose weights you keep and can redistribute. The credits buy rented GPUs, so the open part is the model you train and own, not the platform.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by joining NVIDIA Inception, applying to Lambda with your company domain email, and naming the open model run you will train.",
+   "confidence": "high, based on the Lambda NVIDIA Inception page for the $1,000 amount, one grant per company, company domain email, credit card, and 12 month validity",
+   "impacts": {
+    "Financial": "You train on $1,000 of rented NVIDIA GPUs and keep the weights you produce. You spend your own budget on data and time instead of the first GPU bill.",
+    "Social": "You join Inception builders who train open models on rented GPUs. You build a bridging tie to peers who share which instance sizes finish a run.",
+    "Health": "You run the training job on rented hardware while your own machine stays free. You check the run in short sittings and keep your evenings for sleep.",
+    "Moral": "You defend creating open source AI with weights anyone can inspect and redistribute. You stand for owning the model instead of renting access to a closed one."
+   },
+   "sourced_from": "Lambda NVIDIA Inception page",
+   "evidence": {
+    "primary": true,
+    "url": "https://lambda.com/nvidia-inception",
+    "label": "Lambda offer page"
+   },
+   "url": "https://lambda.com/nvidia-inception",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Lambda approves your application and applies $1,000 in credits to your account.",
+    "Lambda passes because your Inception membership, company domain, or application reads too thin."
+   ],
+   "diagnostic_evidence": "Credits on your Lambda account support the first hypothesis. A rejection naming membership or domain supports the second.",
+   "assumptions": [
+    {
+     "text": "You run a company that can join NVIDIA Inception and apply with a company domain email and a valid credit card.",
+     "test": "You confirm Inception membership and your company domain email before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Lambda replies to your application",
+    "Credits appear on your account",
+    "Your first training run finishes on credits"
+   ],
+   "reroute_if": "Lambda declines you: move to Share and send the offer to an Inception member who fits. Credits land and the run finishes: stay Exploit and publish the weights you trained.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Lambda offers NVIDIA Inception members $1,000 in Lambda Cloud credits, limited to one grant per company."
+    },
+    {
+     "type": "fact",
+     "text": "Lambda requires a work email on your company domain and a valid credit card."
+    },
+    {
+     "type": "fact",
+     "text": "Lambda states that credits stay valid for 12 months from the date Lambda applies them to an account."
+    },
+    {
+     "type": "judgment",
+     "text": "Spending the credits on a fully open source model leaves you owning weights you can redistribute after the credits end."
+    },
+    {
+     "type": "assumption",
+     "text": "You run a company that can join NVIDIA Inception and apply with a company domain email and a valid credit card."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by joining NVIDIA Inception, applying to Lambda with your company domain email, and naming the open model run you will train."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Lambda offers NVIDIA Inception members $1,000 in Lambda Cloud credits, limited to one grant per company.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lambda NVIDIA Inception page"
+    },
+    {
+     "claim": "Lambda requires a work email on your company domain and a valid credit card.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lambda NVIDIA Inception page"
+    },
+    {
+     "claim": "Lambda states that credits stay valid for 12 months from the date Lambda applies them to an account.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lambda NVIDIA Inception page"
+    },
+    {
+     "claim": "Spending the credits on a fully open source model leaves you owning weights you can redistribute after the credits end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Lambda NVIDIA Inception page"
+    },
+    {
+     "claim": "You run a company that can join NVIDIA Inception and apply with a company domain email and a valid credit card.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by joining NVIDIA Inception, applying to Lambda with your company domain email, and naming the open model run you will train.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Lambda NVIDIA Inception page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 1000
+   }
+  },
+  {
+   "title": "Fine-tune Inkling 2 Mini Base on one NVIDIA DGX Spark and sell private multimodal setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Thinking Machines Lab published Inkling 2 Mini Base under the Apache 2.0 license. The model card lists 26.4B total parameters with 5.4B active. The card supports one NVIDIA DGX Spark and recommends 32 GB or more VRAM on other GPUs. Inkling 2 Mini Base is open weights, a subset of open source: you can download and fine-tune the weights, and the card does not publish the training data and code you would need to rebuild it. The base model carries no chat template or safety post-training, so you sell fine-tuning and private multimodal assistant builds, never a finished assistant off the shelf. You download the weights, fine-tune on client documents and images inside their walls, and sell the setup, access controls, and updates.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by downloading Inkling 2 Mini Base, fine-tuning it on one DGX Spark class machine, and showing a private multimodal demo to one client.",
+   "confidence": "medium, based on the Inkling 2 Mini Base model card for the Apache 2.0 license, parameter counts, and DGX Spark support, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell fine-tuning hours and monthly setup care for a private multimodal assistant. You keep the client data inside their walls and charge for the controls around the model.",
+    "Social": "You join builders who fine-tune open weights bases for private clients. You build a bridging tie to peers who share which recipes hold quality.",
+    "Health": "You run fine-tuning on one desktop class machine while your own laptop stays free. You check runs in short sittings and keep your evenings for sleep.",
+    "Moral": "You defend using and distributing open weights under a plain Apache 2.0 license. You label the model open weights, not fully open source, so buyers hear the truth."
+   },
+   "sourced_from": "Inkling 2 Mini Base model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your fine-tune holds quality on client documents and images, and one client pays for a private setup.",
+    "Base model gaps cost more post-training time than the client fee covers."
+   ],
+   "diagnostic_evidence": "A paid pilot with quality checks passing supports the first hypothesis. Repeated quality failures on client data support the second.",
+   "assumptions": [
+    {
+     "text": "You can access one DGX Spark class machine or a GPU with 32 GB or more VRAM, and one client with private documents or images.",
+     "test": "You name the machine and one client workflow before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your fine-tune passes a client quality check",
+    "A first client agrees to a paid pilot",
+    "Post-training time exceeds the quoted fee"
+   ],
+   "reroute_if": "Quality holds and a client pays: stay Exploit and sell the setup. Post-training costs swallow the fee: move to Ignore for client work and keep the model for your own tests.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Thinking Machines Lab published Inkling 2 Mini Base under the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The model card lists 26.4B total parameters with 5.4B active."
+    },
+    {
+     "type": "fact",
+     "text": "The model card supports one NVIDIA DGX Spark and recommends 32 GB or more VRAM on other GPUs."
+    },
+    {
+     "type": "judgment",
+     "text": "A clean Apache 2.0 base that fits one desktop class machine lets a small builder sell private fine-tuning without sending client data out."
+    },
+    {
+     "type": "assumption",
+     "text": "You can access one DGX Spark class machine or a GPU with 32 GB or more VRAM, and one client with private documents or images."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by downloading Inkling 2 Mini Base, fine-tuning it on one DGX Spark class machine, and showing a private multimodal demo to one client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Thinking Machines Lab published Inkling 2 Mini Base under the Apache 2.0 license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Inkling 2 Mini Base model card"
+    },
+    {
+     "claim": "The model card lists 26.4B total parameters with 5.4B active.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Inkling 2 Mini Base model card"
+    },
+    {
+     "claim": "The model card supports one NVIDIA DGX Spark and recommends 32 GB or more VRAM on other GPUs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Inkling 2 Mini Base model card"
+    },
+    {
+     "claim": "A clean Apache 2.0 base that fits one desktop class machine lets a small builder sell private fine-tuning without sending client data out.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Inkling 2 Mini Base model card"
+    },
+    {
+     "claim": "You can access one DGX Spark class machine or a GPU with 32 GB or more VRAM, and one client with private documents or images.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by downloading Inkling 2 Mini Base, fine-tuning it on one DGX Spark class machine, and showing a private multimodal demo to one client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Inkling 2 Mini Base model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
