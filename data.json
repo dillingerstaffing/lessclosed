@@ -14206,6 +14206,556 @@
      "source_name": "analyst judgment based on the Conscience Open Hardware for Human Health page"
     }
    ]
+  },
+  {
+   "title": "Oppose Nevada SB99 registration for anyone who makes an AI system available in Nevada",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Nevada SB99 was prefiled December 14, 2026 and referred to the Committee on Commerce and Labor, and the 84th session begins February 1, 2027. Section 12 bars a person from engaging in the business of an artificial intelligence company in Nevada unless the person registers with a new Office of Artificial Intelligence inside the Attorney General office. The text sets no size floor and no revenue or compute line, and a natural person applicant must include a social security number. Registered companies then carry duties on data collection, watermarking, and consent, and a first violation can bring a civil penalty up to $5,000 per violation plus treble actual damages. The words open source never appear, and the text gives open or noncommercial releases no protection. You act through OSAIDefense and ask Nevada lawmakers to oppose registration with no floor for people who publish open models.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting Nevada lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the SB99 bill text for the registration bar, the social security number rule, and the $5,000 first violation penalty",
+   "impacts": {
+    "Financial": "You help keep Nevada open to small builders who publish open models. You spend one short message instead of paying registration costs later.",
+    "Social": "You build bonding ties with builders who release models in public. You join the voices Nevada lawmakers hear before the session opens.",
+    "Health": "You make one planned contact and keep your evening. You avoid a rushed scramble if the bill moves in February.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words. You keep faith with builders who publish weights for anyone."
+   },
+   "sourced_from": "Nevada SB99 bill text, Nevada Legislature",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.leg.state.nv.us/Session/84th2027/Bills/SB/SB99.pdf",
+    "label": "Nevada SB99 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#nevada-sb99",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers add a size floor and an open release protection, and small open publishers stay outside registration.",
+    "The bill passes as written, and small builders stop making open systems available in Nevada."
+   ],
+   "diagnostic_evidence": "An amendment adding a floor or an open release protection supports the first hypothesis. A builder pausing Nevada availability and citing SB99 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models someone could make available in Nevada.",
+     "test": "You name one open model you depend on before you contact lawmakers.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "indicators": [
+    "SB99 gets a committee hearing",
+    "An amendment adds a size floor or open release protection",
+    "OSAIDefense adds SB99 to its tracker"
+   ],
+   "reroute_if": "A floor and open release protection land: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your Nevada lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. Nevada SB99 would require registration with a new state office before a person makes an AI system available in Nevada, with no size floor and no protection for open releases. A natural person would have to include a social security number. Please oppose registration that reaches small open publishers. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. SB99 adds state registration with no size floor, so even a small person publishing an open tool could be caught. Please oppose it. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SB99 was prefiled December 14, 2026 and referred to the Committee on Commerce and Labor."
+    },
+    {
+     "type": "fact",
+     "text": "Section 12 bars engaging in the business of an artificial intelligence company in Nevada unless the person registers with the new Office of Artificial Intelligence."
+    },
+    {
+     "type": "fact",
+     "text": "A natural person applicant must include a social security number in the registration application."
+    },
+    {
+     "type": "fact",
+     "text": "A first violation within the preceding 2 years can bring a civil penalty up to $5,000 per violation plus treble actual damages."
+    },
+    {
+     "type": "fact",
+     "text": "The bill text names no protection for open source or noncommercial releases."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models someone could make available in Nevada."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting Nevada lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SB99 was prefiled December 14, 2026 and referred to the Committee on Commerce and Labor.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nevada SB99 bill text"
+    },
+    {
+     "claim": "Section 12 bars engaging in the business of an artificial intelligence company in Nevada unless the person registers with the new Office of Artificial Intelligence.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nevada SB99 bill text"
+    },
+    {
+     "claim": "A natural person applicant must include a social security number in the registration application.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nevada SB99 bill text"
+    },
+    {
+     "claim": "A first violation within the preceding 2 years can bring a civil penalty up to $5,000 per violation plus treble actual damages.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nevada SB99 bill text"
+    },
+    {
+     "claim": "The bill text names no protection for open source or noncommercial releases.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nevada SB99 bill text"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models someone could make available in Nevada.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting Nevada lawmakers through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Nevada SB99 bill text"
+    }
+   ]
+  },
+  {
+   "title": "Send this EuroHPC call to a European consortium: 20 million euros to build the open source AI Factories software stack by April 6",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "EuroHPC opened call HORIZON-JU-EUROHPC-2026-AIFSW-15 on December 3, 2026, with a single stage deadline of April 6, 2027 at 17:00 CEST and a total indicative budget of 20 million euros under Horizon Europe. The call builds one common European AI software stack across the full machine learning lifecycle, from data to pre-training, training, fine-tuning, and inference across federated AI Factories. All developed software must be publicly released through an EU controlled repository under open source licences. You send this call to one European consortium that can pair AI Factory hosts with industrial partners and research teams, so the stack anyone can rebuild gets built in the open.",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by sending this EuroHPC call to one European consortium that can lead a proposal.",
+   "confidence": "high, based on the EuroHPC call page for the April 6, 2027 deadline and the open source release rule, and the EuroHPC launch post for the 20 million euro budget",
+   "impacts": {
+    "Financial": "You help a European consortium chase a share of 20 million euros. You open a path to paid partner work if the team needs your open stack skills.",
+    "Social": "You build bridging ties with European AI Factory and industry teams. You grow the circle of builders who ship open infrastructure together.",
+    "Health": "You keep your own share to one message and protect your rest. You let a consortium carry the proposal load.",
+    "Moral": "You back a public software stack anyone can study, rebuild, and distribute. You defend open source AI where the infrastructure itself stays open."
+   },
+   "sourced_from": "EuroHPC AI Factories software stack call page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.eurohpc-ju.europa.eu/development-artificial-intelligence-factories-software-stack_en",
+    "label": "EuroHPC software stack call page"
+   },
+   "url": "https://www.eurohpc-ju.europa.eu/development-artificial-intelligence-factories-software-stack_en",
+   "links": [
+    {
+     "label": "Read the EuroHPC launch post",
+     "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A European consortium you send this to files a proposal by April 6, 2027.",
+    "No consortium you reach can assemble AI Factory hosts and partners in time, and the call closes without them."
+   ],
+   "diagnostic_evidence": "A reply naming a consortium and a proposal plan supports the first hypothesis. Silence, or a reply naming a missing host or partner, supports the second.",
+   "assumptions": [
+    {
+     "text": "You know, or can reach, one European team that can join or lead an AI Factories consortium.",
+     "test": "You send the call and ask whether they can file by April 6, 2027.",
+     "review_date": "2027-04-06"
+    }
+   ],
+   "indicators": [
+    "A European team replies about the call",
+    "A consortium names its AI Factory hosts",
+    "A proposal files by April 6, 2027"
+   ],
+   "reroute_if": "A consortium files: stay Share and offer your open stack help. No team can file by April 6, 2027: move to Ignore and watch for the next EuroHPC call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Call HORIZON-JU-EUROHPC-2026-AIFSW-15 opened December 3, 2026 with a single stage deadline of April 6, 2027 at 17:00 CEST."
+    },
+    {
+     "type": "fact",
+     "text": "The total indicative budget is 20 million euros under Horizon Europe."
+    },
+    {
+     "type": "fact",
+     "text": "All developed software must be publicly released through an EU controlled repository under open source licences."
+    },
+    {
+     "type": "assumption",
+     "text": "You know, or can reach, one European team that can join or lead an AI Factories consortium."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by sending this EuroHPC call to one European consortium that can lead a proposal."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Call HORIZON-JU-EUROHPC-2026-AIFSW-15 opened December 3, 2026 with a single stage deadline of April 6, 2027 at 17:00 CEST.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EuroHPC call page and launch post"
+    },
+    {
+     "claim": "The total indicative budget is 20 million euros under Horizon Europe.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EuroHPC call page and launch post"
+    },
+    {
+     "claim": "All developed software must be publicly released through an EU controlled repository under open source licences.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EuroHPC call page and launch post"
+    },
+    {
+     "claim": "You know, or can reach, one European team that can join or lead an AI Factories consortium.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by sending this EuroHPC call to one European consortium that can lead a proposal.",
+     "source": "B",
+     "information": "3",
+     "source_name": "EuroHPC call page and launch post"
+    }
+   ]
+  },
+  {
+   "title": "Run Grafana Gavel-1 Flash on one 24 GB GPU and sell private agent session grading",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Grafana Labs released Gavel-1 Flash in December 2026 under Apache 2.0. The 4.67B judge reads one captured agent session and returns fail, partial, and pass probabilities, and it writes no text. It was fine-tuned from a Perplexity decider on a Qwen3.5-4B backbone, so the base training corpus and code stay closed and this is open weights, a subset of open source, not fully open source. The card names the floor plainly: Python 3.12 or later and a CUDA GPU with 24 GB, about 18 GiB at full 32,768 token context. The larger 27B Gavel-1 is not open weights, so you use Flash only. Grafana warns it passes 27 percent of bad sessions and its probabilities are not calibrated for your traffic, so you sell session grading and review triage with thresholds you set on your own labelled sessions, never a standalone gate.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Gavel-1 Flash on one 24 GB GPU and grading labelled sessions for one paying client.",
+   "confidence": "high, based on the Gavel-1 Flash model card for the Apache 2.0 license, the 24 GB floor, and the bad session pass rate",
+   "impacts": {
+    "Financial": "You earn from private session grading. You keep client sessions off closed judges.",
+    "Social": "You build bridging ties with agent teams. You show open weights tooling in public.",
+    "Health": "You review only flagged sessions. You keep evenings bounded by your sample.",
+    "Moral": "You defend open weights people can inspect. You name the subset limit plainly."
+   },
+   "sourced_from": "Gavel-1 Flash model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/grafanalabs/gavel-1-flash",
+    "label": "Gavel-1 Flash model card"
+   },
+   "url": "https://huggingface.co/grafanalabs/gavel-1-flash",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays you to grade agent sessions and triage human review with Gavel-1 Flash.",
+    "Your labelled sample shows the judge misses too much on client traffic, and you keep it as an internal demo."
+   ],
+   "diagnostic_evidence": "A paid pilot grading real sessions supports the first hypothesis. A labelled sample with a bad session pass rate you cannot accept supports the second.",
+   "assumptions": [
+    {
+     "text": "You have, or can rent, one CUDA GPU with 24 GB and can get labelled agent sessions from a client.",
+     "test": "You grade one labelled sample and measure missed failures before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Gavel-1 Flash runs on your 24 GB GPU",
+    "You grade one labelled session sample",
+    "One client starts a paid grading pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private session grading. Clients pass: move to Share and publish your threshold notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Gavel-1 Flash is a 4.67B judge under Apache 2.0 that returns fail, partial, and pass probabilities and writes no text."
+    },
+    {
+     "type": "fact",
+     "text": "The card requires Python 3.12 or later and a CUDA GPU with 24 GB, about 18 GiB at full 32,768 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The card warns the judge passes 27 percent of bad sessions and is not a standalone pass or fail gate."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the Qwen3.5 base training corpus and code are not released."
+    },
+    {
+     "type": "assumption",
+     "text": "You have, or can rent, one CUDA GPU with 24 GB and can get labelled agent sessions from a client."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Gavel-1 Flash on one 24 GB GPU and grading labelled sessions for one paying client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Gavel-1 Flash is a 4.67B judge under Apache 2.0 that returns fail, partial, and pass probabilities and writes no text.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Gavel-1 Flash model card"
+    },
+    {
+     "claim": "The card requires Python 3.12 or later and a CUDA GPU with 24 GB, about 18 GiB at full 32,768 token context.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Gavel-1 Flash model card"
+    },
+    {
+     "claim": "The card warns the judge passes 27 percent of bad sessions and is not a standalone pass or fail gate.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Gavel-1 Flash model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the Qwen3.5 base training corpus and code are not released.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Gavel-1 Flash model card"
+    },
+    {
+     "claim": "You have, or can rent, one CUDA GPU with 24 GB and can get labelled agent sessions from a client.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Gavel-1 Flash on one 24 GB GPU and grading labelled sessions for one paying client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Gavel-1 Flash model card"
+    }
+   ]
+  },
+  {
+   "title": "Run SAMTok-v2-2B on your own GPU and sell private photo region labeling and cutouts",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "SAMTok-v2-2B landed December 11, 2026 under Apache 2.0, built on a Qwen3.5-2B base, so the base training corpus and code stay closed and this is open weights, a subset of open source, not fully open source. It represents each object as two tokens and decodes them to a pixel mask, covering referring segmentation, dense grounded captioning, region understanding, and general visual questions. You need Python 3.10 or later, PyTorch matching your CUDA driver, transformers 5.6 or later, and the separate SAMTok-v2-Tokenizer checkpoint. The card states use of the base Qwen models and SAM 2.1 weights stays under their respective licenses, so you check those terms before you redistribute anything. You sell private region labeling and cutouts for inventory, listing, and inspection photos that never leave your machine.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running SAMTok-v2-2B with its tokenizer and labeling photos for one paying client.",
+   "confidence": "medium, based on the SAMTok-v2-2B model card for the Apache 2.0 license, the Qwen3.5 base, and the tokenizer requirement; the card states no memory floor",
+   "impacts": {
+    "Financial": "You earn from private region labeling. You keep client photos off closed services.",
+    "Social": "You build bridging ties with sellers and inspectors. You show open weights tooling in public.",
+    "Health": "You keep labeling batches on your schedule. You review masks instead of hand tracing.",
+    "Moral": "You defend open weights people can inspect. You name the subset limit plainly."
+   },
+   "sourced_from": "SAMTok-v2-2B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/MSALabPKU/SAMTok-v2-2B",
+    "label": "SAMTok-v2-2B model card"
+   },
+   "url": "https://huggingface.co/MSALabPKU/SAMTok-v2-2B",
+   "links": [
+    {
+     "label": "Get the SAMTok-v2 tokenizer checkpoint",
+     "url": "https://huggingface.co/MSALabPKU/SAMTok-v2-Tokenizer"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays you to label regions and cut out objects in private photos with SAMTok-v2-2B.",
+    "Mask quality on client photos needs too much hand fixing, and you keep the setup as a public demo."
+   ],
+   "diagnostic_evidence": "A paid batch with masks the client accepts supports the first hypothesis. A test batch needing heavy hand fixing supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a CUDA GPU that runs the 2B model and tokenizer, and you can judge mask quality yourself.",
+     "test": "You label twenty real client style photos and grade every mask before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "SAMTok-v2-2B and its tokenizer run on your GPU",
+    "Masks pass on twenty real photos",
+    "One client starts a paid labeling batch"
+   ],
+   "reroute_if": "A batch pays: stay Exploit and sell the private region labeling. Clients pass: move to Share and publish your mask quality notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SAMTok-v2-2B is built on Qwen3.5-2B and released under Apache 2.0, with base Qwen and SAM 2.1 weights under their respective licenses."
+    },
+    {
+     "type": "fact",
+     "text": "The model represents each object as two tokens decoded to a pixel mask and needs the separate SAMTok-v2-Tokenizer checkpoint."
+    },
+    {
+     "type": "fact",
+     "text": "The card requires Python 3.10 or later, PyTorch matching your CUDA driver, and transformers 5.6 or later."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the Qwen3.5 base training corpus and code are not released."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a CUDA GPU that runs the 2B model and tokenizer, and you can judge mask quality yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running SAMTok-v2-2B with its tokenizer and labeling photos for one paying client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SAMTok-v2-2B is built on Qwen3.5-2B and released under Apache 2.0, with base Qwen and SAM 2.1 weights under their respective licenses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "The model represents each object as two tokens decoded to a pixel mask and needs the separate SAMTok-v2-Tokenizer checkpoint.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "The card requires Python 3.10 or later, PyTorch matching your CUDA driver, and transformers 5.6 or later.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the Qwen3.5 base training corpus and code are not released.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "You have a CUDA GPU that runs the 2B model and tokenizer, and you can judge mask quality yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running SAMTok-v2-2B with its tokenizer and labeling photos for one paying client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SAMTok-v2-2B model card"
+    }
+   ]
+  },
+  {
+   "title": "Do not build a paid 3D asset product on Dust weights: the library and data are open, the weights are noncommercial",
+   "decision": "Ignore",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Sandflow released Dust 2B, 4B, and 9B on December 15, 2026. Each model writes a Python program that builds a 3D asset from images or a sentence, fine-tuned from Qwen3.5 bases. The split is the trap: the weights sit on Hugging Face under CC BY-NC 4.0, which bars commercial use, while the Sand3D library is open source under Apache 2.0 and its 116,151 program datasets sit under CC BY 4.0. The open library and data make the release look fully commercial, but a paid product on the weights is not permitted as released. You skip the paid build, use the open library and data with a model you can sell, and watch for a commercial license or a fully open release.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Dust weights product and picking an open library path you can sell.",
+   "confidence": "high, based on the Sandflow Dust press page for the CC BY-NC 4.0 weights, the Apache 2.0 library, and the CC BY 4.0 datasets",
+   "impacts": {
+    "Financial": "You keep your money and time for a 3D path you can legally sell. You avoid building a product on weights that bar commercial use.",
+    "Social": "You build bridging ties by warning other builders about the license split. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "Sandflow Dust press page",
+   "evidence": {
+    "primary": true,
+    "url": "https://sandflow.ai/press/dust-9b/",
+    "label": "Sandflow Dust press page"
+   },
+   "url": "https://sandflow.ai/press/dust-9b/",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "Sandflow offers a commercial license or a fully open weights release, and a paid 3D product becomes clean.",
+    "The weights stay CC BY-NC 4.0, and paid products on them stay barred as released."
+   ],
+   "diagnostic_evidence": "A Sandflow commercial license announcement supports the first hypothesis. The weights page still showing CC BY-NC 4.0 supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell 3D asset generation and can pick a different model for the paid path.",
+     "test": "You name one sellable model to pair with the open Sand3D library before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Sandflow announces a commercial Dust license",
+    "Dust weights move to a commercial friendly license",
+    "A fully open 3D program model ships"
+   ],
+   "reroute_if": "A commercial or fully open release lands: move to Exploit and build the paid 3D service. The weights stay noncommercial: stay Ignore and use only the open library and data.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Dust 2B, 4B, and 9B weights are released under CC BY-NC 4.0, which bars commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "The Sand3D library is open source under Apache 2.0 and its 116,151 program datasets are released under CC BY 4.0."
+    },
+    {
+     "type": "fact",
+     "text": "The Dust models are fine-tuned from Qwen3.5 base models and write a Python program that builds a 3D asset."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell 3D asset generation and can pick a different model for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Dust weights product and picking an open library path you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Dust 2B, 4B, and 9B weights are released under CC BY-NC 4.0, which bars commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sandflow Dust press page"
+    },
+    {
+     "claim": "The Sand3D library is open source under Apache 2.0 and its 116,151 program datasets are released under CC BY 4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sandflow Dust press page"
+    },
+    {
+     "claim": "The Dust models are fine-tuned from Qwen3.5 base models and write a Python program that builds a 3D asset.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sandflow Dust press page"
+    },
+    {
+     "claim": "You were tempted to sell 3D asset generation and can pick a different model for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Dust weights product and picking an open library path you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Sandflow Dust press page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
