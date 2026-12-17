@@ -25118,6 +25118,335 @@
      "source_name": "analyst judgment based on Base Labs Fellowship application page"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Install Helix AI on a client machine and sell a private document workspace they own",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Helix AI is an open source workspace under AGPL-3.0. It runs local models and gives a team chat over its own documents, agents, coding help, and fine-tuning. It installs a model sized to the machine, and 16 GB of memory is recommended. It runs on macOS, Windows, and Linux, or on a team server with Docker. The tradeoff is copyleft: you read the AGPL network clause before you offer a modified hosted version. You sell install, knowledge base loading, and support to a firm that wants its documents at home.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by installing Helix AI and loading one client knowledge base.",
+   "confidence": "medium, based on the Helix AI repository for the AGPL-3.0 license, local model install, and Docker server path, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell setup and support for a workspace the client owns outright. You keep the install playbook, so you price the next client from work you already did.",
+    "Social": "You show a working private workspace to firms that refuse cloud document chat. You build a bonding tie with operators who keep data at home.",
+    "Health": "You settle the install in one bounded session on one machine. You keep client documents off your own laptop while you work.",
+    "Moral": "You give a client AI tools they can read, change, and keep. You defend the right to run open source AI without a vendor account."
+   },
+   "sourced_from": "Helix AI repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/medhiclb/HelixAI",
+    "label": "repository"
+   },
+   "url": "https://github.com/medhiclb/HelixAI/releases",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A local firm pays for a private document workspace on its own machines.",
+    "Clients stay with cloud document chat and decline the install."
+   ],
+   "diagnostic_evidence": "A paid install with a loaded knowledge base supports the first hypothesis. Replies naming cloud convenience support the second.",
+   "assumptions": [
+    {
+     "text": "You have one client who wants documents to stay on their own machines.",
+     "test": "You name the client and their document set before you quote the install.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Releases keep the AGPL-3.0 license",
+    "A client accepts a document chat demo",
+    "The local model answers from cited passages in your test"
+   ],
+   "reroute_if": "The license tightens: move to Ignore for new installs. A client pays for setup: stay Exploit and sell the playbook again. Installs keep failing on client machines: move to Ensure and wait for a steadier release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Helix AI is an open source workspace under AGPL-3.0 with local models, document chat, agents, and fine-tuning."
+    },
+    {
+     "type": "fact",
+     "text": "Helix AI installs a local model sized to the machine, and 16 GB of memory is recommended."
+    },
+    {
+     "type": "fact",
+     "text": "Helix AI runs on macOS, Windows, and Linux, or on a team server with Docker."
+    },
+    {
+     "type": "judgment",
+     "text": "A private workspace a client owns is a sellable setup for a small operator."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one client who wants documents to stay on their own machines."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by installing Helix AI and loading one client knowledge base."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Helix AI is an open source workspace under AGPL-3.0 with local models, document chat, agents, and fine-tuning.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Helix AI repository"
+    },
+    {
+     "claim": "Helix AI installs a local model sized to the machine, and 16 GB of memory is recommended.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Helix AI repository"
+    },
+    {
+     "claim": "Helix AI runs on macOS, Windows, and Linux, or on a team server with Docker.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Helix AI repository"
+    },
+    {
+     "claim": "A private workspace a client owns is a sellable setup for a small operator.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Helix AI repository"
+    },
+    {
+     "claim": "You have one client who wants documents to stay on their own machines.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by installing Helix AI and loading one client knowledge base.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Helix AI repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Apply for a FUTO microgrant of $1,000 to $5,000 for your open source AI project",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "FUTO funds projects challenging the tech oligopoly, and applications are now open. FUTO offers one-time microgrants of $1,000 to $5,000 for small or early-stage projects. FUTO says many microgrants start as unsolicited employee recommendations, so you treat the application as a low-cost shot, not a plan. You apply with one local open source AI tool a user owns and runs. You name the exact work the grant pays for.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter by winning a FUTO microgrant for your open source AI project.",
+   "confidence": "medium, based on the FUTO grants page for the microgrant range, open applications, and recommendation path",
+   "impacts": {
+    "Financial": "You win $1,000 to $5,000 in grant money for named open source work. You spend it on the one release you named in the application.",
+    "Social": "You put your project in front of a funder that backs user-owned software. You build a bridging tie to builders who ship outside the big platforms.",
+    "Health": "You write one bounded application instead of chasing paid gigs for a month. You keep your evenings while FUTO decides.",
+    "Moral": "You fund work anyone can read, run, and keep. You defend the right to create open source AI with money pointed at independence."
+   },
+   "sourced_from": "FUTO grants page",
+   "evidence": {
+    "primary": true,
+    "url": "https://futo.tech/grants",
+    "label": "grants page"
+   },
+   "url": "https://futo.tech/grants",
+   "question_type": "estimative",
+   "hypotheses": [
+    "FUTO funds your small open source AI project with a microgrant.",
+    "FUTO passes, and the application costs you one short writing session."
+   ],
+   "diagnostic_evidence": "A grant offer from FUTO supports the first hypothesis. Silence past one quarter supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one small open source AI project ready to describe in an application.",
+     "test": "You name the project and the exact work before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Applications stay open on the FUTO grants page",
+    "Microgrants stay at $1,000 to $5,000",
+    "FUTO announces new microgrant recipients"
+   ],
+   "reroute_if": "FUTO funds your project: stay Exploit and ship the named work in public. Applications close: move to Ignore until they reopen. The microgrant range drops: rerun the numbers before you apply again.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "FUTO offers one-time microgrants of $1,000 to $5,000 for small or early-stage projects."
+    },
+    {
+     "type": "fact",
+     "text": "FUTO says applications are now open for projects challenging the tech oligopoly."
+    },
+    {
+     "type": "fact",
+     "text": "FUTO says many microgrants start as unsolicited employee recommendations."
+    },
+    {
+     "type": "judgment",
+     "text": "A local open source AI tool a user owns fits the microgrant size and mission."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one small open source AI project ready to describe in an application."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter by winning a FUTO microgrant for your open source AI project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "FUTO offers one-time microgrants of $1,000 to $5,000 for small or early-stage projects.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FUTO grants page"
+    },
+    {
+     "claim": "FUTO says applications are now open for projects challenging the tech oligopoly.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FUTO grants page"
+    },
+    {
+     "claim": "FUTO says many microgrants start as unsolicited employee recommendations.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FUTO grants page"
+    },
+    {
+     "claim": "A local open source AI tool a user owns fits the microgrant size and mission.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on FUTO grants page"
+    },
+    {
+     "claim": "You have one small open source AI project ready to describe in an application.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter by winning a FUTO microgrant for your open source AI project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on FUTO grants page"
+    }
+   ],
+   "money": {
+    "kind": "grant",
+    "amount_usd": 5000
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Claim $100 in AMD Developer Cloud credits and test a large open model on an MI300X",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "AMD offers a complimentary $100 in Developer Cloud credits to qualified developers who join the AMD AI Developer Program. The credits expire 30 days after deposit and apply only to Instinct MI300X GPUs. One MI300X carries 192 GB of GPU memory, so you test a large open model you cannot fit at home. AMD says you own the rights to the work you perform. You plan the test before you claim the credit, then you destroy the instance when you finish so charges stop.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by claiming the $100 AMD credit and running one open model test on an MI300X.",
+   "confidence": "medium, based on the AMD Developer Cloud page for the $100 credit, 30-day expiry, and MI300X terms, with approval at AMD discretion",
+   "impacts": {
+    "Financial": "You save $100 in GPU rental while you prove a large open model runs. You sell the tested setup to a client with the numbers already in hand.",
+    "Social": "You show MI300X results to builders who only know one GPU vendor. You build a bridging tie with open-source contributors on AMD hardware.",
+    "Health": "You run one planned test inside a 30-day window instead of renting by the month. You destroy the instance and stop watching a meter.",
+    "Moral": "You prove open models run well on more than one vendor stack. You defend the right to run open source AI on hardware you choose."
+   },
+   "sourced_from": "AMD Developer Cloud page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+    "label": "developer cloud page"
+   },
+   "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+   "question_type": "estimative",
+   "hypotheses": [
+    "AMD approves your credit and your open model test finishes inside 30 days.",
+    "AMD declines the credit, or the window closes before your test runs."
+   ],
+   "diagnostic_evidence": "A deposited credit and finished test results support the first hypothesis. A declined application supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one open model test ready to run inside the 30-day credit window.",
+     "test": "You write the test plan and model choice before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The $100 credit stays on the AMD page",
+    "Credits keep the 30-day expiry",
+    "Your test model loads on one MI300X"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. AMD ends the credit: move to Ignore. Approval stalls past your test window: move to Ensure and reapply with a sharper use case.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AMD offers a complimentary $100 in Developer Cloud credits to qualified developers who join the AMD AI Developer Program."
+    },
+    {
+     "type": "fact",
+     "text": "AMD credits expire 30 days after deposit and apply only to Instinct MI300X GPUs."
+    },
+    {
+     "type": "fact",
+     "text": "AMD says the cloud is intended for independent developers and open-source project contributors."
+    },
+    {
+     "type": "judgment",
+     "text": "One MI300X with 192 GB of GPU memory lets you test a large open model you cannot fit at home."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one open model test ready to run inside the 30-day credit window."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by claiming the $100 AMD credit and running one open model test on an MI300X."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AMD offers a complimentary $100 in Developer Cloud credits to qualified developers who join the AMD AI Developer Program.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AMD Developer Cloud page"
+    },
+    {
+     "claim": "AMD credits expire 30 days after deposit and apply only to Instinct MI300X GPUs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AMD Developer Cloud page"
+    },
+    {
+     "claim": "AMD says the cloud is intended for independent developers and open-source project contributors.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AMD Developer Cloud page"
+    },
+    {
+     "claim": "One MI300X with 192 GB of GPU memory lets you test a large open model you cannot fit at home.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on AMD Developer Cloud page"
+    },
+    {
+     "claim": "You have one open model test ready to run inside the 30-day credit window.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by claiming the $100 AMD credit and running one open model test on an MI300X.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on AMD Developer Cloud page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 100
+   }
   }
  ],
  "capital_definitions": {
