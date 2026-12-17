@@ -27206,6 +27206,498 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Run Boole-4B on one GPU and sell private ticket routing with probabilities",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "wshobson released Boole-4B on December 15, 2026 under Apache-2.0. Boole-4B takes a text or JSON state plus typed questions and returns a probability for every allowed answer. Boole-4B writes no text. The weights take about 8 GB in bfloat16 and need one CUDA device plus the bundled inference code. The card lists 497 public training sources with licenses. The training rows and training code stay unreleased, so Boole-4B is open weights, not 7/7 rebuildable open source. You run Boole-4B on your own GPU, you route one support team tickets with probabilities they can inspect, and you sell the private setup with no per-call decision fee.",
+   "url": "https://huggingface.co/wshobson/Boole-4B",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/wshobson/Boole-4B",
+    "label": "Boole-4B model card"
+   },
+   "sourced_from": "Boole-4B model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Boole-4B on one GPU and showing private ticket routing to one support team.",
+   "confidence": "medium, based on the Boole-4B model card for license, size, and limits, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one support team buys private ticket routing from you. You keep the margin a per-call decision API would take.",
+    "Social": "You meet support leads who need routing they can inspect. You build bridging ties with operations teams outside your current circle.",
+    "Health": "You test routing on sample tickets before the sales call. You keep your evenings free from hand sorting demo tickets.",
+    "Moral": "You put an inspectable open weights model inside the buyer walls. You defend distribution by shipping weights the buyer keeps."
+   },
+   "hypotheses": [
+    "One support team pays you for private Boole-4B ticket routing.",
+    "Support teams keep their current routing and you keep Boole-4B as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one support team that pays for private ticket routing.",
+     "test": "You show live routing on sample tickets to one support lead.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Boole-4B answers one routing question on your GPU",
+    "One support lead watches a live demo",
+    "One support team asks your setup price"
+   ],
+   "reroute_if": "One support team signs: stay Exploit and sell the same setup to the next team. No support lead takes a demo by 2027-02-17: move to Ignore and stop selling Boole-4B routing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Boole-4B is a 4.2 billion parameter decision model under Apache-2.0, about 8 GB in bfloat16, and it returns a probability for every allowed answer from one forward pass."
+    },
+    {
+     "type": "fact",
+     "text": "Boole-4B needs its bundled inference code and one CUDA device, and no vLLM, llama.cpp, GGUF, or Ollama build is provided."
+    },
+    {
+     "type": "fact",
+     "text": "The Boole-4B card lists 497 public training sources with licenses, and the training rows and training code are not released, so Boole-4B is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one support team that pays for private ticket routing."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Boole-4B on one GPU and showing private ticket routing to one support team."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Boole-4B is a 4.2 billion parameter decision model under Apache-2.0, about 8 GB in bfloat16, and it returns a probability for every allowed answer from one forward pass.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Boole-4B model card"
+    },
+    {
+     "claim": "Boole-4B needs its bundled inference code and one CUDA device, and no vLLM, llama.cpp, GGUF, or Ollama build is provided.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Boole-4B model card"
+    },
+    {
+     "claim": "The Boole-4B card lists 497 public training sources with licenses, and the training rows and training code are not released, so Boole-4B is open weights, not 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Boole-4B model card"
+    },
+    {
+     "claim": "You can reach one support team that pays for private ticket routing.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Boole-4B on one GPU and showing private ticket routing to one support team.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Run Kanaria on CPU and sell private Japanese transcription",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Parakeet Inc. released Kanaria v1.0 for Japanese speech recognition. The weights, including the ONNX exports, carry the Apache License 2.0. Kanaria has about 262 million parameters and transcribes single utterances on CPU with no GPU. The card reports a CPU real-time factor of 0.016 with greedy decoding. The card names about 44,300 hours of public Japanese training speech. No training code or exact recipe is released, so Kanaria is open weights, not 7/7 rebuildable open source. You run Kanaria on a buyer machine, you transcribe Japanese recordings inside their walls, and you sell the private setup to a clinic, law office, or call center that cannot send recordings out.",
+   "url": "https://huggingface.co/Parakeet-Inc/kanaria",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Parakeet-Inc/kanaria",
+    "label": "Kanaria model card"
+   },
+   "sourced_from": "Kanaria model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Kanaria on CPU and showing private Japanese transcription to one buyer.",
+   "confidence": "medium, based on the Kanaria model card for license, speed, and data sources, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private Japanese transcription. You charge for the setup instead of renting a cloud speech API by the minute.",
+    "Social": "You meet clinic, law office, and call center staff who handle Japanese recordings. You build bridging ties with buyers in a market you do not yet serve.",
+    "Health": "You test transcription on sample audio before the sales call. You keep your evenings free from manual transcript cleanup.",
+    "Moral": "You keep Japanese recordings on the buyer machine with weights they keep. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private Kanaria transcription.",
+    "Buyers keep cloud speech APIs and you keep Kanaria as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer who handles Japanese recordings that cannot leave their building.",
+     "test": "You transcribe one sample recording in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Kanaria transcribes one Japanese utterance on your CPU",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling Kanaria transcription.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kanaria v1.0 is a Japanese speech recognition model with about 262 million parameters, and its weights including ONNX exports carry the Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "Kanaria v1.0 transcribes single utterances on CPU, and the card reports a CPU real-time factor of 0.016 with greedy decoding on four P-cores of an Intel Core i9-12900K."
+    },
+    {
+     "type": "fact",
+     "text": "The Kanaria card names about 44,300 hours of public Japanese training speech, and no training code or exact recipe is released, so Kanaria is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer who handles Japanese recordings that cannot leave their building."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Kanaria on CPU and showing private Japanese transcription to one buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kanaria v1.0 is a Japanese speech recognition model with about 262 million parameters, and its weights including ONNX exports carry the Apache License 2.0.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Kanaria model card"
+    },
+    {
+     "claim": "Kanaria v1.0 transcribes single utterances on CPU, and the card reports a CPU real-time factor of 0.016 with greedy decoding on four P-cores of an Intel Core i9-12900K.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Kanaria model card"
+    },
+    {
+     "claim": "The Kanaria card names about 44,300 hours of public Japanese training speech, and no training code or exact recipe is released, so Kanaria is open weights, not 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Kanaria model card"
+    },
+    {
+     "claim": "You can reach one buyer who handles Japanese recordings that cannot leave their building.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Kanaria on CPU and showing private Japanese transcription to one buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Enter the Fireworks buildathon by December 20 on the open-weight-only option",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Fireworks runs its Ultra-fast Buildathon from December 14 to 20, 2026. Submissions close Sunday, December 20, 2026 at 8:59 PM Pacific. The rules let you choose the Fireworks-hosted open-weight-only option. You choose that option, you build one working project on a named open weights model, and you refuse the mixed open and closed route. The rules require a public GitHub repository, a demo video with a human speaker, and private Nexus usage screenshots. The rules publish no award values or allocation yet, so you count no prize money from this card. You register today, you build in public, and you submit before the deadline.",
+   "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
+   "evidence": {
+    "primary": true,
+    "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
+    "label": "Fireworks buildathon official rules"
+   },
+   "sourced_from": "Fireworks buildathon official rules",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by submitting one open-weight-only project before submissions close on December 20, 2026.",
+   "confidence": "medium, based on the official rules for dates, the open-weight-only option, and submission materials, with registration approval and award values still open",
+   "impacts": {
+    "Financial": "You gain a public project you can sell as private setup work after judging. You gain any prize Fireworks publishes and awards you, and you count no prize money before Fireworks publishes award values.",
+    "Social": "You meet builders who chose the open-weight-only option with you. You build bridging ties with judges and builders who see your public repository.",
+    "Health": "You scope one small project you can finish by December 20. You protect your sleep by cutting features instead of pulling an all-nighter.",
+    "Moral": "You show judges a working project built only on open weights. You defend open distribution by proving builders choose it when given the choice."
+   },
+   "hypotheses": [
+    "You submit one open-weight-only project before December 20, 2026 and judges review it.",
+    "Registration, time, or materials block your submission before the deadline."
+   ],
+   "diagnostic_evidence": "A submission confirmation supports the first hypothesis. A closed deadline with no confirmation supports the second.",
+   "assumptions": [
+    {
+     "text": "You can register, get approval, and build one working project before December 20, 2026.",
+     "test": "You register today and confirm approval before you build.",
+     "review_date": "2026-12-20"
+    }
+   ],
+   "indicators": [
+    "Fireworks approves your registration",
+    "Your public repository runs the project",
+    "You submit before December 20, 2026 at 8:59 PM Pacific"
+   ],
+   "reroute_if": "You submit on time: stay Exploit through judging, then sell the project as private setup work. You miss the deadline: move to Ignore for this buildathon and keep the repository public.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Fireworks Ultra-fast Buildathon runs December 14 to 20, 2026, and submissions close Sunday, December 20, 2026 at 8:59 PM Pacific."
+    },
+    {
+     "type": "fact",
+     "text": "The buildathon rules let you choose the Fireworks-hosted open-weight-only option instead of Nexus Auto with open and closed models."
+    },
+    {
+     "type": "fact",
+     "text": "The buildathon rules require a public GitHub repository, a demo video with a human speaker, and private Nexus usage screenshots, and the rules publish no award values or allocation yet."
+    },
+    {
+     "type": "assumption",
+     "text": "You can register, get approval, and build one working project before December 20, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step by submitting one open-weight-only project before submissions close on December 20, 2026."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Fireworks Ultra-fast Buildathon runs December 14 to 20, 2026, and submissions close Sunday, December 20, 2026 at 8:59 PM Pacific.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fireworks buildathon official rules"
+    },
+    {
+     "claim": "The buildathon rules let you choose the Fireworks-hosted open-weight-only option instead of Nexus Auto with open and closed models.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fireworks buildathon official rules"
+    },
+    {
+     "claim": "The buildathon rules require a public GitHub repository, a demo video with a human speaker, and private Nexus usage screenshots, and the rules publish no award values or allocation yet.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fireworks buildathon official rules"
+    },
+    {
+     "claim": "You can register, get approval, and build one working project before December 20, 2026.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step by submitting one open-weight-only project before submissions close on December 20, 2026.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Apply for $5,000 in Super Protocol credits to fine-tune one fully open model on data that cannot leave",
+   "decision": "Exploit",
+   "openness": "both",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Super Protocol offers early-stage teams $5,000 in credits, valid 12 months, at 0% equity. The credits cover confidential GPU-hours, Confidential Router tokens, and Marketplace apps. Super Protocol takes pre-seed to Series A teams building AI on sensitive data such as patient records, financial transactions, and legal documents. You apply with one named fully open model, you spend the credits fine-tuning and serving that model inside the confidential environment, and you keep the weights downloadable. The credits pay a compute bill, not you.",
+   "url": "https://www.superprotocol.com/developers/startups",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.superprotocol.com/developers/startups",
+    "label": "Super Protocol startup program page"
+   },
+   "sourced_from": "Super Protocol startup program page",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by 2027-02-17 by winning Super Protocol credits and fine-tuning one fully open model on data that cannot leave.",
+   "confidence": "medium, based on the Super Protocol startup program page for amount, gates, and validity, with acceptance left to Super Protocol",
+   "impacts": {
+    "Financial": "You fine-tune and serve one fully open model on $5,000 in credits instead of your own budget. You sell the resulting private setup to buyers with sensitive data.",
+    "Social": "You meet Super Protocol engineers during onboarding and launch. You build bridging ties with regulated buyers who need confidential compute proof.",
+    "Health": "You run long fine-tuning jobs on credited hardware instead of your home machine. You keep your evenings free from babysitting a local training run.",
+    "Moral": "You fine-tune a fully open model on data that cannot leave and keep the weights downloadable. You defend distribution by pairing open weights with sealed data handling."
+   },
+   "hypotheses": [
+    "Super Protocol accepts you and credits land in your console.",
+    "Super Protocol declines and you fine-tune a smaller open model on hardware you own."
+   ],
+   "diagnostic_evidence": "Credits in your console support the first hypothesis. A decline notice supports the second.",
+   "assumptions": [
+    {
+     "text": "You qualify as an early-stage team building AI on sensitive data and Super Protocol accepts your application.",
+     "test": "You apply with one named fully open model and one sensitive-data use case.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Super Protocol answers your application",
+    "Credits land in your console",
+    "Your fine-tuned open model serves one private endpoint"
+   ],
+   "reroute_if": "Super Protocol accepts you: stay Exploit and spend the credits on the named open model. Super Protocol declines: move to Ensure and fine-tune a smaller open model on hardware you own.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Super Protocol offers pre-seed to Series A teams $5,000 in credits for confidential GPU-hours, Confidential Router tokens, and Marketplace apps, valid 12 months at 0% equity."
+    },
+    {
+     "type": "fact",
+     "text": "Super Protocol names fine-tuning on patient notes and inference on open weights models such as GPT-OSS 120B and DeepSeek-R1 in its startup program examples."
+    },
+    {
+     "type": "assumption",
+     "text": "You qualify as an early-stage team building AI on sensitive data and Super Protocol accepts your application."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step by 2027-02-17 by winning Super Protocol credits and fine-tuning one fully open model on data that cannot leave."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Super Protocol offers pre-seed to Series A teams $5,000 in credits for confidential GPU-hours, Confidential Router tokens, and Marketplace apps, valid 12 months at 0% equity.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Super Protocol startup program page"
+    },
+    {
+     "claim": "Super Protocol names fine-tuning on patient notes and inference on open weights models such as GPT-OSS 120B and DeepSeek-R1 in its startup program examples.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Super Protocol startup program page"
+    },
+    {
+     "claim": "You qualify as an early-stage team building AI on sensitive data and Super Protocol accepts your application.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step by 2027-02-17 by winning Super Protocol credits and fine-tuning one fully open model on data that cannot leave.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 5000
+   },
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Ask California to exempt open model releases from emergency shutdown guidance",
+   "decision": "Ensure",
+   "openness": "both",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "review": "Not yet reviewed",
+   "featured": true,
+   "question_type": "warning",
+   "why": "Governor Newsom issued an executive order on December 11, 2026. The order directs California agencies to establish guidelines for strong risk containment protocols, including an emergency shut-off procedure for rogue AI. The release says agencies prepare to implement new laws quickly while the Legislature weighs changes. The order binds agencies and creates no developer duty by itself. A shutdown protocol fits a hosted service a company can switch off. Downloaded open weights cannot be recalled, so a kill switch condition would block open release in practice. You act through OSAIDefense while agencies draft the guidance. You ask California to exempt open model releases from any shutdown duty and to punish harmful conduct, not publication.",
+   "url": "https://osaidefense.org/take-action/find-your-representatives/#california-shutdown-guidance",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "label": "Governor Newsom executive order release, December 11, 2026"
+   },
+   "sourced_from": "Governor Newsom executive order release",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step by 2027-01-17 by asking through OSAIDefense for an open release carve-out in the California shutdown guidance.",
+   "confidence": "medium, based on the governor release for the agency direction, with guidance text and comment routes still unpublished",
+   "impacts": {
+    "Financial": "You keep publishing and selling work on open models without building a recall switch you cannot operate. You spend your budget on building instead of shutdown compliance for downloaded weights.",
+    "Social": "You stand with builders who publish models anyone can download. You build a bonding tie with peers who watch California guidance together through OSAIDefense.",
+    "Health": "You settle your position in one short message this month. You keep your evenings free from California guidance news while agencies draft.",
+    "Moral": "You defend the right to publish open source AI without a kill switch condition. You ask California to punish harmful conduct, not publication."
+   },
+   "hypotheses": [
+    "California guidance exempts open model releases from shutdown duties.",
+    "California guidance treats a kill switch as a condition open publishers must meet."
+   ],
+   "diagnostic_evidence": "Guidance text exempting open releases supports the first hypothesis. Guidance text requiring recall or shutdown of downloaded weights supports the second.",
+   "assumptions": [
+    {
+     "text": "California agencies still shape the shutdown guidance and public input through OSAIDefense can reach the drafters.",
+     "test": "You check the OSAIDefense state campaign page before you write.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "California publishes draft shutdown guidance",
+    "OSAIDefense updates its state campaign",
+    "Guidance text mentions open source or open weights models"
+   ],
+   "reroute_if": "Guidance exempts open releases in writing: move to Share and send the clause to builders. Guidance requires a kill switch for open releases: stay Ensure and oppose that clause through OSAIDefense. Agencies drop the guidance: move to Ignore and stop tracking it.",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the state campaign at osaidefense.org",
+     "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/"
+    }
+   ],
+   "scripts": {
+    "Your California legislators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. California agencies now draft emergency shutdown guidance. Please exempt open model releases from any shutdown duty. Downloaded weights cannot be recalled. Punish harmful conduct, not publication. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Please make sure California shutdown guidance never requires a kill switch for publishing an open tool. Punish harmful conduct, not publication. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Governor Newsom issued an executive order on December 11, 2026 directing California agencies to establish guidelines for strong risk containment protocols, including an emergency shut-off procedure for rogue AI."
+    },
+    {
+     "type": "fact",
+     "text": "The governor release says agencies prepare capacity to implement new laws quickly while the Legislature weighs changes, and the release creates no developer duty by itself."
+    },
+    {
+     "type": "assumption",
+     "text": "California agencies still shape the shutdown guidance and public input through OSAIDefense can reach the drafters."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step by 2027-01-17 by asking through OSAIDefense for an open release carve-out in the California shutdown guidance."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Governor Newsom issued an executive order on December 11, 2026 directing California agencies to establish guidelines for strong risk containment protocols, including an emergency shut-off procedure for rogue AI.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Newsom executive order release"
+    },
+    {
+     "claim": "The governor release says agencies prepare capacity to implement new laws quickly while the Legislature weighs changes, and the release creates no developer duty by itself.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Newsom executive order release"
+    },
+    {
+     "claim": "California agencies still shape the shutdown guidance and public input through OSAIDefense can reach the drafters.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step by 2027-01-17 by asking through OSAIDefense for an open release carve-out in the California shutdown guidance.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17"
   }
  ],
  "capital_definitions": {
