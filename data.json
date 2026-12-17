@@ -15148,6 +15148,220 @@
      "source_name": "MoGe weights card"
     }
    ]
+  },
+  {
+   "title": "Run Loyal 6GB on a laptop and sell private local assistant setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant that runs on your own computer. The card licenses it under Apache 2.0, and it is built on Qwen3.8-27B, also Apache 2.0. This is open weights, a subset of open source: no training data release is stated, so you cannot rebuild it end to end, and the card calls this a first checkpoint while training continues. It earns its place over a fully open pick on size alone: a 27B class assistant fits next to your other apps on a laptop. It needs a patched llama.cpp build, not stock llama.cpp, and its benchmarks are maker reported. You install it for people who want an assistant that keeps their questions on their own machine, and you test it on their real tasks before you charge.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Loyal 6GB on your own laptop and passing a paid pilot test with one client.",
+   "confidence": "medium, based on the Loyal 6GB model card for the size, the Apache 2.0 license, and the patched llama.cpp run path, with maker benchmark claims still to test on your work",
+   "impacts": {
+    "Financial": "You sell local assistant setup and support to people who will not send their questions to a hosted model. You keep the fee and pay no per token bill.",
+    "Social": "You build bridging ties with privacy minded households and small firms outside your usual circle. You show a 27B class assistant running on an ordinary laptop.",
+    "Health": "You keep client questions on machines you control and skip hosted outage scrambles. You test at planned times and keep your nights calm.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You keep each client in control of their own machine and data."
+   },
+   "sourced_from": "Loyal 6GB model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "label": "Loyal 6GB model card"
+   },
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays for a private Loyal 6GB laptop setup after a pilot on real tasks.",
+    "Clients pass after your pilot, and you keep Loyal 6GB for your own local assistant work."
+   ],
+   "diagnostic_evidence": "A paid pilot supports the first hypothesis. Repeated passes after pilots on real tasks support the second.",
+   "assumptions": [
+    {
+     "text": "You own a laptop that can run a 6.16 GB model file and you can build the patched llama.cpp the card requires.",
+     "test": "You build the patched llama.cpp, run Loyal 6GB, and finish one real assistant task before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Loyal 6GB runs on your laptop at usable speed",
+    "One client passes a pilot on real tasks",
+    "One client pays for a setup"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the private setups. Clients pass: move to Share and publish your local run notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant on your own computer."
+    },
+    {
+     "type": "fact",
+     "text": "The card licenses Loyal 6GB under Apache 2.0 and states it is built on Qwen3.8-27B, also Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The card calls this a first checkpoint while training continues, and the file needs a patched llama.cpp build."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a laptop that can run a 6.16 GB model file and you can build the patched llama.cpp the card requires."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Loyal 6GB on your own laptop and passing a paid pilot test with one client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant on your own computer.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "The card licenses Loyal 6GB under Apache 2.0 and states it is built on Qwen3.8-27B, also Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "The card calls this a first checkpoint while training continues, and the file needs a patched llama.cpp build.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "You own a laptop that can run a 6.16 GB model file and you can build the patched llama.cpp the card requires.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Loyal 6GB on your own laptop and passing a paid pilot test with one client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Loyal 6GB model card"
+    }
+   ]
+  },
+  {
+   "title": "Host Perplexity Hydra 1 Flash and sell checked research reports",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Perplexity released Hydra 1 Flash weights under the MIT license on December 16, 2026. It is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for single agent and multi agent web research, with a Rust harness and CLI from Perplexity. This is open weights, a subset of open source: no training data release is stated on the card, so you cannot rebuild it end to end. It earns its place over a fully open pick on checked quality: independent Vals AI evaluations on the card rank it the top open weight model on Legal Research Bench v2 as of December 16, 2026. The weights are server class, so you rent GPU capacity or use a hosted endpoint, run the harness on client questions, and sell reports you check yourself before delivery.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running Hydra 1 Flash on rented or hosted capacity and selling one checked research report.",
+   "confidence": "medium, based on the Hydra 1 Flash model card for the MIT weights, the size, and the independent Vals AI results it reports, with your own report quality still to test",
+   "impacts": {
+    "Financial": "You sell checked research reports to firms that need sourced answers fast. You pay for GPU time only when a client question is running.",
+    "Social": "You build bridging ties with law, finance, and consulting teams outside your usual circle. You show open weights matching closed research tools on their questions.",
+    "Health": "You let agents do the long reading while you check the result at planned times. You skip all night manual research sprints.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You check every report yourself before a client relies on it."
+   },
+   "sourced_from": "Hydra 1 Flash model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "label": "Hydra 1 Flash model card"
+   },
+   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A firm pays for a checked Hydra 1 Flash research report after a trial question.",
+    "Firms pass after your trial, and you keep Hydra 1 Flash for your own research work."
+   ],
+   "diagnostic_evidence": "A paid report supports the first hypothesis. Repeated passes after trial questions support the second.",
+   "assumptions": [
+    {
+     "text": "You can rent or reach hosted GPU capacity for a 321B parameter model and you can judge research report quality yourself.",
+     "test": "You run one full research question end to end and check every source before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Hydra 1 Flash answers one research question end to end",
+    "One firm passes a trial question",
+    "One firm pays for a checked report"
+   ],
+   "reroute_if": "A firm pays: stay Exploit and sell the checked reports. Firms pass: move to Share and publish your harness run notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Hydra 1 Flash is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for web research."
+    },
+    {
+     "type": "fact",
+     "text": "The card licenses the Hydra 1 Flash weights under the MIT license and links a Rust harness and CLI from Perplexity."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports independent Vals AI evaluations ranking Hydra 1 Flash the top open weight model on Legal Research Bench v2 as of December 16, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent or reach hosted GPU capacity for a 321B parameter model and you can judge research report quality yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running Hydra 1 Flash on rented or hosted capacity and selling one checked research report."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Hydra 1 Flash is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for web research.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "The card licenses the Hydra 1 Flash weights under the MIT license and links a Rust harness and CLI from Perplexity.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "The card reports independent Vals AI evaluations ranking Hydra 1 Flash the top open weight model on Legal Research Bench v2 as of December 16, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "You can rent or reach hosted GPU capacity for a 321B parameter model and you can judge research report quality yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running Hydra 1 Flash on rented or hosted capacity and selling one checked research report.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Hydra 1 Flash model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
