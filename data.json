@@ -7585,6 +7585,445 @@
      "source_name": "Ai2 MolmoWeb 2 post"
     }
    ]
+  },
+  {
+   "title": "Oppose California SB 21, which bars large businesses from using any model without a state safety certification",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Senator Sakakihara introduced SB 21 on December 7, 2026. The bill bars a for-profit business with more than $25 million in annual gross revenue from using an AI model for commercial purposes unless the model has passed a qualifying safety review. An independent verification organization designated by the Government Operations Agency runs the review and checks whether refusal behavior was removed or weakened through weight changes, whether the model is designed for recursive self improvement, and whether its training data could facilitate catastrophic harms. A model update or modification triggers a new review, so every fine-tune you ship a large customer needs its own certification. Noncompliance carries a civil penalty of $1 million to $3 million per violation, and the bill is an urgency statute that takes effect immediately if two thirds of the legislature passes it. You contact your California senator and assemblymember through the Protect Open-Source Developers in Your Statehouse campaign and ask them to vote no.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+   "confidence": "high, based on the SB 21 bill text on leginfo.legislature.ca.gov for the revenue threshold, the review criteria, the update trigger, the penalty, and the urgency clause",
+   "impacts": {
+    "Financial": "You keep selling open model deployments to large California customers without a certification step on every model and every update. You spend your budget on building instead of paying a state designated reviewer.",
+    "Social": "You stand beside other open builders in the same statehouse fight. You build a bonding tie with integrators who sell to the same large customers.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep locally run open tools available for private health and school work.",
+    "Moral": "You defend creating, using, and distributing open source AI against a permission gate on use. You stand for inspecting a model yourself instead of asking a designated verifier first."
+   },
+   "sourced_from": "SB 21 bill text on leginfo.legislature.ca.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB21",
+    "label": "SB 21 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-21",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text protects commercial use of open models in plain words.",
+    "The certification gate advances, and large customers drop open deployments they cannot certify cheaply."
+   ],
+   "diagnostic_evidence": "Amended text naming open model use as protected supports the first hypothesis. A committee vote keeping the certification gate with no open protection supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, sell, host, or use open models that California law could reach through a large customer.",
+     "test": "You name one open model or customer deployment the bill could reach before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 21 gets a committee hearing date",
+    "Amendments name open source use",
+    "The certification gate and update trigger stay in the text"
+   ],
+   "reroute_if": "Text protects open model use: move to Share and send the language to other state builders. The bill dies in committee: move to Ignore and stop tracking it. The gate advances without protection: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 21 bars a business over $25 million in revenue from using any AI model commercially unless a state designated organization certifies it, and every model update needs a new review. That gate prices open models out of large customers while closed vendors absorb the cost. Please vote no on SB 21. Thank you.",
+    "California Assemblymember": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 21 bars a business over $25 million in revenue from using any AI model commercially unless a state designated organization certifies it, and every model update needs a new review. That gate prices open models out of large customers while closed vendors absorb the cost. Please vote no on SB 21. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that I can inspect and run myself. SB 21 would make larger businesses get state certification before using any AI model, again after every update. Please vote no on SB 21 so open tools stay available. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SB 21 bars a for-profit business with more than $25 million in annual gross revenue from using an AI model for commercial purposes unless the model has passed a qualifying safety review."
+    },
+    {
+     "type": "fact",
+     "text": "The review checks refusal behavior changes, recursive self improvement design, and training data that could facilitate catastrophic harms, and a model update or modification triggers a new review."
+    },
+    {
+     "type": "fact",
+     "text": "Noncompliance carries a civil penalty of $1 million to $3 million per violation, and the bill is an urgency statute needing a two thirds vote."
+    },
+    {
+     "type": "judgment",
+     "text": "A certification gate on every model and update prices open deployments out of large customers while closed vendors absorb the cost."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, sell, host, or use open models that California law could reach through a large customer."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SB 21 bars a for-profit business with more than $25 million in annual gross revenue from using an AI model for commercial purposes unless the model has passed a qualifying safety review.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 21 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "The review checks refusal behavior changes, recursive self improvement design, and training data that could facilitate catastrophic harms, and a model update or modification triggers a new review.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 21 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "Noncompliance carries a civil penalty of $1 million to $3 million per violation, and the bill is an urgency statute needing a two thirds vote.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 21 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "A certification gate on every model and update prices open deployments out of large customers while closed vendors absorb the cost.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SB 21 bill text"
+    },
+    {
+     "claim": "You build, sell, host, or use open models that California law could reach through a large customer.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the statehouse campaign page"
+    }
+   ]
+  },
+  {
+   "title": "Comment by February 16 so New York financial regulators hear how open source agents differ from proprietary ones",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The New York Department of Financial Services issued a request for information on consumer-facing agentic AI on December 3, 2026, addressed to regulated entities and interested stakeholders. Question 2 asks the extent to which consumers use open-source or open-weight agents versus proprietary agents for financial purposes. Question 24 asks how risks change based on whether the agentic system is proprietarily developed versus open source. The letter itself notes that open-source models let security researchers evaluate the code. You email one short answer by February 16, 2027 to innovation@dfs.ny.gov with the subject line Request for Information Regarding Agentic AI, and you state the auditability case in plain words: you can inspect the code and weights, run the agent on your own machine, and show a regulator exactly what it did. DFS says responses will inform potential supervisory and regulatory actions, so you put that record in before rules are written.",
+   "likelihood": "Very likely (about 90%) you can complete the Ensure step this month by emailing one short answer to DFS before February 16.",
+   "confidence": "high, based on the DFS industry letter for the questions, the deadline, the submission address, and the stated use of responses",
+   "impacts": {
+    "Financial": "You help keep consumer finance work open to small open deployments that a regulator can inspect. You win work where a client can show an examiner the exact code and weights you shipped.",
+    "Social": "You put your name beside builders who answer regulators with evidence. You build a bridging tie to finance readers who use DFS language.",
+    "Health": "You send one short email and close the tab. You keep your week for building instead of watching a comment docket.",
+    "Moral": "You defend creating, using, and distributing open source AI where money moves. You stand for agents anyone can inspect over agents nobody can check."
+   },
+   "sourced_from": "DFS industry letter, December 3, 2026",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+    "label": "DFS industry letter"
+   },
+   "url": "mailto:innovation@dfs.ny.gov",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "DFS writes supervisory expectations that judge controls and auditability, and open agents pass on evidence.",
+    "DFS writes expectations around a known corporate developer, and open agents carry extra burden by default."
+   ],
+   "diagnostic_evidence": "Guidance naming inspectable code and local control as strengths supports the first hypothesis. Guidance treating no corporate developer as a risk by itself supports the second.",
+   "assumptions": [
+    {
+     "text": "You build or sell open agent work that finance clients or consumers could use.",
+     "test": "You write three bullets naming one open agent use and one control you can show.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The response window closes February 16, 2027",
+    "DFS publishes guidance or supervisory expectations on agentic AI",
+    "Finance buyers cite DFS language in agent requirements"
+   ],
+   "reroute_if": "Guidance rewards auditable open agents: move to Share and send it to finance buyers you pitch. Guidance burdens open agents by default: stay Ensure and answer the next DFS step with other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DFS issued the request on December 3, 2026 to regulated entities and interested stakeholders, with responses due February 16, 2027 by email."
+    },
+    {
+     "type": "fact",
+     "text": "Question 2 asks about open-source or open-weight agent use versus proprietary, and question 24 asks how risks change for open source versus proprietary systems."
+    },
+    {
+     "type": "fact",
+     "text": "DFS says responses will inform potential supervisory and regulatory actions."
+    },
+    {
+     "type": "judgment",
+     "text": "A named answer on auditability helps rules judge controls instead of ownership model."
+    },
+    {
+     "type": "assumption",
+     "text": "You build or sell open agent work that finance clients or consumers could use."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ensure step this month by emailing one short answer to DFS before February 16."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DFS issued the request on December 3, 2026 to regulated entities and interested stakeholders, with responses due February 16, 2027 by email.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DFS industry letter"
+    },
+    {
+     "claim": "Question 2 asks about open-source or open-weight agent use versus proprietary, and question 24 asks how risks change for open source versus proprietary systems.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DFS industry letter"
+    },
+    {
+     "claim": "DFS says responses will inform potential supervisory and regulatory actions.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DFS industry letter"
+    },
+    {
+     "claim": "A named answer on auditability helps rules judge controls instead of ownership model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the DFS industry letter"
+    },
+    {
+     "claim": "You build or sell open agent work that finance clients or consumers could use.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ensure step this month by emailing one short answer to DFS before February 16.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the DFS industry letter"
+    }
+   ]
+  },
+  {
+   "title": "Fine-tune NVIDIA GR00T N1.7 on your robot demonstrations and sell the manipulation cell",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "NVIDIA released GR00T N1.7 as general availability, a vision-language-action model for robot manipulation. The code is Apache 2.0 and the weights use the NVIDIA Open Model License, and the repository states the release is fully commercially usable. The pretraining corpus is not released for a rebuild, so this is open weights plus open code, not fully open source. No fully open source model does this robot control job today, and that is the plain reason for the pick. Inference needs one GPU with 16 GB or more of memory, including Jetson AGX Thor or Orin and DGX Spark, and fine-tuning recommends 40 GB or more. The Cosmos-Reason2-2B backbone is gated, so you request access first. You record demonstrations for one repetitive task such as bin picking or kitting, convert them to the LeRobot format, fine-tune with launch_finetune.py, and validate on real hardware with safety controls before you sell the cell and support.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a robot, demonstrations, and a 40 GB class GPU for fine-tuning.",
+   "confidence": "high, based on the NVIDIA Isaac GR00T repository for general availability, licenses, hardware floors, and the gated backbone",
+   "impacts": {
+    "Financial": "You sell one manipulation cell plus support, and the buyer pays no per-call model fee. You keep the fine-tuning skill and the customer relationship for the next task.",
+    "Social": "You join integrators who ship robot cells on open code. You build a bridging tie to NVIDIA and LeRobot builders who share embodiment fixes.",
+    "Health": "You sell a cell that takes repetitive picking and kitting off human hands. You keep the policy running on site, so worker data stays in the building.",
+    "Moral": "You defend using and distributing AI you can inspect where it moves physical things. You stand for a buyer who can read the code that runs their robot."
+   },
+   "sourced_from": "NVIDIA Isaac GR00T repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/NVIDIA/Isaac-GR00T",
+    "label": "NVIDIA Isaac GR00T repository"
+   },
+   "url": "https://github.com/NVIDIA/Isaac-GR00T",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Fine-tuning on your demonstrations reaches a sellable success rate on one narrow task.",
+    "Your task needs more demonstrations or safety work than one quarter allows, and the cell stays a demo."
+   ],
+   "diagnostic_evidence": "A measured success rate on your real robot across repeated runs supports the first hypothesis. Failures that need new hardware or guarding support the second.",
+   "assumptions": [
+    {
+     "text": "You have or can borrow a robot arm, a 40 GB class GPU, and one repetitive task a buyer wants automated.",
+     "test": "You name the task, the robot, and the buyer before you clone the repository.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Backbone access is granted on Hugging Face",
+    "A fine-tuned checkpoint beats the base model on your task",
+    "A buyer agrees to a paid pilot cell"
+   ],
+   "reroute_if": "A fully open source vision-language-action model ships with rebuildable data and code: move to that model and keep the cell. Fine-tuning stalls on your task: move to Share and publish your demonstration data and failure notes.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GR00T N1.7 is general availability, with code under Apache 2.0 and weights under the NVIDIA Open Model License, stated fully commercially usable."
+    },
+    {
+     "type": "fact",
+     "text": "Inference needs one GPU with 16 GB or more of memory, fine-tuning recommends 40 GB or more, and the Cosmos-Reason2-2B backbone is gated."
+    },
+    {
+     "type": "judgment",
+     "text": "No fully open source model does this robot control job today, so open weights plus open code is the buildable pick."
+    },
+    {
+     "type": "assumption",
+     "text": "You have or can borrow a robot arm, a 40 GB class GPU, and one repetitive task a buyer wants automated."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a robot, demonstrations, and a 40 GB class GPU for fine-tuning."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GR00T N1.7 is general availability, with code under Apache 2.0 and weights under the NVIDIA Open Model License, stated fully commercially usable.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Isaac GR00T repository"
+    },
+    {
+     "claim": "Inference needs one GPU with 16 GB or more of memory, fine-tuning recommends 40 GB or more, and the Cosmos-Reason2-2B backbone is gated.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Isaac GR00T repository"
+    },
+    {
+     "claim": "No fully open source model does this robot control job today, so open weights plus open code is the buildable pick.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the board model rows"
+    },
+    {
+     "claim": "You have or can borrow a robot arm, a 40 GB class GPU, and one repetitive task a buyer wants automated.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a robot, demonstrations, and a 40 GB class GPU for fine-tuning.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Isaac GR00T repository"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for up to 100,000 USDC from Filecoin to build scoped permissions for AI agents",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Filecoin Public Goods Funding opened eight rolling R&D requests for proposals. RFP 3 asks a team to make UCAN the practical way for a wallet owner to delegate scoped, revocable authority to apps and AI agents, including an agent reference flow where the owner delegates a narrow capability, such as spending up to a set amount on Filecoin Pay for seven days, and a receipt records what the agent did. Requests are generally capped at 100,000 USDC, projects typically run three to six months, approved teams complete identity verification, and payment follows reviewed milestones. Filecoin promises a response within two weeks, not an award decision. The application asks your open source status and states no open source mandate, so you propose fully open source output in plain words. Scoped permission lets an open model agent pay for storage without holding your private key or an unlimited approval.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter, because the brief needs a team that can ship spec and library work across JavaScript, Rust, and Go.",
+   "confidence": "high, based on the Filecoin R&D briefs and application form for scope, cap, rolling review, and milestone payment",
+   "impacts": {
+    "Financial": "You get paid per reviewed milestone up to the cap for work you ship in public. You keep the delegation skill and sell agent permission work to the next client.",
+    "Social": "You build beside UCAN and Filecoin teams who review your milestones. You build a bridging tie to wallet and storage builders who need agent permissions.",
+    "Health": "You replace key sharing anxiety with a narrow, expiring permission you can revoke. You sleep without an agent holding unlimited approval over your funds.",
+    "Moral": "You defend using open source AI with authority you grant and can take back. You stand for receipts anyone can audit over trust in a closed platform."
+   },
+   "sourced_from": "Filecoin R&D briefs",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.filpgf.io/rnd/",
+    "label": "Filecoin R&D briefs"
+   },
+   "url": "https://app.filpgf.io/programs/1505/apply",
+   "links": [
+    {
+     "label": "Read the Filecoin R&D announcement",
+     "url": "https://www.filpgf.io/blog/filecoin-r-and-d-funding-is-open-eight-requests-for-proposals/"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A small team with spec and library proof wins RFP 3 and ships fully open source delegation tooling.",
+    "An established UCAN team wins, and you reuse their open output in your own agent work."
+   ],
+   "diagnostic_evidence": "A shortlist or award naming your team supports the first hypothesis. An award to another team with public milestones supports the second.",
+   "assumptions": [
+    {
+     "text": "You can field a team that writes specification text and code in at least two of JavaScript, Rust, and Go.",
+     "test": "You name the team members and one shipped library or spec each person owns.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Filecoin responds to your application within two weeks",
+    "RFP 3 closes or names a funded team",
+    "UCAN receipt and test vector work lands in public repositories"
+   ],
+   "reroute_if": "Another team wins and ships open tooling: move to Share and send the reference flow to agent builders. Filecoin closes RFP 3 with no award: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "RFP 3 asks for scoped, revocable UCAN delegation for apps and AI agents, with an agent reference flow and a receipt that records what the agent did."
+    },
+    {
+     "type": "fact",
+     "text": "Requests are generally capped at 100,000 USDC, projects typically run three to six months, and payment follows reviewed milestones after identity verification."
+    },
+    {
+     "type": "fact",
+     "text": "The application asks open source status with fully open source, partial, and not open source options, and states no open source mandate."
+    },
+    {
+     "type": "judgment",
+     "text": "Scoped permission lets an open model agent pay for storage without holding a private key or an unlimited approval."
+    },
+    {
+     "type": "assumption",
+     "text": "You can field a team that writes specification text and code in at least two of JavaScript, Rust, and Go."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter, because the brief needs a team that can ship spec and library work across JavaScript, Rust, and Go."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "RFP 3 asks for scoped, revocable UCAN delegation for apps and AI agents, with an agent reference flow and a receipt that records what the agent did.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Filecoin R&D briefs"
+    },
+    {
+     "claim": "Requests are generally capped at 100,000 USDC, projects typically run three to six months, and payment follows reviewed milestones after identity verification.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Filecoin R&D announcement"
+    },
+    {
+     "claim": "The application asks open source status with fully open source, partial, and not open source options, and states no open source mandate.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Filecoin application form"
+    },
+    {
+     "claim": "Scoped permission lets an open model agent pay for storage without holding a private key or an unlimited approval.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Filecoin R&D briefs"
+    },
+    {
+     "claim": "You can field a team that writes specification text and code in at least two of JavaScript, Rust, and Go.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter, because the brief needs a team that can ship spec and library work across JavaScript, Rust, and Go.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Filecoin R&D briefs"
+    }
+   ]
   }
  ],
  "capital_definitions": {
