@@ -28014,6 +28014,364 @@
    ],
    "date": "2026-12-17",
    "links": []
+  },
+  {
+   "title": "Run Apriel Agent Preview on infrastructure you control and sell one private workflow agent setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ServiceNow CoreAI released Apriel Agent Preview as open weights under the MIT license, post-trained from Gemma 4 26B-A4B-it. About 26 billion parameters sit in the checkpoint and 4 billion stay active per token, so you rent or own one serious GPU and keep client files inside walls you control. The post-training targets workflows across applications, policy-governed customer service, knowledge-grounded support, and spreadsheet analysis, with tool calls in the output. Training data for a rebuild is not released, so Apriel Agent Preview is open weights at 6/7, a subset of open source, not fully open source at 7/7. You pick these open weights for the enterprise workflow training and the MIT terms, and you keep a human approving every consequential action. You sell one scoped setup, you measure finished tasks on client work, and you price the supervision, not the token.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running Apriel Agent Preview on infrastructure you control and finishing one private workflow task for a paying client.",
+   "confidence": "medium, based on the Apriel Agent Preview model card and technical report for the MIT terms, the 26B total and 4B active size, and the workflow focus",
+   "impacts": {
+    "Financial": "You earn setup and supervision fees from one client who keeps files and tool calls on infrastructure you control.",
+    "Social": "You build bridging ties with operations owners who need workflow help and show them an agent stack they can own.",
+    "Health": "You let the agent carry repetitive case updates while you watch, and you keep your attention on judgment calls.",
+    "Moral": "You defend distributing open models by shipping MIT weights in a paid service with honest 6/7 labeling."
+   },
+   "sourced_from": "Apriel Agent Preview model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+    "label": "Apriel Agent Preview model card"
+   },
+   "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+   "links": [
+    {
+     "label": "Read the technical report",
+     "url": "https://arxiv.org/abs/2612.25636v1"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Apriel Agent Preview finishes scoped workflow tasks well enough that a client pays for setup and supervision.",
+    "Apriel Agent Preview misses instructions or tool arguments too often, and you sell scripting and a fully open model instead."
+   ],
+   "diagnostic_evidence": "One paid workflow task finished under human approval supports the first hypothesis. Repeated wrong tool arguments on your own test cases, or silence from every prospect by the review date, supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one client or prospect with a scoped workflow and access to a GPU that holds BF16 weights near 52 GB or a quantized serving path you test first.",
+     "test": "You run ten named workflow tasks on your own copies and count finished tasks before you pitch a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Apriel Agent Preview finishes your ten test tasks",
+    "A client pays for one private workflow setup",
+    "ServiceNow releases training data or a smaller checkpoint"
+   ],
+   "reroute_if": "A client pays: stay Exploit and productize the supervision. Tasks keep failing: move to Ignore and wait for a stronger open release. Training data ships: stay Exploit and recheck the 7/7 rebuild claim.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ServiceNow CoreAI released Apriel Agent Preview as open weights under the MIT license, post-trained from Gemma 4 26B-A4B-it, with about 26 billion total parameters and 4 billion active per token."
+    },
+    {
+     "type": "fact",
+     "text": "The model card targets workflows across applications, policy-governed customer service, knowledge-grounded support, and spreadsheet analysis, and it warns that deployers scope tool permissions and keep human review for consequential actions."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one client or prospect with a scoped workflow and access to a GPU that holds BF16 weights near 52 GB or a quantized serving path you test first."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running Apriel Agent Preview on infrastructure you control and finishing one private workflow task for a paying client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ServiceNow CoreAI released Apriel Agent Preview as open weights under the MIT license, post-trained from Gemma 4 26B-A4B-it, with about 26 billion total parameters and 4 billion active per token.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Apriel Agent Preview model card"
+    },
+    {
+     "claim": "The model card targets workflows across applications, policy-governed customer service, knowledge-grounded support, and spreadsheet analysis, and it warns that deployers scope tool permissions and keep human review for consequential actions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Apriel Agent Preview model card"
+    },
+    {
+     "claim": "You have one client or prospect with a scoped workflow and access to a GPU that holds BF16 weights near 52 GB or a quantized serving path you test first.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running Apriel Agent Preview on infrastructure you control and finishing one private workflow task for a paying client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Apriel Agent Preview model card"
+    }
+   ]
+  },
+  {
+   "title": "Run MANTA-4B on one 16 GB GPU and sell research validation, never diagnosis",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The Gevaert Lab at Stanford released MANTA-4B as open weights under Apache 2.0, with a separate base model license file you read before commercial use. You give it a medical case as text or images plus structured questions, and it returns a calibrated probability for every answer option in one forward pass, with no text generation. The card says about 16 GB of GPU memory runs it, so one workstation card carries the demo. The card also says MANTA-4B is a research model, not a medical device, and you never use its outputs for diagnosis or treatment without independent validation on your own data and review by qualified clinicians. Training data for a rebuild is not released as one package, so MANTA-4B is open weights at 6/7, a subset of open source, not fully open source at 7/7. You pick these open weights for the calibrated option probabilities, and you sell validation work to research teams, never patient decisions.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month by running MANTA-4B on one 16 GB GPU and selling one research validation session to a lab.",
+   "confidence": "medium, based on the MANTA-4B model card and paper for the Apache 2.0 terms, the 16 GB run path, and the research-only warning",
+   "impacts": {
+    "Financial": "You earn validation fees from a research team that checks calibrated probabilities on its own held-out cases.",
+    "Social": "You build bridging ties with lab and clinic research staff who need honest limits stated before any pilot.",
+    "Health": "You help researchers screen cases faster in studies while you keep clinicians in charge of every patient decision.",
+    "Moral": "You defend distributing open models by shipping Apache 2.0 weights with the research-only limit stated plainly."
+   },
+   "sourced_from": "MANTA-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/gevaertlab/MANTA-4B",
+    "label": "MANTA-4B model card"
+   },
+   "url": "https://huggingface.co/gevaertlab/MANTA-4B",
+   "links": [
+    {
+     "label": "Read the MANTA paper",
+     "url": "https://arxiv.org/abs/2612.23439"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A research team pays you to validate MANTA-4B probabilities on its own held-out cases.",
+    "Research teams run MANTA-4B themselves or reject the base model license, and you sell general evaluation work instead."
+   ],
+   "diagnostic_evidence": "One paid validation session with clinician review supports the first hypothesis. Silence from every lab you contact, or a base license term that blocks the work, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one research team with held-out cases and a qualified clinician who reviews the validation plan.",
+     "test": "You run the published examples on one 16 GB GPU and write the validation plan before you contact a lab.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "MANTA-4B runs the published examples on your GPU",
+    "A lab pays for one validation session",
+    "The Gevaert Lab releases training data or code for a rebuild"
+   ],
+   "reroute_if": "A lab pays: stay Exploit and keep every claim inside research validation. No lab pays by the review date: move to Ignore. A buyer asks for diagnosis: stay Exploit only for research work and refuse the patient use.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Gevaert Lab released MANTA-4B as open weights under Apache 2.0, it returns a calibrated probability for every answer option in one forward pass, and about 16 GB of GPU memory runs it."
+    },
+    {
+     "type": "fact",
+     "text": "The model card says MANTA-4B is a research model, not a medical device, and outputs need independent validation and review by qualified clinicians before any patient decision."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one research team with held-out cases and a qualified clinician who reviews the validation plan."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month by running MANTA-4B on one 16 GB GPU and selling one research validation session to a lab."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Gevaert Lab released MANTA-4B as open weights under Apache 2.0, it returns a calibrated probability for every answer option in one forward pass, and about 16 GB of GPU memory runs it.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MANTA-4B model card"
+    },
+    {
+     "claim": "The model card says MANTA-4B is a research model, not a medical device, and outputs need independent validation and review by qualified clinicians before any patient decision.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MANTA-4B model card"
+    },
+    {
+     "claim": "You can reach one research team with held-out cases and a qualified clinician who reviews the validation plan.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month by running MANTA-4B on one 16 GB GPU and selling one research validation session to a lab.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MANTA-4B model card"
+    }
+   ]
+  },
+  {
+   "title": "Send this $300 honorarium student chapter call to one enrolled student by December 23",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Social bridging, Moral, Financial",
+   "openness": "both",
+   "why": "Aspen Digital and the Public AI Network recruit student leaders to found Public AI Student Chapters at colleges and universities. Applications close at end of day anywhere on Earth on December 23, 2026. Participants receive a $300 honorarium after onboarding, commit about 5 hours a week for 14 weeks from mid February to mid May 2027, and build with public AI tools and systems. Public AI chapters give students a campus home for open models people can inspect and run, beside the fully open Apertus work the Public AI Network already serves. You pick one enrolled student who is 18 or older and studying at a home institution. You send this call to that student today, with the December 23 deadline in your first line.",
+   "likelihood": "Likely (about 70%) you can complete the Share step today by naming one enrolled student and sending this chapter call before the December 23 deadline.",
+   "confidence": "medium, based on the Aspen Digital Public AI Student Chapters page for the $300 honorarium, the December 23 deadline, and the eligibility rules",
+   "impacts": {
+    "Financial": "You help one student gain a $300 honorarium and a funded reason to build open AI skills on campus.",
+    "Social": "You build a bridging tie with a campus leader who can host open model demos for students you never meet.",
+    "Health": "You send one short message today and keep the rest of your week free from deadline chasing.",
+    "Moral": "You defend the right to create and distribute open source AI by helping a student start a public chapter."
+   },
+   "sourced_from": "Aspen Digital",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.aspendigital.org/project/public-ai-student-chapters/",
+    "label": "Aspen Digital student chapters page"
+   },
+   "url": "https://form.jotform.com/263214581094153",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your student applies by December 23 and joins the first cohort of about 20 leaders.",
+    "Your student misses the deadline or the cohort fills, and you send the next public AI call instead."
+   ],
+   "diagnostic_evidence": "A submitted application confirmation from your student supports the first hypothesis. No reply by December 23, or a rejection note in late January, supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one enrolled student who is 18 or older and can commit about 5 hours a week in spring 2027.",
+     "test": "You ask that student today and count a yes or a no before December 23.",
+     "review_date": "2026-12-23"
+    }
+   ],
+   "indicators": [
+    "Your student confirms an application by December 23",
+    "Aspen Digital announces the first cohort",
+    "A second cohort call opens in 2027"
+   ],
+   "reroute_if": "Your student applies: stay Share and ask what the chapter builds first. No student applies by December 23: move to Ignore for this call. A second cohort opens: stay Share and send it to the next student.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Aspen Digital and the Public AI Network recruit student leaders for Public AI Student Chapters, applications close December 23, 2026, and participants receive a $300 honorarium."
+    },
+    {
+     "type": "fact",
+     "text": "Participants commit about 5 hours a week for 14 weeks from mid February to mid May 2027 and build with public AI tools and systems."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one enrolled student who is 18 or older and can commit about 5 hours a week in spring 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step today by naming one enrolled student and sending this chapter call before the December 23 deadline."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Aspen Digital and the Public AI Network recruit student leaders for Public AI Student Chapters, applications close December 23, 2026, and participants receive a $300 honorarium.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Aspen Digital Public AI Student Chapters page"
+    },
+    {
+     "claim": "Participants commit about 5 hours a week for 14 weeks from mid February to mid May 2027 and build with public AI tools and systems.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Aspen Digital Public AI Student Chapters page"
+    },
+    {
+     "claim": "You know one enrolled student who is 18 or older and can commit about 5 hours a week in spring 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step today by naming one enrolled student and sending this chapter call before the December 23 deadline.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Aspen Digital Public AI Student Chapters page"
+    }
+   ]
+  },
+  {
+   "title": "Send these Nosana GPU credits to one Superteam builder, $50 to start and up to $1,000 in credits",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Social bridging, Financial, Moral",
+   "openness": "both",
+   "why": "Nosana joined Superteam Perks on December 17, 2026. A member whose Superteam standing checks out claims $50 in GPU credits to start, in limited monthly batches and subject to availability. After that builder uses the first credits and shows the project, Nosana may award more on a case by case basis, up to $1,000 in credits per builder in total. Credits pay a compute bill, not cash in hand. Nosana names open-source language models as a workload, so your builder runs an open model on rented GPUs and keeps the weights and code portable. Claiming needs the Solana wallet tied to the membership and a signed message that authorizes no transaction. You pick one Superteam builder with an open model project. You send this claim page to that builder today.",
+   "likelihood": "Even chance (about 50%) you can complete the Share step today by naming one Superteam builder and sending these Nosana GPU credits to that builder.",
+   "confidence": "medium, based on the Nosana Superteam Perks announcement for the $50 start, the up to $1,000 credits total, and the monthly batch limit",
+   "impacts": {
+    "Financial": "You help one builder gain GPU credits that pay for open model tests without buying hardware first.",
+    "Social": "You build a bridging tie with a Superteam builder who can show your open model work to a new community.",
+    "Health": "You send one short message today and let the builder carry the claim form and wallet step.",
+    "Moral": "You defend distributing open models by steering compute credits toward open-source language model work."
+   },
+   "sourced_from": "Nosana",
+   "evidence": {
+    "primary": true,
+    "url": "https://nosana.com/blog/nosana-decentralized-compute-to-superteam-perks/",
+    "label": "Nosana Superteam Perks announcement"
+   },
+   "url": "https://deploy.nosana.com/campaigns/superteam-perks",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your builder claims the $50 credits in a monthly batch and runs an open model workload.",
+    "Batches run out or your builder lacks Superteam standing, and you send a different compute credit instead."
+   ],
+   "diagnostic_evidence": "A claimed credit balance or a running open model deployment supports the first hypothesis. A waitlist note with no batch date, or a failed standing check, supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one Superteam builder with an open model project and the wallet tied to that membership.",
+     "test": "You ask that builder today and count a claim, a waitlist note, or a no.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your builder claims the first $50 in credits",
+    "Nosana releases the next monthly batch",
+    "Your builder unlocks credits past the first $50"
+   ],
+   "reroute_if": "Your builder claims credits: stay Share and ask which open model runs first. Batches stay empty past the review date: move to Ignore. Credits unlock toward $1,000: stay Share and send the update to a second builder.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nosana joined Superteam Perks on December 17, 2026, members claim $50 in GPU credits to start in limited monthly batches, and added credits may reach $1,000 per builder in total."
+    },
+    {
+     "type": "fact",
+     "text": "Nosana names open-source language models as a workload, and claiming needs the Solana wallet tied to the membership plus a signed message that authorizes no transaction."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one Superteam builder with an open model project and the wallet tied to that membership."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Share step today by naming one Superteam builder and sending these Nosana GPU credits to that builder."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nosana joined Superteam Perks on December 17, 2026, members claim $50 in GPU credits to start in limited monthly batches, and added credits may reach $1,000 per builder in total.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Nosana Superteam Perks announcement"
+    },
+    {
+     "claim": "Nosana names open-source language models as a workload, and claiming needs the Solana wallet tied to the membership plus a signed message that authorizes no transaction.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Nosana Superteam Perks announcement"
+    },
+    {
+     "claim": "You know one Superteam builder with an open model project and the wallet tied to that membership.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Share step today by naming one Superteam builder and sending these Nosana GPU credits to that builder.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Nosana Superteam Perks announcement"
+    }
+   ]
   }
  ],
  "capital_definitions": {
