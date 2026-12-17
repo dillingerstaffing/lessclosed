@@ -6724,6 +6724,220 @@
      "source_name": "analyst judgment based on the Alpha-Omega how to apply page"
     }
    ]
+  },
+  {
+   "title": "Apply on a rolling basis to the Open Technology Fund for $50,000 to $200,000 to build open AI people can use without permission",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The Open Technology Fund Internet Freedom Fund accepts applications on a rolling basis, starting with a concept note. Individuals 18 and older and for-profit or nonprofit organizations of any nationality can apply. Requests run $10,000 to $900,000 for a year-long contract, the target ceiling is $300,000, and most supported efforts receive $50,000 to $200,000. The fund supports technology that provides secure and uncensored access to the free and open internet, so your project must serve that end: a fully open 7/7 model people run on their own machines to read, translate, and summarize without a gatekeeper fits, and a general AI product does not. The fund places high priority on tools that are open source and freely available to download and use, though it does not word open source as an absolute requirement. You send one concept note naming the access problem, the fully open model, and the year of work.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by sending one concept note that names the access problem and the fully open model you will ship.",
+   "confidence": "high, based on the Open Technology Fund application guidebook FAQ for the rolling intake, eligibility, amounts, and open source priority",
+   "impacts": {
+    "Financial": "You gain $50,000 to $200,000 for a year of building if the fund selects you. You turn unpaid open building into funded work with a named payer.",
+    "Social": "You join a funded cohort of internet freedom builders other funders read. You build bridging ties to teams who ship tools people use under censorship.",
+    "Health": "You fund one year of work on one project with a clear finish line. You keep your evenings for rest instead of chasing small contracts.",
+    "Moral": "You defend creating, using, and distributing open source AI by shipping a tool anyone can download and run. You keep access to information in the hands of the person reading."
+   },
+   "sourced_from": "Open Technology Fund application guidebook FAQ",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.opentech.fund/otf-application-guidebook/faq.md",
+    "label": "Open Technology Fund application guidebook FAQ"
+   },
+   "url": "https://www.opentech.fund/requests/internet-freedom-fund",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The fund invites a full proposal and funds a year of building the open tool.",
+    "The fund passes, and your concept note still serves the next funder with the same access angle."
+   ],
+   "diagnostic_evidence": "An invitation to submit a full proposal supports the first hypothesis. A pass with no invitation by the end of the quarter supports the second.",
+   "assumptions": [
+    {
+     "text": "You can name one access problem a fully open model on a person's own machine solves.",
+     "test": "You write the problem, the model, and the year of work in one page before you submit.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The fund replies to your concept note",
+    "A full proposal invitation arrives",
+    "A year-long contract is offered"
+   ],
+   "reroute_if": "Money lands: stay Exploit and ship the open tool in public. The fund passes: stay Exploit and send the same concept to another funder within a month.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Internet Freedom Fund accepts applications on a rolling basis, and submitting a concept note is the best next step."
+    },
+    {
+     "type": "fact",
+     "text": "Individuals 18 and older and for-profit or nonprofit organizations of any nationality are eligible to apply."
+    },
+    {
+     "type": "fact",
+     "text": "Requests run $10,000 to $900,000 for a year-long contract, the target ceiling is $300,000, and most supported efforts receive $50,000 to $200,000."
+    },
+    {
+     "type": "fact",
+     "text": "The fund supports technology that provides secure and uncensored access to the free and open internet and places high priority on open source tools freely available to download and use."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one access problem a fully open model on a person's own machine solves."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by sending one concept note that names the access problem and the fully open model you will ship."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Internet Freedom Fund accepts applications on a rolling basis, and submitting a concept note is the best next step.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Open Technology Fund application guidebook FAQ"
+    },
+    {
+     "claim": "Individuals 18 and older and for-profit or nonprofit organizations of any nationality are eligible to apply.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Open Technology Fund application guidebook FAQ"
+    },
+    {
+     "claim": "Requests run $10,000 to $900,000 for a year-long contract, the target ceiling is $300,000, and most supported efforts receive $50,000 to $200,000.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Open Technology Fund application guidebook FAQ"
+    },
+    {
+     "claim": "The fund supports technology that provides secure and uncensored access to the free and open internet and places high priority on open source tools freely available to download and use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Open Technology Fund application guidebook FAQ"
+    },
+    {
+     "claim": "You can name one access problem a fully open model on a person's own machine solves.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by sending one concept note that names the access problem and the fully open model you will ship.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Open Technology Fund application guidebook FAQ"
+    }
+   ]
+  },
+  {
+   "title": "Apply to the Neon Open Source Program for sponsorship money to maintain the open source AI code you ship",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Neon runs an open source program with $200,000 a year for maintainers, paid through GitHub Sponsors one-time or monthly for a six-month term. Your project must sit in a public repository under an OSI-approved license, stay actively maintained, and take payment through GitHub Sponsors. You do not need to use Neon or Postgres: any open source project developers rely on can apply, including open source AI code. Commercial open source is eligible when the project and community are substantial and developers can self-host it. Neon asks one thing in return: you show the Neon logo with a link in one agreed place for the term, with no exclusivity and no say in your roadmap or license. Nothing renews automatically, and you can apply again when the term ends. The page states no per-project amount, so popularity, uniqueness, and repository activity set the payment.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by applying with one actively maintained open source AI repository.",
+   "confidence": "high, based on the Neon Open Source Program page for the yearly pool, eligibility, payment route, and logo term",
+   "impacts": {
+    "Financial": "You gain sponsorship money through GitHub Sponsors for code you already maintain. You turn unpaid maintenance into paid work with a named payer.",
+    "Social": "You join a sponsored cohort Neon promotes to its developer community. You build bridging ties to maintainers whose projects developers rely on.",
+    "Health": "You fund the maintenance backlog and keep your nights for sleep. You ship releases on a schedule a sponsor pays for.",
+    "Moral": "You keep faith with users who run your open code by maintaining it in public. You defend creating, using, and distributing open source AI with work anyone can inspect."
+   },
+   "sourced_from": "Neon Open Source Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://neon.com/programs/open-source",
+    "label": "Neon Open Source Program page"
+   },
+   "url": "https://neon.com/programs/open-source",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Neon selects your project and pays through GitHub Sponsors for a six-month term.",
+    "Neon passes this term, tells you so, and you apply again later with a busier repository."
+   ],
+   "diagnostic_evidence": "A sponsorship offer with a payment amount supports the first hypothesis. A pass message from Neon supports the second.",
+   "assumptions": [
+    {
+     "text": "You maintain open source AI code in a public repository under an OSI-approved license.",
+     "test": "You name the repository, its license, and its last three releases before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Neon replies to your application",
+    "A GitHub Sponsors payment lands",
+    "The six-month term nears its end and you apply again"
+   ],
+   "reroute_if": "Money lands: stay Exploit and keep the logo up for the term. Neon passes: stay Exploit and apply again next term after a visible release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Neon Open Source Program puts $200,000 a year toward maintainers, paid through GitHub Sponsors for a six-month term."
+    },
+    {
+     "type": "fact",
+     "text": "Eligible projects sit in a public repository under an OSI-approved license, stay actively maintained, and take payment through GitHub Sponsors."
+    },
+    {
+     "type": "fact",
+     "text": "You do not need to use Neon or Postgres, and commercial open source is eligible when developers can self-host the project."
+    },
+    {
+     "type": "fact",
+     "text": "Neon asks for its logo with a link in one agreed place for the term, with no exclusivity and no say in your roadmap or license."
+    },
+    {
+     "type": "assumption",
+     "text": "You maintain open source AI code in a public repository under an OSI-approved license."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by applying with one actively maintained open source AI repository."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Neon Open Source Program puts $200,000 a year toward maintainers, paid through GitHub Sponsors for a six-month term.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Neon Open Source Program page"
+    },
+    {
+     "claim": "Eligible projects sit in a public repository under an OSI-approved license, stay actively maintained, and take payment through GitHub Sponsors.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Neon Open Source Program page"
+    },
+    {
+     "claim": "You do not need to use Neon or Postgres, and commercial open source is eligible when developers can self-host the project.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Neon Open Source Program page"
+    },
+    {
+     "claim": "Neon asks for its logo with a link in one agreed place for the term, with no exclusivity and no say in your roadmap or license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Neon Open Source Program page"
+    },
+    {
+     "claim": "You maintain open source AI code in a public repository under an OSI-approved license.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by applying with one actively maintained open source AI repository.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Neon Open Source Program page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
