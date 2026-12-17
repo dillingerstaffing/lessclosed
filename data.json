@@ -28372,6 +28372,410 @@
      "source_name": "analyst judgment based on the Nosana Superteam Perks announcement"
     }
    ]
+  },
+  {
+   "title": "Oppose the New Jersey AI safety framework unless open releases are exempt",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Governor Mikie Sherrill unveiled a New Jersey AI safety framework on December 17, 2026, with Senate President Scutari and Assembly Speaker Coughlin, and the three leaders announced a joint effort to turn five principles into law and executive action in the coming months. The principles call for state kill procedures and shutdown authority, liability for frontier companies, government visibility into recursive self improvement with authority to slow development, and independent pre-deployment testing funded by fees on frontier developers. The framework names no exemption for open source software or open weight models, and no bill text sets thresholds yet. You contact your New Jersey state legislators through osaidefense.org now, before bill text hardens, and you ask them to oppose any bill from this framework unless it protects publication of open source software and open weight models, uses clear thresholds, and places duties on deployers who control use.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your New Jersey state legislators through osaidefense.org and asking them to protect open releases in any bill from this framework.",
+   "confidence": "high on the framework principles, based on the governor release, with bill text, thresholds, and exemptions still unwritten",
+   "impacts": {
+    "Financial": "You keep building and selling open models in New Jersey without pricing in testing fees and shutdown duties written for frontier labs. You spend your budget on models and users instead of compliance built for the largest companies.",
+    "Social": "You contact your state legislators beside other open builders in New Jersey. You build a bonding tie with local developers who need the same exemption in writing.",
+    "Health": "You settle your position with one message today instead of tracking Trenton bill drafts nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating and distributing open source AI before a vote forces the choice. You keep faith with open release even if no one else sees the message."
+   },
+   "sourced_from": "Governor Sherrill AI safety framework release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nj.gov/governor/news/2026/20261217a.shtml",
+    "label": "Governor framework release"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-jersey-ai-framework",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Bill text from the framework protects publication of open source software and open weight models with clear thresholds.",
+    "Bill text advances kill procedures, testing fees, and shutdown authority with no open release exemption."
+   ],
+   "diagnostic_evidence": "Introduced text naming open source and open weight publication supports the first hypothesis. Introduced text with duties and no exemption supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, release, or use open models in New Jersey, or you sell to people who do.",
+     "test": "You name one open model you release or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "A bill from the framework gets a number in Trenton",
+    "Bill text names open source or open weight publication",
+    "The governor takes executive action on the framework"
+   ],
+   "reroute_if": "Open releases win an exemption: move to Exploit and build in New Jersey under clear thresholds. Duties advance with no exemption: stay Ensure and track committee votes. The framework stalls: stay Ensure and watch for the next draft.",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "State legislator ask": "I am asking you to protect open source developers in any AI bill that comes from the governor framework. The framework calls for kill procedures, testing fees, and shutdown authority, and it names no exemption for people who publish open source software or open weight models. Please write clear thresholds, protect publication, and place duties on deployers who control how a system is used.",
+    "Small builder point": "A two person shop cannot carry compliance built for frontier labs. Please make sure definitions and thresholds match real risk, so a volunteer project or a small business does not get swept in by accident."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Governor Sherrill, Senate President Scutari, and Assembly Speaker Coughlin announced a joint effort on December 17, 2026 to turn five AI safety principles into law and executive action in the coming months."
+    },
+    {
+     "type": "fact",
+     "text": "The principles call for state kill procedures and shutdown authority, frontier company liability, government visibility into recursive self improvement with authority to slow development, and independent pre-deployment testing funded by fees."
+    },
+    {
+     "type": "fact",
+     "text": "The framework release names no exemption for open source software or open weight models, and it publishes no bill text or thresholds."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, release, or use open models in New Jersey, or you sell to people who do."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your New Jersey state legislators through osaidefense.org and asking them to protect open releases in any bill from this framework."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Governor Sherrill, Senate President Scutari, and Assembly Speaker Coughlin announced a joint effort on December 17, 2026 to turn five AI safety principles into law and executive action in the coming months.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Sherrill AI safety framework release"
+    },
+    {
+     "claim": "The principles call for state kill procedures and shutdown authority, frontier company liability, government visibility into recursive self improvement with authority to slow development, and independent pre-deployment testing funded by fees.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Sherrill AI safety framework release"
+    },
+    {
+     "claim": "The framework release names no exemption for open source software or open weight models, and it publishes no bill text or thresholds.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Sherrill AI safety framework release"
+    },
+    {
+     "claim": "You build, release, or use open models in New Jersey, or you sell to people who do.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your New Jersey state legislators through osaidefense.org and asking them to protect open releases in any bill from this framework.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Check the TranscribePsy2 license phrase, then sell private on-device transcription in 25 European languages",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Tether AI Research released TranscribePsy2 on December 10, 2026 as open weights. TranscribePsy2-0.6B has 627M parameters, covers 25 European languages, and fine-tunes NVIDIA Parakeet-TDT-0.6B-v3. The 4-bit GGUF build is a 431 MB download and runs on a phone or laptop, so recordings never leave the device and no per-minute fee applies. The release page licenses the checkpoints under Apache 2.0 for research and educational purposes, and that phrase sits oddly on Apache 2.0, so you read the license file and get the commercial reading in writing before you sell. Training data and training code for a rebuild are not released as one package, so TranscribePsy2 is open weights at 6/7, a subset of open source, not fully open source at 7/7. You pick these open weights for the phone footprint and the 25 languages, and you sell a private transcription setup to a team that records meetings or media in those languages.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month by confirming the license reading and selling one private TranscribePsy2 transcription setup.",
+   "confidence": "medium, based on the Tether release page for size, languages, and file sizes, with the research and educational license phrase still to resolve before commercial use",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one on-device transcription setup and its test. The client keeps recordings on client hardware, and privacy carries the price.",
+    "Social": "You show a team transcription running on a phone they own, in their own language. You build a bridging tie with teams who cannot send recordings to a hosted service.",
+    "Health": "You run one bounded transcription test with human review before real use. You keep your hours set by the test scope instead of an always on service.",
+    "Moral": "You state the open weights limit and the license phrase plainly before you sell. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Tether QVAC TranscribePsy2 release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2",
+    "label": "TranscribePsy2 release page"
+   },
+   "url": "https://huggingface.co/qvac/TranscribePsy2-0.6B-ggufs",
+   "question_type": "descriptive",
+   "hypotheses": [
+    "The license reading allows commercial use and one team pays for a private on-device transcription setup.",
+    "The research and educational phrase blocks commercial use, or teams keep hosted transcription, and you sell a fully open alternative instead."
+   ],
+   "diagnostic_evidence": "A written license reading plus one paid setup supports the first hypothesis. A license answer that limits use to research and education supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one team that records meetings or media in the 25 covered languages and needs recordings to stay on device.",
+     "test": "You run the 4-bit GGUF build on your own phone or laptop and transcribe one sample recording before you contact a client.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "TranscribePsy2 transcribes your sample recording on device",
+    "Tether clarifies the research and educational license phrase",
+    "One team pays for a private transcription setup"
+   ],
+   "reroute_if": "The license reading allows commercial use and a team pays: stay Exploit and sell the setup. The phrase blocks commercial use: move to Ignore for selling and keep the model for research. Tether releases training data and code: recheck the openness tag.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tether AI Research released TranscribePsy2-0.6B with 627M parameters covering 25 European languages, fine-tuned from NVIDIA Parakeet-TDT-0.6B-v3."
+    },
+    {
+     "type": "fact",
+     "text": "The 4-bit GGUF build is a 431 MB download and runs on a phone or laptop with no per-minute fee."
+    },
+    {
+     "type": "fact",
+     "text": "The release page licenses the checkpoints under Apache 2.0 for research and educational purposes."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one team that records meetings or media in the 25 covered languages and needs recordings to stay on device."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month by confirming the license reading and selling one private TranscribePsy2 transcription setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tether AI Research released TranscribePsy2-0.6B with 627M parameters covering 25 European languages, fine-tuned from NVIDIA Parakeet-TDT-0.6B-v3.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tether QVAC TranscribePsy2 release page"
+    },
+    {
+     "claim": "The 4-bit GGUF build is a 431 MB download and runs on a phone or laptop with no per-minute fee.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tether QVAC TranscribePsy2 release page"
+    },
+    {
+     "claim": "The release page licenses the checkpoints under Apache 2.0 for research and educational purposes.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tether QVAC TranscribePsy2 release page"
+    },
+    {
+     "claim": "You can reach one team that records meetings or media in the 25 covered languages and needs recordings to stay on device.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month by confirming the license reading and selling one private TranscribePsy2 transcription setup.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Apply for six months of free Claude Ultra as an open source maintainer",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Anthropic runs a Claude for Open Source program that gives approved contributors six months of free Claude Ultra. You qualify as a maintainer with 500 or more dependent repos, 100 or more dependent packages, or 200,000 or more combined monthly downloads, as a listed committer on a recognized foundation or language project, with 100 or more merged pull requests into repos you do not own in the last 12 months, with 20 or more unique external contributors to one repo in the last 12 months, or with an OpenSSF criticality score of 0.4 or above. Anthropic also invites maintainers who fall short of every bar to apply and explain what the ecosystem depends on. You apply with your public open source record and spend the six months maintaining your open source AI project. The page states the duration and no dollar amount, so this card claims no cash value.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if your public record meets one Anthropic bar or wins the discretionary review.",
+   "confidence": "medium, based on the Anthropic program page for the six months and the eligibility bars, with approval still set by Anthropic review",
+   "impacts": {
+    "Financial": "You earn six months of a paid subscription that pays a tool bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your public open source record to Anthropic reviewers. You build a bridging tie with maintainers who ship in public.",
+    "Health": "You spend the six months in planned maintenance blocks. You keep your hours bounded instead of chasing a renewal date.",
+    "Moral": "You maintain open source work under a clear license in public. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "Anthropic Claude for Open Source page",
+   "evidence": {
+    "primary": true,
+    "url": "https://claude.com/contact-sales/claude-for-oss",
+    "label": "Claude for Open Source page"
+   },
+   "url": "https://claude.com/contact-sales/claude-for-oss",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Anthropic approves your application and you spend six months of Claude Ultra on maintenance.",
+    "Anthropic declines, and you keep maintaining with tools you already pay for."
+   ],
+   "diagnostic_evidence": "An approval email supports the first hypothesis. A decline supports the second.",
+   "assumptions": [
+    {
+     "text": "Your public open source record meets one Anthropic bar or makes a strong discretionary case.",
+     "test": "You count your dependent repos, downloads, merged pull requests, and external contributors before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Anthropic approves your application",
+    "Claude Ultra covers a tool bill you would have paid",
+    "The program stays open to new applicants"
+   ],
+   "reroute_if": "Anthropic approves you: stay Exploit and spend the six months on maintenance. Anthropic declines: move to Share and send the program to a maintainer who clears a bar. Terms change against open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Anthropic gives approved Claude for Open Source contributors six months of free Claude Ultra."
+    },
+    {
+     "type": "fact",
+     "text": "Anthropic lists maintainer bars of 500 dependent repos, 100 dependent packages, or 200,000 combined monthly downloads, plus committer, pull request, contributor, and OpenSSF criticality routes."
+    },
+    {
+     "type": "fact",
+     "text": "Anthropic invites maintainers who fall short of every bar to apply and explain what the ecosystem depends on."
+    },
+    {
+     "type": "assumption",
+     "text": "Your public open source record meets one Anthropic bar or makes a strong discretionary case."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month if your public record meets one Anthropic bar or wins the discretionary review."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Anthropic gives approved Claude for Open Source contributors six months of free Claude Ultra.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Anthropic Claude for Open Source page"
+    },
+    {
+     "claim": "Anthropic lists maintainer bars of 500 dependent repos, 100 dependent packages, or 200,000 combined monthly downloads, plus committer, pull request, contributor, and OpenSSF criticality routes.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Anthropic Claude for Open Source page"
+    },
+    {
+     "claim": "Anthropic invites maintainers who fall short of every bar to apply and explain what the ecosystem depends on.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Anthropic Claude for Open Source page"
+    },
+    {
+     "claim": "Your public open source record meets one Anthropic bar or makes a strong discretionary case.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if your public record meets one Anthropic bar or wins the discretionary review.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Apply for up to $200 a month in Ona credits to maintain your open source project",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Ona runs an open source program that gives maintainers and core contributors up to $200 a month in free credits. You qualify as a maintainer or core contributor of at least one active, well-established open source project, and Ona sets your credit amount by the degree of your contributions. You apply with your GitHub profile and the repos you maintain or contribute to, and Ona says most applications are processed within a few days. You spend any credits on maintaining your open source AI project, and the credits pay a tool bill, not you.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month if Ona accepts your project and grants credits.",
+   "confidence": "medium, based on the Ona open source page for the credit amount and eligibility, with your amount still set by Ona review",
+   "impacts": {
+    "Financial": "You earn up to $200 a month in credits that pay a tool bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your open source project to Ona reviewers. You build a bridging tie with maintainers who review contributions in public.",
+    "Health": "You let agent runs carry routine contribution checks while you review. You keep your maintenance hours bounded and planned.",
+    "Moral": "You maintain open source work under a clear license in public. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "Ona open source page",
+   "evidence": {
+    "primary": true,
+    "url": "https://ona.com/open-source",
+    "label": "Ona open source page"
+   },
+   "url": "https://ona.com/open-source",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 200
+   },
+   "question_type": "estimative",
+   "hypotheses": [
+    "Ona accepts your project and grants monthly credits you spend on maintenance.",
+    "Ona declines or grants no credits, and you keep maintaining without them."
+   ],
+   "diagnostic_evidence": "A credit grant supports the first hypothesis. A decline supports the second.",
+   "assumptions": [
+    {
+     "text": "Your open source project counts as active and well-established under Ona review.",
+     "test": "You apply with your GitHub profile and record the credit amount Ona offers.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Ona grants monthly credits",
+    "Credits cover a tool bill you would have paid",
+    "Agent runs review contributions on your repos"
+   ],
+   "reroute_if": "Ona grants credits: stay Exploit and spend them on maintenance. Ona declines: move to Share and send the program to a larger project. Terms change against open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ona gives maintainers and core contributors up to $200 a month in free credits."
+    },
+    {
+     "type": "fact",
+     "text": "Ona requires an active, well-established open source project and sets the credit amount by the degree of your contributions."
+    },
+    {
+     "type": "fact",
+     "text": "Ona says most applications are processed within a few days."
+    },
+    {
+     "type": "assumption",
+     "text": "Your open source project counts as active and well-established under Ona review."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month if Ona accepts your project and grants credits."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ona gives maintainers and core contributors up to $200 a month in free credits.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ona open source page"
+    },
+    {
+     "claim": "Ona requires an active, well-established open source project and sets the credit amount by the degree of your contributions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ona open source page"
+    },
+    {
+     "claim": "Ona says most applications are processed within a few days.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ona open source page"
+    },
+    {
+     "claim": "Your open source project counts as active and well-established under Ona review.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month if Ona accepts your project and grants credits.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
