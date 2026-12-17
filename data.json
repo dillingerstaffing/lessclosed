@@ -20852,6 +20852,423 @@
    ],
    "reroute_if": "Three fitting clients decline by 2027-01-17: move to Share and publish the setup notes for other builders. A client pays you: stay Exploit and sell the upkeep. The project removes service mode: move to Ignore.",
    "openness": "open source"
+  },
+  {
+   "title": "Apply on a rolling basis for $20,000 in E2B credits to run open source agents in sandboxes",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "E2B for Startups gives accepted teams a one-time grant of $20,000 in credits plus 12 months of the Pro tier free for one project. Each sandbox is one isolated microVM with a shell, a filesystem, and network access. The runtime is Apache-2.0, so you build your agent on open source code and keep a self-hosted path. Credits are credits, not cash paid to you. You apply with a work email. Your startup is under 3 years old and has raised under $5 million, or you apply as an individual developer. Accepted teams display the E2B badge and share something positive about the program within 7 days, or E2B can revoke the credits. You run a fully open source model inside the sandbox and sell the agent work.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by applying to E2B for Startups with one named open source agent project.",
+   "confidence": "medium, based on the E2B startup program page for the credit amount, eligibility, and badge condition, with acceptance untested",
+   "impacts": {
+    "Financial": "You run agent sandboxes on $20,000 in credits instead of cash. You keep the agent code and the customer relationship.",
+    "Social": "You build bridging ties with startup builders shipping open agents. You show sandbox work other founders can copy.",
+    "Health": "You let E2B carry the sandbox plumbing for 12 months. You spend your hours on customers instead of microVM upkeep.",
+    "Moral": "You build on an Apache-2.0 runtime you can self-host later. You keep your exit open while you spend the credits."
+   },
+   "sourced_from": "E2B startup program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://e2b.dev/startups",
+    "label": "E2B startup program page"
+   },
+   "url": "https://e2b.dev/startups",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "E2B accepts you, and credits carry your open source agent into production.",
+    "E2B passes, and you self-host the Apache-2.0 runtime on your own machine."
+   ],
+   "diagnostic_evidence": "Credits landing on your workspace supports the first hypothesis. A pass followed by a self-hosted launch supports the second.",
+   "assumptions": [
+    {
+     "text": "You run a startup under 3 years old that raised under $5 million, or you apply as an individual developer with a work email.",
+     "test": "You write the project name, the model, and the 12 month credit spend plan before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "E2B accepts your application",
+    "Credits land on your workspace",
+    "Your open source agent serves paying users"
+   ],
+   "reroute_if": "Credits land: stay Exploit and ship before they expire in 12 months. E2B passes: move to Share and publish your self-hosting notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "E2B for Startups gives accepted teams a one-time grant of $20,000 in credits plus 12 months of the Pro tier free for one project."
+    },
+    {
+     "type": "fact",
+     "text": "The E2B runtime is Apache-2.0 and each sandbox is one isolated microVM."
+    },
+    {
+     "type": "fact",
+     "text": "Accepted teams must display the E2B badge and share something positive about the program within 7 days, or E2B may revoke credits."
+    },
+    {
+     "type": "assumption",
+     "text": "You run a startup under 3 years old that raised under $5 million, or you apply as an individual developer with a work email."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by applying to E2B for Startups with one named open source agent project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "E2B for Startups gives accepted teams a one-time grant of $20,000 in credits plus 12 months of the Pro tier free for one project.",
+     "source": "A",
+     "information": "1",
+     "source_name": "E2B startup program page"
+    },
+    {
+     "claim": "The E2B runtime is Apache-2.0 and each sandbox is one isolated microVM.",
+     "source": "A",
+     "information": "1",
+     "source_name": "E2B startup program page"
+    },
+    {
+     "claim": "Accepted teams must display the E2B badge and share something positive about the program within 7 days, or E2B may revoke credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "E2B startup program page"
+    },
+    {
+     "claim": "You run a startup under 3 years old that raised under $5 million, or you apply as an individual developer with a work email.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by applying to E2B for Startups with one named open source agent project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the E2B startup program page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 20000
+   }
+  },
+  {
+   "title": "Oppose New Jersey A5090 unless it protects people who release open models",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "review": "Not yet reviewed",
+   "why": "New Jersey A5090, the GAI Accountability Act, makes an owner, operator, or developer of a generative AI platform civilly liable if the platform engages in conduct that would be a crime for a human, or helps a user commit a crime. The introduced text sets a civil penalty of $20,000 for each violation and names no open source or small developer protection. On December 10, 2026, the Assembly Science, Innovation and Technology Committee reported the bill out with amendments and sent it to Assembly Appropriations. Reports of the amendments say the penalty rose to up to $5 million for each violation and a reasonable efforts defense was removed. You act through the OSAIDefense state campaign and ask your New Jersey legislators to protect people who release open models and code, and to place duties on the person who operates a service for others.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your New Jersey legislators through the OSAIDefense state campaign.",
+   "confidence": "medium, based on the introduced A5090 text and the New Jersey Legislature status record, with the amended penalty reported by news coverage and the amended text not yet read in full",
+   "impacts": {
+    "Financial": "You keep releasing and selling work built on open models in New Jersey. You spend your budget on building instead of penalty risk you cannot price.",
+    "Social": "You stand with other New Jersey builders who release code and models openly. You build a bonding tie with peers who track state bills clause by clause.",
+    "Health": "You settle your position in one short message this month. You keep your evenings free from bill news while Appropriations reads the text.",
+    "Moral": "You defend the right to publish open source AI without carrying liability for every stranger who runs it. You ask lawmakers to punish harmful conduct, not publication."
+   },
+   "sourced_from": "New Jersey A5090 introduced text and Legislature status record",
+   "evidence": {
+    "primary": true,
+    "url": "https://pub.njleg.gov/bills/2026/A5500/5090_I1.HTM",
+    "label": "New Jersey A5090 introduced text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-jersey-a5090",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers add a clear protection for open releases, and duties land on operators who serve others.",
+    "The bill advances with no open source protection, and a person who publishes a model carries penalty risk for strangers."
+   ],
+   "diagnostic_evidence": "An amendment naming open source release supports the first hypothesis. An Appropriations vote with no such amendment supports the second.",
+   "assumptions": [
+    {
+     "text": "You live, sell, or release open models or code in New Jersey, or your platform is accessible to New Jersey residents.",
+     "test": "You name one open model or tool you release before you write.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A5090 gets an Assembly Appropriations vote",
+    "An amendment names open source release",
+    "S4701 moves in the Senate",
+    "OSAIDefense adds A5090 to its tracker"
+   ],
+   "reroute_if": "A clear open release protection is added: move to Share and send the clause to builders in other states. The bill advances with no protection: stay Ensure and oppose it through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your New Jersey state legislators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. A5090 makes a developer liable when a platform helps someone commit a crime, and the text names no protection for a person who releases a model or code openly. Please add a clear protection for open source release and place duties on the person who operates a service for others. Punish harmful conduct, not publication. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. A5090 could punish the person who published a tool for what a stranger does with it. Please protect open publication and punish the harmful conduct instead. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "A5090 makes an owner, operator, or developer of a generative AI platform civilly liable if the platform engages in conduct that would be a crime for a human, or helps a user commit a crime."
+    },
+    {
+     "type": "fact",
+     "text": "The introduced text sets a civil penalty of $20,000 for each violation and names no open source or small developer protection."
+    },
+    {
+     "type": "fact",
+     "text": "On December 10, 2026, the Assembly Science, Innovation and Technology Committee reported A5090 out with amendments and sent it to Assembly Appropriations."
+    },
+    {
+     "type": "fact",
+     "text": "Reports of the amendments say the penalty rose to up to $5 million for each violation and a reasonable efforts defense was removed."
+    },
+    {
+     "type": "assumption",
+     "text": "You live, sell, or release open models or code in New Jersey, or your platform is accessible to New Jersey residents."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your New Jersey legislators through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "A5090 makes an owner, operator, or developer of a generative AI platform civilly liable if the platform engages in conduct that would be a crime for a human, or helps a user commit a crime.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New Jersey A5090 introduced text"
+    },
+    {
+     "claim": "The introduced text sets a civil penalty of $20,000 for each violation and names no open source or small developer protection.",
+     "source": "A",
+     "information": "2",
+     "source_name": "New Jersey A5090 introduced text"
+    },
+    {
+     "claim": "On December 10, 2026, the Assembly Science, Innovation and Technology Committee reported A5090 out with amendments and sent it to Assembly Appropriations.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New Jersey Legislature A5090 status record"
+    },
+    {
+     "claim": "Reports of the amendments say the penalty rose to up to $5 million for each violation and a reasonable efforts defense was removed.",
+     "source": "C",
+     "information": "3",
+     "source_name": "Jersey Vindicator report of the December 10 amendments"
+    },
+    {
+     "claim": "You live, sell, or release open models or code in New Jersey, or your platform is accessible to New Jersey residents.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your New Jersey legislators through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSAIDefense state campaign page"
+    }
+   ]
+  },
+  {
+   "title": "Do not sell API, on-premise, or on-device products on Kanana weights: Kakao must grant a separate commercial license",
+   "decision": "Ignore",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Kakao publishes Kanana-2-o-1.3b weights under the Kanana Open License Agreement, a custom license, not Apache or MIT. You may build and run your own services on the weights. You need a separate commercial license from Kakao, at Kakao sole discretion, to sell API or cloud access, to sell the weights inside a system integration or on-premise package, or to sell them embedded in on-device products. Those three paths are exactly how a small business sells model work. You skip the resale build, pick weights you can sell, and watch for terms that let anyone distribute.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a Kanana resale product and picking weights you can sell.",
+   "confidence": "high, based on section 4 of the Kanana Open License Agreement in the model repository",
+   "impacts": {
+    "Financial": "You keep your money and time for a model path you can legally sell. You avoid a build that stops at a license request Kakao can refuse.",
+    "Social": "You build bridging ties by warning other builders about the resale rule. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "Kanana Open License Agreement in the Kanana-2-o-1.3b repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/main/LICENSE",
+    "label": "Kanana Open License Agreement"
+   },
+   "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/main/LICENSE",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "Kakao publishes resale terms anyone can take, and a Kanana product becomes clean.",
+    "Resale keeps needing a separate commercial license at Kakao sole discretion."
+   ],
+   "diagnostic_evidence": "A public resale license supports the first hypothesis. Section 4 still naming the separate license supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell API, on-premise, or on-device work on Kanana weights and can pick different weights for the paid path.",
+     "test": "You name one sellable model before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Kakao publishes public resale terms",
+    "The Kanana license changes to a standard license",
+    "A fully open model of similar size ships"
+   ],
+   "reroute_if": "Public resale terms land: move to Exploit and build the product. The agreement stays: stay Ignore and use Kanana only inside your own services, if at all.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kanana-2-o-1.3b weights sit under the Kanana Open License Agreement, a custom license."
+    },
+    {
+     "type": "fact",
+     "text": "Section 4.1 requires a separate commercial license from Kakao to sell API or cloud access, system integration or on-premise packages, or on-device embedded products."
+    },
+    {
+     "type": "fact",
+     "text": "Section 4.2 allows you to build and run your own services on the weights without a commercial license."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell API, on-premise, or on-device work on Kanana weights and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a Kanana resale product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kanana-2-o-1.3b weights sit under the Kanana Open License Agreement, a custom license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kanana Open License Agreement"
+    },
+    {
+     "claim": "Section 4.1 requires a separate commercial license from Kakao to sell API or cloud access, system integration or on-premise packages, or on-device embedded products.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kanana Open License Agreement section 4.1"
+    },
+    {
+     "claim": "Section 4.2 allows you to build and run your own services on the weights without a commercial license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kanana Open License Agreement section 4.2"
+    },
+    {
+     "claim": "You were tempted to sell API, on-premise, or on-device work on Kanana weights and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a Kanana resale product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kanana Open License Agreement"
+    }
+   ]
+  },
+  {
+   "title": "Do not build a paid routing or grading product on jina-decision-v1 weights: the weights are noncommercial",
+   "decision": "Ignore",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Jina AI publishes jina-decision-v1, a decision model that returns a probability over answers to closed questions, for routing, grading, tool choice, and classification. The model has 25.2 billion total parameters and 3.8 billion active per token, with a 256K context. The weights sit under CC BY-NC 4.0, so commercial use is barred and the paid API is the commercial path. The base model, Gemma 4 26B-A4B, is Apache 2.0. You skip the paid build on these weights, build your routing on weights you can sell, and use jina-decision-v1 only for noncommercial tests.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid jina-decision-v1 product and picking weights you can sell.",
+   "confidence": "high, based on the jina-decision-v1 model card for the CC BY-NC 4.0 license and the parameter counts",
+   "impacts": {
+    "Financial": "You keep your money and time for a routing path you can legally sell. You avoid a rebuild when a client asks for commercial terms.",
+    "Social": "You build bridging ties by warning other builders about the noncommercial rule. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "jina-decision-v1 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/jinaai/jina-decision-v1",
+    "label": "jina-decision-v1 model card"
+   },
+   "url": "https://huggingface.co/jinaai/jina-decision-v1",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "Jina publishes commercial terms anyone can take, and a paid product becomes clean.",
+    "The weights stay CC BY-NC 4.0, and commercial use keeps running through the paid API."
+   ],
+   "diagnostic_evidence": "A public commercial license supports the first hypothesis. The model card still naming CC BY-NC 4.0 supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell routing or grading work and can pick different weights for the paid path.",
+     "test": "You name one sellable model before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Jina publishes public commercial terms",
+    "The weights move to a standard license",
+    "A fully open decision model ships"
+   ],
+   "reroute_if": "Public commercial terms land: move to Exploit and build the product. The license stays: stay Ignore and keep jina-decision-v1 to noncommercial tests.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "jina-decision-v1 returns a probability over answers to closed questions and has 25.2 billion total parameters with 3.8 billion active per token."
+    },
+    {
+     "type": "fact",
+     "text": "The jina-decision-v1 weights sit under CC BY-NC 4.0."
+    },
+    {
+     "type": "fact",
+     "text": "The base model Gemma 4 26B-A4B is Apache 2.0."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell routing or grading work and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid jina-decision-v1 product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "jina-decision-v1 returns a probability over answers to closed questions and has 25.2 billion total parameters with 3.8 billion active per token.",
+     "source": "A",
+     "information": "1",
+     "source_name": "jina-decision-v1 model card"
+    },
+    {
+     "claim": "The jina-decision-v1 weights sit under CC BY-NC 4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "jina-decision-v1 model card"
+    },
+    {
+     "claim": "The base model Gemma 4 26B-A4B is Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "jina-decision-v1 model card base model table"
+    },
+    {
+     "claim": "You were tempted to sell routing or grading work and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid jina-decision-v1 product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the jina-decision-v1 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
