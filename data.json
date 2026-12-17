@@ -9741,6 +9741,684 @@
      "source_name": "analyst judgment based on the EuroHPC Fast Lane access page"
     }
    ]
+  },
+  {
+   "title": "Oppose California SB 13 unless open weight releases stay outside state shutdown verification",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "California SB 13, the AI Safety Act, makes a frontier developer contract with a state designated independent verification organization and submit to ongoing oversight. The verifier must evaluate open-weight models and assess whether safeguards remain effective when models are modified. The developer must also maintain a risk containment protocol that can shut down and contain its frontier models in an emergency, and the verifier tests that shutdown on an ongoing basis. A model anyone can download and modify cannot be shut down after release, so the text pushes frontier builders away from open weight releases unless lawmakers narrow it to hosted deployments. You contact your California senator and assemblymember through the Protect Open-Source Developers in Your Statehouse campaign and ask them to keep open releases outside shutdown verification.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+   "confidence": "high, based on the SB 13 bill text on leginfo.legislature.ca.gov for the verifier contract, the open-weight evaluation duty, and the shutdown protocol",
+   "impacts": {
+    "Financial": "You keep selling open model work in California without a shutdown duty no open release can meet. You spend your budget on building instead of verifier contracts.",
+    "Social": "You stand beside other open builders in the same statehouse fight. You build a bonding tie with teams who ship open weights.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep locally run open tools available for private work.",
+    "Moral": "You defend distributing open source AI that no state verifier can recall. You stand for release terms a builder can actually keep."
+   },
+   "sourced_from": "SB 13 bill text on leginfo.legislature.ca.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB13",
+    "label": "SB 13 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-13",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text limits shutdown verification to hosted frontier deployments.",
+    "The open-weight evaluation and shutdown duties advance, and frontier builders stop open releases in California."
+   ],
+   "diagnostic_evidence": "Amended text naming hosted deployments only supports the first hypothesis. A committee vote keeping open-weight shutdown verification supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, sell, host, or use open models that California law could reach.",
+     "test": "You name one open model or customer deployment the bill could reach before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 13 gets a committee hearing date",
+    "Amendments limit shutdown duties to hosted models",
+    "The open-weight evaluation duty stays in the text"
+   ],
+   "reroute_if": "Text protects open releases: move to Share and send the language to other state builders. The bill dies in committee: move to Ignore and stop tracking it. The duties advance without protection: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 13 makes frontier developers prove they can shut down their models, and it names open-weight models for verifier review. Once weights are public, nobody can recall them, so this duty pushes builders to keep models closed. Please keep open releases outside shutdown verification, or vote no on SB 13. Thank you.",
+    "California Assemblymember": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 13 makes frontier developers prove they can shut down their models, and it names open-weight models for verifier review. Once weights are public, nobody can recall them, so this duty pushes builders to keep models closed. Please keep open releases outside shutdown verification, or vote no on SB 13. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that I can inspect and run myself. SB 13 would require proof that a public model can be shut down after release, which nobody can do. Please protect open releases in SB 13 so open tools stay available. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SB 13 makes a frontier developer contract with a state designated independent verification organization and submit to ongoing oversight."
+    },
+    {
+     "type": "fact",
+     "text": "The verifier must evaluate open-weight models and assess whether safeguards remain effective when models are modified."
+    },
+    {
+     "type": "fact",
+     "text": "The developer must maintain a risk containment protocol that can shut down and contain its frontier models in an emergency, and the verifier tests that shutdown on an ongoing basis."
+    },
+    {
+     "type": "judgment",
+     "text": "A model anyone can download and modify cannot be shut down after release, so the text pushes frontier builders away from open weight releases unless lawmakers narrow it to hosted deployments."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, sell, host, or use open models that California law could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SB 13 makes a frontier developer contract with a state designated independent verification organization and submit to ongoing oversight.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 13 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "The verifier must evaluate open-weight models and assess whether safeguards remain effective when models are modified.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 13 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "The developer must maintain a risk containment protocol that can shut down and contain its frontier models in an emergency, and the verifier tests that shutdown on an ongoing basis.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 13 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "A model anyone can download and modify cannot be shut down after release, so the text pushes frontier builders away from open weight releases unless lawmakers narrow it to hosted deployments.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on SB 13 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "You build, sell, host, or use open models that California law could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on SB 13 bill text on leginfo.legislature.ca.gov"
+    }
+   ]
+  },
+  {
+   "title": "Oppose S. 3813, the CLEAR Act, unless open and noncommercial releases get a safe harbor",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "S. 3813, the CLEAR Act, makes anyone who trains or releases a generative AI model file a notice with the Register of Copyrights. The notice must carry a sufficiently detailed summary of each registered or scheduled copyrighted work in the training dataset. You file not later than 30 days before commercial use or release, and the bill says release counts without regard to whether it is commercial or to the public or a third party. Missing the notice costs not less than $5,000 per failure, up to $2,500,000 a year, plus an injunction and attorney fees. The text names no open source or noncommercial exemption, so a free open release carries the same pre-release filing duty as a paid product. You contact your senators through the Keep AI Open campaign and ask for an open and noncommercial safe harbor.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your senators through the Keep AI Open campaign page.",
+   "confidence": "high, based on the S. 3813 bill text on govinfo.gov for the notice duty, the 30 day filing window, and the penalty amounts",
+   "impacts": {
+    "Financial": "You keep releasing open models without a federal filing and penalty risk on every release. You spend your budget on training and documentation instead of legal review.",
+    "Social": "You stand beside other open builders asking for the same safe harbor. You build a bonding tie with teams who publish training data openly.",
+    "Health": "You settle your position with one message this month instead of watching Senate filings nightly. You keep free open tools available for private work.",
+    "Moral": "You defend creating and distributing open source AI without a permission filing first. You stand for training data summaries that open builders already publish by choice."
+   },
+   "sourced_from": "S. 3813 bill text on govinfo.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3813is/xml/BILLS-119s3813is.xml",
+    "label": "S. 3813 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-3813-clear-act",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill expires with the Congress, or amended text adds an open and noncommercial safe harbor.",
+    "The notice duty advances with no exemption, and small open releases carry filing and penalty risk."
+   ],
+   "diagnostic_evidence": "Amended text naming an open safe harbor supports the first hypothesis. A reintroduced bill keeping the same duty with no exemption supports the second.",
+   "assumptions": [
+    {
+     "text": "You train, fine-tune, or release open models that a federal notice duty could reach.",
+     "test": "You name one open model release of yours the bill could reach before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "S. 3813 or a successor gets a committee hearing",
+    "Amendments add an open or noncommercial safe harbor",
+    "The 30 day pre-release duty stays with no exemption"
+   ],
+   "reroute_if": "Text adds a safe harbor: move to Share and send the language to other open builders. The bill expires with no successor: move to Ignore and stop tracking it. The duty advances without a safe harbor: stay Ensure and call before any floor vote.",
+   "scripts": {
+    "United States Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. S. 3813, the CLEAR Act, makes anyone releasing a model file a federal notice 30 days before release, even for a free open release, with penalties from $5,000 per failure. Open builders already publish their training data summaries by choice. Please add an open and noncommercial safe harbor, or oppose S. 3813. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that I can inspect and run myself. S. 3813 would make people file a federal notice before sharing a free model, with large penalties for missing it. Please protect free open releases with a safe harbor. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "S. 3813 makes anyone who trains or releases a generative AI model file a notice with a sufficiently detailed summary of each registered or scheduled copyrighted work in the training dataset."
+    },
+    {
+     "type": "fact",
+     "text": "The notice is due not later than 30 days before commercial use or release, without regard to whether the release is commercial or to the public or a third party."
+    },
+    {
+     "type": "fact",
+     "text": "Missing the notice costs not less than $5,000 per failure, up to $2,500,000 a year, plus an injunction and attorney fees."
+    },
+    {
+     "type": "judgment",
+     "text": "The text names no open source or noncommercial exemption, so a free open release carries the same pre-release filing duty as a paid product."
+    },
+    {
+     "type": "assumption",
+     "text": "You train, fine-tune, or release open models that a federal notice duty could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your senators through the Keep AI Open campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "S. 3813 makes anyone who trains or releases a generative AI model file a notice with a sufficiently detailed summary of each registered or scheduled copyrighted work in the training dataset.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 3813 bill text on govinfo.gov"
+    },
+    {
+     "claim": "The notice is due not later than 30 days before commercial use or release, without regard to whether the release is commercial or to the public or a third party.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 3813 bill text on govinfo.gov"
+    },
+    {
+     "claim": "Missing the notice costs not less than $5,000 per failure, up to $2,500,000 a year, plus an injunction and attorney fees.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 3813 bill text on govinfo.gov"
+    },
+    {
+     "claim": "The text names no open source or noncommercial exemption, so a free open release carries the same pre-release filing duty as a paid product.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on S. 3813 bill text on govinfo.gov"
+    },
+    {
+     "claim": "You train, fine-tune, or release open models that a federal notice duty could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your senators through the Keep AI Open campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on S. 3813 bill text on govinfo.gov"
+    }
+   ]
+  },
+  {
+   "title": "Run MiniCPM5-15B-A2.5B on a phone or PC and sell a private on-device work agent",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0 for the repository and the weights. It is open weights, not fully open source: parts of the training corpus and parts of the post-training data are released, so nobody can rebuild it end to end. You pick it anyway for one plain reason: it runs an agent on the device itself, about 3 GB of memory at 30 tokens a second on a phone in the maker test, and it works with Codex and Claude Code style harnesses. The trade is clear: you give up rebuild rights and gain a private agent on hardware a small firm already owns. You download the GGUF build, wire it into one client workflow, and sell setup plus support.",
+   "likelihood": "Likely (about 70%) you can run the model on your own machine this week and show one client a private on-device agent.",
+   "confidence": "high, based on the MiniCPM5-15B-A2.5B model card on huggingface.co for the Apache 2.0 license, the partial data release, and the on-device speed test",
+   "impacts": {
+    "Financial": "You earn setup and support fees from firms that will not send data to a cloud API. You keep the margin because the model runs on hardware the client owns.",
+    "Social": "You build a bridging tie to local firms that need private automation. You join the builders shipping agents that run on the device.",
+    "Health": "You keep client data on the device and off your own servers. You sleep without holding another firm records overnight.",
+    "Moral": "You defend using and distributing open weights anyone can inspect and run. You show a private agent beats a rented one for small firms."
+   },
+   "sourced_from": "MiniCPM5-15B-A2.5B model card on huggingface.co",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "label": "MiniCPM5-15B-A2.5B model card"
+   },
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "links": [
+    {
+     "label": "Get the GGUF build for llama.cpp",
+     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "The model holds up on real client tasks at phone and PC speed, and firms pay for private setup.",
+    "Agent quality falls short on real work, and clients stay with cloud tools."
+   ],
+   "diagnostic_evidence": "A client paying for a second workflow supports the first hypothesis. Repeated task failures on your own test set support the second.",
+   "assumptions": [
+    {
+     "text": "You have a phone or PC that can run a quantized 15B model and one firm that values private data.",
+     "test": "You name the device and the firm before you download the model.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "You run one full agent task on your own device",
+    "A firm asks for a paid pilot",
+    "OpenBMB releases more of the training data"
+   ],
+   "reroute_if": "A fully open source model matches this on-device speed: move to Exploit on that model and switch your offer. The model fails your task tests: move to Ignore and stop selling it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0 for the repository and the weights, with 15B total and 2.5B active parameters."
+    },
+    {
+     "type": "fact",
+     "text": "Parts of the training corpus and parts of the post-training data are released, so the model is open weights and not rebuildable end to end."
+    },
+    {
+     "type": "fact",
+     "text": "The maker test reports about 3 GB of memory at 30 tokens a second on a phone, with Codex and Claude Code harness compatibility."
+    },
+    {
+     "type": "judgment",
+     "text": "You pick it for on-device agent speed on hardware a small firm already owns, and you give up rebuild rights to get it."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a phone or PC that can run a quantized 15B model and one firm that values private data."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run the model on your own machine this week and show one client a private on-device agent."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0 for the repository and the weights, with 15B total and 2.5B active parameters.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "Parts of the training corpus and parts of the post-training data are released, so the model is open weights and not rebuildable end to end.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "The maker test reports about 3 GB of memory at 30 tokens a second on a phone, with Codex and Claude Code harness compatibility.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "You pick it for on-device agent speed on hardware a small firm already owns, and you give up rebuild rights to get it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "You have a phone or PC that can run a quantized 15B model and one firm that values private data.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run the model on your own machine this week and show one client a private on-device agent.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on MiniCPM5-15B-A2.5B model card on huggingface.co"
+    }
+   ]
+  },
+  {
+   "title": "Run NVIDIA Kumo Forecast and Anomaly on your own machine and sell private forecasting",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "NVIDIA publishes four Kumo foundation models for structured data, and Kumo Forecast and Kumo Anomaly carry Apache 2.0 weights licenses. They are open weights: NVIDIA does not release the training data, so nobody can rebuild them. You pick them for one plain reason: they predict from your rows in one forward pass with no training pipeline, on CPU or small GPU class hardware. Kumo Forecast reads a time series of at least 512 rows and returns future values. Kumo Anomaly needs no labels and returns a score and a flag per time step. You download the weights, run one client sales or sensor table locally, and sell forecasting that never leaves the building.",
+   "likelihood": "Likely (about 70%) you can run Kumo Forecast or Anomaly on one client table this week and show a private forecast.",
+   "confidence": "high, based on the NVIDIA Kumo model comparison docs on docs.nvidia.com for the Apache 2.0 weights licenses, the row requirements, and the no-training design",
+   "impacts": {
+    "Financial": "You earn forecasting fees from firms that keep sales and sensor data in house. You keep the margin because the models run on hardware you already own.",
+    "Social": "You build a bridging tie to local firms with tables nobody analyzes. You join the builders putting open weights to paid work.",
+    "Health": "You keep client tables on your own machine and off cloud dashboards. You finish one forecast in one sitting instead of building a training pipeline.",
+    "Moral": "You defend using open weights anyone can download and inspect. You show small firms gain from models they control."
+   },
+   "sourced_from": "NVIDIA Kumo model docs on docs.nvidia.com",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.nvidia.com/sdgm/structured-data-models/models",
+    "label": "NVIDIA Kumo model docs"
+   },
+   "url": "https://docs.nvidia.com/sdgm/structured-data-models/models",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Kumo forecasts beat a spreadsheet baseline on a real client table, and the firm pays for monthly runs.",
+    "Forecast quality matches a simple baseline, and firms see no reason to pay."
+   ],
+   "diagnostic_evidence": "A client paying for a second table supports the first hypothesis. A backtest tying a moving average supports the second.",
+   "assumptions": [
+    {
+     "text": "You can get one client time series with at least 512 rows to test on.",
+     "test": "You name the client and the table before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "You run one backtest against a simple baseline",
+    "A firm asks for a paid monthly forecast",
+    "NVIDIA releases training data or code for Kumo"
+   ],
+   "reroute_if": "A fully open source forecasting model matches this quality: move to Exploit on that model and switch your offer. Backtests tie a simple baseline: move to Ignore and stop selling it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA Kumo Forecast and Kumo Anomaly carry Apache 2.0 weights licenses, and all four Kumo models download weights from Hugging Face on first use."
+    },
+    {
+     "type": "fact",
+     "text": "Kumo Forecast reads a time series of at least 512 rows and returns future values, and Kumo Anomaly needs no labels and returns a score and a flag per time step."
+    },
+    {
+     "type": "fact",
+     "text": "The Kumo models predict in one forward pass with no training pipeline and no retraining schedule."
+    },
+    {
+     "type": "judgment",
+     "text": "You pick Kumo for paid forecasting on small hardware with no training pipeline, and you give up rebuild rights to get it."
+    },
+    {
+     "type": "assumption",
+     "text": "You can get one client time series with at least 512 rows to test on."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run Kumo Forecast or Anomaly on one client table this week and show a private forecast."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA Kumo Forecast and Kumo Anomaly carry Apache 2.0 weights licenses, and all four Kumo models download weights from Hugging Face on first use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "Kumo Forecast reads a time series of at least 512 rows and returns future values, and Kumo Anomaly needs no labels and returns a score and a flag per time step.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "The Kumo models predict in one forward pass with no training pipeline and no retraining schedule.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "You pick Kumo for paid forecasting on small hardware with no training pipeline, and you give up rebuild rights to get it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "You can get one client time series with at least 512 rows to test on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run Kumo Forecast or Anomaly on one client table this week and show a private forecast.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA Kumo model docs on docs.nvidia.com"
+    }
+   ]
+  },
+  {
+   "title": "Build an open source engineering agent harness by January 5 for $400,000",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Google runs the Agent Harness on Physical-Engineering Last Exam competition on Kaggle with a $400,000 prize pool for the top 3 systems. Your entry is a public GitHub repository with an Apache 2.0 or MIT license, a Kaggle Writeup, and committed artifacts from the 29 public dev tasks. Local development can use any self-hosted open weight model, and Stage 2 runs the top 100 harnesses on 56 hidden structural, civil, electrical, and mechanical tasks. Finalists need a mean score of at least 0.138 to qualify for prizes. You clone the starter, improve the harness loop on dev tasks, and submit before the January 5 close. Win or lose, you keep an open source harness you can sell to engineering firms.",
+   "likelihood": "Even chance (about 50%) you can submit a qualifying open source harness by January 5 and keep a sellable artifact either way.",
+   "confidence": "medium, based on the Kaggle competition page and listing for the license rule, prize pool, and close date",
+   "impacts": {
+    "Financial": "You gain a shot at $400,000 in prize money from Google. You keep an open source harness you can sell to engineering firms after the contest.",
+    "Social": "You build a bridging tie to engineers who grade agent work for a living. You join the builders publishing harness code in public.",
+    "Health": "You work in focused sprints on 29 dev tasks with a clear finish line. You keep your evenings by capping runs before the deadline week.",
+    "Moral": "You defend creating open source AI tools under Apache 2.0 or MIT. You show open harness code earns money in the open."
+   },
+   "sourced_from": "Kaggle competition page for the Physical-Engineering Last Exam",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+    "label": "Kaggle competition page"
+   },
+   "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your harness clears the qualifying score and reaches the top 100 for Stage 2.",
+    "Your harness misses the gate, and you keep the code and the failure analysis as your return."
+   ],
+   "diagnostic_evidence": "A dev score above the qualifying line supports the first hypothesis. A dev score stuck below it after two improvement rounds supports the second.",
+   "assumptions": [
+    {
+     "text": "You can spend focused hours before January 5 building and testing an agent harness.",
+     "test": "You block the hours on your calendar before you clone the starter.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your harness passes the kit check",
+    "Your dev score crosses the qualifying line",
+    "Google publishes Stage 1 results"
+   ],
+   "reroute_if": "You reach Stage 2: stay Exploit and write up the result for engineering clients. You miss the gate: move to Share and publish the failure analysis for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google runs the competition on Kaggle, and entries need a public GitHub repository with an Apache 2.0 or MIT license, a Kaggle Writeup, and committed artifacts."
+    },
+    {
+     "type": "fact",
+     "text": "Local development can use any self-hosted open weight model, and Stage 2 runs the top 100 harnesses on 56 hidden engineering tasks."
+    },
+    {
+     "type": "fact",
+     "text": "Finalists need a mean Stage 2 score of at least 0.138 to qualify for prizes, and prizes go to the top 3 systems."
+    },
+    {
+     "type": "judgment",
+     "text": "Win or lose, you keep an open source harness you can sell to engineering firms."
+    },
+    {
+     "type": "assumption",
+     "text": "You can spend focused hours before January 5 building and testing an agent harness."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit a qualifying open source harness by January 5 and keep a sellable artifact either way."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google runs the competition on Kaggle, and entries need a public GitHub repository with an Apache 2.0 or MIT license, a Kaggle Writeup, and committed artifacts.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle competition page for the Physical-Engineering Last Exam"
+    },
+    {
+     "claim": "Local development can use any self-hosted open weight model, and Stage 2 runs the top 100 harnesses on 56 hidden engineering tasks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle competition page for the Physical-Engineering Last Exam"
+    },
+    {
+     "claim": "Finalists need a mean Stage 2 score of at least 0.138 to qualify for prizes, and prizes go to the top 3 systems.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle competition page for the Physical-Engineering Last Exam"
+    },
+    {
+     "claim": "Win or lose, you keep an open source harness you can sell to engineering firms.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Kaggle competition page for the Physical-Engineering Last Exam"
+    },
+    {
+     "claim": "You can spend focused hours before January 5 building and testing an agent harness.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit a qualifying open source harness by January 5 and keep a sellable artifact either way.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Kaggle competition page for the Physical-Engineering Last Exam"
+    }
+   ]
+  },
+  {
+   "title": "Apply to Together AI for up to $15,000 in credits and fine-tune a fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Together AI runs a selection-based Startup Accelerator for AI startups. The Build tier covers startups that raised up to $5M and gives up to $15,000 in free platform credits plus 3 hours of forward deployed engineering time. Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters. You apply with one plan: fine-tune a fully open source model on your own data, publish the weights, and serve the result to paying clients. The credits pay the training bill while the model stays yours to distribute.",
+   "likelihood": "Likely (about 70%) you can submit a complete application this week with one fine-tuning plan for a fully open model.",
+   "confidence": "high, based on the Together AI Startup Accelerator page for the Build tier limit, the credit amount, and the covered services",
+   "impacts": {
+    "Financial": "You save up to $15,000 on fine-tuning and serving costs. You keep the trained weights and the client revenue they earn.",
+    "Social": "You build a bridging tie to Together AI engineers and its developer community. You join the startups shipping open models in public.",
+    "Health": "You finish one application in one sitting instead of pricing GPU rentals nightly. You keep your training plan on one page.",
+    "Moral": "You defend creating open source AI by publishing weights anyone can redistribute. You show startup credits can leave an open model behind."
+   },
+   "sourced_from": "Together AI Startup Accelerator page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.together.ai/startup-accelerator",
+    "label": "Together AI Startup Accelerator page"
+   },
+   "url": "https://www.together.ai/startup-accelerator",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Together AI accepts you into the Build tier and credits fund your fine-tune.",
+    "Together AI passes, and you run a smaller fine-tune on your own hardware."
+   ],
+   "diagnostic_evidence": "An acceptance email with a credit balance supports the first hypothesis. A rejection or silence after one follow-up supports the second.",
+   "assumptions": [
+    {
+     "text": "You run or are starting a small AI business that fits the Build tier limit of up to $5M raised.",
+     "test": "You name your business and your fine-tuning target before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Together AI replies to your application",
+    "Credits land in your account",
+    "You publish fine-tuned open weights"
+   ],
+   "reroute_if": "Credits land: stay Exploit and publish the weights when training finishes. Together AI passes: move to Ignore and fine-tune a smaller model yourself.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Together AI Startup Accelerator is selection-based, and the Build tier covers startups that raised up to $5M."
+    },
+    {
+     "type": "fact",
+     "text": "Build tier benefits include up to $15,000 in free platform credits and 3 hours of forward deployed engineering time."
+    },
+    {
+     "type": "fact",
+     "text": "Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters."
+    },
+    {
+     "type": "judgment",
+     "text": "The credits pay the training bill while the fine-tuned model stays yours to distribute."
+    },
+    {
+     "type": "assumption",
+     "text": "You run or are starting a small AI business that fits the Build tier limit of up to $5M raised."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can submit a complete application this week with one fine-tuning plan for a fully open model."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Together AI Startup Accelerator is selection-based, and the Build tier covers startups that raised up to $5M.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Together AI Startup Accelerator page"
+    },
+    {
+     "claim": "Build tier benefits include up to $15,000 in free platform credits and 3 hours of forward deployed engineering time.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Together AI Startup Accelerator page"
+    },
+    {
+     "claim": "Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Together AI Startup Accelerator page"
+    },
+    {
+     "claim": "The credits pay the training bill while the fine-tuned model stays yours to distribute.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Together AI Startup Accelerator page"
+    },
+    {
+     "claim": "You run or are starting a small AI business that fits the Build tier limit of up to $5M raised.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can submit a complete application this week with one fine-tuning plan for a fully open model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Together AI Startup Accelerator page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
