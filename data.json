@@ -5957,6 +5957,134 @@
      "source_name": "analyst judgment based on the OpenEuroLLM model card"
     }
    ]
+  },
+  {
+   "title": "Oppose S. 2938, which counts releasing an open model as deployment under a federal evaluation program",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senators Hawley and Blumenthal introduced S. 2938, the Artificial Intelligence Risk Evaluation Act of 2025, on September 29, 2025. The bill text defines deploy to include releasing an open source advanced artificial intelligence system. A covered developer would have to join a federal evaluation program and hand over code, training data, and model weights on request. Nobody could deploy a covered system unless they comply, and a violation carries a fine of at least $1,000,000 per day. The covered line starts above 10 to the 26th training operations, and the Secretary could propose a new line by rule. The bill sits in committee, and sponsors would need to reintroduce it in the next Congress. You contact your senators and representative through the Keep AI Open campaign and ask them to reject any text that treats publishing an open model as deployment needing federal participation.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page.",
+   "confidence": "high, based on the S. 2938 bill text on congress.gov for the deploy definition, participation duty, and fine",
+   "impacts": {
+    "Financial": "You keep publishing and hosting open model services without pricing in a federal evaluation gate. You spend your budget on building instead of compliance staff.",
+    "Social": "You contact Congress beside open builders in other states. You build a bonding tie with publishers who face the same release definition.",
+    "Health": "You settle your position with one message this month instead of tracking the bill nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating, using, and distributing open source AI against a release gate. You stand for publishing lawful tools without federal participation first."
+   },
+   "sourced_from": "S. 2938 bill text on congress.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2938/text/is",
+    "label": "bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-2938",
+   "links": [
+    {
+     "label": "Keep AI Open campaign at osaidefense.org",
+     "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or reintroduced text gains a clear protection for releasing open models.",
+    "The deploy definition advances, so releasing a covered open model needs federal program participation."
+   ],
+   "diagnostic_evidence": "Reintroduced text with an open release protection, or no reintroduction, supports the first hypothesis. A markup keeping deploy defined to include open source release supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or build on open models that a covered-system line could reach as models grow.",
+     "test": "You name one model or service you ship before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Sponsors reintroduce the bill in the next Congress",
+    "A committee hearing or markup is scheduled",
+    "The text gains or lacks an open release protection"
+   ],
+   "reroute_if": "Text protects open release: move to Share and send the language to other builders. No reintroduction by April 1, 2027: move to Ignore and stop tracking it. The deploy definition advances without protection: stay Ensure and call before markup.",
+   "scripts": {
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. S. 2938 counts releasing an open model as deployment and would fine a covered developer at least $1,000,000 per day outside a federal evaluation program. Please reject any text that treats publishing an open model as deployment. Punish harmful conduct, not lawful open tools. Thank you.",
+    "Your representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I depend on open models anyone can download and inspect. Please oppose S. 2938 and keep creating, using, and distributing open source AI lawful without federal program participation. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can download and check. Please do not make publishing them count as deployment under a federal program. Keep open models lawful for ordinary people. Thank you."
+   },
+   "featured": true,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "S. 2938 defines deploy to include releasing an open source advanced artificial intelligence system."
+    },
+    {
+     "type": "fact",
+     "text": "A covered developer would have to join the federal evaluation program and provide code, training data, and model weights on request."
+    },
+    {
+     "type": "fact",
+     "text": "Deploying a covered system outside compliance carries a fine of at least $1,000,000 per day."
+    },
+    {
+     "type": "fact",
+     "text": "Senators Hawley and Blumenthal introduced S. 2938 on September 29, 2025, and it was referred to committee."
+    },
+    {
+     "type": "judgment",
+     "text": "Counting open release as deployment turns publishing into a gated act and favors labs that can staff compliance teams."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or build on open models that a covered-system line could reach as models grow."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "S. 2938 defines deploy to include releasing an open source advanced artificial intelligence system.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 2938 bill text on congress.gov"
+    },
+    {
+     "claim": "A covered developer would have to join the federal evaluation program and provide code, training data, and model weights on request.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 2938 bill text on congress.gov"
+    },
+    {
+     "claim": "Deploying a covered system outside compliance carries a fine of at least $1,000,000 per day.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 2938 bill text on congress.gov"
+    },
+    {
+     "claim": "Senators Hawley and Blumenthal introduced S. 2938 on September 29, 2025, and it was referred to committee.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 2938 bill text on congress.gov"
+    },
+    {
+     "claim": "Counting open release as deployment turns publishing into a gated act and favors labs that can staff compliance teams.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the S. 2938 bill text"
+    },
+    {
+     "claim": "You publish, host, or build on open models that a covered-system line could reach as models grow.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Keep AI Open campaign page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
