@@ -10419,6 +10419,657 @@
      "source_name": "analyst judgment based on Together AI Startup Accelerator page"
     }
    ]
+  },
+  {
+   "title": "Apply by December 20 for the M3 Fellowship: $3,000 to $4,000 a month to publish open source AI security work",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The M3 Fellowship pays senior security professionals $3,000 to $4,000 a month for a remote build phase of 10 hours a week, starting with one month and extending by two more for projects that clear the bar. A funded week in London runs February 7 to 13, 2027, with flights, hotel, and food covered and no stipend that week. You keep your job, you pick your project direction, and the one requirement is that your output gets published, such as open source code, a paper, or a new org. You need a CV or LinkedIn profile, no prior AI safety experience, and the final deadline is December 20, 2026 at 11:59pm AoE. You propose one open source tool that helps people audit, secure, or run open models safely, then publish the code for anyone to inspect.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by submitting one application with a CV and one open source project idea before December 20, 2026.",
+   "confidence": "high, based on the M3 Fellowship page for the stipend, the London week, the publish requirement, and the December 20 deadline",
+   "impacts": {
+    "Financial": "You gain $3,000 to $4,000 a month for up to three months while you keep your job. You earn paid time to build an open tool you own and can sell support for later.",
+    "Social": "You build bridging ties with security professionals and AI security organizations in one funded London week. You join a cohort that refers work and collaborators to each other.",
+    "Health": "You work 10 hours a week on a set schedule instead of unpaid nights. You keep your sleep and your day job while the project moves.",
+    "Moral": "You defend creating, using, and distributing open source AI by publishing security code anyone can inspect. You show open tools can be audited in public instead of trusted blindly."
+   },
+   "sourced_from": "M3 Fellowship page",
+   "evidence": {
+    "primary": true,
+    "url": "https://m3fellowship.com/",
+    "label": "M3 Fellowship page"
+   },
+   "url": "https://apply.m3fellowship.com/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "M3 accepts you and the stipend funds three months of published open source work.",
+    "M3 passes, and you build a smaller version of the tool in public anyway."
+   ],
+   "diagnostic_evidence": "An offer email from M3 supports the first hypothesis. A rejection or silence after the deadline supports the second.",
+   "assumptions": [
+    {
+     "text": "You are a senior security professional who can spend a week in London in February 2027.",
+     "test": "You name your security experience and check the London dates against your job before you apply.",
+     "review_date": "2026-12-20"
+    }
+   ],
+   "indicators": [
+    "M3 replies to your application",
+    "Decisions go out in mid-January 2027",
+    "Your project output gets published"
+   ],
+   "reroute_if": "An offer lands: stay Exploit and publish the open source output. M3 passes: move to Share and send the fellowship to a senior security peer next round.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "M3 pays $3,000 to $4,000 a month for a remote build phase of 10 hours a week, starting with one month and extending by two more."
+    },
+    {
+     "type": "fact",
+     "text": "The London week runs February 7 to 13, 2027 with flights, hotel, and food covered."
+    },
+    {
+     "type": "fact",
+     "text": "The one requirement is that your output gets published, such as open source code, a paper, or a new org."
+    },
+    {
+     "type": "fact",
+     "text": "The final deadline is December 20, 2026 at 11:59pm AoE, and you need a CV or LinkedIn profile."
+    },
+    {
+     "type": "assumption",
+     "text": "You are a senior security professional who can spend a week in London in February 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this week by submitting one application with a CV and one open source project idea before December 20, 2026."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "M3 pays $3,000 to $4,000 a month for a remote build phase of 10 hours a week, starting with one month and extending by two more.",
+     "source": "A",
+     "information": "1",
+     "source_name": "M3 Fellowship page"
+    },
+    {
+     "claim": "The London week runs February 7 to 13, 2027 with flights, hotel, and food covered.",
+     "source": "A",
+     "information": "1",
+     "source_name": "M3 Fellowship page"
+    },
+    {
+     "claim": "The one requirement is that your output gets published, such as open source code, a paper, or a new org.",
+     "source": "A",
+     "information": "1",
+     "source_name": "M3 Fellowship page"
+    },
+    {
+     "claim": "The final deadline is December 20, 2026 at 11:59pm AoE, and you need a CV or LinkedIn profile.",
+     "source": "A",
+     "information": "1",
+     "source_name": "M3 Fellowship page"
+    },
+    {
+     "claim": "You are a senior security professional who can spend a week in London in February 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by submitting one application with a CV and one open source project idea before December 20, 2026.",
+     "source": "B",
+     "information": "3",
+     "source_name": "M3 Fellowship page"
+    }
+   ]
+  },
+  {
+   "title": "Build an agent factory on open models by December 21 for a share of $3,500 from BAND and Starfield",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The Dark Factory Hackathon runs a build window from December 14 to 21, 2026, with registration and submissions closing December 21 at 17:00 UTC. BAND and Starfield put up $3,500 in prizes for the top three teams of 1 to 6 people. Your team builds a factory of at least three coding agent seats in BAND Desktop, then lets the factory build one service, Exposure, in four stages with no human steering. The hackathon focuses on open weight models, which are open source without the training data to rebuild them, and open weight models through an API are enough to compete with no GPU required. You submit a public GitHub repository with your mandates and factory notes, so the work stays inspectable after judging.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026.",
+   "confidence": "high, based on the Dark Factory Hackathon page for the prize pool, the December 21 deadline, the three seat rule, and the public repository requirement",
+   "impacts": {
+    "Financial": "You gain a shot at a share of $3,500 with no GPU bill, because open weight models through an API are enough. You keep a reusable agent factory you can sell as setup work later.",
+    "Social": "You build bridging ties with agent builders who judge and watch the same public repositories. You join a team of up to six people shipping in the open.",
+    "Health": "You let your agents run the build while you watch, instead of steering every step by hand. You keep your evenings bounded by one fixed deadline.",
+    "Moral": "You defend creating, using, and distributing open source AI by proving open models can do real engineering work in public. You publish mandates anyone can inspect and reuse."
+   },
+   "sourced_from": "Dark Factory Hackathon page",
+   "evidence": {
+    "primary": true,
+    "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+    "label": "Dark Factory Hackathon page"
+   },
+   "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your factory finishes enough stages to place in the top three and win prize money.",
+    "Your factory stalls early, and you keep the public repository and the reusable mandates."
+   ],
+   "diagnostic_evidence": "A top three result supports the first hypothesis. A low stage count with a clean public repository supports the second.",
+   "assumptions": [
+    {
+     "text": "You can set up three BAND agent seats and model access this week.",
+     "test": "You register and message between two of your own seats before you build.",
+     "review_date": "2026-12-21"
+    }
+   ],
+   "indicators": [
+    "Registration closes December 21, 2026",
+    "Your public repository passes the harness check",
+    "Winners get announced"
+   ],
+   "reroute_if": "You place: stay Exploit and sell factory setup work from the public repository. You miss: move to Share and send the factory notes to other open model builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Registration and submissions close December 21, 2026 at 17:00 UTC, and teams run 1 to 6 people."
+    },
+    {
+     "type": "fact",
+     "text": "BAND and Starfield put up $3,500 in prizes for the top three teams."
+    },
+    {
+     "type": "fact",
+     "text": "Your factory needs at least three coding agent seats in BAND Desktop and builds the Exposure service in four stages with no human steering."
+    },
+    {
+     "type": "fact",
+     "text": "The hackathon focuses on open weight models, and open weight models through an API are enough to compete with no GPU required."
+    },
+    {
+     "type": "assumption",
+     "text": "You can set up three BAND agent seats and model access this week."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Registration and submissions close December 21, 2026 at 17:00 UTC, and teams run 1 to 6 people.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Dark Factory Hackathon page"
+    },
+    {
+     "claim": "BAND and Starfield put up $3,500 in prizes for the top three teams.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Dark Factory Hackathon page"
+    },
+    {
+     "claim": "Your factory needs at least three coding agent seats in BAND Desktop and builds the Exposure service in four stages with no human steering.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Dark Factory Hackathon page"
+    },
+    {
+     "claim": "The hackathon focuses on open weight models, and open weight models through an API are enough to compete with no GPU required.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Dark Factory Hackathon page"
+    },
+    {
+     "claim": "You can set up three BAND agent seats and model access this week.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Dark Factory Hackathon page"
+    }
+   ]
+  },
+  {
+   "title": "Apply by January 8 for a Berkman Klein fellowship up to $75,000 to build open source AI tools in public",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The Berkman Klein Center accepts fellowship applications until January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028. Track 1 fellows reside in Cambridge, Massachusetts and can receive a stipend of up to $6,250 per month, up to $75,000 for 12 months, from a limited and extremely competitive pool. Track 2 fellows from practice keep their primary employment, visit Cambridge at least three times, and receive a $10,000 stipend. Every fellow produces at least one significant public output, and the listed forms include open source research tools and datasets. Track 2 fellows sign a contributor license agreement so the work remains open to the public while they retain ownership. You propose one open source AI tool or dataset that helps people inspect, audit, or run open models themselves.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a public open source output plan before January 8, 2027.",
+   "confidence": "high, based on the Berkman Klein Center open call page for the stipends, the two tracks, the public output forms, and the January 8 deadline",
+   "impacts": {
+    "Financial": "You gain up to $75,000 on Track 1 or $10,000 on Track 2 from a named payer. You earn a funded year to build open tools instead of fitting them around paid work.",
+    "Social": "You build bridging ties with Harvard faculty, students, and fellows across sectors. You join a community that cites and reuses public work.",
+    "Health": "You work on one research agenda with a set term instead of scattered unpaid projects. You keep a predictable schedule in Cambridge or on planned visits.",
+    "Moral": "You defend creating, using, and distributing open source AI by leaving tools and datasets anyone can inspect. You show public money can leave open work behind."
+   },
+   "sourced_from": "Berkman Klein Center open call page",
+   "evidence": {
+    "primary": true,
+    "url": "https://cyber.harvard.edu/page/open-call-fellowship-applications-2027-2028",
+    "label": "Berkman Klein Center open call"
+   },
+   "url": "http://brk.mn/2728apply",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Berkman Klein accepts you and funds a year of public open source work.",
+    "Berkman Klein passes, and you ship a smaller public version with other funding."
+   ],
+   "diagnostic_evidence": "An acceptance letter with a stipend supports the first hypothesis. A rejection supports the second.",
+   "assumptions": [
+    {
+     "text": "You can commit full-time in Cambridge on Track 1 or keep your job and visit on Track 2.",
+     "test": "You pick one track and name your public output before you apply.",
+     "review_date": "2027-01-08"
+    }
+   ],
+   "indicators": [
+    "Applications close January 8, 2027",
+    "Berkman Klein announces the cohort",
+    "Your public output ships"
+   ],
+   "reroute_if": "An offer lands: stay Exploit and ship the open source output. Berkman Klein passes: move to Share and send the call to a practitioner next round.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Applications close January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028."
+    },
+    {
+     "type": "fact",
+     "text": "Track 1 fellows can receive up to $6,250 per month, up to $75,000 for 12 months, from a limited pool."
+    },
+    {
+     "type": "fact",
+     "text": "Track 2 fellows from practice keep primary employment and receive a $10,000 stipend."
+    },
+    {
+     "type": "fact",
+     "text": "Listed public output forms include open source research tools and datasets."
+    },
+    {
+     "type": "assumption",
+     "text": "You can commit full-time in Cambridge on Track 1 or keep your job and visit on Track 2."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a public open source output plan before January 8, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Applications close January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Berkman Klein Center open call page"
+    },
+    {
+     "claim": "Track 1 fellows can receive up to $6,250 per month, up to $75,000 for 12 months, from a limited pool.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Berkman Klein Center open call page"
+    },
+    {
+     "claim": "Track 2 fellows from practice keep primary employment and receive a $10,000 stipend.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Berkman Klein Center open call page"
+    },
+    {
+     "claim": "Listed public output forms include open source research tools and datasets.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Berkman Klein Center open call page"
+    },
+    {
+     "claim": "You can commit full-time in Cambridge on Track 1 or keep your job and visit on Track 2.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a public open source output plan before January 8, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Berkman Klein Center open call page"
+    }
+   ]
+  },
+  {
+   "title": "Comment by February 12 so NIST control overlays fit open model pipelines",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "NIST published initial public drafts of IR 8605 and IR 8605A on December 11, 2026, setting methodology and controls for securing AI systems. The public comment period is open through February 12, 2027, and NIST asks for feedback on the structure of the series as distinct volumes for predictive, generative, and agentic systems and secure software development. NIST plans additional volumes in 2027 for generative and agentic systems and secure software development, which is where control language for open release pipelines will harden. You start at osaidefense.org, read the tracker and forum discussion there, then send one comment with the NIST template asking that controls stay testable and proportionate for people who publish open weights and code anyone can inspect.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one comment with the NIST template before February 12, 2027.",
+   "confidence": "high, based on the NIST IR 8605 page for the December 11 drafts, the February 12 comment close, and the planned 2027 volumes",
+   "impacts": {
+    "Financial": "You keep compliance costs proportionate for a small shop that publishes open models. You spend on building instead of mapping controls written for closed deployers.",
+    "Social": "You file a public comment other open builders can cite. You build bridging ties with practitioners shaping the same control language.",
+    "Health": "You close the docket with one comment instead of tracking every draft volume nightly. You keep auditable open tools available for private local use.",
+    "Moral": "You defend creating, using, and distributing open source AI inside the control language assessors will apply. You stand for security anyone can test in public."
+   },
+   "sourced_from": "NIST IR 8605 page",
+   "evidence": {
+    "primary": true,
+    "url": "https://csrc.nist.gov/pubs/ir/8605/ipd",
+    "label": "NIST IR 8605 draft page"
+   },
+   "url": "mailto:cosis@list.nist.gov",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "NIST keeps controls tailored and testable for open release pipelines in the 2027 volumes.",
+    "The overlays harden around closed deployers, and open publishers inherit controls they cannot meet."
+   ],
+   "diagnostic_evidence": "Draft volume text naming open publication and tailoring supports the first hypothesis. Controls assuming a single operator supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or sell work built on open models that assessors could score against these overlays.",
+     "test": "You name one pipeline step the overlay would touch before you comment.",
+     "review_date": "2027-02-12"
+    }
+   ],
+   "indicators": [
+    "The comment period closes February 12, 2027",
+    "NIST publishes the generative volume draft",
+    "Overlay text names open publication"
+   ],
+   "reroute_if": "Controls fit open pipelines: move to Share and send the language to other publishers. Controls harden against open release: stay Ensure and comment on the next volume before its deadline.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NIST published initial public drafts of IR 8605 and IR 8605A on December 11, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The public comment period is open through February 12, 2027, using the attached comment templates."
+    },
+    {
+     "type": "fact",
+     "text": "NIST plans additional volumes in 2027 for generative and agentic systems and secure software development."
+    },
+    {
+     "type": "judgment",
+     "text": "Commenting on methodology now is cheaper than contesting a finished overlay later."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or sell work built on open models that assessors could score against these overlays."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one comment with the NIST template before February 12, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NIST published initial public drafts of IR 8605 and IR 8605A on December 11, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST IR 8605 page"
+    },
+    {
+     "claim": "The public comment period is open through February 12, 2027, using the attached comment templates.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST IR 8605 page"
+    },
+    {
+     "claim": "NIST plans additional volumes in 2027 for generative and agentic systems and secure software development.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST IR 8605 page"
+    },
+    {
+     "claim": "Commenting on methodology now is cheaper than contesting a finished overlay later.",
+     "source": "B",
+     "information": "3",
+     "source_name": "NIST IR 8605 page"
+    },
+    {
+     "claim": "You publish, host, or sell work built on open models that assessors could score against these overlays.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one comment with the NIST template before February 12, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "NIST IR 8605 page"
+    }
+   ]
+  },
+  {
+   "title": "Run WeMM Embedding Omni 0.9B on your own machine and sell private search over text, images, audio, and video",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Tencent released WeMM-Embedding-Omni-0.9B on December 14, 2026 under Apache License 2.0 for the weights and Tencent-authored code. The model maps text, images, visual documents, audio, and video into one shared vector space, so one query can find a spoken line, a chart, or a clip. This is open weights, a subset of open source: you can run, modify, and sell services on the weights, but Tencent did not release the training data, so you cannot rebuild the model from scratch. The 0.9B BF16 checkpoint is small enough for modest hardware, with FP8 and GGUF variants and Matryoshka dimensions from 64 to 1024. You sell private search over a client archive that never leaves their building, which a fully open embedding model this small and this broad does not yet match.",
+   "likelihood": "Very likely (about 90%) you can complete the Exploit step this week by downloading the 0.9B checkpoint and indexing one client archive on your own machine.",
+   "confidence": "high, based on the WeMM-Embedding-Omni-0.9B model card for the Apache 2.0 license, the modalities, the December 14 release, and the checkpoint variants",
+   "impacts": {
+    "Financial": "You sell private multimodal search to offices with mixed media archives and keep the client revenue. You run a 0.9B model on modest hardware instead of paying per query.",
+    "Social": "You build bridging ties with archivists and offices that need search across recordings and documents. You join builders shipping local retrieval instead of cloud uploads.",
+    "Health": "You keep sensitive recordings and documents on the client machine while search still works. You finish one index build in a sitting instead of hand tagging files nightly.",
+    "Moral": "You defend using and distributing open weights in public while naming the missing training data plainly. You show local search can respect privacy without a black box."
+   },
+   "sourced_from": "WeMM-Embedding-Omni-0.9B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B",
+    "label": "WeMM-Embedding-Omni-0.9B model card"
+   },
+   "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Clients pay for private search across their text, images, audio, and video on their own machine.",
+    "Clients stick with cloud search, and you keep the local index as a demo for privacy buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot on a real archive supports the first hypothesis. Repeated passes after a working demo supports the second.",
+   "assumptions": [
+    {
+     "text": "You can run a 0.9B BF16 model or its GGUF variant on hardware you own.",
+     "test": "You index one folder of mixed media and run three queries before you pitch.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The checkpoint downloads and runs locally",
+    "A client archive indexes end to end",
+    "A paid pilot starts"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private search setup. Clients pass: move to Share and publish the local indexing recipe for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tencent released WeMM-Embedding-Omni-0.9B on December 14, 2026 under Apache License 2.0 for weights and Tencent-authored code."
+    },
+    {
+     "type": "fact",
+     "text": "The model maps text, images, visual documents, audio, and video into one shared vector space."
+    },
+    {
+     "type": "fact",
+     "text": "FP8 and GGUF variants exist, with Matryoshka dimensions from 64 to 1024."
+    },
+    {
+     "type": "judgment",
+     "text": "Tencent did not release the training data, so this is open weights, a subset of open source, not fully open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can run a 0.9B BF16 model or its GGUF variant on hardware you own."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Exploit step this week by downloading the 0.9B checkpoint and indexing one client archive on your own machine."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tencent released WeMM-Embedding-Omni-0.9B on December 14, 2026 under Apache License 2.0 for weights and Tencent-authored code.",
+     "source": "A",
+     "information": "1",
+     "source_name": "WeMM-Embedding-Omni-0.9B model card"
+    },
+    {
+     "claim": "The model maps text, images, visual documents, audio, and video into one shared vector space.",
+     "source": "A",
+     "information": "1",
+     "source_name": "WeMM-Embedding-Omni-0.9B model card"
+    },
+    {
+     "claim": "FP8 and GGUF variants exist, with Matryoshka dimensions from 64 to 1024.",
+     "source": "A",
+     "information": "1",
+     "source_name": "WeMM-Embedding-Omni-0.9B model card"
+    },
+    {
+     "claim": "Tencent did not release the training data, so this is open weights, a subset of open source, not fully open source.",
+     "source": "B",
+     "information": "3",
+     "source_name": "WeMM-Embedding-Omni-0.9B model card"
+    },
+    {
+     "claim": "You can run a 0.9B BF16 model or its GGUF variant on hardware you own.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Exploit step this week by downloading the 0.9B checkpoint and indexing one client archive on your own machine.",
+     "source": "B",
+     "information": "3",
+     "source_name": "WeMM-Embedding-Omni-0.9B model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Sico-GUI-4B on your own GPU and sell supervised Android automation setup to small businesses",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Microsoft released Sico-GUI-4B on December 4, 2026 under the MIT License, fine-tuned from Qwen3.5-4B, with use also subject to the base model license. The model observes an Android phone through screenshots and emits tap, type, scroll, and navigate actions to complete tasks end to end, scoring 54.3 on AndroidWorld against 37.4 for its base. This is open weights, a subset of open source: you can run and sell setup work on the weights, but Microsoft describes 102,817 final round training examples without releasing them, so you cannot rebuild the model from scratch. You need a GPU with enough memory for a 4B model in bf16 and vLLM 0.24.0. Microsoft directs human in the loop monitoring and sandboxed test devices, so you sell supervised setup and verification, never unattended control of real accounts.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by serving Sico-GUI-4B locally and completing one supervised Android task on a test device.",
+   "confidence": "high, based on the Sico-GUI-4B model card for the MIT license, the December 4 release, the AndroidWorld score, and the supervision limits",
+   "impacts": {
+    "Financial": "You sell supervised Android automation setup to small businesses that repeat the same phone tasks daily. You run a 4B model on your own GPU instead of paying per task.",
+    "Social": "You build bridging ties with small business owners who need phone work automated safely. You join builders proving open GUI agents on test devices in public.",
+    "Health": "You keep a human watching every run with a fast stop, instead of trusting an agent alone. You finish repetitive phone setup in one supervised sitting.",
+    "Moral": "You defend using and distributing open weights while naming the missing training data plainly. You show automation can stay inspectable and supervised instead of hidden."
+   },
+   "sourced_from": "Sico-GUI-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+    "label": "Sico-GUI-4B model card"
+   },
+   "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Small businesses pay for supervised Android automation setup that saves daily phone work.",
+    "The agent misreads screens too often, and you keep it as a supervised demo only."
+   ],
+   "diagnostic_evidence": "A paid setup on a test device with verified tasks supports the first hypothesis. Repeated task failures on real apps supports the second.",
+   "assumptions": [
+    {
+     "text": "You own a GPU with enough memory for a 4B model in bf16 and an Android test device.",
+     "test": "You complete one supervised task on an emulator before you pitch.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The model serves locally under vLLM",
+    "One supervised Android task completes and verifies",
+    "A small business pays for setup"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell supervised setup with verification. Tasks fail too often: move to Ignore for client work and keep the model for research.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Microsoft released Sico-GUI-4B on December 4, 2026 under the MIT License, fine-tuned from Qwen3.5-4B."
+    },
+    {
+     "type": "fact",
+     "text": "Sico-GUI-4B scores 54.3 on AndroidWorld against 37.4 for its base model."
+    },
+    {
+     "type": "fact",
+     "text": "Microsoft directs human in the loop monitoring and sandboxed execution on an emulator or test device."
+    },
+    {
+     "type": "judgment",
+     "text": "Microsoft did not release the training examples, so this is open weights, a subset of open source, not fully open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a GPU with enough memory for a 4B model in bf16 and an Android test device."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this week by serving Sico-GUI-4B locally and completing one supervised Android task on a test device."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Microsoft released Sico-GUI-4B on December 4, 2026 under the MIT License, fine-tuned from Qwen3.5-4B.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sico-GUI-4B model card"
+    },
+    {
+     "claim": "Sico-GUI-4B scores 54.3 on AndroidWorld against 37.4 for its base model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sico-GUI-4B model card"
+    },
+    {
+     "claim": "Microsoft directs human in the loop monitoring and sandboxed execution on an emulator or test device.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sico-GUI-4B model card"
+    },
+    {
+     "claim": "Microsoft did not release the training examples, so this is open weights, a subset of open source, not fully open source.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Sico-GUI-4B model card"
+    },
+    {
+     "claim": "You own a GPU with enough memory for a 4B model in bf16 and an Android test device.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by serving Sico-GUI-4B locally and completing one supervised Android task on a test device.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Sico-GUI-4B model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
