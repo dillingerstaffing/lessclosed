@@ -218,6 +218,21 @@ if featured_unreviewed:
     assert f'{featured_unreviewed[0]["review"]} &middot; {len(featured_unreviewed)}' in featured_html, "featured review count wrong"
 for _o in featured_reviewed:
     assert featured_html.index(esc(_o["title"])) < (featured_html.index('class="reviewbox"') if featured_unreviewed else len(featured_html)), "reviewed featured card must stay full above the review box"
+
+# Money view: totals computed from data.json money fields, never typed.
+# Cash is a prize or bounty paid to you. Grant is money for named work.
+# Credits are compute or discounts, not cash. Only Exploit cards count:
+# money you can chase now. Share and Ensure money is not yours to earn.
+MONEY_KINDS={"cash":"Cash rewards","grant":"Grants for named work","credits":"Credits and discounts"}
+money_items=[o for o in opps if o.get("money")]
+for o in money_items:
+    assert o["decision"]=="Exploit", f"money counts only Exploit cards: {o['title']}"
+    assert o["money"]["kind"] in MONEY_KINDS and isinstance(o["money"]["amount_usd"],int) and o["money"]["amount_usd"]>0, f"money needs kind and positive amount_usd: {o['title']}"
+money_totals={k:sum(o["money"]["amount_usd"] for o in money_items if o["money"]["kind"]==k) for k in MONEY_KINDS}
+money_total=sum(money_totals.values())
+def usd(n): return "$"+f"{n:,}"
+money_html=f'<p class="money"><a href="/money/"><span class="total">{usd(money_total)} earnable now</span><span class="split"><b>{usd(money_totals["cash"])}</b> cash rewards &middot; <b>{usd(money_totals["grant"])}</b> grants &middot; <b>{usd(money_totals["credits"])}</b> credits <span aria-hidden="true">&rarr;</span></span></a></p>'
+assert money_total==sum(money_totals.values()) and money_items, "money totals must trace to cards"
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
@@ -231,7 +246,7 @@ og_main_name=f"og-main-{len(opps)}-{hashlib.sha256(json.dumps(opps,sort_keys=Tru
 tpl = pathlib.Path("template.html").read_text()
 shared_css=re.search(r"<style>.*?</style>",tpl,re.S).group(0)
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))).replace("{{OGMAIN}}", og_main_name).replace("{{BUILD}}", BUILD_ID).replace("{{FRESH}}", FRESH_JS))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))).replace("{{OGMAIN}}", og_main_name).replace("{{BUILD}}", BUILD_ID).replace("{{FRESH}}", FRESH_JS).replace("{{MONEY}}", money_html))
 
 # The scoreboard lives on its own page. The main page is opportunities,
 # with tiny definitions at the very bottom as the doorway here. Old
@@ -265,6 +280,37 @@ evidence_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {FRESH_JS}</body></html>""".replace("{{LEGEND}}",legend).replace("{{ROWS}}",rows)
 pathlib.Path("evidence").mkdir(exist_ok=True)
 pathlib.Path("evidence/index.html").write_text(evidence_page)
+
+money_desc=f"{usd(money_total)} earnable now from {len(money_items)} opportunities: {usd(money_totals['cash'])} cash rewards, {usd(money_totals['grant'])} grants for named work, {usd(money_totals['credits'])} credits and discounts. Every dollar traces to a card."
+money_sections=""
+for kind,label in MONEY_KINDS.items():
+    items=sorted([o for o in money_items if o["money"]["kind"]==kind],key=lambda o:-o["money"]["amount_usd"])
+    money_sections+=f'<h2>{label} <span class="count">{usd(money_totals[kind])}</span></h2>'+"".join(f'<a class="money-row" href="/opportunity/{slug(o["title"])}/"><span>{esc(o["title"])}<span class="meta">{esc(o["decision"])} &middot; {OPENNESS_LABELS[o["openness"]]}</span></span><span class="amt">{usd(o["money"]["amount_usd"])}</span></a>' for o in items)
+money_og=f"og-money-{money_total}-{hashlib.sha256(json.dumps(money_items,sort_keys=True).encode()).hexdigest()[:8]}.png"
+money_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+{CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>{usd(money_total)} earnable now | Less Closed</title>
+<meta name="description" content="{esc(money_desc)}">
+<meta property="og:title" content="{usd(money_total)} earnable now">
+<meta property="og:description" content="{esc(money_desc)}">
+<meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/money/">
+<meta property="og:site_name" content="Less Closed"><meta property="og:image" content="https://lessclosed.com/money/{money_og}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(money_desc)}"><meta name="twitter:image:alt" content="{esc(money_desc)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:creator" content="@superpager">
+<meta name="twitter:title" content="{usd(money_total)} earnable now">
+<meta name="twitter:description" content="{esc(money_desc)}"><meta name="twitter:image" content="https://lessclosed.com/money/{money_og}">
+<meta name="theme-color" content="#ffffff"><link rel="canonical" content="https://lessclosed.com/money/">
+{shared_css}
+</head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div>
+<p class="money"><span class="total">{usd(money_total)} earnable now</span><span class="split">Cash is a prize or bounty paid to you. A grant pays for named work. Credits pay a compute bill, not you. Amounts are the stated maximum in US dollars, counted once per card. Euro amounts and unstated amounts stay out until a card states dollars.</span></p>
+{money_sections}
+<p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
+<script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}if(navigator.clipboard){{navigator.clipboard.writeText("https://lessclosed.com/money/").then(done,done)}}else{{done()}}}});</script>
+<p><a href="/">All opportunities</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
+</main>{FRESH_JS}</body></html>"""
+pathlib.Path("money").mkdir(exist_ok=True)
+pathlib.Path("money/index.html").write_text(money_page)
 assert 'id="models"' not in out and 'href="/evidence/"' in out and 'id="definitions"' in out, "main page keeps definitions doorway, scoreboard lives on /evidence/"
 import os
 from PIL import Image, ImageDraw, ImageFont
@@ -494,6 +540,25 @@ for stale in pathlib.Path(".").glob("og-main-*.png"):
     if stale.name!=f"{og_main_name}": stale.unlink()
 # Main preview stays in sync: its filename carries the opportunity count,
 # so adding or removing a card fails here until a matching preview exists.
+
+def og_money(path):
+    W,H=1200,630; img=Image.new("RGB",(W,H),"white"); dr=ImageDraw.Draw(img)
+    def font(sz,bold=False):
+        return ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",sz)
+    dr.ellipse([60,60,108,108],fill=(194,65,12)); dr.text((128,62),"lessclosed.",font=font(44,True),fill="black")
+    dr.text((60,180),usd(money_total),font=font(96,True),fill="black")
+    dr.text((60,300),"earnable now",font=font(44,True),fill=(194,65,12))
+    dr.line([60,400,W-60,400],fill="black",width=2)
+    y=430
+    for kind,label in MONEY_KINDS.items():
+        dr.text((60,y),label,font=font(34),fill=(70,70,70))
+        v=usd(money_totals[kind]); dr.text((W-60-dr.textlength(v,font=font(34,True)),y),v,font=font(34,True),fill="black"); y+=52
+    img.save(path)
+og_money(pathlib.Path("money")/money_og)
+for stale in pathlib.Path("money").glob("og-money-*.png"):
+    if stale.name!=money_og: stale.unlink()
+assert money_og in money_page and (pathlib.Path("money")/money_og).exists(), "money preview missing"
+assert usd(money_total) in out and 'href="/money/"' in out, "homepage money total missing"
 assert f"{og_main_name}" in out, "main preview image filename does not match opportunity count"
 assert pathlib.Path(f"{og_main_name}").exists(), "main preview image missing for opportunity count"
 assert "capital gains" not in out.lower(), "banned phrase in index"
@@ -512,7 +577,7 @@ pathlib.Path("index.html").write_text(out)
 # reloads a stale copy. A page without either fails the build.
 pathlib.Path("version.json").write_text(json.dumps({"build": BUILD_ID, "opportunities": len(opps)}) + "\n")
 assert f'<meta name="build" content="{BUILD_ID}">' in out and "/version.json" in out, "index missing build id or freshness check"
-for page in list(pathlib.Path("opportunity").glob("*/index.html"))+[pathlib.Path("evidence/index.html")]:
+for page in list(pathlib.Path("opportunity").glob("*/index.html"))+[pathlib.Path("evidence/index.html"),pathlib.Path("money/index.html")]:
     text = page.read_text()
     assert f'<meta name="build" content="{BUILD_ID}">' in text, f"page missing build id: {page}"
     assert "no-store" in text, f"page missing cache meta: {page}"
