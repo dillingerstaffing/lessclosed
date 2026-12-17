@@ -23050,6 +23050,598 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {}
+  },
+  {
+   "title": "Run a Lampas ring of rented GPUs and sell frontier size open model serving without a datacenter contract",
+   "decision": "Exploit",
+   "openness": "open source",
+   "why": "Pluralis Research published Lampas, open source code under the Apache License 2.0 that serves a model as a ring of rented GPUs over the public internet, each GPU holding one slice of the layers. Pluralis served DeepSeek V4 Pro, a 1.6T parameter model, on 11 RTX PRO 6000 GPUs across seven countries at a median of 17.8 tokens per second per sequence. Each model weights keep their own licence, so you check the weights licence before you sell work on a checkpoint. The reproduce path rents machines by the hour, and their Pro ring took about 16 hours and cost about 545 dollars, so you price a measured pilot, not a promise. You sell ring setup and operations to a client who wants frontier size open weights without a datacenter contract, and you sell operations, not privacy, because activations cross the public internet.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by renting a small Lampas ring and measuring tokens per second for one client workload.",
+   "confidence": "medium, based on the Pluralis Lampas blog post and repository for the licence, the ring results, and the reproduce cost, with client demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one measured ring pilot and a monthly fee to keep the ring running. You reuse the same placement and monitoring work for the next client.",
+    "Social": "You build bridging ties with GPU owners and builders pooling retail hardware. You join the people proving frontier models can run outside datacenters.",
+    "Health": "You run the pilot as one bounded rental with a shutdown step at the end. You finish the measurement and close the machines instead of carrying idle cost.",
+    "Moral": "You defend creating, using, and distributing open source AI by serving open weights on hardware anyone can rent. You show a small builder can reach frontier scale without asking a closed lab."
+   },
+   "sourced_from": "Pluralis Lampas blog post and repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://pluralis.ai/blog/decentralized-serving-of-1t-models/",
+    "label": "Pluralis Lampas blog post"
+   },
+   "url": "https://github.com/PluralisResearch/lampas",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A client pays for a measured Lampas ring pilot on rented GPUs.",
+    "Clients keep renting closed endpoints, and your ring stays a demo."
+   ],
+   "diagnostic_evidence": "A paid pilot supports the first hypothesis. Repeated refusals citing closed endpoints support the second.",
+   "assumptions": [
+    {
+     "text": "You can rent several RTX PRO 6000 machines at once and reach one client who wants frontier size open weights without a datacenter contract.",
+     "test": "You run the dry run cost estimate and pitch one client this month.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for a ring pilot",
+    "Lampas ships a stable release past research preview",
+    "A fully open source frontier model fits the ring"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next ring. No client bites after real pitches: move to Ignore and keep Lampas as a demo.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Pluralis served DeepSeek V4 Pro, a 1.6T parameter model, on 11 RTX PRO 6000 GPUs across seven countries at a median of 17.8 tokens per second per sequence."
+    },
+    {
+     "type": "fact",
+     "text": "The Lampas code carries the Apache License 2.0, and each model weights keep their own licence."
+    },
+    {
+     "type": "fact",
+     "text": "The reproduce path rents RTX PRO 6000 machines, and the Pro ring run took about 16 hours and cost about 545 dollars."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent several RTX PRO 6000 machines at once and reach one client who wants frontier size open weights without a datacenter contract."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by renting a small Lampas ring and measuring tokens per second for one client workload."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Pluralis served DeepSeek V4 Pro, a 1.6T parameter model, on 11 RTX PRO 6000 GPUs across seven countries at a median of 17.8 tokens per second per sequence.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Pluralis Lampas blog post and repository"
+    },
+    {
+     "claim": "The Lampas code carries the Apache License 2.0, and each model weights keep their own licence.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Pluralis Lampas blog post and repository"
+    },
+    {
+     "claim": "The reproduce path rents RTX PRO 6000 machines, and the Pro ring run took about 16 hours and cost about 545 dollars.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Pluralis Lampas blog post and repository"
+    },
+    {
+     "claim": "You can rent several RTX PRO 6000 machines at once and reach one client who wants frontier size open weights without a datacenter contract.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by renting a small Lampas ring and measuring tokens per second for one client workload.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Pluralis Lampas blog post and repository"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Sell governed business definitions on open source Unity Ontology so client agents survive a model switch",
+   "decision": "Exploit",
+   "openness": "open source",
+   "why": "Databricks announced Unity Ontology on December 16, 2026, an open, governed context layer built into Unity Catalog. Databricks is open-sourcing it as part of Unity Catalog OSS. The open implementation includes the core ontology data model, APIs for Domains, Pages, and Ontology Snippets, and the Ontology MCP, so agents can search the ontology and submit feedback. It supports import and export using RDF, OWL, OKF, and Apache Ossie, so a client can take its definitions anywhere. The managed workspace product is the polished path, and the open implementation is the piece you can run and own, so you sell modeling and governance work on the open piece and state that split plainly. You charge for ontology modeling, connector setup, and permission review, and the client keeps definitions that survive a model or vendor switch.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by standing up the open Unity Ontology implementation and modeling one client business term set.",
+   "confidence": "medium, based on the Databricks Unity Ontology press release for the open implementation and standards, with client demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one ontology modeling engagement and connector setup. You reuse the same term modeling method for the next client.",
+    "Social": "You build bridging ties with data teams who govern agent context in the open. You join the builders making business definitions portable.",
+    "Health": "You scope the work to one term set with a clear finish line. You close the engagement instead of carrying open ended agent access.",
+    "Moral": "You defend using and distributing open source AI by keeping client context in open formats. You show a business can switch models without losing its own definitions."
+   },
+   "sourced_from": "Databricks Unity Ontology press release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+    "label": "Databricks Unity Ontology press release"
+   },
+   "url": "https://github.com/unitycatalog/unitycatalog/tree/ontology",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A business pays you to model governed definitions on the open implementation.",
+    "Businesses take the managed workspace path, and your open setup stays a demo."
+   ],
+   "diagnostic_evidence": "A paid modeling engagement supports the first hypothesis. Repeated refusals citing the managed product support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one business whose agents disagree on basic terms and who will pay for governed definitions.",
+     "test": "You model ten terms for one business and pitch the engagement this month.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for ontology modeling",
+    "The open implementation reaches a stable release",
+    "A client exports definitions and switches models"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next modeling engagement. No client bites after real pitches: move to Ignore and keep Unity Ontology as a demo.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Databricks announced Unity Ontology on December 16, 2026 as an open, governed context layer built into Unity Catalog."
+    },
+    {
+     "type": "fact",
+     "text": "Databricks is open-sourcing Unity Ontology as part of Unity Catalog OSS, and the open implementation includes the core ontology data model, APIs for Domains, Pages, and Ontology Snippets, and the Ontology MCP."
+    },
+    {
+     "type": "fact",
+     "text": "Unity Ontology supports import and export using RDF, OWL, OKF, and Apache Ossie."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one business whose agents disagree on basic terms and who will pay for governed definitions."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by standing up the open Unity Ontology implementation and modeling one client business term set."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Databricks announced Unity Ontology on December 16, 2026 as an open, governed context layer built into Unity Catalog.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Databricks Unity Ontology press release"
+    },
+    {
+     "claim": "Databricks is open-sourcing Unity Ontology as part of Unity Catalog OSS, and the open implementation includes the core ontology data model, APIs for Domains, Pages, and Ontology Snippets, and the Ontology MCP.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Databricks Unity Ontology press release"
+    },
+    {
+     "claim": "Unity Ontology supports import and export using RDF, OWL, OKF, and Apache Ossie.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Databricks Unity Ontology press release"
+    },
+    {
+     "claim": "You can reach one business whose agents disagree on basic terms and who will pay for governed definitions.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by standing up the open Unity Ontology implementation and modeling one client business term set.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Databricks Unity Ontology press release"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Sell signed agent skill distribution with the open NVIDIA Agent Package Specification",
+   "decision": "Exploit",
+   "openness": "open source",
+   "why": "NVIDIA open-sourced the Agent Package Specification, a draft format for registries, marketplaces, and agent harnesses to distribute skills and plugins securely. Each package holds a specific version of a skill or plugin, with its instructions, scripts, and reference files unchanged. Publishers can link each release to signatures, evaluation reports, a software bill of materials, and vulnerability statements. NVIDIA publishes signed skills as OCI packages in its NGC Catalog, and the walkthrough verifies both the package signature and the skill signature before install. The specification is a draft for community review, not an adopted standard, so you sell early, careful setup work and state that status plainly. You set up an internal registry, signature verification gates, and an approval workflow for a team running coding agents.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by verifying one signed NVIDIA skill package and writing the approval checklist.",
+   "confidence": "medium, based on the NVIDIA technical blog on OCI packaged skills for the draft status and verification flow, with client demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one internal registry and approval workflow setup. You reuse the same verification checklist for the next team.",
+    "Social": "You build bridging ties with platform teams who govern agent skills in the open. You join the early builders shaping how skills get distributed.",
+    "Health": "You finish one bounded verification walkthrough and write the checklist in one sitting. You keep your schedule calm and your scope clear.",
+    "Moral": "You defend distributing open source AI tools with signatures anyone can check. You show small teams can approve agent skills without trusting a closed store."
+   },
+   "sourced_from": "NVIDIA technical blog on OCI packaged skills",
+   "evidence": {
+    "primary": true,
+    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+    "label": "NVIDIA technical blog"
+   },
+   "url": "https://github.com/NVIDIA/agent-package-spec",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A team pays you to set up signed skill distribution and approval gates.",
+    "Teams keep installing unsigned skills, and your checklist stays a demo."
+   ],
+   "diagnostic_evidence": "A paid setup supports the first hypothesis. Repeated refusals citing unsigned installs support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one team running coding agents that needs approved, signed skill distribution.",
+     "test": "You verify one signed skill package and pitch one team this week.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for registry setup",
+    "The specification gains a governance home or stable release",
+    "A registry you use adopts the format"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next setup. No team bites after real pitches: move to Ignore and keep the checklist as a demo.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA open-sourced the Agent Package Specification for registries, marketplaces, and agent harnesses to adopt."
+    },
+    {
+     "type": "fact",
+     "text": "Each skill package contains a specific version of the skill or plugin, including its instructions and any supporting scripts and reference files."
+    },
+    {
+     "type": "fact",
+     "text": "Publishers can link each release to signatures, evaluation reports, a software bill of materials, and vulnerability statements."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one team running coding agents that needs approved, signed skill distribution."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this week by verifying one signed NVIDIA skill package and writing the approval checklist."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA open-sourced the Agent Package Specification for registries, marketplaces, and agent harnesses to adopt.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA technical blog on OCI packaged skills"
+    },
+    {
+     "claim": "Each skill package contains a specific version of the skill or plugin, including its instructions and any supporting scripts and reference files.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA technical blog on OCI packaged skills"
+    },
+    {
+     "claim": "Publishers can link each release to signatures, evaluation reports, a software bill of materials, and vulnerability statements.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA technical blog on OCI packaged skills"
+    },
+    {
+     "claim": "You can reach one team running coding agents that needs approved, signed skill distribution.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by verifying one signed NVIDIA skill package and writing the approval checklist.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA technical blog on OCI packaged skills"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Measure NVIDIA SoloSpec on a client Nemotron workload and sell the serving speedup you can prove",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "NVIDIA released SoloSpec, a draft adapter that lets Nemotron 3.5 Lightning draft several text tokens and verify them with the same frozen model, preserving the target sampling distribution. The target has about 30B total and 3B active parameters, and the adapter plus its LiteTree scorer attach to the separate NVFP4 target you download on its own. Use is governed by the OpenMDW License Agreement, version 1.1, with worldwide commercial and non-commercial use stated on the card. Training data access was restricted, so this is open weights, not fully open source, and you say so plainly. The paper benchmarks report a different checkpoint than the downloadable adapter, so you never quote paper speedups for the download. You measure acceptance length and throughput on the client workload and sell only the speedup you can prove.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by measuring SoloSpec acceptance length on one client workload.",
+   "confidence": "medium, based on the NVIDIA SoloSpec model card for the license, the checkpoint split, and the serving path, with client demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one measured serving optimization engagement. You reuse the same measurement harness for the next Nemotron client.",
+    "Social": "You build bridging ties with teams serving open weights on their own NVIDIA hardware. You join the builders who publish measured numbers instead of paper claims.",
+    "Health": "You run one bounded measurement on one workload and report the result. You close the engagement instead of carrying open ended tuning work.",
+    "Moral": "You defend using open weights honestly by stating the license and the checkpoint split in plain words. You show a small builder can sell speed without overselling a release."
+   },
+   "sourced_from": "NVIDIA SoloSpec model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+    "label": "NVIDIA SoloSpec model card"
+   },
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A client pays for measured SoloSpec serving optimization.",
+    "Clients keep their current serving stack, and your measurement stays a demo."
+   ],
+   "diagnostic_evidence": "A paid engagement supports the first hypothesis. A measurement showing no gain on the client workload supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one client already serving Nemotron on NVIDIA hardware at small batch sizes.",
+     "test": "You measure acceptance length on one workload and pitch one client this month.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for the optimization",
+    "NVIDIA publishes benchmarks for the downloadable checkpoint",
+    "A fully open source draft adapter ships"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next measurement. No gain or no client: move to Ignore and keep SoloSpec as a demo.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The SoloSpec adapter lets Nemotron 3.5 Lightning draft several text tokens and verify them with the same frozen model."
+    },
+    {
+     "type": "fact",
+     "text": "Use of the model is governed by the OpenMDW License Agreement, version 1.1, and the card states worldwide commercial and non-commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "The paper benchmarks report a different checkpoint than the downloadable adapter and head."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one client already serving Nemotron on NVIDIA hardware at small batch sizes."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by measuring SoloSpec acceptance length on one client workload."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The SoloSpec adapter lets Nemotron 3.5 Lightning draft several text tokens and verify them with the same frozen model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA SoloSpec model card"
+    },
+    {
+     "claim": "Use of the model is governed by the OpenMDW License Agreement, version 1.1, and the card states worldwide commercial and non-commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA SoloSpec model card"
+    },
+    {
+     "claim": "The paper benchmarks report a different checkpoint than the downloadable adapter and head.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA SoloSpec model card"
+    },
+    {
+     "claim": "You can reach one client already serving Nemotron on NVIDIA hardware at small batch sizes.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by measuring SoloSpec acceptance length on one client workload.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA SoloSpec model card"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Apply on a rolling basis for up to $1,000 in CloudRift GPU credits for one open source AI project",
+   "decision": "Exploit",
+   "openness": "open source",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 1000
+   },
+   "why": "CloudRift runs an AI Grant that provides 100 to 1,000 dollars in GPU credits, not cash, to train models, build tools, or create tutorials. Projects built with its open source Emmy ML compiler get top priority, and open source maintainers, indie developers, researchers, and students are named eligible groups. You fill out a short form stating what you are building, what GPUs you need, and why the project matters. CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month. The only stated obligation is to mention CloudRift when you publish. You apply with one open source AI project, ask for the credits your run needs, and spend any award on rented GPUs for work anyone can inspect.",
+   "likelihood": "Very likely (about 90%) you can complete the Exploit step today by submitting the CloudRift AI Grant form for one open source project.",
+   "confidence": "high, based on the CloudRift AI Grant page for the amount, eligibility, and review cadence, with your award untested",
+   "impacts": {
+    "Financial": "You gain up to 1,000 dollars in GPU credits from CloudRift if CloudRift selects your project. You run training or benchmarks you would otherwise pay for by the hour.",
+    "Social": "You build bridging ties with open source maintainers and compiler builders in the grantee pool. You join the builders CloudRift names in public when you ship.",
+    "Health": "You submit one short form in one sitting and wait for a dated decision. You keep your evenings free while the review runs.",
+    "Moral": "You defend creating open source AI by spending credits on work anyone can inspect. You show small builders can get compute without renting a closed lab."
+   },
+   "sourced_from": "CloudRift AI Grant page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.cloudrift.ai/ai-grant",
+    "label": "CloudRift AI Grant page"
+   },
+   "url": "https://www.cloudrift.ai/ai-grant",
+   "question_type": "estimative",
+   "hypotheses": [
+    "CloudRift awards your project GPU credits in a review round.",
+    "CloudRift passes, and you reapply with a stronger project later."
+   ],
+   "diagnostic_evidence": "A credit award supports the first hypothesis. A pass with no award supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one open source AI project that can use rented GPUs and a short form ready to submit.",
+     "test": "You submit the form today and record the decision date.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "CloudRift awards credits",
+    "CloudRift raises the credit range",
+    "The grant page closes applications"
+   ],
+   "reroute_if": "Credits land: stay Exploit and spend them on the open project. CloudRift passes twice: move to Ignore for this cycle. The grant closes: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The CloudRift AI Grant provides 100 to 1,000 dollars in GPU credits to train models, build tools, or create tutorials."
+    },
+    {
+     "type": "fact",
+     "text": "Projects built with the open source Emmy compiler get top priority, and open source maintainers are a named eligible group."
+    },
+    {
+     "type": "fact",
+     "text": "CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one open source AI project that can use rented GPUs and a short form ready to submit."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Exploit step today by submitting the CloudRift AI Grant form for one open source project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The CloudRift AI Grant provides 100 to 1,000 dollars in GPU credits to train models, build tools, or create tutorials.",
+     "source": "A",
+     "information": "1",
+     "source_name": "CloudRift AI Grant page"
+    },
+    {
+     "claim": "Projects built with the open source Emmy compiler get top priority, and open source maintainers are a named eligible group.",
+     "source": "A",
+     "information": "1",
+     "source_name": "CloudRift AI Grant page"
+    },
+    {
+     "claim": "CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month.",
+     "source": "A",
+     "information": "1",
+     "source_name": "CloudRift AI Grant page"
+    },
+    {
+     "claim": "You have one open source AI project that can use rented GPUs and a short form ready to submit.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Exploit step today by submitting the CloudRift AI Grant form for one open source project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on CloudRift AI Grant page"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Do not build a paid product on Nibbling weights: the weights are noncommercial",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Baseten post-trained Inkling 2 Small into Nibbling using audited open datasets and six synthetic environments, and published the recipe, ablations, and experiments. The headline framing is open source post-training, and the recipe work is genuinely useful to study. The weights are a different story. Baseten states plainly that Nibbling is a research artifact, not a commercial release and not a commercial product, available to researchers under a non-commercial research license with access by request. A paid product or hosted service on these weights breaks those terms. You study the recipe, reuse the environment ideas where their own terms allow, and sell your product on weights you can ship.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Nibbling product and picking weights you can sell.",
+   "confidence": "high, based on the Baseten Nibbling article for the non-commercial research license and the research artifact statement",
+   "impacts": {
+    "Financial": "You keep your money for work you can sell. You avoid a rebuild when a client asks for commercial terms.",
+    "Social": "You build bridging ties by warning builders about the split terms. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that let anyone create, use, and distribute."
+   },
+   "sourced_from": "Baseten Nibbling article",
+   "evidence": {
+    "primary": true,
+    "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+    "label": "Baseten Nibbling article"
+   },
+   "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+   "question_type": "warning",
+   "hypotheses": [
+    "Baseten publishes commercial terms anyone can take, and a paid product becomes clean.",
+    "The weights stay non-commercial research only, and paid work needs different weights."
+   ],
+   "diagnostic_evidence": "A public commercial license supports the first hypothesis. The article still naming a non-commercial research license supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell work on Nibbling weights and can pick different weights for the paid path.",
+     "test": "You name one sellable model for the paid path before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Baseten publishes public commercial terms for the weights",
+    "The weights move to a standard license",
+    "A fully open source post-train with the same recipe ships"
+   ],
+   "reroute_if": "Public commercial terms land: move to Exploit and build the product. The license stays: stay Ignore and keep Nibbling to research.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Baseten states Nibbling is a research artifact, not a commercial release, and not a commercial product."
+    },
+    {
+     "type": "fact",
+     "text": "Baseten makes Nibbling available to researchers under a non-commercial research license, with weights by request on Hugging Face."
+    },
+    {
+     "type": "fact",
+     "text": "Nibbling is a post-train of Inkling 2 Small using audited open datasets and six synthetic environments."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell work on Nibbling weights and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Nibbling product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Baseten states Nibbling is a research artifact, not a commercial release, and not a commercial product.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Baseten Nibbling article"
+    },
+    {
+     "claim": "Baseten makes Nibbling available to researchers under a non-commercial research license, with weights by request on Hugging Face.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Baseten Nibbling article"
+    },
+    {
+     "claim": "Nibbling is a post-train of Inkling 2 Small using audited open datasets and six synthetic environments.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Baseten Nibbling article"
+    },
+    {
+     "claim": "You were tempted to sell work on Nibbling weights and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Nibbling product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Baseten Nibbling article"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
   }
  ],
  "capital_definitions": {
