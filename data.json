@@ -26639,6 +26639,438 @@
     "kind": "credits",
     "amount_usd": 1000
    }
+  },
+  {
+   "title": "Ask Governor Hochul to veto or delay New York S6954B unless open model releases are exempt from provenance duties",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "New York S6954B, the Stop Deepfakes Act, reached the governor on December 8, 2026, and her action window closes December 19. The bill makes any organization or individual who creates or substantially modifies a synthetic content system made available to a New Yorker apply provenance data to the audio and visual content it produces, paid or free, with no size floor and no open source or noncommercial carveout in the text. A hosting platform must not make a system available when it knows the provider does not apply the required provenance data, and the attorney general may seek an injunction and a civil penalty of not more than $25,000 for each violation. You contact the governor through the Protect Open-Source Developers in Your Statehouse campaign and ask for a veto or delay until open model releases and the hosts that carry them are exempt.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page before the December 19 action deadline.",
+   "confidence": "medium, based on the Assembly bill record for delivery and the bill text for duties, with the governor decision still open",
+   "impacts": {
+    "Financial": "You keep publishing open image, audio, and video models to New Yorkers without pricing in provenance duties and penalty risk. You spend your budget on building instead of compliance work.",
+    "Social": "You contact Albany beside open builders facing the same duty. You build a bonding tie with publishers who share the same exposure.",
+    "Health": "You settle your position with one message this week instead of tracking the governor nightly. You keep your evenings for rest once the message is sent.",
+    "Moral": "You defend creating and distributing open source AI without duties sized for large platforms. You stand for rules that target harmful conduct, not publication."
+   },
+   "sourced_from": "New York Assembly S6954B record and bill text",
+   "evidence": {
+    "primary": true,
+    "url": "https://legislation.nysenate.gov/pdf/bills/2025/S6954B",
+    "label": "S6954B bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-york-s6954b",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The governor vetoes or delays the bill, or a chapter amendment exempts open releases and their hosts.",
+    "The governor signs the text as passed, and every public provider owes provenance duties 180 days later."
+   ],
+   "diagnostic_evidence": "A veto message or amendment naming open releases supports the first hypothesis. A signed chapter with no carveout supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or sell an open model or tool that a New Yorker can download or use.",
+     "test": "You name one model or tool you publish that a New Yorker can use before you write.",
+     "review_date": "2026-12-24"
+    }
+   ],
+   "indicators": [
+    "The governor signs, vetoes, or lets the bill become law",
+    "A chapter amendment names open source releases",
+    "Hosting platforms change New York availability"
+   ],
+   "reroute_if": "The governor vetoes or delays: stay Ensure and watch the amendment. The governor signs with no carveout: stay Ensure and price provenance work into New York releases. Open releases win an exemption: move to Exploit and keep publishing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "New York S6954B reached the governor on December 8, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The bill requires provenance data from any organization or individual who makes a synthetic content system available to a New Yorker, with no size floor and no open source carveout in the text."
+    },
+    {
+     "type": "fact",
+     "text": "The attorney general may seek an injunction and a civil penalty of not more than $25,000 for each violation."
+    },
+    {
+     "type": "fact",
+     "text": "Secondary reporting puts the governor action deadline at December 19, 2026."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or sell an open model or tool that a New Yorker can download or use."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page before the December 19 action deadline."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "New York S6954B reached the governor on December 8, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York Assembly bill record"
+    },
+    {
+     "claim": "The bill requires provenance data from any organization or individual who makes a synthetic content system available to a New Yorker, with no size floor and no open source carveout in the text.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S6954B bill text"
+    },
+    {
+     "claim": "The attorney general may seek an injunction and a civil penalty of not more than $25,000 for each violation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S6954B bill text"
+    },
+    {
+     "claim": "Secondary reporting puts the governor action deadline at December 19, 2026.",
+     "source": "C",
+     "information": "3",
+     "source_name": "secondary reporting on the December 19 action deadline"
+    },
+    {
+     "claim": "You publish, host, or sell an open model or tool that a New Yorker can download or use.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page before the December 19 action deadline.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "Governor veto ask": "I am asking Governor Hochul to veto or delay S6954B, the Stop Deepfakes Act, unless open model releases are exempt. The bill reaches any individual who publishes a synthetic content system a New Yorker can use, paid or free, with no size floor. Please protect open publication while targeting harmful conduct.",
+    "Hosting platform point": "S6954B also bars hosting platforms from carrying a system whose provider does not apply provenance data. That duty can cut off distribution for open image, audio, and video models. Please ask for a veto or delay until open releases and their hosts are exempt."
+   }
+  },
+  {
+   "title": "Oppose California SB 30 unless open and noncommercial training datasets are exempt from its consent and expungement duties",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "California SB 30 was introduced December 7, 2026, and it adds a training consent right inside the California Consumer Privacy Act. A covered business may not use a consumer personal information to train an AI system, or transfer it to a third party for that purpose, unless it first gives a clear disclosure and obtains consent. A consumer may revoke at any time, the business must expunge that information from training datasets no later than 15 business days after revocation, and the business must wait at least 12 months before asking again. The section names no open source, open dataset, research, or noncommercial carveout, so the transfer duty can block a covered business from contributing to a shared open training dataset. You contact your California legislators through the Protect Open-Source Developers in Your Statehouse campaign and ask them to exempt open and noncommercial datasets.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+   "confidence": "medium, based on the introduced bill text for the duties, with committee action and final scope still open",
+   "impacts": {
+    "Financial": "You keep building and sharing open training datasets without pricing in consent tracking and expungement work. You spend your budget on data and models instead of compliance staff.",
+    "Social": "You contact Sacramento beside open builders who share datasets. You build a bonding tie with publishers who face the same transfer duty.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating and distributing open source AI and the open datasets it needs. You stand for consent rules that fit the builder who carries them."
+   },
+   "sourced_from": "California SB 30 introduced bill text",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB30",
+    "label": "SB 30 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-30",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text exempts open and noncommercial training datasets in plain words.",
+    "Consent, transfer, and expungement duties advance with no open dataset carveout."
+   ],
+   "diagnostic_evidence": "Amended text naming open datasets supports the first hypothesis. A committee vote keeping the transfer duty with no carveout supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, share, or use open training datasets that California rules could reach.",
+     "test": "You name one open dataset you build, share, or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 30 gets a committee hearing date",
+    "Amendments name open or noncommercial datasets",
+    "The privacy agency starts rulemaking on training consent"
+   ],
+   "reroute_if": "Open datasets win an exemption: move to Exploit and keep sharing data. Duties advance with no carveout: stay Ensure and track committee votes. The bill stalls: stay Ensure and watch for a reintroduced version.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "California SB 30 was introduced December 7, 2026, in the 2027-2028 Regular Session."
+    },
+    {
+     "type": "fact",
+     "text": "A covered business may not use or transfer consumer personal information to train an AI system without a clear disclosure and consent first."
+    },
+    {
+     "type": "fact",
+     "text": "On revocation, the business must expunge the information from training datasets no later than 15 business days after revocation and wait at least 12 months before asking again."
+    },
+    {
+     "type": "fact",
+     "text": "The introduced section names no open source, open dataset, research, or noncommercial carveout."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, share, or use open training datasets that California rules could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "California SB 30 was introduced December 7, 2026, in the 2027-2028 Regular Session.",
+     "source": "B",
+     "information": "2",
+     "source_name": "California legislative information for SB 30"
+    },
+    {
+     "claim": "A covered business may not use or transfer consumer personal information to train an AI system without a clear disclosure and consent first.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 30 bill text"
+    },
+    {
+     "claim": "On revocation, the business must expunge the information from training datasets no later than 15 business days after revocation and wait at least 12 months before asking again.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 30 bill text"
+    },
+    {
+     "claim": "The introduced section names no open source, open dataset, research, or noncommercial carveout.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SB 30 bill text"
+    },
+    {
+     "claim": "You build, share, or use open training datasets that California rules could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "California legislator ask": "I am asking you to oppose SB 30 unless open and noncommercial training datasets are exempt. The bill bars a covered business from transferring personal information for training without consent first, and it names no open dataset carveout. Please protect shared open datasets while you write consent rules.",
+    "Dataset builder point": "SB 30 requires expungement from training datasets within 15 business days after a consumer revokes consent. Small open dataset builders cannot rebuild shared datasets on that clock. Please exempt open and noncommercial datasets."
+   }
+  },
+  {
+   "title": "Apply for up to $30,000 in Vultr open source credits to run builds and demos for your starred project",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Vultr runs an Open Source Credits Program for projects with 100 or more GitHub stars. You apply for cloud credits from $500 a year up to $30,000, and the credits are not cash. You spend them on builds, tests, demos, and project infrastructure for the open source AI code you maintain, on compute and GPUs you control. You keep your project portable and your releases public, so the credits buy runway without locking your stack to a hosted closed model.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if your project already carries 100 or more GitHub stars.",
+   "confidence": "high, based on the Vultr open source page for the star gate, the credit range, and the allowed uses",
+   "impacts": {
+    "Financial": "You gain up to $30,000 in Vultr credits if Vultr approves you. You spend those credits on builds and demos instead of cash from a tight budget.",
+    "Social": "You show users a live demo and green builds on real infrastructure. You build a bonding tie with maintainers who share credit playbooks.",
+    "Health": "You run tests on rented machines at planned times. You keep your own hardware and your nights out of the build path.",
+    "Moral": "You keep an open source project anyone can run and audit. You defend your stack instead of trading it for credits."
+   },
+   "sourced_from": "Vultr open source page",
+   "evidence": {
+    "primary": true,
+    "url": "https://discover.vultr.com/open-source",
+    "label": "Vultr open source page"
+   },
+   "url": "https://discover.vultr.com/open-source",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Vultr approves your project, so credits fund builds, tests, and demos for a year.",
+    "Vultr denies the application, so you keep running infrastructure you already pay for."
+   ],
+   "diagnostic_evidence": "An approval notice from Vultr supports the first hypothesis. A denial notice supports the second.",
+   "assumptions": [
+    {
+     "text": "Your open source project carries 100 or more GitHub stars today.",
+     "test": "You check your star count before you apply, then you track the decision notice.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Vultr sends an approval or denial notice",
+    "Credits land in your Vultr account",
+    "Your credit balance runs low"
+   ],
+   "reroute_if": "Vultr approves you: stay Exploit and spend credits on project infrastructure. Vultr denies you: move to Ensure and grow the project past the star gate. Terms require a closed model stack: move to Ignore and keep your project portable.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Open source projects with 100 or more GitHub stars can apply for Vultr cloud credits from $500 a year up to $30,000."
+    },
+    {
+     "type": "fact",
+     "text": "The credits run builds, tests, demos, and other project infrastructure."
+    },
+    {
+     "type": "assumption",
+     "text": "Your open source project carries 100 or more GitHub stars today."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if your project already carries 100 or more GitHub stars."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Open source projects with 100 or more GitHub stars can apply for Vultr cloud credits from $500 a year up to $30,000.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Vultr open source page"
+    },
+    {
+     "claim": "The credits run builds, tests, demos, and other project infrastructure.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Vultr open source page"
+    },
+    {
+     "claim": "Your open source project carries 100 or more GitHub stars today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if your project already carries 100 or more GitHub stars.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 30000
+   }
+  },
+  {
+   "title": "Run CellGemma on one GPU and sell private perturbation screens to small research labs",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "Google DeepMind released CellGemma, an 8B total and 4.5B effective parameter model on the Gemma 4 E4B architecture, under Apache 2.0 weights you can download and run yourself. CellGemma predicts ranked gene expression changes after a drug, cytokine, or CRISPR perturbation, and it ships dataset specific decoders for small molecule, CRISPR, cytokine, and clinical datasets. Google names the public datasets it trained on, and you cannot rebuild the model from the release alone, so this is open weights, not fully open source. You run a lab compound or knockdown list on your own GPU, deliver a ranked shortlist with the mean shift baseline shown, and sell research screening only, never diagnosis or patient care.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if you already run one modern workstation GPU and one lab will share a compound list.",
+   "confidence": "medium, based on the CellGemma model card for license, size, and task, with client demand still unproven",
+   "impacts": {
+    "Financial": "You earn a fixed fee for each private screen you deliver. You keep client data on your machine, so privacy carries the price.",
+    "Social": "You show labs a ranked shortlist with the baseline beside it. You build a bridging tie with researchers who need private screening.",
+    "Health": "You run screens in planned batches on one GPU. You keep your work hours bounded by the batch instead of a hosted queue.",
+    "Moral": "You keep research data private and the method open to inspection. You defend open weights by showing honest baselines with every result."
+   },
+   "sourced_from": "CellGemma model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "label": "CellGemma model card"
+   },
+   "url": "https://huggingface.co/google/cellgemma-e4b",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A small lab pays for a private screen and returns with a second compound list.",
+    "Labs keep screening in house, and you keep the setup as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid first screen supports the first hypothesis. A month of outreach with no paid screen supports the second.",
+   "assumptions": [
+    {
+     "text": "You run one modern workstation GPU and can reach one small research lab this month.",
+     "test": "You run one sample perturbation end to end before you pitch a lab.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A lab shares a compound or knockdown list",
+    "Your shortlist beats the mean shift baseline on held out checks",
+    "A second lab asks for a screen"
+   ],
+   "reroute_if": "A lab pays for a screen: stay Exploit and sell the next batch. No lab pays this month: move to Share and publish your baseline checks. Terms bar your research use: move to Ignore and keep client data private.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "CellGemma carries Apache 2.0 weights, 8B total and 4.5B effective parameters, on the Gemma 4 E4B architecture."
+    },
+    {
+     "type": "fact",
+     "text": "CellGemma predicts ranked gene expression changes after drug, cytokine, or CRISPR perturbations, with dataset specific decoders included."
+    },
+    {
+     "type": "fact",
+     "text": "Google names public training datasets, and the release alone does not let you rebuild the model."
+    },
+    {
+     "type": "assumption",
+     "text": "You run one modern workstation GPU and can reach one small research lab this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if you already run one modern workstation GPU and one lab will share a compound list."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "CellGemma carries Apache 2.0 weights, 8B total and 4.5B effective parameters, on the Gemma 4 E4B architecture.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CellGemma model card"
+    },
+    {
+     "claim": "CellGemma predicts ranked gene expression changes after drug, cytokine, or CRISPR perturbations, with dataset specific decoders included.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CellGemma model card"
+    },
+    {
+     "claim": "Google names public training datasets, and the release alone does not let you rebuild the model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "CellGemma model card"
+    },
+    {
+     "claim": "You run one modern workstation GPU and can reach one small research lab this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if you already run one modern workstation GPU and one lab will share a compound list.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
