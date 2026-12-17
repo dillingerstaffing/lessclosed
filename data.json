@@ -17883,6 +17883,220 @@
      "source_name": "analyst judgment based on Inkling 2 Mini Base model card"
     }
    ]
+  },
+  {
+   "title": "Run Qwen4-35B-A3B locally and sell private multimodal agent setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Alibaba Qwen published Qwen4-35B-A3B under the Apache-2.0 license. The release page lists about 35B main parameters with about 3.8B active per token, native text, image, and video inputs, and a 1M token context window. Qwen4-35B-A3B is open weights, a subset of open source: you can download and run the weights, and the release page does not publish the training data and code you would need to rebuild it. You run a quantized checkpoint on a machine the client controls, keep documents and images inside their walls, and sell the setup, tool wiring, and monthly care. The tradeoff is plain: a large total size needs a capable local machine, and only about 3.8B parameters work on each token, so speed stays usable.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running a quantized Qwen4-35B-A3B checkpoint locally and showing one client a private text and image demo.",
+   "confidence": "medium, based on the Qwen4 release page for the Apache-2.0 license, sizes, inputs, and context, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell local setup hours and monthly care for a private multimodal agent. You keep client files on their machine and charge for the controls around the model.",
+    "Social": "You join builders who run open weights models for private clients. You build a bridging tie to peers who share which quantizations hold quality.",
+    "Health": "You test the model in short sittings while the local machine does the long runs. You keep your evenings free and sleep on your normal schedule.",
+    "Moral": "You defend using and distributing open weights under a plain Apache-2.0 license. You label the model open weights, not fully open source, so buyers hear the truth."
+   },
+   "sourced_from": "Qwen4 release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/blog/qwen4",
+    "label": "release page"
+   },
+   "url": "https://huggingface.co/blog/qwen4",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your local demo holds quality on client documents and images, and one client pays for a private setup.",
+    "The large total size makes local runs too slow or too costly for the fee a small client pays."
+   ],
+   "diagnostic_evidence": "A paid pilot with quality checks passing supports the first hypothesis. Slow local runs on client hardware support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one client who values private local runs enough to pay for setup and care.",
+     "test": "You name the local machine and one client workflow before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your local demo passes a client quality check",
+    "A first client agrees to a paid pilot",
+    "Local speed misses the level the client needs"
+   ],
+   "reroute_if": "Quality holds and a client pays: stay Exploit and sell the setup. Local runs stay too slow: move to Ignore for client work and keep the model for your own tests.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Alibaba Qwen published Qwen4-35B-A3B under the Apache-2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The release page lists about 35B main parameters with about 3.8B active per token."
+    },
+    {
+     "type": "fact",
+     "text": "The release page lists native text, image, and video inputs and a 1M token context window."
+    },
+    {
+     "type": "judgment",
+     "text": "A clean Apache-2.0 multimodal model you can run locally lets a small builder sell private agent setups without sending client files out."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one client who values private local runs enough to pay for setup and care."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running a quantized Qwen4-35B-A3B checkpoint locally and showing one client a private text and image demo."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Alibaba Qwen published Qwen4-35B-A3B under the Apache-2.0 license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Qwen4 release page"
+    },
+    {
+     "claim": "The release page lists about 35B main parameters with about 3.8B active per token.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Qwen4 release page"
+    },
+    {
+     "claim": "The release page lists native text, image, and video inputs and a 1M token context window.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Qwen4 release page"
+    },
+    {
+     "claim": "A clean Apache-2.0 multimodal model you can run locally lets a small builder sell private agent setups without sending client files out.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Qwen4 release page"
+    },
+    {
+     "claim": "You can reach one client who values private local runs enough to pay for setup and care.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running a quantized Qwen4-35B-A3B checkpoint locally and showing one client a private text and image demo.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Qwen4 release page"
+    }
+   ]
+  },
+  {
+   "title": "Use NVIDIA nanolize to shrink a client codebase and sell the token savings",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "NVIDIA published nanolize under the Apache 2.0 license. The repository says nanolize rewrites a repository into a smaller one while you keep the behaviors you choose, and your coding agent does the rewrite. The repository lists 23 nano repositories passing 1,318 of 1,318 frozen checks. nanolize is open source code, not a model: you can read, change, and redistribute the tool itself. You run it on a copy of a client codebase, show the token reduction with checks passing, and sell the slimming work and the review. The tradeoff is plain: the rewrite costs agent time up front, and every later read and edit costs fewer tokens.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by installing nanolize, shrinking one repository you control, and showing the token reduction with checks passing.",
+   "confidence": "medium, based on the nanolize repository for the Apache 2.0 license, install steps, and check counts, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell codebase slimming as a fixed job and charge for the review that keeps behavior intact. You help the client spend fewer tokens on every later agent task.",
+    "Social": "You join builders who keep open source codebases small enough for agents to read. You build a bridging tie to NVIDIA open source contributors and their users.",
+    "Health": "You let the agent do the long rewrite while you review in short sittings. You keep your evenings free and sleep on your normal schedule.",
+    "Moral": "You defend open source by using and redistributing an Apache 2.0 tool in the open. You show the checks passing, so the client sees proof instead of a promise."
+   },
+   "sourced_from": "nanolize repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/NVlabs/nanolize",
+    "label": "repository"
+   },
+   "url": "https://github.com/NVlabs/nanolize",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your shrink run cuts tokens with checks passing, and one client pays for the same work on their codebase.",
+    "The rewrite drops behavior the client needs, and review time eats the fee."
+   ],
+   "diagnostic_evidence": "A paid job with checks passing and a measured token cut supports the first hypothesis. Behavior losses in review support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one client whose agent token bill makes slimming worth a fixed fee.",
+     "test": "You shrink a copy of your own repository and measure the token cut before you pitch a client.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your first shrink run passes its checks",
+    "A first client agrees to a paid slimming job",
+    "Review time exceeds the quoted fee"
+   ],
+   "reroute_if": "Checks pass and a client pays: stay Exploit and sell slimming jobs. Behavior losses eat the fee: move to Ignore for client work and keep the tool for your own repositories.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA published nanolize under the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The repository lists 23 nano repositories passing 1,318 of 1,318 frozen checks."
+    },
+    {
+     "type": "fact",
+     "text": "nanolize needs Python 3.11 or newer, Git, and a logged-in coding agent."
+    },
+    {
+     "type": "judgment",
+     "text": "A smaller codebase costs fewer agent tokens on every read and edit, so a client can price the saving."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one client whose agent token bill makes slimming worth a fixed fee."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by installing nanolize, shrinking one repository you control, and showing the token reduction with checks passing."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA published nanolize under the Apache 2.0 license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "nanolize repository"
+    },
+    {
+     "claim": "The repository lists 23 nano repositories passing 1,318 of 1,318 frozen checks.",
+     "source": "A",
+     "information": "2",
+     "source_name": "nanolize repository"
+    },
+    {
+     "claim": "nanolize needs Python 3.11 or newer, Git, and a logged-in coding agent.",
+     "source": "A",
+     "information": "2",
+     "source_name": "nanolize repository"
+    },
+    {
+     "claim": "A smaller codebase costs fewer agent tokens on every read and edit, so a client can price the saving.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the nanolize repository"
+    },
+    {
+     "claim": "You can reach one client whose agent token bill makes slimming worth a fixed fee.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by installing nanolize, shrinking one repository you control, and showing the token reduction with checks passing.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on nanolize repository"
+    }
+   ]
   }
  ],
  "capital_definitions": {
