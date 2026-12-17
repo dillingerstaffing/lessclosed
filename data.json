@@ -8253,6 +8253,610 @@
      "source_name": "analyst judgment based on the NVIDIA CodonFM-Encodon-5B-v1 model card"
     }
    ]
+  },
+  {
+   "title": "Build an OpenClaw workflow by December 23 for $1,000 in credits and a shot at an NVIDIA DGX Spark",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "DEV runs OpenClaw Challenge Round 2 through December 23, with submissions due at 11:59 PM Pacific. OpenClaw is a free, open source AI assistant you run on your own computer, and you can use any model available to you, including local models, so you power the entry with a fully open model you control. Three track winners each receive $1,000 in Requesty credits, the best overall winner receives an additional $2,000 in credits, and one sponsor track winner receives an NVIDIA DGX Spark for the best implementation of NVIDIA OpenShell. You publish one DEV post with the submission template and the challenge tag, with a short demo video. Teams are allowed and participants must be 18 or older.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by December 23 by building one small workflow, recording a short demo, and publishing the DEV post.",
+   "confidence": "high, based on the DEV OpenClaw Challenge Round 2 page for the deadline, prizes, local model rule, and entry steps",
+   "impacts": {
+    "Financial": "You gain $1,000 in credits if you win your track, and you keep a working workflow you can sell as setup help. You earn a shot at a DGX Spark you can run open models on at home.",
+    "Social": "You join builders who run open assistants on their own computers. You build a bridging tie to DEV readers who copy and hire from public demos.",
+    "Health": "You automate one recurring headache and keep your evenings for rest. You finish one bounded build with a clear deadline instead of an open ended project.",
+    "Moral": "You defend creating, using, and distributing open source AI by shipping a public workflow anyone can inspect. You show an assistant that answers to its owner, not a platform."
+   },
+   "sourced_from": "DEV OpenClaw Challenge Round 2 page",
+   "evidence": {
+    "primary": true,
+    "url": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
+    "label": "DEV challenge page"
+   },
+   "url": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your workflow solves a real recurring problem and wins its track or the OpenShell award.",
+    "Judges pick other entries, and your public demo still brings readers and setup work."
+   ],
+   "diagnostic_evidence": "A winner announcement naming your post on January 7 supports the first hypothesis. A winner list without your post, plus reader comments asking for setup help, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build and demo one small workflow before December 23.",
+     "test": "You name the workflow and the fully open model before you start building.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your DEV post carries the challenge tag",
+    "Your demo video shows OpenClaw doing the work",
+    "Winners are announced on January 7"
+   ],
+   "reroute_if": "You miss December 23: move to Share and publish the workflow for other builders. You win credits or the Spark: stay Exploit and sell setup help around the winning workflow.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Submissions are due December 23 at 11:59 PM Pacific, and winners are announced January 7, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Three track winners each receive $1,000 in Requesty credits, best overall receives an additional $2,000, and the OpenShell sponsor winner receives an NVIDIA DGX Spark."
+    },
+    {
+     "type": "fact",
+     "text": "You can use any model available to you, including local models."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build and demo one small workflow before December 23."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by December 23 by building one small workflow, recording a short demo, and publishing the DEV post."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Submissions are due December 23 at 11:59 PM Pacific, and winners are announced January 7, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DEV OpenClaw Challenge Round 2 page"
+    },
+    {
+     "claim": "Three track winners each receive $1,000 in Requesty credits, best overall receives an additional $2,000, and the OpenShell sponsor winner receives an NVIDIA DGX Spark.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DEV OpenClaw Challenge Round 2 page"
+    },
+    {
+     "claim": "You can use any model available to you, including local models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DEV OpenClaw Challenge Round 2 page"
+    },
+    {
+     "claim": "You can build and demo one small workflow before December 23.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by December 23 by building one small workflow, recording a short demo, and publishing the DEV post.",
+     "source": "B",
+     "information": "3",
+     "source_name": "DEV OpenClaw Challenge Round 2 page"
+    }
+   ]
+  },
+  {
+   "title": "Send this NSF Translation to Practice call to a researcher who can lead, and join as the small business partner",
+   "decision": "Share",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "NSF Translation to Practice takes full proposals by May 18, 2027 for its Translate and Partner tracks. Translate awards run up to $1,200,000 per award for up to 36 months, and Partner awards run up to $2,000,000. NSF names open source projects and startup or small business formation as successful outcomes, and the Partner track prioritizes a non-academic partner who helps bring the product to market. The principal investigator must hold a tenured or tenure-track post or a primary full-time research or teaching appointment, so you do not lead this one alone. You send the call to one researcher with an open source AI project worth translating, and you offer your business as the partner who ships and supports it.",
+   "likelihood": "Likely (about 70%) you can complete the Share step this month by sending the solicitation to one researcher and naming the partner role you would fill.",
+   "confidence": "high, based on the NSF Translation to Practice solicitation for the deadline, award sizes, outcomes, and who may serve as principal investigator",
+   "impacts": {
+    "Financial": "You gain a paid partner role in a funded translation project if the team wins an award. You earn support and deployment work around an open source project with a named payer.",
+    "Social": "You build a bridging tie to a research team that needs a shipping partner. You join the circle of teams moving open work into real use.",
+    "Health": "You hand the proposal writing to the institution built for it and keep your own hours bounded. You work on one funded project with a clear finish line.",
+    "Moral": "You defend creating, using, and distributing open source AI by helping a research project reach people as open code. You keep the result in public hands instead of a locked product."
+   },
+   "sourced_from": "NSF Translation to Practice solicitation",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice/nsf25-540/solicitation",
+    "label": "NSF solicitation"
+   },
+   "url": "https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice/nsf25-540/solicitation",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A researcher takes the lead, names your business as partner, and submits by May 18, 2027.",
+    "No researcher bites, and you keep the partner pitch for the next translation call."
+   ],
+   "diagnostic_evidence": "A named principal investigator drafting the executive summary supports the first hypothesis. Polite passes from three researchers support the second.",
+   "assumptions": [
+    {
+     "text": "You know one researcher with an open source AI project that real users need.",
+     "test": "You name the researcher, the project, and your partner role in one message before you send.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "A researcher replies and agrees to lead",
+    "Your business is named as the partner",
+    "A proposal goes in by May 18, 2027"
+   ],
+   "reroute_if": "A researcher agrees to lead: move to Exploit and do the partner work. Nobody replies by February: move to Ignore and stop chasing this call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Full proposals for the Translate and Partner tracks are due May 18, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Translate awards run up to $1,200,000 per award for up to 36 months, and Partner awards run up to $2,000,000."
+    },
+    {
+     "type": "fact",
+     "text": "The principal investigator must hold a tenured or tenure-track post or a primary full-time research or teaching appointment."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one researcher with an open source AI project that real users need."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step this month by sending the solicitation to one researcher and naming the partner role you would fill."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Full proposals for the Translate and Partner tracks are due May 18, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF Translation to Practice solicitation"
+    },
+    {
+     "claim": "Translate awards run up to $1,200,000 per award for up to 36 months, and Partner awards run up to $2,000,000.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF Translation to Practice solicitation"
+    },
+    {
+     "claim": "The principal investigator must hold a tenured or tenure-track post or a primary full-time research or teaching appointment.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF Translation to Practice solicitation"
+    },
+    {
+     "claim": "You know one researcher with an open source AI project that real users need.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step this month by sending the solicitation to one researcher and naming the partner role you would fill.",
+     "source": "B",
+     "information": "3",
+     "source_name": "NSF Translation to Practice solicitation"
+    }
+   ]
+  },
+  {
+   "title": "Send this Horizon Europe call to a European energy team: 10 million euros per project for open source AI on the grid",
+   "decision": "Share",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Horizon Europe topic HORIZON-CL5-2027-02-D3-24 funds large scale validation of open source generative AI tools and models for real-time grid monitoring, balancing, forecasting, and consumer empowerment in a distributed energy system. The call budget is 20 million euros, the expected contribution is 10 million euros per project at a 70 percent financing rate, and the call closes March 31, 2027. Small and medium enterprises can take part, and the work runs on operational grids in Europe, so a team there must lead. You send the call to one European energy or open source team you know, with the topic code and the closing date in your message.",
+   "likelihood": "Likely (about 70%) you can complete the Share step this month by sending the topic code and closing date to one European team that works on grid software.",
+   "confidence": "medium, based on the Horizon Europe call listing for the topic, budget, financing rate, eligibility, and closing date",
+   "impacts": {
+    "Financial": "You gain a shot at paid partner work if a consortium you alert wins a project. You earn goodwill with a team that hires open source help across borders.",
+    "Social": "You build a bridging tie to European grid and open source builders. You join the short list of people who send useful calls before deadlines.",
+    "Health": "You spend one message instead of months writing a consortium bid you cannot lead. You keep your own building hours for work you control.",
+    "Moral": "You defend creating, using, and distributing open source AI where it runs public infrastructure. You help open tools, not black boxes, watch over the grid."
+   },
+   "sourced_from": "Horizon Europe call listing",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.fundingprogrammesportal.gov.cy/en/call/large-scale-operational-validation-and-upscaling-of-state-of-the-art-generative-ai-tools-and-models-powering-a-next-generation-digital-energy-system-en-2026/",
+    "label": "Horizon Europe call listing"
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A European team forms a consortium around open source grid AI and submits by March 31, 2027.",
+    "No team you know can lead, and the call still teaches you where open grid money flows."
+   ],
+   "diagnostic_evidence": "A team reply naming consortium partners supports the first hypothesis. Passes citing missing grid access support the second.",
+   "assumptions": [
+    {
+     "text": "You know one European team that works on grid software or open source AI.",
+     "test": "You name the team and the topic code in your message before you send.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "A team replies and starts a consortium",
+    "A proposal goes in by March 31, 2027",
+    "Funded projects publish open source grid tools"
+   ],
+   "reroute_if": "A team invites you in as a partner: move to Exploit and do your slice. Nobody can lead by February: move to Ignore and stop tracking this call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Topic HORIZON-CL5-2027-02-D3-24 validates open source generative AI tools for real-time grid monitoring, balancing, and forecasting."
+    },
+    {
+     "type": "fact",
+     "text": "The call budget is 20 million euros with an expected 10 million euros per project at 70 percent financing."
+    },
+    {
+     "type": "fact",
+     "text": "The call closes March 31, 2027, and small and medium enterprises can take part."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one European team that works on grid software or open source AI."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step this month by sending the topic code and closing date to one European team that works on grid software."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Topic HORIZON-CL5-2027-02-D3-24 validates open source generative AI tools for real-time grid monitoring, balancing, and forecasting.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Horizon Europe call listing"
+    },
+    {
+     "claim": "The call budget is 20 million euros with an expected 10 million euros per project at 70 percent financing.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Horizon Europe call listing"
+    },
+    {
+     "claim": "The call closes March 31, 2027, and small and medium enterprises can take part.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Horizon Europe call listing"
+    },
+    {
+     "claim": "You know one European team that works on grid software or open source AI.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step this month by sending the topic code and closing date to one European team that works on grid software.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Horizon Europe call listing"
+    }
+   ]
+  },
+  {
+   "title": "Do not build a paid product on OpenEmbed weights: the data and code are open, the weights are noncommercial",
+   "decision": "Ignore",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "OpenEmbed is a family of multimodal embedding models at 0.8B, 2B, 4B, and 9B parameters, released with post-training data, training code, and cached teacher embeddings. The model card states the weights are licensed under CC BY-NC 4.0 and released for non-commercial use, because much of the training data carries non-commercial or research-only licenses or no stated license. Stage 2 also distills from open weight teachers whose own post-training data are not public, so you cannot rebuild the result end to end. You use OpenEmbed for research and evaluation if you like, and you pick a model with commercial rights and rebuildable data for anything you sell.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by checking the license section before you build anything paid on these weights.",
+   "confidence": "high, based on the OpenEmbed-4B model card for the license, the data limits, and the teacher distillation",
+   "impacts": {
+    "Financial": "You avoid building a paid product on weights you cannot sell with. You spend your building hours on a model whose license lets you charge.",
+    "Social": "You build a bridging tie to builders who read licenses before they ship. You save peers the same trap when you share the warning.",
+    "Health": "You settle the license question in one read instead of worrying through a launch. You keep your sleep when a customer asks what rights you hold.",
+    "Moral": "You defend creating, using, and distributing open source AI by naming the difference between open data and open rights. You stand for releases people can truly build on."
+   },
+   "sourced_from": "OpenEmbed-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/UCSC-VLAA/OpenEmbed-4B",
+    "label": "OpenEmbed model card"
+   },
+   "url": "https://huggingface.co/UCSC-VLAA/OpenEmbed-4B",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "The weights stay noncommercial, and paid products built on them carry license risk.",
+    "The team relicenses the weights for commercial use with rebuildable data, and the pick changes."
+   ],
+   "diagnostic_evidence": "A new model card with a commercial license and public teacher data supports the second hypothesis. The CC BY-NC 4.0 license staying in place supports the first.",
+   "assumptions": [
+    {
+     "text": "You were considering an embedding model for a product or service you sell.",
+     "test": "You name the product and check its model license before you write code.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The license section still says CC BY-NC 4.0",
+    "A relicensed release appears with commercial rights",
+    "A fully open embedding model ships with rebuildable data"
+   ],
+   "reroute_if": "The team relicenses for commercial use with rebuildable data: move to Exploit and build on it. The license stays noncommercial: stay Ignore for paid work.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenEmbed weights are licensed under CC BY-NC 4.0 and released for non-commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "Much of the training data carries non-commercial or research-only licenses or no stated license."
+    },
+    {
+     "type": "fact",
+     "text": "Stage 2 distills from open weight teachers whose own post-training data are not public."
+    },
+    {
+     "type": "assumption",
+     "text": "You were considering an embedding model for a product or service you sell."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by checking the license section before you build anything paid on these weights."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenEmbed weights are licensed under CC BY-NC 4.0 and released for non-commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEmbed-4B model card"
+    },
+    {
+     "claim": "Much of the training data carries non-commercial or research-only licenses or no stated license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEmbed-4B model card"
+    },
+    {
+     "claim": "Stage 2 distills from open weight teachers whose own post-training data are not public.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEmbed-4B model card"
+    },
+    {
+     "claim": "You were considering an embedding model for a product or service you sell.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by checking the license section before you build anything paid on these weights.",
+     "source": "B",
+     "information": "3",
+     "source_name": "OpenEmbed-4B model card"
+    }
+   ]
+  },
+  {
+   "title": "Oppose a federal charter to distribute advanced models (Ban Artificial Superintelligence Act, S. 5493)",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senator Sanders introduced S. 5493, the Ban Artificial Superintelligence Act of 2026, on September 23, 2026, and the bill sits in the Senate Commerce Committee. Section 12 states no person may develop or distribute an advanced artificial intelligence model without a charter issued by the Secretary. Section 9 bars deploying, releasing, importing, or transferring an advanced system before pre-deployment approval, and bars possessing systems that display superintelligence precursor characteristics. The advanced threshold starts at 10^25 operations and the Secretary adjusts it each year. You contact your senators and representative through osaidefense.org and ask them to vote no on a charter system for distributing models.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your senators and representative through osaidefense.org.",
+   "confidence": "high, based on the S. 5493 bill text on govinfo.gov for the charter, the approval bar, the possession ban, and the threshold",
+   "impacts": {
+    "Financial": "You keep distributing open models without asking a federal office for a charter. You spend your budget on building instead of approval counsel.",
+    "Social": "You stand beside other open builders facing the same charter text. You build a bonding tie with publishers who refuse permission slips for software.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep locally run open tools available for private health and school work.",
+    "Moral": "You defend creating, using, and distributing open source AI against a charter to publish. You stand for software anyone can inspect and share without federal leave."
+   },
+   "sourced_from": "osaidefense.org",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5493is/xhtml/BILLS-119s5493is.html",
+    "label": "S. 5493 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-5493",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls in committee or dies with the Congress, and no charter system advances.",
+    "The charter and approval text advances, and distributing an advanced open model needs federal leave."
+   ],
+   "diagnostic_evidence": "Reintroduction without the charter section supports the first hypothesis. A committee vote keeping sections 9 and 12 supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, publish, host, or use open models that a federal charter could reach.",
+     "test": "You name one open model or service you build, publish, host, or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "S. 5493 gets a committee hearing date",
+    "The bill is reintroduced in the new Congress",
+    "Amendments strike the charter requirement"
+   ],
+   "reroute_if": "The charter text is struck: move to Share and send the language to other builders. The bill dies and stays dead: move to Ignore and stop tracking it. The charter advances: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. S. 5493 says no person may develop or distribute an advanced model without a federal charter, and no one may release an advanced system before pre-deployment approval. That puts a permission slip on publishing software anyone can inspect. Please vote no on S. 5493. Thank you.",
+    "U.S. Representative": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. The Ban Artificial Superintelligence Act would require a federal charter to distribute an advanced model and approval before release. Open models keep AI in many hands instead of a few. Please oppose this bill if it reaches the House. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run on their own computer. S. 5493 would make distributing advanced models require a federal charter. Please vote no and protect open tools. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Section 12 states no person may develop or distribute an advanced artificial intelligence model without a charter issued by the Secretary."
+    },
+    {
+     "type": "fact",
+     "text": "Section 9 bars deploying, releasing, importing, or transferring an advanced system before pre-deployment approval."
+    },
+    {
+     "type": "fact",
+     "text": "The advanced threshold starts at 10^25 operations, adjusted each year by the Secretary."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, publish, host, or use open models that a federal charter could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your senators and representative through osaidefense.org."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Section 12 states no person may develop or distribute an advanced artificial intelligence model without a charter issued by the Secretary.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 5493 bill text on govinfo.gov"
+    },
+    {
+     "claim": "Section 9 bars deploying, releasing, importing, or transferring an advanced system before pre-deployment approval.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 5493 bill text on govinfo.gov"
+    },
+    {
+     "claim": "The advanced threshold starts at 10^25 operations, adjusted each year by the Secretary.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 5493 bill text on govinfo.gov"
+    },
+    {
+     "claim": "You build, publish, host, or use open models that a federal charter could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your senators and representative through osaidefense.org.",
+     "source": "B",
+     "information": "3",
+     "source_name": "S. 5493 bill text on govinfo.gov"
+    }
+   ]
+  },
+  {
+   "title": "Oppose California AB 24 unless it protects people who release open models",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Attorney General Bonta announced AB 24 as part of a sponsored AI bill package. The announcement states AB 24 establishes that in any civil action brought by the Attorney General, any action taken by an artificial intelligence model or agent shall be deemed the intentional act of the developer or developers of that model or agent. The announcement names no size threshold and no protection for people who release open models, so a stranger misusing your open release could still count as your intentional act in an enforcement case. You contact your California senator and assemblymember through osaidefense.org and ask them to protect open releasers in plain words or vote no.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through osaidefense.org.",
+   "confidence": "medium, based on the Attorney General announcement for the deeming rule, with the bill text still to check for thresholds and open release protection",
+   "impacts": {
+    "Financial": "You keep selling and supporting open models in California without carrying liability for strangers. You spend your budget on building instead of enforcement counsel.",
+    "Social": "You stand beside other open builders in the same statehouse fight. You build a bonding tie with releasers who face the same deeming rule.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep locally run open tools available for private health and school work.",
+    "Moral": "You defend creating, using, and distributing open source AI against blame for acts you did not take. You stand for responsibility that follows the person who acted."
+   },
+   "sourced_from": "osaidefense.org",
+   "evidence": {
+    "primary": true,
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+    "label": "Attorney General announcement"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-ab-24",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Amended text protects people who release open models, or the bill stalls.",
+    "The deeming rule advances with no open release protection, and releasers carry blame for downstream misuse."
+   ],
+   "diagnostic_evidence": "Bill text naming open release protection supports the first hypothesis. A committee vote keeping the deeming rule as announced supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, publish, host, or use open models that California law could reach.",
+     "test": "You name one open model or service you build, publish, host, or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "AB 24 bill text posts with thresholds or protections",
+    "AB 24 gets a committee hearing date",
+    "Amendments name open source release"
+   ],
+   "reroute_if": "Text protects open releasers: move to Share and send the language to other state builders. The bill dies in committee: move to Ignore and stop tracking it. The deeming rule advances without protection: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. AB 24 deems any action by a model the intentional act of its developer in Attorney General cases. I cannot control what a stranger does with an open model after downloading it. Please protect open releasers in plain words or vote no on AB 24. Thank you.",
+    "California Assemblymember": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. AB 24 deems any action by a model the intentional act of its developer in Attorney General cases. I cannot control what a stranger does with an open model after downloading it. Please protect open releasers in plain words or vote no on AB 24. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run on their own computer. AB 24 could blame the builder for what a stranger does with a downloaded tool. Please protect open builders or vote no on AB 24. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AB 24 deems any action taken by a model or agent the intentional act of its developer in civil actions brought by the Attorney General."
+    },
+    {
+     "type": "fact",
+     "text": "The announcement names no size threshold and no protection for people who release open models."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, publish, host, or use open models that California law could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through osaidefense.org."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AB 24 deems any action taken by a model or agent the intentional act of its developer in civil actions brought by the Attorney General.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California Attorney General announcement"
+    },
+    {
+     "claim": "The announcement names no size threshold and no protection for people who release open models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California Attorney General announcement"
+    },
+    {
+     "claim": "You build, publish, host, or use open models that California law could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through osaidefense.org.",
+     "source": "B",
+     "information": "3",
+     "source_name": "California Attorney General announcement"
+    }
+   ]
   }
  ],
  "capital_definitions": {
