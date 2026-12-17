@@ -234,7 +234,7 @@ money_total=sum(money_totals.values())
 # No weighting: the amount on the row is the amount you get if you win.
 def usd(n): return "$"+f"{n:,}"
 money_headline=f"{usd(money_total)} on the table"
-money_html=f'<p class="money"><a href="/money/"><span class="total">{money_headline}</span><span class="split">{len(money_items)} ways to get paid &middot; <b>{usd(money_totals["cash"])}</b> cash rewards &middot; <b>{usd(money_totals["grant"])}</b> grants &middot; <b>{usd(money_totals["credits"])}</b> credits <span aria-hidden="true">&rarr;</span></span></a></p>'
+money_html=f'<p class="money-home"><a href="/money/" aria-label="{money_headline}, {len(money_items)} ways to get paid"><span class="total">{money_headline}</span><span>&middot; {len(money_items)} ways to get paid</span><span class="arrow" aria-hidden="true">&rarr;</span></a></p>'
 assert money_total==sum(money_totals.values()) and money_items, "money totals must trace to cards"
 defs = d["definitions"]
 legend = "".join(
@@ -576,6 +576,7 @@ for _kind,_label in MONEY_KINDS.items():
     assert _head in money_page, f"money kind note must sit directly under its amount: {_kind}"
 assert all(usd(o["money"]["amount_usd"]) in money_page for o in money_items), "every money row shows its stated amount"
 assert "ways to get paid" in out and 'href="/money/"' in out, "homepage money total missing"
+assert 'class="money-home"' in out and 'class="money"><a href="/money/"' not in out, "homepage money stays one quiet line, never a hero button"
 assert f"{og_main_name}" in out, "main preview image filename does not match opportunity count"
 assert pathlib.Path(f"{og_main_name}").exists(), "main preview image missing for opportunity count"
 assert "capital gains" not in out.lower(), "banned phrase in index"
