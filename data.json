@@ -11370,7 +11370,8 @@
      "information": "3",
      "source_name": "analyst judgment based on the osaidefense.org take-action page"
     }
-   ]
+   ],
+   "featured": true
   },
   {
    "title": "Send this lawmaker outreach prompt to a builder who will write in their own voice",
@@ -13319,6 +13320,588 @@
      "source": "B",
      "information": "3",
      "source_name": "Magenta RealTime 3 model card"
+    }
+   ]
+  },
+  {
+   "title": "Oppose the AI Risk Assessment and Safety Act unless hazard levels cannot gate open releases",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Senator Kelly introduced the AI Risk Assessment and Safety Act as part of a three bill package. The bill would direct NIST and the Department of Energy to build a common federal framework for assessing dangerous AI capabilities, create a joint AI Safety Council, and set hazard levels with stronger safeguards for more dangerous models. A hazard level must never become a license, a pre-approval step, or a release gate for an open model. You act now through OSAIDefense and ask your senators to keep any framework voluntary and to bar its use against people who publish open source AI.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators through the OSAIDefense Congress campaign.",
+   "confidence": "medium, based on the Kelly Senate release for the NIST and Energy framework, the joint council, and the hazard levels, with the full bill text still to check",
+   "impacts": {
+    "Financial": "You help keep open models flowing to small builders like you. You spend one short call instead of paying for a closed replacement later.",
+    "Social": "You build bonding ties with builders who publish in the open. You join the voices your senators hear before the framework hardens.",
+    "Health": "You make one planned call and keep your schedule calm. You avoid a rushed scramble if hazard levels start gating releases.",
+    "Moral": "You defend publishing open models as a right, not a licensed act. You keep faith with builders who release models for anyone."
+   },
+   "sourced_from": "Kelly Senate press release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+    "label": "Kelly Senate press release"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#ai-risk-assessment-and-safety-act",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers keep any hazard framework voluntary, and open releases stay free of a federal permission step.",
+    "Hazard levels become a release gate, and covered developers cut open releases to shrink their exposure."
+   ],
+   "diagnostic_evidence": "A revised text that bars licensing and release gates supports the first hypothesis. A developer pausing an open release and citing hazard levels supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models a hazard framework could cover.",
+     "test": "You name one open model you depend on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The bill moves in committee or returns in the next Congress",
+    "An amendment bars hazard levels from gating open releases",
+    "OSAIDefense adds the bill to its tracker"
+   ],
+   "reroute_if": "Hazard levels stay voluntary: move to Share and send the amended text to other builders. The bill advances as a gate: stay Ensure and act through the OSAIDefense Congress campaign. The bill dies for good: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. The AI Risk Assessment and Safety Act sets federal hazard levels for AI models. Please keep any framework voluntary, and bar hazard levels from becoming a license or a release gate for open models. Publishing open source AI should stay a right. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Please do not let federal hazard levels become permission to publish an open model. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The AI Risk Assessment and Safety Act would direct NIST and the Department of Energy to develop a common federal framework for assessing dangerous AI capabilities and identifying appropriate safeguards."
+    },
+    {
+     "type": "fact",
+     "text": "The bill would establish a joint AI Safety Council and create hazard levels with stronger safeguards for more dangerous models."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models a hazard framework could cover."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators through the OSAIDefense Congress campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The AI Risk Assessment and Safety Act would direct NIST and the Department of Energy to develop a common federal framework for assessing dangerous AI capabilities and identifying appropriate safeguards.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kelly Senate press release"
+    },
+    {
+     "claim": "The bill would establish a joint AI Safety Council and create hazard levels with stronger safeguards for more dangerous models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kelly Senate press release"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models a hazard framework could cover.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators through the OSAIDefense Congress campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Kelly Senate press release"
+    }
+   ]
+  },
+  {
+   "title": "Oppose the AI Regulator Act plan for federal approval before frontier models reach the public",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "The AI Regulator Act summary from Senator Welch would create a Federal Digital Commission with a mandatory process for developers to submit frontier models for testing. The commission would approve or disapprove public distribution within 45 days, with one extension of up to 30 days. The commission could pause public distribution of a disapproved model for up to six months. That is a federal permission step before an open release reaches the public, so you act now through OSAIDefense and ask your senators to reject pre-certification and distribution pauses.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators through the OSAIDefense Congress campaign.",
+   "confidence": "high, based on the Welch Senate section by section summary for the mandatory submission, the 45 day decision, and the six month pause",
+   "impacts": {
+    "Financial": "You help keep open frontier models reaching small builders like you. You spend one short call instead of paying for a closed replacement later.",
+    "Social": "You build bonding ties with builders who publish in the open. You join the voices your senators hear before a commission takes shape.",
+    "Health": "You make one planned call and keep your schedule calm. You avoid a rushed scramble if distribution pauses become law.",
+    "Moral": "You defend publishing open weights as a right, not a licensed act. You keep faith with builders who release models for anyone."
+   },
+   "sourced_from": "Welch Senate section by section summary",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.welch.senate.gov/wp-content/uploads/2026/09/AI-Regulator-Act-Section-by-Section-Summary.pdf",
+    "label": "AI Regulator Act summary"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#ai-regulator-act",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers reject federal pre-certification, and open releases stay free of a permission step.",
+    "The plan advances, and covered developers cut open releases to shrink their exposure."
+   ],
+   "diagnostic_evidence": "A revised text without approval or pause power supports the first hypothesis. A developer pausing an open release and citing the commission supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models a federal approval step could delay.",
+     "test": "You name one open model you depend on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The AI Regulator Act is introduced or reintroduced",
+    "An amendment removes approval and pause power",
+    "OSAIDefense adds the plan to its tracker"
+   ],
+   "reroute_if": "Approval power drops: move to Share and send the amended text to other builders. The plan advances as written: stay Ensure and act through the OSAIDefense Congress campaign. The plan dies for good: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. The AI Regulator Act would make developers submit frontier models to a federal commission that can approve, disapprove, and pause public distribution for up to six months. Publishing open source AI should stay a right, not a permission step. Please oppose federal pre-certification and distribution pauses. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Please oppose a federal commission that must approve a model before the public can use it. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The AI Regulator Act summary would establish a mandatory process for developers to submit frontier models to a Federal Digital Commission for testing and evaluation."
+    },
+    {
+     "type": "fact",
+     "text": "The commission must approve or disapprove public distribution within 45 days, and it may pause public distribution of a disapproved model for no more than six months."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models a federal approval step could delay."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators through the OSAIDefense Congress campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The AI Regulator Act summary would establish a mandatory process for developers to submit frontier models to a Federal Digital Commission for testing and evaluation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Welch Senate section by section summary"
+    },
+    {
+     "claim": "The commission must approve or disapprove public distribution within 45 days, and it may pause public distribution of a disapproved model for no more than six months.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Welch Senate section by section summary"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models a federal approval step could delay.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators through the OSAIDefense Congress campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Welch Senate section by section summary"
+    }
+   ]
+  },
+  {
+   "title": "Ask New York lawmakers to protect open releases before the RAISE Act takes effect January 1",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "New York S8828 rewrites the RAISE Act as General Business Law Article 44-B, and the chapter takes effect January 1, 2027. The law sets transparency and reporting duties for large frontier developers and creates a state office to oversee developer transparency and reporting. The law defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software. You act now through OSAIDefense and ask New York lawmakers to protect open releases in writing, keep duties on the parties who control use, and keep the duties from expanding onto people who publish open source AI.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your New York lawmakers through the OSAIDefense states campaign.",
+   "confidence": "high, based on the New York Assembly S8828 chapter text for Article 44-B, the deploy definition, and the January 1, 2027 effective date",
+   "impacts": {
+    "Financial": "You help keep open models flowing to New York builders like you. You spend one short call instead of paying for a closed replacement later.",
+    "Social": "You build bonding ties with builders who publish in the open. You join the voices Albany hears before the duties start.",
+    "Health": "You make one planned call and keep your schedule calm. You avoid a rushed scramble when the law takes effect.",
+    "Moral": "You defend publishing open models as a right, not a licensed act. You keep faith with builders who release models for anyone."
+   },
+   "sourced_from": "New York Assembly S8828 chapter text",
+   "evidence": {
+    "primary": true,
+    "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S8828&term=2025&Summary=Y&Actions=Y&Text=Y",
+    "label": "S8828 chapter text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-york-raise-act",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "New York protects open releases in writing, and publishers stay outside duties meant for parties who control use.",
+    "Duties expand toward publishers, and developers cut open releases in New York to shrink their exposure."
+   ],
+   "diagnostic_evidence": "Guidance or an amendment that protects open releases supports the first hypothesis. A developer pausing a New York open release and citing the RAISE Act supports the second.",
+   "assumptions": [
+    {
+     "text": "You live, work, or sell in New York, or you release open models people in New York use.",
+     "test": "You name one open model you use or release in New York before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "State guidance on Article 44-B appears before January 1, 2027",
+    "An amendment protects open releases in writing",
+    "OSAIDefense updates its New York tracking"
+   ],
+   "reroute_if": "Open releases gain written protection: move to Share and send the text to other builders. Duties expand toward publishers: stay Ensure and act through the OSAIDefense states campaign.",
+   "scripts": {
+    "Your state lawmakers": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. The RAISE Act takes effect January 1. Please protect open releases in writing, keep duties on the parties who control use, and keep the duties from expanding onto people who publish open source AI. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Please protect people who publish open models when the RAISE Act takes effect. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "New York S8828 rewrites the RAISE Act as General Business Law Article 44-B, with transparency and reporting duties for large frontier developers and a state oversight office."
+    },
+    {
+     "type": "fact",
+     "text": "The chapter takes effect January 1, 2027, and the law defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software."
+    },
+    {
+     "type": "assumption",
+     "text": "You live, work, or sell in New York, or you release open models people in New York use."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your New York lawmakers through the OSAIDefense states campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "New York S8828 rewrites the RAISE Act as General Business Law Article 44-B, with transparency and reporting duties for large frontier developers and a state oversight office.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York Assembly S8828 chapter text"
+    },
+    {
+     "claim": "The chapter takes effect January 1, 2027, and the law defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York Assembly S8828 chapter text"
+    },
+    {
+     "claim": "You live, work, or sell in New York, or you release open models people in New York use.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your New York lawmakers through the OSAIDefense states campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "New York Assembly S8828 chapter text"
+    }
+   ]
+  },
+  {
+   "title": "Run Nanbeige4.3-3B on your own machine and sell private office and coding agent setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Nanbeige4.3-3B is a compact agentic model with 3B non-embedding parameters, built for coding, tool use, professional office work, deep research, and reasoning on local workflows. The weights carry an Apache 2.0 license, and the model card shows local runs through Transformers, SGLang, and vLLM. This is open weights, a subset of open source: the training data and the distillation trajectories from the larger teacher stay unpublished, so you cannot rebuild it end to end. You sell private office and coding agent setups to law, accounting, and consulting firms that cannot send client documents to a hosted model, and you test on real client work before you charge.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running Nanbeige4.3-3B on your own machine and passing a paid pilot test with one client.",
+   "confidence": "medium, based on the Nanbeige4.3-3B model card for the size, the Apache 2.0 weights, and the local run paths, with maker benchmark claims still to test on your work",
+   "impacts": {
+    "Financial": "You sell private agent setups and support to firms with client documents. You run the model on machines you control and keep the margin.",
+    "Social": "You build bridging ties with professional firms outside your usual circle. You show open tools doing real office work on site.",
+    "Health": "You test the model at planned times on your own machine. You keep client nights calm instead of scrambling over a hosted outage.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You keep client documents under client control."
+   },
+   "sourced_from": "Nanbeige4.3-3B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "label": "Nanbeige4.3-3B model card"
+   },
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A firm pays for a private Nanbeige4.3-3B setup after a pilot on real documents.",
+    "Firms pass after your pilot, and you keep Nanbeige4.3-3B for your own office and coding work."
+   ],
+   "diagnostic_evidence": "A paid pilot supports the first hypothesis. Repeated passes after pilots on real documents support the second.",
+   "assumptions": [
+    {
+     "text": "You own a machine that can run a 3B model locally and you can judge office and coding agent output yourself.",
+     "test": "You run one full office task and one coding task locally and record the result before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Nanbeige4.3-3B runs locally at usable speed",
+    "One firm passes a pilot on real documents",
+    "One firm pays for a setup"
+   ],
+   "reroute_if": "A firm pays: stay Exploit and sell the private setups. Firms pass: move to Share and publish your local run notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nanbeige4.3-3B is a compact agentic model with 3B non-embedding parameters for coding, tool use, professional office work, deep research, and reasoning."
+    },
+    {
+     "type": "fact",
+     "text": "The weights carry an Apache 2.0 license, and the model card shows local runs through Transformers, SGLang, and vLLM."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the training data and distillation trajectories stay unpublished."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a machine that can run a 3B model locally and you can judge office and coding agent output yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running Nanbeige4.3-3B on your own machine and passing a paid pilot test with one client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nanbeige4.3-3B is a compact agentic model with 3B non-embedding parameters for coding, tool use, professional office work, deep research, and reasoning.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nanbeige4.3-3B model card"
+    },
+    {
+     "claim": "The weights carry an Apache 2.0 license, and the model card shows local runs through Transformers, SGLang, and vLLM.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nanbeige4.3-3B model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the training data and distillation trajectories stay unpublished.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Nanbeige4.3-3B model card"
+    },
+    {
+     "claim": "You own a machine that can run a 3B model locally and you can judge office and coding agent output yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running Nanbeige4.3-3B on your own machine and passing a paid pilot test with one client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Nanbeige4.3-3B model card"
+    }
+   ]
+  },
+  {
+   "title": "Build one offline gaming agent by March 1 for a share of $50,000 from Kaggle and Google DeepMind",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The Generalist Gaming Agent competition asks you to submit one notebook that plays 32 real-time browser games offline on a single GPU, with four practice games public and the rest hidden. Total prizes are $50,000, the final submission deadline is March 1, 2027, and Kaggle and Google DeepMind sponsor the competition. The rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use. You build the agent in the open, keep the code as a portfolio piece either way, and treat the prize as an option on top of the build, not expected income.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by March 1 by submitting one offline notebook agent that plays the practice games on a single GPU.",
+   "confidence": "medium, based on the Generalist Gaming Agents FAQ and the Kaggle rules for the prize total, the deadline, and the open source license term",
+   "impacts": {
+    "Financial": "You gain a shot at a share of $50,000 if your agent places. You keep a reusable agent codebase you can sell work from either way.",
+    "Social": "You build bridging ties with agent builders on the leaderboard. You show your open code playing unfamiliar games in public.",
+    "Health": "You train and test in planned sessions before March 1. You keep the deadline work bounded instead of open ended.",
+    "Moral": "You publish your submission code under an open source license. You defend creating and distributing open source AI with work anyone can rerun."
+   },
+   "sourced_from": "Generalist Gaming Agents FAQ",
+   "evidence": {
+    "primary": true,
+    "url": "https://generalistgaming.org/faq/",
+    "label": "Generalist Gaming Agents FAQ"
+   },
+   "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+   "links": [
+    {
+     "label": "Read the Kaggle competition rules",
+     "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/rules"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your agent places and you gain prize money plus a public open source codebase.",
+    "Your agent does not place, and you keep the open source codebase and the leaderboard record."
+   ],
+   "diagnostic_evidence": "A top five finish on the private leaderboard supports the first hypothesis. A finish outside the prizes with a working public codebase supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build and test a game playing agent in a notebook on one GPU before March 1, 2027.",
+     "test": "You run one practice game end to end in a notebook before you commit to the full build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your notebook plays all four practice games offline",
+    "Your agent climbs the public leaderboard",
+    "Final submissions close March 1, 2027"
+   ],
+   "reroute_if": "Your agent places: stay Exploit and sell agent builds from the codebase. Your agent does not place: move to Share and publish your build notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The competition asks for one notebook that plays 32 real-time browser games offline on a single GPU, with total prizes of $50,000 and a final submission deadline of March 1, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "The Kaggle rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build and test a game playing agent in a notebook on one GPU before March 1, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by March 1 by submitting one offline notebook agent that plays the practice games on a single GPU."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The competition asks for one notebook that plays 32 real-time browser games offline on a single GPU, with total prizes of $50,000 and a final submission deadline of March 1, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Generalist Gaming Agents FAQ"
+    },
+    {
+     "claim": "The Kaggle rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle competition rules"
+    },
+    {
+     "claim": "You can build and test a game playing agent in a notebook on one GPU before March 1, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by March 1 by submitting one offline notebook agent that plays the practice games on a single GPU.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Generalist Gaming Agents FAQ and Kaggle rules"
+    }
+   ]
+  },
+  {
+   "title": "Apply for up to $10,000 in Sail credits to build on open models and persistent agent computers",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Sail Research offers startups up to $10,000 in free credits, split from one balance between open model inference and Sailboxes persistent computers, plus a shared Slack channel with the Sail team. The page describes serverless inference for open source models with LoRA support and elastic sandboxes for agents and rollouts. The page states no deadline, award terms, or credit expiry, so you ask for those terms when you apply. You propose a project on a fully open source model, publish your code openly, and spend credits only on work you would run anyway.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this week by submitting the Sail for Startups form with one clear open model project.",
+   "confidence": "low, based on the Sail for Startups page for the credit amount and the inference and sandbox products, with award terms still unstated",
+   "impacts": {
+    "Financial": "You gain up to $10,000 in Sail credits if Sail selects you. You spend credits on inference and sandboxes instead of your own money.",
+    "Social": "You build bridging ties with the Sail team in a shared Slack channel. You meet other founders building on open models.",
+    "Health": "You run long agent jobs in sandboxes and check them at planned times. You keep your nights for sleep instead of watching a local run.",
+    "Moral": "You publish your code openly and build on a fully open model anyone can rebuild. You defend creating, using, and distributing open source AI in public."
+   },
+   "sourced_from": "Sail for Startups page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.sailresearch.com/startups",
+    "label": "Sail for Startups page"
+   },
+   "url": "https://www.sailresearch.com/startups",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Sail selects your startup and awards credits you spend on open model work.",
+    "Sail passes, and you keep building on hardware and credits you already hold."
+   ],
+   "diagnostic_evidence": "An award reply with credit terms supports the first hypothesis. A pass, or silence by 2027-02-17 after you apply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You run a startup or small business building on open models or agent infrastructure.",
+     "test": "You draft the project, the model, and the credit use before you submit the form.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Sail replies to your application",
+    "Sail states award terms and credit expiry",
+    "You spend credits on a public open project"
+   ],
+   "reroute_if": "Sail selects you: stay Exploit and publish your code openly. Sail passes: move to Share and send this program to a fitting founder.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Sail Research offers startups up to $10,000 in free credits from one balance between open model inference and Sailboxes persistent computers."
+    },
+    {
+     "type": "fact",
+     "text": "The page describes serverless inference for open source models with LoRA support and a shared Slack channel with the Sail team."
+    },
+    {
+     "type": "assumption",
+     "text": "You run a startup or small business building on open models or agent infrastructure."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this week by submitting the Sail for Startups form with one clear open model project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Sail Research offers startups up to $10,000 in free credits from one balance between open model inference and Sailboxes persistent computers.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sail for Startups page"
+    },
+    {
+     "claim": "The page describes serverless inference for open source models with LoRA support and a shared Slack channel with the Sail team.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sail for Startups page"
+    },
+    {
+     "claim": "You run a startup or small business building on open models or agent infrastructure.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this week by submitting the Sail for Startups form with one clear open model project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Sail for Startups page"
     }
    ]
   }
