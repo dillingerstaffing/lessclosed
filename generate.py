@@ -64,7 +64,20 @@ def kind_html(o):
 def feat_item(o):
     meta=esc(o["decision"])+(". "+esc(o["review"])+"." if o.get("review") else ".")
     return f'<div class="feat-wrap{" taped" if o.get("review") else ""}"><a class="feat" href="/opportunity/{slug(o["title"])}/">{esc(o["title"])} <span>&rarr;</span></a><div class="feat-meta">{meta}{kind_html(o)}</div>{tape_html(o)}</div>'
-featured_html="".join(feat_item(o) for o in reversed(opps) if o.get("featured"))
+def review_row(o,with_id=False):
+    id_attr=f' id="opportunity-{slug(o["title"])}"' if with_id else ""
+    return f'<a class="review-row" data-dec="{esc(o["decision"])}"{id_attr} href="/opportunity/{slug(o["title"])}/"><span class="review-main"><span class="review-title">{esc(o["title"])}</span><span class="review-meta">{esc(o["decision"])}{kind_html(o)}<span class="review-tape">{esc(o["review"])}</span></span></span><span class="review-arrow" aria-hidden="true">&rarr;</span></a>'
+def review_box(items,dec,with_ids=False):
+    if not items: return ""
+    label=items[0]["review"]
+    assert all(o.get("review")==label for o in items), "review box mixes review labels"
+    rows="".join(review_row(o,with_ids) for o in items)
+    return f'<details class="reviewbox" data-dec="{esc(dec)}"><summary><span>{esc(label)} &middot; {len(items)}</span><span class="review-plus" aria-hidden="true">+</span></summary><div class="review-scroll" role="region" aria-label="{esc(label)} opportunities" tabindex="0">{rows}</div></details>'
+# Reviewed featured cards stay full. Unreviewed featured cards collapse
+# into one quiet row; opening it scrolls inside, each row deep-links.
+featured_reviewed=[o for o in opps if o.get("featured") and not o.get("review")]
+featured_unreviewed=[o for o in reversed(opps) if o.get("featured") and o.get("review")]
+featured_html="".join(feat_item(o) for o in featured_reviewed)+review_box(featured_unreviewed,"Ensure")
 assert featured_html, "featured section needs at least one featured opportunity in data.json"
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
 opp_html=""
@@ -167,7 +180,7 @@ for dec in order:
     if not group: continue
     meaning={"Exploit":"Take it now.","Ensure":"Act now so you can take it later.","Share":"Send it to someone who can use it.","Ignore":"Skip it. Here is why."}[dec]
     opp_html+=f'<h2 id="{dec.lower()}" data-dec="{dec}">{dec} <span>{meaning}</span> <button class="copylink" aria-live="polite" data-anchor="{dec.lower()}" type="button">copy link</button> <span class="count">{len(group)}</span></h2>\n'
-    for o in group:
+    for o in [x for x in group if not x.get("review")]:
         ev=o.get("evidence",{})
         ev_html=(f'evidence: <a href="{esc(ev["url"])}" target="_blank" rel="noopener" aria-label="{esc(ev["label"])} (opens in new tab)">{esc(ev["label"])}</a>' if ev.get("primary") else 'evidence: <span class="flag">LACKS PRIMARY EVIDENCE</span>')
         act_html='' if o['decision']=='Ignore' else f'<div class="fact"><span class="cap">Act</span><span><a href="{esc(o["url"])}"{act_attrs(o["url"])} aria-label="{act_aria(o["url"])}">{esc(act_label(o["url"]))}</a></span></div>'
@@ -190,6 +203,21 @@ for dec in order:
 </article>
 
 """
+    opp_html+=review_box([x for x in group if x.get("review")],dec,with_ids=True)
+# Compact review guards: unreviewed cards never return to full height on
+# the main page, every one stays reachable by deep link from its row,
+# and the summary count matches the rows inside.
+_reviewed=[o for o in opps if o.get("review")]
+assert 'opp taped' not in opp_html and 'compact taped' not in opp_html, "unreviewed card rendered full height on main page"
+assert opp_html.count('class="review-row"')==len(_reviewed), "main review rows do not match reviewed count"
+assert featured_html.count('class="review-row"')==len(featured_unreviewed), "featured review rows do not match count"
+for _o in _reviewed:
+    assert f'href="/opportunity/{slug(_o["title"])}/"' in opp_html, f"review row missing deep link: {_o['title']}"
+    assert f'id="opportunity-{slug(_o["title"])}"' in opp_html, f"review row missing anchor: {_o['title']}"
+if featured_unreviewed:
+    assert f'{featured_unreviewed[0]["review"]} &middot; {len(featured_unreviewed)}' in featured_html, "featured review count wrong"
+for _o in featured_reviewed:
+    assert featured_html.index(esc(_o["title"])) < (featured_html.index('class="reviewbox"') if featured_unreviewed else len(featured_html)), "reviewed featured card must stay full above the review box"
 defs = d["definitions"]
 legend = "".join(
   f'<div class="def"><b>{esc(v["term"])}</b><span>{esc(v["definition"])}'
@@ -472,8 +500,12 @@ assert "capital gains" not in out.lower(), "banned phrase in index"
 assert "capital gains" not in pathlib.Path("data.json").read_text().lower(), "banned phrase in data"
 for o in opps:
     assert kind_html(o) in out, f"openness tag not visible on index: {o['title']}"
+    # Reviewed cards show every capital line on the index. Unreviewed
+    # cards collapse to one row there, so their capital lines must show
+    # in full on the deep page the row opens.
+    _where=out if not o.get("review") else pathlib.Path(f"opportunity/{slug(o['title'])}/index.html").read_text()
     for cap in ("Financial","Social","Health","Moral"):
-        assert esc(o["impacts"][cap]) in out, f"capital line not visible on index: {o['title']} {cap}"
+        assert esc(o["impacts"][cap]) in _where, f"capital line not visible: {o['title']} {cap}"
 pathlib.Path("index.html").write_text(out)
 # Freshness contract: version.json names the current build, and every
 # page a reader can land on carries that build and the check that

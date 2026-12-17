@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="b37ec512d211"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="176161f04322"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Exploit: Fine-tune NVIDIA GR00T N1.7 on your robot demonstrations and sell the manipulation cell | Less Closed</title>
 <meta name="description" content="Source: NVIDIA Isaac GR00T repository. Act: https://github.com/NVIDIA/Isaac-GR00T Exploit: Fine-tune NVIDIA GR00T N1.7 on your robot demonstrations and sell the manipulation cell. Open weights opportunity. Likelihood: Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a robot, demonstrations, and a 40 GB class GPU for fine-tuning. Confidence: high, based on the NVIDIA Isaac GR00T repository for general availability, licenses, hardware floors, and the gated backbone. NVIDIA released GR00T N1.7 as general availability, a vision-language-action model for robot manipulation. The code is Apache 2.0 and the weights use the NVIDIA Open Model License, and the repository states the release is fully commercially usable. The pretraining corpus is not released for a rebuild, so this is open weights plus open code, not fully open source. No fully open source model does this robot control job today, and that is the plain reason for the pick. Inference needs one GPU with 16 GB or more of memory, including Jetson AGX Thor or Orin and DGX Spark, and fine-tuning recommends 40 GB or more. The Cosmos-Reason2-2B backbone is gated, so you request access first. You record demonstrations for one repetitive task such as bin picking or kitting, convert them to the LeRobot format, fine-tune with launch_finetune.py, and validate on real hardware with safety controls before you sell the cell and support. Financial: You sell one manipulation cell plus support, and the buyer pays no per-call model fee. You keep the fine-tuning skill and the customer relationship for the next task. Social: You join integrators who ship robot cells on open code. You build a bridging tie to NVIDIA and LeRobot builders who share embodiment fixes. Health: You sell a cell that takes repetitive picking and kitting off human hands. You keep the policy running on site, so worker data stays in the building. Moral: You defend using and distributing AI you can inspect where it moves physical things. You stand for a buyer who can read the code that runs their robot.">
 <meta property="og:title" content="Exploit: Fine-tune NVIDIA GR00T N1.7 on your robot demonstrations and sell the manipulation cell">
@@ -47,6 +47,21 @@ h2 span{letter-spacing:0;text-transform:none;font-weight:400;color:var(--ink);fo
 .tape{position:sticky;top:81px;left:-2%;width:104%;transform:rotate(-2deg);background:rgba(247,147,26,.94);color:#000;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:12px 16px;font-size:15px;z-index:4;pointer-events:none;margin:16px 0}
 .feat-wrap .tape{position:absolute;top:50%;margin:0}
 .taped .card-body{max-height:168px;overflow:hidden;opacity:.14;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+.reviewbox{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.reviewbox summary{cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--dim);list-style:none;padding:8px 0}
+.reviewbox summary::-webkit-details-marker{display:none}
+.review-plus{color:var(--acc);font-size:22px;font-weight:400;transition:transform 160ms}
+.reviewbox[open] .review-plus{transform:rotate(45deg)}
+.review-scroll{max-height:276px;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y proximity;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}
+.review-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:14px 0;border-bottom:1px solid var(--line);scroll-snap-align:start;scroll-margin-top:73px}
+.review-row:last-child{border-bottom:none}
+.review-main{min-width:0}
+.review-title{display:block;font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--black);overflow-wrap:anywhere}
+.review-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.review-meta .kind-tape{margin-left:0}
+.review-tape{display:inline-block;padding:3px 9px;background:rgba(247,147,26,.94);color:#000;font-size:11px;font-weight:700;letter-spacing:.12em;transform:rotate(-1deg)}
+.review-arrow{flex:0 0 auto;color:var(--acc);font-size:22px}
+#featured .reviewbox{border-bottom:none}
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:36px 0;border-bottom:1px solid var(--line);align-items:baseline;scroll-margin-top:73px}
 .row:target{border-left:2px solid var(--acc);padding-left:16px}
 .name{min-width:0;overflow-wrap:anywhere;font-size:28px;font-weight:600;letter-spacing:-.025em;line-height:1.15;color:var(--black)}
@@ -65,7 +80,7 @@ footer{margin-top:64px;color:var(--dim);font-size:13px;display:flex;justify-cont
 .defs-bottom{margin:64px 0 0}.defs-bottom h2{margin:0;border-bottom:none;padding-bottom:8px}
 @media(max-width:560px){main{padding:0 20px 80px}.q{font-size:24px}.opp .name{font-size:26px}.feat{font-size:24px}.name{font-size:24px}.def{grid-template-columns:1fr;gap:2px}.deep h1{font-size:34px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.dec,.tape,.copylink{display:none!important}.taped .card-body{max-height:none;opacity:1;mask-image:none}}
+@media print{.dec,.tape,.copylink{display:none!important}.review-scroll{max-height:none;overflow:visible}.taped .card-body{max-height:none;opacity:1;mask-image:none}}
 </style>
 </head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div>
 <p class="tag">Exploit<span class="kind-tape">Open weights</span></p>
@@ -80,7 +95,7 @@ footer{margin-top:64px;color:var(--dim);font-size:13px;display:flex;justify-cont
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){var b=this;function done(){b.textContent="copied";setTimeout(function(){b.textContent="copy link"},1600)}function fallback(){var i=document.createElement("input");i.value="https://lessclosed.com/opportunity/fine-tune-nvidia-gr00t-n1-7-on-your-robot-demonstrations-and-sell-the-manipulation-cell/";document.body.appendChild(i);i.select();try{document.execCommand("copy")}catch(e){}i.remove();done()}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText("https://lessclosed.com/opportunity/fine-tune-nvidia-gr00t-n1-7-on-your-robot-demonstrations-and-sell-the-manipulation-cell/").then(done,fallback)}else{fallback()}});</script>
 <p><a href="/#opportunity-fine-tune-nvidia-gr00t-n1-7-on-your-robot-demonstrations-and-sell-the-manipulation-cell">All opportunities</a> &middot; <a href="/evidence/">How open is it exactly</a> &middot; Protect the right to create, use, and distribute open source AI.</p>
-</main><script>(function(){var build="b37ec512d211";try{
+</main><script>(function(){var build="176161f04322";try{
 var u=new URL(location.href);
 if(u.searchParams.get("v")===build){u.searchParams.delete("v");var q=u.searchParams.toString();history.replaceState(null,"",u.pathname+(q?"?"+q:"")+u.hash);var sy=sessionStorage.getItem("lc-scroll-"+build);if(sy&&!u.hash){sessionStorage.removeItem("lc-scroll-"+build);requestAnimationFrame(function(){scrollTo(0,parseInt(sy,10)||0)})}}
 function check(){fetch("/version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(!v.build||v.build===build)return;var k="lc-fresh-"+v.build;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");sessionStorage.setItem("lc-scroll-"+v.build,String(scrollY));var n=new URL(location.href);n.searchParams.set("v",v.build);location.replace(n.toString())}).catch(function(){})}
