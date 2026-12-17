@@ -18305,6 +18305,406 @@
     "kind": "cash",
     "amount_usd": 1500
    }
+  },
+  {
+   "title": "Apply for a $100,000 goose grant to build open source agent work for 12 months",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The goose grant program pays $100,000 per grant for 12 months of work, with milestone payouts each quarter. Anyone can apply, alone or in a small team, from any country, as long as an employer or client does not already fund the work. Proposals are reviewed on a rolling basis with no fixed deadline. You propose one clear piece of open source agent work, pair goose with a fully open model you run yourself, and name quarterly deliverables a reviewer can check. The tradeoff is plain: the money is real and large, and the field is open to everyone, so your proposal must name work only you can show.",
+   "likelihood": "Very unlikely (about 8%) you win a goose grant in this cycle, because the program funds as many strong projects as resources allow and publishes no acceptance rate.",
+   "confidence": "medium, based on the goose grant page for the amount, term, and rolling review, with no acceptance rate published",
+   "impacts": {
+    "Financial": "You earn $100,000 in grant funding over 12 months if goose picks your proposal. You keep the open source work and sell support after.",
+    "Social": "You join the goose builder community in public each quarter. You build a bridging tie to reviewers who see your milestones.",
+    "Health": "You work at a steady pace on funded time each week. You sleep on your normal schedule instead of building at night.",
+    "Moral": "You defend open source by shipping agent work anyone can inspect and run. You show your milestones in the open."
+   },
+   "sourced_from": "goose grant page",
+   "evidence": {
+    "primary": true,
+    "url": "https://goose.vcorp.ai/grants/",
+    "label": "grant page"
+   },
+   "url": "https://goose.vcorp.ai/grants/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your proposal names checkable quarterly work, and goose funds it for 12 months.",
+    "Stronger proposals take the cycle, and you reuse the proposal elsewhere."
+   ],
+   "diagnostic_evidence": "A funded milestone schedule supports the first hypothesis. A rejection with no schedule supports the second.",
+   "assumptions": [
+    {
+     "text": "You can name one piece of agent work with quarterly deliverables a reviewer can check.",
+     "test": "You write the four quarterly deliverables before you apply.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your proposal is submitted in the current review cycle",
+    "Goose replies with a milestone schedule or a rejection"
+   ],
+   "reroute_if": "Goose funds you: stay Exploit and ship the quarterly milestones. Goose passes: move to Share and send the proposal to another funder.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The goose grant program pays $100,000 per grant for a 12 month project, with milestone payouts made quarterly."
+    },
+    {
+     "type": "fact",
+     "text": "Anyone can apply, alone or in a small team, from any country, and proposals are reviewed on a rolling basis with no fixed deadline."
+    },
+    {
+     "type": "judgment",
+     "text": "You can pair goose with a fully open model you run yourself, so the funded work stays yours to distribute."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one piece of agent work with quarterly deliverables a reviewer can check."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 8%) you win a goose grant in this cycle, because the program funds as many strong projects as resources allow and publishes no acceptance rate."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The goose grant program pays $100,000 per grant for a 12 month project, with milestone payouts made quarterly.",
+     "source": "A",
+     "information": "2",
+     "source_name": "goose grant page"
+    },
+    {
+     "claim": "Anyone can apply, alone or in a small team, from any country, and proposals are reviewed on a rolling basis with no fixed deadline.",
+     "source": "A",
+     "information": "2",
+     "source_name": "goose grant page"
+    },
+    {
+     "claim": "You can pair goose with a fully open model you run yourself, so the funded work stays yours to distribute.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the goose grant page"
+    },
+    {
+     "claim": "You can name one piece of agent work with quarterly deliverables a reviewer can check.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 8%) you win a goose grant in this cycle, because the program funds as many strong projects as resources allow and publishes no acceptance rate.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the goose grant page"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "money": {
+    "kind": "grant",
+    "amount_usd": 100000
+   }
+  },
+  {
+   "title": "Finish one Tether QVAC task for up to $4,000 in grant pay for local AI work",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Tether funds developers who build on its open technology stack, with no cap on total payouts. Each grant is one defined task with a fixed payout and deadline, and payouts currently range from about $1,500 to $4,000, paid in USDt or Bitcoin. One funded area is QVAC, which runs inference on the device with no external provider. You pick one active QVAC core, documentation, or application task, build it with a fully open model, and deliver the named work by its deadline. The tradeoff is plain: the pay is per task and in crypto, and the work proves local AI can pay its builders.",
+   "likelihood": "Unlikely (about 20%) you finish one Tether QVAC task and collect its payout, because each task has a fixed payout and deadline and Tether picks who does the work.",
+   "confidence": "medium, based on the Tether grants announcement for payout range and task structure, with active task terms still to check at tether.dev",
+   "impacts": {
+    "Financial": "You earn up to $4,000 for one finished QVAC task if Tether accepts your work. You keep the public deliverable for client pitches.",
+    "Social": "You join QVAC builders with a named public deliverable. You build a bridging tie to Tether developer reviewers.",
+    "Health": "You build private on-device tools that keep health data at home. You work one bounded task with a fixed deadline.",
+    "Moral": "You defend open source by shipping local AI anyone can inspect. You show the deliverable and the payout terms in the open."
+   },
+   "sourced_from": "Tether grants announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://tether.io/news/tether-launches-developer-grants-program-to-fund-local-first-ai-and-payments-infrastructure/",
+    "label": "grants announcement"
+   },
+   "url": "https://tether.dev",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "You claim one active task, finish it by its deadline, and Tether pays the fixed amount.",
+    "No active task fits your skills, and you wait for the next task list."
+   ],
+   "diagnostic_evidence": "A paid task with a public deliverable supports the first hypothesis. An empty task list for your skills supports the second.",
+   "assumptions": [
+    {
+     "text": "You can find one active QVAC task that matches skills you already have.",
+     "test": "You read the active task list at tether.dev before you commit time.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "An active QVAC task names a payout and deadline you can meet",
+    "Tether accepts your deliverable and pays"
+   ],
+   "reroute_if": "Tether pays you: stay Exploit and take the next task. No task fits: move to Ignore until the task list changes.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tether grants pay about $1,500 to $4,000 per completed task, in USDt or Bitcoin, with no cap on total payouts."
+    },
+    {
+     "type": "fact",
+     "text": "Each grant is one defined task with a fixed payout and deadline, and QVAC runs inference on the device with no external provider."
+    },
+    {
+     "type": "judgment",
+     "text": "You can do a QVAC task with a fully open model, so the deliverable stays yours to distribute."
+    },
+    {
+     "type": "assumption",
+     "text": "You can find one active QVAC task that matches skills you already have."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you finish one Tether QVAC task and collect its payout, because each task has a fixed payout and deadline and Tether picks who does the work."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tether grants pay about $1,500 to $4,000 per completed task, in USDt or Bitcoin, with no cap on total payouts.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tether grants announcement"
+    },
+    {
+     "claim": "Each grant is one defined task with a fixed payout and deadline, and QVAC runs inference on the device with no external provider.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tether grants announcement"
+    },
+    {
+     "claim": "You can do a QVAC task with a fully open model, so the deliverable stays yours to distribute.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Tether grants announcement"
+    },
+    {
+     "claim": "You can find one active QVAC task that matches skills you already have.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you finish one Tether QVAC task and collect its payout, because each task has a fixed payout and deadline and Tether picks who does the work.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Tether grants announcement"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "money": {
+    "kind": "grant",
+    "amount_usd": 4000
+   }
+  },
+  {
+   "title": "Install Opensky and sell private voice control setups that run on the client desktop",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Opensky is a free desktop agent for macOS, Windows, and Linux under the MIT license, first published on December 14, 2026. You tell it what to do by voice or text, and it opens apps, clicks, scrolls, and types across windows. You can keep everything on the computer with a local model, so your screen and voice stay home. You install it, finish one real chore by voice, then sell the same private setup to a small business that cannot send screen contents to a cloud vendor. The tradeoff is plain: the project is days old and moving fast, and the local path is the whole pitch.",
+   "likelihood": "Likely (about 65%) you install Opensky with a local model and finish one voice controlled chore on your own desktop this week.",
+   "confidence": "medium, based on the Opensky repository for license, platforms, and the local path, with your own install still untested",
+   "impacts": {
+    "Financial": "You build a private voice control setup for a small business. You earn a fee for install, training, and the first saved workflow.",
+    "Social": "You publish your local setup for other builders to copy. You build a bridging tie to Opensky users who reply.",
+    "Health": "You delegate repetitive clicking and typing by voice each day. You save your hands and eyes during long desk sessions.",
+    "Moral": "You defend open source by running the offline path in public. You show that your screen and voice stay home."
+   },
+   "sourced_from": "Opensky repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/saadkamal/opensky",
+    "label": "repository"
+   },
+   "url": "https://github.com/saadkamal/opensky",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your local install finishes one real chore by voice, and a client pays for the same setup.",
+    "The local model runs too slowly on your desktop, and the chore stalls."
+   ],
+   "diagnostic_evidence": "A finished chore with nothing leaving the computer supports the first hypothesis. A stalled chore supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a desktop that can run Opensky with a local model at usable speed.",
+     "test": "You install Opensky and time one voice controlled chore before you pitch anyone.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "Your local install finishes one chore by voice",
+    "A client asks for the same private setup"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the setup again. The local path stalls: move to Ensure and recheck after the next release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Opensky is a free desktop agent for macOS, Windows, and Linux under the MIT license, and its repository was created on December 14, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "Opensky can keep everything on the computer with a local model, and it opens apps, clicks, scrolls, and types by voice or text."
+    },
+    {
+     "type": "judgment",
+     "text": "A small business that cannot send screen contents out will pay for a private setup you install and train."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a desktop that can run Opensky with a local model at usable speed."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 65%) you install Opensky with a local model and finish one voice controlled chore on your own desktop this week."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Opensky is a free desktop agent for macOS, Windows, and Linux under the MIT license, and its repository was created on December 14, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Opensky repository"
+    },
+    {
+     "claim": "Opensky can keep everything on the computer with a local model, and it opens apps, clicks, scrolls, and types by voice or text.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Opensky repository"
+    },
+    {
+     "claim": "A small business that cannot send screen contents out will pay for a private setup you install and train.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Opensky repository"
+    },
+    {
+     "claim": "You have a desktop that can run Opensky with a local model at usable speed.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 65%) you install Opensky with a local model and finish one voice controlled chore on your own desktop this week.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Opensky repository"
+    }
+   ],
+   "scripts": {},
+   "featured": false
+  },
+  {
+   "title": "Install OpenGuardrail and sell evidence gates for teams that run agents in production",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "OpenGuardrail is an Apache 2.0 service from Alibaba that gates what an agent does, not what it says. An agent submits evidence, the service records a time limited ALLOW or DENY, and the execution tool checks that decision before it deletes files, changes a database, or continues a rollout. You self host the service, write one policy for one risky action, and sell the policy design and integration to a team that runs agents against production. The tradeoff is plain: it is a v1alpha1 preview, it checks evidence structure rather than truth, and the console must sit behind a trusted network or an authenticating proxy.",
+   "likelihood": "Even chance (about 50%) you install OpenGuardrail and gate one real agent action behind evidence this month.",
+   "confidence": "medium, based on the OpenGuardrail repository for license, design, and stated limits, with no published benchmarks yet",
+   "impacts": {
+    "Financial": "You build policy design and integration for a team running agents. You earn a fee for the first gated action and each new policy.",
+    "Social": "You publish a working policy pack other teams can copy. You build a bridging tie to operators who need agent control.",
+    "Health": "You sleep better during overnight agent runs at home. You check one decision log in the morning instead of watching.",
+    "Moral": "You defend human control by requiring evidence before an agent acts. You show the ALLOW and DENY log in the open."
+   },
+   "sourced_from": "OpenGuardrail repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/alibaba/open-guardrail",
+    "label": "repository"
+   },
+   "url": "https://github.com/alibaba/open-guardrail",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your gate blocks one bad action with evidence, and a team pays for the same setup.",
+    "The preview contracts change under you, and your integration breaks."
+   ],
+   "diagnostic_evidence": "A DENY that stops a bad action supports the first hypothesis. A broken contract on upgrade supports the second.",
+   "assumptions": [
+    {
+     "text": "You run one agent action risky enough to gate with evidence.",
+     "test": "You gate one file cleanup action on your own machine first.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your gate returns ALLOW and DENY on real runs",
+    "A team asks you to gate its agent actions"
+   ],
+   "reroute_if": "A team pays: stay Exploit and sell the next policy. Contracts break: move to Ensure and recheck at the next release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenGuardrail is Apache 2.0, self hosted, and in v1alpha1 preview with a service, CLI, and embedded console."
+    },
+    {
+     "type": "fact",
+     "text": "An agent submits evidence, OpenGuardrail records a time limited ALLOW or DENY, and the execution tool checks the decision before it acts."
+    },
+    {
+     "type": "judgment",
+     "text": "A team running agents against production will pay for policy design and integration you install."
+    },
+    {
+     "type": "assumption",
+     "text": "You run one agent action risky enough to gate with evidence."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you install OpenGuardrail and gate one real agent action behind evidence this month."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenGuardrail is Apache 2.0, self hosted, and in v1alpha1 preview with a service, CLI, and embedded console.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenGuardrail repository"
+    },
+    {
+     "claim": "An agent submits evidence, OpenGuardrail records a time limited ALLOW or DENY, and the execution tool checks the decision before it acts.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenGuardrail repository"
+    },
+    {
+     "claim": "A team running agents against production will pay for policy design and integration you install.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenGuardrail repository"
+    },
+    {
+     "claim": "You run one agent action risky enough to gate with evidence.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you install OpenGuardrail and gate one real agent action behind evidence this month.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenGuardrail repository"
+    }
+   ],
+   "scripts": {},
+   "featured": false
   }
  ],
  "capital_definitions": {
