@@ -12851,6 +12851,476 @@
      "source_name": "Cyclade-1 model card"
     }
    ]
+  },
+  {
+   "title": "Oppose S. 5576, which makes frontier developers hand weights to a federal board 45 days before public release",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "S. 5576, the Artificial Intelligence Risk Management and Security Act of 2026, would build a permanent AI Safety Board inside Commerce with NIST, CISA, NSA, Treasury, and outside experts. Frontier developers would hand the board access at least 45 days before public release, including model weights, configuration files, runtimes, and libraries. The bill adds Model Safety Plans, enforceable standards, incident reports within 30 days or 72 hours for imminent threats, and civil penalties up to $250,000 per violation per day. The 119th Congress ends January 3, 2027, so you act now through OSAIDefense to stop the plan returning in the next Congress with pre-release government access intact.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign.",
+   "confidence": "high, based on the sponsor release and the S. 5576 bill text on govinfo for the 45 day access rule and the penalties",
+   "impacts": {
+    "Financial": "You help keep open frontier models flowing to small builders like you. You spend one short call instead of paying for a closed replacement later.",
+    "Social": "You build bonding ties with builders who publish in the open. You join the voices your representative hears before the bill returns.",
+    "Health": "You make one planned call and keep your schedule calm. You avoid a rushed scramble if the bill moves fast.",
+    "Moral": "You defend publishing weights as a right, not a licensed act. You keep faith with builders who release models for anyone."
+   },
+   "sourced_from": "S. 5576 bill text, govinfo",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5576is/pdf/BILLS-119s5576is.pdf",
+    "label": "S. 5576 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-5576",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers drop pre-release board access, and open releases stay free of a federal permission step.",
+    "The bill returns and passes as written, and covered developers cut open releases to shrink their exposure."
+   ],
+   "diagnostic_evidence": "A reintroduced text without the 45 day access rule supports the first hypothesis. A developer pausing an open release and citing S. 5576 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models a frontier developer could publish.",
+     "test": "You name one open model you depend on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "S. 5576 is reintroduced in the 120th Congress",
+    "An amendment removes pre-release board access",
+    "OSAIDefense adds S. 5576 to its tracker"
+   ],
+   "reroute_if": "Pre-release access drops: move to Share and send the amended text to other builders. The bill returns as written: stay Ensure and act through the OSAIDefense Congress campaign. The bill dies for good: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your representative": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. S. 5576 would make frontier developers hand model weights and runtimes to a federal board at least 45 days before public release. Publishing open weights should stay a right, not a permission step. Please oppose pre-release government access to model weights. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. S. 5576 adds a federal board that gets model weights 45 days before anyone else can see them. Please oppose it. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "S. 5576 would require frontier developers to give a federal AI Safety Board access at least 45 days before public release, including model weights, configuration files, runtimes, and libraries."
+    },
+    {
+     "type": "fact",
+     "text": "The bill adds Model Safety Plans, enforceable standards, and civil penalties up to $250,000 per violation per day."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models a frontier developer could publish."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "S. 5576 would require frontier developers to give a federal AI Safety Board access at least 45 days before public release, including model weights, configuration files, runtimes, and libraries.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 5576 bill text and sponsor release"
+    },
+    {
+     "claim": "The bill adds Model Safety Plans, enforceable standards, and civil penalties up to $250,000 per violation per day.",
+     "source": "A",
+     "information": "1",
+     "source_name": "S. 5576 bill text and sponsor release"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models a frontier developer could publish.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "S. 5576 bill text and sponsor release"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for the Anthropic Fellows Program at $4,615 a week to publish research built on open source models",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Anthropic pays fellows a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months of full-time research. Fellows primarily use external infrastructure such as open source models and public APIs, and the goal is a public output such as a paper. Anthropic runs multiple cohorts a year and reviews applications on a rolling basis, though the January cohort cutoff passed on October 30 and no next start date is stated. You need Python fluency and work authorization in the US, UK, or Canada, and no PhD is required. You apply now and pitch a project you run on open source models and publish in public.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by submitting a rolling Anthropic Fellows application built on open source models.",
+   "confidence": "medium, based on the Anthropic Fellows posting for the stipend, compute funding, rolling review, and public output goal",
+   "impacts": {
+    "Financial": "You earn a weekly stipend and compute funding for four months. You keep your open source research public and your name on the work.",
+    "Social": "You build bridging ties with researchers outside your usual circle. You meet mentors and fellows who publish in public.",
+    "Health": "You work full time on one project with a clear end date. You keep your evenings bounded instead of stacking side work.",
+    "Moral": "You show open source models carry serious public research. You defend using and distributing them by doing the work in the open."
+   },
+   "sourced_from": "Anthropic Fellows Program posting",
+   "evidence": {
+    "primary": true,
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+    "label": "Anthropic Fellows Program posting"
+   },
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008#apply",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Anthropic selects you, and you publish open source model research on a weekly stipend.",
+    "Anthropic passes, and you keep the project plan for a grant or a public repo."
+   ],
+   "diagnostic_evidence": "A selection email supports the first hypothesis. A rejection with the plan reused elsewhere supports the second.",
+   "assumptions": [
+    {
+     "text": "You can work full time for four months and write Python well enough for empirical research.",
+     "test": "You draft a one page project plan you can run on open source models before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Anthropic names the next cohort start date",
+    "Your application moves to technical assessment",
+    "A fellow publishes work built on open source models"
+   ],
+   "reroute_if": "You get selected: stay Exploit and publish the work in public. You get passed over: move to Share and post your project plan for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Anthropic Fellows Program pays a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months."
+    },
+    {
+     "type": "fact",
+     "text": "Fellows primarily use external infrastructure such as open source models and public APIs, with a public output as the goal, and applications are reviewed on a rolling basis."
+    },
+    {
+     "type": "assumption",
+     "text": "You can work full time for four months and write Python well enough for empirical research."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by submitting a rolling Anthropic Fellows application built on open source models."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Anthropic Fellows Program pays a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Anthropic Fellows Program posting"
+    },
+    {
+     "claim": "Fellows primarily use external infrastructure such as open source models and public APIs, with a public output as the goal, and applications are reviewed on a rolling basis.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Anthropic Fellows Program posting"
+    },
+    {
+     "claim": "You can work full time for four months and write Python well enough for empirical research.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by submitting a rolling Anthropic Fellows application built on open source models.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Anthropic Fellows Program posting"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for up to $25,000 in Baseten credits to train and deploy an open source model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Baseten for Startups gives accepted startups free credits, up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs. The program exists to deploy open source, fine-tuned, or custom models into production, so you spend the training and deployment credits on a model you own and can release. Credits expire six months after the grant, and Baseten excludes consultancies, agencies, dev shops, nonprofits, and similar firms, so a product startup is the fit. You apply with a working product and a named open source model you will train or serve.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by applying to Baseten for Startups with a named open source model and product.",
+   "confidence": "medium, based on the Baseten startup program page for the credit amounts and the open source deployment purpose",
+   "impacts": {
+    "Financial": "You train and serve a model you own on credits instead of cash. You keep the weights and the customer relationship.",
+    "Social": "You build bridging ties with startup builders shipping open models. You show production work other founders can copy.",
+    "Health": "You let Baseten carry the serving plumbing for six months. You spend your hours on customers instead of GPU babysitting.",
+    "Moral": "You defend distributing open source AI by shipping it in production. You prove a small team can own its model end to end."
+   },
+   "sourced_from": "Baseten startup program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.baseten.co/talk-to-us/startup-program/",
+    "label": "Baseten startup program page"
+   },
+   "url": "https://www.baseten.co/talk-to-us/startup-program/#apply",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Baseten accepts you, and credits carry your open source model into production.",
+    "Baseten passes, and you self-host the same model on one rented GPU."
+   ],
+   "diagnostic_evidence": "Credits landing on your account supports the first hypothesis. A pass followed by a self-hosted launch supports the second.",
+   "assumptions": [
+    {
+     "text": "You run a product startup, not a consultancy or agency, and you can name the open source model you will ship.",
+     "test": "You write the model name, the customer, and the six month spend plan before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Baseten accepts your application",
+    "Credits land on your account",
+    "Your open source model serves paying users"
+   ],
+   "reroute_if": "Credits land: stay Exploit and ship before they expire. Baseten passes: move to Share and publish your self-hosting notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Baseten for Startups offers up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs to accepted startups."
+    },
+    {
+     "type": "fact",
+     "text": "The program is built to deploy open source, fine-tuned, or custom models into production."
+    },
+    {
+     "type": "assumption",
+     "text": "You run a product startup, not a consultancy or agency, and you can name the open source model you will ship."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by applying to Baseten for Startups with a named open source model and product."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Baseten for Startups offers up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs to accepted startups.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Baseten startup program page"
+    },
+    {
+     "claim": "The program is built to deploy open source, fine-tuned, or custom models into production.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Baseten startup program page"
+    },
+    {
+     "claim": "You run a product startup, not a consultancy or agency, and you can name the open source model you will ship.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by applying to Baseten for Startups with a named open source model and product.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Baseten startup program page"
+    }
+   ]
+  },
+  {
+   "title": "Run ZAYA1.5-8B-Diffusion on one GPU and sell fast private coding agent work",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ZAYA1.5-8B-Diffusion is an 8.8B parameter model with 1.3B active per token, a 131,072 token context, and an Apache 2.0 license. One set of weights drafts tokens with masked diffusion and verifies them in the same forward pass, so decoding runs up to 2.1 times faster with the same output distribution. The card reports 61.1% on SWE-bench, self-reported by Zyphra. This is open weights, a subset of open source: Zyphra says the training data was open source and synthetic, but the card lists no dataset, recipe, or technical report yet, so you cannot rebuild it end to end. The speed needs the vLLM zaya images on Blackwell, H200, DGX Spark, or AMD MI355X hardware, so you rent one such GPU or run it plainly and slower. You sell supervised coding agent runs that keep client code on machines you control.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running ZAYA1.5-8B-Diffusion on one rented GPU and passing coding tasks from a real client repo.",
+   "confidence": "medium, based on the ZAYA1.5-8B-Diffusion model card for the Apache 2.0 license, the size, and the self-reported scores",
+   "impacts": {
+    "Financial": "You sell private coding agent work to firms that cannot send code out. You run one GPU you control and skip per-token API bills.",
+    "Social": "You build bridging ties with engineering teams stuck on closed tools. You show fast local agent work in public.",
+    "Health": "You queue agent runs and review diffs on your own schedule. You keep client code local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show private tools beat sending code to a black box."
+   },
+   "sourced_from": "ZAYA1.5-8B-Diffusion model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+    "label": "ZAYA1.5-8B-Diffusion model card"
+   },
+   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion#quickstart",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays for private coding agent runs on your GPU.",
+    "Clients pass after your pilot, and you keep ZAYA1.5-8B-Diffusion as a demo tool."
+   ],
+   "diagnostic_evidence": "A paid pilot on a real client repo supports the first hypothesis. Repeated passes after pilot diffs supports the second.",
+   "assumptions": [
+    {
+     "text": "You can rent one supported GPU and judge coding diffs yourself.",
+     "test": "You run the model on tasks from one real repo and grade every diff before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "ZAYA1.5-8B-Diffusion runs on your rented GPU",
+    "Coding tasks pass on a real client repo",
+    "One client starts a paid pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private coding agent work. Clients pass: move to Share and publish your pilot notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ZAYA1.5-8B-Diffusion has 8.8B total parameters, 1.3B active per token, a 131,072 token context, and an Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports 61.1% on SWE-bench and decoding up to 2.1 times faster than autoregressive decoding on the same weights."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the card lists no training dataset, recipe, or technical report yet."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent one supported GPU and judge coding diffs yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running ZAYA1.5-8B-Diffusion on one rented GPU and passing coding tasks from a real client repo."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ZAYA1.5-8B-Diffusion has 8.8B total parameters, 1.3B active per token, a 131,072 token context, and an Apache 2.0 license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZAYA1.5-8B-Diffusion model card"
+    },
+    {
+     "claim": "The card reports 61.1% on SWE-bench and decoding up to 2.1 times faster than autoregressive decoding on the same weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZAYA1.5-8B-Diffusion model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the card lists no training dataset, recipe, or technical report yet.",
+     "source": "B",
+     "information": "3",
+     "source_name": "ZAYA1.5-8B-Diffusion model card"
+    },
+    {
+     "claim": "You can rent one supported GPU and judge coding diffs yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running ZAYA1.5-8B-Diffusion on one rented GPU and passing coding tasks from a real client repo.",
+     "source": "B",
+     "information": "3",
+     "source_name": "ZAYA1.5-8B-Diffusion model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Magenta RealTime 3 on a Mac and sell live accompaniment for performers and venues",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Magenta RealTime 3 is a 2.3B parameter streaming model from Google that listens to live audio and plays bass, drums, or other parts back in real time, in stereo 48 kHz, fully on device. The code is Apache 2.0 and the weights are CC BY 4.0, and Google claims no rights in outputs you generate, so you can charge for performances and setups with attribution. This is open weights plus open code, a subset of open source: the roughly 71,000 hours of stock music training data and the training recipe stay unpublished, so you cannot rebuild it end to end. Real-time use needs a strong Apple silicon Mac, and no evaluation metrics are published yet, so you test with real performers before you sell a show. You sell live accompaniment setups to solo performers, churches, and small venues.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running Magenta RealTime 3 on a strong Mac and passing a live test with one performer.",
+   "confidence": "medium, based on the Magenta RealTime 3 model card for the licenses, the on-device design, and the missing evaluation metrics",
+   "impacts": {
+    "Financial": "You sell live accompaniment setups and show support to performers and venues. You run everything on a Mac you own and keep the output rights.",
+    "Social": "You build bridging ties with musicians and small venues. You show open tools on a real stage, not in a demo video.",
+    "Health": "You rehearse with the model at home on your own time. You keep show nights planned instead of scrambling for a band.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You credit the makers and keep the music yours."
+   },
+   "sourced_from": "Magenta RealTime 3 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/magenta-realtime-3",
+    "label": "Magenta RealTime 3 model card"
+   },
+   "url": "https://github.com/magenta/magenta-realtime",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A performer or venue pays for a live accompaniment setup on your Mac.",
+    "Performers pass after your test, and you keep Magenta RealTime 3 for your own shows."
+   ],
+   "diagnostic_evidence": "A paid booking after a live test supports the first hypothesis. Repeated passes after live tests supports the second.",
+   "assumptions": [
+    {
+     "text": "You own or can borrow a strong Apple silicon Mac and can judge live audio quality yourself.",
+     "test": "You run a full rehearsal with one performer and record the result before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Magenta RealTime 3 runs in real time on your Mac",
+    "One performer passes a live test",
+    "One venue books a paid show"
+   ],
+   "reroute_if": "A booking pays: stay Exploit and sell the live accompaniment setups. Performers pass: move to Share and publish your rehearsal notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Magenta RealTime 3 is a 2.3B parameter streaming model that generates synchronized accompaniment from live audio input, on device, in stereo 48 kHz."
+    },
+    {
+     "type": "fact",
+     "text": "The code is Apache 2.0, the weights are CC BY 4.0, and Google claims no rights in outputs you generate."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights plus open code, a subset of open source, because the training data and recipe stay unpublished."
+    },
+    {
+     "type": "assumption",
+     "text": "You own or can borrow a strong Apple silicon Mac and can judge live audio quality yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running Magenta RealTime 3 on a strong Mac and passing a live test with one performer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Magenta RealTime 3 is a 2.3B parameter streaming model that generates synchronized accompaniment from live audio input, on device, in stereo 48 kHz.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Magenta RealTime 3 model card"
+    },
+    {
+     "claim": "The code is Apache 2.0, the weights are CC BY 4.0, and Google claims no rights in outputs you generate.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Magenta RealTime 3 model card"
+    },
+    {
+     "claim": "The release is open weights plus open code, a subset of open source, because the training data and recipe stay unpublished.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Magenta RealTime 3 model card"
+    },
+    {
+     "claim": "You own or can borrow a strong Apple silicon Mac and can judge live audio quality yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running Magenta RealTime 3 on a strong Mac and passing a live test with one performer.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Magenta RealTime 3 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
