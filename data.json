@@ -18097,6 +18097,214 @@
      "source_name": "analyst judgment based on nanolize repository"
     }
    ]
+  },
+  {
+   "title": "Fine-tune OpenEuroLLM Prelude 9B for a client who needs many languages",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "OpenEuroLLM publishes Prelude 9B base under Apache 2.0. The consortium publishes intermediate checkpoints, training data, training configuration, and evaluation results. The model covers 35 languages and follows the Qwen 3 architecture. The model card says annealing phase data was still being packed, so you cannot yet rebuild every phase end to end. Prelude is a base model, not an instruct model, so you fine-tune it before a client uses it. You run one private job in two languages, show the client the open training record, and sell the fine-tune and the check. The tradeoff is plain: you gain a checkable multilingual base, and you pay the fine-tuning work a ready instruct model would skip.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Prelude 9B on one job in two languages and showing the client the open training record.",
+   "confidence": "medium, based on the Prelude model card for the Apache 2.0 license, the published checkpoints and data, and the annealing data caveat, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell a private multilingual fine-tune and charge for the check of the training record. You keep the model on hardware you or the client control.",
+    "Social": "You join builders who use open training records in client work. You build a bridging tie to the OpenEuroLLM consortium and its users.",
+    "Health": "You run the first test in one short sitting and stop. You keep your evenings free and sleep on your normal schedule.",
+    "Moral": "You defend open source by building on a model whose training record anyone can check. You state the annealing data caveat plainly to the client."
+   },
+   "sourced_from": "Prelude model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/openeurollm/prelude",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/openeurollm/prelude",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your two language test passes, and one client pays for a private fine-tune.",
+    "The base model needs more fine-tuning than the fee covers, and the job stalls."
+   ],
+   "diagnostic_evidence": "A paid fine-tune with a passing two language test supports the first hypothesis. Fine-tuning time past the quoted fee supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one client who needs private text work in more than one European language.",
+     "test": "You run Prelude on one job in two languages before you pitch a client.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your first Prelude test passes in two languages",
+    "A first client agrees to a paid fine-tune",
+    "Annealing phase data ships in full"
+   ],
+   "reroute_if": "A client pays and the test passes: stay Exploit and sell fine-tunes. Fine-tuning eats the fee: move to Ignore for client work and keep Prelude for your own tests.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenEuroLLM publishes Prelude 9B base under Apache 2.0 with intermediate checkpoints, training data, training configuration, and evaluation results."
+    },
+    {
+     "type": "fact",
+     "text": "The model card says annealing phase data was still being packed, and Prelude is a base model with no instruction tuning."
+    },
+    {
+     "type": "judgment",
+     "text": "A client can check the training record before you fine-tune the base for their private job."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one client who needs private text work in more than one European language."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Prelude 9B on one job in two languages and showing the client the open training record."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenEuroLLM publishes Prelude 9B base under Apache 2.0 with intermediate checkpoints, training data, training configuration, and evaluation results.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Prelude model card"
+    },
+    {
+     "claim": "The model card says annealing phase data was still being packed, and Prelude is a base model with no instruction tuning.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Prelude model card"
+    },
+    {
+     "claim": "A client can check the training record before you fine-tune the base for their private job.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Prelude model card"
+    },
+    {
+     "claim": "You can reach one client who needs private text work in more than one European language.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Prelude 9B on one job in two languages and showing the client the open training record.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Prelude model card"
+    }
+   ]
+  },
+  {
+   "title": "Build an overnight agent crew by December 23 for up to $1,500 cash in Night Shift",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "WeMakeDevs runs Night Shift from December 17 to 23, 2026, sponsored by Sonar and Future AGI. Best use of both tools pays $1,500 cash. Best use of Tirion and best use of Omega each pay $1,000 cash. You build a small agent crew with Tirion, run it on Omega, and point it at a fully open model you run yourself. Omega is an open source framework, and it saves progress so a stopped crew resumes where it stopped. You submit a public repo, a passing SonarQube quality gate, a six hour run log, and a demo video. The tradeoff is plain: the window is short, and the overnight proof is sellable to small teams after the contest ends.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by December 23 by building one overnight agent crew, running it for six hours, and submitting the public repo and demo.",
+   "confidence": "medium, based on the Night Shift page for the dates, cash prizes, and submission rules, with your overnight run still untested",
+   "impacts": {
+    "Financial": "You earn up to $1,500 cash if judges pick your crew. You keep the public crew and sell overnight chores to small teams after.",
+    "Social": "You join builders who run agents overnight in public. You build a bridging tie to Sonar, Future AGI, and WeMakeDevs participants.",
+    "Health": "You let the crew work while you sleep on your normal schedule. You read the morning log in one short sitting.",
+    "Moral": "You defend open source by publishing the crew, the run log, and the checks. You show the restart test in the open."
+   },
+   "sourced_from": "Night Shift page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.wemakedevs.org/hackathons/nightshift",
+    "label": "hackathon page"
+   },
+   "url": "https://www.wemakedevs.org/hackathons/nightshift",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your crew finishes one real chore overnight, and judges rank it for a cash prize.",
+    "The crew stalls or the quality gate fails, and you submit a weaker entry."
+   ],
+   "diagnostic_evidence": "A six hour log with a finished chore supports the first hypothesis. A stalled run or a failing gate supports the second.",
+   "assumptions": [
+    {
+     "text": "You can give the crew one real chore from a repo you control and let it run overnight.",
+     "test": "You pick one chore and run the crew for one hour before the overnight run.",
+     "review_date": "2026-12-23"
+    }
+   ],
+   "indicators": [
+    "Your crew passes the SonarQube quality gate",
+    "Your six hour run log shows a finished chore",
+    "Submissions close on December 23"
+   ],
+   "reroute_if": "Judges pay or a team hires the crew: stay Exploit and sell overnight chores. The run stalls: move to Ignore for contests and keep the crew for your own repo.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Night Shift runs December 17 to 23, 2026, and submissions close December 23 at 11:59 PM IST."
+    },
+    {
+     "type": "fact",
+     "text": "Best use of both tools pays $1,500 cash, and best use of Tirion and best use of Omega each pay $1,000 cash."
+    },
+    {
+     "type": "fact",
+     "text": "You submit a public repo, a passing SonarQube quality gate, a six hour run log, and a demo video of three minutes or less."
+    },
+    {
+     "type": "judgment",
+     "text": "Omega is an open source agent framework, and you can point the crew at a fully open model you run yourself."
+    },
+    {
+     "type": "assumption",
+     "text": "You can give the crew one real chore from a repo you control and let it run overnight."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by December 23 by building one overnight agent crew, running it for six hours, and submitting the public repo and demo."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Night Shift runs December 17 to 23, 2026, and submissions close December 23 at 11:59 PM IST.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Night Shift page"
+    },
+    {
+     "claim": "Best use of both tools pays $1,500 cash, and best use of Tirion and best use of Omega each pay $1,000 cash.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Night Shift page"
+    },
+    {
+     "claim": "You submit a public repo, a passing SonarQube quality gate, a six hour run log, and a demo video of three minutes or less.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Night Shift page"
+    },
+    {
+     "claim": "Omega is an open source agent framework, and you can point the crew at a fully open model you run yourself.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Night Shift page"
+    },
+    {
+     "claim": "You can give the crew one real chore from a repo you control and let it run overnight.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by December 23 by building one overnight agent crew, running it for six hours, and submitting the public repo and demo.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Night Shift page"
+    }
+   ],
+   "money": {
+    "kind": "cash",
+    "amount_usd": 1500
+   }
   }
  ],
  "capital_definitions": {
