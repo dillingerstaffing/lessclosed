@@ -25447,6 +25447,236 @@
     "kind": "credits",
     "amount_usd": 100
    }
+  },
+  {
+   "title": "Ask Congress to protect open source release in the Joint Select Committee on AI charter",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "review": "Not yet reviewed",
+   "featured": true,
+   "why": "On December 10, 2026, Senator Elissa Slotkin said the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI. She said the bipartisan, bicameral committee would have the power to legislate and is modeled after the 1946 Atomic Energy Committee. She said she looked forward to getting Senate Republicans and the House on board by early January. One committee writing AI law is where a protection for creating, using, and distributing open source AI either gets written in or left out. You act through OSAIDefense and ask your members of Congress to seat people who build open source AI and to bar licensing or pre-approval for publishing a model in the committee charter.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by asking your members of Congress through OSAIDefense to protect open source release in the committee charter.",
+   "confidence": "medium, based on the Slotkin Senate statement for the vote and the early January goal, with the committee charter not yet published",
+   "impacts": {
+    "Financial": "You keep building and selling work on open models while one committee writes the rules. You spend your budget on building instead of a license step for publishing.",
+    "Social": "You stand with other builders who publish models and code openly. You build a bonding tie with peers who watch the charter text together.",
+    "Health": "You settle your position in one short message this month. You keep your evenings free from committee news while members negotiate.",
+    "Moral": "You defend the right to publish open source AI before a charter hardens around closed labs. You ask lawmakers to punish harmful conduct, not publication."
+   },
+   "sourced_from": "Slotkin Senate statement",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+    "label": "Slotkin Senate statement"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#joint-select-committee-on-ai",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The charter seats open source builders and bars licensing or pre-approval for publishing a model.",
+    "The charter copies the Atomic Energy model and treats publishing a model as an act that needs federal permission."
+   ],
+   "diagnostic_evidence": "Charter text naming open source release supports the first hypothesis. Charter text naming licensing or pre-approval supports the second.",
+   "assumptions": [
+    {
+     "text": "Your representative and senators will help decide whether the House and Senate Republicans join the committee.",
+     "test": "You name your representative and both senators before you write.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Senate Republicans join the committee",
+    "The House joins the committee",
+    "A charter text appears",
+    "OSAIDefense adds the committee to its tracker"
+   ],
+   "reroute_if": "The charter protects open source release in writing: move to Share and send the clause to builders. The charter adds licensing or pre-approval for publishing: stay Ensure and oppose that clause through OSAIDefense. The committee never forms: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your representative and senators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. A Joint Select Committee on AI may soon write AI law for Congress. Please seat people who build open source AI and bar licensing or pre-approval for publishing a model in the committee charter. Punish harmful conduct, not publication. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Please make sure the new AI committee protects people who publish open tools. Punish harmful conduct, not publication. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "On December 10, 2026, Senator Elissa Slotkin said the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI."
+    },
+    {
+     "type": "fact",
+     "text": "Slotkin said the bipartisan, bicameral committee would have the power to legislate and is modeled after the 1946 Atomic Energy Committee."
+    },
+    {
+     "type": "fact",
+     "text": "Slotkin said she looked forward to getting Senate Republicans and the House on board by early January."
+    },
+    {
+     "type": "judgment",
+     "text": "One committee writing AI law is where a protection for open source release either gets written in or left out."
+    },
+    {
+     "type": "assumption",
+     "text": "Your representative and senators will help decide whether the House and Senate Republicans join the committee."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by asking your members of Congress through OSAIDefense to protect open source release in the committee charter."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "On December 10, 2026, Senator Elissa Slotkin said the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Slotkin Senate statement"
+    },
+    {
+     "claim": "Slotkin said the bipartisan, bicameral committee would have the power to legislate and is modeled after the 1946 Atomic Energy Committee.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Slotkin Senate statement"
+    },
+    {
+     "claim": "Slotkin said she looked forward to getting Senate Republicans and the House on board by early January.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Slotkin Senate statement"
+    },
+    {
+     "claim": "One committee writing AI law is where a protection for open source release either gets written in or left out.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Slotkin Senate statement"
+    },
+    {
+     "claim": "Your representative and senators will help decide whether the House and Senate Republicans join the committee.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by asking your members of Congress through OSAIDefense to protect open source release in the committee charter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Slotkin Senate statement"
+    }
+   ]
+  },
+  {
+   "title": "Run Google GNM v4 on a CPU and sell avatar head fitting",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Google released GNM v4, a parametric 3D model of the human head, under Apache 2.0 for research and commercial use. You control identity, expression, and head pose, with eyeballs, teeth, and tongue in the mesh. The code runs with NumPy, JAX, PyTorch, and TensorFlow, so a CPU demo needs no GPU. The training scans stay closed, so you sell the fitting work and the setup, not a rebuilt model. You fit one client head, show the expression controls, and charge for the integration into their avatar or XR product.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running GNM v4 on a CPU and showing one client a fitted head.",
+   "confidence": "medium, based on the Google GNM v4 model card for the license and controls, with client demand untested",
+   "impacts": {
+    "Financial": "You charge a fixed fee for avatar head fitting and integration. You keep the model cost at zero under Apache 2.0.",
+    "Social": "You show a working head demo to XR and game builders. You build a bridging tie with 3D teams who need open parts.",
+    "Health": "You run the demo on a CPU in one short sitting. You skip GPU rental and the meter watching that comes with it.",
+    "Moral": "You build on weights anyone can inspect and reuse. You defend open distribution by shipping a product on it."
+   },
+   "sourced_from": "Google GNM v4 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/gnm-v4",
+    "label": "GNM v4 model card"
+   },
+   "url": "https://github.com/google/GNM",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A client pays for head fitting once they see expression controls on their own avatar.",
+    "Clients keep a closed avatar service and treat fitting as a free feature."
+   ],
+   "diagnostic_evidence": "A paid fitting job supports the first hypothesis. A client refusing any fee after a demo supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one avatar, XR, or 3D client who needs a controllable head.",
+     "test": "You name one avatar or XR client before you build the demo.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The Apache 2.0 license stays on the model card",
+    "A client asks for a fitted head",
+    "Google ships a minor GNM version"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the integration. No client bites after three demos: move to Ignore. Google changes the license: move to Ensure and pin the version you ship.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google released GNM v4 weights under the Apache 2.0 license for academic research and commercial applications."
+    },
+    {
+     "type": "fact",
+     "text": "GNM controls facial identity, expression, and head pose, with eyeballs, teeth, and tongue."
+    },
+    {
+     "type": "fact",
+     "text": "GNM runs with NumPy, JAX, PyTorch, and TensorFlow through one interface."
+    },
+    {
+     "type": "judgment",
+     "text": "A small team can sell avatar fitting and expression mapping without a GPU bill for the head model itself."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one avatar, XR, or 3D client who needs a controllable head."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running GNM v4 on a CPU and showing one client a fitted head."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google released GNM v4 weights under the Apache 2.0 license for academic research and commercial applications.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google GNM v4 model card"
+    },
+    {
+     "claim": "GNM controls facial identity, expression, and head pose, with eyeballs, teeth, and tongue.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google GNM v4 model card"
+    },
+    {
+     "claim": "GNM runs with NumPy, JAX, PyTorch, and TensorFlow through one interface.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google GNM v4 model card"
+    },
+    {
+     "claim": "A small team can sell avatar fitting and expression mapping without a GPU bill for the head model itself.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Google GNM v4 model card"
+    },
+    {
+     "claim": "You have one avatar, XR, or 3D client who needs a controllable head.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running GNM v4 on a CPU and showing one client a fitted head.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Google GNM v4 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
