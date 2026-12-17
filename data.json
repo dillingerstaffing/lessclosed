@@ -25677,6 +25677,347 @@
      "source_name": "analyst judgment based on Google GNM v4 model card"
     }
    ]
+  },
+  {
+   "title": "Claim $5,000 in Nebius credits as an NVIDIA Inception member and train a fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Nebius offers NVIDIA Inception members $5,000 in introductory credits when they join Nebius for Startups. Nebius says you can use the free credits immediately to start training models or running inference on demand. The separate offer of up to $150,000 is discounted pricing, not credits, so you count only the $5,000 as credits. You join Inception first if you have not, then you apply to Nebius with one training or inference job ready. You spend the credits on a fully open model you can keep, inspect, and ship after the credits end.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by joining Nebius for Startups as an NVIDIA Inception member and claiming the $5,000 in introductory credits.",
+   "confidence": "medium, based on the Nebius offer page for the $5,000 credits and Inception membership terms, with approval at Nebius discretion",
+   "impacts": {
+    "Financial": "You save $5,000 in GPU rental while you train or serve a fully open model. You sell the finished setup and keep the model after the credits end.",
+    "Social": "You show NVIDIA builders a working open model trained on Nebius GPUs. You build a bridging tie with startup teams who share GPU playbooks.",
+    "Health": "You run one planned job on credits instead of watching a rental meter. You stop when the job finishes and keep your evenings free.",
+    "Moral": "You build on a model anyone can inspect, run, and redistribute. You defend open distribution by shipping real work on it."
+   },
+   "sourced_from": "Nebius NVIDIA Inception offer page",
+   "evidence": {
+    "primary": true,
+    "url": "https://nebius.com/nebius-nvidia-inception-credit-offering",
+    "label": "Nebius offer page"
+   },
+   "url": "https://nebius.com/nebius-nvidia-inception-credit-offering",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Nebius approves your application and you spend the $5,000 credits on one open model job.",
+    "Nebius declines your application, or you have no job ready and the credits sit unused."
+   ],
+   "diagnostic_evidence": "Deposited credits and a finished training or inference run support the first hypothesis. A declined application supports the second.",
+   "assumptions": [
+    {
+     "text": "You are an NVIDIA Inception member, or you can join, and you have one open model job ready.",
+     "test": "You confirm your Inception membership and name the job before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The $5,000 credit stays on the Nebius page",
+    "Nebius keeps the Inception member route open",
+    "Your open model job finishes on Nebius GPUs"
+   ],
+   "reroute_if": "You spend the credits and ship: stay Exploit and sell the setup. Nebius ends the offer: move to Ignore. Approval stalls: move to Ensure and sharpen the use case you send Nebius.",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 5000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nebius offers NVIDIA Inception members $5,000 in introductory credits when they join Nebius for Startups."
+    },
+    {
+     "type": "fact",
+     "text": "Nebius says the free credits can be used immediately to start training models or running inference on demand."
+    },
+    {
+     "type": "fact",
+     "text": "Nebius lists up to $150,000 in compute savings as discounted pricing, separate from the $5,000 in credits."
+    },
+    {
+     "type": "judgment",
+     "text": "Spending the credits on a fully open model leaves you a model you can keep and ship after the credits end."
+    },
+    {
+     "type": "assumption",
+     "text": "You are an NVIDIA Inception member, or you can join, and you have one open model job ready."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by joining Nebius for Startups as an NVIDIA Inception member and claiming the $5,000 in introductory credits."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nebius offers NVIDIA Inception members $5,000 in introductory credits when they join Nebius for Startups.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius NVIDIA Inception offer page"
+    },
+    {
+     "claim": "Nebius says the free credits can be used immediately to start training models or running inference on demand.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius NVIDIA Inception offer page"
+    },
+    {
+     "claim": "Nebius lists up to $150,000 in compute savings as discounted pricing, separate from the $5,000 in credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius NVIDIA Inception offer page"
+    },
+    {
+     "claim": "Spending the credits on a fully open model leaves you a model you can keep and ship after the credits end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Nebius offer page"
+    },
+    {
+     "claim": "You are an NVIDIA Inception member, or you can join, and you have one open model job ready.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by joining Nebius for Startups as an NVIDIA Inception member and claiming the $5,000 in introductory credits.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Nebius offer page"
+    }
+   ]
+  },
+  {
+   "title": "Run Mistral 5 Nano on one GPU and sell private cyber defense setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Mistral released Mistral 5 Nano in preview on December 17, 2026, built with NVIDIA and the Nemotron Coalition. Nano has 95 billion parameters with 7 billion active, and Mistral says you run it on a single NVIDIA Hopper GPU. The weights sit under the Mistral Ecosystem Open-Weight 5 license, a modified MIT license that Mistral says is free unless you host models for others or run a big company. The training data and recipe stay closed, so this is open weights, not fully open source. You sell a private deployment on client hardware for cyber defense and document work, and you do not sell hosted token access until you read the license terms for hosters.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Mistral 5 Nano on one rented Hopper GPU and showing one client a private cyber defense demo.",
+   "confidence": "medium, based on the Mistral announcement for size, license, and preview status, with client demand untested",
+   "impacts": {
+    "Financial": "You charge a fixed fee for a private Nano deployment and support. You keep the model cost at zero for a client who is not a model hoster.",
+    "Social": "You show security teams a frontier class model running on their own GPU. You build a bridging tie with defenders who cannot send data to a hosted API.",
+    "Health": "You run Nano on one rented GPU and finish the test in one planned sitting. You skip building a cluster and the late nights that come with it.",
+    "Moral": "You put cyber defense on weights the client holds and controls. You defend the right to run open models on your own infrastructure."
+   },
+   "sourced_from": "Mistral 5 announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://mistral.ai/news/mistral-5/",
+    "label": "Mistral 5 announcement"
+   },
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A client pays for a private Nano deployment once they see cyber defense work on their own GPU.",
+    "Clients wait for the non-preview release, or the hoster terms block the deal you had in mind."
+   ],
+   "diagnostic_evidence": "A paid deployment job supports the first hypothesis. Clients refusing preview weights after a demo support the second.",
+   "assumptions": [
+    {
+     "text": "You have one client with sensitive data who needs a model on their own hardware.",
+     "test": "You name one security or document client before you rent the GPU.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Mistral ships the non-preview Nano release",
+    "The modified MIT license terms stay as announced",
+    "A client asks for a private deployment quote"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell support. Mistral tightens the license: move to Ensure and pin the version you ship. No client bites after three demos: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mistral announced Mistral 5 Nano in preview on December 17, 2026, built with NVIDIA and the Nemotron Coalition."
+    },
+    {
+     "type": "fact",
+     "text": "Mistral says Nano has 95 billion parameters with 7 billion active and runs on a single NVIDIA Hopper GPU."
+    },
+    {
+     "type": "fact",
+     "text": "Mistral says both models use the Mistral Ecosystem Open-Weight 5 license, a modified MIT license, free unless you are a model hoster or a big company."
+    },
+    {
+     "type": "judgment",
+     "text": "A small team can sell private Nano deployments to clients who cannot send data to a hosted API."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one client with sensitive data who needs a model on their own hardware."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Mistral 5 Nano on one rented Hopper GPU and showing one client a private cyber defense demo."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mistral announced Mistral 5 Nano in preview on December 17, 2026, built with NVIDIA and the Nemotron Coalition.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Mistral 5 announcement"
+    },
+    {
+     "claim": "Mistral says Nano has 95 billion parameters with 7 billion active and runs on a single NVIDIA Hopper GPU.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Mistral 5 announcement"
+    },
+    {
+     "claim": "Mistral says both models use the Mistral Ecosystem Open-Weight 5 license, a modified MIT license, free unless you are a model hoster or a big company.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Mistral 5 announcement"
+    },
+    {
+     "claim": "A small team can sell private Nano deployments to clients who cannot send data to a hosted API.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Mistral 5 announcement"
+    },
+    {
+     "claim": "You have one client with sensitive data who needs a model on their own hardware.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Mistral 5 Nano on one rented Hopper GPU and showing one client a private cyber defense demo.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Mistral 5 announcement"
+    }
+   ]
+  },
+  {
+   "title": "Ask Congress to keep H.R. 5388 state preemption only with no federal license to publish open models",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "review": "Not yet reviewed",
+   "featured": true,
+   "why": "H.R. 5388, the American Artificial Intelligence Leadership and Uniformity Act, sits in committee in the 119th Congress. Section 6 would bar states and localities for five years from enforcing laws that limit, restrict, or regulate AI models and systems in interstate commerce, with exceptions. The bill text does not mention open source or open weight models, and OSAIDefense says its analysis is still in preparation. You act through OSAIDefense and ask your members of Congress to keep any state preemption only if the bill adds no federal license or pre-approval for publishing a model. You ask lawmakers to punish harmful conduct, not publication.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by asking your members of Congress through OSAIDefense to bar any federal publishing license in H.R. 5388.",
+   "confidence": "medium, based on the OSAIDefense policy tracker summary of the bill text, with the bill still in committee and analysis in preparation",
+   "impacts": {
+    "Financial": "You keep building and selling work on open models under one clear rule. You spend your budget on building instead of a federal license step for publishing.",
+    "Social": "You stand with other builders who publish models and code openly. You build a bonding tie with peers who watch the bill text together.",
+    "Health": "You settle your position in one short message this month. You keep your evenings free from bill news while the committee works.",
+    "Moral": "You defend the right to publish open source AI without federal permission. You ask lawmakers to punish harmful conduct, not publication."
+   },
+   "sourced_from": "OSAIDefense policy tracker",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5388/text",
+    "label": "H.R. 5388 bill text"
+   },
+   "url": "https://osaidefense.org/policy-tracker/us-119-hr-5388/",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill keeps state preemption and adds no federal license or pre-approval for publishing a model.",
+    "The bill grows a federal licensing step, or the preemption dies and state patchwork rules return."
+   ],
+   "diagnostic_evidence": "Bill text barring a publishing license supports the first hypothesis. Bill text adding licensing or pre-approval supports the second.",
+   "assumptions": [
+    {
+     "text": "Your representative and senators can still shape H.R. 5388 while it sits in committee.",
+     "test": "You name your representative and both senators before you write.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "H.R. 5388 leaves committee",
+    "OSAIDefense publishes its analysis",
+    "New bill text mentions open source models",
+    "A federal licensing clause appears"
+   ],
+   "reroute_if": "The bill bars a publishing license in writing: move to Share and send the clause to builders. The bill adds licensing or pre-approval: stay Ensure and oppose that clause through OSAIDefense. The bill dies with the 119th Congress: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your representative and senators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. H.R. 5388 would pause state AI laws for five years. Please keep that pause only if the bill adds no federal license or pre-approval for publishing a model. Punish harmful conduct, not publication. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Please make sure H.R. 5388 never requires federal permission to publish an open tool. Punish harmful conduct, not publication. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "H.R. 5388 sits in committee in the 119th Congress."
+    },
+    {
+     "type": "fact",
+     "text": "Section 6 of H.R. 5388 would bar states and localities for five years from enforcing laws that limit, restrict, or regulate AI models and systems in interstate commerce, with exceptions."
+    },
+    {
+     "type": "fact",
+     "text": "The H.R. 5388 text does not mention open source or open weight models."
+    },
+    {
+     "type": "judgment",
+     "text": "A publishing license bar written into the bill protects small builders who release open models."
+    },
+    {
+     "type": "assumption",
+     "text": "Your representative and senators can still shape H.R. 5388 while it sits in committee."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by asking your members of Congress through OSAIDefense to bar any federal publishing license in H.R. 5388."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "H.R. 5388 sits in committee in the 119th Congress.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OSAIDefense policy tracker"
+    },
+    {
+     "claim": "Section 6 of H.R. 5388 would bar states and localities for five years from enforcing laws that limit, restrict, or regulate AI models and systems in interstate commerce, with exceptions.",
+     "source": "B",
+     "information": "2",
+     "source_name": "OSAIDefense policy tracker summary of bill text"
+    },
+    {
+     "claim": "The H.R. 5388 text does not mention open source or open weight models.",
+     "source": "B",
+     "information": "2",
+     "source_name": "OSAIDefense policy tracker summary of bill text"
+    },
+    {
+     "claim": "A publishing license bar written into the bill protects small builders who release open models.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OSAIDefense policy tracker"
+    },
+    {
+     "claim": "Your representative and senators can still shape H.R. 5388 while it sits in committee.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by asking your members of Congress through OSAIDefense to bar any federal publishing license in H.R. 5388.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OSAIDefense policy tracker"
+    }
+   ]
   }
  ],
  "capital_definitions": {
