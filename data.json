@@ -29088,6 +29088,297 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Train one small model on an Atlantic-CC slice and publish the recipe so anyone can rebuild it",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The Marin community released Atlantic-CC, a 17.1 trillion token open pretraining dataset built from Common Crawl. The team ran its curation cascade over 8.58 million WARCs from 2013 to 2026, kept 61.2 billion documents, and left 9.95 billion after global deduplication. The repository reproduces the dataset end to end. Code carries Apache 2.0, classifier weights carry OpenMDW 1.1, and Common Crawl distributes the data under its terms of use, so you read those terms before you train. You train one small model on a slice you can afford, and you publish your recipe, data slice, and scores so anyone can rebuild your result.",
+   "likelihood": "Unlikely (about 35%) you can complete the Ensure step this month by training one small model on an Atlantic-CC slice and publishing a rebuildable recipe, because compute cost binds even when data is free.",
+   "confidence": "high on the dataset size, licenses, and reproduction path, based on the Atlantic-CC repository README, with your compute budget still untested",
+   "impacts": {
+    "Financial": "You train on a public slice instead of buying a proprietary corpus. You keep your cash for compute and client work.",
+    "Social": "You publish a recipe other builders can check and rerun. You build bridging ties with teams who train models in the open.",
+    "Health": "You work in planned training blocks with a slice sized to your budget. You keep your hours bounded instead of chasing a corpus you cannot inspect.",
+    "Moral": "You keep a large pretraining corpus and its curation code public and usable. You defend the right to create open source AI from scratch, not only to download finished weights."
+   },
+   "sourced_from": "Atlantic-CC repository README",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/marin-community/atlantic-cc",
+    "label": "Atlantic-CC repository"
+   },
+   "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+   "links": [
+    {
+     "label": "Read the Atlantic-CC paper",
+     "url": "https://arxiv.org/abs/2612.02061"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A small team trains on an Atlantic-CC slice and publishes a recipe others rerun.",
+    "Compute cost and Common Crawl terms keep small teams from training on the corpus."
+   ],
+   "diagnostic_evidence": "A published small model with an Atlantic-CC recipe supports the first hypothesis. No small team releases after a season supports the second.",
+   "assumptions": [
+    {
+     "text": "You can afford compute for one small training run on a slice.",
+     "test": "You price one slice run before you download data.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "Common Crawl terms allow your planned use.",
+     "test": "You read the terms of use before you train.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A small team publishes an Atlantic-CC training recipe",
+    "Atlantic-CC releases a new version",
+    "Common Crawl changes its terms of use"
+   ],
+   "reroute_if": "You publish a rebuildable recipe: stay Ensure and share the run. Terms block your use: move to Ignore for this corpus and pick a corpus with terms you can meet. Compute stays out of reach: move to Share and send the corpus to a team with compute.",
+   "featured": false,
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Atlantic-CC is a 17.1 trillion token open pretraining dataset built from Common Crawl, from 8.58 million WARCs, keeping 61.2 billion documents and 9.95 billion after global deduplication."
+    },
+    {
+     "type": "fact",
+     "text": "The Atlantic-CC repository reproduces the dataset end to end, code is Apache 2.0, classifier weights are OpenMDW 1.1, and Common Crawl distributes the data under its terms of use."
+    },
+    {
+     "type": "assumption",
+     "text": "You can afford compute for one small training run on a slice."
+    },
+    {
+     "type": "assumption",
+     "text": "Common Crawl terms allow your planned use."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you can complete the Ensure step this month by training one small model on an Atlantic-CC slice and publishing a rebuildable recipe, because compute cost binds even when data is free."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Atlantic-CC is a 17.1 trillion token open pretraining dataset built from Common Crawl, from 8.58 million WARCs, keeping 61.2 billion documents and 9.95 billion after global deduplication.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Atlantic-CC repository README"
+    },
+    {
+     "claim": "The Atlantic-CC repository reproduces the dataset end to end, code is Apache 2.0, classifier weights are OpenMDW 1.1, and Common Crawl distributes the data under its terms of use.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Atlantic-CC repository README"
+    },
+    {
+     "claim": "You can afford compute for one small training run on a slice.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Common Crawl terms allow your planned use.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you can complete the Ensure step this month by training one small model on an Atlantic-CC slice and publishing a rebuildable recipe, because compute cost binds even when data is free.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for 10,000 euros in OVHcloud credits to host a fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "OVHcloud runs a Startup Program Start level for selected pre-seed and seed startups. Start level gives 12 months and 10,000 euros in free cloud credits for public cloud and hosted private cloud, plus 6 hours of one to one engineer consultation. You apply at any time, and OVHcloud says it answers within a week. Credits pay a hosting bill, not you, and the page does not list which GPU instance types the credits cover, so you confirm GPU coverage before you plan a training run. You host a fully open model anyone can download and rebuild.",
+   "likelihood": "Unlikely (about 35%) you can complete the Exploit step this month if OVHcloud selects your pre-seed or seed startup for Start level.",
+   "confidence": "medium, based on the OVHcloud Startup Program page for the amount, term, and gates, with selection and GPU coverage still set by OVHcloud",
+   "impacts": {
+    "Financial": "You earn 10,000 euros in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your product to OVHcloud managers and showcase audiences. You build bridging ties with founders and partners who ship in public.",
+    "Health": "You let a credited machine carry long test runs. You keep your evenings for rest instead of babysitting jobs.",
+    "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "OVHcloud Startup Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://startup.ovhcloud.com/en/startups/",
+    "label": "OVHcloud Startup Program page"
+   },
+   "url": "https://startup.ovhcloud.com/en/startups/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "OVHcloud selects your startup and grants Start level credits.",
+    "OVHcloud passes, or credits exclude the GPU instances you need."
+   ],
+   "diagnostic_evidence": "An acceptance with credits in your account supports the first hypothesis. A rejection, or voucher terms excluding your GPU type, supports the second.",
+   "assumptions": [
+    {
+     "text": "Your startup is pre-seed or seed with a working product OVHcloud can review.",
+     "test": "You match your stage and product to the Start level page before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "OVHcloud accepts your application",
+    "OVHcloud publishes which GPU instances credits cover",
+    "Start level amount or term changes"
+   ],
+   "reroute_if": "OVHcloud grants credits: stay Exploit and host the open model. OVHcloud passes: move to Ignore for this program and use another credit program. Credits exclude your GPU type: host inference only or move to Ignore.",
+   "featured": false,
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OVHcloud Start level gives selected pre-seed and seed startups 12 months, 10,000 euros in free cloud credits for public cloud and hosted private cloud, and 6 hours of one to one engineer consultation."
+    },
+    {
+     "type": "fact",
+     "text": "You apply at any time and OVHcloud says it answers within a week. The page does not list which GPU instance types the credits cover."
+    },
+    {
+     "type": "assumption",
+     "text": "Your startup is pre-seed or seed with a working product OVHcloud can review."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you can complete the Exploit step this month if OVHcloud selects your pre-seed or seed startup for Start level."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OVHcloud Start level gives selected pre-seed and seed startups 12 months, 10,000 euros in free cloud credits for public cloud and hosted private cloud, and 6 hours of one to one engineer consultation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OVHcloud Startup Program page"
+    },
+    {
+     "claim": "You apply at any time and OVHcloud says it answers within a week. The page does not list which GPU instance types the credits cover.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OVHcloud Startup Program page"
+    },
+    {
+     "claim": "Your startup is pre-seed or seed with a working product OVHcloud can review.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you can complete the Exploit step this month if OVHcloud selects your pre-seed or seed startup for Start level.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for $500 to $120,000 in Akamai Cloud credits to run a fully open model on GPU instances",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
+   "confidence": "medium, based on the Akamai Rise page for the range, gates, and GPU coverage, with your amount inside the range still set by Akamai",
+   "impacts": {
+    "Financial": "You earn $500 to $120,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your product to Akamai solutions engineers and startup peers. You build bridging ties with founders who ship in public.",
+    "Health": "You let credited GPU instances carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
+    "Moral": "You run a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "Akamai Rise startup program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.akamai.com/cloud/start-ups/rise",
+    "label": "Akamai Rise page"
+   },
+   "url": "https://www.akamai.com/cloud/start-ups/rise",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Akamai accepts your company and grants first year credits inside the stated range.",
+    "Akamai passes, or grants an amount too small to run your model."
+   ],
+   "diagnostic_evidence": "Acceptance with a named credit amount supports the first hypothesis. A rejection or a low amount with monthly limits supports the second.",
+   "assumptions": [
+    {
+     "text": "Your company is for-profit, fewer than seven years old, and shows one traction signal Akamai names.",
+     "test": "You match your company to each Rise gate before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Akamai accepts your application and names your credit amount",
+    "Akamai changes the Rise range or gates",
+    "Your monthly credit limit binds in month one"
+   ],
+   "reroute_if": "Akamai grants credits that cover your GPU run: stay Exploit and run the open model. Akamai passes or grants too little: move to Ignore for this program and use another credit program.",
+   "featured": false,
+   "scripts": {},
+   "money": {
+    "kind": "credits",
+    "amount_usd": 120000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Akamai Rise gives $500 to $120,000 in cloud credits in year one, discounted services in years two and three, and credits cover virtual machines, GPU instances, and cloud storage."
+    },
+    {
+     "type": "fact",
+     "text": "Rise requires an early stage for-profit company fewer than seven years old with at least one traction signal, a corporate email, a working website, a corporate entity, and a valid credit card. Monthly limits apply and unused credits do not roll over."
+    },
+    {
+     "type": "assumption",
+     "text": "Your company is for-profit, fewer than seven years old, and shows one traction signal Akamai names."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Akamai Rise gives $500 to $120,000 in cloud credits in year one, discounted services in years two and three, and credits cover virtual machines, GPU instances, and cloud storage.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Akamai Rise page"
+    },
+    {
+     "claim": "Rise requires an early stage for-profit company fewer than seven years old with at least one traction signal, a corporate email, a working website, a corporate entity, and a valid credit card. Monthly limits apply and unused credits do not roll over.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Akamai Rise page"
+    },
+    {
+     "claim": "Your company is for-profit, fewer than seven years old, and shows one traction signal Akamai names.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
