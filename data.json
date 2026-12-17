@@ -27704,6 +27704,458 @@
     }
    ],
    "date": "2026-12-17"
+  },
+  {
+   "title": "Apply on a rolling basis for up to $20,000 in Modal credits to post-train a biological foundation model and publish its weights",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Modal announced its Life Sciences Grant Program on December 15, 2026. Researchers in academia and industry can receive up to $20,000 per project in Modal credits, not cash. Modal names biological foundation model post-training as a priority. Supported work must plan to contribute to open science through source code, publishing model weights, or public manuscripts. You commit in your application to publishing the post-trained weights, so the credits train an open weights model instead of a closed one. The announcement states no deadline, so you apply on a rolling basis.",
+   "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+   "evidence": {
+    "primary": true,
+    "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+    "label": "Modal life sciences grant announcement"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can submit an application by 2027-01-17 that commits to publishing post-trained biological model weights.",
+   "confidence": "low, based on the Modal announcement for the credit amount, priority areas, and open science condition, with your eligibility as an independent researcher and project fit untested",
+   "grades": [
+    {
+     "claim": "Modal announced the Life Sciences Grant Program on December 15, 2026, with up to $20,000 per project in Modal credits for researchers in academia and industry.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Modal life sciences grant announcement"
+    },
+    {
+     "claim": "Modal names biological foundation model post-training as a priority and asks supported work to contribute to open science through source code, publishing model weights, or public manuscripts.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Modal life sciences grant announcement"
+    },
+    {
+     "claim": "Committing to publish the post-trained weights puts your application inside the open science condition Modal states.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Modal life sciences grant announcement"
+    },
+    {
+     "claim": "Modal accepts an independent researcher outside academia and industry employment.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "You can post-train a biological foundation model worth publishing within the credit amount.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit an application by 2027-01-17 that commits to publishing post-trained biological model weights.",
+     "source": "A",
+     "information": "4",
+     "source_name": "analyst judgment based on Modal life sciences grant announcement"
+    }
+   ],
+   "indicators": [
+    "Modal replies and asks for project detail or awards credits",
+    "Modal closes the program or drops the open science condition",
+    "Rejection or silence 30 days after you submit"
+   ],
+   "reroute_if": "Modal awards you credits: stay Exploit, post-train the model, and publish the weights. Modal rejects you or requires an academic affiliation you lack: move to Ignore for this program. The program closes or drops the open science condition: move to Ignore. Silence 30 days after you submit: move to Ignore for this application. If you have not applied by 2027-01-17, move to Ignore with indicators standing.",
+   "impacts": {
+    "Financial": "You gain up to $20,000 in Modal credits if Modal selects your project. You spend the credits on GPU time that post-trains a biological foundation model you then publish.",
+    "Social": "If Modal selects you, you join the researchers Modal supports in computational biology. You build bridging ties with scientists who publish model weights.",
+    "Health": "If Modal selects you, you run training on Modal GPUs instead of your own hardware overnight. You keep your evenings for rest while the run finishes in the cloud.",
+    "Moral": "If Modal selects you, you publish post-trained weights anyone can download and run. You defend the right to create and distribute open AI models with shipped weights."
+   },
+   "sourced_from": "Modal life sciences grant announcement",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Modal announced the Life Sciences Grant Program on December 15, 2026, with up to $20,000 per project in Modal credits for researchers in academia and industry."
+    },
+    {
+     "type": "fact",
+     "text": "Modal names biological foundation model post-training as a priority and asks supported work to contribute to open science through source code, publishing model weights, or public manuscripts."
+    },
+    {
+     "type": "judgment",
+     "text": "Committing to publish the post-trained weights puts your application inside the open science condition Modal states."
+    },
+    {
+     "type": "assumption",
+     "text": "Modal accepts an independent researcher outside academia and industry employment."
+    },
+    {
+     "type": "assumption",
+     "text": "You can post-train a biological foundation model worth publishing within the credit amount."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit an application by 2027-01-17 that commits to publishing post-trained biological model weights."
+    }
+   ],
+   "hypotheses": [
+    "Modal funds your post-training project and you publish the weights.",
+    "Modal passes, or eligibility stops the application before review."
+   ],
+   "assumptions": [
+    {
+     "text": "Modal accepts an independent researcher outside academia and industry employment.",
+     "test": "Check the application form for an affiliation requirement before you write the full proposal.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "You can post-train a biological foundation model worth publishing within the credit amount.",
+     "test": "Price one post-training run on Modal GPUs before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "A credit award supports the first hypothesis. A rejection, an affiliation requirement you cannot meet, or silence 30 days after submission supports the second. Receipt confirmation alone keeps the card at Exploit while you wait.",
+   "openness": "open weights",
+   "links": [],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 20000
+   }
+  },
+  {
+   "title": "Fine-tune Molmo 3 4B or 8B on client images now that Ai2 released the fine-tuning code",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Ai2 released the Molmo 3 4B and 8B weights on December 3, 2026. On December 17, 2026, Ai2 released code for fine-tuning both models on your own data and tasks. Ai2 plans to release the full training data set early next year, so today Molmo 3 is open weights with training code, not yet fully rebuildable open source. Molmo 3 points at objects, segments them, and reasons about 3D space in images and video. You fine-tune the 4B model on one client image set, such as shelf photos or equipment inspections, and sell the tuned deployment the client can run itself.",
+   "url": "https://allenai.org/blog/molmo3",
+   "evidence": {
+    "primary": true,
+    "url": "https://allenai.org/blog/molmo3",
+    "label": "Ai2 Molmo 3 release post with December 17 update"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 75%) you can fine-tune Molmo 3 4B on one image set and show a client a working demo by 2027-01-17.",
+   "confidence": "medium, based on the Ai2 post for the weight release, fine-tuning code, and planned data release, with your client demand untested",
+   "grades": [
+    {
+     "claim": "Ai2 released Molmo 3 4B and 8B weights on December 3, 2026 and fine-tuning code for both models on December 17, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ai2 Molmo 3 release post"
+    },
+    {
+     "claim": "Ai2 plans to release the full Molmo 3 training data set early next year, so the model is not yet fully rebuildable from published data.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ai2 Molmo 3 release post"
+    },
+    {
+     "claim": "A fine-tune on client images turns open weights into a deployment the client owns, which closed vision APIs cannot match on ownership.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Ai2 Molmo 3 release post"
+    },
+    {
+     "claim": "One client near you pays for image pointing, counting, or inspection work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "The fine-tuning code runs on hardware you can rent or own.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 75%) you can fine-tune Molmo 3 4B on one image set and show a client a working demo by 2027-01-17.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Ai2 Molmo 3 release post"
+    }
+   ],
+   "indicators": [
+    "A client pays for a fine-tuned Molmo 3 deployment",
+    "Ai2 releases the full training data set and Molmo 3 becomes rebuildable",
+    "No client demo lands by 2027-01-17"
+   ],
+   "reroute_if": "A client pays: stay Exploit and deliver the tuned deployment. Ai2 releases the full training data: stay Exploit and relabel the card open source after you check the data license. No paying client by 2027-01-17: move to Share and publish the demo instead. Ai2 withdraws the weights or code: move to Ignore.",
+   "impacts": {
+    "Financial": "You gain a paid fine-tuning job from one client who needs image pointing or inspection. You sell a deployment the client runs on its own hardware.",
+    "Social": "You show local businesses a model that points at their shelves and equipment. You build bridging ties with owners who now know open models by name.",
+    "Health": "You fine-tune once on a bounded image set instead of answering client photo questions by hand. You keep the work inside set hours.",
+    "Moral": "You put an open weights model to paid work in public. You defend the right to use and distribute open AI models by earning with one."
+   },
+   "sourced_from": "Ai2 Molmo 3 release post",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released Molmo 3 4B and 8B weights on December 3, 2026 and fine-tuning code for both models on December 17, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 plans to release the full Molmo 3 training data set early next year, so the model is not yet fully rebuildable from published data."
+    },
+    {
+     "type": "judgment",
+     "text": "A fine-tune on client images turns open weights into a deployment the client owns, which closed vision APIs cannot match on ownership."
+    },
+    {
+     "type": "assumption",
+     "text": "One client near you pays for image pointing, counting, or inspection work."
+    },
+    {
+     "type": "assumption",
+     "text": "The fine-tuning code runs on hardware you can rent or own."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 75%) you can fine-tune Molmo 3 4B on one image set and show a client a working demo by 2027-01-17."
+    }
+   ],
+   "hypotheses": [
+    "A client pays for a Molmo 3 fine-tune they can run themselves.",
+    "Clients keep paying closed vision APIs and pass on the open deployment."
+   ],
+   "assumptions": [
+    {
+     "text": "One client near you pays for image pointing, counting, or inspection work.",
+     "test": "Show one prospect a Molmo 3 demo on their own photos before you fine-tune anything.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "The fine-tuning code runs on hardware you can rent or own.",
+     "test": "Read the fine-tuning code requirements and price one training run.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "A paid invoice supports the first hypothesis. Repeated passes after demos on client photos support the second. Ai2 releasing the full training data supports relabeling the openness tag, not either hypothesis.",
+   "openness": "open weights",
+   "links": []
+  },
+  {
+   "title": "Run ETA0-27B in simulation first, then sell supervised robot task setup on weights the client owns",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Shanghai Innovation Institute released ETA0-27B, a 27B embodied agent checkpoint fine-tuned from Qwen3.8-27B. The weights follow the Apache 2.0 license. The model reads camera views and robot state and emits structured tool calls that the OpenETA code executes. The team reports 79.79% success across 1,638 simulation episodes and warns that long horizon manipulation remains challenging. The team tells you to validate tool calls in simulation before hardware use and to keep human supervision on physical trials. You run ETA0-27B in simulation for one robot team, report where it fails, and sell supervised task setup on weights the client owns. No training data release is shown, so this is open weights, not rebuildable open source.",
+   "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+    "label": "ETA0-27B model card on Hugging Face"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can run ETA0-27B in simulation and show one robot team a scored task report by 2027-02-17.",
+   "confidence": "low, based on the ETA0-27B model card for the license, simulation results, and limits, with your simulation setup and client demand untested",
+   "grades": [
+    {
+     "claim": "ETA0-27B is a 27B embodied agent checkpoint from Shanghai Innovation Institute, fine-tuned from Qwen3.8-27B, with weights under the Apache 2.0 license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ETA0-27B model card"
+    },
+    {
+     "claim": "The team reports 79.79% success over 1,638 simulation episodes, warns long horizon manipulation remains challenging, and tells users to validate in simulation before hardware use.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ETA0-27B model card"
+    },
+    {
+     "claim": "A scored simulation report sells supervised setup work without risking client hardware on an unproven checkpoint.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on ETA0-27B model card"
+    },
+    {
+     "claim": "You can run the OpenETA simulation stack and 27B inference on hardware you can rent.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "One robot team pays for an independent simulation report on open weights.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can run ETA0-27B in simulation and show one robot team a scored task report by 2027-02-17.",
+     "source": "A",
+     "information": "4",
+     "source_name": "analyst judgment based on ETA0-27B model card"
+    }
+   ],
+   "indicators": [
+    "A robot team pays for a simulation report or supervised setup",
+    "The team publishes training data or a stronger checkpoint",
+    "No client report lands by 2027-02-17"
+   ],
+   "reroute_if": "A team pays: stay Exploit and deliver the report. Training data lands: stay Exploit and recheck the openness tag. No paying team by 2027-02-17: move to Share and publish the simulation report. The license changes away from Apache 2.0: move to Ignore.",
+   "impacts": {
+    "Financial": "You gain a paid simulation report or setup job from one robot team. You sell work on Apache 2.0 weights the client keeps.",
+    "Social": "You meet robot teams as the person who scored an open checkpoint honestly. You build bridging ties with builders who distrust vendor demos.",
+    "Health": "You validate in simulation before any hardware trial. You keep physical risk and late night debugging off your schedule.",
+    "Moral": "You publish honest failure rates for open weights instead of hype. You defend open distribution by showing exactly what the weights can and cannot do."
+   },
+   "sourced_from": "ETA0-27B model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ETA0-27B is a 27B embodied agent checkpoint from Shanghai Innovation Institute, fine-tuned from Qwen3.8-27B, with weights under the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The team reports 79.79% success over 1,638 simulation episodes, warns long horizon manipulation remains challenging, and tells users to validate in simulation before hardware use."
+    },
+    {
+     "type": "judgment",
+     "text": "A scored simulation report sells supervised setup work without risking client hardware on an unproven checkpoint."
+    },
+    {
+     "type": "assumption",
+     "text": "You can run the OpenETA simulation stack and 27B inference on hardware you can rent."
+    },
+    {
+     "type": "assumption",
+     "text": "One robot team pays for an independent simulation report on open weights."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can run ETA0-27B in simulation and show one robot team a scored task report by 2027-02-17."
+    }
+   ],
+   "hypotheses": [
+    "A robot team pays for independent simulation scoring of ETA0-27B.",
+    "Teams trust vendor benchmarks and pass on independent scoring."
+   ],
+   "assumptions": [
+    {
+     "text": "You can run the OpenETA simulation stack and 27B inference on hardware you can rent.",
+     "test": "Price one simulation run with the model card requirements before you pitch a client.",
+     "review_date": "2027-02-17"
+    },
+    {
+     "text": "One robot team pays for an independent simulation report on open weights.",
+     "test": "Ask one team what a scored failure report is worth before you run the full suite.",
+     "review_date": "2027-02-17"
+    }
+   ],
+   "diagnostic_evidence": "A paid report supports the first hypothesis. Repeated passes after showing a sample scorecard support the second. A training data release changes the openness tag, not either hypothesis.",
+   "openness": "open weights",
+   "links": []
+  },
+  {
+   "title": "Test one open model for memorized works, then distribute its weights in the UK under the Getty ruling",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "On December 10, 2026, the Court of Appeal of England and Wales dismissed Getty Images appeal against Stability AI. Getty accepted that Stable Diffusion contained no copy of any Getty photograph and had not memorised the works. The court held that the UK secondary infringement provisions cover tangible objects, not downloads, and that weights are not an infringing copy when they contain no copy of the work. The ruling covers distributing downloadable weights in the UK on those facts. It does not decide whether training in the UK needs a license, and it does not protect a model that memorized protected works. You test one open model for memorized works, publish the test, and distribute the weights to UK users on firmer legal footing.",
+   "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2026/1599.html",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2026/1599.html",
+    "label": "Getty Images v Stability AI judgment, EWCA Civ 1599"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 75%) you can run a memorization test on one open model and publish the result by 2027-01-17.",
+   "confidence": "medium, based on the judgment text for the holding and its stated limits, with any Supreme Court appeal and your test quality untested",
+   "grades": [
+    {
+     "claim": "The Court of Appeal dismissed Getty Images appeal on December 10, 2026, on facts where Getty accepted the model contained no copy of the works and had not memorised them.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Getty Images v Stability AI judgment"
+    },
+    {
+     "claim": "The court held the UK secondary infringement provisions cover tangible objects, not downloads, and weights containing no copy of a work are not an infringing copy.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Getty Images v Stability AI judgment"
+    },
+    {
+     "claim": "A published memorization test is the evidence that keeps your UK weight distribution inside the facts the court decided.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Getty Images v Stability AI judgment"
+    },
+    {
+     "claim": "Your memorization test would catch a model that regurgitates protected works.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "UK users want the weights you distribute.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 75%) you can run a memorization test on one open model and publish the result by 2027-01-17.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Getty Images v Stability AI judgment"
+    }
+   ],
+   "indicators": [
+    "UK users download weights you distribute with a published memorization test",
+    "Getty appeals to the Supreme Court or Parliament changes the law",
+    "Your test finds memorized works in the model"
+   ],
+   "reroute_if": "UK users download with your test published: stay Exploit. A Supreme Court appeal or new legislation lands: stay Exploit and recheck the holding before further UK distribution. Your test finds memorized works: move to Ensure and fix or drop that model before distributing. No UK demand by 2027-01-17: move to Share and publish the test method instead.",
+   "impacts": {
+    "Financial": "You gain UK users and buyers for weights you distribute with a published memorization test. You sell distribution that closed model licenses cannot offer UK customers.",
+    "Social": "You become a known careful distributor among UK open model users. You build bridging ties with builders who need the same legal footing.",
+    "Health": "You settle the UK distribution question with one bounded test instead of open ended legal worry. You keep the work to a defined checklist.",
+    "Moral": "You distribute open weights in the open, inside a court tested boundary. You defend the right to distribute open AI models by exercising it carefully."
+   },
+   "sourced_from": "Getty Images v Stability AI judgment",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Court of Appeal dismissed Getty Images appeal on December 10, 2026, on facts where Getty accepted the model contained no copy of the works and had not memorised them."
+    },
+    {
+     "type": "fact",
+     "text": "The court held the UK secondary infringement provisions cover tangible objects, not downloads, and weights containing no copy of a work are not an infringing copy."
+    },
+    {
+     "type": "judgment",
+     "text": "A published memorization test is the evidence that keeps your UK weight distribution inside the facts the court decided."
+    },
+    {
+     "type": "assumption",
+     "text": "Your memorization test would catch a model that regurgitates protected works."
+    },
+    {
+     "type": "assumption",
+     "text": "UK users want the weights you distribute."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 75%) you can run a memorization test on one open model and publish the result by 2027-01-17."
+    }
+   ],
+   "hypotheses": [
+    "UK distribution with a published memorization test draws users and holds legally.",
+    "An appeal or new law narrows the ruling before distribution pays off."
+   ],
+   "assumptions": [
+    {
+     "text": "Your memorization test would catch a model that regurgitates protected works.",
+     "test": "Run the test on a model known to memorize and confirm it flags the output.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "UK users want the weights you distribute.",
+     "test": "Count UK downloads or requests before you invest in the test.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "UK downloads with no legal challenge support the first hypothesis. A granted Supreme Court appeal or new legislation supports the second. A memorization finding supports neither and reroutes the card.",
+   "openness": "both",
+   "links": []
   }
  ],
  "capital_definitions": {
