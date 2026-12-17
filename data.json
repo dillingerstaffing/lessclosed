@@ -8857,6 +8857,228 @@
      "source_name": "California Attorney General announcement"
     }
    ]
+  },
+  {
+   "title": "Register by December 18 for the SynaLinks hackathon and ship Apache 2.0 weight space code for up to 250 euros",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "SynaLinks runs an online hackathon on weight space programming for its open source framework. You train small neural networks with a language model and no gradients. Registration closes December 18, 2026 at 23:59 Paris time. Submissions close January 15, 2027 at 23:59 Paris time. SynaLinks pays a 200 euro first prize. SynaLinks also pays four 50 euro integration prizes for work its authors merge. You hand in a public Git repository under the Apache 2.0 license. You include tests, a reproducible experiment, and a README. You join the Discord, because the rules require it.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf7sBRlA5o-3fFRQfJ1mCHEMznS90-QuTEpAC5S0-76Q4jCJQ/viewform",
+   "evidence": {
+    "primary": true,
+    "url": "https://synalinks.com/en/hackathon",
+    "label": "SynaLinks hackathon page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by registering by December 18 and handing in a tested Apache 2.0 repository by January 15.",
+   "confidence": "medium, based on the SynaLinks hackathon page for dates, prizes, and hand in rules, with your entry still unwritten",
+   "grades": [
+    {
+     "claim": "SynaLinks runs an online weight space programming hackathon, registration closes December 18, 2026 at 23:59 Paris time, and submissions close January 15, 2027 at 23:59 Paris time.",
+     "source": "B",
+     "information": "2",
+     "source_name": "SynaLinks hackathon page"
+    },
+    {
+     "claim": "SynaLinks pays a 200 euro first prize and four 50 euro integration prizes for work its authors merge into the framework.",
+     "source": "B",
+     "information": "2",
+     "source_name": "SynaLinks hackathon page"
+    },
+    {
+     "claim": "You hand in a public Git repository under the Apache 2.0 license, with tests, a reproducible experiment, and a README.",
+     "source": "B",
+     "information": "2",
+     "source_name": "SynaLinks hackathon page"
+    },
+    {
+     "claim": "A small gradient free training method fits a builder who writes tested code and publishes every line.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SynaLinks hackathon page"
+    },
+    {
+     "claim": "You can register by December 18 and join the Discord, which the rules require.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step by registering by December 18 and handing in a tested Apache 2.0 repository by January 15.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SynaLinks hackathon page"
+    }
+   ],
+   "indicators": [
+    "Registration closes December 18, 2026 at 23:59 Paris time",
+    "SynaLinks announces results February 2, 2027"
+   ],
+   "reroute_if": "You register by December 18 and hand in by January 15: stay Exploit until SynaLinks announces results February 2. Registration closes before you register: move to Share and send the hackathon page to a builder who can still use the subject. SynaLinks merges your work: stay Exploit and price the merged method into paid client work. SynaLinks merges nothing of yours by February 2: move to Ignore for this hackathon and keep the public repository.",
+   "impacts": {
+    "Financial": "You earn 200 euros if the jury picks your project first, and 50 euros more if the authors merge your work. You gain a named payer and a public repository you can show clients.",
+    "Social": "You join the SynaLinks Discord and meet builders who work on open source agent code. You build bridging ties with maintainers who merge outside work.",
+    "Health": "You work one small method with a January 15 finish line. You keep your evenings bounded while the experiment runs.",
+    "Moral": "You publish Apache 2.0 code that anyone can run, check, and rebuild. You defend creating and distributing open source AI with work others can inspect."
+   },
+   "sourced_from": "SynaLinks hackathon page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SynaLinks runs an online weight space programming hackathon, registration closes December 18, 2026 at 23:59 Paris time, and submissions close January 15, 2027 at 23:59 Paris time."
+    },
+    {
+     "type": "fact",
+     "text": "SynaLinks pays a 200 euro first prize and four 50 euro integration prizes for work its authors merge into the framework."
+    },
+    {
+     "type": "fact",
+     "text": "You hand in a public Git repository under the Apache 2.0 license, with tests, a reproducible experiment, and a README."
+    },
+    {
+     "type": "judgment",
+     "text": "A small gradient free training method fits a builder who writes tested code and publishes every line."
+    },
+    {
+     "type": "assumption",
+     "text": "You can register by December 18 and join the Discord, which the rules require."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step by registering by December 18 and handing in a tested Apache 2.0 repository by January 15."
+    }
+   ],
+   "hypotheses": [
+    "You register, hand in a tested repository, and the jury or the authors reward it.",
+    "You miss registration or the entry does not merge, and the prize goes to another builder."
+   ],
+   "assumptions": [
+    {
+     "text": "You can register by December 18 and join the Discord, which the rules require.",
+     "test": "Register and join the Discord before December 18, 2026 at 23:59 Paris time, and record the confirmation.",
+     "review_date": "2026-12-18"
+    }
+   ],
+   "diagnostic_evidence": "A registration confirmation before December 18 weakens the second hypothesis and keeps the card at Exploit. A merged integration or a prize on February 2 supports the first hypothesis. A handed in repository with no merge and no prize weakens both hypotheses and moves the card per its reroute rule. A missed registration supports the second hypothesis.",
+   "links": [
+    {
+     "label": "Read the SynaLinks hackathon rules",
+     "url": "https://synalinks.com/en/hackathon/rules"
+    }
+   ],
+   "openness": "open source"
+  },
+  {
+   "title": "Join the OSAIDefense coalition in your organization name so letters and testimony carry your weight",
+   "decision": "Ensure",
+   "capital": "Social bridging, Moral, Financial",
+   "why": "OSAIDefense invites organizations to join its coalition. Small businesses, startups, and open source projects can join. Universities, trade associations, and public interest groups can join too. Coalition members help shape OSAIDefense positions. Members add their voice to letters and testimony. OSAIDefense never lists an organization publicly without written permission. You join through osaidefense.org if you run an organization that depends on open models. You read the forum there before you commit your name.",
+   "url": "https://osaidefense.org/join/#coalition",
+   "evidence": {
+    "primary": true,
+    "url": "https://osaidefense.org/join/",
+    "label": "osaidefense.org join page"
+   },
+   "date": "2026-12-16",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you complete the Ensure step by joining the coalition in your organization name through osaidefense.org.",
+   "confidence": "medium, based on the osaidefense.org join page for who can join and what members do, with your organization still uncommitted",
+   "grades": [
+    {
+     "claim": "OSAIDefense invites small businesses, startups, open source projects, universities, trade associations, and public interest groups to join its coalition.",
+     "source": "C",
+     "information": "2",
+     "source_name": "osaidefense.org join page"
+    },
+    {
+     "claim": "OSAIDefense says coalition members help shape its positions and add their voice to letters and testimony.",
+     "source": "C",
+     "information": "2",
+     "source_name": "osaidefense.org join page"
+    },
+    {
+     "claim": "OSAIDefense says it never lists an organization publicly without written permission.",
+     "source": "C",
+     "information": "2",
+     "source_name": "osaidefense.org join page"
+    },
+    {
+     "claim": "A named organization in the coalition carries weight in letters and testimony that one reader alone does not.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org join page"
+    },
+    {
+     "claim": "You run an organization or project that depends on open models and can join in its name.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step by joining the coalition in your organization name through osaidefense.org.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org join page"
+    }
+   ],
+   "indicators": [
+    "OSAIDefense asks coalition members to sign a letter or give testimony",
+    "OSAIDefense lists your organization only after your written permission"
+   ],
+   "reroute_if": "You join and OSAIDefense asks your organization to sign a letter: stay Ensure and sign in your organization name. You run no organization: move to Share and send the join page to a business or project that depends on open models. OSAIDefense lists your organization without your written permission: move to Ignore and ask OSAIDefense to remove the listing. No letter or testimony ask reaches you by 2027-03-16: stay Ensure and check the forum for the next ask.",
+   "impacts": {
+    "Financial": "You spend no money to join, and you keep the right to sell work built on open models. You protect the revenue line that open distribution makes possible.",
+    "Social": "You join a coalition of businesses, projects, and groups that depend on open models. You build bridging ties with people who sign letters and give testimony.",
+    "Health": "You put your organization name on shared letters instead of carrying every fight alone. You keep your own nights for rest while the coalition watches the bills.",
+    "Moral": "You stand in public for the right to create, use, and distribute open source AI. You keep faith with the builders who depend on that right."
+   },
+   "sourced_from": "osaidefense.org join page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OSAIDefense invites small businesses, startups, open source projects, universities, trade associations, and public interest groups to join its coalition."
+    },
+    {
+     "type": "fact",
+     "text": "OSAIDefense says coalition members help shape its positions and add their voice to letters and testimony."
+    },
+    {
+     "type": "fact",
+     "text": "OSAIDefense says it never lists an organization publicly without written permission."
+    },
+    {
+     "type": "judgment",
+     "text": "A named organization in the coalition carries weight in letters and testimony that one reader alone does not."
+    },
+    {
+     "type": "assumption",
+     "text": "You run an organization or project that depends on open models and can join in its name."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step by joining the coalition in your organization name through osaidefense.org."
+    }
+   ],
+   "hypotheses": [
+    "You join, and your organization name adds weight to coalition letters and testimony.",
+    "You join, and no letter or testimony ask reaches you, so the name sits unused."
+   ],
+   "assumptions": [
+    {
+     "text": "You run an organization or project that depends on open models and can join in its name.",
+     "test": "Name the organization or project and confirm you can commit its name before you join.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "diagnostic_evidence": "A letter or testimony ask that reaches your organization supports the first hypothesis. A public listing only after your written permission supports the first hypothesis and keeps the card at Ensure. No ask by 2027-03-16 supports the second hypothesis. A listing without your written permission weakens both hypotheses and moves the card per its reroute rule.",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "openness": "both"
   }
  ],
  "capital_definitions": {
