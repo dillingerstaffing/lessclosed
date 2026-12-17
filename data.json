@@ -22109,6 +22109,217 @@
      "source_name": "analyst judgment based on the Amazon-FAR Ora model cards on Hugging Face"
     }
    ]
+  },
+  {
+   "title": "Sell finished songs made on your own machine with ACE Music V1 Flash, and deliver audio files only",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ACE Music V1 Flash shipped on December 11, 2026. It writes a whole song with vocals, up to 10 minutes of 48 kHz stereo in 30 languages, on hardware down to an 8 GB laptop GPU. The code carries the Apache 2.0 license. The weights carry the ACE Music v1 Flash Community License Agreement: commercial use is permitted, you need a separate written license after your annual revenue first passes $500,000, and a self-serve music generation service needs a separate license at any revenue. The license expressly allows a production service where you run the model, direct each generation, and deliver only finished audio files to a client, and that client revenue does not count toward your cap. ACE Music is open weights, a subset of open source: no training code or training data is published, so you cannot rebuild it from scratch. The tradeoff is plain: you gain sung, full-length songs on a laptop today, and you give up rebuildability and any self-serve product on these weights.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by installing ACE Music V1 Flash and delivering one finished song file to a paying client.",
+   "confidence": "medium, based on the ACE Music V1 Flash repository and license text for the hardware floor, the revenue cap, and the production service carve-out",
+   "impacts": {
+    "Financial": "You earn a fixed fee for each finished song, jingle, or background track you deliver as an audio file. You keep your own revenue under the license cap while the client revenue stays outside it.",
+    "Social": "You build bridging ties with local businesses, video editors, and game makers who need music they can use. You join the builders testing open weight music tools in public.",
+    "Health": "You run each generation on your own machine in one bounded sitting. You finish a track and close the session instead of carrying open ended client access.",
+    "Moral": "You defend creating, using, and distributing open source AI by earning from weights you run yourself. You show a small builder can sell finished work without renting a closed music service."
+   },
+   "sourced_from": "ACE Music V1 Flash repository and license text",
+   "evidence": {
+    "label": "ACE Music v1 Flash Community License Agreement",
+    "primary": true,
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE"
+   },
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "links": [
+    {
+     "label": "See the ACE Music V1 Flash weights on Hugging Face",
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A local business or editor pays you for one finished song and orders a second track after hearing the first.",
+    "No client pays yet, and your published sample tracks still prove the service in public."
+   ],
+   "diagnostic_evidence": "A paid song delivery supports the first hypothesis. Published samples with no buyer after outreach support the second.",
+   "assumptions": [
+    {
+     "text": "A local business, editor, or game maker near you will pay for a finished song file you direct and deliver.",
+     "test": "You pitch a fixed fee song to three local businesses or editors and count replies.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your first finished song file ships to a client",
+    "A client orders a second track",
+    "TimeDomain publishes training code or training data for ACE Music"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next track. Training code and data land: stay Exploit and offer rebuildable fine-tuning. No client pays after three pitches: move to Share and publish the samples for other builders.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ACE Music V1 Flash shipped on December 11, 2026, and it writes songs up to 10 minutes of 48 kHz stereo in 30 languages on hardware down to an 8 GB laptop GPU."
+    },
+    {
+     "type": "fact",
+     "text": "The ACE Music V1 Flash code carries the Apache 2.0 license and the weights carry the ACE Music v1 Flash Community License Agreement."
+    },
+    {
+     "type": "fact",
+     "text": "The license permits commercial use, requires a separate written license after annual revenue first passes $500,000, and expressly allows a production service that delivers only finished audio files to a client."
+    },
+    {
+     "type": "judgment",
+     "text": "ACE Music is open weights, a subset of open source, because no training code or training data is published and you cannot rebuild it from scratch."
+    },
+    {
+     "type": "assumption",
+     "text": "A local business, editor, or game maker near you will pay for a finished song file you direct and deliver."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by installing ACE Music V1 Flash and delivering one finished song file to a paying client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ACE Music V1 Flash shipped on December 11, 2026, and it writes songs up to 10 minutes of 48 kHz stereo in 30 languages on hardware down to an 8 GB laptop GPU.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ACE Music V1 Flash repository"
+    },
+    {
+     "claim": "The ACE Music V1 Flash code carries the Apache 2.0 license and the weights carry the ACE Music v1 Flash Community License Agreement.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ACE Music v1 Flash Community License Agreement"
+    },
+    {
+     "claim": "The license permits commercial use, requires a separate written license after annual revenue first passes $500,000, and expressly allows a production service that delivers only finished audio files to a client.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ACE Music v1 Flash Community License Agreement, section 4"
+    },
+    {
+     "claim": "ACE Music is open weights, a subset of open source, because no training code or training data is published and you cannot rebuild it from scratch.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ACE Music V1 Flash repository and license text"
+    },
+    {
+     "claim": "A local business, editor, or game maker near you will pay for a finished song file you direct and deliver.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by installing ACE Music V1 Flash and delivering one finished song file to a paying client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ACE Music V1 Flash repository and license text"
+    }
+   ]
+  },
+  {
+   "title": "Send the Africa AiPreneur Prize to a registered African company building open AI, applications close January 22",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Cassava Technologies and the AI Skills and Compute Africa Foundation launched the Africa AiPreneur Prize on December 15, 2026. Applications close January 22, 2027, and ten finalists pitch in Kigali on March 22, 2027. The winner receives $200,000 in cash and $100,000 in computing power. The runner-up receives $50,000 in cash and $50,000 in Cassava tokens. The prize is open to legally registered African companies building with AI at the core of their work, in Africa and for Africa, and applications are accepted in English and French. You send this call to one such company that builds on open source or open weights models, so the cash and the compute land on a team that keeps its models runnable by others.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI.",
+   "confidence": "high, based on the Cassava Technologies prize page for the amounts, the deadline, and the eligibility gate",
+   "impacts": {
+    "Financial": "You help one company reach $200,000 in cash and $100,000 in computing power if that company wins. You keep a named contact at a funded team that builds on open models.",
+    "Social": "You build bridging ties with African builders who ship open AI for their own markets. You join the people who route real money to teams outside the closed lab circuit.",
+    "Health": "You send one message with the prize page and the January 22 deadline. You finish the share in one short sitting and keep your evening free.",
+    "Moral": "You defend creating, using, and distributing open source AI by routing a prize to a team that builds in the open. You show the right to build belongs to small teams on every continent."
+   },
+   "sourced_from": "Cassava Technologies Africa AiPreneur Prize page",
+   "evidence": {
+    "label": "Cassava Technologies Africa AiPreneur Prize page",
+    "primary": true,
+    "url": "https://www.cassavatechnologies.com/africa-aipreneur-competition/"
+   },
+   "url": "https://www.cassavatechnologies.com/africa-aipreneur-competition/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The company you send this to applies before January 22 and reaches the Kigali final.",
+    "The company does not apply, and your message still puts the prize in front of a team that can use the next round."
+   ],
+   "diagnostic_evidence": "A submitted application from the company supports the first hypothesis. A reply saying the team cannot apply this round supports the second.",
+   "assumptions": [
+    {
+     "text": "You know or can reach one legally registered African company building with AI at the core of its work.",
+     "test": "You send the prize page to one such company and count replies before January 22.",
+     "review_date": "2027-01-22"
+    }
+   ],
+   "indicators": [
+    "The company confirms it will apply",
+    "Applications close on January 22, 2027",
+    "Ten finalists pitch in Kigali on March 22, 2027"
+   ],
+   "reroute_if": "The company applies: stay Share and help with the pitch. The company cannot apply this round: move to Ignore for this round and send the next annual call. A company you own becomes eligible: move to Exploit and apply yourself.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cassava Technologies and the AI Skills and Compute Africa Foundation launched the Africa AiPreneur Prize on December 15, 2026, applications close January 22, 2027, and ten finalists pitch in Kigali on March 22, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "The winner receives $200,000 in cash and $100,000 in computing power, and the runner-up receives $50,000 in cash and $50,000 in Cassava tokens."
+    },
+    {
+     "type": "fact",
+     "text": "The prize is open to legally registered African companies building with AI at the core of their work, in Africa and for Africa."
+    },
+    {
+     "type": "assumption",
+     "text": "You know or can reach one legally registered African company building with AI at the core of its work."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cassava Technologies and the AI Skills and Compute Africa Foundation launched the Africa AiPreneur Prize on December 15, 2026, applications close January 22, 2027, and ten finalists pitch in Kigali on March 22, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cassava Technologies Africa AiPreneur Prize page"
+    },
+    {
+     "claim": "The winner receives $200,000 in cash and $100,000 in computing power, and the runner-up receives $50,000 in cash and $50,000 in Cassava tokens.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cassava Technologies Africa AiPreneur Prize page"
+    },
+    {
+     "claim": "The prize is open to legally registered African companies building with AI at the core of their work, in Africa and for Africa.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cassava Technologies Africa AiPreneur Prize page"
+    },
+    {
+     "claim": "You know or can reach one legally registered African company building with AI at the core of its work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cassava Technologies Africa AiPreneur Prize page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
