@@ -12168,6 +12168,688 @@
      "source_name": "Jiwawa1.2-3B model card"
     }
    ]
+  },
+  {
+   "title": "Oppose H.R. 10981, which bars deployment until the NSA evaluation is done",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "H.R. 10981, the American AI Security Act, was introduced November 10, 2026 and sent to the Energy and Commerce and Intelligence committees. The bill orders Commerce to bar a covered foundation model developer from deploying the model until the NSA Director evaluates it and the developer implements the recommendations. Covered means a parameter line and capability tests Commerce sets later, so the gate can reach a large open release. Penalties run $500,000 per day. The text gives open source and open weights releases no protection. You contact your representative through OSAIDefense and ask them to oppose a government approval gate before anyone can publish a model.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign.",
+   "confidence": "high, based on the H.R. 10981 bill text on govinfo for the deployment bar, the NSA evaluation, and the per day penalty",
+   "impacts": {
+    "Financial": "You help keep large open models publishable, so your work keeps its free base models. You spend one short call instead of paying closed model bills later.",
+    "Social": "You build bonding ties with builders who release models in public. You join the voices your representative hears before the bill moves.",
+    "Health": "You make one planned call and keep your evening. You avoid a rushed scramble if the bill moves fast.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words. You keep faith with builders who publish weights for anyone."
+   },
+   "sourced_from": "H.R. 10981 bill text, govinfo",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/xhtml/BILLS-119hr10981ih.html",
+    "label": "H.R. 10981 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#hr-10981",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers drop the deployment bar, and open models stay publishable without government approval.",
+    "The bill passes as written, and large developers stop open releases to avoid the NSA gate."
+   ],
+   "diagnostic_evidence": "An amendment removing the deployment bar supports the first hypothesis. A developer pausing an open release and citing H.R. 10981 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models a covered developer could publish.",
+     "test": "You name one open model you depend on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "H.R. 10981 gets a committee hearing",
+    "An amendment removes the deployment bar",
+    "OSAIDefense adds H.R. 10981 to its tracker"
+   ],
+   "reroute_if": "The deployment bar drops: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense Congress campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your representative": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. H.R. 10981 would bar a covered developer from deploying a model until the NSA evaluates it and the developer implements its recommendations, with $500,000 per day penalties. The bill never protects open source or open weights releases. Please oppose a government approval gate before anyone can publish a model. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. H.R. 10981 could stop large developers from releasing open models because deployment would wait on an NSA evaluation. Please oppose that gate. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "H.R. 10981 was introduced November 10, 2026 and referred to the Energy and Commerce and Intelligence committees."
+    },
+    {
+     "type": "fact",
+     "text": "The bill orders regulations that bar deployment of a covered foundation model until the NSA Director evaluates it and the developer implements the recommendations."
+    },
+    {
+     "type": "fact",
+     "text": "Civil penalties run $500,000 per day of non-compliance."
+    },
+    {
+     "type": "fact",
+     "text": "The introduced text names no protection for open source or open weights releases."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models a covered developer could publish."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "H.R. 10981 was introduced November 10, 2026 and referred to the Energy and Commerce and Intelligence committees.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 10981 bill text"
+    },
+    {
+     "claim": "The bill orders regulations that bar deployment of a covered foundation model until the NSA Director evaluates it and the developer implements the recommendations.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 10981 bill text"
+    },
+    {
+     "claim": "Civil penalties run $500,000 per day of non-compliance.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 10981 bill text"
+    },
+    {
+     "claim": "The introduced text names no protection for open source or open weights releases.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 10981 bill text"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models a covered developer could publish.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "H.R. 10981 bill text"
+    }
+   ]
+  },
+  {
+   "title": "Oppose H.R. 11157 registration and quarterly disclosure for frontier developers",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "H.R. 11157, the RSI Safety Act of 2026, was introduced November 24, 2026 and sent to the Science, Space, and Technology committee. A covered developer, at first one using at least 10 septillion operations and $100,000,000 in training spend in a year, must register with Commerce within 30 days and file a disclosure report every quarter. The reports cover training data, architecture, experimentation, and safety operations, and Commerce can lower the lines by regulation. The text gives open releases no exemption. You contact your representative through OSAIDefense and ask them to oppose registration and disclosure duties that can reach people who publish open models.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign.",
+   "confidence": "high, based on the H.R. 11157 bill text on govinfo for the covered developer lines, the 30 day registration, and the quarterly reports",
+   "impacts": {
+    "Financial": "You help keep frontier open models flowing to small builders like you. You spend one short call instead of paying for a closed replacement later.",
+    "Social": "You build bonding ties with builders who publish in the open. You join the voices your representative hears before the bill moves.",
+    "Health": "You make one planned call and keep your schedule calm. You avoid a rushed scramble if the bill moves fast.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words. You keep faith with builders who publish weights for anyone."
+   },
+   "sourced_from": "H.R. 11157 bill text, govinfo",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11157ih/html/BILLS-119hr11157ih.htm",
+    "label": "H.R. 11157 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#hr-11157",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers drop the registration and disclosure duties, and open releases stay free of a federal filing regime.",
+    "The bill passes as written, and covered developers cut open releases to shrink their disclosure load."
+   ],
+   "diagnostic_evidence": "An amendment removing registration supports the first hypothesis. A developer pausing an open release and citing H.R. 11157 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models a covered developer could publish.",
+     "test": "You name one open model you depend on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "H.R. 11157 gets a committee hearing",
+    "An amendment removes registration and quarterly disclosure",
+    "OSAIDefense adds H.R. 11157 to its tracker"
+   ],
+   "reroute_if": "The duties drop: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense Congress campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your representative": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. H.R. 11157 would make covered frontier developers register with Commerce and file quarterly reports on training data, architecture, and experimentation, and Commerce could lower the lines later. The bill never exempts open releases. Please oppose registration and disclosure duties that can reach people who publish open models. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. H.R. 11157 adds federal registration and quarterly filing for the largest model builders, with no protection for open releases. Please oppose it. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "H.R. 11157 was introduced November 24, 2026 and referred to the Science, Space, and Technology committee."
+    },
+    {
+     "type": "fact",
+     "text": "A covered developer at first uses at least 10 septillion operations and spends at least $100,000,000 on training in the preceding 12 months."
+    },
+    {
+     "type": "fact",
+     "text": "A covered developer must register within 30 days and file a disclosure report each calendar quarter."
+    },
+    {
+     "type": "fact",
+     "text": "The quarterly reports cover training data, architecture, experimentation, and safety operations."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models a covered developer could publish."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "H.R. 11157 was introduced November 24, 2026 and referred to the Science, Space, and Technology committee.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 11157 bill text"
+    },
+    {
+     "claim": "A covered developer at first uses at least 10 septillion operations and spends at least $100,000,000 on training in the preceding 12 months.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 11157 bill text"
+    },
+    {
+     "claim": "A covered developer must register within 30 days and file a disclosure report each calendar quarter.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 11157 bill text"
+    },
+    {
+     "claim": "The quarterly reports cover training data, architecture, experimentation, and safety operations.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 11157 bill text"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models a covered developer could publish.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your representative through the OSAIDefense Congress campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "H.R. 11157 bill text"
+    }
+   ]
+  },
+  {
+   "title": "Build an open source subnet tool by January 19 for a share of $17,000",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The 2026 Bittensor Global Hackathon runs to January 19, 2027 at 11:59 pm UTC+8 with a $17,000 total prize pool across three tracks: build a subnet, tools and infrastructure, and build with subnets. You submit an open source GitHub repository with setup instructions, a working prototype, and a demo video, and prizes pay in on-chain USDC within 30 days of the winner announcement after KYC checks. Teams run one to five people, open worldwide to builders 18 and older. You build one small subnet tool in the open and keep the code either way.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by January 19 by shipping one open source subnet tool with a working prototype and demo video.",
+   "confidence": "high, based on the HackQuest hackathon page for the deadline, the $17,000 pool, the open source repository rule, and USDC payout",
+   "impacts": {
+    "Financial": "You compete for USDC prizes with code you keep. You sell subnet tooling help after the hackathon ends.",
+    "Social": "You build bridging ties with subnet builders. You show working open code in public.",
+    "Health": "You work to a fixed deadline with a small scope you pick. You keep your evenings bounded by the prototype you choose.",
+    "Moral": "You defend distributing open source AI by publishing your tool. You show decentralized inference needs no closed gatekeeper."
+   },
+   "sourced_from": "2026 Bittensor Global Hackathon page, HackQuest",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+    "label": "Bittensor hackathon page"
+   },
+   "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your open source subnet tool places in its track and pays a USDC prize.",
+    "Your tool does not place, and you keep it as a public demo for paid subnet work."
+   ],
+   "diagnostic_evidence": "A prize announcement naming your team supports the first hypothesis. A finished public repository with no prize supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one small subnet tool and record a demo video before January 19.",
+     "test": "You scope the tool to one track and ship a prototype in the first week.",
+     "review_date": "2027-01-19"
+    }
+   ],
+   "indicators": [
+    "Your open source repository is public with setup instructions",
+    "Your prototype runs end to end",
+    "You submit before January 19, 2027 at 11:59 pm UTC+8"
+   ],
+   "reroute_if": "You win a prize: stay Exploit and sell subnet tooling help. You do not place: move to Share and publish your build notes for other subnet builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The hackathon deadline is January 19, 2027 at 11:59 pm UTC+8 with a $17,000 total prize pool across three tracks."
+    },
+    {
+     "type": "fact",
+     "text": "Submission requires an open source GitHub repository with setup instructions, a working prototype, and a demo video."
+    },
+    {
+     "type": "fact",
+     "text": "Prizes pay in on-chain USDC within 30 days of the winner announcement, subject to KYC checks."
+    },
+    {
+     "type": "fact",
+     "text": "Teams run one to five members and entry is open worldwide to builders aged 18 and older."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one small subnet tool and record a demo video before January 19."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step by January 19 by shipping one open source subnet tool with a working prototype and demo video."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The hackathon deadline is January 19, 2027 at 11:59 pm UTC+8 with a $17,000 total prize pool across three tracks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bittensor hackathon page"
+    },
+    {
+     "claim": "Submission requires an open source GitHub repository with setup instructions, a working prototype, and a demo video.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bittensor hackathon page"
+    },
+    {
+     "claim": "Prizes pay in on-chain USDC within 30 days of the winner announcement, subject to KYC checks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bittensor hackathon page"
+    },
+    {
+     "claim": "Teams run one to five members and entry is open worldwide to builders aged 18 and older.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bittensor hackathon page"
+    },
+    {
+     "claim": "You can build one small subnet tool and record a demo video before January 19.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step by January 19 by shipping one open source subnet tool with a working prototype and demo video.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Bittensor hackathon page"
+    }
+   ]
+  },
+  {
+   "title": "Run FM-Pochi-32B on rented GPUs and sell checked proof drafting",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "FM-Pochi-32B continues training from OLMo 3.1 32B Think, a fully open base, and the makers call it a fully open-source reasoning model for writing mathematics proofs. The recommended step-225 checkpoint scored 21 of 42 on IMO 2026 under human expert grading and 30 of 42 on IMO 2025 under an automated grader, using a generate, verify, refine harness. The harness quick start runs on an 8xH200 node and needs the patched SGLang stack, because an unpatched loader silently produces wrong numerics. The model was distilled against a DeepSeek-V4-Flash teacher, so treat the rebuild path as partial and name that plainly. The card warns it can produce fluent but wrong rigor, so you sell proof drafting with your own checking on every proof.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month by renting the GPU node, running the patched harness, and checking proofs for one paying client.",
+   "confidence": "medium, based on the FM-Pochi-32B model card for the OLMo base, the IMO scores, the 8xH200 harness, and the wrong rigor warning",
+   "impacts": {
+    "Financial": "You sell private proof drafting and checking to tutoring and exam prep businesses. You price the human checking, not the tokens.",
+    "Social": "You build bridging ties with math educators who guard student work. You join builders studying open reasoning models in public.",
+    "Health": "You run sessions on a set schedule with checked proofs. You keep client problems local and your evenings bounded.",
+    "Moral": "You defend using open models while naming the partial rebuild path plainly. You show auditable reasoning beats a black box answer."
+   },
+   "sourced_from": "FM-Pochi-32B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/fieldsmodelorg/FM-Pochi-32B-IMO26",
+    "label": "FM-Pochi-32B model card"
+   },
+   "url": "https://huggingface.co/fieldsmodelorg/FM-Pochi-32B-IMO26",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A tutoring or exam prep business pays for checked proof drafting on hardware you control.",
+    "Clients pass on the rental cost, and you keep the model as a research demo."
+   ],
+   "diagnostic_evidence": "A paid pilot with checked proofs supports the first hypothesis. Repeated passes after checked demos supports the second.",
+   "assumptions": [
+    {
+     "text": "You can rent an 8xH200 node and check olympiad style proofs yourself.",
+     "test": "You run the harness on ten past problems and grade every proof before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The patched harness runs and reproduces sane proofs",
+    "Your checked proofs match known solutions",
+    "One client starts a paid pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the checked proof service. Clients pass: move to Share and publish your checking notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "FM-Pochi-32B continues training from OLMo 3.1 32B Think and targets mathematics proof writing."
+    },
+    {
+     "type": "fact",
+     "text": "The step-225 checkpoint scored 21 of 42 on IMO 2026 under human expert grading."
+    },
+    {
+     "type": "fact",
+     "text": "The harness quick start runs on an 8xH200 node and an unpatched loader silently produces wrong numerics."
+    },
+    {
+     "type": "fact",
+     "text": "The card warns the model can produce fluent but wrong rigor and proofs should be checked."
+    },
+    {
+     "type": "judgment",
+     "text": "The rebuild path is partial because the model was distilled against a DeepSeek-V4-Flash teacher."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent an 8xH200 node and check olympiad style proofs yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month by renting the GPU node, running the patched harness, and checking proofs for one paying client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "FM-Pochi-32B continues training from OLMo 3.1 32B Think and targets mathematics proof writing.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FM-Pochi-32B model card"
+    },
+    {
+     "claim": "The step-225 checkpoint scored 21 of 42 on IMO 2026 under human expert grading.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FM-Pochi-32B model card"
+    },
+    {
+     "claim": "The harness quick start runs on an 8xH200 node and an unpatched loader silently produces wrong numerics.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FM-Pochi-32B model card"
+    },
+    {
+     "claim": "The card warns the model can produce fluent but wrong rigor and proofs should be checked.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FM-Pochi-32B model card"
+    },
+    {
+     "claim": "The rebuild path is partial because the model was distilled against a DeepSeek-V4-Flash teacher.",
+     "source": "B",
+     "information": "3",
+     "source_name": "FM-Pochi-32B model card"
+    },
+    {
+     "claim": "You can rent an 8xH200 node and check olympiad style proofs yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month by renting the GPU node, running the patched harness, and checking proofs for one paying client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "FM-Pochi-32B model card"
+    }
+   ]
+  },
+  {
+   "title": "Run ZGCM-1.5-27B on one GPU and sell a private office agent",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ZGCM-1.5-27B is a 27B multimodal agentic model post-trained from Qwen3.8-27B under Apache License 2.0, with 256K context, tool calling, and image and text understanding. The team releases the weights, checked rollout datasets across 12 benchmark families, and the 262K FP8 Megatron-LM training stack, and the MXFP4 build cuts single GPU weight memory to 17.23 GiB. This is open weights, a subset of open source: the Qwen base ships no rebuild path, so you cannot rebuild the model end to end, and the open recipe covers the post-training stage. The authors study the limits of benchmark guided post-training, including tool call inflation, so you test on real office work before you sell it. You run it on one 24GB class GPU and sell a private office agent with human approval before anything is filed or sent.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by serving the MXFP4 build on one GPU and passing your own office work tests.",
+   "confidence": "high, based on the ZGCM-1.5-27B model card for the Apache 2.0 license, the open datasets and training stack, and the 17.23 GiB single GPU memory",
+   "impacts": {
+    "Financial": "You sell a private office agent setup to accounting and operations firms. You keep client documents on premises and skip per-token bills.",
+    "Social": "You build bridging ties with firms that guard client documents. You join builders auditing open post-training recipes in public.",
+    "Health": "You run the agent on a set schedule with human approval gates. You keep client records local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show an open recipe can be inspected stage by stage."
+   },
+   "sourced_from": "ZGCM-1.5-27B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/zgcagi/ZGCM-1.5-27B",
+    "label": "ZGCM-1.5-27B model card"
+   },
+   "url": "https://huggingface.co/zgcagi/ZGCM-1.5-27B",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "An accounting or operations firm pays for a private office agent on one GPU.",
+    "Firms pass after your tests, and you keep the model as a research demo."
+   ],
+   "diagnostic_evidence": "A paid pilot on real office work supports the first hypothesis. Repeated passes after tested demos supports the second.",
+   "assumptions": [
+    {
+     "text": "You own or can rent one 24GB class GPU and can test office tasks yourself.",
+     "test": "You serve the MXFP4 build and grade twenty real office tasks before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The MXFP4 build serves on one GPU",
+    "Your office task tests pass with human approval gates",
+    "One firm starts a paid pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private office agent setup. Firms pass: move to Share and publish your test notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ZGCM-1.5-27B is a 27B multimodal agentic model post-trained from Qwen3.8-27B under Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The team releases weights, checked rollout datasets across 12 benchmark families, and the 262K FP8 training stack."
+    },
+    {
+     "type": "fact",
+     "text": "The MXFP4 build cuts single GPU weight memory to 17.23 GiB."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the Qwen base ships no rebuild path."
+    },
+    {
+     "type": "assumption",
+     "text": "You own or can rent one 24GB class GPU and can test office tasks yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by serving the MXFP4 build on one GPU and passing your own office work tests."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ZGCM-1.5-27B is a 27B multimodal agentic model post-trained from Qwen3.8-27B under Apache License 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZGCM-1.5-27B model card"
+    },
+    {
+     "claim": "The team releases weights, checked rollout datasets across 12 benchmark families, and the 262K FP8 training stack.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZGCM-1.5-27B model card"
+    },
+    {
+     "claim": "The MXFP4 build cuts single GPU weight memory to 17.23 GiB.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZGCM-1.5-27B model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the Qwen base ships no rebuild path.",
+     "source": "B",
+     "information": "3",
+     "source_name": "ZGCM-1.5-27B model card"
+    },
+    {
+     "claim": "You own or can rent one 24GB class GPU and can test office tasks yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by serving the MXFP4 build on one GPU and passing your own office work tests.",
+     "source": "B",
+     "information": "3",
+     "source_name": "ZGCM-1.5-27B model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Cyclade-1 on a laptop CPU and sell private website checks",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Cyclade-1 is a 28.4M parameter web perception model in a 29.7 MiB INT8 ONNX file under Apache License 2.0, built to run locally on CPU with no screenshots sent to cloud APIs. It powers an open TypeScript engine and MCP server, and the card reports about 10.86 ms ONNX latency on an Apple M5 Pro with four threads. This is open weights plus open code, a subset of open source: the card shows no training dataset or training code, so you cannot rebuild it end to end. The makers disclose failed hard gates in their own benchmarks, so you pilot on client sites before you sell production automation. You sell scheduled checkout, signup, and form checks that run on a laptop you own.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Cyclade-1 on a laptop CPU and passing checks on three real client sites.",
+   "confidence": "medium, based on the Cyclade-1 model card for the Apache 2.0 license, the CPU runtime, the latency, and the disclosed failed gates",
+   "impacts": {
+    "Financial": "You sell private website checks to local agencies and small firms. You run them on a laptop you own and skip cloud screenshot bills.",
+    "Social": "You build bridging ties with agencies stuck on no-API vendor portals. You show local automation work in public.",
+    "Health": "You schedule checks and read short reports on your own time. You keep client screenshots local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show private local tools beat cloud surveillance of client sites."
+   },
+   "sourced_from": "Cyclade-1 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Cyclade-AI/cyclade-1",
+    "label": "Cyclade-1 model card"
+   },
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A local agency pays for scheduled private website checks on your laptop.",
+    "Agencies pass after your pilot, and you keep Cyclade-1 as a demo tool."
+   ],
+   "diagnostic_evidence": "A paid pilot on real client sites supports the first hypothesis. Repeated passes after pilot reports supports the second.",
+   "assumptions": [
+    {
+     "text": "You own a modern laptop and can judge website check results yourself.",
+     "test": "You run checks on three real sites and grade every report before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Cyclade-1 runs locally on your laptop CPU",
+    "Checks pass on three real client sites",
+    "One agency starts a paid pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private website checks. Agencies pass: move to Share and publish your pilot notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cyclade-1 is a 28.4M parameter model in a 29.7 MiB INT8 ONNX file under Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The model runs locally on CPU with no screenshots sent to external cloud APIs."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports about 10.86 ms ONNX latency on an Apple M5 Pro with four threads."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights plus open code, a subset of open source, because the card shows no training dataset or training code."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a modern laptop and can judge website check results yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Cyclade-1 on a laptop CPU and passing checks on three real client sites."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cyclade-1 is a 28.4M parameter model in a 29.7 MiB INT8 ONNX file under Apache License 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "The model runs locally on CPU with no screenshots sent to external cloud APIs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "The card reports about 10.86 ms ONNX latency on an Apple M5 Pro with four threads.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "The release is open weights plus open code, a subset of open source, because the card shows no training dataset or training code.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "You own a modern laptop and can judge website check results yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Cyclade-1 on a laptop CPU and passing checks on three real client sites.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Cyclade-1 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
