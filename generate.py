@@ -245,11 +245,11 @@ n_open = sum(1 for m in d['models'] if m.get('class')=='open source')
 n_weights = sum(1 for m in d['models'] if m.get('class')=='open weights')
 legend += f'<div class="def"><b>On this page</b><span>{n_open} rows are fully open source at 7/7 and rebuildable. {n_weights} more rows are open weights at 6/7, a subset of open source, with no rebuild. The seventh bar is the rebuild difference.</span></div>'
 og_hash={slug(o["title"]):hashlib.sha256(("preview-v2"+json.dumps(o,sort_keys=True)).encode()).hexdigest()[:8] for o in opps}
-og_main_name=f"og-main-{len(opps)}-{hashlib.sha256(json.dumps(opps,sort_keys=True).encode()).hexdigest()[:8]}.png"
+og_main_name=f"og-main-{len(opps)}-{hashlib.sha256(('main-preview-quiet-money'+money_headline+json.dumps(opps,sort_keys=True)).encode()).hexdigest()[:8]}.png"
 tpl = pathlib.Path("template.html").read_text()
 shared_css=re.search(r"<style>.*?</style>",tpl,re.S).group(0)
 out = (tpl.replace("{{ROWS}}", rows).replace("{{RUBRIC}}", esc(rubric))
-       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))).replace("{{OGMAIN}}", og_main_name).replace("{{BUILD}}", BUILD_ID).replace("{{FRESH}}", FRESH_JS).replace("{{MONEY}}", money_html))
+       .replace("{{UPDATED}}", esc(s["updated"])).replace("{{N}}", str(len(qs))).replace("{{LEGEND}}", legend).replace("{{OPPORTUNITIES}}", opp_html).replace("{{DECNAV}}", decnav).replace("{{FEATURED}}", featured_html).replace("{{OPPCOUNT}}", str(len(opps))).replace("{{OGMAIN}}", og_main_name).replace("{{BUILD}}", BUILD_ID).replace("{{FRESH}}", FRESH_JS).replace("{{MONEY}}", money_html).replace("{{MONEYHEADLINE}}", money_headline))
 
 # The scoreboard lives on its own page. The main page is opportunities,
 # with tiny definitions at the very bottom as the doorway here. Old
@@ -522,8 +522,6 @@ assert dirs==current|set(redirects), f"opportunity directories must be live slug
 # Main preview is rendered from data.json, so its count and decision
 # counts can never go stale at the same total. Stale count files go away.
 def og_main(path):
-    from collections import Counter
-    counts=Counter(o["decision"] for o in opps)
     W,H=1200,630
     img=Image.new("RGB",(W,H),"white"); dr=ImageDraw.Draw(img)
     def font(sz,bold=False):
@@ -536,8 +534,8 @@ def og_main(path):
     dr.text((60,330),f"{len(opps)} opportunities",font=font(64,True),fill="black")
     dr.text((60,420),"Gain financial, social, health, and moral capital",font=font(32),fill=(70,70,70))
     dr.line([60,505,W-60,505],fill="black",width=2)
-    dr.text((60,525),f"Exploit {counts['Exploit']}   Ensure {counts['Ensure']}   Share {counts['Share']}   Ignore {counts['Ignore']}",font=font(38,True),fill=(194,65,12))
-    for txt,sz,bold in [("Protect the right to create, use,",44,True),("and distribute open source AI.",44,True),(f"{len(opps)} opportunities",64,True),("Gain financial, social, health, and moral capital",32,False),(f"Exploit {counts['Exploit']}   Ensure {counts['Ensure']}   Share {counts['Share']}   Ignore {counts['Ignore']}",38,True)]:
+    dr.text((60,528),money_headline,font=font(32,True),fill="black")
+    for txt,sz,bold in [("Protect the right to create, use,",44,True),("and distribute open source AI.",44,True),(f"{len(opps)} opportunities",64,True),("Gain financial, social, health, and moral capital",32,False),(money_headline,32,True)]:
         assert 60+dr.textlength(txt,font=font(sz,bold))<=W-60, f"main preview line too wide: {txt}"
     img.save(path)
 og_main(pathlib.Path(f"{og_main_name}"))
@@ -578,6 +576,8 @@ assert all(usd(o["money"]["amount_usd"]) in money_page for o in money_items), "e
 assert "ways to get paid" in out and 'href="/money/"' in out, "homepage money total missing"
 assert 'class="money-home"' in out and 'class="money"><a href="/money/"' not in out, "homepage money stays one quiet line, never a hero button"
 assert f"{og_main_name}" in out, "main preview image filename does not match opportunity count"
+assert "each routed" not in out and "Exploit, Ensure, Share, or Ignore" not in out.split("</head>")[0], "main preview carries no routing explanation"
+assert out.count(money_headline)>=4, "main preview description and alt carry the computed on-the-table line"
 assert pathlib.Path(f"{og_main_name}").exists(), "main preview image missing for opportunity count"
 assert "capital gains" not in out.lower(), "banned phrase in index"
 assert "capital gains" not in pathlib.Path("data.json").read_text().lower(), "banned phrase in data"
