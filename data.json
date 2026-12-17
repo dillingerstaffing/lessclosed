@@ -28776,6 +28776,318 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Apply for $2,000 in Google Cloud Start credits to host your open source AI product",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Google runs a Start tier that gives a young startup $2,000 in Google Cloud credits. You qualify if your startup is under two years old, you run a working product, you state a clear business model, and you plan to seek venture funding soon. You apply with a business email that matches your public website domain and a Google Cloud billing account that a user on that domain owns. You spend the credits on Google first party cloud products, and Google names deploying open weight models as a supported use, so you host a fully open source model on a virtual machine and keep the weights downloadable. The credits pay a cloud bill, not you.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application.",
+   "confidence": "medium, based on the Google Cloud startup page for the amount and gates, with acceptance still at Google discretion",
+   "impacts": {
+    "Financial": "You earn $2,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your product to Google reviewers and startup peers. You build a bridging tie with founders who ship in public.",
+    "Health": "You let a hosted machine carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
+    "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by keeping the release open."
+   },
+   "sourced_from": "Google Cloud startup program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://cloud.google.com/startup",
+    "label": "Google Cloud startup program page"
+   },
+   "url": "https://cloud.google.com/startup",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 2000
+   },
+   "question_type": "estimative",
+   "hypotheses": [
+    "Google accepts your startup and grants $2,000 in credits you spend on hosting.",
+    "Google declines, and you keep hosting on hardware you own."
+   ],
+   "diagnostic_evidence": "A credit grant supports the first hypothesis. A decline supports the second.",
+   "assumptions": [
+    {
+     "text": "Your startup is under two years old and you run a working product with a public website.",
+     "test": "You apply with your domain email and record the tier Google offers.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Google grants Start tier credits",
+    "Credits cover a hosting bill you would have paid",
+    "Your open model serves users from the credited account"
+   ],
+   "reroute_if": "Google grants credits: stay Exploit and spend them on hosting. Google declines: move to Share and send the program to a younger startup. Terms bar open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google gives Start tier startups $2,000 in Google Cloud credits."
+    },
+    {
+     "type": "fact",
+     "text": "Google requires a startup founded in the past two years with a working product, a clear business model, and plans to seek venture funding soon."
+    },
+    {
+     "type": "fact",
+     "text": "Google requires a business email that matches the public website domain and a billing account owned by a user on that domain."
+    },
+    {
+     "type": "assumption",
+     "text": "Your startup is under two years old and you run a working product with a public website."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google gives Start tier startups $2,000 in Google Cloud credits.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Google Cloud startup program page"
+    },
+    {
+     "claim": "Google requires a startup founded in the past two years with a working product, a clear business model, and plans to seek venture funding soon.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Google Cloud startup program page"
+    },
+    {
+     "claim": "Google requires a business email that matches the public website domain and a billing account owned by a user on that domain.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Google Cloud startup program page"
+    },
+    {
+     "claim": "Your startup is under two years old and you run a working product with a public website.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Join Microsoft for Startups and unlock up to $5,000 in Azure credits after business verification",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Microsoft runs a startup program that gives early stage software founders Azure credits. You join from the idea or product stage, and you unlock up to $5,000 in credits after Microsoft verifies your business. You can unlock more credits over time as your product adopts more Azure services, and Microsoft names virtual machines and Azure Machine Learning as eligible services, so you host a fully open source model on a credited machine and keep the weights downloadable. The credits pay a cloud bill, not you.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits.",
+   "confidence": "medium, based on the Microsoft for Startups page for the amounts and gates, with your unlocked amount still set by verification and usage",
+   "impacts": {
+    "Financial": "You earn up to $5,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your product to Microsoft reviewers and founder peers. You build a bridging tie with builders who sell to larger buyers.",
+    "Health": "You let a credited machine carry long training and test runs. You keep your evenings for rest instead of babysitting jobs.",
+    "Moral": "You build on a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "Microsoft for Startups page",
+   "evidence": {
+    "primary": true,
+    "url": "https://startups.microsoft.com/",
+    "label": "Microsoft for Startups page"
+   },
+   "url": "https://startups.microsoft.com/",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 5000
+   },
+   "question_type": "estimative",
+   "hypotheses": [
+    "Microsoft verifies your business and unlocks credits you spend on hosting.",
+    "Microsoft declines verification, and you keep hosting on hardware you own."
+   ],
+   "diagnostic_evidence": "An unlocked credit balance supports the first hypothesis. A decline supports the second.",
+   "assumptions": [
+    {
+     "text": "You run an early stage software startup that Microsoft can verify as a business.",
+     "test": "You join the program, finish verification, and record the credit amount Microsoft unlocks.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Microsoft unlocks startup credits",
+    "Credits cover a hosting bill you would have paid",
+    "Your open model serves users from the credited account"
+   ],
+   "reroute_if": "Microsoft unlocks credits: stay Exploit and spend them on hosting. Microsoft declines: move to Share and send the program to another founder. Terms bar open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Microsoft unlocks up to $5,000 in startup credits after business verification."
+    },
+    {
+     "type": "fact",
+     "text": "Microsoft designs the program for early stage startups building software products from idea and product stages through scaling."
+    },
+    {
+     "type": "fact",
+     "text": "Microsoft lets you apply credits across eligible Azure services including virtual machines and Azure Machine Learning."
+    },
+    {
+     "type": "assumption",
+     "text": "You run an early stage software startup that Microsoft can verify as a business."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Microsoft unlocks up to $5,000 in startup credits after business verification.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Microsoft for Startups page"
+    },
+    {
+     "claim": "Microsoft designs the program for early stage startups building software products from idea and product stages through scaling.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Microsoft for Startups page"
+    },
+    {
+     "claim": "Microsoft lets you apply credits across eligible Azure services including virtual machines and Azure Machine Learning.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Microsoft for Startups page"
+    },
+    {
+     "claim": "You run an early stage software startup that Microsoft can verify as a business.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Oppose the Defense AI Accountability Act unless upstream open components are exempt",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senator Mark Kelly introduced the Defense AI Accountability Act on December 16, 2026 as part of a three bill package. The bill requires the Defense Department to approve an evidence based safety case before it uses AI in defense missions, requires developers to prove safety with testing evidence and report significant safety incidents within 72 hours, and penalizes contractors who knowingly hide or misrepresent risks. The sponsor release names no exemption for a small supplier or an upstream open source component, and no size threshold protects a solo builder whose open component an integrator places into a defense system. You contact your senators and representative through osaidefense.org now and you ask them to place safety duties on the integrator who chooses the mission and to exempt upstream open components and small suppliers.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your senators and representative through osaidefense.org and asking them to exempt upstream open components.",
+   "confidence": "medium, based on the sponsor release for the duties, with bill text thresholds and exemptions still to confirm in the introduced text",
+   "impacts": {
+    "Financial": "You keep selling open components to defense adjacent buyers without pricing in mission safety cases. You spend your budget on models and users instead of compliance built for prime contractors.",
+    "Social": "You contact your lawmakers beside other open builders. You build a bonding tie with small suppliers who need the same exemption in writing.",
+    "Health": "You settle your position with one message today instead of tracking committee drafts nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating and distributing open source AI before a vote forces the choice. You keep faith with open release even if no one else sees the message."
+   },
+   "sourced_from": "Senator Kelly sponsor release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+    "label": "Senator Kelly sponsor release"
+   },
+   "url": "https://osaidefense.org/take-action/find-your-representatives/#defense-ai-accountability-act",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill text or a later draft exempts upstream open components and small suppliers.",
+    "The bill advances safety case and incident duties with no upstream or small supplier exemption."
+   ],
+   "diagnostic_evidence": "Introduced text naming an upstream open component exemption supports the first hypothesis. Introduced text with duties and no exemption supports the second.",
+   "assumptions": [
+    {
+     "text": "You release or sell an open component that an integrator could place into a defense system, or you sell to people who do.",
+     "test": "You name one open component you release before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The bill gets a committee hearing",
+    "Bill text names open source or upstream components",
+    "A companion bill appears in the House"
+   ],
+   "reroute_if": "Upstream components win an exemption: move to Exploit and sell under clear thresholds. Duties advance with no exemption: stay Ensure and track committee votes. The bill stalls: stay Ensure and watch for reintroduction.",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "Lawmaker ask": "I am asking you to exempt upstream open source components and small suppliers in the Defense AI Accountability Act. The bill requires safety cases, testing evidence, and 72 hour incident reports, and the sponsor release names no protection for a solo builder whose open component an integrator places into a defense system. Please place the duties on the integrator who chooses the mission.",
+    "Small builder point": "A one person project cannot carry a mission safety case for a system it did not choose or control. Please write clear thresholds so a volunteer project or a small business does not get swept in by accident."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator Kelly introduced the Defense AI Accountability Act on December 16, 2026 as part of a three bill package."
+    },
+    {
+     "type": "fact",
+     "text": "The bill requires an approved safety case before defense mission use, testing evidence from developers, incident reports within 72 hours, and penalties for contractors who knowingly hide risks."
+    },
+    {
+     "type": "fact",
+     "text": "The sponsor release names no exemption for a small supplier or an upstream open source component and no size threshold."
+    },
+    {
+     "type": "assumption",
+     "text": "You release or sell an open component that an integrator could place into a defense system, or you sell to people who do."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your senators and representative through osaidefense.org and asking them to exempt upstream open components."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator Kelly introduced the Defense AI Accountability Act on December 16, 2026 as part of a three bill package.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator Kelly sponsor release"
+    },
+    {
+     "claim": "The bill requires an approved safety case before defense mission use, testing evidence from developers, incident reports within 72 hours, and penalties for contractors who knowingly hide risks.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator Kelly sponsor release"
+    },
+    {
+     "claim": "The sponsor release names no exemption for a small supplier or an upstream open source component and no size threshold.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator Kelly sponsor release"
+    },
+    {
+     "claim": "You release or sell an open component that an integrator could place into a defense system, or you sell to people who do.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your senators and representative through osaidefense.org and asking them to exempt upstream open components.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
