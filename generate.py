@@ -297,10 +297,11 @@ pathlib.Path("evidence/index.html").write_text(evidence_page)
 
 money_title=money_headline
 money_desc=f"{money_title} across {len(money_items)} ways to get paid: {usd(money_weighted_totals['cash'])} cash rewards, {usd(money_weighted_totals['grant'])} grants for named work, {usd(money_weighted_totals['credits'])} credits and discounts. Each amount is weighted by the likelihood you can act on its card, with confidence shown on every row. Every dollar traces to a card."
+MONEY_NOTES={"cash":"This amount is prizes and bounties paid to you.","grant":"This amount pays for named work.","credits":"This amount covers compute bills. It is not cash paid to you."}
 money_sections=""
 for kind,label in MONEY_KINDS.items():
     items=sorted([o for o in money_items if o["money"]["kind"]==kind],key=lambda o:-o["money"]["amount_usd"])
-    money_sections+=f'<h2>{label} <span class="count">{usd(money_weighted_totals[kind])}</span></h2>'+"".join(f'<a class="money-row" href="/opportunity/{slug(o["title"])}/"><span>{esc(o["title"])}<span class="meta">{esc(o["decision"])} &middot; {OPENNESS_LABELS[o["openness"]]} &middot; {usd(o["money"]["amount_usd"])} stated &middot; {int(_pct(o)*100)}% likelihood you can act &middot; {_conf(o)} confidence</span></span><span class="amt">{usd(money_weighted_items[id(o)])}</span></a>' for o in items)
+    money_sections+=f'<h2>{label} <span class="count">{usd(money_weighted_totals[kind])}</span></h2><p class="howto">{MONEY_NOTES[kind]}</p>'+"".join(f'<a class="money-row" href="/opportunity/{slug(o["title"])}/"><span>{esc(o["title"])}<span class="meta">{esc(o["decision"])} &middot; {OPENNESS_LABELS[o["openness"]]} &middot; {usd(o["money"]["amount_usd"])} stated &middot; {int(_pct(o)*100)}% likelihood you can act &middot; {_conf(o)} confidence</span></span><span class="amt">{usd(money_weighted_items[id(o)])}</span></a>' for o in items)
 money_og=f"og-money-{money_weighted}-{hashlib.sha256((json.dumps(money_items,sort_keys=True)+money_desc).encode()).hexdigest()[:8]}.png"
 money_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
@@ -318,7 +319,7 @@ money_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="theme-color" content="#ffffff"><link rel="canonical" content="https://lessclosed.com/money/">
 {shared_css}
 </head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div>
-<p class="money"><span class="total">{money_headline}</span><span class="split">{len(money_items)} ways to get paid. Cash is a prize or bounty paid to you. A grant pays for named work. Credits pay a compute bill, not you. Each row weights its stated amount by the likelihood you can act, and shows confidence beside that likelihood.</span></p>
+<p class="money"><span class="total">{money_headline}</span><span class="split">{len(money_items)} ways to get paid &middot; <b>{usd(money_weighted_totals["cash"])}</b> cash rewards &middot; <b>{usd(money_weighted_totals["grant"])}</b> grants &middot; <b>{usd(money_weighted_totals["credits"])}</b> credits and discounts</span><span class="split">Each row weights its stated amount by the likelihood you can act, and shows confidence beside that likelihood.</span></p>
 {money_sections}
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}if(navigator.clipboard){{navigator.clipboard.writeText("https://lessclosed.com/money/").then(done,done)}}else{{done()}}}});</script>
@@ -579,6 +580,10 @@ assert money_og in money_page and (pathlib.Path("money")/money_og).exists(), "mo
 assert money_title in money_page and money_title in out and money_title in money_desc, "money headline must match homepage, page, and preview"
 assert money_weighted==sum(money_weighted_totals.values()) and money_weighted<money_total, "money headline must be the likelihood weighted amount"
 assert "Maximums, not a paycheck" not in money_page and "One person will not win" not in money_page, "money page carries no disclaimer copy"
+assert "Credits pay a compute bill, not you" not in money_page, "credits note must stay bound to the credits amount, never trail the total"
+for _kind,_label in MONEY_KINDS.items():
+    _head=f'<h2>{_label} <span class="count">{usd(money_weighted_totals[_kind])}</span></h2><p class="howto">{MONEY_NOTES[_kind]}</p>'
+    assert _head in money_page, f"money kind note must sit directly under its amount: {_kind}"
 assert all(f"{_conf(o)} confidence" in money_page for o in money_items), "every money row shows confidence"
 assert "ways to get paid" in out and 'href="/money/"' in out, "homepage money total missing"
 assert f"{og_main_name}" in out, "main preview image filename does not match opportunity count"
