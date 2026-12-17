@@ -26135,6 +26135,510 @@
     "kind": "credits",
     "amount_usd": 10
    }
+  },
+  {
+   "title": "Run SpecCAD-8B on your own GPU and sell checked CAD program drafting to machine shops",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The SpecCAD release puts code, training code, tests, and 36 checkpoints on Hugging Face under Apache 2.0. The companion dataset carries a CC BY 4.0 license. You download one 4B or 8B checkpoint, not the full 628.7 GiB set. You run the clause verifier on every draft program before a shop sees it. The scores on the card are author reported, and the repository showed no downloads when checked. The base model pretraining data and recipe are not in this release, so you do not call the full stack fully open source at 7/7. You sell the checked draft and the verifier report, and you keep client drawings on your own hardware.",
+   "likelihood": "Even chance (about 50%) you can run one SpecCAD-8B checkpoint and finish a checked CAD draft a shop will pay to review.",
+   "confidence": "low, based on the SpecCAD model card for the license, code, and checkpoint inventory, with author reported scores and no independent use yet",
+   "impacts": {
+    "Financial": "You charge a machine shop for setup, checked first drafts, and revision rounds. You keep the model on your own GPU, so you pay no hosted model bill per draft.",
+    "Social": "You show engineering teams a verifier report they can rerun themselves. You build a bridging tie with shops that trust checked work over raw output.",
+    "Health": "You let the verifier catch clause errors before you review a draft. You spend your review time on the few clauses that still fail.",
+    "Moral": "You sell CAD help built on code and weights anyone can inspect. You state the base model limit plainly instead of calling the stack fully open."
+   },
+   "sourced_from": "SpecCAD model card on Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/yiweinanzi/CAD",
+    "label": "SpecCAD model card"
+   },
+   "url": "https://huggingface.co/yiweinanzi/CAD",
+   "links": [
+    {
+     "label": "Read the companion dataset card",
+     "url": "https://huggingface.co/datasets/yiweinanzi/CAD_data"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The 8B checkpoint and clause verifier produce drafts a shop accepts after small revisions, so the setup sells.",
+    "The author reported scores do not hold on real shop drawings, so the release serves only as a research reference."
+   ],
+   "diagnostic_evidence": "A checked draft from a real shop drawing that the shop accepts with small revisions supports the first hypothesis. Drafts that fail the verifier or need full redraws support the second.",
+   "assumptions": [
+    {
+     "text": "You have a GPU that fits one 8B checkpoint and a shop willing to test one drawing.",
+     "test": "You run one real drawing end to end and time the revision work before you quote a price.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Independent users publish SpecCAD results",
+    "The dataset or checkpoint license changes",
+    "A shop pays for a second checked draft"
+   ],
+   "reroute_if": "A shop accepts a checked draft: stay Exploit and sell the next draft. Drafts fail on real drawings: move to Ensure and sell nothing until your own test passes. The license closes: move to Ignore and keep your downloaded copy under its stated terms.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The SpecCAD release puts code, training code, tests, and 36 checkpoints on Hugging Face under Apache 2.0, and the companion dataset carries a CC BY 4.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "All 36 checkpoints total 628.7 GiB, so you download one 4B or 8B checkpoint instead of the full set."
+    },
+    {
+     "type": "fact",
+     "text": "The scores on the SpecCAD card are author reported, and the repository showed no downloads when checked on December 17, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "The base model pretraining data and recipe are not in this release, so the full stack is not fully open source at 7/7."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a GPU that fits one 8B checkpoint and a shop willing to test one drawing."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can run one SpecCAD-8B checkpoint and finish a checked CAD draft a shop will pay to review."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The SpecCAD release puts code, training code, tests, and 36 checkpoints on Hugging Face under Apache 2.0, and the companion dataset carries a CC BY 4.0 license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SpecCAD model card and companion dataset card"
+    },
+    {
+     "claim": "All 36 checkpoints total 628.7 GiB, so you download one 4B or 8B checkpoint instead of the full set.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SpecCAD model card"
+    },
+    {
+     "claim": "The scores on the SpecCAD card are author reported, and the repository showed no downloads when checked on December 17, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SpecCAD model card"
+    },
+    {
+     "claim": "The base model pretraining data and recipe are not in this release, so the full stack is not fully open source at 7/7.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SpecCAD model card"
+    },
+    {
+     "claim": "You have a GPU that fits one 8B checkpoint and a shop willing to test one drawing.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can run one SpecCAD-8B checkpoint and finish a checked CAD draft a shop will pay to review.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SpecCAD model card"
+    }
+   ]
+  },
+  {
+   "title": "Run SpatialRT on one RTX 4090 and sell faster robot simulation setup to small robotics teams",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "SpatialRT is a pure CUDA simulation renderer on GitHub under Apache 2.0. The authors claim up to 131K dynamic worlds on one RTX 4090, and that speed claim is author reported. Adapters cover Isaac Lab, RoboLab, MuJoCo, AirSim, OpenFlyV2, and Unreal Engine. You run the smoke test on hardware you own, then you measure frames per second on a client scene before you quote. You check scene asset terms before you redistribute any scene, because the code license does not clear every asset. You sell a fixed fee setup that keeps scenes and policies on client hardware.",
+   "likelihood": "Likely (about 70%) you can install SpatialRT, pass the smoke test, and measure a client scene on one RTX 4090.",
+   "confidence": "medium, based on the SpatialRT repository for the license, adapters, and install path, with author reported speed claims",
+   "impacts": {
+    "Financial": "You charge a robotics team a fixed fee for simulation setup on hardware the team already owns. The team cuts hosted simulator bills while training runs stay local.",
+    "Social": "You publish your measured RTX 4090 numbers where robotics teams can check them. You build a bridging tie with teams that need faster simulation.",
+    "Health": "You run training scenes on one local card at planned times. You keep your nights for sleep instead of watching slow renders.",
+    "Moral": "You build robot training on open source code the client can read and keep. You state which scene assets carry separate terms."
+   },
+   "sourced_from": "SpatialRT repository on GitHub",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/xkqin/SpatialRT",
+    "label": "SpatialRT repository"
+   },
+   "url": "https://github.com/xkqin/SpatialRT",
+   "links": [
+    {
+     "label": "Read the SpatialRT checkpoints on Hugging Face",
+     "url": "https://huggingface.co/xkqin/SpatialRT"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your measured speed on a client scene beats the client current renderer, so the setup sells.",
+    "The author reported speed does not hold on client scenes, so SpatialRT serves only as a reference implementation."
+   ],
+   "diagnostic_evidence": "A measured run on a client scene that beats the client current renderer supports the first hypothesis. A smoke test that fails or a scene that runs slower supports the second.",
+   "assumptions": [
+    {
+     "text": "You have an RTX 4090 or a client card with CUDA and nvcc available.",
+     "test": "You run the SpatialRT smoke test with 1024 environments and record frames per second before you quote.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Independent teams publish SpatialRT benchmarks",
+    "The repository ships a tagged release",
+    "Scene asset terms get a clear public statement"
+   ],
+   "reroute_if": "Your measured scene beats the client renderer: stay Exploit and sell the setup. Speed falls short on client scenes: move to Ensure and quote nothing until a new backend lands. The license closes: move to Ignore and keep your fork.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SpatialRT is a pure CUDA simulation renderer on GitHub under Apache 2.0, with adapters for Isaac Lab, RoboLab, MuJoCo, AirSim, OpenFlyV2, and Unreal Engine."
+    },
+    {
+     "type": "fact",
+     "text": "The SpatialRT authors claim up to 131K dynamic worlds on one RTX 4090, and that speed claim is author reported."
+    },
+    {
+     "type": "judgment",
+     "text": "The Apache 2.0 code license does not by itself clear rights in every scene asset, so you check asset terms before you redistribute a scene."
+    },
+    {
+     "type": "assumption",
+     "text": "You have an RTX 4090 or a client card with CUDA and nvcc available."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can install SpatialRT, pass the smoke test, and measure a client scene on one RTX 4090."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SpatialRT is a pure CUDA simulation renderer on GitHub under Apache 2.0, with adapters for Isaac Lab, RoboLab, MuJoCo, AirSim, OpenFlyV2, and Unreal Engine.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SpatialRT repository on GitHub"
+    },
+    {
+     "claim": "The SpatialRT authors claim up to 131K dynamic worlds on one RTX 4090, and that speed claim is author reported.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SpatialRT repository README"
+    },
+    {
+     "claim": "The Apache 2.0 code license does not by itself clear rights in every scene asset, so you check asset terms before you redistribute a scene.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SpatialRT repository"
+    },
+    {
+     "claim": "You have an RTX 4090 or a client card with CUDA and nvcc available.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can install SpatialRT, pass the smoke test, and measure a client scene on one RTX 4090.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SpatialRT repository"
+    }
+   ]
+  },
+  {
+   "title": "Sell a tokenizers v1 migration check that proves token ids stay stable in client AI apps",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Hugging Face tokenizers carries an Apache 2.0 license, with Rust, Python, Node.js, and WebAssembly bindings. The repository README says v1.0.0 does not ship every feature of 0.23 yet, and the Rust crate version shown is 1.0.0-rc.5. You sell a parity check, not a blind upgrade. You run client text through the old and new versions, you compare token ids, and you report every mismatch before the client switches. The client keeps private text on local machines or in the browser, and you measure encoding cost on client text instead of repeating vendor speed claims.",
+   "likelihood": "Very likely (about 90%) you can run a tokenizers parity check on client text and report every token id mismatch.",
+   "confidence": "high, based on the tokenizers repository for the license, bindings, and missing feature warning",
+   "impacts": {
+    "Financial": "You charge a client for a migration check before the client upgrades a production app. The client avoids a silent token change that breaks prompts, caches, and evals.",
+    "Social": "You publish migration notes other builders can reuse. You build a bonding tie with local AI teams that call you for plumbing work.",
+    "Health": "You catch token mismatches in a test run instead of a late night incident. You keep client launches calm and scheduled.",
+    "Moral": "You keep text encoding in open source code anyone can audit. You help clients run private text tools without a hosted tokenizer."
+   },
+   "sourced_from": "tokenizers repository on GitHub",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/huggingface/tokenizers",
+    "label": "tokenizers repository"
+   },
+   "url": "https://github.com/huggingface/tokenizers",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Token ids match on client text, so the client upgrades and gains the new engine safely.",
+    "Missing v1 features block the client app, so the client stays on 0.23 and your check still prevents a broken upgrade."
+   ],
+   "diagnostic_evidence": "A parity run with zero token id mismatches on client text supports the first hypothesis. A missing feature the client app needs supports the second.",
+   "assumptions": [
+    {
+     "text": "A client app uses tokenizers 0.23 or a tokenizer.json file you can test.",
+     "test": "You run the parity check on a sample of real client text before you quote the full migration.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "tokenizers ships a final v1.0.0 release",
+    "The roadmap closes the missing 0.23 features",
+    "Transformers moves its tokenizers dependency to v1"
+   ],
+   "reroute_if": "Parity holds on client text: stay Exploit and sell the migration. A missing feature blocks the app: move to Ensure and retest when the roadmap closes the gap. The license closes: move to Ignore and keep your fork.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Hugging Face tokenizers carries an Apache 2.0 license, with Rust, Python, Node.js, and WebAssembly bindings."
+    },
+    {
+     "type": "fact",
+     "text": "The tokenizers README says v1.0.0 does not ship every feature of 0.23 yet, and the Rust crate version shown is 1.0.0-rc.5."
+    },
+    {
+     "type": "judgment",
+     "text": "A parity check on client text proves whether token ids stay stable before a client upgrades."
+    },
+    {
+     "type": "assumption",
+     "text": "A client app uses tokenizers 0.23 or a tokenizer.json file you can test."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can run a tokenizers parity check on client text and report every token id mismatch."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Hugging Face tokenizers carries an Apache 2.0 license, with Rust, Python, Node.js, and WebAssembly bindings.",
+     "source": "A",
+     "information": "1",
+     "source_name": "tokenizers repository on GitHub"
+    },
+    {
+     "claim": "The tokenizers README says v1.0.0 does not ship every feature of 0.23 yet, and the Rust crate version shown is 1.0.0-rc.5.",
+     "source": "A",
+     "information": "1",
+     "source_name": "tokenizers repository README"
+    },
+    {
+     "claim": "A parity check on client text proves whether token ids stay stable before a client upgrades.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the tokenizers repository"
+    },
+    {
+     "claim": "A client app uses tokenizers 0.23 or a tokenizer.json file you can test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can run a tokenizers parity check on client text and report every token id mismatch.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the tokenizers repository"
+    }
+   ]
+  },
+  {
+   "title": "Enter the TelcoRetrieve challenge on Zindi and compete for a share of the 25,000 euro prize pool with open source tools only",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Zindi lists the TelcoRetrieve Challenge with a 25,000 euro prize pool. The challenge is open to all, and a team holds at most three people. Rules require open source languages, tools, and publicly available open source packages. Pretrained models must be openly available to everyone. Top finishers assign copyright in winning solution code to Zindi, so you enter only with code you can assign. You build a retrieval pipeline that answers telecom standards questions with citations, and you keep your stack open from the first notebook.",
+   "likelihood": "Likely (about 70%) you can enter TelcoRetrieve, build an open source retrieval pipeline, and submit a scored entry.",
+   "confidence": "medium, based on the Zindi challenge page for the prize pool and rules, with the prize split and closing dates not stated in the text checked",
+   "impacts": {
+    "Financial": "You compete for a share of the 25,000 euro cash prize pool. You reuse the cited retrieval pipeline for paid document work after the challenge.",
+    "Social": "You join a team of up to three builders and compare notes in public. You build a bridging tie with telecom and retrieval specialists.",
+    "Health": "You work in scored rounds with fixed submission limits. You plan your sessions instead of grinding without a stopping rule.",
+    "Moral": "You prove an open source stack can answer standards questions with citations. You assign winning code as the rules require, with eyes open."
+   },
+   "sourced_from": "Zindi TelcoRetrieve Challenge page",
+   "evidence": {
+    "primary": true,
+    "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+    "label": "Zindi challenge page"
+   },
+   "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "links": [
+    {
+     "label": "Read the ITU challenge event page",
+     "url": "https://aiforgood.itu.int/event/telcoretrieve-challenge-grounding-large-language-models-llms-in-telecom-standards/"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your cited retrieval pipeline scores near the top, so you win prize money and reuse the pipeline for clients.",
+    "Stronger teams take the prizes, so you keep a reusable open pipeline and a public score as the return."
+   ],
+   "diagnostic_evidence": "A public leaderboard score near the top supports the first hypothesis. A mid pack score after both phases supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build a retrieval pipeline with open source packages and openly available pretrained models.",
+     "test": "You submit a baseline entry in phase one and check your public score before you invest more time.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Zindi publishes the prize split and closing dates on the challenge page",
+    "Your public leaderboard rank enters the top 10",
+    "Zindi requests code from top finishers"
+   ],
+   "reroute_if": "Your score nears the top: stay Exploit and finish both phases. Your score stalls mid pack: move to Ensure and reuse the pipeline for client work. Rules change to require closed tools: move to Ignore and keep your code.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Zindi lists the TelcoRetrieve Challenge with a 25,000 euro prize pool, open to all, with a maximum team size of three."
+    },
+    {
+     "type": "fact",
+     "text": "TelcoRetrieve rules require open source languages, tools, and publicly available open source packages, and pretrained models must be openly available to everyone."
+    },
+    {
+     "type": "fact",
+     "text": "Top TelcoRetrieve finishers assign copyright in winning solution code to Zindi."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build a retrieval pipeline with open source packages and openly available pretrained models."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can enter TelcoRetrieve, build an open source retrieval pipeline, and submit a scored entry."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Zindi lists the TelcoRetrieve Challenge with a 25,000 euro prize pool, open to all, with a maximum team size of three.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Zindi TelcoRetrieve Challenge page"
+    },
+    {
+     "claim": "TelcoRetrieve rules require open source languages, tools, and publicly available open source packages, and pretrained models must be openly available to everyone.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Zindi TelcoRetrieve Challenge rules"
+    },
+    {
+     "claim": "Top TelcoRetrieve finishers assign copyright in winning solution code to Zindi.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Zindi TelcoRetrieve Challenge rules"
+    },
+    {
+     "claim": "You can build a retrieval pipeline with open source packages and openly available pretrained models.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can enter TelcoRetrieve, build an open source retrieval pipeline, and submit a scored entry.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Zindi challenge page"
+    }
+   ]
+  },
+  {
+   "title": "Apply for $1,000 in AWS Activate Founders credits to host an open model product",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "AWS Activate Founders offers $1,000 in AWS credits, not cash. Your startup must be founded in the past 10 years, self-funded or pre-Series B, new to AWS Activate Credits, and running a fully functioning company website. AWS says it notifies you of your application status within 7 to 10 business days. You spend the credits on compute and storage for an open source or open weights model product you control. You skip hosted closed models and keep the product portable, so the credits buy runway without locking your stack.",
+   "likelihood": "Likely (about 70%) you can complete the AWS Activate Founders application and qualify if your company meets the stated criteria.",
+   "confidence": "high, based on the AWS Activate credits page for the amount, criteria, and decision window",
+   "impacts": {
+    "Financial": "You gain $1,000 in AWS credits if AWS approves you. You spend those credits on hosting instead of cash from a tight budget.",
+    "Social": "You show clients a live product on real infrastructure. You build a bonding tie with other founders who share credit playbooks.",
+    "Health": "You test on rented machines at planned times. You keep your own hardware and your nights out of the serving path.",
+    "Moral": "You keep an open model product you can move and audit. You defend your stack instead of trading it for credits."
+   },
+   "sourced_from": "AWS Activate credits page",
+   "evidence": {
+    "primary": true,
+    "url": "https://startups.aws.com/lp/aws-activate-credits",
+    "label": "AWS Activate credits page"
+   },
+   "url": "https://startups.aws.com/lp/aws-activate-credits",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "AWS approves your Founders application, so credits fund hosting for your open model product.",
+    "AWS denies the application, so you host on your own hardware and lose only the application time."
+   ],
+   "diagnostic_evidence": "An approval notice from AWS within 10 business days supports the first hypothesis. A denial notice supports the second.",
+   "assumptions": [
+    {
+     "text": "Your company is self-funded or pre-Series B, founded in the past 10 years, with a working website and no prior AWS Activate Credits.",
+     "test": "You check each stated criterion before you apply, then you track the decision notice.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "AWS sends an approval or denial notice",
+    "Credits land in your AWS account",
+    "Your credit balance runs low"
+   ],
+   "reroute_if": "AWS approves you: stay Exploit and spend credits on open model hosting. AWS denies you: move to Ensure and host on hardware you own. Terms require a closed model stack: move to Ignore and keep your product portable.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AWS Activate Founders offers $1,000 in AWS credits, not cash, for startups founded in the past 10 years that are self-funded or pre-Series B, new to AWS Activate Credits, and running a fully functioning company website."
+    },
+    {
+     "type": "fact",
+     "text": "AWS says it notifies you of your Activate application status within 7 to 10 business days."
+    },
+    {
+     "type": "assumption",
+     "text": "Your company is self-funded or pre-Series B, founded in the past 10 years, with a working website and no prior AWS Activate Credits."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the AWS Activate Founders application and qualify if your company meets the stated criteria."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AWS Activate Founders offers $1,000 in AWS credits, not cash, for startups founded in the past 10 years that are self-funded or pre-Series B, new to AWS Activate Credits, and running a fully functioning company website.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AWS Activate credits page"
+    },
+    {
+     "claim": "AWS says it notifies you of your Activate application status within 7 to 10 business days.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AWS Activate credits page"
+    },
+    {
+     "claim": "Your company is self-funded or pre-Series B, founded in the past 10 years, with a working website and no prior AWS Activate Credits.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the AWS Activate Founders application and qualify if your company meets the stated criteria.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the AWS Activate credits page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 1000
+   }
   }
  ],
  "capital_definitions": {
