@@ -21269,6 +21269,403 @@
      "source_name": "analyst judgment based on the jina-decision-v1 model card"
     }
    ]
+  },
+  {
+   "links": [],
+   "scripts": {},
+   "title": "Apply on a rolling basis for up to $30,000 in Koyeb credits to run a fully open model on GPUs",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page. Koyeb sells GPU instances for inference endpoints and fine-tuning. You apply for the credits and deploy a fully open source model you can rebuild and keep. You serve customers from Koyeb GPUs while the credits last. You keep the model, the code, and the customer relationship when the credits end. Credits are not cash paid to you.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this week by applying for Koyeb credits for a startup that fits the early stage offer.",
+   "confidence": "medium, based on the Koyeb pricing page for the $30,000 credit offer and GPU inference use, with selection terms unpublished on that page",
+   "impacts": {
+    "Financial": "You gain up to $30,000 in Koyeb credits if Koyeb accepts you. You spend the credits on GPU inference and fine-tuning instead of your own money. Credits are not cash paid to you.",
+    "Social": "You show customers a live endpoint running a fully open model. You build bridging ties with founders who want the same low cost start.",
+    "Health": "You let Koyeb run the GPU machines for you. You keep your nights free instead of tending your own server hardware.",
+    "Moral": "You build on a fully open source model you can rebuild and distribute. You prove a small firm can ship open AI without renting a black box."
+   },
+   "sourced_from": "Koyeb pricing page",
+   "evidence": {
+    "label": "Koyeb pricing page",
+    "primary": true,
+    "url": "https://www.koyeb.com/pricing"
+   },
+   "url": "https://www.koyeb.com/pricing",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "text": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page.",
+     "type": "fact"
+    },
+    {
+     "text": "Koyeb sells GPU instances for inference endpoints and fine-tuning.",
+     "type": "fact"
+    },
+    {
+     "text": "A fully open source model fits the GPU inference work Koyeb describes.",
+     "type": "judgment"
+    },
+    {
+     "text": "You run an early stage startup that Koyeb will accept for credits.",
+     "type": "assumption"
+    },
+    {
+     "text": "Even chance (about 50%) you can complete the Exploit step this week by applying for Koyeb credits for a startup that fits the early stage offer.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Koyeb pricing page"
+    },
+    {
+     "claim": "Koyeb sells GPU instances for inference endpoints and fine-tuning.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Koyeb pricing page"
+    },
+    {
+     "claim": "A fully open source model fits the GPU inference work Koyeb describes.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the Koyeb pricing page"
+    },
+    {
+     "claim": "You run an early stage startup that Koyeb will accept for credits.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this week by applying for Koyeb credits for a startup that fits the early stage offer.",
+     "source": "A",
+     "information": "4",
+     "source_name": "analyst judgment based on the Koyeb pricing page"
+    }
+   ],
+   "hypotheses": [
+    "Koyeb accepts your startup and you run a fully open model on credit funded GPUs.",
+    "Koyeb passes on your startup and you pay for GPU time yourself or pick another credit program."
+   ],
+   "diagnostic_evidence": "A credit grant in your Koyeb account supports the first hypothesis. A rejection note supports the second. A small credit grant supports the first hypothesis and keeps the card Exploit at a smaller scale.",
+   "assumptions": [
+    {
+     "text": "You run an early stage startup that Koyeb will accept for credits.",
+     "test": "Write the product, the customer, and the GPU workload before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Koyeb replies to your credit application",
+    "Koyeb changes the credit amount on its pricing page"
+   ],
+   "reroute_if": "Koyeb rejects your startup: move to Share and send the offer to a fitting founder. Koyeb grants credits: stay Exploit and deploy a fully open source model. Koyeb ends the offer: move to Ignore.",
+   "openness": "open source",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 30000
+   }
+  },
+  {
+   "links": [],
+   "scripts": {},
+   "title": "Sell simulator builds from client data with Sakana AutoSim, and hand the client readable code",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Sakana AI publishes AutoSim under the Apache License 2.0. You give AutoSim trajectories of a physical system and a question about its dynamics. Your coding agent writes a simulation program and revises it with evaluator feedback. The result is source code you can read, run, and edit. You sell that build to a lab, a manufacturer, or an equipment firm that owns sensor data. The client keeps readable equations instead of renting a black box. You run the agent in a sandbox on client data.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by installing AutoSim and running the example evaluator Sakana ships with the tool.",
+   "confidence": "high, based on the AutoSim repository for the Apache License 2.0 terms and the install steps, with client demand untested",
+   "impacts": {
+    "Financial": "You charge a client for the simulator build and the handover. You reuse the same AutoSim workflow for the next client and keep the margin.",
+    "Social": "You publish a named demo on a public dataset. You build bridging ties with scientific computing teams who read the code.",
+    "Health": "You let the evaluator score each program version for you. You keep your focus on the client question instead of hand tuning equations all night.",
+    "Moral": "You hand the client source code the client can read, run, and edit. You show auditable open code beating a black box the client must rent."
+   },
+   "sourced_from": "Sakana AutoSim repository",
+   "evidence": {
+    "label": "Sakana AutoSim repository",
+    "primary": true,
+    "url": "https://github.com/SakanaAI/AutoSim"
+   },
+   "url": "https://github.com/SakanaAI/AutoSim",
+   "question_type": "descriptive",
+   "claims": [
+    {
+     "text": "Sakana AI publishes AutoSim under the Apache License 2.0.",
+     "type": "fact"
+    },
+    {
+     "text": "AutoSim takes trajectories and a dynamics question, and your coding agent writes and revises a simulation program with evaluator feedback.",
+     "type": "fact"
+    },
+    {
+     "text": "The result is source code you can read, run, and edit, alongside predictions and scores for each version.",
+     "type": "fact"
+    },
+    {
+     "text": "A client with sensor trajectories will pay you for a readable simulator build.",
+     "type": "assumption"
+    },
+    {
+     "text": "Likely (about 70%) you can complete the Exploit step this week by installing AutoSim and running the example evaluator Sakana ships with the tool.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Sakana AI publishes AutoSim under the Apache License 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sakana AutoSim repository"
+    },
+    {
+     "claim": "AutoSim takes trajectories and a dynamics question, and your coding agent writes and revises a simulation program with evaluator feedback.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sakana AutoSim repository"
+    },
+    {
+     "claim": "The result is source code you can read, run, and edit, alongside predictions and scores for each version.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sakana AutoSim repository"
+    },
+    {
+     "claim": "A client with sensor trajectories will pay you for a readable simulator build.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by installing AutoSim and running the example evaluator Sakana ships with the tool.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Sakana AutoSim repository"
+    }
+   ],
+   "hypotheses": [
+    "Clients pay you for simulator builds and keep the readable code you hand over.",
+    "Clients keep buying black box tools and your readable code offer finds no buyer."
+   ],
+   "diagnostic_evidence": "A paid simulator build supports the first hypothesis. Three clear no replies from fitting clients support the second. A free demo with no paid follow-on supports the second hypothesis and moves the card to Share.",
+   "assumptions": [
+    {
+     "text": "A client with sensor trajectories will pay you for a readable simulator build.",
+     "test": "Offer the build to three fitting clients and record each reply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for an AutoSim simulator build",
+    "Sakana publishes an AutoSim release with new evaluator features"
+   ],
+   "reroute_if": "Three fitting clients decline by 2027-01-17: move to Share and publish your demo notes for other builders. A client pays you: stay Exploit and sell the next build. Sakana changes the license: move to Ignore and recheck the terms.",
+   "openness": "open source"
+  },
+  {
+   "links": [
+    {
+     "label": "Model code on GitHub",
+     "url": "https://github.com/NVIDIA/structured-data-models"
+    }
+   ],
+   "scripts": {},
+   "title": "Sell private table classification with NVIDIA Kumo-Labs TLP, and keep client rows on site",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "NVIDIA published Kumo-Labs Tabular Language Prediction on December 15, 2026. NVIDIA releases the model under the OpenMDW-1.1 license for commercial use, with model code on GitHub. The weights are open weights, not fully open source, because NVIDIA has not released the training corpus yet. You pick this model for one plain reason: plain language column descriptions guide the prediction, so a client needs few labeled rows and no feature engineering project. You run classification on churn, claims, or fraud tables on the client machine. Client rows stay on site.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by running Kumo-Labs TLP on one client table and showing private classification results.",
+   "confidence": "medium, based on the NVIDIA Kumo-Labs TLP post for the OpenMDW-1.1 license and the classification limits, with accuracy on your client table untested",
+   "impacts": {
+    "Financial": "You charge a client for private classification on tables the client already owns. You skip a long feature engineering project and keep the margin.",
+    "Social": "You show operations teams a working demo on a public table. You build bridging ties with firms that guard their customer records.",
+    "Health": "You keep clinic and insurer tables on the client machine. You protect patient records while you still give staff useful flags.",
+    "Moral": "You give a small firm table prediction without an upload to a cloud vendor. You defend using and distributing open model work on the client terms."
+   },
+   "sourced_from": "NVIDIA Kumo-Labs TLP post",
+   "evidence": {
+    "label": "NVIDIA Kumo-Labs TLP post",
+    "primary": true,
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+   },
+   "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+   "question_type": "descriptive",
+   "claims": [
+    {
+     "text": "NVIDIA published Kumo-Labs Tabular Language Prediction on December 15, 2026, under the OpenMDW-1.1 license for commercial use, with model code on GitHub.",
+     "type": "fact"
+    },
+    {
+     "text": "NVIDIA trained the model on over 1 million generated examples and says the corpus will be released soon, so the weights are open weights today, not fully open source.",
+     "type": "fact"
+    },
+    {
+     "text": "The model does classification only, on up to 10 target classes, and needs text descriptions of the table and columns.",
+     "type": "fact"
+    },
+    {
+     "text": "A client near you will pay for private table classification on site.",
+     "type": "assumption"
+    },
+    {
+     "text": "Likely (about 70%) you can complete the Exploit step this week by running Kumo-Labs TLP on one client table and showing private classification results.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA published Kumo-Labs Tabular Language Prediction on December 15, 2026, under the OpenMDW-1.1 license for commercial use, with model code on GitHub.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Kumo-Labs TLP post"
+    },
+    {
+     "claim": "NVIDIA trained the model on over 1 million generated examples and says the corpus will be released soon, so the weights are open weights today, not fully open source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Kumo-Labs TLP post"
+    },
+    {
+     "claim": "The model does classification only, on up to 10 target classes, and needs text descriptions of the table and columns.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Kumo-Labs TLP post"
+    },
+    {
+     "claim": "A client near you will pay for private table classification on site.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by running Kumo-Labs TLP on one client table and showing private classification results.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Kumo-Labs TLP post"
+    }
+   ],
+   "hypotheses": [
+    "Clients pay you for private table classification and keep their rows on site.",
+    "Clients keep uploading tables to cloud tools and your on site offer finds no buyer."
+   ],
+   "diagnostic_evidence": "A paid classification job supports the first hypothesis. Three clear no replies from fitting clients support the second. NVIDIA releasing the training corpus supports a stronger open claim and keeps the card Exploit.",
+   "assumptions": [
+    {
+     "text": "A client near you will pay for private table classification on site.",
+     "test": "Offer the classification job to three fitting clients and record each reply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for private table classification",
+    "NVIDIA releases the Kumo-Labs TLP training corpus"
+   ],
+   "reroute_if": "Three fitting clients decline by 2027-01-17: move to Share and publish your demo notes. A client pays you: stay Exploit and sell the next table job. NVIDIA restricts commercial use: move to Ignore.",
+   "openness": "open weights"
+  },
+  {
+   "links": [],
+   "scripts": {},
+   "title": "Sell robot cell perception setup on NVIDIA SceneFields v1 and cheap Jetson hardware",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "NVIDIA publishes SceneFields v1 for stereo depth, object detection, instance segmentation, and robot segmentation in one shared model. The model card says the model is ready for commercial or non-commercial use under the NVIDIA Open Model License. The weights are open weights, not fully open source, because NVIDIA does not release a rebuild recipe. You pick this model for one plain reason: one 11.96 million parameter model replaces three separate perception models on Jetson hardware. You sell setup and calibration to small warehouse, fabrication, and robotics firms. You validate accuracy on the client stereo rig before you promise results.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running SceneFields v1 on a stereo rig and showing a calibrated 3D map.",
+   "confidence": "medium, based on the SceneFields model card for the license, size, and Jetson support, with the benchmark score undisclosed on the card",
+   "impacts": {
+    "Financial": "You charge a firm for perception setup, calibration, and upkeep on Jetson hardware. You reuse the same setup for the next robot cell and keep the margin.",
+    "Social": "You publish a public robot cell demo with calibrated 3D maps. You build bridging ties with warehouse and fabrication owners who watch the demo.",
+    "Health": "You give staff better robot perception in shared work cells. You support safer spacing between people and moving robots.",
+    "Moral": "You run perception on the client hardware with no cloud video upload. You defend using open model work on terms the client can read."
+   },
+   "sourced_from": "NVIDIA SceneFields model card",
+   "evidence": {
+    "label": "NVIDIA SceneFields model card",
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/scenefields"
+   },
+   "url": "https://huggingface.co/nvidia/scenefields",
+   "question_type": "descriptive",
+   "claims": [
+    {
+     "text": "NVIDIA publishes SceneFields v1 for stereo depth, object detection, instance segmentation, and robot segmentation in one shared model with 11.96 million parameters.",
+     "type": "fact"
+    },
+    {
+     "text": "The model card says the model is ready for commercial or non-commercial use under the NVIDIA Open Model License, with TensorRT and Jetson support.",
+     "type": "fact"
+    },
+    {
+     "text": "The card lists the benchmark score as undisclosed, so you validate on the client stereo rig before you promise accuracy.",
+     "type": "fact"
+    },
+    {
+     "text": "A small firm near you will pay for robot cell perception setup.",
+     "type": "assumption"
+    },
+    {
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running SceneFields v1 on a stereo rig and showing a calibrated 3D map.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA publishes SceneFields v1 for stereo depth, object detection, instance segmentation, and robot segmentation in one shared model with 11.96 million parameters.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA SceneFields model card"
+    },
+    {
+     "claim": "The model card says the model is ready for commercial or non-commercial use under the NVIDIA Open Model License, with TensorRT and Jetson support.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA SceneFields model card"
+    },
+    {
+     "claim": "The card lists the benchmark score as undisclosed, so you validate on the client stereo rig before you promise accuracy.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA SceneFields model card"
+    },
+    {
+     "claim": "A small firm near you will pay for robot cell perception setup.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running SceneFields v1 on a stereo rig and showing a calibrated 3D map.",
+     "source": "A",
+     "information": "4",
+     "source_name": "analyst judgment based on the NVIDIA SceneFields model card"
+    }
+   ],
+   "hypotheses": [
+    "Firms pay you for robot cell perception setup on SceneFields and Jetson hardware.",
+    "Firms buy closed perception bundles and your open setup offer finds no buyer."
+   ],
+   "diagnostic_evidence": "A paid setup job supports the first hypothesis. Three clear no replies from fitting firms support the second. Weak accuracy on a client rig supports the second hypothesis and moves the card to Share.",
+   "assumptions": [
+    {
+     "text": "A small firm near you will pay for robot cell perception setup.",
+     "test": "Offer the setup to three fitting firms and record each reply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A firm pays for SceneFields perception setup",
+    "NVIDIA publishes SceneFields benchmark scores"
+   ],
+   "reroute_if": "Three fitting firms decline by 2027-01-17: move to Share and publish your demo notes. A firm pays you: stay Exploit and sell the next cell. NVIDIA restricts commercial use: move to Ignore.",
+   "openness": "open weights"
   }
  ],
  "capital_definitions": {
