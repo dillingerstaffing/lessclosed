@@ -16348,6 +16348,452 @@
      "source_name": "analyst judgment based on the Mozilla Data Collective competition page"
     }
    ]
+  },
+  {
+   "title": "Run Param 2 Embedding 1B on one 8 GB GPU and sell private search across English and 22 Indian languages",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "BharatGen released Param 2 Embedding 1B on December 16, 2026 under Apache 2.0. The 1.42 billion parameter encoder covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free, with inputs up to 2,048 tokens. The page states no training data or training code release, so this is open weights, a subset of open source, not fully open source. The 79.97 MTEB Indic score is BharatGen own evaluation, and the page names weaker retrieval alone, similarity, Manipuri, English, and code results, so you test on client documents before you promise quality. Serving needs trust remote code because the model has its own model type, so you pin and read that code before you run it for a client. You sell private meaning search over contracts, catalogues, and help documents that never leave your machine.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Param 2 Embedding 1B on one 8 GB GPU and indexing one paying client document set.",
+   "confidence": "medium, based on the BharatGen release page for the Apache 2.0 license and the 8 GB floor; the headline score is the maker own evaluation",
+   "impacts": {
+    "Financial": "You sell private multilingual search setup and indexing per client. You charge for work on one small GPU instead of a closed embedding bill.",
+    "Social": "You build bridging ties with teams serving readers in Indian languages. You show working open weights tooling in public.",
+    "Health": "You index in batches on your own schedule. You keep client documents local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights AI people can inspect. You name the subset limit plainly and keep pushing for fully open source."
+   },
+   "sourced_from": "BharatGen Param 2 Embedding 1B release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://bharatgen.com/blogs/introducing-param-2-embedding-model/",
+    "label": "BharatGen release page"
+   },
+   "url": "https://bharatgen.com/blogs/introducing-param-2-embedding-model/",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays you to index and search private documents across English and Indian languages with Param 2 Embedding 1B.",
+    "Retrieval quality on client documents falls short, and you keep the setup as a public demo."
+   ],
+   "diagnostic_evidence": "A paid indexing pilot with searches the client accepts supports the first hypothesis. A test set where the right document misses the top results supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a GPU with at least 8 GB free and can judge search quality in the client languages.",
+     "test": "You index one real document set and grade fifty real questions before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Param 2 Embedding 1B runs on your GPU",
+    "Fifty graded questions pass on client documents",
+    "One client starts a paid indexing pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private search setup. Clients pass: move to Share and publish your graded question notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Param 2 Embedding 1B is a 1.42 billion parameter encoder released under Apache 2.0 on December 16, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "It covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free."
+    },
+    {
+     "type": "fact",
+     "text": "The 79.97 MTEB Indic score is BharatGen own evaluation, and retrieval alone and similarity score lower."
+    },
+    {
+     "type": "fact",
+     "text": "Serving requires trust remote code because the model has its own model type."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the page states no training data or training code release."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a GPU with at least 8 GB free and can judge search quality in the client languages."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Param 2 Embedding 1B on one 8 GB GPU and indexing one paying client document set."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Param 2 Embedding 1B is a 1.42 billion parameter encoder released under Apache 2.0 on December 16, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "It covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "The 79.97 MTEB Indic score is BharatGen own evaluation, and retrieval alone and similarity score lower.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "Serving requires trust remote code because the model has its own model type.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the page states no training data or training code release.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "You have a GPU with at least 8 GB free and can judge search quality in the client languages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Param 2 Embedding 1B on one 8 GB GPU and indexing one paying client document set.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    }
+   ]
+  },
+  {
+   "title": "Enter the NIA Start-Up Challenge by January 15 for a $24,000 cash finalist prize to build open AI for healthy aging",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 24000
+   },
+   "why": "The National Institute on Aging accepts submissions until January 15, 2027 for its 2027 Start-Up Challenge, with up to $994,000 in cash prizes in total. Up to 21 Stage 1 finalists each receive a $24,000 cash prize and a five month accelerator, and up to 7 Stage 2 winners each receive another $70,000. NIA names particular interest in artificial intelligence for early detection, risk prediction, personalized interventions, and rapid drug discovery for healthy aging. You must be 18 or older, a United States citizen or permanent resident to win money as an individual, and you must have formed or intend by November 1, 2027 to form a United States owned small business. You propose one aging or caregiving tool built on a fully open model people can inspect and run, and you keep confidential material out because NIA may publish submission material.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by January 15, 2027 by submitting one healthy aging idea built on a fully open model.",
+   "confidence": "high, based on the NIH challenge page for the January 15, 2027 deadline, the $24,000 finalist cash prize, and the eligibility rules",
+   "impacts": {
+    "Financial": "You chase a $24,000 cash finalist prize and a shot at another $70,000. You gain accelerator help toward a small business you own.",
+    "Social": "You build bridging ties with aging researchers, caregivers, and fellow founders. You meet mentors who know the SBIR path.",
+    "Health": "You work on tools that help older adults age in place. You keep your own build to one focused submission.",
+    "Moral": "You defend creating and distributing open source AI for care people can inspect. You refuse a black box where families need trust."
+   },
+   "sourced_from": "NIH 2027 NIA Start-Up Challenge page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nih.gov/node/23571",
+    "label": "NIH NIA Start-Up Challenge page"
+   },
+   "url": "https://niastartupchallenge.com",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "You submit by January 15, 2027 and NIA names you a Stage 1 finalist with the $24,000 cash prize.",
+    "NIA picks other finalists, and you keep the idea and the open model build for your own business."
+   ],
+   "diagnostic_evidence": "A finalist notice in May 2027 supports the first hypothesis. A finalist list without your name supports the second.",
+   "assumptions": [
+    {
+     "text": "You can form a United States owned small business by November 1, 2027 and you hold one healthy aging idea a fully open model can carry.",
+     "test": "You write the one page idea and name the fully open model before you submit.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "Your submission files by January 15, 2027",
+    "NIA announces Stage 1 finalists in May 2027",
+    "You form the small business"
+   ],
+   "reroute_if": "You reach the final: stay Exploit and use the accelerator. You miss the final: move to Share and publish the open build notes for other aging teams.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Submissions close January 15, 2027, and up to 21 Stage 1 finalists each receive a $24,000 cash prize."
+    },
+    {
+     "type": "fact",
+     "text": "Up to 7 Stage 2 winners each receive another $70,000 cash prize, from up to $994,000 in total cash prizes."
+    },
+    {
+     "type": "fact",
+     "text": "NIA names particular interest in artificial intelligence for early detection, risk prediction, personalized interventions, and rapid drug discovery."
+    },
+    {
+     "type": "fact",
+     "text": "An individual winner must be a United States citizen or permanent resident, 18 or older, with a United States owned small business formed or intended by November 1, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "You can form a United States owned small business by November 1, 2027 and you hold one healthy aging idea a fully open model can carry."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by January 15, 2027 by submitting one healthy aging idea built on a fully open model."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Submissions close January 15, 2027, and up to 21 Stage 1 finalists each receive a $24,000 cash prize.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH 2027 NIA Start-Up Challenge page"
+    },
+    {
+     "claim": "Up to 7 Stage 2 winners each receive another $70,000 cash prize, from up to $994,000 in total cash prizes.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH 2027 NIA Start-Up Challenge page"
+    },
+    {
+     "claim": "NIA names particular interest in artificial intelligence for early detection, risk prediction, personalized interventions, and rapid drug discovery.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH 2027 NIA Start-Up Challenge page"
+    },
+    {
+     "claim": "An individual winner must be a United States citizen or permanent resident, 18 or older, with a United States owned small business formed or intended by November 1, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH 2027 NIA Start-Up Challenge page"
+    },
+    {
+     "claim": "You can form a United States owned small business by November 1, 2027 and you hold one healthy aging idea a fully open model can carry.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by January 15, 2027 by submitting one healthy aging idea built on a fully open model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "NIH 2027 NIA Start-Up Challenge page"
+    }
+   ]
+  },
+  {
+   "title": "Build an open source scouting tool by January 12 for a $6,000 cash category prize from Cloud9 and JetBrains",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 6000
+   },
+   "why": "Cloud9 and JetBrains accept submissions until January 12, 2027 at 11:00 am Pacific Time. Each of three category winners receives $6,000 cash: VALORANT tactical scouting, League of Legends macro scouting and draft management, and an event mini game. Your code repository must be public and open source with a visible open source license file, and you must use at least one JetBrains tool. You build one scouting tool on a fully open model, publish the code under your open source license, and keep Riot content to original assets under Riot developer policies. The public repository is the point: coaches can read, run, and distribute your tool after judging ends.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by January 12, 2027 by shipping one public open source scouting tool with a JetBrains tool in the build.",
+   "confidence": "high, based on the official hackathon rules for the January 12, 2027 deadline, the $6,000 cash category prizes, and the public open source repository rule",
+   "impacts": {
+    "Financial": "You chase $6,000 cash for one category win. You keep a public tool you can sell support for after the contest.",
+    "Social": "You build bridging ties with coaches, analysts, and open source builders. You show your work where teams already gather.",
+    "Health": "You scope one small tool and protect your rest. You ship a demo, not a season long platform.",
+    "Moral": "You defend creating and distributing open source AI in public. You publish the license where every reader can see it."
+   },
+   "sourced_from": "Cloud9 x JetBrains hackathon official rules",
+   "evidence": {
+    "primary": true,
+    "url": "https://cloud9.devpost.com/rules",
+    "label": "hackathon official rules"
+   },
+   "url": "https://cloud9.devpost.com",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "You submit by January 12, 2027 and win one $6,000 cash category prize.",
+    "Judges pick other tools, and you keep the public open source scouting tool and its audience."
+   ],
+   "diagnostic_evidence": "A winner notice around February 8, 2027 supports the first hypothesis. A winner list without your tool supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one scouting tool with a JetBrains tool and publish it under an open source license by January 12, 2027.",
+     "test": "You name the category and the fully open model this week.",
+     "review_date": "2027-01-12"
+    }
+   ],
+   "indicators": [
+    "Your public repository carries a visible open source license",
+    "Your submission files by January 12, 2027",
+    "Winners announce around February 8, 2027"
+   ],
+   "reroute_if": "You win: stay Exploit and sell support for the public tool. You miss: move to Share and send the tool to coaching teams who can run it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Submissions close January 12, 2027 at 11:00 am Pacific Time."
+    },
+    {
+     "type": "fact",
+     "text": "Each of three category winners receives $6,000 cash."
+    },
+    {
+     "type": "fact",
+     "text": "The code repository must be public and open source with a visible open source license file."
+    },
+    {
+     "type": "fact",
+     "text": "You must use at least one JetBrains tool, and Riot inspired work must follow Riot developer policies with original assets."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one scouting tool with a JetBrains tool and publish it under an open source license by January 12, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by January 12, 2027 by shipping one public open source scouting tool with a JetBrains tool in the build."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Submissions close January 12, 2027 at 11:00 am Pacific Time.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cloud9 x JetBrains hackathon official rules"
+    },
+    {
+     "claim": "Each of three category winners receives $6,000 cash.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cloud9 x JetBrains hackathon official rules"
+    },
+    {
+     "claim": "The code repository must be public and open source with a visible open source license file.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cloud9 x JetBrains hackathon official rules"
+    },
+    {
+     "claim": "You must use at least one JetBrains tool, and Riot inspired work must follow Riot developer policies with original assets.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cloud9 x JetBrains hackathon official rules"
+    },
+    {
+     "claim": "You can build one scouting tool with a JetBrains tool and publish it under an open source license by January 12, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by January 12, 2027 by shipping one public open source scouting tool with a JetBrains tool in the build.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Cloud9 x JetBrains hackathon official rules"
+    }
+   ]
+  },
+  {
+   "title": "Do not build a hosted product on Ideogram 4.6 Dev weights: hosted use needs a separate agreement",
+   "decision": "Ignore",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Ideogram released 4.6 Dev on December 9, 2026: a 9.3 billion parameter image editing model that fits one 24 GB GPU in quantized form, with code under Apache-2.0. The weights sit under the Ideogram 4.6 Non-Commercial Model Agreement. Commercial use is allowed only while total annual revenue, including affiliates and any employer or client you build for, stays under US$1 million, and offering the model as an API or hosted service needs a separate agreement at any size. Derivatives, quantizations, and LoRAs carry the same limit. You skip the hosted build, use the Apache-2.0 code with weights you can sell, and watch for terms that let anyone distribute a hosted service.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a hosted Ideogram 4.6 Dev product and picking weights you can sell.",
+   "confidence": "high, based on the Ideogram 4.6 Dev page for the revenue cap, the hosted service rule, and the Apache-2.0 code license",
+   "impacts": {
+    "Financial": "You keep your money and time for an image path you can legally host and sell. You avoid a rebuild when a client crosses the revenue cap.",
+    "Social": "You build bridging ties by warning other builders about the hosted use rule. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "Ideogram 4.6 Dev model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://ideogram.ai/models/4.6-dev",
+    "label": "Ideogram 4.6 Dev page"
+   },
+   "url": "https://ideogram.ai/models/4.6-dev",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "Ideogram offers hosted terms anyone can take, and a hosted product becomes clean.",
+    "The weights stay under the non-commercial agreement, and hosted use keeps needing a separate deal."
+   ],
+   "diagnostic_evidence": "A public hosted use license supports the first hypothesis. The model page still naming the separate agreement supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell hosted image editing and can pick different weights for the paid path.",
+     "test": "You name one sellable image model before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Ideogram publishes public hosted use terms",
+    "The revenue cap lifts or drops",
+    "A fully open image editing model ships"
+   ],
+   "reroute_if": "Public hosted terms land: move to Exploit and build the hosted service. The agreement stays: stay Ignore and use only the Apache-2.0 code with sellable weights.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ideogram 4.6 Dev is a 9.3 billion parameter model released December 9, 2026, and quantized weights fit one 24 GB GPU."
+    },
+    {
+     "type": "fact",
+     "text": "The code is Apache-2.0 and the weights sit under the Ideogram 4.6 Non-Commercial Model Agreement."
+    },
+    {
+     "type": "fact",
+     "text": "Commercial use requires total annual revenue under US$1 million, including affiliates and any employer or client."
+    },
+    {
+     "type": "fact",
+     "text": "Offering the model as an API or hosted service needs a separate agreement."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell hosted image editing and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a hosted Ideogram 4.6 Dev product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ideogram 4.6 Dev is a 9.3 billion parameter model released December 9, 2026, and quantized weights fit one 24 GB GPU.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ideogram 4.6 Dev model page"
+    },
+    {
+     "claim": "The code is Apache-2.0 and the weights sit under the Ideogram 4.6 Non-Commercial Model Agreement.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ideogram 4.6 Dev model page"
+    },
+    {
+     "claim": "Commercial use requires total annual revenue under US$1 million, including affiliates and any employer or client.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ideogram 4.6 Dev model page"
+    },
+    {
+     "claim": "Offering the model as an API or hosted service needs a separate agreement.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ideogram 4.6 Dev model page"
+    },
+    {
+     "claim": "You were tempted to sell hosted image editing and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a hosted Ideogram 4.6 Dev product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Ideogram 4.6 Dev model page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
