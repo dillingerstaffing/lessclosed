@@ -26018,6 +26018,123 @@
      "source_name": "analyst judgment based on OSAIDefense policy tracker"
     }
    ]
+  },
+  {
+   "title": "Fork the Sakana Code harness, claim $10 in credits by January 31, and sell an auditable coding agent setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Sakana AI released Sakana Code on December 15, 2026. The Rust core engine and CLI sit on GitHub under Apache 2.0, so you read the control loop, tools, and sandbox policy before you trust them with client code. Sakana marks the core and CLI experimental, with no guaranteed support. The default Fugu Max v2 model is a closed hosted API with no published weights, and reporting says inputs may be used for training unless you opt out. You claim $10 in credits for sign-ins through January 31, 2027, test the harness on your own code, and sell a setup only after you swap the model client to a fully open model you control. The tradeoff is plain: you keep an auditable agent layer, and you maintain young code yourself.",
+   "likelihood": "Likely (about 70%) you can fork Sakana Code, claim the credits, and finish a tested coding agent setup this month.",
+   "confidence": "medium, based on the Sakana Code repository for the license and product status, with the credit terms from release reporting",
+   "impacts": {
+    "Financial": "You claim $10 in credits to test the harness, then you sell a coding agent setup built on code you can read and keep.",
+    "Social": "You show clients and peers an agent layer they can inspect line by line. You build a bonding tie with builders who audit their tools.",
+    "Health": "You test the harness on your own code first, in one sitting. You keep client deadlines calm because you set the support terms yourself.",
+    "Moral": "You defend the right to run and modify open source AI tooling. You refuse to sell a closed hosted model as private."
+   },
+   "sourced_from": "Sakana Code repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/SakanaAI/SakanaCode",
+    "label": "Sakana Code repository"
+   },
+   "url": "https://github.com/SakanaAI/SakanaCode",
+   "links": [
+    {
+     "label": "Read the Sakana Code product page",
+     "url": "https://sakana.ai/code"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The plugin and model client seams let you point your fork at a fully open model you control, and the setup sells as an auditable agent layer.",
+    "The harness stays tied to Sakana hosted models, so the fork serves only as a readable reference and the hosted default stays closed."
+   ],
+   "diagnostic_evidence": "A working session in your fork against a fully open model you control supports the first hypothesis. A model client that only accepts Sakana hosted endpoints supports the second.",
+   "assumptions": [
+    {
+     "text": "You can swap the model client in your fork to a fully open model you control.",
+     "test": "You run one real coding task in your fork against a fully open model before you quote a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Sakana ships a stable release of the core and CLI",
+    "The credit offer reaches the 5,000 account cap",
+    "Sakana documents a local or third party model endpoint",
+    "Fugu Max v2 weights or training data are published"
+   ],
+   "reroute_if": "Your fork runs a fully open model you control: stay Exploit and sell the setup. The model client only accepts Sakana hosted endpoints: move to Ensure and sell nothing private until you finish the swap. Sakana closes the harness source: move to Ignore and keep your fork.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Sakana AI released Sakana Code on December 15, 2026, with the Rust core and CLI on GitHub under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "Sakana marks the Sakana Code core and CLI as experimental software with no guaranteed support or fixed release schedule."
+    },
+    {
+     "type": "fact",
+     "text": "The default Fugu Max v2 model is a closed hosted API with no published weights."
+    },
+    {
+     "type": "fact",
+     "text": "Sakana offers $10 in credits per account for sign-ins through January 31, 2027, limited to the first 5,000 accounts."
+    },
+    {
+     "type": "assumption",
+     "text": "You can swap the model client in your fork to a fully open model you control."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can fork Sakana Code, claim the credits, and finish a tested coding agent setup this month."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Sakana AI released Sakana Code on December 15, 2026, with the Rust core and CLI on GitHub under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sakana Code repository on GitHub"
+    },
+    {
+     "claim": "Sakana marks the Sakana Code core and CLI as experimental software with no guaranteed support or fixed release schedule.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sakana Code repository README"
+    },
+    {
+     "claim": "The default Fugu Max v2 model is a closed hosted API with no published weights.",
+     "source": "B",
+     "information": "2",
+     "source_name": "release reporting checked against the Sakana Code repository"
+    },
+    {
+     "claim": "Sakana offers $10 in credits per account for sign-ins through January 31, 2027, limited to the first 5,000 accounts.",
+     "source": "B",
+     "information": "2",
+     "source_name": "release reporting on the Sakana credit offer"
+    },
+    {
+     "claim": "You can swap the model client in your fork to a fully open model you control.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can fork Sakana Code, claim the credits, and finish a tested coding agent setup this month.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Sakana Code repository"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 10
+   }
   }
  ],
  "capital_definitions": {
