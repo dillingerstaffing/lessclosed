@@ -9079,6 +9079,668 @@
     }
    ],
    "openness": "both"
+  },
+  {
+   "title": "Oppose California SB 8 unless it protects people who release open source agents",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "California SB 8, introduced December 7, 2026, orders a developer of an agentic AI to ensure the agent names itself at first contact, never records or transcribes a person without express prior consent, carries an emergency shutdown, encrypts personal information, defends against prompt injection, and presents a unique identifier linked to its principal. The bill never defines agentic AI, and it carries no open source carve-out in the introduced text. A large online platform, an operating system provider, or a covered business must not host, provide access to, or sell or disseminate an agent that misses any duty, so a platform can drop an open agent a small developer released. It is an urgency statute, so it takes effect at once if enacted. You act through the OSAIDefense state campaign and ask your state legislators to protect people who publish open source agents, with duties on the person who runs an agent for others.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your state legislators through the OSAIDefense state campaign.",
+   "confidence": "high, based on the introduced SB 8 text on the California Legislative Information site for the duties, the missing definition, and the urgency clause",
+   "impacts": {
+    "Financial": "You keep selling work built on open agents without building a compliance layer for every release. You spend your budget on the product instead of on identifier and shutdown plumbing a platform demands.",
+    "Social": "You stand with other open agent builders who read the same bill text. You build a bonding tie with peers who will warn you when a platform drops an agent.",
+    "Health": "You settle your position in one short message this month. You keep your evenings free from bill news while the session opens.",
+    "Moral": "You defend publishing open source agents that anyone can inspect and run. You stand for duties on the person who deploys an agent, not on the person who shares the code."
+   },
+   "sourced_from": "California SB 8 introduced text, California Legislative Information",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB8",
+    "label": "California SB 8 introduced text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-8",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill gains an open source carve-out or a deployer duty in committee, and open agents stay distributable.",
+    "The bill passes as written, and platforms drop open agents that cannot present a principal identifier."
+   ],
+   "diagnostic_evidence": "An amendment naming open source publication supports the first hypothesis. A platform delisting notice citing SB 8 supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, release, or sell work using open source agents a platform could host or drop.",
+     "test": "You name one open agent you use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 8 gets a committee hearing date",
+    "An amendment adds an open source carve-out",
+    "OSAIDefense adds SB 8 to its tracker"
+   ],
+   "reroute_if": "An open source carve-out lands: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your California state legislators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI agents. SB 8 orders every agent developer to add notice, consent, shutdown, encryption, prompt injection defense, and a principal identifier, and it bars platforms from hosting an agent that misses a duty. The bill never defines agentic AI and carries no open source carve-out, so a platform could drop an open agent I publish. Please protect people who release open source agents, and put the duties on the person who runs an agent for others. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. SB 8 could make platforms drop open agents because the bill sets duties for developers and never protects open source release. Please add that protection. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SB 8 requires an agentic AI developer to ensure notice, consent before recording or transcribing, an emergency shutdown, encryption, prompt injection defense, and a unique identifier linked to the agent principal."
+    },
+    {
+     "type": "fact",
+     "text": "The introduced text does not define agentic AI and carries no open source carve-out."
+    },
+    {
+     "type": "fact",
+     "text": "A large online platform, operating system provider, or covered business must not host, provide access to, or sell or disseminate a noncomplying agent, and the bill is an urgency statute."
+    },
+    {
+     "type": "judgment",
+     "text": "A platform can drop an open agent a small developer released, so the hosting bar reaches open source distribution."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, release, or sell work using open source agents a platform could host or drop."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your state legislators through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SB 8 requires an agentic AI developer to ensure notice, consent before recording or transcribing, an emergency shutdown, encryption, prompt injection defense, and a unique identifier linked to the agent principal.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California SB 8 introduced text"
+    },
+    {
+     "claim": "The introduced text does not define agentic AI and carries no open source carve-out.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California SB 8 introduced text"
+    },
+    {
+     "claim": "A large online platform, operating system provider, or covered business must not host, provide access to, or sell or disseminate a noncomplying agent, and the bill is an urgency statute.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California SB 8 introduced text"
+    },
+    {
+     "claim": "A platform can drop an open agent a small developer released, so the hosting bar reaches open source distribution.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SB 8 hosting bar"
+    },
+    {
+     "claim": "You build, release, or sell work using open source agents a platform could host or drop.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your state legislators through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSAIDefense state campaign page"
+    }
+   ]
+  },
+  {
+   "title": "Oppose New Jersey A5864 unless its open source release protection is kept and widened",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "New Jersey A5864, the Frontier AI Safety Act, covers a frontier model trained with more than 10^25 operations. Deploy means making a frontier model available to a third party for use, modification, copying, or combination with other software, which is exactly what an open release does. The bill defines open source release as weights made public under a license granting everyone rights to access, use, modify, and redistribute without a fee or discrimination. One clause says nothing in that section requires emergency measures for a copy distributed in an open source release and no longer in the developer possession. That clause is worth defending, and it is narrow: it covers one section, while transparency reports, incident reports, and examiner duties still hang over a release. You act through the OSAIDefense state campaign and ask your New Jersey legislators to keep the clause and widen it across the bill.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your New Jersey legislators through the OSAIDefense state campaign.",
+   "confidence": "high, based on the introduced A5864 text on the New Jersey Legislature site for the deploy definition, the open source release definition, and the narrow clause",
+   "impacts": {
+    "Financial": "You keep downloading and selling work built on open frontier weights released under a clear clause. You spend your budget on building instead of tracking which section still reaches a release.",
+    "Social": "You stand with other open builders who can point to a clause worth copying. You build a bonding tie with peers who track state bills clause by clause.",
+    "Health": "You settle your position in one short message this month. You keep your evenings free from bill news while the committee reads the text.",
+    "Moral": "You defend a law that names open source release and protects it in writing. You stand for widening that protection instead of trading it away in amendment."
+   },
+   "sourced_from": "New Jersey A5864 introduced text, New Jersey Legislature",
+   "evidence": {
+    "primary": true,
+    "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5864_I1.HTM",
+    "label": "New Jersey A5864 introduced text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-jersey-a5864",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The open source release clause survives and widens, and New Jersey becomes a model clause other states copy.",
+    "The clause shrinks or dies in amendment, and deploy duties hang over every open frontier release."
+   ],
+   "diagnostic_evidence": "An amendment extending the clause to the whole act supports the first hypothesis. An amendment deleting the clause supports the second.",
+   "assumptions": [
+    {
+     "text": "You download, build on, or sell work using open frontier weights, or you live or sell in New Jersey.",
+     "test": "You name one open model you use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "A5864 gets a committee vote",
+    "An amendment touches the open source release clause",
+    "OSAIDefense adds A5864 to its tracker"
+   ],
+   "reroute_if": "The clause widens across the bill: move to Share and send the clause to builders in other states. The clause is deleted: stay Ensure and oppose the bill through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your New Jersey state legislators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. A5864 defines deploy to include making a model available for use, modification, and copying, which is what an open release does. The bill also defines open source release and protects a released copy in one section. Please keep that protection and widen it across the whole bill, so a person who releases weights openly owes no emergency measures, reports, or examiner duties for copies others run. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. A5864 protects an open source release in one section. Please keep that protection and make it cover the whole bill. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "A5864 covers a frontier model trained with more than 10^25 operations, and deploy means making it available to a third party for use, modification, copying, or combination with other software."
+    },
+    {
+     "type": "fact",
+     "text": "The bill defines open source release as weights made public under a license granting everyone rights to access, use, modify, and redistribute without a fee or discrimination."
+    },
+    {
+     "type": "fact",
+     "text": "One clause says nothing in that section requires emergency measures for a copy distributed in an open source release and no longer in the developer possession."
+    },
+    {
+     "type": "judgment",
+     "text": "The clause is narrow because it covers one section while report and examiner duties still hang over a release."
+    },
+    {
+     "type": "assumption",
+     "text": "You download, build on, or sell work using open frontier weights, or you live or sell in New Jersey."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your New Jersey legislators through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "A5864 covers a frontier model trained with more than 10^25 operations, and deploy means making it available to a third party for use, modification, copying, or combination with other software.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New Jersey A5864 introduced text"
+    },
+    {
+     "claim": "The bill defines open source release as weights made public under a license granting everyone rights to access, use, modify, and redistribute without a fee or discrimination.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New Jersey A5864 introduced text"
+    },
+    {
+     "claim": "One clause says nothing in that section requires emergency measures for a copy distributed in an open source release and no longer in the developer possession.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New Jersey A5864 introduced text"
+    },
+    {
+     "claim": "The clause is narrow because it covers one section while report and examiner duties still hang over a release.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the A5864 section structure"
+    },
+    {
+     "claim": "You download, build on, or sell work using open frontier weights, or you live or sell in New Jersey.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your New Jersey legislators through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSAIDefense state campaign page"
+    }
+   ]
+  },
+  {
+   "title": "Run Cohere Transcribe 2 on your own machine and sell private transcripts with word timestamps",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling. It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution in the same pass, and aligns a transcript you already hold. The training data and a rebuild recipe are not on the card, so this is open weights, a subset of open source, not fully open source. No fully open source speech model on this board matches the package at this size, and that is the plain reason for the pick. You run it on your own machine through Transformers, so client audio never leaves the building, and you sell private transcription with word timestamps to law firms, clinics, and podcasters who cannot upload audio.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter, because the model runs on modest hardware and you still need a first buyer with private audio.",
+   "confidence": "high, based on the Cohere Transcribe 2 model card for the Apache 2.0 license, 14 languages, word timestamps, and the Nano sibling",
+   "impacts": {
+    "Financial": "You sell private transcription runs and support, and the buyer pays no per minute model fee. You keep the pipeline skill and the customer relationship for the next archive.",
+    "Social": "You join builders who run speech models on their own hardware. You build a bridging tie to firms that share what private transcription is worth to them.",
+    "Health": "You keep clinic and counsel audio on local hardware instead of a hosted service. You finish a transcript batch in one sitting and keep your evening free.",
+    "Moral": "You defend using and distributing AI you can inspect where it touches private speech. You stand for a buyer who can read the code that hears their recordings."
+   },
+   "sourced_from": "Cohere Transcribe 2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "label": "Cohere Transcribe 2 model card"
+   },
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your transcripts with word timestamps match what a buyer team checks by ear, and the buyer pays for repeat batches.",
+    "The buyer needs speaker labels or a language outside the 14, and the work stays a demo."
+   ],
+   "diagnostic_evidence": "A buyer comparing your timestamps against a hand checked minute supports the first hypothesis. A buyer asking for diarization the card does not claim supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a machine that runs a 2B model and can reach one buyer with audio that cannot leave their building.",
+     "test": "You name the machine and the first buyer before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The weights download and transcribe a sample file on your machine",
+    "A buyer sends a first private audio batch",
+    "A buyer pays for a second batch"
+   ],
+   "reroute_if": "A fully open source speech model ships with rebuildable data and code: move to that model and keep the pipeline. No buyer appears this quarter: move to Share and publish your setup notes and limits.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling."
+    },
+    {
+     "type": "fact",
+     "text": "It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution, and aligns an existing transcript."
+    },
+    {
+     "type": "fact",
+     "text": "The training data and a rebuild recipe are not on the card, so it is open weights, a subset of open source, not fully open source."
+    },
+    {
+     "type": "judgment",
+     "text": "No fully open source speech model on this board matches the package at this size, so open weights is the buildable pick."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a machine that runs a 2B model and can reach one buyer with audio that cannot leave their building."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter, because the model runs on modest hardware and you still need a first buyer with private audio."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cohere Transcribe 2 model card"
+    },
+    {
+     "claim": "It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution, and aligns an existing transcript.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cohere Transcribe 2 model card"
+    },
+    {
+     "claim": "The training data and a rebuild recipe are not on the card, so it is open weights, a subset of open source, not fully open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Cohere Transcribe 2 model card"
+    },
+    {
+     "claim": "No fully open source speech model on this board matches the package at this size, so open weights is the buildable pick.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the board model rows"
+    },
+    {
+     "claim": "You have a machine that runs a 2B model and can reach one buyer with audio that cannot leave their building.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter, because the model runs on modest hardware and you still need a first buyer with private audio.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cohere Transcribe 2 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Granite Docling V2 on your own machine and sell private PDF to structured data conversion",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "IBM Granite Docling V2 2B converts a page image into structured markup with headings, lists, tables with merged and header cells, formulas, code, and pictures with captions, and the open Docling toolkit exports the result to Markdown, HTML, or JSON. The card releases it under Apache 2.0, and a 500M sibling covers smaller machines. The checkpoint needs about 6 GB in bfloat16 or about 4 GB as an 8 bit copy, and it runs in Transformers, vLLM, and MLX on Apple silicon. Training data for a rebuild is not on the card, so this is open weights plus an open toolkit, a subset of open source, not fully open source. A general fully open chat model loses table and layout structure that this specialist emits natively, and that is the plain reason for the pick. You sell private conversion of scanned PDFs, invoices, and forms to accountants, law offices, and clinics that cannot upload their archives.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter, because the model fits a modest machine and you still need a first buyer with a paper archive.",
+   "confidence": "high, based on the Granite Docling V2 model card for the Apache 2.0 license, structured output, memory floor, and runtimes",
+   "impacts": {
+    "Financial": "You sell private conversion batches and support, and the buyer pays no per page model fee. You keep the pipeline skill and the customer relationship for the next archive.",
+    "Social": "You join builders who run document models on their own hardware. You build a bridging tie to back offices that share what a clean table export saves them.",
+    "Health": "You keep clinic and counsel documents on local hardware instead of a hosted service. You finish a conversion batch in one sitting and keep your evening free.",
+    "Moral": "You defend using and distributing AI you can inspect where it reads private records. You stand for a buyer who can read the code that parses their files."
+   },
+   "sourced_from": "Granite Docling V2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "label": "Granite Docling V2 model card"
+   },
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your tables and layout survive the buyer spot check, and the buyer pays for repeat archives.",
+    "The buyer scans are too rough or handwritten, and cleanup eats the margin."
+   ],
+   "diagnostic_evidence": "A buyer comparing your JSON tables against the paper original supports the first hypothesis. A buyer asking you to hand fix every page supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a machine with about 6 GB free for the checkpoint and can reach one buyer with documents that cannot be uploaded.",
+     "test": "You name the machine and the first buyer before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The weights download and convert a sample page on your machine",
+    "A buyer sends a first private document batch",
+    "A buyer pays for a second archive"
+   ],
+   "reroute_if": "A fully open source document model ships with rebuildable data and code: move to that model and keep the pipeline. No buyer appears this quarter: move to Share and publish your setup notes and limits.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Granite Docling V2 2B converts a page image into structured markup with tables, formulas, layout, and picture captions, exported to Markdown, HTML, or JSON."
+    },
+    {
+     "type": "fact",
+     "text": "The card releases it under Apache 2.0, the checkpoint needs about 6 GB in bfloat16 or about 4 GB at 8 bit, and it runs in Transformers, vLLM, and MLX."
+    },
+    {
+     "type": "fact",
+     "text": "Training data for a rebuild is not on the card, so it is open weights plus an open toolkit, a subset of open source, not fully open source."
+    },
+    {
+     "type": "judgment",
+     "text": "A general fully open chat model loses table and layout structure this specialist emits natively, so open weights is the buildable pick."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a machine with about 6 GB free for the checkpoint and can reach one buyer with documents that cannot be uploaded."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter, because the model fits a modest machine and you still need a first buyer with a paper archive."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Granite Docling V2 2B converts a page image into structured markup with tables, formulas, layout, and picture captions, exported to Markdown, HTML, or JSON.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Granite Docling V2 model card"
+    },
+    {
+     "claim": "The card releases it under Apache 2.0, the checkpoint needs about 6 GB in bfloat16 or about 4 GB at 8 bit, and it runs in Transformers, vLLM, and MLX.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Granite Docling V2 model card"
+    },
+    {
+     "claim": "Training data for a rebuild is not on the card, so it is open weights plus an open toolkit, a subset of open source, not fully open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Granite Docling V2 model card"
+    },
+    {
+     "claim": "A general fully open chat model loses table and layout structure this specialist emits natively, so open weights is the buildable pick.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Granite Docling V2 model card"
+    },
+    {
+     "claim": "You have a machine with about 6 GB free for the checkpoint and can reach one buyer with documents that cannot be uploaded.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter, because the model fits a modest machine and you still need a first buyer with a paper archive.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Granite Docling V2 model card"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for $1,000 in Runpod GPU credits to train a fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Runpod pays startup GPU credits by funding tier: Starter companies that raised under $1M get $1,000, and portfolio companies of a VC Runpod has vetted, raised under $5M get $5,000. Credits cover Pods, Serverless, Clusters, and Storage, expire one year after issue, and arrive as a code by email for Starter. Runpod reviews your company email, website, workload, and funding, and existing customers cannot take the free Starter or Venture credits. You apply with a short form and no Runpod account, then spend the credits training or fine-tuning a fully open source model whose weights you keep and can redistribute. The credits buy rented GPUs, so the open part is the model you train and own, not the platform.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by applying for Starter credits with a real workload named on the form.",
+   "confidence": "high, based on the Runpod Startup Program page for tier amounts, expiry, review items, and the existing customer limit",
+   "impacts": {
+    "Financial": "You train on $1,000 of rented GPUs and keep the weights you produce. You spend your own budget on data and time instead of the first GPU bill.",
+    "Social": "You join builders who train open models on rented pods. You build a bridging tie to peers who share which pod sizes actually finish a run.",
+    "Health": "You run the training job on rented hardware while your own machine stays free. You check the run in short sittings and keep your evenings for sleep.",
+    "Moral": "You defend creating open source AI with weights anyone can inspect and redistribute. You stand for owning the model instead of renting access to a closed one."
+   },
+   "sourced_from": "Runpod Startup Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.runpod.io/startup-program",
+    "label": "Runpod Startup Program page"
+   },
+   "url": "https://www.runpod.io/startup-program",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Runpod approves your Starter application and the credit code lands by email.",
+    "Runpod passes because your company presence or workload reads too thin on the form."
+   ],
+   "diagnostic_evidence": "A credit code email supports the first hypothesis. A rejection naming company presence supports the second.",
+   "assumptions": [
+    {
+     "text": "You run a real company with a business email, a live website, and a near-term GPU workload, and you are not an existing Runpod customer.",
+     "test": "You name the company site and the training run before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Runpod replies to your application",
+    "A credit code arrives by email",
+    "Your first training run finishes on credits"
+   ],
+   "reroute_if": "Runpod declines you: move to Share and send the program page to a startup that fits. Credits land and the run finishes: stay Exploit and publish the weights you trained.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Starter companies that raised under $1M get $1,000 in credits, and verified VC portfolio companies that raised under $5M get $5,000."
+    },
+    {
+     "type": "fact",
+     "text": "Credits cover Pods, Serverless, Clusters, and Storage, expire one year after issue, and existing customers cannot take the free Starter or Venture credits."
+    },
+    {
+     "type": "fact",
+     "text": "You apply with a short form and no Runpod account, and Runpod reviews company email, website, workload, and funding."
+    },
+    {
+     "type": "judgment",
+     "text": "Spending the credits on a fully open source model leaves you owning weights you can redistribute after the credits end."
+    },
+    {
+     "type": "assumption",
+     "text": "You run a real company with a business email, a live website, and a near-term GPU workload, and you are not an existing Runpod customer."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by applying for Starter credits with a real workload named on the form."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Starter companies that raised under $1M get $1,000 in credits, and verified VC portfolio companies that raised under $5M get $5,000.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Runpod Startup Program page"
+    },
+    {
+     "claim": "Credits cover Pods, Serverless, Clusters, and Storage, expire one year after issue, and existing customers cannot take the free Starter or Venture credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Runpod Startup Program page"
+    },
+    {
+     "claim": "You apply with a short form and no Runpod account, and Runpod reviews company email, website, workload, and funding.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Runpod Startup Program page"
+    },
+    {
+     "claim": "Spending the credits on a fully open source model leaves you owning weights you can redistribute after the credits end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Runpod Startup Program page"
+    },
+    {
+     "claim": "You run a real company with a business email, a live website, and a near-term GPU workload, and you are not an existing Runpod customer.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by applying for Starter credits with a real workload named on the form.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Runpod Startup Program page"
+    }
+   ]
+  },
+  {
+   "title": "Send this EuroHPC Fast Lane call to an industry team in Europe: up to 50,000 GPU hours",
+   "decision": "Share",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "EuroHPC AI Factories Fast Lane access gives industry users who know HPC up to 50,000 GPU hours for one to three months on a single system, with access within four working days and expert support from the selected AI Factory. Allocations run first in, first out, and several named systems are currently unavailable for Fast Lane due to high demand. Academia and public sector users belong in the AI for Science mode instead. You send the call to an industry team in Europe that can train or fine-tune a fully open source model on a public supercomputer and keep the weights for everyone to inspect and redistribute.",
+   "likelihood": "Likely (about 70%) you can complete the Share step today by sending the Fast Lane page to one industry team in Europe.",
+   "confidence": "high, based on the EuroHPC Fast Lane access page for the GPU hour cap, the four working day access, and the unavailable systems",
+   "impacts": {
+    "Financial": "You help a team train on public supercomputer time instead of a cloud bill. You earn credit with a team that may hire or partner with you later.",
+    "Social": "You build a bridging tie to a European team working on open models. You join the people who pass real compute calls to each other.",
+    "Health": "You send one link in one short sitting today. You keep your evening free while the team writes its application.",
+    "Moral": "You defend creating open source AI on public machines with weights everyone can inspect. You stand for compute that leaves an open model behind."
+   },
+   "sourced_from": "EuroHPC Fast Lane access page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en",
+    "label": "EuroHPC Fast Lane access page"
+   },
+   "url": "https://www.eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "The team you send it to applies and lands an allocation on an available system.",
+    "Every system that fits the team is unavailable, and the team waits for capacity."
+   ],
+   "diagnostic_evidence": "The team naming an available system in its application supports the first hypothesis. A reply naming only unavailable systems supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one industry team in Europe with HPC experience and a model worth training.",
+     "test": "You name the team before you send the link.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The team replies that it will apply",
+    "EuroHPC grants an allocation",
+    "The team publishes weights from the run"
+   ],
+   "reroute_if": "The team lands an allocation and publishes weights: stay Share and send the release to other builders. No team you know fits: move to Ignore and stop tracking the call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fast Lane gives industry users who know HPC up to 50,000 GPU hours for one to three months on a single system, with access within four working days."
+    },
+    {
+     "type": "fact",
+     "text": "Allocations run first in, first out, several named systems are currently unavailable for Fast Lane, and academia belongs in the AI for Science mode."
+    },
+    {
+     "type": "judgment",
+     "text": "A team that trains a fully open source model on this time leaves weights everyone can inspect and redistribute."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one industry team in Europe with HPC experience and a model worth training."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step today by sending the Fast Lane page to one industry team in Europe."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fast Lane gives industry users who know HPC up to 50,000 GPU hours for one to three months on a single system, with access within four working days.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EuroHPC Fast Lane access page"
+    },
+    {
+     "claim": "Allocations run first in, first out, several named systems are currently unavailable for Fast Lane, and academia belongs in the AI for Science mode.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EuroHPC Fast Lane access page"
+    },
+    {
+     "claim": "A team that trains a fully open source model on this time leaves weights everyone can inspect and redistribute.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the EuroHPC Fast Lane access page"
+    },
+    {
+     "claim": "You know one industry team in Europe with HPC experience and a model worth training.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step today by sending the Fast Lane page to one industry team in Europe.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the EuroHPC Fast Lane access page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
