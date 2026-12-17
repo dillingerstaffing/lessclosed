@@ -24583,6 +24583,541 @@
      "source_name": "analyst judgment based on the OSTIF audit team open call page"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Run Caramel-2 on a client Mac and sell offline English voiceovers",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "Caramel-2 is a 1.1 billion parameter text-to-speech model with two English voices, one female and one male. The model is about 2.4 GB and runs offline on a Mac with Apple Silicon. The weights and the inference code ship under Apache 2.0, and the card says you can sell things made with it. No training data or training code ships, so Caramel-2 is open weights, not fully open source you can rebuild. The card says long replies cause most mistakes and numbers get about one in ten wrong. You split scripts into short lines, write numbers as words, and listen to every line before you deliver. You sell private narration and app voice work to clients who cannot send scripts to a cloud voice service.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running Caramel-2 on one Mac and delivering one checked voiceover.",
+   "confidence": "medium, based on the Caramel-2 model card for the size, voices, limits, and Apache 2.0 license, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell offline voiceovers to clients who keep scripts on their own machines. You keep the setup, so you price the next script from work you already did.",
+    "Social": "You show checked voice samples to app builders who need private narration. You build a bonding tie with peers who run voice models locally.",
+    "Health": "You run the model on your own Mac and keep client scripts at home. You finish short checked lines in one sitting instead of booking studio time.",
+    "Moral": "You tell each client plainly that Caramel-2 is open weights, not fully open source. You defend open distribution by using a model anyone can download and inspect."
+   },
+   "sourced_from": "Caramel-2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/naklecha/caramel-2",
+    "label": "model card"
+   },
+   "url": "https://github.com/naklecha/caramel-2",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Clients pay for private offline narration with short checked lines.",
+    "Clients pick cloud voices with more voices and languages, and offline privacy does not move them."
+   ],
+   "diagnostic_evidence": "A paid voiceover delivered from a local Mac supports the first hypothesis. Refusals naming voice choice support the second.",
+   "assumptions": [
+    {
+     "text": "You have a Mac with Apple Silicon or a client who does.",
+     "test": "You name the Mac and run one short line before you quote a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Caramel-2 weights stay downloadable under Apache 2.0",
+    "A client accepts a checked sample line",
+    "Training data or training code ships"
+   ],
+   "reroute_if": "Training data and training code ship: stay Exploit and call it fully open source. Clients refuse the two voices: move to Share and send the model to Mac owners. The license tightens: move to Ignore for paid work.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Caramel-2 is a 1.1 billion parameter text-to-speech model with two English voices and about 2.4 GB of weights."
+    },
+    {
+     "type": "fact",
+     "text": "Caramel-2 runs offline on a Mac with Apple Silicon under Apache 2.0, and the card says you can sell things made with it."
+    },
+    {
+     "type": "fact",
+     "text": "The card says long replies cause most mistakes and numbers get about one in ten wrong."
+    },
+    {
+     "type": "judgment",
+     "text": "Short checked lines make Caramel-2 sellable for private narration despite the number and length limits."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a Mac with Apple Silicon or a client who does."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running Caramel-2 on one Mac and delivering one checked voiceover."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Caramel-2 is a 1.1 billion parameter text-to-speech model with two English voices and about 2.4 GB of weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Caramel-2 model card"
+    },
+    {
+     "claim": "Caramel-2 runs offline on a Mac with Apple Silicon under Apache 2.0, and the card says you can sell things made with it.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Caramel-2 model card"
+    },
+    {
+     "claim": "The card says long replies cause most mistakes and numbers get about one in ten wrong.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Caramel-2 model card"
+    },
+    {
+     "claim": "Short checked lines make Caramel-2 sellable for private narration despite the number and length limits.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Caramel-2 model card"
+    },
+    {
+     "claim": "You have a Mac with Apple Silicon or a client who does.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running Caramel-2 on one Mac and delivering one checked voiceover.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Caramel-2 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Sell private live interpretation setup with LIVoice-Simul-4B outside the European Union",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "LIVoice-Simul-4B does streaming speech-to-speech translation between Chinese, English, Japanese, and Korean. The merged weights are about 14 GB in one directory. The weights carry Apache 2.0, and the license file says the model is not intended for use within the European Union. The download is gated, so you request access first. No training data ships, so this is open weights, not fully open source you can rebuild. One BF16 NVIDIA GPU serves one real-time session. You sell on-premise meeting interpretation to a cross-border team that cannot send meeting audio to a cloud service. You check translations by hand before anyone acts on them in a high-stakes meeting.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by winning gated access and running one live session on your own GPU.",
+   "confidence": "medium, based on the LIVoice-Simul-4B model card for the languages, size, gated download, and European Union restriction, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell private interpretation setup to teams that keep meeting audio local. You keep the server setup, so you price the next team from work you already did.",
+    "Social": "You meet cross-border teams who need Chinese, English, Japanese, or Korean interpretation. You build a bridging tie between teams that cannot share a cloud service.",
+    "Health": "You run one bounded session on your own GPU and check the output yourself. You keep your own meeting audio at home while you test.",
+    "Moral": "You tell each client plainly that the model is open weights and not for European Union use. You defend open distribution by running weights anyone approved can download."
+   },
+   "sourced_from": "LIVoice-Simul-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+    "label": "model card"
+   },
+   "url": "https://github.com/Tencent/LIVoice-Simul",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A cross-border team pays for private interpretation that keeps audio local.",
+    "Gated access, four languages, or translation errors keep teams on cloud interpreters."
+   ],
+   "diagnostic_evidence": "A paid on-premise session supports the first hypothesis. A refused access request or failed accuracy check supports the second.",
+   "assumptions": [
+    {
+     "text": "You serve clients outside the European Union in the four supported languages.",
+     "test": "You name one client team and its language pair before you request access.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Gated access is granted",
+    "The European Union restriction stays in the license file",
+    "More languages ship in the weights"
+   ],
+   "reroute_if": "Access stays gated with no reply: move to Share and send the card to teams who can wait. The restriction lifts and training data ships: stay Exploit with wider reach. Translation checks fail on client speech: move to Ignore for paid meetings.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LIVoice-Simul-4B translates speech between Chinese, English, Japanese, and Korean in ten directions."
+    },
+    {
+     "type": "fact",
+     "text": "The merged weights are about 14 GB, the download is gated, and one BF16 NVIDIA GPU serves one real-time session."
+    },
+    {
+     "type": "fact",
+     "text": "The weights carry Apache 2.0 and the license file says the model is not intended for use within the European Union."
+    },
+    {
+     "type": "judgment",
+     "text": "Private audio is the selling point that can carry a four-language open weights interpreter."
+    },
+    {
+     "type": "assumption",
+     "text": "You serve clients outside the European Union in the four supported languages."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by winning gated access and running one live session on your own GPU."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LIVoice-Simul-4B translates speech between Chinese, English, Japanese, and Korean in ten directions.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "The merged weights are about 14 GB, the download is gated, and one BF16 NVIDIA GPU serves one real-time session.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "The weights carry Apache 2.0 and the license file says the model is not intended for use within the European Union.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "Private audio is the selling point that can carry a four-language open weights interpreter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "You serve clients outside the European Union in the four supported languages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by winning gated access and running one live session on your own GPU.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on LIVoice-Simul-4B model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Install OpenAgentCore on client machines and sell persistent sandboxed agent sessions",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "OpenAgentCore is an open source implementation of managed agents under the MIT license. You define an agent once and run it in long sessions that call tools inside a sandbox of its own. The sessions run on your machines with your models, not in a vendor cloud. You install it on Linux with Docker, connect a model, create an agent, and send the first message. The tradeoff is youth: the project ships fast, so you pin one release and test session recovery before you charge a client. You sell managed agent setup to a small business that wants long agent sessions with its own data and its own model choice.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by installing OpenAgentCore and running one long sandboxed session for a client.",
+   "confidence": "medium, based on the OpenAgentCore repository for the MIT license, sandbox sessions, and Docker install, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell managed agent setup that runs on client machines with client models. You keep the install playbook, so you price the next client from work you already did.",
+    "Social": "You show a running sandboxed session to builders who refuse vendor clouds. You build a bonding tie with peers who run agents on their own machines.",
+    "Health": "You test recovery in one bounded install instead of babysitting a cloud console. You keep client data on machines you control while you work.",
+    "Moral": "You give clients agent infrastructure they can read, change, and keep. You defend the right to run open source AI without a vendor account."
+   },
+   "sourced_from": "OpenAgentCore repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/MiniMax-AI/OpenAgentCore",
+    "label": "repository"
+   },
+   "url": "https://openagentcore.dev/",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A small business pays for sandboxed agent sessions on its own machines.",
+    "Fast version churn or recovery gaps keep clients on hosted agent services."
+   ],
+   "diagnostic_evidence": "A paid install with a recovered session supports the first hypothesis. A failed recovery test supports the second.",
+   "assumptions": [
+    {
+     "text": "You run Linux with Docker and a model you can connect.",
+     "test": "You install one pinned release and kill one session before you quote a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "New releases keep the MIT license",
+    "Session recovery survives a restart in your test",
+    "A client accepts a sandboxed session demo"
+   ],
+   "reroute_if": "Recovery fails in your test: move to Ensure and wait for a steadier release. A client pays for the install: stay Exploit and sell the playbook again. The license tightens: move to Ignore for new installs.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenAgentCore runs agents in long sessions that call tools inside a sandbox of their own, on your machines and with your models."
+    },
+    {
+     "type": "fact",
+     "text": "OpenAgentCore carries the MIT license and installs on Linux with Docker."
+    },
+    {
+     "type": "fact",
+     "text": "The quickstart connects a model, creates an agent, and sends the first message from a console."
+    },
+    {
+     "type": "judgment",
+     "text": "Sandboxed sessions on client machines are a sellable setup a small operator can own."
+    },
+    {
+     "type": "assumption",
+     "text": "You run Linux with Docker and a model you can connect."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by installing OpenAgentCore and running one long sandboxed session for a client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenAgentCore runs agents in long sessions that call tools inside a sandbox of their own, on your machines and with your models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenAgentCore repository"
+    },
+    {
+     "claim": "OpenAgentCore carries the MIT license and installs on Linux with Docker.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenAgentCore repository"
+    },
+    {
+     "claim": "The quickstart connects a model, creates an agent, and sends the first message from a console.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenAgentCore repository"
+    },
+    {
+     "claim": "Sandboxed sessions on client machines are a sellable setup a small operator can own.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OpenAgentCore repository"
+    },
+    {
+     "claim": "You run Linux with Docker and a model you can connect.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by installing OpenAgentCore and running one long sandboxed session for a client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OpenAgentCore repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Rerun your evals on DeepSeek-V4.1-Flash-1214 before you switch a client workflow to it",
+   "decision": "Ensure",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and the 1017 checkpoint. The repository and the model weights carry the MIT license. No training data ships, so this is open weights, not fully open source you can rebuild. The card reports big benchmark gains over the 1017 checkpoint and comparable output length with fewer tool-call round trips. Benchmark gains do not prove your client workflow improves. You pin the exact 1214 checkpoint, rerun your own evals beside the checkpoint you run today, and switch only where your numbers improve. You keep the old checkpoint ready so you can roll back in one step.",
+   "likelihood": "Very likely (about 90%) you can complete the Ensure step this week by running your eval set on the 1214 checkpoint beside your current one.",
+   "confidence": "high, based on the DeepSeek-V4.1-Flash-1214 model card for the upgrade claim and MIT license, with your own eval results still to come",
+   "impacts": {
+    "Financial": "You keep client work on the checkpoint your own numbers support. You avoid paying for a switch that your evals never approved.",
+    "Social": "You share your side-by-side eval numbers with builders weighing the same switch. You build a bonding tie with peers who test before they switch.",
+    "Health": "You run one bounded eval set instead of watching a switched workflow for surprises. You settle the switch question in one sitting.",
+    "Moral": "You tell clients which exact checkpoint runs their work. You defend open distribution by testing weights anyone can download."
+   },
+   "sourced_from": "DeepSeek-V4.1-Flash-1214 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "question_type": "warning",
+   "hypotheses": [
+    "Your evals confirm the card gains and the switch improves client work.",
+    "Your evals show regressions the public benchmarks miss, and you stay on your current checkpoint."
+   ],
+   "diagnostic_evidence": "Your eval set improving on 1214 supports the first hypothesis. A regression on your tasks supports the second.",
+   "assumptions": [
+    {
+     "text": "You run a DeepSeek-V4.1-Flash checkpoint or plan to switch to one.",
+     "test": "You name your current checkpoint and your eval set before you download 1214.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your eval scores on 1214 beside your current checkpoint",
+    "A newer dated checkpoint ships",
+    "The MIT license stays on the repository"
+   ],
+   "reroute_if": "Your evals improve: move to Exploit and switch the workflow with rollback ready. Your evals regress: move to Ignore for 1214 and stay on your checkpoint. A newer checkpoint ships: stay Ensure and rerun the same eval set.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017."
+    },
+    {
+     "type": "fact",
+     "text": "The repository and the model weights carry the MIT license."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports comparable output length with fewer tool-call round trips than the 1017 checkpoint."
+    },
+    {
+     "type": "judgment",
+     "text": "Your own eval set, not the public benchmarks, should decide a client workflow switch."
+    },
+    {
+     "type": "assumption",
+     "text": "You run a DeepSeek-V4.1-Flash checkpoint or plan to switch to one."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ensure step this week by running your eval set on the 1214 checkpoint beside your current one."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DeepSeek-V4.1-Flash-1214 model card"
+    },
+    {
+     "claim": "The repository and the model weights carry the MIT license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DeepSeek-V4.1-Flash-1214 model card"
+    },
+    {
+     "claim": "The card reports comparable output length with fewer tool-call round trips than the 1017 checkpoint.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DeepSeek-V4.1-Flash-1214 model card"
+    },
+    {
+     "claim": "Your own eval set, not the public benchmarks, should decide a client workflow switch.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on DeepSeek-V4.1-Flash-1214 model card"
+    },
+    {
+     "claim": "You run a DeepSeek-V4.1-Flash checkpoint or plan to switch to one.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ensure step this week by running your eval set on the 1214 checkpoint beside your current one.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on DeepSeek-V4.1-Flash-1214 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Send this Base Labs fellowship to a researcher who will publish open source LLM work from San Francisco",
+   "decision": "Share",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Base Labs is a research lab at Baseten pushing the frontier of open-source LLMs. The lab says it will open-source what it learns. Fellows do three months of full-time research from the San Francisco office with a dedicated mentor. The stipend is $18,750 per month, and housing, meals, travel, and compute are handled. Applications roll across multiple cohorts each year. The lab wants PhD researchers in ML, AI, or statistics, and it also invites exceptional researchers without the usual qualifications. You send this to one researcher who wants published open source work instead of closed lab work. You name why their research fits before you send the link.",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by sending this fellowship to one named researcher with a fit note.",
+   "confidence": "high, based on the Base Labs Fellowship application page for the stipend, term, rolling cohorts, and open-source mission",
+   "impacts": {
+    "Financial": "You put a $18,750 monthly stipend in front of a researcher you know. You earn goodwill that returns as paid collaboration when they publish.",
+    "Social": "You connect a researcher to a lab that publishes open source work. You build a bridging tie between your network and the Base Labs mentors.",
+    "Health": "You send one message with a fit note and settle the share in minutes. You keep your own evenings free while the lab reviews applications.",
+    "Moral": "You steer research talent toward work anyone can read and build on. You defend the right to create open source AI by feeding its research pipeline."
+   },
+   "sourced_from": "Base Labs Fellowship application page",
+   "evidence": {
+    "primary": true,
+    "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application",
+    "label": "application page"
+   },
+   "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application",
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A researcher you send applies and publishes open source LLM research as a fellow.",
+    "No researcher you know can spend three months in San Francisco, and the share goes nowhere."
+   ],
+   "diagnostic_evidence": "An application from your named researcher supports the first hypothesis. Replies naming the San Francisco term support the second.",
+   "assumptions": [
+    {
+     "text": "You know a researcher who can spend three months in San Francisco.",
+     "test": "You name the researcher and their fit before you send the link.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Rolling cohorts stay open on the application page",
+    "Fellows publish open source research",
+    "The stipend stays at $18,750 per month"
+   ],
+   "reroute_if": "A fellow publishes open source work: stay Share and send the next cohort to another researcher. The lab stops open-sourcing what it learns: move to Ignore. Applications close: move to Ignore until a cohort reopens.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Base Labs fellows do three months of full-time research from the San Francisco office with a dedicated mentor."
+    },
+    {
+     "type": "fact",
+     "text": "The stipend is $18,750 per month, and housing, meals, travel, and compute are handled."
+    },
+    {
+     "type": "fact",
+     "text": "Applications roll across multiple cohorts each year, and the lab says it will open-source what it learns."
+    },
+    {
+     "type": "judgment",
+     "text": "A paid fellowship that publishes open source research is worth one named share."
+    },
+    {
+     "type": "assumption",
+     "text": "You know a researcher who can spend three months in San Francisco."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by sending this fellowship to one named researcher with a fit note."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Base Labs fellows do three months of full-time research from the San Francisco office with a dedicated mentor.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Base Labs Fellowship application page"
+    },
+    {
+     "claim": "The stipend is $18,750 per month, and housing, meals, travel, and compute are handled.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Base Labs Fellowship application page"
+    },
+    {
+     "claim": "Applications roll across multiple cohorts each year, and the lab says it will open-source what it learns.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Base Labs Fellowship application page"
+    },
+    {
+     "claim": "A paid fellowship that publishes open source research is worth one named share.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Base Labs Fellowship application page"
+    },
+    {
+     "claim": "You know a researcher who can spend three months in San Francisco.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by sending this fellowship to one named researcher with a fit note.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Base Labs Fellowship application page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
