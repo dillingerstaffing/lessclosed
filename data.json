@@ -6509,6 +6509,221 @@
      "source_name": "analyst judgment based on the NIST comment notice"
     }
    ]
+  },
+  {
+   "title": "Oppose the FRONTIER Act (H.R. 9925), which names releasing a model weight as a change needing federal risk assessment",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "H.R. 9925, the FRONTIER Act, was introduced July 23, 2026 and sits in committee. The bill defines a substantial modification to include releasing a model weight of a frontier model, and that change necessitates an assessment of catastrophic risk. The bill defines deploy to include making a model available to a third party for use, modification, or copying, which reaches open distribution, and the text carries no open weight exemption. A frontier developer that violates the duties faces a civil penalty of not more than $1,000,000 per violation, each day a separate violation, and willful violation of an emergency order carries a fine of not more than $1,000,000, imprisonment of not more than 10 years, or both. You read the tracker entry and send one message through osaidefense.org asking your representative to oppose any text that treats publishing model weights as a federal assessment trigger.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your representative through the osaidefense.org tracker page for H.R. 9925.",
+   "confidence": "high, based on the H.R. 9925 bill text on govinfo.gov for the substantial modification definition, the deploy definition, and the penalties",
+   "impacts": {
+    "Financial": "You keep publishing and building on open weights without a federal assessment bill attached to each release. You keep selling work that a compliance gate would price out of a small shop.",
+    "Social": "You add your name beside other builders who publish weights in the open. You strengthen a bonding tie with people who ship models anyone can inspect.",
+    "Health": "You send one short message and close the tab. You keep your week for building instead of watching a committee docket.",
+    "Moral": "You defend creating, using, and distributing open source AI by opposing a law that singles out weight release. You stand for publishing evidence anyone can check over permission nobody can afford."
+   },
+   "sourced_from": "H.R. 9925 bill text on govinfo.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm",
+    "label": "bill text"
+   },
+   "url": "https://osaidefense.org/policy-tracker/us-119-hr-9925/",
+   "links": [
+    {
+     "label": "Take action at osaidefense.org",
+     "url": "https://osaidefense.org/take-action/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or reintroduced text gains a clear protection for releasing open model weights.",
+    "The substantial modification definition advances, so releasing covered weights needs a federal catastrophic risk assessment."
+   ],
+   "diagnostic_evidence": "Reintroduced text with an open weight protection, or no reintroduction, supports the first hypothesis. A markup keeping weight release inside substantial modification supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or build on open models that a frontier line could reach as models grow.",
+     "test": "You name one model or service you ship before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Sponsors reintroduce the bill in the next Congress",
+    "A committee hearing or markup is scheduled",
+    "The text gains or lacks an open weight protection"
+   ],
+   "reroute_if": "Text protects open weight release: move to Share and send the language to other builders. No reintroduction by April 1, 2027: move to Ignore and stop tracking it. The definition advances without protection: stay Ensure and call before markup.",
+   "scripts": {
+    "Your representative": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. H.R. 9925 names releasing a model weight as a substantial modification that necessitates a federal catastrophic risk assessment, with penalties up to $1,000,000 per violation. Please oppose any text that treats publishing open model weights as a federal assessment trigger, and protect creating, using, and distributing open source AI. Thank you.",
+    "Short written message": "I build and use open source AI. H.R. 9925 would make releasing a model weight trigger a federal catastrophic risk assessment. Please reject that definition and protect the right to create, use, and distribute open source AI."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "H.R. 9925 was introduced July 23, 2026 and referred to the Energy and Commerce and Science, Space, and Technology committees."
+    },
+    {
+     "type": "fact",
+     "text": "The bill defines substantial modification to include releasing a model weight of a frontier model, necessitating an assessment of catastrophic risk."
+    },
+    {
+     "type": "fact",
+     "text": "The bill defines deploy to include making a model available to a third party for use, modification, or copying."
+    },
+    {
+     "type": "fact",
+     "text": "A frontier developer that violates the duties faces a civil penalty of not more than $1,000,000 per violation, each day a separate violation."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or build on open models that a frontier line could reach as models grow."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your representative through the osaidefense.org tracker page for H.R. 9925."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "H.R. 9925 was introduced July 23, 2026 and referred to the Energy and Commerce and Science, Space, and Technology committees.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 9925 bill text on govinfo.gov"
+    },
+    {
+     "claim": "The bill defines substantial modification to include releasing a model weight of a frontier model, necessitating an assessment of catastrophic risk.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 9925 bill text on govinfo.gov"
+    },
+    {
+     "claim": "The bill defines deploy to include making a model available to a third party for use, modification, or copying.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 9925 bill text on govinfo.gov"
+    },
+    {
+     "claim": "A frontier developer that violates the duties faces a civil penalty of not more than $1,000,000 per violation, each day a separate violation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "H.R. 9925 bill text on govinfo.gov"
+    },
+    {
+     "claim": "You publish, host, or build on open models that a frontier line could reach as models grow.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your representative through the osaidefense.org tracker page for H.R. 9925.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the H.R. 9925 bill text on govinfo.gov"
+    }
+   ]
+  },
+  {
+   "title": "Apply January 1 to 31 for an Alpha-Omega grant to secure the open source AI code you maintain",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Alpha-Omega funds maintainers to improve the security of critical open source software, and its Q1 intake runs January 1 to 31, 2027. Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license. You submit one lightweight intake form in January, co-design a statement of work with Alpha-Omega security experts in February, and receive a decision and funding in March. The page states no fixed grant amount, so you name the security work your open AI project needs and let the co-design set the scope. Funded projects publish public monthly reports.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by drafting your intake answers now and submitting the form when the January 1 window opens.",
+   "confidence": "high, based on the Alpha-Omega how to apply page for the intake window, eligibility, and license rule",
+   "impacts": {
+    "Financial": "You get paid maintainer time to harden open AI code you already ship. You turn unpaid security work into funded work with a named payer.",
+    "Social": "You join a cohort of funded maintainers who meet in monthly roundtables. You build bridging ties to security experts who review your project with you.",
+    "Health": "You keep your nights for rest instead of carrying the security backlog alone. You ship fixes on a schedule a grant pays for.",
+    "Moral": "You keep faith with users who run your open code by securing it in public. You publish monthly reports anyone can check."
+   },
+   "sourced_from": "Alpha-Omega how to apply page",
+   "evidence": {
+    "primary": true,
+    "url": "https://alpha-omega.dev/grants/how-to-apply/",
+    "label": "Alpha-Omega how to apply page"
+   },
+   "url": "https://alpha-omega.dev/grants/how-to-apply/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Alpha-Omega selects your project and funds the co-designed security work in March.",
+    "Alpha-Omega passes this season, and your drafted intake still serves the next seasonal window or another funder."
+   ],
+   "diagnostic_evidence": "A security consultation invitation in February supports the first hypothesis. No invitation by the end of February supports the second.",
+   "assumptions": [
+    {
+     "text": "You maintain open source AI code under an OSI-approved license that other people depend on.",
+     "test": "You name one maintained project, its license, and three security tasks one grant would buy.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The Q1 intake form opens January 1, 2027",
+    "Alpha-Omega invites you to a security consultation in February",
+    "A funding decision lands in March 2027"
+   ],
+   "reroute_if": "Money lands: stay Exploit and ship the security plan with public monthly reports. The season passes with no invitation: stay Exploit and resubmit in the April window with a sharper criticality case.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Alpha-Omega Q1 intake runs January 1 to 31, 2027, with co-design in February and decision and funding in March."
+    },
+    {
+     "type": "fact",
+     "text": "Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license."
+    },
+    {
+     "type": "fact",
+     "text": "The how to apply page states no fixed grant amount and expects public monthly reports from funded projects."
+    },
+    {
+     "type": "assumption",
+     "text": "You maintain open source AI code under an OSI-approved license that other people depend on."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by drafting your intake answers now and submitting the form when the January 1 window opens."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Alpha-Omega Q1 intake runs January 1 to 31, 2027, with co-design in February and decision and funding in March.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Alpha-Omega how to apply page"
+    },
+    {
+     "claim": "Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Alpha-Omega how to apply page"
+    },
+    {
+     "claim": "The how to apply page states no fixed grant amount and expects public monthly reports from funded projects.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Alpha-Omega how to apply page"
+    },
+    {
+     "claim": "You maintain open source AI code under an OSI-approved license that other people depend on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by drafting your intake answers now and submitting the form when the January 1 window opens.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Alpha-Omega how to apply page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
