@@ -3791,129 +3791,6 @@
    "review": "Not yet reviewed"
   },
   {
-   "title": "Oppose the CLAIM Act unless it protects people who release open models",
-   "decision": "Ensure",
-   "featured": true,
-   "capital": "Financial, Social bonding, Health, Moral",
-   "openness": "both",
-   "why": "Rep. Lori Trahan, Rep. Becca Balint, Sen. Richard Blumenthal, and Sen. Adam Schiff introduced the CLAIM Act on December 9, 2026. The bill makes a model developer liable when an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if a person did it. The sponsor release names one open weights protection: a person who modifies an open weights model and substantially changes its behavior carries liability for harms from that change. The release names no protection for the person who first releases an open model that someone else later runs unchanged. You read and discuss at osaidefense.org. You contact your representative and senators through osaidefense.org now and ask them to oppose the bill unless it clearly protects creating, using, and distributing open source AI.",
-   "url": "https://osaidefense.org/take-action/#claim-act",
-   "evidence": {
-    "primary": true,
-    "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878",
-    "label": "sponsor release"
-   },
-   "date": "2026-12-16",
-   "question_type": "warning",
-   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and senators through osaidefense.org and asking them to oppose the CLAIM Act unless it clearly protects people who release open models.",
-   "confidence": "medium, based on the Trahan sponsor release for the liability rule and the open weights modifier clause, with committee movement still unconfirmed",
-   "hypotheses": [
-    "The bill moves with liability for original open releasers and no clear protection, and small developers stop publishing open models.",
-    "The bill stalls, or sponsors add a clear protection for people who release open models before it moves."
-   ],
-   "assumptions": [
-    {
-     "text": "Your representative and senators will hear a constituent concern about open model liability before any hearing or markup.",
-     "test": "Call or write through osaidefense.org today and record the date and any reply. If a hearing happens first, or no reply arrives by 2027-02-01, call again before any markup.",
-     "review_date": "2027-02-01"
-    }
-   ],
-   "diagnostic_evidence": "A hearing or markup with no protection for original open releasers supports the first hypothesis. A stated protection for open release, or no hearing by April 2027, supports the second.",
-   "indicators": [
-    "A committee hearing or markup is scheduled",
-    "Sponsors state a protection for people who release open models",
-    "The bill is reintroduced in the 120th Congress"
-   ],
-   "reroute_if": "The bill moves without open release protection: stay Ensure and oppose it by number. A clear protection for open release enters the text: move to Share and send this card to one peer. No hearing and no reintroduction by 2027-04-01: move to Ignore with indicators standing.",
-   "impacts": {
-    "Financial": "If you and others stop this bill or win open release protection, you keep publishing open models for paid work. You keep your money for building, not liability cover for downstream use.",
-    "Social": "You compare notes with one builder who releases open models. If that builder replies, you build a bonding tie with someone who faces the same liability question.",
-    "Health": "You make your calls in one sitting this week. You then watch for a hearing date instead of checking bill news every night.",
-    "Moral": "You defend the right to publish open models before liability fear closes that door. You keep faith with creating, using, and distributing open source AI at small cost to yourself."
-   },
-   "links": [
-    {
-     "label": "Check the policy tracker at osaidefense.org",
-     "url": "https://osaidefense.org/policy-tracker/"
-    },
-    {
-     "label": "Join the OSAIDefense forum",
-     "url": "https://forum.osaidefense.org"
-    }
-   ],
-   "scripts": {
-    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the CLAIM Act. I build with open source AI that anyone can download, study, modify, and share. The bill protects an original developer when someone modifies an open weights model, but it names no protection for the person who first releases an open model that others run unchanged. Please oppose the bill unless it clearly protects creating, using, and distributing open source AI. Thank you.",
-    "U.S. Senator": "Hi, my name is [name] from [town], ZIP [zip]. I am calling about the CLAIM Act. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. The bill should protect the person who releases an open model, not only shift liability when someone modifies it. Please oppose the bill unless it clearly protects creating, using, and distributing open source AI. Thank you.",
-    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new bill could make the person who shares an open model liable for what strangers later do with it. Please oppose the CLAIM Act unless it clearly protects open source AI. Thank you."
-   },
-   "sourced_from": "Trahan sponsor release; action routed through osaidefense.org",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Rep. Lori Trahan, Rep. Becca Balint, Sen. Richard Blumenthal, and Sen. Adam Schiff introduced the CLAIM Act on December 9, 2026."
-    },
-    {
-     "type": "fact",
-     "text": "The sponsor release says a developer is liable when an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if a person did it, unless the user or a company that modified the system intended the conduct or was negligent."
-    },
-    {
-     "type": "fact",
-     "text": "The sponsor release says a person who modifies an open weights model in a way that substantially changes its behavior, not the original developer, is liable for harms that arise from the change."
-    },
-    {
-     "type": "judgment",
-     "text": "The release names no protection for the person who first releases an open model that someone else later runs unchanged, so small open releasers could carry liability for downstream use they cannot control."
-    },
-    {
-     "type": "assumption",
-     "text": "Your representative and senators will hear a constituent concern about open model liability before any hearing or markup."
-    },
-    {
-     "type": "judgment",
-     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and senators through osaidefense.org and asking them to oppose the CLAIM Act unless it clearly protects people who release open models."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Rep. Lori Trahan, Rep. Becca Balint, Sen. Richard Blumenthal, and Sen. Adam Schiff introduced the CLAIM Act on December 9, 2026.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Trahan sponsor release dated December 9, 2026"
-    },
-    {
-     "claim": "The sponsor release says a developer is liable when an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if a person did it, unless the user or a company that modified the system intended the conduct or was negligent.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Trahan sponsor release summary of the CLAIM Act"
-    },
-    {
-     "claim": "The sponsor release says a person who modifies an open weights model in a way that substantially changes its behavior, not the original developer, is liable for harms that arise from the change.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Trahan sponsor release open weights passage"
-    },
-    {
-     "claim": "The release names no protection for the person who first releases an open model that someone else later runs unchanged, so small open releasers could carry liability for downstream use they cannot control.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Trahan sponsor release"
-    },
-    {
-     "claim": "Your representative and senators will hear a constituent concern about open model liability before any hearing or markup.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative and senators through osaidefense.org and asking them to oppose the CLAIM Act unless it clearly protects people who release open models.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the osaidefense.org take-action page"
-    }
-   ],
-   "review": "Not yet reviewed"
-  },
-  {
    "title": "Oppose California AB 1 unless it protects open model releases",
    "decision": "Ensure",
    "featured": true,
@@ -27053,6 +26930,277 @@
     },
     {
      "claim": "Likely (about 70%) you can complete the Exploit step this month by downloading one HEIR session and training a first household task policy.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "title": "Run TouchWAM on one 24 GB GPU and sell tactile robot hand setup you can inspect",
+   "decision": "Exploit",
+   "openness": "both",
+   "why": "PHANES AI released TouchWAM, a tactile dexterous world action model for robot hands, under Apache 2.0 for code and checkpoints. You run BF16 serving on one GPU with at least 24 GB of memory, and each checkpoint runs about 23.3 GiB. PHANES AI published 1,106 hours across 10 pretraining data subsets, and each subset keeps its upstream licence and attribution, so the full pretraining corpus is not public and you cannot rebuild the base model from public material alone. You fine-tune one checkpoint on a client hand, you publish your training recipe, and you sell setup a client can inspect instead of a closed robot policy.",
+   "url": "https://github.com/PhanesAI/TouchWAM",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/PhanesAI/TouchWAM",
+    "label": "TouchWAM repository"
+   },
+   "sourced_from": "TouchWAM repository",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by downloading one TouchWAM checkpoint and running it on a 24 GB GPU.",
+   "confidence": "high, based on the TouchWAM repository for the Apache 2.0 licence, the 24 GB serving need, the checkpoint size, and the 1,106 public hours",
+   "impacts": {
+    "Financial": "You sell tactile robot hand setup and fine-tuning with no per-call model fee. You charge for work on weights the client keeps.",
+    "Social": "You show robotics builders a tactile policy they can download and test. You build bridging ties with dexterous manipulation builders.",
+    "Health": "You teach a robot hand steadier grip work that can help people with daily tasks. You test the policy in simulation before a hand moves near a person.",
+    "Moral": "You publish your recipe beside open checkpoints and public data subsets. You defend creating and distributing open AI with work anyone can inspect."
+   },
+   "hypotheses": [
+    "One checkpoint runs on your GPU and a robotics client pays for tactile setup.",
+    "The public subsets do not cover your hand, and you keep the recipe for the next tactile release."
+   ],
+   "diagnostic_evidence": "A running checkpoint with a task success count supports the first hypothesis. A hand layout with no matching public subset supports the second.",
+   "assumptions": [
+    {
+     "text": "You have or can rent one GPU with at least 24 GB of memory.",
+     "test": "You download one checkpoint and finish one simulation run before you sell setup.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "One checkpoint downloads and runs in simulation",
+    "Your first tactile task success count",
+    "A robotics client asks for a second hand setup"
+   ],
+   "reroute_if": "Simulation runs succeed: stay Exploit and sell tactile setup. Your hand has no matching subset: move to Ensure and publish your recipe for the next builder.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "TouchWAM code and checkpoints carry Apache 2.0, BF16 serving needs one GPU with at least 24 GB of memory, and each checkpoint runs about 23.3 GiB."
+    },
+    {
+     "type": "fact",
+     "text": "PHANES AI published 1,106 hours across 10 pretraining data subsets, and each subset keeps its upstream licence and attribution."
+    },
+    {
+     "type": "assumption",
+     "text": "You have or can rent one GPU with at least 24 GB of memory."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by downloading one TouchWAM checkpoint and running it on a 24 GB GPU."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "TouchWAM code and checkpoints carry Apache 2.0, BF16 serving needs one GPU with at least 24 GB of memory, and each checkpoint runs about 23.3 GiB.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TouchWAM repository"
+    },
+    {
+     "claim": "PHANES AI published 1,106 hours across 10 pretraining data subsets, and each subset keeps its upstream licence and attribution.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TouchWAM repository"
+    },
+    {
+     "claim": "You have or can rent one GPU with at least 24 GB of memory.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by downloading one TouchWAM checkpoint and running it on a 24 GB GPU.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "title": "Apply for a Preference Model fellowship at $15,400 a month to audit small open models in public",
+   "decision": "Exploit",
+   "openness": "both",
+   "money": {
+    "kind": "grant",
+    "amount_usd": 46200
+   },
+   "why": "Preference Model pays fellows $15,400 a month full time for 12 weeks minimum, plus up to $10,000 a month in compute, onsite in San Francisco. You must hold US work authorization, and Preference Model sponsors no new visas for the fellowship. You run experiments on small to medium open models, you train probes or use LoRA fine-tuning on small open models, and you aim to publish a paper or blog post. You apply with a project that audits one named open model and publishes your eval code, so the paid work strengthens open models anyone can rerun.",
+   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+   "evidence": {
+    "primary": true,
+    "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+    "label": "Preference Model fellowship posting"
+   },
+   "sourced_from": "Preference Model fellowship posting",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by submitting one fellowship application with an open model audit project.",
+   "confidence": "medium, based on the Preference Model fellowship posting for pay, compute, location, and eligibility, with your fit untested",
+   "impacts": {
+    "Financial": "You gain $15,400 a month for 12 weeks if Preference Model selects you. You fund open model audit work with a named payer.",
+    "Social": "If Preference Model selects you, you work beside its research team in San Francisco. You build bridging ties with eval and alignment builders.",
+    "Health": "If Preference Model selects you, you keep one paid project with weekly mentorship. You plan your weeks around one scope and keep your evenings for rest.",
+    "Moral": "You publish audit results on open models anyone can rerun. You defend using and distributing open source AI with evidence, not slogans."
+   },
+   "hypotheses": [
+    "Preference Model selects you for a cohort starting February 2027 or summer 2027.",
+    "Preference Model passes, and you reuse the project plan on your own open model."
+   ],
+   "diagnostic_evidence": "An interview invitation supports the first hypothesis. A rejection with no invitation supports the second.",
+   "assumptions": [
+    {
+     "text": "You hold US work authorization and can work onsite in San Francisco for 12 weeks.",
+     "test": "You check your authorization and housing before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Preference Model invites you to interview",
+    "Preference Model names a cohort start date for you",
+    "You publish the audit plan either way"
+   ],
+   "reroute_if": "Preference Model selects you: stay Exploit and run the audit. Preference Model rejects you: move to Ignore for this cycle and reuse the plan. No reply by 2027-03-01: move to Ignore with indicators standing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Preference Model pays fellows $15,400 a month full time for 12 weeks minimum, plus up to $10,000 a month in compute, onsite in San Francisco."
+    },
+    {
+     "type": "fact",
+     "text": "Fellows run experiments on open models, train probes on small to medium open models, and use LoRA fine-tuning on small open models, aiming to publish a paper or blog post."
+    },
+    {
+     "type": "assumption",
+     "text": "You hold US work authorization and can work onsite in San Francisco for 12 weeks."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by submitting one fellowship application with an open model audit project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Preference Model pays fellows $15,400 a month full time for 12 weeks minimum, plus up to $10,000 a month in compute, onsite in San Francisco.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Preference Model fellowship posting"
+    },
+    {
+     "claim": "Fellows run experiments on open models, train probes on small to medium open models, and use LoRA fine-tuning on small open models, aiming to publish a paper or blog post.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Preference Model fellowship posting"
+    },
+    {
+     "claim": "You hold US work authorization and can work onsite in San Francisco for 12 weeks.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by submitting one fellowship application with an open model audit project.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "title": "Apply for a Hugging Face community GPU grant to host one open model demo anyone can run",
+   "decision": "Exploit",
+   "openness": "both",
+   "why": "Hugging Face lets you apply for a community GPU grant from the Settings tab of your Space when you need help covering GPU hardware upgrade costs. Hugging Face states no dollar amount and no approval rate, so you count no money from this card. You build one public Space that runs a fully open model, you apply for the grant from that Space, and you keep the demo at a public address clients can test before they pay you for private setup.",
+   "url": "https://huggingface.co/docs/hub/spaces-overview",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/docs/hub/spaces-overview",
+    "label": "Hugging Face Spaces overview"
+   },
+   "sourced_from": "Hugging Face Spaces overview",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by publishing one open model Space and applying for a community GPU grant from its Settings tab.",
+   "confidence": "high, based on the Hugging Face Spaces overview for the grant route, with approval left to Hugging Face",
+   "impacts": {
+    "Financial": "You run a public open model demo without paying the GPU upgrade yourself if Hugging Face grants it. You turn demo visitors into private setup clients.",
+    "Social": "You share one public address where builders test your open model work. You build bridging ties with Hugging Face Space builders.",
+    "Health": "You keep the demo running on granted hardware instead of your home machine. You keep your evenings free from babysitting a local server.",
+    "Moral": "You distribute a fully open model at a public address anyone can run. You defend distributing open source AI by keeping it reachable."
+   },
+   "hypotheses": [
+    "Hugging Face grants GPU hardware and your demo stays up for clients.",
+    "Hugging Face declines, and you run a smaller open model on free hardware."
+   ],
+   "diagnostic_evidence": "A granted hardware tier on your Space supports the first hypothesis. A decline notice supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one public Space that runs a fully open model.",
+     "test": "You publish the Space and run one public inference before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your Space runs one public inference",
+    "Hugging Face answers your grant application",
+    "A demo visitor asks for private setup"
+   ],
+   "reroute_if": "Hugging Face grants hardware: stay Exploit and sell private setup from the demo. Hugging Face declines: move to Ensure and shrink the model to free hardware.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Hugging Face lets you apply for a community GPU grant from the Settings tab of your Space when you need help covering GPU hardware upgrade costs."
+    },
+    {
+     "type": "fact",
+     "text": "Hugging Face states no dollar amount and no approval rate for the community GPU grant."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one public Space that runs a fully open model."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by publishing one open model Space and applying for a community GPU grant from its Settings tab."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Hugging Face lets you apply for a community GPU grant from the Settings tab of your Space when you need help covering GPU hardware upgrade costs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Hugging Face Spaces overview"
+    },
+    {
+     "claim": "Hugging Face states no dollar amount and no approval rate for the community GPU grant.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Hugging Face Spaces overview"
+    },
+    {
+     "claim": "You can build one public Space that runs a fully open model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by publishing one open model Space and applying for a community GPU grant from its Settings tab.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
