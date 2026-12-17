@@ -576,6 +576,7 @@ redirects={
  "send-this-300-honorarium-student-chapter-call-to-one-enrolled-student-by-december-23":"send-this-300-honorarium-student-chapter-call-to-one-enrolled-student-who-will-run-and-fine-tune-a-fully-open-model-on-campus-by-december-23",
  "oppose-the-defense-ai-accountability-act-unless-upstream-open-components-are-exempt":"oppose-the-defense-ai-accountability-act-unless-publishers-of-open-models-are-exempt",
  "install-qwenpaw-data-2-0-on-a-client-own-data-and-sell-audited-business-reports-they-can-recheck":"install-qwenpaw-data-2-0-with-one-fully-open-model-the-client-runs-and-sell-audited-business-reports-they-can-recheck",
+ "apply-to-scaleway-for-up-to-42-000-euros-in-credits-through-nvidia-inception":"apply-to-scaleway-for-up-to-42-000-euros-in-credits-through-nvidia-inception-to-train-or-host-one-fully-open-model",
 }
 # Scope gate (Chris, 2026-12-17): open source AI models only, not open
 # source in general. Closed-model perks for OSS work never return.
