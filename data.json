@@ -29379,6 +29379,370 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Oppose S. 5981 strict liability unless open model releases are exempt, and keep its National Labs open source model",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senator Angus King announced the AI Cybersecurity Defense Act on December 17, 2026. The sponsor release says the bill would impose strict liability on frontier AI developers for AI powered hacks of certain critical infrastructure providers. The release says AI developers would contribute to a $1,000,000,000 recovery fund administered by DHS. The release also says the bill would authorize the National Labs to develop an open source advanced AI model. The release names no exemption for a person who publishes an open model, and it does not define frontier developer. You read the sponsor release, then you contact both of your senators through osaidefense.org. You ask them to exempt open model releases from the strict liability and recovery fund duties, and to keep the National Labs open source model. You keep the building provision and you remove the risk that publishing a model makes you pay for a stranger hack.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by finding both of your senators through osaidefense.org and sending the ask.",
+   "confidence": "medium, based on the sponsor release for the liability, fund, and National Labs terms, with the frontier developer definition still unpublished in the release",
+   "impacts": {
+    "Financial": "You keep selling services on an open model without pricing in liability cover for hacks committed by strangers. You keep your cash for client work.",
+    "Social": "You show up before the liability rule is written and you build bonding ties with builders who defend open releases. You become a name your peers trust.",
+    "Health": "You keep access to open models your local hospital and water utility can inspect. You help those teams harden systems you depend on.",
+    "Moral": "You defend the line between publishing a model and attacking a water system. You keep faith with open release at small cost to yourself."
+   },
+   "sourced_from": "Senator King sponsor release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.king.senate.gov/newsroom/press-releases/king-introduces-legislation-to-protect-critical-infrastructure-from-ai-driven-cyberattacks",
+    "label": "Senator King sponsor release"
+   },
+   "url": "https://osaidefense.org/take-action/find-your-representatives/#ai-cybersecurity-defense-act",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "Congress writes an open release exemption into the bill and keeps the National Labs open source model.",
+    "Congress keeps strict liability with no open release exemption, and publishers carry risk for stranger hacks."
+   ],
+   "diagnostic_evidence": "Bill text with an open release exemption supports the first hypothesis. Bill text with no exemption and a broad frontier developer definition supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish or sell services on an open model that a broad frontier developer definition could reach.",
+     "test": "You read the bill text definition when Congress publishes it and match your work to it.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Congress publishes the S. 5981 bill text with a frontier developer definition",
+    "The committee schedules a hearing or markup",
+    "An open release exemption enters the bill"
+   ],
+   "reroute_if": "Congress adds an open release exemption and keeps the National Labs model: move to Share and send the win to builders. Congress advances strict liability with no exemption: stay Ensure and contact both senators again.",
+   "featured": true,
+   "scripts": {
+    "Senator ask": "I am asking you to exempt open model releases in S. 5981, the AI Cybersecurity Defense Act, and to keep the National Labs open source model. The sponsor release imposes strict liability on frontier AI developers and requires contributions to a $1,000,000,000 recovery fund, and it names no exemption for a person who publishes an open model. Please place liability on the attacker and on deployers who control a system, not on a publisher whose model a stranger misuses.",
+    "Small builder point": "A small shop that publishes an open model cannot carry strict liability for a hack committed by a stranger. Please write a clear frontier developer definition with thresholds, so a volunteer project or a small business does not get swept in by accident."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator King announced the AI Cybersecurity Defense Act on December 17, 2026, and the sponsor release says it would impose strict liability on frontier AI developers for AI powered hacks of certain critical infrastructure providers."
+    },
+    {
+     "type": "fact",
+     "text": "The sponsor release says AI developers would contribute to a $1,000,000,000 recovery fund administered by DHS, and the bill would authorize the National Labs to develop an open source advanced AI model."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish or sell services on an open model that a broad frontier developer definition could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by finding both of your senators through osaidefense.org and sending the ask."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator King announced the AI Cybersecurity Defense Act on December 17, 2026, and the sponsor release says it would impose strict liability on frontier AI developers for AI powered hacks of certain critical infrastructure providers.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator King sponsor release"
+    },
+    {
+     "claim": "The sponsor release says AI developers would contribute to a $1,000,000,000 recovery fund administered by DHS, and the bill would authorize the National Labs to develop an open source advanced AI model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Senator King sponsor release"
+    },
+    {
+     "claim": "You publish or sell services on an open model that a broad frontier developer definition could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by finding both of your senators through osaidefense.org and sending the ask.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Apply on a rolling basis for $10,000 in Cloudflare credits to ship the web layer of your open source AI product",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Cloudflare gives Tier 3 startups $10,000 in credits for one year, with no minimum funding required. You qualify at Tier 3 as a bootstrapped or self funded company under $1,000,000 raised. Your company was incorporated within the last 10 years, builds a technology product, and runs a live public website. You keep an active LinkedIn, X, or GitHub presence and a business email that matches your domain. Credits cover Workers, Durable Objects, Queues, D1, Vectorize, Pages, and R2 up to a $2,500 cap at Tier 3. Credits do not cover Workers AI for incoming startups, and credits do not cover AI Gateway. You run your fully open model on hardware you control and you ship the web layer on credited services. Cloudflare reviews applications in up to 48 hours. Credits pay your Cloudflare bill, not you.",
+   "likelihood": "Likely (about 65%) you can complete the Exploit step this month if your incorporated product company meets the Tier 3 gates and Cloudflare accepts your application.",
+   "confidence": "high, based on the Cloudflare startup program page for the Tier 3 amount, gates, caps, and Workers AI exclusion",
+   "impacts": {
+    "Financial": "You earn $10,000 in credits that pay your Cloudflare bill for a year, not you. You keep your cash for hardware and client work.",
+    "Social": "You join Cloudflare community events and its Discord. You build bridging ties with founders who ship products in public.",
+    "Health": "You let Workers and Queues carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
+    "Moral": "You ship the web layer of a product built on a model anyone can download and rebuild. You defend the right to distribute it by keeping your release open."
+   },
+   "sourced_from": "Cloudflare startup program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.cloudflare.com/en-in/forstartups/",
+    "label": "Cloudflare startup program page"
+   },
+   "url": "https://www.cloudflare.com/en-in/forstartups/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Cloudflare accepts your company at Tier 3 and grants $10,000 in credits for one year.",
+    "Cloudflare passes because a gate fails, such as a services business or a missing domain email."
+   ],
+   "diagnostic_evidence": "An acceptance email with a credit balance supports the first hypothesis. A rejection naming a failed gate supports the second.",
+   "assumptions": [
+    {
+     "text": "Your company is incorporated, bootstrapped or under $1,000,000 raised, and builds a technology product with a live website.",
+     "test": "You match your company to each Tier 3 gate before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Cloudflare accepts your application and names your credit balance",
+    "Cloudflare changes the Tier 3 amount or gates",
+    "Your R2 use hits the $2,500 Tier 3 cap"
+   ],
+   "reroute_if": "Cloudflare grants the credits: stay Exploit and ship the web layer. Cloudflare passes: move to Ignore for this program and use another credit program.",
+   "featured": false,
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cloudflare Tier 3 gives $10,000 in credits for one year to bootstrapped or self funded startups under $1,000,000 raised, with no minimum funding required."
+    },
+    {
+     "type": "fact",
+     "text": "Tier 3 gates include incorporation within 10 years, a technology product, a live website, an active LinkedIn, X, or GitHub presence, and a business email matching your domain. Credits cover Workers, Queues, D1, Vectorize, and Pages, R2 is capped at $2,500 at Tier 3, and Workers AI and AI Gateway are not covered for incoming startups."
+    },
+    {
+     "type": "assumption",
+     "text": "Your company is incorporated, bootstrapped or under $1,000,000 raised, and builds a technology product with a live website."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 65%) you can complete the Exploit step this month if your incorporated product company meets the Tier 3 gates and Cloudflare accepts your application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cloudflare Tier 3 gives $10,000 in credits for one year to bootstrapped or self funded startups under $1,000,000 raised, with no minimum funding required.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cloudflare startup program page"
+    },
+    {
+     "claim": "Tier 3 gates include incorporation within 10 years, a technology product, a live website, an active LinkedIn, X, or GitHub presence, and a business email matching your domain. Credits cover Workers, Queues, D1, Vectorize, and Pages, R2 is capped at $2,500 at Tier 3, and Workers AI and AI Gateway are not covered for incoming startups.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cloudflare startup program page"
+    },
+    {
+     "claim": "Your company is incorporated, bootstrapped or under $1,000,000 raised, and builds a technology product with a live website.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 65%) you can complete the Exploit step this month if your incorporated product company meets the Tier 3 gates and Cloudflare accepts your application.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 10000
+   }
+  },
+  {
+   "title": "Install QwenPaw-Data 2.0 on a client own data and sell audited business reports they can recheck",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "QwenPaw-Data 2.0 is an open source data analysis system under the Apache-2.0 license. DataBridge keeps metric definitions and data lineage. Host runs controlled execution and preserves intermediate artifacts. Self-Judge reviews requirements, process, and evidence in a separate context, and the project states plainly that Self-Judge is not a guarantee of a correct conclusion. The local install runs without a login or user accounts, so client data stays on client machines. You point the system at a fully open model the client runs, and you validate report quality on the client own questions before you promise results. The headline benchmark scores used closed and open weights models, not a fully open model, so you test first and sell second. You charge for setup, metric definitions, and a first set of recurring reports with evidence attached.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter by demoing the system on a prospect own data and winning one paid pilot.",
+   "confidence": "medium, based on the QwenPaw-Data repository for the license, architecture, and local install, with report quality on a fully open model still unproven in public",
+   "impacts": {
+    "Financial": "You earn setup and retainer fees for reports a client can recheck. You keep a service line that survives a model switch.",
+    "Social": "You become the person a finance team calls when a number needs a defensible source. You build bridging ties inside client firms.",
+    "Health": "You let the system draft the monthly report with sources attached while you sleep. You stop rebuilding the same report by hand at night.",
+    "Moral": "You show staff exactly which definition and data produced a decision. You defend open, auditable tooling over a black box."
+   },
+   "sourced_from": "QwenPaw-Data repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/agentscope-ai/QwenPaw-Data",
+    "label": "QwenPaw-Data repository"
+   },
+   "url": "https://github.com/agentscope-ai/QwenPaw-Data",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A prospect sees reports with preserved evidence on their own data and pays for a pilot.",
+    "Report quality on a fully open model falls short on the prospect questions, and the pilot stalls."
+   ],
+   "diagnostic_evidence": "A paid pilot after a demo on client data supports the first hypothesis. Weak answers on client questions during validation support the second.",
+   "assumptions": [
+    {
+     "text": "You can install the system locally and connect it to a fully open model a client runs.",
+     "test": "You run the bundled demo, then one real data task, before you pitch a prospect.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A prospect pays for a pilot on their own data",
+    "The project ships a release that changes the local install path",
+    "Your validation shows a fully open model holding report quality"
+   ],
+   "reroute_if": "A prospect pays for a pilot: stay Exploit and sell the retainer. Validation fails on a fully open model: move to Ignore until quality holds.",
+   "featured": false,
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "QwenPaw-Data 2.0 is Apache-2.0 open source, DataBridge keeps metric definitions and lineage, Host preserves intermediate artifacts, and Self-Judge reviews evidence in a separate context without guaranteeing a correct conclusion."
+    },
+    {
+     "type": "fact",
+     "text": "The local install runs without a login or user accounts, and the headline benchmark scores used Claude Opus 5.5, Qwen4-Max, and Qwen3.8-Max rather than a fully open model."
+    },
+    {
+     "type": "assumption",
+     "text": "You can install the system locally and connect it to a fully open model a client runs."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter by demoing the system on a prospect own data and winning one paid pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "QwenPaw-Data 2.0 is Apache-2.0 open source, DataBridge keeps metric definitions and lineage, Host preserves intermediate artifacts, and Self-Judge reviews evidence in a separate context without guaranteeing a correct conclusion.",
+     "source": "A",
+     "information": "2",
+     "source_name": "QwenPaw-Data repository"
+    },
+    {
+     "claim": "The local install runs without a login or user accounts, and the headline benchmark scores used Claude Opus 5.5, Qwen4-Max, and Qwen3.8-Max rather than a fully open model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "QwenPaw-Data repository"
+    },
+    {
+     "claim": "You can install the system locally and connect it to a fully open model a client runs.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter by demoing the system on a prospect own data and winning one paid pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Submit an OpenShellCon talk by January 4 on sandboxing open model agents, and win a free KubeCon pass",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "OpenShellCon is a new CNCF hosted co-located event on March 15, 2027 in Barcelona, beside KubeCon and CloudNativeCon Europe. The call for papers closes Monday, January 4, 2027 at 23:59 Central European Time. You submit a 25 minute presentation, a 35 minute panel, or a 10 minute lightning talk. Accepted co-located speakers receive a complimentary All-Access In-Person ticket covering all co-located events and KubeCon. The call warns against sales pitches and unlicensed or closed source technology. Travel and lodging are not stated as covered, so you budget for both. You ground your talk in a real open source sandbox setup for agents running open models, and you send this call to one builder who has that story.",
+   "likelihood": "Unlikely (about 30%) you can complete the Share step and land an accepted talk if you submit a grounded sandboxing case study by January 4, 2027.",
+   "confidence": "high, based on the Linux Foundation call page and the Sessionize form for the deadline, formats, and speaker pass",
+   "impacts": {
+    "Financial": "You save the All-Access ticket cost if the committee accepts your talk. You meet platform teams who buy sandboxing work.",
+    "Social": "You gain a CNCF stage credit and a room of agent runtime maintainers. You build bridging ties across the cloud native community.",
+    "Health": "You teach a sandbox pattern that stops agents with live credentials running loose. You help platform engineers sleep through the night.",
+    "Moral": "You show a vendor neutral audience how auditable open components make agent behavior checkable. You defend open releases with receipts."
+   },
+   "sourced_from": "Linux Foundation OpenShellCon call page",
+   "evidence": {
+    "primary": true,
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cfp-colocated-events/",
+    "label": "Linux Foundation call page"
+   },
+   "url": "https://sessionize.com/cncf-hosted-co-located-events-europe-2027",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The committee accepts your sandboxing talk and you receive the All-Access ticket.",
+    "The committee passes, and you keep the proposal for the next call."
+   ],
+   "diagnostic_evidence": "An acceptance notice on January 19, 2027 supports the first hypothesis. A rejection notice supports the second.",
+   "assumptions": [
+    {
+     "text": "You or a builder you know runs a real open source sandbox setup for open model agents.",
+     "test": "You write the case study from your own setup before you submit.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The call closes on January 4, 2027 at 23:59 Central European Time",
+    "Notifications arrive on January 19, 2027",
+    "The schedule publishes on January 20, 2027"
+   ],
+   "reroute_if": "The committee accepts your talk: stay Share and send the session link to builders. The committee passes: move to Ignore for this event and reuse the proposal.",
+   "featured": false,
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenShellCon runs March 15, 2027 in Barcelona, its call closes January 4, 2027 at 23:59 Central European Time, and formats are a 25 minute presentation, a 35 minute panel, or a 10 minute lightning talk."
+    },
+    {
+     "type": "fact",
+     "text": "Accepted co-located speakers receive a complimentary All-Access In-Person ticket covering all co-located events and KubeCon, and the call warns against sales pitches and unlicensed or closed source technology."
+    },
+    {
+     "type": "assumption",
+     "text": "You or a builder you know runs a real open source sandbox setup for open model agents."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Share step and land an accepted talk if you submit a grounded sandboxing case study by January 4, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenShellCon runs March 15, 2027 in Barcelona, its call closes January 4, 2027 at 23:59 Central European Time, and formats are a 25 minute presentation, a 35 minute panel, or a 10 minute lightning talk.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Linux Foundation OpenShellCon call page"
+    },
+    {
+     "claim": "Accepted co-located speakers receive a complimentary All-Access In-Person ticket covering all co-located events and KubeCon, and the call warns against sales pitches and unlicensed or closed source technology.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Linux Foundation OpenShellCon call page"
+    },
+    {
+     "claim": "You or a builder you know runs a real open source sandbox setup for open model agents.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Share step and land an accepted talk if you submit a grounded sandboxing case study by January 4, 2027.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
