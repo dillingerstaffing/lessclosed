@@ -16028,6 +16028,326 @@
      "source_name": "Grafana O11y-1 Flash release post"
     }
    ]
+  },
+  {
+   "title": "Oppose S. 2937, the AI LEAD Act, unless it protects people who release open models",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Senators introduced S. 2937, the AI LEAD Act, on September 29, 2025, and the Senate referred it to the Judiciary Committee. Section 3 defines a developer as any person who designs, codes, produces, owns, or substantially modifies a covered product for use by a third party. The definition sets no size floor, and the text gives open or noncommercial releases no safe harbor. Section 101 then makes that developer liable for design, warning, warranty, and defective condition claims. A person who publishes an open model for others to run fits the developer definition as written. You act through OSAIDefense and ask your senators and representative to oppose the bill unless it adds a safe harbor for open and noncommercial releases and puts liability on the deployer who controls the use.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 2937 unless it protects open releases.",
+   "confidence": "high, based on the S. 2937 bill text for the developer definition and the Section 101 liability terms",
+   "impacts": {
+    "Financial": "You help keep open model publishing free of product liability suits aimed at the releaser. You spend one short message now instead of paying for legal review before every release later.",
+    "Social": "You build bonding ties with builders who publish models in public. You join the constituent voices lawmakers hear while the bill sits in committee.",
+    "Health": "You make one planned contact during the day and keep your evening. You avoid a rushed scramble if the committee moves the bill.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words. You keep faith with people who release weights for anyone to run."
+   },
+   "sourced_from": "S. 2937 bill text on Congress.gov and the osaidefense.org Keep AI Open campaign",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.congress.gov/119/bills/s2937/BILLS-119s2937is.htm",
+    "label": "S. 2937 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-2937",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers add a safe harbor for open and noncommercial releases, and small publishers stay outside developer liability.",
+    "The bill advances as written, and people stop publishing open models because releasers carry the liability."
+   ],
+   "diagnostic_evidence": "An amendment adding an open release safe harbor supports the first hypothesis. A publisher pausing a public release and citing S. 2937 supports the second.",
+   "assumptions": [
+    {
+     "text": "You release, or build paid work on, open models that other people run.",
+     "test": "You name one open model you release or depend on before you contact lawmakers.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "S. 2937 gets a Judiciary Committee hearing or markup",
+    "An amendment adds a safe harbor for open or noncommercial releases",
+    "OSAIDefense updates its tracker entry for S. 2937"
+   ],
+   "reroute_if": "A safe harbor for open releases lands: move to Share and send the amended text to other builders. The bill advances as written: stay Ensure and act through the OSAIDefense campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your senator or representative": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. S. 2937 defines a developer as anyone who produces a covered product for use by a third party, with no size floor and no protection for open releases. Section 101 would make that person liable for design and warning claims. Please oppose the bill unless it protects people who release open models and puts liability on the deployer who controls the use. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. S. 2937 could make a small person who shares an open tool liable for how strangers use it. Please oppose it unless it protects open releases. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senators introduced S. 2937 on September 29, 2025, and the Senate referred it to the Judiciary Committee."
+    },
+    {
+     "type": "fact",
+     "text": "Section 3 defines a developer as a person who designs, codes, produces, owns, or substantially modifies a covered product for use by a third party, with no size floor in the definition."
+    },
+    {
+     "type": "fact",
+     "text": "Section 101 makes a developer liable for design, warning, warranty, and defective condition claims."
+    },
+    {
+     "type": "judgment",
+     "text": "A person who publishes an open model for others to run fits the developer definition as written, because the text gives open or noncommercial releases no safe harbor."
+    },
+    {
+     "type": "assumption",
+     "text": "You release, or build paid work on, open models that other people run."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 2937 unless it protects open releases."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senators introduced S. 2937 on September 29, 2025, and the Senate referred it to the Judiciary Committee.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S. 2937 bill text on Congress.gov"
+    },
+    {
+     "claim": "Section 3 defines a developer as a person who designs, codes, produces, owns, or substantially modifies a covered product for use by a third party, with no size floor in the definition.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S. 2937 bill text on Congress.gov"
+    },
+    {
+     "claim": "Section 101 makes a developer liable for design, warning, warranty, and defective condition claims.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S. 2937 bill text on Congress.gov"
+    },
+    {
+     "claim": "A person who publishes an open model for others to run fits the developer definition as written, because the text gives open or noncommercial releases no safe harbor.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the S. 2937 bill text"
+    },
+    {
+     "claim": "You release, or build paid work on, open models that other people run.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 2937 unless it protects open releases.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org Keep AI Open campaign page"
+    }
+   ]
+  },
+  {
+   "title": "Sell photo and document triage with Clef 2 open weights, then move clients to weights they run themselves",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Cloudflare released Clef 2 on December 11, 2026, with open weights on Hugging Face under Apache 2.0. This is open weights, a subset of open source, not fully open source: Cloudflare publishes the weights, and the release post publishes no training data or training code, so you cannot rebuild it. You pick it over a fully open general model for one plain reason: it answers up to 64 typed questions about text, JSON, and up to 32 images in one pass and returns a probability for each answer, so a client gets an auditable score instead of free form text. Cloudflare reports about 100 ms on a typical hosted request at $0.24 per million input tokens with no output charge. You sell the triage workflow to a marketplace, claims, or accounts payable team first on the hosted API, and you keep the exit open because the same Apache 2.0 weights can run on infrastructure the client controls when privacy demands it.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by selling one photo and document triage setup built on Clef 2 to a team that reviews listings, claims, or invoices.",
+   "confidence": "medium, based on the Cloudflare Clef 2 release post for the Apache 2.0 weights, the 32 image limit, and the hosted price, with client demand still untested",
+   "impacts": {
+    "Financial": "You earn from triage setup work for teams that review photos and documents by hand. You keep a self-hosted exit that closed decision APIs cannot offer the client.",
+    "Social": "You build bridging ties with operations teams outside your usual circle. You show open weights doing plain business work with scores a human can check.",
+    "Health": "You let the model score the first pass over a photo set. You keep human review bounded to the cases the scores flag.",
+    "Moral": "You defend weights people can run themselves and name the subset limit plainly. You give the client an exit from any single vendor."
+   },
+   "sourced_from": "Cloudflare Clef 2 release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "label": "Cloudflare Clef 2 release post"
+   },
+   "url": "https://huggingface.co/Cloudflare/clef-2",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "An operations team pays you to triage listing, claim, or invoice photo sets with Clef 2 scores.",
+    "The scores miss too often on client photos, and you keep Clef 2 as a demo instead of a paid setup."
+   ],
+   "diagnostic_evidence": "A paid triage setup on one real photo set supports the first hypothesis. A trial where checked scores disagree with human reviewers too often supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one team that reviews photo sets or documents by hand and would pay to triage them faster.",
+     "test": "You score one real photo set against typed questions and check the scores against human answers before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Clef 2 scores one client photo set against your typed questions",
+    "You check the scores against human reviewer answers",
+    "One team starts a paid triage setup"
+   ],
+   "reroute_if": "A team pays: stay Exploit and sell the triage setup. Teams pass: move to Share and publish your question schemas and checking notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cloudflare released Clef 2 on December 11, 2026, with open weights on Hugging Face under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "Clef 2 reads text, JSON, and up to 32 images per request, answers up to 64 typed questions in one pass, and costs $0.24 per million input tokens hosted with no output charge."
+    },
+    {
+     "type": "judgment",
+     "text": "Clef 2 is open weights, a subset of open source, not fully open source, because the release post publishes no training data or training code and you cannot rebuild it."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one team that reviews photo sets or documents by hand and would pay to triage them faster."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by selling one photo and document triage setup built on Clef 2 to a team that reviews listings, claims, or invoices."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cloudflare released Clef 2 on December 11, 2026, with open weights on Hugging Face under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cloudflare Clef 2 release post"
+    },
+    {
+     "claim": "Clef 2 reads text, JSON, and up to 32 images per request, answers up to 64 typed questions in one pass, and costs $0.24 per million input tokens hosted with no output charge.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cloudflare Clef 2 release post"
+    },
+    {
+     "claim": "Clef 2 is open weights, a subset of open source, not fully open source, because the release post publishes no training data or training code and you cannot rebuild it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cloudflare Clef 2 release post"
+    },
+    {
+     "claim": "You know one team that reviews photo sets or documents by hand and would pay to triage them faster.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by selling one photo and document triage setup built on Clef 2 to a team that reviews listings, claims, or invoices.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cloudflare Clef 2 release post"
+    }
+   ]
+  },
+  {
+   "title": "Build a local speech slowing system by January 19 for the $5,000 Mozilla Data Collective first prize",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 5000
+   },
+   "why": "Mozilla Data Collective runs Speaking Fast and Slow, a competition to transform natural paced English speech into slower learner friendly speech while preserving the speaker voice. Each submitted clip runs about 1.7 times as long as the original. Prizes are $5,000 for first, $3,000 for second, and $2,000 for third, and the competition ends January 19, 2027 at 11:59 p.m. UTC. Prize rules require pretrained model weights that are freely and publicly available to all participants, models that run locally, and no third party hosted model APIs. External data you use must be publishable on Mozilla Data Collective by the end. Winners are chosen by listening, after a leaderboard ranks speaker similarity and naturalness. You build the system on open weights you run yourself, and the same local system can later serve language teachers who adapt real recordings.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by January 19, 2027 by submitting one eligible local speech slowing system to the Speaking Fast and Slow competition.",
+   "confidence": "medium, based on the Mozilla Data Collective competition page for the prizes, the January 19, 2027 deadline, and the local open weights rules, with your build still untested",
+   "impacts": {
+    "Financial": "You chase a $5,000 cash first prize with a system you keep. You can sell the same local tool to language teachers after the competition.",
+    "Social": "You build bridging ties with speech researchers and language teachers. You show open weights running locally in a public competition.",
+    "Health": "You work in planned build sessions against a fixed deadline. You keep the work local and bounded instead of chasing hosted API credits.",
+    "Moral": "You defend models people can run themselves by competing under local open weights rules. You publish external data so other builders can reuse it."
+   },
+   "sourced_from": "Mozilla Data Collective Speaking Fast and Slow competition page",
+   "evidence": {
+    "primary": true,
+    "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/",
+    "label": "Speaking Fast and Slow competition page"
+   },
+   "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your local system slows speech naturally enough to place in the prizes or sell to teachers afterward.",
+    "The slowed clips sound mechanical, and you keep the build as a learning project with no prize."
+   ],
+   "diagnostic_evidence": "Finalists chosen by listening support the first hypothesis if your clips rank well on speaker similarity and naturalness. Low naturalness scores on the development set support the second.",
+   "assumptions": [
+    {
+     "text": "You can build and run a speech system locally with publicly available model weights before the deadline.",
+     "test": "You slow ten development clips locally and listen for voice match and natural timing before you commit the month.",
+     "review_date": "2027-01-10"
+    }
+   ],
+   "indicators": [
+    "Your system slows development clips to about 1.7 times the original length",
+    "You submit one eligible entry before January 19, 2027",
+    "Organizers name finalists after listening"
+   ],
+   "reroute_if": "You place or teachers ask for the tool: stay Exploit and sell the local system. You miss the deadline: move to Share and publish your build notes for other speech builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Speaking Fast and Slow ends January 19, 2027 at 11:59 p.m. UTC, with cash prizes of $5,000, $3,000, and $2,000."
+    },
+    {
+     "type": "fact",
+     "text": "Prize rules require freely and publicly available pretrained model weights, local model runs, and no third party hosted model APIs."
+    },
+    {
+     "type": "fact",
+     "text": "Each submitted clip runs about 1.7 times as long as the original, and winners are chosen by listening."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build and run a speech system locally with publicly available model weights before the deadline."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by January 19, 2027 by submitting one eligible local speech slowing system to the Speaking Fast and Slow competition."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Speaking Fast and Slow ends January 19, 2027 at 11:59 p.m. UTC, with cash prizes of $5,000, $3,000, and $2,000.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mozilla Data Collective competition page"
+    },
+    {
+     "claim": "Prize rules require freely and publicly available pretrained model weights, local model runs, and no third party hosted model APIs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mozilla Data Collective competition page"
+    },
+    {
+     "claim": "Each submitted clip runs about 1.7 times as long as the original, and winners are chosen by listening.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mozilla Data Collective competition page"
+    },
+    {
+     "claim": "You can build and run a speech system locally with publicly available model weights before the deadline.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by January 19, 2027 by submitting one eligible local speech slowing system to the Speaking Fast and Slow competition.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Mozilla Data Collective competition page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
