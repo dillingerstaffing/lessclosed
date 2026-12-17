@@ -6096,6 +6096,419 @@
     }
    ],
    "review": "Not yet reviewed"
+  },
+  {
+   "title": "Post-train an Olmicro fully open base model on modest hardware and sell the specialized result",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Ai2 released Olmicro on November 30, 2026: five fully open base models from 275M to 2.7B parameters with weights, 1,707 intermediate checkpoints, training data, training code, and evaluations. Every size supports context up to 64K tokens, and the hybrid design cuts the memory long documents need. Ai2 reports Olmicro 2.7B averaging 56.5 on OlmoBaseEval, near SmolLM3 3B at 56.7 on less than half the training tokens, and those scores are Ai2 reported. This is fully open source you can rebuild and inspect end to end, not open weights alone, and the tradeoff is plain: a small base model needs your post-training before it earns money, and it will not match a frontier closed model on broad chat. You pick the smallest size that fits one paid niche, post-train it on documents you may use, and sell a private specialized tool that runs on hardware you or your client own.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by downloading one Olmicro size and post-training it for one named niche.",
+   "confidence": "high, based on the Ai2 Olmicro release post for the open artifacts, sizes, and reported scores",
+   "impacts": {
+    "Financial": "You sell a specialized private tool built on a model you own outright. You keep the margin a closed model subscription would take each month.",
+    "Social": "You publish your post-training recipe so other builders can copy it. You build a bridging tie to labs and clients who value inspectable models.",
+    "Health": "You run experiments on modest hardware at your own pace. You keep your evenings free of overnight cloud bills and queue watching.",
+    "Moral": "You defend creating, using, and distributing open source AI by shipping a model anyone can audit. You show a transparent model doing paid work in public."
+   },
+   "sourced_from": "Ai2 Olmicro release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://allenai.org/blog/olmicro",
+    "label": "Ai2 release post"
+   },
+   "url": "https://github.com/allenai/olmicro",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your post-trained Olmicro model wins one paid niche because privacy and ownership matter there.",
+    "The small base model falls short on your niche, and post-training costs more than clients pay."
+   ],
+   "diagnostic_evidence": "One client paying for the specialized tool supports the first hypothesis. Repeated quality failures on real client documents support the second.",
+   "assumptions": [
+    {
+     "text": "You have one paid niche where a small private specialized model beats a closed subscription.",
+     "test": "You name one niche, one Olmicro size, and one test set before you download weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your post-trained model passes a test on real niche documents",
+    "A client pays for the private tool",
+    "Ai2 publishes new Olmicro checkpoints or recipes"
+   ],
+   "reroute_if": "Clients pay: stay Exploit and publish the recipe. Quality keeps failing your test: move to Share and send the release to a researcher who studies training.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released five Olmicro base models from 275M to 2.7B parameters with weights, intermediate checkpoints, training data, training code, and evaluations."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 reports Olmicro 2.7B averaging 56.5 on OlmoBaseEval and context support up to 64K tokens across sizes."
+    },
+    {
+     "type": "judgment",
+     "text": "Olmicro is fully open source you can rebuild and inspect, and its small size trades broad chat strength for ownership and low running cost."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one paid niche where a small private specialized model beats a closed subscription."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by downloading one Olmicro size and post-training it for one named niche."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ai2 released five Olmicro base models from 275M to 2.7B parameters with weights, intermediate checkpoints, training data, training code, and evaluations.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 Olmicro release post"
+    },
+    {
+     "claim": "Ai2 reports Olmicro 2.7B averaging 56.5 on OlmoBaseEval and context support up to 64K tokens across sizes.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 Olmicro release post"
+    },
+    {
+     "claim": "Olmicro is fully open source you can rebuild and inspect, and its small size trades broad chat strength for ownership and low running cost.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ai2 Olmicro release post"
+    },
+    {
+     "claim": "You have one paid niche where a small private specialized model beats a closed subscription.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by downloading one Olmicro size and post-training it for one named niche.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ai2 Olmicro release post"
+    }
+   ]
+  },
+  {
+   "title": "Apply to FLOSS/fund for $10,000 to $100,000 to maintain your open source AI project",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Zerodha runs FLOSS/fund, which gives up to $1 million a year to free and open source projects globally, for individuals and organizations, big and small. A single recipient gets a minimum of $10,000 and up to $100,000. You apply by publishing a funding.json manifest in your project repository or website and submitting it through the FLOSS/fund directory, so the fund can see your project, licenses, and funding needs in one machine readable file. A fully open source AI project fits directly when your code, weights, and data carry free licenses. You write the manifest for one maintained project, name the maintenance work the money buys, and submit it this month.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by publishing a funding.json manifest and submitting your project for a decision.",
+   "confidence": "medium, based on the FLOSS/fund announcement and homepage, which state the pool and range but no selection odds",
+   "impacts": {
+    "Financial": "You earn $10,000 to $100,000 for maintenance work you already do unpaid. You spend the grant on releases instead of chasing small contracts.",
+    "Social": "You list your project in a directory other funders can crawl. You build a bridging tie to maintainers and funders who find you there.",
+    "Health": "You fund the maintenance hours that now eat your nights. You keep a steadier schedule because the work pays.",
+    "Moral": "You keep a fully open project alive without closing it to survive. You defend distributing open source AI by proving openness can pay its maintainers."
+   },
+   "sourced_from": "FLOSS/fund announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://floss.fund/blog/announcing-floss-fund/",
+    "label": "FLOSS/fund announcement"
+   },
+   "url": "https://dir.floss.fund",
+   "links": [
+    {
+     "label": "FLOSS/fund homepage",
+     "url": "https://floss.fund/"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "FLOSS/fund selects your maintained open project and pays within the stated range.",
+    "The fund passes this round, and your manifest still draws other funders."
+   ],
+   "diagnostic_evidence": "A selection email naming an amount supports the first hypothesis. A pass with your listing live in the directory supports the second.",
+   "assumptions": [
+    {
+     "text": "You maintain one open source AI project with users who would notice if it stopped.",
+     "test": "You name one maintained open project, its licenses, and the maintenance work one grant would buy.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your funding.json manifest validates and lists in the directory",
+    "FLOSS/fund replies about your project",
+    "A grant amount lands for maintenance work"
+   ],
+   "reroute_if": "Money lands: stay Exploit and ship the maintenance plan. The fund passes twice: move to Share and send the directory to a maintainer with a larger user base.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "FLOSS/fund gives up to $1 million a year to free and open source projects globally, with $10,000 to $100,000 for a single recipient."
+    },
+    {
+     "type": "fact",
+     "text": "You apply by publishing a funding.json manifest and submitting it through the FLOSS/fund directory."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open source AI project with free licenses on code, weights, and data fits the fund directly."
+    },
+    {
+     "type": "assumption",
+     "text": "You maintain one open source AI project with users who would notice if it stopped."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by publishing a funding.json manifest and submitting your project for a decision."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "FLOSS/fund gives up to $1 million a year to free and open source projects globally, with $10,000 to $100,000 for a single recipient.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FLOSS/fund announcement"
+    },
+    {
+     "claim": "You apply by publishing a funding.json manifest and submitting it through the FLOSS/fund directory.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FLOSS/fund announcement"
+    },
+    {
+     "claim": "A fully open source AI project with free licenses on code, weights, and data fits the fund directly.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the FLOSS/fund announcement"
+    },
+    {
+     "claim": "You maintain one open source AI project with users who would notice if it stopped.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by publishing a funding.json manifest and submitting your project for a decision.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the FLOSS/fund announcement"
+    }
+   ]
+  },
+  {
+   "title": "Oppose California SB 27 compute caps unless open model releases stay outside state pacing",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senator Josh Becker introduced the Keeping Human Control of AI Act, SB 27, on December 7, 2026. The bill would make large frontier developers publish monthly compute allocation reports and would let CalOES cap computing for frontier research, delay or limit internal deployment of new frontier models, and require a minimum share of compute for risk work. The duties aim at the largest developers, and the text gives open model publishers no clear protection of their own. You contact your California senator and assemblymember through the Protect Open-Source Developers in Your Statehouse campaign and ask them to keep publishing an open model outside state pacing, with duties on the largest developers only.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+   "confidence": "medium, based on the senator press release for the bill duties, with the bill number from sponsor releases",
+   "impacts": {
+    "Financial": "You keep publishing open model services in California without pricing in a state pacing gate. You spend your budget on building instead of compliance staff.",
+    "Social": "You contact Sacramento beside open builders in other districts. You build a bonding tie with publishers who face the same state rules.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating, using, and distributing open source AI against state pacing of publication. You stand for lawful tools reaching the public without a state brake first."
+   },
+   "sourced_from": "Senator Becker press release",
+   "evidence": {
+    "primary": true,
+    "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+    "label": "senator press release"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-27",
+   "links": [
+    {
+     "label": "SB 27 bill text and explainers",
+     "url": "https://humancontrolact.org/text/"
+    },
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text protects open model publication and small developers in plain words.",
+    "Compute caps and deployment pacing advance, and open publishers get pulled in by broad definitions."
+   ],
+   "diagnostic_evidence": "Amended text naming open publication as outside pacing supports the first hypothesis. A committee vote keeping broad developer definitions supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or use open models that California rules could reach.",
+     "test": "You name one open model or service you publish, host, or use in California before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 27 gets a committee hearing date",
+    "Amendments name open source publication",
+    "CalOES pacing powers stay in the text"
+   ],
+   "reroute_if": "Text protects open publication: move to Share and send the language to other state builders. The bill dies in committee: move to Ignore and stop tracking it. Pacing advances without protection: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 27 would let the state cap compute and delay deployment for frontier developers, and it gives open model publishers no clear protection. Please keep publishing an open model outside state pacing, and keep duties on the largest developers only. Thank you.",
+    "California Assemblymember": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 27 would let the state cap compute and delay deployment for frontier developers, and it gives open model publishers no clear protection. Please keep publishing an open model outside state pacing, and keep duties on the largest developers only. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run. SB 27 could let the state slow down new models before people like me ever see them. Please protect open publication and keep the duties on the largest companies only. Thank you."
+   },
+   "featured": true,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator Becker introduced the Keeping Human Control of AI Act on December 7, 2026, with monthly compute reports for large frontier developers."
+    },
+    {
+     "type": "fact",
+     "text": "The bill would let CalOES cap frontier research compute and delay or limit internal deployment of new frontier models."
+    },
+    {
+     "type": "judgment",
+     "text": "Open publishers need plain protection in the text, because broad developer definitions can pull publication into state pacing."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or use open models that California rules could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator Becker introduced the Keeping Human Control of AI Act on December 7, 2026, with monthly compute reports for large frontier developers.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Senator Becker press release"
+    },
+    {
+     "claim": "The bill would let CalOES cap frontier research compute and delay or limit internal deployment of new frontier models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Senator Becker press release"
+    },
+    {
+     "claim": "Open publishers need plain protection in the text, because broad developer definitions can pull publication into state pacing.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the senator press release"
+    },
+    {
+     "claim": "You publish, host, or use open models that California rules could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the senator press release"
+    }
+   ],
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Comment by February 22 so NIST uplift practices reward auditable open models",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "NIST requests public comment on draft SP 2400-801, Practices for Evaluating SI-Driven Uplift, through February 22, 2027. The draft covers how evaluators define an uplift question, design a study, and document and report results, and NIST asks what practices are missing and what terms need definitions. You email one comment asking NIST to count reproducibility as a first class practice: published weights, data, and code let any evaluator rerun an uplift study, and the guidance should stay voluntary rather than become a gate on publishing open models. You send the comment in any form, including bulleted points, to the address NIST lists.",
+   "likelihood": "Very likely (about 90%) you can complete the Ensure step this month by emailing one bulleted comment to NIST before February 22.",
+   "confidence": "high, based on the NIST comment notice for the draft scope, deadline, and comment address",
+   "impacts": {
+    "Financial": "You help buyers price auditable open models against closed claims they cannot rerun. You win work where a client can check your numbers before paying.",
+    "Social": "You put your name beside evaluators who publish their methods. You build a bridging tie to procurement readers who use NIST language.",
+    "Health": "You send one short comment and close the tab. You keep your week for building instead of watching a comment docket.",
+    "Moral": "You defend creating, using, and distributing open source AI by making auditability count. You stand for evidence anyone can rerun over claims nobody can check."
+   },
+   "sourced_from": "NIST comment notice",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nist.gov/news-events/news/2026/11/toward-best-practices-evaluating-si-driven-uplift",
+    "label": "NIST comment notice"
+   },
+   "url": "mailto:SP-2400-801@nist.gov",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "The final practices name reproducibility and published artifacts, and stay voluntary guidance.",
+    "The practices stay silent on reproducibility, so closed vendors keep an evidence edge buyers cannot test."
+   ],
+   "diagnostic_evidence": "Final text naming published weights, data, and code supports the first hypothesis. Final text with no reproducibility practice supports the second.",
+   "assumptions": [
+    {
+     "text": "You sell or build open model work where clients ask for measured results.",
+     "test": "You write three bullets naming one uplift claim a client asked you to prove.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The comment period closes February 22, 2027",
+    "NIST publishes a revised draft or final practices",
+    "Procurement guides cite the uplift practices"
+   ],
+   "reroute_if": "Final text rewards auditable open models: move to Share and send it to buyers you pitch. The draft turns into a publication gate: stay Ensure and comment again with other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NIST requests public comment on draft SP 2400-801 through February 22, 2027, by email in any form."
+    },
+    {
+     "type": "fact",
+     "text": "The draft covers defining an uplift question, designing a study, and documenting and reporting results."
+    },
+    {
+     "type": "judgment",
+     "text": "Published weights, data, and code let any evaluator rerun an uplift study, so reproducibility belongs in the practices."
+    },
+    {
+     "type": "assumption",
+     "text": "You sell or build open model work where clients ask for measured results."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ensure step this month by emailing one bulleted comment to NIST before February 22."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NIST requests public comment on draft SP 2400-801 through February 22, 2027, by email in any form.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST comment notice"
+    },
+    {
+     "claim": "The draft covers defining an uplift question, designing a study, and documenting and reporting results.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIST comment notice"
+    },
+    {
+     "claim": "Published weights, data, and code let any evaluator rerun an uplift study, so reproducibility belongs in the practices.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIST comment notice"
+    },
+    {
+     "claim": "You sell or build open model work where clients ask for measured results.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ensure step this month by emailing one bulleted comment to NIST before February 22.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIST comment notice"
+    }
+   ]
   }
  ],
  "capital_definitions": {
