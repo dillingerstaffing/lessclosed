@@ -27658,6 +27658,362 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Run the Sunflower GGUF on one machine and sell private African language translation",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Sunbird published GGUF files for Sunflower-Qwen3.8-27B on December 16, 2026. The Q4_K_M file is 16.7 GB and runs in llama.cpp, and the card says Q6_K at 22.1 GB matches the full model on its test. The license is Apache 2.0, as for the main model. You download the Q4_K_M file, turn thinking off for translation, and test it on documents in the languages your client uses. You then sell an offline translation setup to a clinic, school, or aid group that cannot send documents to a hosted service. No training data release is stated on the GGUF card, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if one clinic, school, or aid group will pay for a private Sunflower translation test.",
+   "confidence": "medium, based on the Sunbird GGUF model card for file sizes, license, and usage, with client demand still untested",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one offline translation setup and its test. You keep client documents on client hardware, and privacy carries the price.",
+    "Social": "You show a clinic or school translation running on a machine they own. You build a bridging tie with teams who cannot use hosted services.",
+    "Health": "You run one bounded translation test with human review before real use. You keep your hours set by the test scope instead of an always on service.",
+    "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Sunbird Sunflower GGUF model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Sunbird/Sunflower-Qwen3.8-27B-GGUF",
+    "label": "Sunflower GGUF model card"
+   },
+   "url": "https://huggingface.co/Sunbird/Sunflower-Qwen3.8-27B-GGUF",
+   "hypotheses": [
+    "A clinic, school, or aid group pays for a private Sunflower translation test and expands it.",
+    "No client funds a test this month, and you keep the setup as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid translation test supports the first hypothesis. A month of outreach with no funded test supports the second.",
+   "indicators": [
+    "A client funds a private Sunflower translation test",
+    "Sunflower passes the client language checks with human review",
+    "A second group asks for an offline setup"
+   ],
+   "reroute_if": "A client pays for a test: stay Exploit and sell the rollout. No client funds a test this month: move to Share and publish your setup notes. Translation quality fails the client checks: move to Ignore for that client and offer a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Sunbird published GGUF files for Sunflower-Qwen3.8-27B on December 16, 2026, with a 16.7 GB Q4_K_M file for llama.cpp."
+    },
+    {
+     "type": "fact",
+     "text": "The Sunflower GGUF card states an Apache 2.0 license, as for the main model, and says to turn thinking off for translation."
+    },
+    {
+     "type": "assumption",
+     "text": "One clinic, school, or aid group will pay for a private Sunflower translation test this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month if one clinic, school, or aid group will pay for a private Sunflower translation test."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Sunbird published GGUF files for Sunflower-Qwen3.8-27B on December 16, 2026, with a 16.7 GB Q4_K_M file for llama.cpp.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sunbird Sunflower GGUF model card"
+    },
+    {
+     "claim": "The Sunflower GGUF card states an Apache 2.0 license, as for the main model, and says to turn thinking off for translation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sunbird Sunflower GGUF model card"
+    },
+    {
+     "claim": "One clinic, school, or aid group will pay for a private Sunflower translation test this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if one clinic, school, or aid group will pay for a private Sunflower translation test.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "One clinic, school, or aid group will pay for a private Sunflower translation test this month.",
+     "test": "You price one offline translation test in writing before you pitch a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "date": "2026-12-17",
+   "links": []
+  },
+  {
+   "title": "Do not build a paid science image product on InnovatorVL-v2 weights yet",
+   "decision": "Ignore",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "warning",
+   "why": "InnovatorLab publishes InnovatorVL-v2 as a dense 9B multimodal model with strong science image scores. The model card license section says the license field is a placeholder. The card says the owner must set the license before you rely on the model commercially. You skip a paid product on these weights until a real license appears. You use a licensed model for client work in the meantime, and you check the card again before you spend money on a build.",
+   "likelihood": "Very likely (about 90%) you can complete the Ignore step today by checking the license section and choosing a licensed model for paid work.",
+   "confidence": "high, based on the InnovatorVL-v2 model card license section, with any future license change still unseen",
+   "impacts": {
+    "Financial": "You keep your money by skipping a build you cannot sell with clear rights. You spend your hours on a licensed model a client can pay for.",
+    "Social": "You tell a lab plainly why you will not build on placeholder terms. You build a bridging tie with clients who value clear rights.",
+    "Health": "You make one license check in one short sitting. You keep your evening free from a build that could strand your work.",
+    "Moral": "You defend open source rights by refusing to call placeholder terms open. You keep faith with clients who need rights they can read."
+   },
+   "sourced_from": "InnovatorVL-v2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/InnovatorLab/InnovatorVL-v2",
+    "label": "InnovatorVL-v2 model card"
+   },
+   "url": "https://huggingface.co/InnovatorLab/InnovatorVL-v2",
+   "hypotheses": [
+    "The owner sets a real license and the model becomes usable for paid work.",
+    "The license stays a placeholder and paid builds on these weights stay exposed."
+   ],
+   "diagnostic_evidence": "A named license on the card supports the first hypothesis. A placeholder license section at review supports the second.",
+   "indicators": [
+    "The card names a real license",
+    "The owner states commercial terms in writing",
+    "A licensed model covers the client science image work"
+   ],
+   "reroute_if": "A real license appears: move to Exploit and test a paid science image setup. The license stays a placeholder: stay Ignore and use a licensed model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "InnovatorLab publishes InnovatorVL-v2 as a dense 9B multimodal model."
+    },
+    {
+     "type": "fact",
+     "text": "The InnovatorVL-v2 card says the license field is a placeholder and the owner must set it before commercial reliance."
+    },
+    {
+     "type": "assumption",
+     "text": "You have paid science image work that needs a licensed model this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ignore step today by checking the license section and choosing a licensed model for paid work."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "InnovatorLab publishes InnovatorVL-v2 as a dense 9B multimodal model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "InnovatorVL-v2 model card"
+    },
+    {
+     "claim": "The InnovatorVL-v2 card says the license field is a placeholder and the owner must set it before commercial reliance.",
+     "source": "A",
+     "information": "2",
+     "source_name": "InnovatorVL-v2 model card"
+    },
+    {
+     "claim": "You have paid science image work that needs a licensed model this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ignore step today by checking the license section and choosing a licensed model for paid work.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "You have paid science image work that needs a licensed model this month.",
+     "test": "You check the license section again before you quote any client build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "date": "2026-12-17",
+   "links": []
+  },
+  {
+   "title": "Apply on a rolling basis for up to $200 a month in Kilo credits to maintain your open source AI project",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "question_type": "estimative",
+   "why": "Kilo runs an open source sponsorship program with rolling review. The Premier tier gives 25 Enterprise seats, code reviews, and up to $200 a month in Kilo credits. The Growth tier gives $20 to $100 a month in credits, and Kilo sets your tier at review. Your project needs a public repository, a valid open source license such as MIT, and code reviews enabled on public pull requests. You consent to Kilo featuring your project in its showcase. You apply with your open source AI repository and spend any credits on maintaining that project.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if Kilo accepts your project at a tier that carries credits.",
+   "confidence": "medium, based on the Kilo open source sponsorship page for tiers and requirements, with your tier still set by Kilo review",
+   "impacts": {
+    "Financial": "You earn up to $200 a month in credits that pay a tool bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your open source AI project in the Kilo showcase. You build a bridging tie with maintainers who review code in public.",
+    "Health": "You let code reviews catch routine flaws before you read every line. You keep your maintenance hours bounded and planned.",
+    "Moral": "You maintain open source AI in public under a clear license. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "Kilo open source sponsorship page",
+   "evidence": {
+    "primary": true,
+    "url": "https://kilo.ai/oss",
+    "label": "Kilo sponsorship page"
+   },
+   "url": "https://kilo.ai/oss",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 200
+   },
+   "hypotheses": [
+    "Kilo accepts your project at a credit tier and you spend the credits on maintenance.",
+    "Kilo places you at the Seed tier or declines, and you keep maintaining without credits."
+   ],
+   "diagnostic_evidence": "A credit tier offer supports the first hypothesis. A Seed tier offer or a decline supports the second.",
+   "indicators": [
+    "Kilo offers a tier with monthly credits",
+    "Code reviews run on your public pull requests",
+    "Credits cover a tool bill you would have paid"
+   ],
+   "reroute_if": "Kilo grants credits: stay Exploit and spend them on maintenance. Kilo offers no credits: move to Share and send the program to a larger project. Terms change against open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kilo states Premier tier projects receive up to $200 a month in Kilo credits, with rolling review."
+    },
+    {
+     "type": "fact",
+     "text": "Kilo requires a public open source repository, a valid open source license, code reviews on public pull requests, and showcase consent."
+    },
+    {
+     "type": "assumption",
+     "text": "Kilo will accept your open source AI project at a tier that carries credits."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month if Kilo accepts your project at a tier that carries credits."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kilo states Premier tier projects receive up to $200 a month in Kilo credits, with rolling review.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Kilo open source sponsorship page"
+    },
+    {
+     "claim": "Kilo requires a public open source repository, a valid open source license, code reviews on public pull requests, and showcase consent.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Kilo open source sponsorship page"
+    },
+    {
+     "claim": "Kilo will accept your open source AI project at a tier that carries credits.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if Kilo accepts your project at a tier that carries credits.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "Kilo will accept your open source AI project at a tier that carries credits.",
+     "test": "You apply with your public repository and record the tier Kilo offers.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "date": "2026-12-17",
+   "links": []
+  },
+  {
+   "title": "Apply on a rolling basis for 20,000 Qoder credits ($200 value) as an open source contributor",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "question_type": "estimative",
+   "why": "Qoder gives open source contributors one month of Ultra with 20,000 credits, a $200 value, or a 20,000 add-on credits pack if you already pay. Credits pay a tool bill, not you, and unused credits expire. You need a personal Qoder account, a GitHub account at least 2 years old, and public open source activity in the last 90 days. You also meet one contribution bar, such as 1,000 combined stars or 20 merged external pull requests in a year, or you ask for manual review as an active maintainer. Qoder reviews applications in 5 to 7 business days and grants the pass once per developer.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month if your public open source record meets one Qoder contribution bar or passes manual review.",
+   "confidence": "medium, based on the Qoder Developer Pass page for credits, eligibility, and review time, with your approval still set by Qoder review",
+   "impacts": {
+    "Financial": "You earn $200 in stated credits that pay a tool bill, not you. You keep your cash for client work and hardware.",
+    "Social": "You show your public open source record to Qoder reviewers. You build a bridging tie with maintainers who ship in public.",
+    "Health": "You spend the credits in one planned month of maintenance. You keep your hours bounded instead of chasing expiring credits.",
+    "Moral": "You maintain open source work under a clear license in public. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "Qoder Developer Pass page",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.qoder.com/events/opensource",
+    "label": "Qoder Developer Pass page"
+   },
+   "url": "https://qoder.com/open-source-activity",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 200
+   },
+   "hypotheses": [
+    "Qoder approves your application and you spend the credits on open source maintenance.",
+    "Qoder declines or your record falls short, and you keep maintaining without credits."
+   ],
+   "diagnostic_evidence": "An approval notice supports the first hypothesis. No approval after review supports the second.",
+   "indicators": [
+    "Qoder approves your Developer Pass application",
+    "Credits land on your personal account",
+    "You spend credits on open source maintenance"
+   ],
+   "reroute_if": "Qoder grants credits: stay Exploit and spend them before they expire. Qoder declines: move to Share and send the program to a maintainer who meets a bar. Terms change against open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Qoder states open source contributors receive 20,000 credits, a $200 value, once per developer, with review in 5 to 7 business days."
+    },
+    {
+     "type": "fact",
+     "text": "Qoder requires a GitHub account at least 2 years old, public open source activity in the last 90 days, and one contribution bar or manual review."
+    },
+    {
+     "type": "assumption",
+     "text": "Your public open source record meets one Qoder contribution bar or passes manual review."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month if your public open source record meets one Qoder contribution bar or passes manual review."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Qoder states open source contributors receive 20,000 credits, a $200 value, once per developer, with review in 5 to 7 business days.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Qoder Developer Pass page"
+    },
+    {
+     "claim": "Qoder requires a GitHub account at least 2 years old, public open source activity in the last 90 days, and one contribution bar or manual review.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Qoder Developer Pass page"
+    },
+    {
+     "claim": "Your public open source record meets one Qoder contribution bar or passes manual review.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month if your public open source record meets one Qoder contribution bar or passes manual review.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "Your public open source record meets one Qoder contribution bar or passes manual review.",
+     "test": "You apply once with your representative repositories and record the outcome.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "date": "2026-12-17",
+   "links": []
   }
  ],
  "capital_definitions": {
