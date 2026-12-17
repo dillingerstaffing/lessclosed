@@ -19316,6 +19316,239 @@
     "kind": "cash",
     "amount_usd": 15000
    }
+  },
+  {
+   "title": "Comment by February 1 so DOT builds its data translation tool on open source you can reuse",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The U.S. Department of Transportation published a request for information on December 17, 2026. DOT seeks feedback on creating an open source data translation tool so state transportation centers can share near real time road data without restrictive proprietary software. Responses are due February 1, 2027. Question B9 asks about a cloud frontier model versus a locally hosted open weight model. Question C4 asks how intellectual property and open source licensing can keep federal and state use unencumbered. You start at osaidefense.org, read the tracker and forum discussion there, then email one comment with docket DOT-OST-2025-5050 in the subject. You ask DOT to let deterministic, versioned rules carry production translation, let a fully open source model only propose mappings, and require a named human to approve each mapping before use. You ask DOT to publish the code, mappings, tests, and licenses so small builders can reuse the tool and sell support. DOT does not pay for responses and may issue a request for proposals later in the fiscal year.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one comment on docket DOT-OST-2025-5050 before February 1, 2027.",
+   "confidence": "high, based on the Federal Register notice for the December 17 publication, February 1 deadline, questions B9 and C4, and the no-payment and possible proposal terms",
+   "impacts": {
+    "Financial": "You put your name and design in the public record before any request for proposals. You gain a head start selling support, deployment, and mapping work if DOT or a state adopts the open tool.",
+    "Social": "You file a comment transportation builders and open source builders can cite. You build bridging ties with state data teams that need the same translation layer.",
+    "Health": "You write one bounded comment instead of tracking the docket every night. You help road crews and drivers get work zone and lane closure alerts from data states can share.",
+    "Moral": "You defend creating, using, and distributing open source AI inside a public tool. You stand for code, mappings, and licenses any small builder can inspect and reuse."
+   },
+   "sourced_from": "Federal Register notice",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25729.htm",
+    "label": "Federal Register notice"
+   },
+   "url": "mailto:digitalcorridors.program@dot.gov",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "DOT adopts deterministic open rules with a locally hosted open model proposing mappings for human approval.",
+    "DOT chooses a cloud frontier model or proprietary connectors and small builders inherit a closed translation layer."
+   ],
+   "diagnostic_evidence": "A later request for proposals naming open licenses, local deployment, versioned mappings, and human approval supports the first hypothesis. Cloud-only architecture or proprietary connector terms support the second.",
+   "assumptions": [
+    {
+     "text": "You can answer questions B9 and C4 with one concrete mapping example from your own building work.",
+     "test": "You draft the example and name the license terms before you send the comment.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "indicators": [
+    "Your comment is filed on docket DOT-OST-2025-5050",
+    "DOT issues a request for proposals later in the fiscal year",
+    "DOT names the architecture and license terms"
+   ],
+   "reroute_if": "DOT issues an open request for proposals: move to Exploit and bid or sell support. DOT chooses cloud-only or proprietary terms: stay Ensure and comment at the next opening. February 1 passes with no proposal path: move to Ignore with indicators standing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DOT published the request for information on December 17, 2026, and responses are due February 1, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "DOT seeks feedback on an open source data translation tool for near real time transportation data without restrictive proprietary software."
+    },
+    {
+     "type": "fact",
+     "text": "Question B9 asks about a cloud frontier model versus a locally hosted open weight model, and question C4 asks about intellectual property and open source licensing."
+    },
+    {
+     "type": "fact",
+     "text": "DOT does not pay for responses and may issue a request for proposals later in the fiscal year."
+    },
+    {
+     "type": "judgment",
+     "text": "Deterministic versioned rules with a fully open source model proposing mappings for human approval keep production translation auditable and reusable."
+    },
+    {
+     "type": "assumption",
+     "text": "You can answer questions B9 and C4 with one concrete mapping example from your own building work."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one comment on docket DOT-OST-2025-5050 before February 1, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DOT published the request for information on December 17, 2026, and responses are due February 1, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Federal Register notice"
+    },
+    {
+     "claim": "DOT seeks feedback on an open source data translation tool for near real time transportation data without restrictive proprietary software.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Federal Register notice"
+    },
+    {
+     "claim": "Question B9 asks about a cloud frontier model versus a locally hosted open weight model, and question C4 asks about intellectual property and open source licensing.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Federal Register notice"
+    },
+    {
+     "claim": "DOT does not pay for responses and may issue a request for proposals later in the fiscal year.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Federal Register notice"
+    },
+    {
+     "claim": "Deterministic versioned rules with a fully open source model proposing mappings for human approval keep production translation auditable and reusable.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Federal Register notice"
+    },
+    {
+     "claim": "You can answer questions B9 and C4 with one concrete mapping example from your own building work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one comment on docket DOT-OST-2025-5050 before February 1, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Federal Register notice"
+    }
+   ]
+  },
+  {
+   "title": "Run Theta 200M on your own GPU and sell model zoo search and audit demos",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Weight Space Labs released Theta checkpoints under the MIT License. Theta encodes model weights into a latent space where you can compare, reconstruct, and optimize networks. The largest 3B checkpoint trained on 50,000 open weight models curated from more than 3.2 million models on Hugging Face. You start with Theta 200M, install wsl-theta, and run the pipeline on a CUDA GPU. You build one demo that clusters near duplicate checkpoints in a model zoo and flags pairs for a human audit. The tradeoff is plain: reconstruction is lossy, with Theta 200M averaging 37.9% top-1 accuracy after reconstruction and 44.6% after ten refinement steps against 77.7% for the originals, so you sell search and audit help, never exact copies. Theta is open weights, not fully open source, because the card does not show a redistributable training collection and full rebuild recipe. You use it here for one narrow reason: Theta reads the weights themselves, and a fully open source chat model cannot map a model zoo this way.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running Theta 200M on your own GPU and demoing search over one model zoo.",
+   "confidence": "medium, based on the Theta 200M model card for the MIT License, quickstart, training collection, and reconstruction results, with your GPU and client demand still untested",
+   "impacts": {
+    "Financial": "You sell a fixed fee model zoo audit setup to a team with many checkpoints. You earn support fees when the team adds new checkpoints and wants the clusters checked again.",
+    "Social": "You publish the demo and its failures for other builders to copy. You build bridging ties with model zoo owners and weight space researchers who reply.",
+    "Health": "You replace manual checkpoint triage with one bounded demo run. You close the laptop after the run instead of opening files one by one at night.",
+    "Moral": "You defend distributing open weights by making them easier to compare and audit in public. You publish where reconstruction fails so buyers see the limit before they pay."
+   },
+   "sourced_from": "Theta 200M model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/weightspacelabs/theta-200M",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/weightspacelabs/theta-200M",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your Theta demo finds useful checkpoint clusters and a model zoo owner pays for an audit setup.",
+    "Reconstruction stays too lossy and buyers treat Theta as a research toy."
+   ],
+   "diagnostic_evidence": "Confirmed near duplicate pairs in a buyer model zoo support the first hypothesis. Clusters that fail hash and metadata checks support the second.",
+   "assumptions": [
+    {
+     "text": "You have a CUDA GPU and one model zoo with enough checkpoints to cluster.",
+     "test": "You encode twenty checkpoints and check three flagged pairs by hash and metadata before you pitch.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your Theta demo is published with failures named",
+    "A model zoo owner takes a meeting",
+    "A buyer pays for an audit setup"
+   ],
+   "reroute_if": "A buyer pays: stay Exploit and sell the audit setup. No buyer takes a meeting: move to Share and send the demo to one model zoo owner. Theta will not run on your GPU: move to Ignore until a smaller or CPU path ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Theta checkpoints are released under the MIT License, and Theta 200M installs with wsl-theta and runs through a CUDA pipeline."
+    },
+    {
+     "type": "fact",
+     "text": "The largest Theta checkpoint trained on 50,000 open weight models curated from more than 3.2 million models on Hugging Face."
+    },
+    {
+     "type": "fact",
+     "text": "Theta 200M averages 37.9% top-1 accuracy after reconstruction and 44.6% after ten refinement steps, against 77.7% for the originals."
+    },
+    {
+     "type": "judgment",
+     "text": "Model zoo search and audit help is the sellable narrow use, because Theta reads weights themselves and reconstruction is lossy."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a CUDA GPU and one model zoo with enough checkpoints to cluster."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running Theta 200M on your own GPU and demoing search over one model zoo."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Theta checkpoints are released under the MIT License, and Theta 200M installs with wsl-theta and runs through a CUDA pipeline.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Theta 200M model card"
+    },
+    {
+     "claim": "The largest Theta checkpoint trained on 50,000 open weight models curated from more than 3.2 million models on Hugging Face.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Theta 200M model card"
+    },
+    {
+     "claim": "Theta 200M averages 37.9% top-1 accuracy after reconstruction and 44.6% after ten refinement steps, against 77.7% for the originals.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Theta 200M model card"
+    },
+    {
+     "claim": "Model zoo search and audit help is the sellable narrow use, because Theta reads weights themselves and reconstruction is lossy.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Theta 200M model card"
+    },
+    {
+     "claim": "You have a CUDA GPU and one model zoo with enough checkpoints to cluster.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running Theta 200M on your own GPU and demoing search over one model zoo.",
+     "source": "B",
+     "information": "4",
+     "source_name": "analyst judgment based on the Theta 200M model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
