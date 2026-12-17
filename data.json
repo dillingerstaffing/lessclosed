@@ -4,7 +4,7 @@
   "domain": "lessclosed.com",
   "author": "@superpager",
   "author_url": "https://x.com/superpager",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "question": "How open is it, exactly?",
   "policy_link": {
    "label": "osaidefense.org",
@@ -11068,6 +11068,407 @@
      "source": "B",
      "information": "3",
      "source_name": "Sico-GUI-4B model card"
+    }
+   ]
+  },
+  {
+   "title": "Check Viridian-1-8B files before you repeat the fully open claim",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The Viridian-1-8B preview card states Apache-2.0 for the weights and code. The card states all training data is publicly available under permissive licenses. The card states the team releases full training recipes, dataset mixtures, training configurations, and evaluation code. That claim, if the files hold up, points toward fully open source, not only open weights, which is a subset of open source. You check the actual downloads and licenses before you repeat the claim. You send the check to one builder and ask that builder to test one link. A model you can rebuild end to end is safer to audit than a black box, because you can read the data and code that made it.",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by sending this rebuild check to one builder who repeats the Viridian claim.",
+   "confidence": "medium, based on the Viridian model card for the license and release claims, with the file check still to run",
+   "impacts": {
+    "Financial": "You quote client work on a model only after you check its files. You save the cost of rebuilding a pitch on a claim that fails.",
+    "Social": "You send one builder a concrete file check. You build bridging ties with builders who test claims in public.",
+    "Health": "You check the files once before you speak. You keep your evening and avoid a public correction later.",
+    "Moral": "You defend the rebuild right by checking files before you praise a release. You tell people exactly what you could and could not download."
+   },
+   "sourced_from": "Viridian-1-8B-Preview-SFT-Flash model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT-Flash",
+    "label": "Viridian-1-8B model card"
+   },
+   "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview-SFT-Flash",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The linked data, recipes, and code let you rebuild Viridian, so it earns a fully open source claim.",
+    "A link or license fails, so Viridian stays open weights, a subset of open source, until the team fixes it."
+   ],
+   "diagnostic_evidence": "A downloaded dataset and training code path with clear licenses supports the first hypothesis. A dead link or a noncommercial license in the mix supports the second.",
+   "assumptions": [
+    {
+     "text": "One builder you know will open the check and test a link.",
+     "test": "You send the check and ask for one tested link back.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Training code downloads",
+    "Each dataset license allows the rebuild",
+    "A builder replies with a tested link"
+   ],
+   "reroute_if": "Files and licenses clear: move to Exploit and run Viridian in client work. A link or license fails: stay Share and name the gap plainly.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Viridian-1-8B-Preview-SFT-Flash model card states Apache-2.0 for the weights and code, an 8 billion parameter model, and a 262,144 token effective serving window."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states all training data is publicly available under permissive licenses and that the team releases full training recipes, dataset mixtures, training configurations, and evaluation code."
+    },
+    {
+     "type": "judgment",
+     "text": "You should check each linked dataset, recipe, and code file before you call Viridian fully open source, because the card claim alone does not prove you can rebuild it."
+    },
+    {
+     "type": "assumption",
+     "text": "One builder you know will open the check and test a link."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by sending this rebuild check to one builder who repeats the Viridian claim."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Viridian-1-8B-Preview-SFT-Flash model card states Apache-2.0 for the weights and code, an 8 billion parameter model, and a 262,144 token effective serving window.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Viridian-1-8B-Preview-SFT-Flash model card"
+    },
+    {
+     "claim": "The model card states all training data is publicly available under permissive licenses and that the team releases full training recipes, dataset mixtures, training configurations, and evaluation code.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Viridian-1-8B-Preview-SFT-Flash model card"
+    },
+    {
+     "claim": "You should check each linked dataset, recipe, and code file before you call Viridian fully open source, because the card claim alone does not prove you can rebuild it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Viridian model card"
+    },
+    {
+     "claim": "One builder you know will open the check and test a link.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by sending this rebuild check to one builder who repeats the Viridian claim.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Viridian model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Bienenelfe-Mini on one GPU and sell private English and German document work",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Aleph Alpha released Bienenelfe-Mini checkpoints under Apache 2.0 across the full training pipeline. The model holds 11.9B total parameters and activates 0.65B per token, and the paper states it serves on a single GPU. This is open weights, a subset of open source: you can run and sell work on the weights, but the abstract does not establish training data or training code, so you cannot rebuild it from scratch. The specific reason to pick it over a larger fully open model is cost: one GPU serves private English and German document work for clients who cannot send files out. You keep client files on your machine and charge for the setup and the result.",
+   "likelihood": "Likely (about 70%) you can run Bienenelfe-Mini on one GPU this week and finish one English or German client task.",
+   "confidence": "medium, based on the Bienenelfe-Mini arXiv abstract for size, licence, and single GPU serving",
+   "impacts": {
+    "Financial": "You sell private document work that runs on one GPU you control. You keep the margin instead of paying per token.",
+    "Social": "You build bridging ties with German and English speaking clients who need private processing. You join builders sharing single GPU recipes.",
+    "Health": "You finish document batches in one sitting on your own machine. You avoid late nights moving client files between services.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show private work can stay inspectable."
+   },
+   "sourced_from": "Bienenelfe-Mini arXiv abstract",
+   "evidence": {
+    "primary": true,
+    "url": "https://arxiv.org/abs/2612.24263v1",
+    "label": "Bienenelfe-Mini paper"
+   },
+   "url": "https://arxiv.org/abs/2612.24263v1",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Clients pay for private English and German document work on one GPU.",
+    "Quality or speed falls short, and you keep Bienenelfe-Mini for research only."
+   ],
+   "diagnostic_evidence": "A paid document batch on your GPU supports the first hypothesis. Repeated quality failures on real client files support the second.",
+   "assumptions": [
+    {
+     "text": "You own or can rent one GPU that fits the checkpoint you pick.",
+     "test": "You serve the checkpoint and finish one document task before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The checkpoint serves on one GPU",
+    "One document task finishes cleanly",
+    "A client pays for private processing"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell private document work. Quality falls short: move to Ignore for client work and keep the model for research.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Aleph Alpha submitted the Bienenelfe-Mini paper on December 15, 2026, stating 11.9B total parameters and 0.65B active parameters per token."
+    },
+    {
+     "type": "fact",
+     "text": "The abstract states all checkpoints, final and intermediate across the training pipeline, carry the Apache 2.0 licence and the model serves on a single GPU."
+    },
+    {
+     "type": "judgment",
+     "text": "Bienenelfe-Mini is open weights, a subset of open source, because the abstract establishes checkpoints and licence but not training data or training code."
+    },
+    {
+     "type": "assumption",
+     "text": "You own or can rent one GPU that fits the checkpoint you pick."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run Bienenelfe-Mini on one GPU this week and finish one English or German client task."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Aleph Alpha submitted the Bienenelfe-Mini paper on December 15, 2026, stating 11.9B total parameters and 0.65B active parameters per token.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bienenelfe-Mini arXiv abstract"
+    },
+    {
+     "claim": "The abstract states all checkpoints, final and intermediate across the training pipeline, carry the Apache 2.0 licence and the model serves on a single GPU.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bienenelfe-Mini arXiv abstract"
+    },
+    {
+     "claim": "Bienenelfe-Mini is open weights, a subset of open source, because the abstract establishes checkpoints and licence but not training data or training code.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Bienenelfe-Mini arXiv abstract"
+    },
+    {
+     "claim": "You own or can rent one GPU that fits the checkpoint you pick.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run Bienenelfe-Mini on one GPU this week and finish one English or German client task.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Bienenelfe-Mini arXiv abstract"
+    }
+   ]
+  },
+  {
+   "title": "Oppose the NIST Nest of AI Expertise Act unless its open source standards stay voluntary",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "review": "Not yet reviewed",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Senators Rounds and Warner announced the NIST Nest of AI Expertise Act on December 15, 2026. The bill lets private experts lend time to NIST. The press release states the bill would direct NIST to begin working on standards related to open-source AI models. Standards can help builders who choose them. Standards hurt you when a host, buyer, or agency treats them as a condition for release, hosting, download, or use. You contact your senators through osaidefense.org. You ask them to oppose the bill unless the text states the standards stay voluntary and never gate a model release. Small and noncommercial releasers need a seat when NIST writes them.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to oppose the NIST Nest of AI Expertise Act unless its standards stay voluntary and never gate a model release.",
+   "confidence": "medium, based on the Rounds Senate press release for the announcement and the standards direction, with bill number and committee still unstated",
+   "impacts": {
+    "Financial": "If you and others keep the standards voluntary, you keep selling work on open models with no new compliance bill. You avoid paying for audits a release gate would force.",
+    "Social": "You join other builders defending open release through osaidefense.org. You build bonding ties with people who show up early.",
+    "Health": "You make one short call today instead of tracking a standards fight for months. You sleep knowing you acted while text can change.",
+    "Moral": "You defend the right to create, use, and distribute open source AI. You keep faith with builders who release in public."
+   },
+   "sourced_from": "Rounds Senate press release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-warner-introduce-legislation-to-expand-public-and-private-sector-collaboration-on-artificial-intelligence",
+    "label": "Rounds Senate press release"
+   },
+   "url": "https://osaidefense.org/take-action/#nist-nest-of-ai-expertise-act",
+   "links": [
+    {
+     "label": "osaidefense.org campaigns",
+     "url": "https://osaidefense.org/campaigns/"
+    }
+   ],
+   "scripts": {
+    "Senator": "Hello, I live in your state and I build with open source AI. I am calling about the NIST Nest of AI Expertise Act. Please oppose it unless the text states NIST standards for open source models stay voluntary and never condition release, hosting, download, or use. Small releasers need a seat when NIST writes them. Thank you."
+   },
+   "question_type": "warning",
+   "hypotheses": [
+    "The standards stay voluntary and help builders who choose them.",
+    "Hosts, buyers, or agencies treat the standards as a release gate, and small releasers pay to comply."
+   ],
+   "diagnostic_evidence": "Bill text stating voluntary use with no release condition supports the first hypothesis. Text or agency guidance tying standards to release or hosting supports the second.",
+   "assumptions": [
+    {
+     "text": "Your senators will hear a constituent concern about open source AI standards.",
+     "test": "You call through osaidefense.org and note the staffer response.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A bill number and committee appear",
+    "Text states the standards stay voluntary",
+    "A hearing or markup is scheduled"
+   ],
+   "reroute_if": "Text states voluntary standards with no release gate: move to Share and send this card to one peer. A release condition enters the text: stay Ensure and call again before markup.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senators Rounds and Warner announced the NIST Nest of AI Expertise Act on December 15, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The press release states the bill would direct NIST to begin working on standards related to open-source AI models."
+    },
+    {
+     "type": "judgment",
+     "text": "Standards written for open source models can become a release gate in practice, so you ask that they stay voluntary and never condition release, hosting, download, or use."
+    },
+    {
+     "type": "assumption",
+     "text": "Your senators will hear a constituent concern about open source AI standards."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to oppose the NIST Nest of AI Expertise Act unless its standards stay voluntary and never gate a model release."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senators Rounds and Warner announced the NIST Nest of AI Expertise Act on December 15, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Rounds Senate press release, December 15, 2026"
+    },
+    {
+     "claim": "The press release states the bill would direct NIST to begin working on standards related to open-source AI models.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Rounds Senate press release, December 15, 2026"
+    },
+    {
+     "claim": "Standards written for open source models can become a release gate in practice, so you ask that they stay voluntary and never condition release, hosting, download, or use.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Rounds Senate press release"
+    },
+    {
+     "claim": "Your senators will hear a constituent concern about open source AI standards.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to oppose the NIST Nest of AI Expertise Act unless its standards stay voluntary and never gate a model release.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org take-action page"
+    }
+   ]
+  },
+  {
+   "title": "Send this lawmaker outreach prompt to a builder who will write in their own voice",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "A builder shared a copy-paste prompt on the osaidefense forum. You edit four lines at the top. The prompt checks your lawmakers and bill text against official government records. It drafts short personal messages and 30-second phone scripts. You read every output and edit each note into your own voice before you submit it yourself. Personal messages count more than canned form letters. You send this prompt to one builder who supports open source AI and open weights, a subset of open source, and ask that builder to make one call.",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by sending this outreach prompt to one builder who wants to contact lawmakers.",
+   "confidence": "medium, based on the osaidefense forum post for the prompt, the four lines, and the December 14, 2026 records check",
+   "impacts": {
+    "Financial": "You help a builder protect the open models your work depends on. You spend minutes sharing a prompt instead of hours drafting from scratch.",
+    "Social": "You build bonding ties with a builder who acts beside you. You grow the circle of people lawmakers hear from.",
+    "Health": "You hand over a ready prompt and keep your evening. You avoid a long night drafting messages alone.",
+    "Moral": "You defend open release with accurate, personal words. You keep faith with builders who show up in their own voice."
+   },
+   "sourced_from": "osaidefense forum post",
+   "evidence": {
+    "primary": true,
+    "url": "https://forum.osaidefense.org/posts/32HwSu4dPs8YAdXHP/a-quick-copy-paste-prompt-for-verified-personalized-outreach-1",
+    "label": "osaidefense forum post"
+   },
+   "url": "https://forum.osaidefense.org/posts/32HwSu4dPs8YAdXHP/a-quick-copy-paste-prompt-for-verified-personalized-outreach-1",
+   "links": [
+    {
+     "label": "osaidefense.org campaigns",
+     "url": "https://osaidefense.org/campaigns/#outreach-prompt"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A builder uses the prompt, writes in their own voice, and makes one call.",
+    "The builder never opens it, and the share changes nothing."
+   ],
+   "diagnostic_evidence": "A reply naming a sent message or a made call supports the first hypothesis. Silence after a week supports the second.",
+   "assumptions": [
+    {
+     "text": "One builder you know wants to contact lawmakers and will edit the prompt into their own voice.",
+     "test": "You send the prompt and ask what message they sent.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A builder replies with a sent message",
+    "A builder makes a follow-up call"
+   ],
+   "reroute_if": "A builder acts: stay Share and send the prompt to one more builder. No builder acts by 2027-02-01: move to Ignore and keep your own call habit.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The osaidefense forum post states the prompt needs four edited lines and produces short personal constituent messages plus 30-second phone scripts."
+    },
+    {
+     "type": "fact",
+     "text": "The post states official records were checked December 14, 2026 and drafts run 150 to 250 words."
+    },
+    {
+     "type": "judgment",
+     "text": "A personal message checked against official records serves open source AI better than a canned form letter."
+    },
+    {
+     "type": "assumption",
+     "text": "One builder you know wants to contact lawmakers and will edit the prompt into their own voice."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by sending this outreach prompt to one builder who wants to contact lawmakers."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The osaidefense forum post states the prompt needs four edited lines and produces short personal constituent messages plus 30-second phone scripts.",
+     "source": "C",
+     "information": "2",
+     "source_name": "osaidefense forum post"
+    },
+    {
+     "claim": "The post states official records were checked December 14, 2026 and drafts run 150 to 250 words.",
+     "source": "C",
+     "information": "2",
+     "source_name": "osaidefense forum post"
+    },
+    {
+     "claim": "A personal message checked against official records serves open source AI better than a canned form letter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense forum post"
+    },
+    {
+     "claim": "One builder you know wants to contact lawmakers and will edit the prompt into their own voice.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by sending this outreach prompt to one builder who wants to contact lawmakers.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense forum post"
     }
    ]
   }
