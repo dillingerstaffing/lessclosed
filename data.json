@@ -20058,6 +20058,398 @@
      "source_name": "analyst judgment based on the GraphQL Foundation grants handbook"
     }
    ]
+  },
+  {
+   "title": "Apply on a rolling basis for up to $25,000 in Codex API credits to maintain your open source project",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "OpenAI runs a $1 million Codex open source fund and reviews applications on an ongoing basis. OpenAI gives chosen open source projects grants of up to $25,000 in API credits, not cash, to use Codex CLI and OpenAI models. You apply with your open source project and you spend the credits on maintainer work you publish in the open. The tradeoff is plain: the coding tool and the models stay closed, so you take the credits for maintenance capacity and you keep your project runnable without them.",
+   "likelihood": "Unlikely (about 30%) you win Codex API credits if you apply, because a $1 million fund at up to $25,000 a project covers a small number of projects and OpenAI publishes no acceptance rate.",
+   "confidence": "medium, based on the OpenAI Codex open source fund page for the fund size, the credit amount, and rolling review, with no acceptance rate published",
+   "impacts": {
+    "Financial": "You earn up to $25,000 in API credits if OpenAI picks your project. You spend the credits on maintenance you would otherwise fund yourself.",
+    "Social": "You build bridging ties with maintainers who win the same fund. You show your funded work in public where users can reply.",
+    "Health": "You finish one bounded maintenance list with funded help. You close the laptop when the list ends and keep your evenings for rest.",
+    "Moral": "You defend open source by keeping public code maintained in the open. You name the closed tool limit before anyone plans around it."
+   },
+   "sourced_from": "OpenAI Codex open source fund page",
+   "evidence": {
+    "primary": true,
+    "url": "https://openai.com/form/codex-open-source-fund/",
+    "label": "fund page"
+   },
+   "url": "https://openai.com/form/codex-open-source-fund/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "OpenAI picks your project and the credits fund a visible maintenance list.",
+    "OpenAI passes, and you keep the application text for the next fund."
+   ],
+   "diagnostic_evidence": "An acceptance note from OpenAI supports the first hypothesis. A rejection or silence after rolling review supports the second.",
+   "assumptions": [
+    {
+     "text": "You maintain an open source project with a named maintenance list.",
+     "test": "You write the list and link the public repo before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "OpenAI replies to your application",
+    "Credits land in your account",
+    "Your funded maintenance ships in public"
+   ],
+   "reroute_if": "OpenAI picks your project: stay Exploit and ship the maintenance list. OpenAI passes: move to Share and send this card to a maintainer with a repo ready.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenAI runs a $1 million Codex open source fund, reviews applications on an ongoing basis, and gives chosen projects up to $25,000 in API credits."
+    },
+    {
+     "type": "fact",
+     "text": "The credits pay for Codex CLI and OpenAI model use, not cash."
+    },
+    {
+     "type": "judgment",
+     "text": "A maintainer with a named public list can turn the credits into funded open source work."
+    },
+    {
+     "type": "assumption",
+     "text": "You maintain an open source project with a named maintenance list."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you win Codex API credits if you apply, because a $1 million fund at up to $25,000 a project covers a small number of projects and OpenAI publishes no acceptance rate."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenAI runs a $1 million Codex open source fund, reviews applications on an ongoing basis, and gives chosen projects up to $25,000 in API credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenAI Codex open source fund page"
+    },
+    {
+     "claim": "The credits pay for Codex CLI and OpenAI model use, not cash.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenAI Codex open source fund page"
+    },
+    {
+     "claim": "A maintainer with a named public list can turn the credits into funded open source work.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenAI Codex open source fund page"
+    },
+    {
+     "claim": "You maintain an open source project with a named maintenance list.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you win Codex API credits if you apply, because a $1 million fund at up to $25,000 a project covers a small number of projects and OpenAI publishes no acceptance rate.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenAI Codex open source fund page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 25000
+   }
+  },
+  {
+   "title": "Send this AWS hackathon to an AWS Partner team by January 20 for $2,500 cash for an open source agent connector",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Social bridging, Moral",
+   "openness": "open source",
+   "why": "AWS runs the Partnerships re:Imagined hackathon on Devpost and takes submissions until January 20, 2027 at 2:00 pm Pacific. Track 4, Community Connectors, pays $2,500 in cash each to two winners for the best open source solution. A Track 4 team publishes its code in a public GitHub repository with an open source license file anyone can detect. Only a person employed by, or authorized to act for, an AWS Partner with a paid Partner Network membership in good standing can enter. You send this hackathon to one AWS Partner team you know before January 20. That team can win cash for agent code other teams can reuse and redistribute without permission.",
+   "likelihood": "Even chance (about 50%) you can complete the Share step today by naming one AWS Partner team and sending this hackathon to that team before January 20, 2027.",
+   "confidence": "medium, based on the AWS hackathon official rules on Devpost for the prize, deadline, eligibility, and open source repository rule, with no named team yet",
+   "impacts": {
+    "Financial": "You keep your build hours for work you can enter yourself. An AWS Partner team can win the $2,500 cash instead.",
+    "Social": "You build a bridging tie with the AWS Partner team you send this to. You gain a named contact you can ask about partner agent work.",
+    "Health": "You send the rules link in one short note during the day. You keep the January 20 deadline out of your evening.",
+    "Moral": "You pass this prize to a team that can win it. That team must publish its connector as open source code anyone can reuse."
+   },
+   "sourced_from": "AWS Partnerships re:Imagined hackathon official rules",
+   "evidence": {
+    "primary": true,
+    "url": "https://awspartnerautomation.devpost.com/rules",
+    "label": "official rules"
+   },
+   "url": "https://awspartnerautomation.devpost.com/rules",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A named AWS Partner team confirms it will enter Track 4 with a public open source repository.",
+    "No named AWS Partner team confirms and enters before January 20, 2027."
+   ],
+   "diagnostic_evidence": "A named team confirming this week that it holds a paid Partner Network membership and will publish an open source repository supports the first hypothesis. No such team confirming before the deadline supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one AWS Partner team that can enter.",
+     "test": "You name the team and check its Partner Network standing this week.",
+     "review_date": "2026-12-24"
+    }
+   ],
+   "indicators": [
+    "A named AWS Partner team confirms it will enter",
+    "The team publishes its open source repository",
+    "Winners are announced around February 10, 2027"
+   ],
+   "reroute_if": "A named team confirms and enters: stay Share, then check the February 2027 winners. No team by January 20, 2027: move to Ignore for this hackathon.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AWS takes hackathon submissions until January 20, 2027 at 2:00 pm Pacific and pays $2,500 in cash each to two Track 4 best open source solution winners."
+    },
+    {
+     "type": "fact",
+     "text": "Only a person employed by, or authorized to act for, an AWS Partner with a paid Partner Network membership in good standing can enter, and a Track 4 repository must be public with an open source license file."
+    },
+    {
+     "type": "judgment",
+     "text": "A well-matched send earns goodwill whether the team wins or loses."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one AWS Partner team that can enter."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Share step today by naming one AWS Partner team and sending this hackathon to that team before January 20, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AWS takes hackathon submissions until January 20, 2027 at 2:00 pm Pacific and pays $2,500 in cash each to two Track 4 best open source solution winners.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AWS hackathon official rules on Devpost"
+    },
+    {
+     "claim": "Only a person employed by, or authorized to act for, an AWS Partner with a paid Partner Network membership in good standing can enter, and a Track 4 repository must be public with an open source license file.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AWS hackathon official rules on Devpost"
+    },
+    {
+     "claim": "A well-matched send earns goodwill whether the team wins or loses.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the AWS hackathon official rules"
+    },
+    {
+     "claim": "You know one AWS Partner team that can enter.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Share step today by naming one AWS Partner team and sending this hackathon to that team before January 20, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the AWS hackathon official rules"
+    }
+   ]
+  },
+  {
+   "title": "Send Cloudflare Infire to an inference builder who will benchmark the open Rust engine in public",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Social bridging, Moral",
+   "openness": "open source",
+   "why": "Cloudflare open sourced Infire, its Rust inference engine, under the Apache License 2.0. Cloudflare calls Infire a research reference implementation, not production ready, and says it does not plan to use Infire for new model deployments. Infire supports disaggregated prefill and decode, and that mode has no application layer authentication, so a builder keeps those servers on a private network. You send Infire to one inference builder you know. That builder can publish a benchmark or a small model support patch and earn standing for work anyone can inspect and reuse.",
+   "likelihood": "Even chance (about 50%) you can complete the Share step today by naming one inference builder and sending Infire to that builder this week.",
+   "confidence": "medium, based on the Cloudflare Infire post for the license, the research status, and the private network warning, with no named builder yet",
+   "impacts": {
+    "Financial": "You keep your GPU hours for work a client already pays for. A builder with GPUs can price inference tuning help from a public benchmark.",
+    "Social": "You build a bridging tie with the inference builder you send this to. You gain a named contact you can ask about serving costs.",
+    "Health": "You send the repository link in one short note during the day. You keep the benchmark work on the builder who owns the GPUs.",
+    "Moral": "You pass open engine code to a builder who will test it in public. You help keep inference knowledge inspectable instead of locked in one vendor."
+   },
+   "sourced_from": "Cloudflare Infire post",
+   "evidence": {
+    "primary": true,
+    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "label": "Cloudflare post"
+   },
+   "url": "https://github.com/cloudflareresearch/infire",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A named inference builder benchmarks Infire in public or lands a small patch.",
+    "No named builder picks Infire up, and the engine stays a reference only."
+   ],
+   "diagnostic_evidence": "A public benchmark or merged patch from the builder you named supports the first hypothesis. Silence from every builder you send it to supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one inference builder with GPU access.",
+     "test": "You name the builder and ask about GPU access this week.",
+     "review_date": "2026-12-24"
+    }
+   ],
+   "indicators": [
+    "A named builder confirms a benchmark plan",
+    "A public benchmark or patch appears",
+    "Cloudflare archives or revives the repository"
+   ],
+   "reroute_if": "A builder publishes a benchmark: stay Share and ask what the numbers teach. No builder by January 31, 2027: move to Ignore until a new release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cloudflare open sourced Infire under the Apache License 2.0 as a research reference implementation, not production ready."
+    },
+    {
+     "type": "fact",
+     "text": "Infire disaggregated prefill and decode has no application layer authentication, so those servers belong on a private network."
+    },
+    {
+     "type": "judgment",
+     "text": "A public benchmark earns a builder standing whether Infire wins or loses."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one inference builder with GPU access."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Share step today by naming one inference builder and sending Infire to that builder this week."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cloudflare open sourced Infire under the Apache License 2.0 as a research reference implementation, not production ready.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cloudflare Infire post"
+    },
+    {
+     "claim": "Infire disaggregated prefill and decode has no application layer authentication, so those servers belong on a private network.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cloudflare Infire post"
+    },
+    {
+     "claim": "A public benchmark earns a builder standing whether Infire wins or loses.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cloudflare Infire post"
+    },
+    {
+     "claim": "You know one inference builder with GPU access.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Share step today by naming one inference builder and sending Infire to that builder this week.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cloudflare Infire post"
+    }
+   ]
+  },
+  {
+   "title": "Run Matilda Quokka 1 40B on rented GPUs and sell private coding and maths reasoning",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Maincode released Matilda Quokka 1, a 39.1B parameter dense reasoning model with a 262,144 token context, under Apache 2.0 with attribution for the Qwen weights it reuses. Maincode built Quokka from pretrained layers of two Qwen open weights 27B models and publishes no training data or full recipe, so Quokka is open weights, not fully open source. Maincode reports the highest maths and code averages among thirteen open weights models in its own harness, and those benchmarks are vendor run. The tradeoff is plain: Quokka needs trust_remote_code in Transformers or the Matilda Quokka plugin for vLLM, and the bfloat16 weights take about 78 GB, so you rent GPUs, pin the plugin version, and sell a private setup only after your own test on client code.",
+   "likelihood": "Even chance (about 50%) you can serve Matilda Quokka 1 on rented GPUs and demo private coding help this month, because the plugin path and GPU rental are documented and your client fit is untested.",
+   "confidence": "medium, based on the Matilda Quokka 1 model card for size, license, context, and serving path, with vendor run benchmarks and your hardware untested",
+   "impacts": {
+    "Financial": "You earn setup and support fees for private coding help a client runs on rented GPUs. You sell one bounded install instead of a per token bill.",
+    "Social": "You publish your serving notes where embedded builders can copy them. You build bridging ties with teams that cannot send code out.",
+    "Health": "You keep client code on machines the client controls. You finish one bounded demo and keep your evenings for rest.",
+    "Moral": "You defend distributing open weights by shipping them under Apache 2.0 with attribution kept. You name the open weights limit in plain words before anyone pays."
+   },
+   "sourced_from": "Matilda Quokka 1 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Quokka passes your client code test and one firm pays for a private setup.",
+    "The plugin path or the vendor benchmark gap blocks the sale, and a fully open model wins instead."
+   ],
+   "diagnostic_evidence": "A client accepting Quokka on its own code in a live demo supports the first hypothesis. A failed plugin install or a weak score on client code supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one client that cannot send code to a hosted model.",
+     "test": "You run twenty real client tasks on rented GPUs before you quote.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The vLLM plugin serves Quokka on your rented GPU",
+    "One client accepts the demo on its own code",
+    "Maincode publishes training data or a full recipe"
+   ],
+   "reroute_if": "A client signs: stay Exploit and ship the private setup. Your test fails: move to Share and send the card to a builder with bigger GPUs. Maincode publishes data and recipe: stay Exploit and recheck the openness tag.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Matilda Quokka 1 is a 39.1B parameter dense model with a 262,144 token context under Apache 2.0, with attribution for reused Qwen weights and no published training data or full recipe."
+    },
+    {
+     "type": "fact",
+     "text": "Quokka needs trust_remote_code in Transformers or the Matilda Quokka plugin for vLLM, and the bfloat16 weights take about 78 GB."
+    },
+    {
+     "type": "judgment",
+     "text": "A private coding setup fits firms that cannot send code to a hosted model, once your own test passes."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one client that cannot send code to a hosted model."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can serve Matilda Quokka 1 on rented GPUs and demo private coding help this month, because the plugin path and GPU rental are documented and your client fit is untested."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Matilda Quokka 1 is a 39.1B parameter dense model with a 262,144 token context under Apache 2.0, with attribution for reused Qwen weights and no published training data or full recipe.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Matilda Quokka 1 model card"
+    },
+    {
+     "claim": "Quokka needs trust_remote_code in Transformers or the Matilda Quokka plugin for vLLM, and the bfloat16 weights take about 78 GB.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Matilda Quokka 1 model card"
+    },
+    {
+     "claim": "A private coding setup fits firms that cannot send code to a hosted model, once your own test passes.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Matilda Quokka 1 model card"
+    },
+    {
+     "claim": "You have one client that cannot send code to a hosted model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can serve Matilda Quokka 1 on rented GPUs and demo private coding help this month, because the plugin path and GPU rental are documented and your client fit is untested.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Matilda Quokka 1 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
