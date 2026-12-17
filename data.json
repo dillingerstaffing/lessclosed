@@ -21666,6 +21666,210 @@
    ],
    "reroute_if": "Three fitting firms decline by 2027-01-17: move to Share and publish your demo notes. A firm pays you: stay Exploit and sell the next cell. NVIDIA restricts commercial use: move to Ignore.",
    "openness": "open weights"
+  },
+  {
+   "title": "Apply by January 3 for the SAIGE fellowship: 3,000 euros a month to build open evaluations for open models",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Safe AI Germany runs a 12 week residential fellowship from March 15 to June 6, 2027. The technical track sits in Tubingen with the ELLIS Institute Tubingen. The fellowship pays a stipend of 3,000 euros a month, plus compute for technical projects, and charges no fees. You need a strong background in a field such as computer science or maths. Safe AI Germany accepts international applicants and offers no visa sponsorship. You must stay in Tubingen for the full programme on the technical track. Applications close January 3, 2027 at 23:59 CET. You propose one open source evaluation tool that tests open models in public, so any builder can run the same check on a model they own.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a technical track proposal before January 3, 2027.",
+   "confidence": "high, based on the Safe AI Germany fellowship page for the stipend, the dates, the tracks, and the January 3 deadline",
+   "impacts": {
+    "Financial": "You gain 3,000 euros a month for 12 weeks, plus compute for a technical project. You earn paid time to build an evaluation tool you can sell support for later.",
+    "Social": "You build bridging ties with researchers at the ELLIS Institute Tubingen and the wider cohort. You join a group that refers collaborators and work to each other.",
+    "Health": "You work one project on a set 12 week schedule in one place. You keep regular hours instead of fitting research around unpaid nights.",
+    "Moral": "You defend creating, using, and distributing open source AI by publishing evaluations anyone can rerun. You show an open model can face public checks instead of private trust."
+   },
+   "sourced_from": "Safe AI Germany fellowship page",
+   "evidence": {
+    "primary": true,
+    "url": "https://safeaigermany.org/programmes/residential-fellowship/",
+    "label": "Safe AI Germany fellowship page"
+   },
+   "url": "https://safeaigermany.org/programmes/residential-fellowship/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "SAIGE accepts you and the stipend funds 12 weeks of open evaluation work.",
+    "SAIGE passes, and you build a smaller version of the tool in public anyway."
+   ],
+   "diagnostic_evidence": "A final decision from SAIGE by February 14, 2027 supports one hypothesis and weakens the other.",
+   "assumptions": [
+    {
+     "text": "You can relocate to Tubingen for March 15 to June 6, 2027 without visa sponsorship.",
+     "test": "You check your travel documents and job leave before you apply.",
+     "review_date": "2027-01-03"
+    }
+   ],
+   "indicators": [
+    "Applications close January 3, 2027",
+    "Final decisions land by February 14, 2027",
+    "Your evaluation tool ships in public"
+   ],
+   "reroute_if": "An offer lands: stay Exploit and publish the open source tool. SAIGE passes: move to Share and send the call to a technical peer next round.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The fellowship runs 12 weeks from March 15 to June 6, 2027, with the technical track in Tubingen."
+    },
+    {
+     "type": "fact",
+     "text": "The fellowship pays a stipend of 3,000 euros a month, plus compute for technical projects, and charges no fees."
+    },
+    {
+     "type": "fact",
+     "text": "Applications close January 3, 2027 at 23:59 CET, and final decisions land by February 14, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Safe AI Germany accepts international applicants and offers no visa sponsorship."
+    },
+    {
+     "type": "assumption",
+     "text": "You can relocate to Tubingen for March 15 to June 6, 2027 without visa sponsorship."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a technical track proposal before January 3, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The fellowship runs 12 weeks from March 15 to June 6, 2027, with the technical track in Tubingen.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Safe AI Germany fellowship page"
+    },
+    {
+     "claim": "The fellowship pays a stipend of 3,000 euros a month, plus compute for technical projects, and charges no fees.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Safe AI Germany fellowship page"
+    },
+    {
+     "claim": "Applications close January 3, 2027 at 23:59 CET, and final decisions land by February 14, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Safe AI Germany fellowship page"
+    },
+    {
+     "claim": "Safe AI Germany accepts international applicants and offers no visa sponsorship.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Safe AI Germany fellowship page"
+    },
+    {
+     "claim": "You can relocate to Tubingen for March 15 to June 6, 2027 without visa sponsorship.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a technical track proposal before January 3, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Safe AI Germany fellowship page"
+    }
+   ]
+  },
+  {
+   "title": "Sell a fixed fee model risk audit with NVIDIA Model Risk Bench for teams running open models",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "NVIDIA and Microsoft co-maintain Model Risk Bench, a public suite that helps developers and enterprises assess model risks and evaluate potential mitigations. The repository maps evaluations and post-training mitigations to a risk taxonomy, and the maintainers update it with community contributions. The software in the repository carries a Creative Commons Attribution 4.0 International license. You run the evaluations against a client model that the client already hosts or runs locally. You hand the client one written list of risks you found and mitigations you recommend. You sell the audit as a fixed fee service to a small business that runs an open model and needs evidence it checked the model before customers rely on it.",
+   "likelihood": "Very likely (about 90%) you can complete the Exploit step this week by running Model Risk Bench evaluations on one open model you control and writing up the results as a sample audit.",
+   "confidence": "high, based on the NVIDIA Model Risk Bench repository for the suite, the taxonomy, the maintainers, and the license",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one audit and one written mitigation list. You reuse the same evaluation setup for the next client who runs an open model.",
+    "Social": "You build bridging ties with small businesses that run open models and need a checker they can name. You join the contributor community around a shared risk taxonomy.",
+    "Health": "You run a bounded evaluation suite on a set schedule for each client. You finish one written report instead of carrying open ended support work.",
+    "Moral": "You defend creating, using, and distributing open source AI by checking open models in the open. You show a small team can audit a model it owns instead of trusting a closed vendor claim."
+   },
+   "sourced_from": "NVIDIA Model Risk Bench repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/NVIDIA/model-risk-bench",
+    "label": "NVIDIA Model Risk Bench repository"
+   },
+   "url": "https://github.com/NVIDIA/model-risk-bench",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A small business pays you for one fixed fee audit and asks for a second check after mitigations.",
+    "No client pays yet, and your sample audit still proves the service in public."
+   ],
+   "diagnostic_evidence": "A paid audit engagement supports the first hypothesis. A published sample audit with no buyer after outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "A small business near you runs an open model and will pay for a written risk check.",
+     "test": "You pitch the fixed fee audit to three teams that run open models and count replies.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your sample audit ships in public",
+    "A client books a fixed fee audit",
+    "The repository adds new evaluations you can sell as a recheck"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the recheck after mitigations. No client pays after three pitches: move to Share and publish the sample audit for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA and Microsoft co-maintain Model Risk Bench, a suite that helps developers assess model risks and evaluate mitigations."
+    },
+    {
+     "type": "fact",
+     "text": "The repository maps evaluations and post-training mitigations to a risk taxonomy."
+    },
+    {
+     "type": "fact",
+     "text": "The software in the repository carries a Creative Commons Attribution 4.0 International license."
+    },
+    {
+     "type": "assumption",
+     "text": "A small business near you runs an open model and will pay for a written risk check."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Exploit step this week by running Model Risk Bench evaluations on one open model you control and writing up the results as a sample audit."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA and Microsoft co-maintain Model Risk Bench, a suite that helps developers assess model risks and evaluate mitigations.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Model Risk Bench repository"
+    },
+    {
+     "claim": "The repository maps evaluations and post-training mitigations to a risk taxonomy.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Model Risk Bench repository"
+    },
+    {
+     "claim": "The software in the repository carries a Creative Commons Attribution 4.0 International license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Model Risk Bench repository"
+    },
+    {
+     "claim": "A small business near you runs an open model and will pay for a written risk check.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Exploit step this week by running Model Risk Bench evaluations on one open model you control and writing up the results as a sample audit.",
+     "source": "B",
+     "information": "3",
+     "source_name": "NVIDIA Model Risk Bench repository"
+    }
+   ]
   }
  ],
  "capital_definitions": {
