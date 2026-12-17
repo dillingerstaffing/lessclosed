@@ -19549,6 +19549,515 @@
      "source_name": "analyst judgment based on the Theta 200M model card"
     }
    ]
+  },
+  {
+   "title": "Ask Governor Hochul to veto or delay New York A6578B, or post your training data summary by January 1",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "New York A6578B, the Artificial Intelligence Training Data Transparency Act, passed both chambers and reached the governor on December 8, 2026. If signed, the text takes effect at once and requires every developer of a generative model or service made available to New Yorkers, paid or free, to post a training data summary on their website on or before January 1, 2027, covering models released on or after January 1, 2022, and again before each later release or substantial modification. Developer means anyone who designs, codes, produces, or substantially modifies a model for public use, and the only exemptions are aircraft operation and federal-only defense models. You contact the governor through the Protect Open-Source Developers in Your Statehouse campaign and ask for a veto or delay until small and open source developers are protected, and you start your own dataset summary now so a signature cannot catch you unprepared.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page and starting your own dataset summary.",
+   "confidence": "medium, based on the Assembly bill record and bill text for status, duty, and exemptions, with the governor decision still open",
+   "impacts": {
+    "Financial": "You keep selling and publishing open models in New York without a rushed January compliance scramble. You spend your hours building instead of reconstructing dataset records under deadline.",
+    "Social": "You contact Albany beside open builders facing the same January duty. You build a bonding tie with publishers who share the same exposure.",
+    "Health": "You settle your position and start one bounded summary this week instead of tracking the governor nightly. You keep your evenings for rest once the summary is posted.",
+    "Moral": "You defend creating and distributing open source AI without paperwork sized for large labs. You stand for duties that fit the builder who carries them."
+   },
+   "sourced_from": "New York Assembly A6578B record and bill text",
+   "evidence": {
+    "primary": true,
+    "url": "https://nyassembly.gov/leg/?bn=A06578&term=2025&Summary=Y&Actions=Y&Text=Y",
+    "label": "Assembly bill record and text"
+   },
+   "url": "https://osaidefense.org/policy-tracker/state/",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The governor vetoes or delays the bill, or a chapter amendment protects small and open source developers.",
+    "The governor signs the text as passed, and every public developer owes a summary by January 1, 2027."
+   ],
+   "diagnostic_evidence": "A veto message or amendment naming small developers supports the first hypothesis. A signed chapter with the January duty intact supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, fine tune, or sell a generative model or service that New Yorkers can use.",
+     "test": "You name one model or service you publish that a New Yorker can download or use before you write.",
+     "review_date": "2026-12-24"
+    }
+   ],
+   "indicators": [
+    "The governor signs, vetoes, or lets the bill become law",
+    "A chapter amendment names small or open source developers",
+    "January 1, 2027 arrives with the duty in force"
+   ],
+   "reroute_if": "The governor vetoes or the text protects small developers: move to Share and send the language to builders in other states. The bill becomes law as passed: stay Ensure and post your summary before January 1. The duty is repealed: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Governor Hochul": "Hello, my name is [name] from [town], ZIP [zip]. I build and publish open source AI. A6578B would make every developer, including a solo open source builder, post a training data summary by January 1 with no small developer exemption. Please veto or delay A6578B until it protects small and open source developers in plain words. Thank you.",
+    "If you are not technical": "Hello, my name is [name] from [town], ZIP [zip]. I use open AI tools anyone can inspect and run. A6578B could bury small open builders in paperwork meant for large labs. Please veto or delay it until small and open source developers are protected. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Assembly record shows A6578B passed both chambers and was delivered to the governor on December 8, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The bill text requires a developer to post training data documentation on or before January 1, 2027, and before each later public release made available to New Yorkers, paid or free, for models released on or after January 1, 2022."
+    },
+    {
+     "type": "judgment",
+     "text": "The text names no small developer or open source exemption, so a solo builder who fine tunes and publishes a model can owe the same summary as a large lab."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, fine tune, or sell a generative model or service that New Yorkers can use."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page and starting your own dataset summary."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Assembly record shows A6578B passed both chambers and was delivered to the governor on December 8, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York Assembly A6578B record"
+    },
+    {
+     "claim": "The bill text requires a developer to post training data documentation on or before January 1, 2027, and before each later public release made available to New Yorkers, paid or free, for models released on or after January 1, 2022.",
+     "source": "A",
+     "information": "1",
+     "source_name": "A6578B bill text"
+    },
+    {
+     "claim": "The text names no small developer or open source exemption, so a solo builder who fine tunes and publishes a model can owe the same summary as a large lab.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the A6578B bill text"
+    },
+    {
+     "claim": "You publish, fine tune, or sell a generative model or service that New Yorkers can use.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page and starting your own dataset summary.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Assembly record and bill text"
+    }
+   ]
+  },
+  {
+   "title": "Run NVIDIA Nemotron 3.5 Bolt E2B on a small machine and sell private local assistants",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "NVIDIA released Nemotron 3.5 Bolt E2B on December 4, 2026. The model holds 5B total parameters with 2B effective, a 64K context, and a Q4_K_M GGUF build you serve with llama.cpp, tuned for multi turn tool use in local voice and device assistants. The card states the model is ready for commercial or noncommercial use under OpenMDW 1.1, with the Gemma 4 base under Apache 2.0, and you keep both notices. Bolt is open weights, not fully open source, because NVIDIA publishes no training data or training code for this checkpoint. You use it here for one narrow reason: a tool using assistant that runs offline on a small machine, then you move the client to a fully open model when one fits the job.",
+   "likelihood": "Likely (about 70%) you can run Nemotron 3.5 Bolt E2B on a small machine this week and demo one private local assistant.",
+   "confidence": "medium, based on the NVIDIA model card for size, license, and serving path, with your hardware and first client untested",
+   "impacts": {
+    "Financial": "You earn setup and support fees for an offline assistant a small business owns outright. You sell privacy and no per call bill instead of rented tokens.",
+    "Social": "You publish your local tool use demo where other builders can copy it. You build bridging ties with NVIDIA edge developers and small business owners.",
+    "Health": "You keep client documents and device commands on the client machine instead of a hosted service. You finish one bounded install and keep your evenings for rest.",
+    "Moral": "You defend distributing open weights by shipping them on hardware the buyer controls. You name the open weights limit in plain words before anyone pays."
+   },
+   "sourced_from": "NVIDIA Nemotron 3.5 Bolt E2B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "label": "NVIDIA model card"
+   },
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Bolt runs offline on your machine and one client pays for a private assistant setup.",
+    "Tool calls miss often enough that buyers wait for a larger or fully open model."
+   ],
+   "diagnostic_evidence": "A demo that completes ten real tool tasks offline supports the first hypothesis. Repeated failed tool calls on client tasks support the second.",
+   "assumptions": [
+    {
+     "text": "You have one laptop or small GPU that can run a quantized 5B model through llama.cpp.",
+     "test": "You load the GGUF build once and run ten tool tasks before you pitch a client.",
+     "review_date": "2026-12-31"
+    }
+   ],
+   "indicators": [
+    "The GGUF build loads and answers offline",
+    "One client accepts a private assistant setup",
+    "NVIDIA publishes training data or code for Bolt"
+   ],
+   "reroute_if": "A client signs: stay Exploit and ship the setup. Tool calls fail your test: move to Ignore until a stronger small model ships. NVIDIA publishes the full training record: move to Share and send the upgrade to builders who skipped it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA released Nemotron 3.5 Bolt E2B on December 4, 2026, a 5B total and 2B effective model with 64K context, ready for commercial or noncommercial use."
+    },
+    {
+     "type": "fact",
+     "text": "The checkpoint carries the OpenMDW 1.1 license, and the Gemma 4 base it was post trained from carries Apache 2.0."
+    },
+    {
+     "type": "judgment",
+     "text": "A 2B effective tool using model that runs offline fits private assistants a fully open source model of this size cannot yet match on tool calls."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one laptop or small GPU that can run a quantized 5B model through llama.cpp."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run Nemotron 3.5 Bolt E2B on a small machine this week and demo one private local assistant."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA released Nemotron 3.5 Bolt E2B on December 4, 2026, a 5B total and 2B effective model with 64K context, ready for commercial or noncommercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "The checkpoint carries the OpenMDW 1.1 license, and the Gemma 4 base it was post trained from carries Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "A 2B effective tool using model that runs offline fits private assistants a fully open source model of this size cannot yet match on tool calls.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA model card"
+    },
+    {
+     "claim": "You have one laptop or small GPU that can run a quantized 5B model through llama.cpp.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run Nemotron 3.5 Bolt E2B on a small machine this week and demo one private local assistant.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA model card"
+    }
+   ]
+  },
+  {
+   "title": "Run LinnetTTS on any CPU and sell offline voice for kiosks, apps, and phone systems",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "VoxRT publishes LinnetTTS, a 41.4M parameter English text to speech model that streams 24 kHz audio and runs in real time on one phone or desktop CPU core through a Rust runtime with Linux, Python, Android, and iOS bindings. The code, weights, tokenizer, and two built in voices carry Apache 2.0 for commercial and closed source products with no fees to VoxRT. The card names every public training corpus and its license, and the recordings are not redistributed and the training library is not included, so Linnet is open weights with open runtime code, not fully open source. The voice encoder is also closed, and custom voices come from VoxRT Studio on custom terms, so you sell the two built in voices and the offline runtime, never a cloned brand voice you cannot ship.",
+   "likelihood": "Likely (about 70%) you can run LinnetTTS on one CPU core this week and demo offline voice in a real product shell.",
+   "confidence": "medium, based on the Linnet model card for size, license, runtime, and training data manifest, with your product fit untested",
+   "impacts": {
+    "Financial": "You earn setup and support fees for voice that costs your client no per character fee. You sell one offline install instead of a metered voice bill.",
+    "Social": "You publish your CPU voice demo where embedded builders can copy it. You build bridging ties with kiosk, accessibility, and phone system makers.",
+    "Health": "You keep spoken text on the device instead of sending it to a hosted voice service. You finish one bounded integration and keep your evenings for rest.",
+    "Moral": "You defend open weights by shipping voice anyone can inspect and redistribute under Apache 2.0. You name the closed encoder limit before a client plans around it."
+   },
+   "sourced_from": "Linnet model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/VoxRT/linnet-en-35m",
+    "label": "Linnet model card"
+   },
+   "url": "https://huggingface.co/VoxRT/linnet-en-35m",
+   "links": [
+    {
+     "label": "LinnetTTS code on GitHub",
+     "url": "https://github.com/VoxRT/LinnetTTS"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Linnet voice quality passes in your product shell and one client pays for the offline setup.",
+    "Buyers need a custom voice or another language, and the built in voices do not close the sale."
+   ],
+   "diagnostic_evidence": "A client accepting the built in voice in a live shell supports the first hypothesis. A custom voice requirement in writing supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one product or client that needs English voice output without a network.",
+     "test": "You synthesize twenty real product sentences and play them for one buyer before you quote.",
+     "review_date": "2026-12-31"
+    }
+   ],
+   "indicators": [
+    "The runtime speaks on your target device",
+    "One client accepts a built in voice",
+    "VoxRT opens the encoder or training library"
+   ],
+   "reroute_if": "A client signs: stay Exploit and ship the voice setup. Buyers demand custom voices you cannot ship: move to Share and send the card to a builder selling built in voices. Quality fails your test: move to Ignore until a new release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LinnetTTS is a 41.4M parameter English text to speech model that streams 24 kHz audio and runs in real time on a single phone or desktop CPU core."
+    },
+    {
+     "type": "fact",
+     "text": "The code, weights, tokenizer, and two built in voices carry Apache 2.0, including commercial and closed source products, with no license fees to VoxRT."
+    },
+    {
+     "type": "judgment",
+     "text": "Offline voice with no per character fee fits kiosks, phone systems, and accessibility tools that cannot depend on a network."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one product or client that needs English voice output without a network."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run LinnetTTS on one CPU core this week and demo offline voice in a real product shell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LinnetTTS is a 41.4M parameter English text to speech model that streams 24 kHz audio and runs in real time on a single phone or desktop CPU core.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Linnet model card"
+    },
+    {
+     "claim": "The code, weights, tokenizer, and two built in voices carry Apache 2.0, including commercial and closed source products, with no license fees to VoxRT.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Linnet model card"
+    },
+    {
+     "claim": "Offline voice with no per character fee fits kiosks, phone systems, and accessibility tools that cannot depend on a network.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Linnet model card"
+    },
+    {
+     "claim": "You have one product or client that needs English voice output without a network.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run LinnetTTS on one CPU core this week and demo offline voice in a real product shell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Linnet model card"
+    }
+   ]
+  },
+  {
+   "title": "Enter Name That LLM by January 6 and build an open classifier that names the model behind a passage",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Kaggle runs Name That LLM, a featured code competition that pays $50,000 across ten equal cash prizes of $5,000 for places 1 to 10. You enter by January 6, 2027 and submit by January 13, 2027 a notebook that labels each short passage with one of 18 named frontier models, scored on balanced accuracy with the internet off. You build the classifier on open models and open code you can publish after the contest, so the result is provenance tooling anyone can rerun. The $5,000 figure is the prize one winning team earns, and the $50,000 is the whole pool.",
+   "likelihood": "Even chance (about 50%) you can enter by January 6 and submit a working model attribution classifier by January 13.",
+   "confidence": "medium, based on the Kaggle competition page for the prize pool and task, with the split and dates from competition coverage checked against Kaggle",
+   "impacts": {
+    "Financial": "You earn a $5,000 cash prize if your team places in the top ten. You price one bounded build against a named payer and a stated prize.",
+    "Social": "You build bridging ties with Kaggle competitors working on model attribution. You earn standing from a public leaderboard anyone can read.",
+    "Health": "You work to one fixed January deadline with a clear done state. You close the laptop when the final submission is in and keep your evenings for rest.",
+    "Moral": "You defend open source AI by publishing attribution tooling readers can inspect. You help people check whose model wrote a passage instead of trusting a claim."
+   },
+   "sourced_from": "Kaggle Name That LLM competition page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.kaggle.com/competitions/name-that-llm",
+    "label": "Kaggle competition page"
+   },
+   "url": "https://www.kaggle.com/competitions/name-that-llm",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your classifier places in the top ten and earns a $5,000 cash prize.",
+    "Your classifier lands mid leaderboard, and you publish the code as provenance tooling instead."
+   ],
+   "diagnostic_evidence": "A top ten private leaderboard place supports the first hypothesis. A mid leaderboard finish with a publishable notebook supports the second.",
+   "assumptions": [
+    {
+     "text": "You can train or adapt one text classifier and run it inside a Kaggle notebook.",
+     "test": "You fork a starter notebook and make one scored submission before January 6.",
+     "review_date": "2027-01-06"
+    }
+   ],
+   "indicators": [
+    "You accept the rules before January 6, 2027",
+    "Your notebook scores on the public leaderboard",
+    "Final places and prizes post after January 13, 2027"
+   ],
+   "reroute_if": "You place in the top ten: stay Exploit and publish the winning code openly. You miss the prizes: move to Share and send the classifier to builders who need attribution. Entry closes before you join: move to Ignore for this competition.",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 5000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kaggle lists Name That LLM as a featured code competition with $50,000 in prizes to identify the model behind the text."
+    },
+    {
+     "type": "fact",
+     "text": "The prize pool pays ten equal cash prizes of $5,000 for places 1 to 10, with entry closing January 6, 2027 and final submissions closing January 13, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "An open classifier that names which model wrote a passage is provenance tooling readers can run without trusting a vendor."
+    },
+    {
+     "type": "assumption",
+     "text": "You can train or adapt one text classifier and run it inside a Kaggle notebook."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can enter by January 6 and submit a working model attribution classifier by January 13."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kaggle lists Name That LLM as a featured code competition with $50,000 in prizes to identify the model behind the text.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle competition page"
+    },
+    {
+     "claim": "The prize pool pays ten equal cash prizes of $5,000 for places 1 to 10, with entry closing January 6, 2027 and final submissions closing January 13, 2027.",
+     "source": "B",
+     "information": "2",
+     "source_name": "competition coverage of the Kaggle rules"
+    },
+    {
+     "claim": "An open classifier that names which model wrote a passage is provenance tooling readers can run without trusting a vendor.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kaggle competition page"
+    },
+    {
+     "claim": "You can train or adapt one text classifier and run it inside a Kaggle notebook.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can enter by January 6 and submit a working model attribution classifier by January 13.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kaggle competition page"
+    }
+   ]
+  },
+  {
+   "title": "Apply for a GraphQL Community Grant up to $10,000 to build open schema tooling for agents",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The GraphQL Foundation pays Community Grants to individuals, expected between $1,000 and $10,000 for two to three months of scoped work, reviewed as applications arrive. You apply as an individual who can legally receive payment from a US based organization, sign the grantee agreement if selected, and land all code in public repositories under an open source license, generally MIT, with a public report after three months. You propose open schema tooling that helps agents navigate large GraphQL schemas, such as semantic introspection or schema aware search, so open agents can use real APIs without a closed integration layer. Grants are typically paid on completion, so you scope work you can finish before payment.",
+   "likelihood": "Even chance (about 50%) you can submit one scoped GraphQL Community Grant application this month for open agent tooling.",
+   "confidence": "medium, based on the GraphQL Foundation grants handbook for amount, eligibility, and terms, with your proposal fit untested",
+   "impacts": {
+    "Financial": "You earn grant funding from the GraphQL Foundation for scoped open work. You attach your agent tooling to a named payer instead of funding it alone.",
+    "Social": "You build bridging ties with the GraphQL TSC and API teams who review your work. You earn standing from a public report anyone can read.",
+    "Health": "You scope two to three months of bounded work with a clear done state. You keep the project inside hours you choose and your evenings for rest.",
+    "Moral": "You defend open source AI by keeping the API layer agents use inspectable and public. You give the tooling to everyone under an open license."
+   },
+   "sourced_from": "GraphQL Foundation grants handbook",
+   "evidence": {
+    "primary": true,
+    "url": "https://handbooks.graphql.org/grants/faq",
+    "label": "GraphQL grants handbook"
+   },
+   "url": "https://handbooks.graphql.org/grants/faq",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The TSC accepts your scoped agent tooling proposal and funds it.",
+    "The TSC asks for changes or passes, and you shrink the scope or reapply."
+   ],
+   "diagnostic_evidence": "An acceptance and grantee agreement support the first hypothesis. A change request or pass with reasons supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one GraphQL improvement an agent or API team would use in public.",
+     "test": "You write the scope, deliverables, and amount on one page before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The grants representative replies to your application",
+    "The TSC votes on your proposal",
+    "Your report posts after the work"
+   ],
+   "reroute_if": "The Foundation funds you: stay Exploit and ship the tooling in public. The TSC passes: move to Share and send the proposal to a GraphQL maintainer with a stronger fit. No reply in two months: move to Ignore and build only what you need.",
+   "money": {
+    "kind": "grant",
+    "amount_usd": 10000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The GraphQL Foundation handbook states individual grants are expected between $1,000 and $10,000, for work that fits two to three months."
+    },
+    {
+     "type": "fact",
+     "text": "Only individuals who can legally receive payment from a US based organization are eligible, and code must land in public repositories under an open source license, generally MIT."
+    },
+    {
+     "type": "judgment",
+     "text": "Open GraphQL tooling that helps agents read large schemas keeps the API layer inspectable instead of closed."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one GraphQL improvement an agent or API team would use in public."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit one scoped GraphQL Community Grant application this month for open agent tooling."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The GraphQL Foundation handbook states individual grants are expected between $1,000 and $10,000, for work that fits two to three months.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GraphQL Foundation grants handbook"
+    },
+    {
+     "claim": "Only individuals who can legally receive payment from a US based organization are eligible, and code must land in public repositories under an open source license, generally MIT.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GraphQL Foundation grants handbook"
+    },
+    {
+     "claim": "Open GraphQL tooling that helps agents read large schemas keeps the API layer inspectable instead of closed.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the GraphQL Foundation grants handbook"
+    },
+    {
+     "claim": "You have one GraphQL improvement an agent or API team would use in public.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit one scoped GraphQL Community Grant application this month for open agent tooling.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the GraphQL Foundation grants handbook"
+    }
+   ]
   }
  ],
  "capital_definitions": {
