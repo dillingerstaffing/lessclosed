@@ -27071,6 +27071,200 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Train one small task model from a client trace log with open source grad, then hand the client weights they own",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open source",
+   "why": "Gradiated released grad, an MIT licensed post-training stack you run locally or self-host. You import a client trace log from JSONL, Parquet, Hugging Face, or a trace source, train a 100M to 27B task model with router, decision, or SFT recipes, and download the adapter to serve with vLLM or SGLang. The stack is open source, and the base model license still governs any base you pick, so you choose a fully open base when the client needs rebuildable work. Grad is in beta, and its APIs and recipes may change between releases. You sell one fixed fee task model, and the client keeps the data and owns the weights.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if one client shares a trace log and you run the training locally first.",
+   "confidence": "medium, based on the grad repository for license, recipes, and local training, with client demand still unproven",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one task model the client owns. You cut repeat frontier calls for that one job, and the saving carries your price.",
+    "Social": "You show the client a small model trained on their own traces. You build a bridging tie with teams who want models they own.",
+    "Health": "You train in planned local runs with a cost cap set first. You keep your hours bounded by one task instead of an open ended platform build.",
+    "Moral": "You create a model with open source tools and hand over the weights. You defend the right to create open source AI with shipped, owned work."
+   },
+   "sourced_from": "grad repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/Gradiated/grad",
+    "label": "grad repository"
+   },
+   "url": "https://github.com/Gradiated/grad",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A client pays for one task model and returns with a second trace log.",
+    "Clients keep paying frontier APIs, and you keep the setup as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid first task model supports the first hypothesis. A month of outreach with no paid model supports the second.",
+   "assumptions": [
+    {
+     "text": "One client will share a trace log, and you can run one local training job this month.",
+     "test": "You train one sample task end to end locally before you pitch a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client shares a trace log",
+    "Your small model matches the frontier model on held out client checks",
+    "A second client asks for a task model"
+   ],
+   "reroute_if": "A client pays for a task model: stay Exploit and sell the next task. No client pays this month: move to Share and publish your checks. A base license bars the client use: move to Ignore for that base and pick a fully open base.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Grad is MIT licensed, trains 100M to 27B task models, and runs locally or self-hosted."
+    },
+    {
+     "type": "fact",
+     "text": "Grad imports JSONL, Parquet, Hugging Face, and trace sources, and downloads adapters for vLLM or SGLang."
+    },
+    {
+     "type": "fact",
+     "text": "Grad is in beta, and its APIs and recipes may change between releases."
+    },
+    {
+     "type": "assumption",
+     "text": "One client will share a trace log, and you can run one local training job this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if one client shares a trace log and you run the training locally first."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Grad is MIT licensed, trains 100M to 27B task models, and runs locally or self-hosted.",
+     "source": "A",
+     "information": "2",
+     "source_name": "grad repository"
+    },
+    {
+     "claim": "Grad imports JSONL, Parquet, Hugging Face, and trace sources, and downloads adapters for vLLM or SGLang.",
+     "source": "A",
+     "information": "2",
+     "source_name": "grad repository"
+    },
+    {
+     "claim": "Grad is in beta, and its APIs and recipes may change between releases.",
+     "source": "A",
+     "information": "2",
+     "source_name": "grad repository"
+    },
+    {
+     "claim": "One client will share a trace log, and you can run one local training job this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if one client shares a trace log and you run the training locally first.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Sell a private Mistral 5 Flash deployment to a firm under the license revenue line, never token resale",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Mistral released Mistral 5 Flash Preview on December 17, 2026, jointly pretrained with NVIDIA. The model carries 422.1B total and 24.1B active parameters, a 1M token context, and text and image input for agentic and coding work. It needs 8xH100, 4xH200, 2xB200, or 2xB300 hardware, so you sell a rented or client owned private deployment, not a laptop install. The Mistral 5 Ecosystem Open-Weight License is a modified MIT license, and operating a Model-as-a-Service business or use by an organization above $1B annual revenue needs a separate agreement. No training data release is stated, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work. You pick Flash only when a client needs frontier agentic performance on hardware they control and stays under the license lines. External red teaming is still ongoing.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month if one firm under the revenue line will rent the hardware for a private trial.",
+   "confidence": "medium, based on the Mistral 5 Flash Preview model card for size, hardware, and license, with client demand still unproven",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one private deployment and its guardrails. You keep client documents on client controlled hardware, and privacy carries the price.",
+    "Social": "You show a firm frontier agentic work running on hardware they control. You build a bridging tie with teams who refuse hosted black boxes.",
+    "Health": "You run one bounded trial with human review on high impact actions. You keep your hours set by the trial scope instead of an always on service.",
+    "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Mistral 5 Flash Preview model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "label": "Mistral 5 Flash Preview model card"
+   },
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A firm under the revenue line pays for a private trial and expands it.",
+    "Hardware cost blocks the trial, and you keep the deployment plan as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid private trial supports the first hypothesis. A month of outreach with no funded trial supports the second.",
+   "assumptions": [
+    {
+     "text": "One firm under the $1B revenue line will rent 8xH100 class hardware for a private trial this month.",
+     "test": "You price one rented trial in writing before you pitch a firm.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A firm funds a rented hardware trial",
+    "The model passes the client agentic checks with human review",
+    "A second firm asks for a private deployment"
+   ],
+   "reroute_if": "A firm pays for a trial: stay Exploit and sell the rollout. No firm funds hardware this month: move to Share and publish your deployment plan. License terms bar the client use: move to Ignore for that client and offer a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mistral 5 Flash Preview launched December 17, 2026, jointly pretrained with NVIDIA, at 422.1B total and 24.1B active parameters with a 1M token context."
+    },
+    {
+     "type": "fact",
+     "text": "The model needs 8xH100, 4xH200, 2xB200, or 2xB300 hardware."
+    },
+    {
+     "type": "fact",
+     "text": "The modified MIT open weight license needs a separate agreement for Model-as-a-Service use or organizations above $1B annual revenue, and no training data release is stated."
+    },
+    {
+     "type": "assumption",
+     "text": "One firm under the $1B revenue line will rent 8xH100 class hardware for a private trial this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month if one firm under the revenue line will rent the hardware for a private trial."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mistral 5 Flash Preview launched December 17, 2026, jointly pretrained with NVIDIA, at 422.1B total and 24.1B active parameters with a 1M token context.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral 5 Flash Preview model card"
+    },
+    {
+     "claim": "The model needs 8xH100, 4xH200, 2xB200, or 2xB300 hardware.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral 5 Flash Preview model card"
+    },
+    {
+     "claim": "The modified MIT open weight license needs a separate agreement for Model-as-a-Service use or organizations above $1B annual revenue, and no training data release is stated.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Mistral 5 Flash Preview model card"
+    },
+    {
+     "claim": "One firm under the $1B revenue line will rent 8xH100 class hardware for a private trial this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month if one firm under the revenue line will rent the hardware for a private trial.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
