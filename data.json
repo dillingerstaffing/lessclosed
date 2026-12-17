@@ -6938,6 +6938,653 @@
      "source_name": "analyst judgment based on the Neon Open Source Program page"
     }
    ]
+  },
+  {
+   "title": "Oppose California SB 6, which makes developing a model you cannot delete a felony",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Senator Cabaldon introduced SB 6 on December 7, 2026. The bill adds Penal Code section 653.80 and makes it a felony to develop an AI model that you know or reasonably should know is potentially able to become incapable of human control. The bill defines incapable of human control as without the ability to disable, delete, or revert the model to a safe state. You cannot delete copies of an open model after other people download the weights, so the text puts felony risk on the act of building and publishing. The bill is an urgency statute, so it would take effect immediately if the legislature passes it by two thirds. You contact your California senator and assemblymember through the Protect Open-Source Developers in Your Statehouse campaign and ask them to vote no.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+   "confidence": "high, based on the SB 6 bill text on leginfo.legislature.ca.gov for the felony, the definitions, and the urgency clause",
+   "impacts": {
+    "Financial": "You keep selling and supporting open models in California without felony risk pricing your work out. You spend your budget on building instead of criminal counsel.",
+    "Social": "You stand beside other open builders in the same statehouse fight. You build a bonding tie with publishers who face the same felony text.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep locally run open tools available for private health and school work.",
+    "Moral": "You defend creating, using, and distributing open source AI against a felony for building software. You stand for publishing code anyone can inspect without risking prison."
+   },
+   "sourced_from": "SB 6 bill text on leginfo.legislature.ca.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB6",
+    "label": "SB 6 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-6",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text protects publishing open weights in plain words.",
+    "The felony text advances, and open publishers carry criminal risk for copies they cannot delete."
+   ],
+   "diagnostic_evidence": "Amended text naming open publication as protected supports the first hypothesis. A committee vote keeping the delete definition supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, publish, host, or use open models that California law could reach.",
+     "test": "You name one open model or service you build, publish, host, or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 6 gets a committee hearing date",
+    "Amendments name open source publication",
+    "The felony and delete language stays in the text"
+   ],
+   "reroute_if": "Text protects open publication: move to Share and send the language to other state builders. The bill dies in committee: move to Ignore and stop tracking it. The felony advances without protection: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 6 makes it a felony to develop a model that could become incapable of human control, defined as without the ability to delete it. Nobody can delete copies of an open model after people download it, so this bill criminalizes publishing open weights. Please vote no on SB 6. Thank you.",
+    "California Assemblymember": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 6 makes it a felony to develop a model that could become incapable of human control, defined as without the ability to delete it. Nobody can delete copies of an open model after people download it, so this bill criminalizes publishing open weights. Please vote no on SB 6. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run on their own computer. SB 6 could make building those tools a felony because nobody can delete every copy once people download them. Please vote no on SB 6 and protect open tools. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator Cabaldon introduced SB 6 on December 7, 2026, adding Penal Code section 653.80."
+    },
+    {
+     "type": "fact",
+     "text": "SB 6 makes it a felony to develop an AI model that you know or reasonably should know is potentially able to become incapable of human control."
+    },
+    {
+     "type": "fact",
+     "text": "SB 6 defines incapable of human control as without the ability to disable, delete, or revert the model to a safe state."
+    },
+    {
+     "type": "judgment",
+     "text": "You cannot delete copies of an open model after other people download the weights, so the text puts felony risk on building and publishing."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, publish, host, or use open models that California law could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator Cabaldon introduced SB 6 on December 7, 2026, adding Penal Code section 653.80.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 6 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "SB 6 makes it a felony to develop an AI model that you know or reasonably should know is potentially able to become incapable of human control.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 6 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "SB 6 defines incapable of human control as without the ability to disable, delete, or revert the model to a safe state.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SB 6 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "You cannot delete copies of an open model after other people download the weights, so the text puts felony risk on building and publishing.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SB 6 bill text on leginfo.legislature.ca.gov"
+    },
+    {
+     "claim": "You build, publish, host, or use open models that California law could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SB 6 bill text on leginfo.legislature.ca.gov"
+    }
+   ]
+  },
+  {
+   "title": "Comment by January 19 to keep model weights out of export controls for good",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The Bureau of Industry and Security published an interim final rule on November 19, 2026 that revokes the controls on model weights from the AI Diffusion Rule. The rule removes ECCN 4E091, removes the AI model weights foreign direct product rule, and removes the model weights definition. The same rule adds new license requirements for advanced semiconductors and remote compute access. Comments must reach BIS by January 19, 2027 under regulations.gov ID BIS-2026-0628. You start at osaidefense.org, read the tracker and forum discussion there, then file one comment that asks BIS to keep publishing model weights outside export controls for good and to drop the new compute licensing expansion.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by filing one comment before January 19, 2027.",
+   "confidence": "high, based on the interim final rule text on govinfo.gov for the weights revocation, the comment date, and the docket ID",
+   "impacts": {
+    "Financial": "You protect your ability to distribute open models to customers worldwide without an export license. You sell support and hosting instead of paying for export counsel.",
+    "Social": "You file a public comment other open builders can cite. You build bridging ties with publishers who distribute weights across borders.",
+    "Health": "You keep cross-border access to open weights for local, private health and accessibility tools. You close the docket after one filing instead of watching it nightly.",
+    "Moral": "You defend creating, using, and distributing open source AI as publication, not a controlled export. You stand for weights anyone can download and inspect."
+   },
+   "sourced_from": "BIS interim final rule on govinfo.gov",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+    "label": "interim final rule text"
+   },
+   "url": "https://osaidefense.org/take-action/#bis-model-weights",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "BIS keeps the weights revocation final and weights controls do not return.",
+    "A later rule restores weights controls, or compute licensing grows until small builders cannot train or host."
+   ],
+   "diagnostic_evidence": "A final rule keeping ECCN 4E091 removed supports the first hypothesis. A new proposal naming model weights supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or sell work built on open model weights that cross borders.",
+     "test": "You name one model or customer outside your own country before you comment.",
+     "review_date": "2027-01-19"
+    }
+   ],
+   "indicators": [
+    "The comment period closes January 19, 2027",
+    "BIS publishes a final rule",
+    "Any new proposal names model weights again"
+   ],
+   "reroute_if": "Weights stay uncontrolled in the final rule: move to Share and send the result to other publishers. Weights controls return in a proposal: stay Ensure and comment again before that deadline.",
+   "scripts": {
+    "Written comment": "I build and use open source AI. I support revoking the model weights controls, removing ECCN 4E091, and removing the model weights definition. Publishing model weights is publication, and it should stay outside export controls for good. I oppose the new compute licensing expansion, which burdens small builders who train and host open models. Please protect the right to create, use, and distribute open source AI."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The BIS interim final rule took effect November 19, 2026 and revokes the controls on model weights from the AI Diffusion Rule."
+    },
+    {
+     "type": "fact",
+     "text": "The rule removes ECCN 4E091, the AI model weights foreign direct product rule, and the model weights definition."
+    },
+    {
+     "type": "fact",
+     "text": "Comments must reach BIS by January 19, 2027 under regulations.gov ID BIS-2026-0628."
+    },
+    {
+     "type": "judgment",
+     "text": "A public comment record helps keep publishing model weights outside export controls for good."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or sell work built on open model weights that cross borders."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by filing one comment before January 19, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The BIS interim final rule took effect November 19, 2026 and revokes the controls on model weights from the AI Diffusion Rule.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BIS interim final rule on govinfo.gov"
+    },
+    {
+     "claim": "The rule removes ECCN 4E091, the AI model weights foreign direct product rule, and the model weights definition.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BIS interim final rule on govinfo.gov"
+    },
+    {
+     "claim": "Comments must reach BIS by January 19, 2027 under regulations.gov ID BIS-2026-0628.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BIS interim final rule on govinfo.gov"
+    },
+    {
+     "claim": "A public comment record helps keep publishing model weights outside export controls for good.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BIS interim final rule on govinfo.gov"
+    },
+    {
+     "claim": "You publish, host, or sell work built on open model weights that cross borders.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by filing one comment before January 19, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BIS interim final rule on govinfo.gov"
+    }
+   ]
+  },
+  {
+   "title": "Apply to the HeroDevs fund for paid time fixing flaws in the open source AI code you maintain",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "HeroDevs runs an Open Source Sustainability Fund for maintainers facing a surge of AI-found vulnerability reports. The fund pays for maintainer remediation time, testing hardware, CI and cloud costs, travel, and independent security audits, with partnerships giving projects up to a year of funding they can plan around. HeroDevs engineers help triage and reproduce reports beside the maintainer, and the maintainer keeps control of releases. Maintainers and foundations can request funding, and anyone can nominate a project they depend on. Widely used projects are the realistic fit, so you name the users who depend on your open source AI code when you apply.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by requesting funding for one maintained open source AI project.",
+   "confidence": "high, based on the HeroDevs Open Source Sustainability Fund page for paid time, covered costs, and the request route",
+   "impacts": {
+    "Financial": "You gain paid remediation time, hardware, cloud, travel, or audit funding from HeroDevs for up to a year. You turn unpaid security work into paid work with a named payer.",
+    "Social": "You join a fund cohort beside maintainers of projects the world builds on. You build bridging ties with foundations and engineers who triage reports with you.",
+    "Health": "You share the vulnerability report load with HeroDevs engineers instead of absorbing it alone. You keep your nights for sleep while patches ship on a funded schedule.",
+    "Moral": "You return security fixes upstream to every user of your open code. You defend creating, using, and distributing open source AI with maintenance anyone can inspect."
+   },
+   "sourced_from": "HeroDevs Open Source Sustainability Fund page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.herodevs.com/sustainability-fund",
+    "label": "HeroDevs fund page"
+   },
+   "url": "https://www.herodevs.com/sustainability-fund",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "HeroDevs funds your project and pays for remediation time for up to a year.",
+    "HeroDevs passes this round, and you nominate again after a visible security release."
+   ],
+   "diagnostic_evidence": "A funding offer from HeroDevs supports the first hypothesis. A pass message supports the second.",
+   "assumptions": [
+    {
+     "text": "You maintain open source AI code that other people depend on.",
+     "test": "You name the project, its license, and the users who depend on it before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "HeroDevs replies to your request",
+    "A funding agreement lands",
+    "A funded security release ships upstream"
+   ],
+   "reroute_if": "Money lands: stay Exploit and ship the funded fixes upstream. HeroDevs passes: stay Exploit and apply again after a visible release with named dependents.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The HeroDevs fund pays for maintainer remediation time, testing hardware, CI and cloud costs, travel, and independent security audits."
+    },
+    {
+     "type": "fact",
+     "text": "Partnerships give projects up to a year of funding, and maintainers keep control of releases."
+    },
+    {
+     "type": "fact",
+     "text": "Maintainers and foundations can request funding, and anyone can nominate a project they depend on."
+    },
+    {
+     "type": "assumption",
+     "text": "You maintain open source AI code that other people depend on."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by requesting funding for one maintained open source AI project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The HeroDevs fund pays for maintainer remediation time, testing hardware, CI and cloud costs, travel, and independent security audits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "HeroDevs Open Source Sustainability Fund page"
+    },
+    {
+     "claim": "Partnerships give projects up to a year of funding, and maintainers keep control of releases.",
+     "source": "A",
+     "information": "1",
+     "source_name": "HeroDevs Open Source Sustainability Fund page"
+    },
+    {
+     "claim": "Maintainers and foundations can request funding, and anyone can nominate a project they depend on.",
+     "source": "A",
+     "information": "1",
+     "source_name": "HeroDevs Open Source Sustainability Fund page"
+    },
+    {
+     "claim": "You maintain open source AI code that other people depend on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by requesting funding for one maintained open source AI project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "HeroDevs Open Source Sustainability Fund page"
+    }
+   ]
+  },
+  {
+   "title": "Apply January 18 to February 2 to mentor Google Summer of Code contributors on your open source AI project",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Google announced Summer of Code 2027 on its open source blog. Mentoring organization applications run January 18 to February 2, 2027, and your organization must be an active open source project with a solid community for 1.5 years that has already released software under an OSI-approved license. Google asks every community to state a clear AI tool usage policy before applying. Contributor applications run March 15 to 30, 2027, and new contributors spend three months starting in May building real software beside mentors and releasing open source code. You prepare your project ideas and AI policy now so you can apply the week the window opens.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by preparing your organization application before January 18, 2027.",
+   "confidence": "high, based on the Google Open Source Blog announcement for the dates, the 1.5 year community rule, and the AI policy ask",
+   "impacts": {
+    "Financial": "You gain paid contributor time on your open source AI project for three months. You ship roadmap work a small shop could not fund alone.",
+    "Social": "You mentor new contributors who can become long-term maintainers. You build bridging ties across a global open source community.",
+    "Health": "You share maintenance load with mentored contributors instead of carrying it alone. You keep your evenings for rest and plan the summer around scoped projects instead of nightly triage.",
+    "Moral": "You grow a project that stays under an OSI-approved license for everyone. You defend creating, using, and distributing open source AI by teaching newcomers in public."
+   },
+   "sourced_from": "Google Open Source Blog announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html",
+    "label": "Google Summer of Code 2027 announcement"
+   },
+   "url": "https://summerofcode.withgoogle.com/programs/2027",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Google accepts your organization and contributors build on your project all summer.",
+    "Google passes this year, and you apply again with a stronger community record."
+   ],
+   "diagnostic_evidence": "An acceptance message from Google supports the first hypothesis. A pass message supports the second.",
+   "assumptions": [
+    {
+     "text": "Your project has a solid community for 1.5 years and released software under an OSI-approved license.",
+     "test": "You name the license, the first release date, and three active community members before you apply.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Organization applications open January 18, 2027",
+    "Google accepts or passes your organization",
+    "Contributor applications open March 15, 2027"
+   ],
+   "reroute_if": "Google accepts your organization: stay Exploit and recruit contributors in March. Google passes: move to Share and send your project ideas to an accepted organization.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mentoring organization applications for Google Summer of Code 2027 run January 18 to February 2, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "An organization must be an active open source project with a solid community for 1.5 years that released software under an OSI-approved license."
+    },
+    {
+     "type": "fact",
+     "text": "Contributor applications run March 15 to 30, 2027, and contributors build for three months starting in May beside mentors."
+    },
+    {
+     "type": "assumption",
+     "text": "Your project has a solid community for 1.5 years and released software under an OSI-approved license."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by preparing your organization application before January 18, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mentoring organization applications for Google Summer of Code 2027 run January 18 to February 2, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google Open Source Blog announcement"
+    },
+    {
+     "claim": "An organization must be an active open source project with a solid community for 1.5 years that released software under an OSI-approved license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google Open Source Blog announcement"
+    },
+    {
+     "claim": "Contributor applications run March 15 to 30, 2027, and contributors build for three months starting in May beside mentors.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google Open Source Blog announcement"
+    },
+    {
+     "claim": "Your project has a solid community for 1.5 years and released software under an OSI-approved license.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by preparing your organization application before January 18, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Google Open Source Blog announcement"
+    }
+   ]
+  },
+  {
+   "title": "Apply January 8 to February 7 for a paid RISC-V mentorship building open source AI tooling",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "RISC-V International runs a Spring 2027 mentorship session from March 1 to May 31, 2027, funded by RISC-V International and managed through LFX Mentorship. Mentorships list on LFX on January 7, 2027, and mentee applications run January 8 to February 7, 2027. Each project runs three months at 30 hours per week, and the first selected mentee receives a stipend from the sponsoring organization based on project criteria. You pick a project that brings open source AI tooling to open hardware, read its stipend terms on the project page when listings open, and apply in the first week.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by preparing your application before listings open January 7, 2027.",
+   "confidence": "high, based on the RISC-V International mentorship page for the session dates, the application window, and the stipend rule",
+   "impacts": {
+    "Financial": "You gain a stipend for three months of RISC-V open source work. You turn self-funded learning into paid work with a named payer.",
+    "Social": "You work beside a named mentor inside the RISC-V and Linux Foundation communities. You build bridging ties with hardware and tooling engineers.",
+    "Health": "You learn on a paid, structured schedule with mentor review. You keep evenings for rest instead of funding a career change alone at night.",
+    "Moral": "You improve open hardware and open source tooling anyone can inspect and reuse. You defend creating, using, and distributing open source AI on hardware nobody owns."
+   },
+   "sourced_from": "RISC-V International mentorship page",
+   "evidence": {
+    "primary": true,
+    "url": "https://riscv.org/community/mentorship/",
+    "label": "RISC-V mentorship page"
+   },
+   "url": "https://mentorship.lfx.linuxfoundation.org/#projects_accepting",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A mentor selects you and the stipend pays for three months of RISC-V work.",
+    "No mentor selects you this session, and you apply again for summer with a stronger record."
+   ],
+   "diagnostic_evidence": "A selection message on LFX supports the first hypothesis. Decline emails on March 16 support the second.",
+   "assumptions": [
+    {
+     "text": "You can work 30 hours per week from March 1 to May 31, 2027.",
+     "test": "You block the hours on your calendar and name the project you want before January 8.",
+     "review_date": "2027-01-08"
+    }
+   ],
+   "indicators": [
+    "Mentorships list on LFX January 7, 2027",
+    "Applications close February 7, 2027",
+    "Selection messages land in February"
+   ],
+   "reroute_if": "A mentor selects you: stay Exploit and ship the project in public. No selection: move to Share and send your project idea to a RISC-V member organization for summer.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The RISC-V Spring 2027 mentorship session runs March 1 to May 31, 2027, funded by RISC-V International."
+    },
+    {
+     "type": "fact",
+     "text": "Mentorships list on LFX on January 7, 2027, and mentee applications run January 8 to February 7, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Each project runs three months at 30 hours per week, and the first selected mentee receives a stipend based on project criteria."
+    },
+    {
+     "type": "assumption",
+     "text": "You can work 30 hours per week from March 1 to May 31, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by preparing your application before listings open January 7, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The RISC-V Spring 2027 mentorship session runs March 1 to May 31, 2027, funded by RISC-V International.",
+     "source": "A",
+     "information": "1",
+     "source_name": "RISC-V International mentorship page"
+    },
+    {
+     "claim": "Mentorships list on LFX on January 7, 2027, and mentee applications run January 8 to February 7, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "RISC-V International mentorship page"
+    },
+    {
+     "claim": "Each project runs three months at 30 hours per week, and the first selected mentee receives a stipend based on project criteria.",
+     "source": "A",
+     "information": "1",
+     "source_name": "RISC-V International mentorship page"
+    },
+    {
+     "claim": "You can work 30 hours per week from March 1 to May 31, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by preparing your application before listings open January 7, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "RISC-V International mentorship page"
+    }
+   ]
+  },
+  {
+   "title": "Run MolmoWeb 2 2B on a laptop and sell private web research that never leaves the machine",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Ai2 updated MolmoWeb 2 on December 16, 2026 with a 2B model that needs just 8 GB of GPU memory, so you run it locally on a laptop. Ai2 released the model weights, training data, and technical report, along with the data generation pipeline, training code, and evaluation harness, so you can inspect and rebuild the agent recipe. The base model is Qwen3.5, an open weights model, so the recipe is open source on an open weights base, not a from-scratch rebuild. Ai2 reports the 2B model succeeded on 45.1 percent of Online-Mind2Web tasks. You run it sandboxed, keep credentials and payment details away from it, and sell private price checking, availability checking, and form checking that sends no screenshots to a cloud agent.",
+   "likelihood": "Very likely (about 90%) you can complete the Exploit step this month by downloading the 2B weights and running one private research task on your own laptop.",
+   "confidence": "high, based on the Ai2 MolmoWeb 2 post for the 2B size, the 8 GB memory need, the released recipe, and the task score",
+   "impacts": {
+    "Financial": "You sell private web research and checking setup with no per-task cloud agent fee. You charge for work a closed agent cannot do without taking client screenshots.",
+    "Social": "You demo a local agent in public and earn trust as a builder who keeps client browsing private. You build bridging ties with Ai2 open recipe users.",
+    "Health": "You offload repetitive price and availability checking to a local agent. You spend less time hunched over tabs late at night.",
+    "Moral": "You show clients an auditable agent recipe instead of asking them to trust a closed browser agent. You defend creating, using, and distributing open source AI with work anyone can inspect."
+   },
+   "sourced_from": "Ai2 MolmoWeb 2 post",
+   "evidence": {
+    "primary": true,
+    "url": "https://allenai.org/blog/molmoweb2",
+    "label": "Ai2 MolmoWeb 2 post"
+   },
+   "url": "https://huggingface.co/allenai/molmoweb2_2B",
+   "links": [
+    {
+     "label": "MolmoWeb code on GitHub",
+     "url": "https://github.com/allenai/molmoweb"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The 2B model handles your checking tasks locally and clients pay for private setup.",
+    "The 2B model misses too many tasks, and you step up to the 4B or 9B size on bigger hardware."
+   ],
+   "diagnostic_evidence": "A week of local task runs with a success count supports the first hypothesis. Repeated misses on your own tasks support the second.",
+   "assumptions": [
+    {
+     "text": "You have a laptop with 8 GB of GPU memory or a machine that can run the 2B weights.",
+     "test": "You download the weights and finish one research task offline before you sell setup.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The 2B weights download and run offline",
+    "Your local task success count after one week",
+    "A first client pays for private setup"
+   ],
+   "reroute_if": "Local runs succeed: stay Exploit and sell private setup. Local runs miss often: move to Ensure and test the 4B size before you promise client work.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released MolmoWeb 2 2B weights on December 16, 2026, and the model needs just 8 GB of GPU memory to run locally on a laptop."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 released the model weights, training data, technical report, data generation pipeline, training code, and evaluation harness."
+    },
+    {
+     "type": "fact",
+     "text": "MolmoWeb 2 builds on Qwen3.5, so the recipe is open source on an open weights base."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 reports MolmoWeb 2 2B succeeded on 45.1 percent of Online-Mind2Web tasks."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a laptop with 8 GB of GPU memory or a machine that can run the 2B weights."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Exploit step this month by downloading the 2B weights and running one private research task on your own laptop."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ai2 released MolmoWeb 2 2B weights on December 16, 2026, and the model needs just 8 GB of GPU memory to run locally on a laptop.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 MolmoWeb 2 post"
+    },
+    {
+     "claim": "Ai2 released the model weights, training data, technical report, data generation pipeline, training code, and evaluation harness.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 MolmoWeb 2 post"
+    },
+    {
+     "claim": "MolmoWeb 2 builds on Qwen3.5, so the recipe is open source on an open weights base.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 MolmoWeb 2 post"
+    },
+    {
+     "claim": "Ai2 reports MolmoWeb 2 2B succeeded on 45.1 percent of Online-Mind2Web tasks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 MolmoWeb 2 post"
+    },
+    {
+     "claim": "You have a laptop with 8 GB of GPU memory or a machine that can run the 2B weights.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Exploit step this month by downloading the 2B weights and running one private research task on your own laptop.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Ai2 MolmoWeb 2 post"
+    }
+   ]
   }
  ],
  "capital_definitions": {
