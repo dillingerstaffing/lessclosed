@@ -8024,6 +8024,235 @@
      "source_name": "analyst judgment based on the Filecoin R&D briefs"
     }
    ]
+  },
+  {
+   "title": "Oppose the four-state lawsuit that would halt release of new high-risk models until independent verification",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "On December 16, 2026, the attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire sued major AI companies in the U.S. District Court for the District of Rhode Island. The complaint asks the court to halt continued training and release of new high-risk AI until the companies establish through independent verification that the models are reasonably safe. It also asks for court-approved company-funded monitors, at least 10% of computing power spent on safety research, and strict liability for harms. The defendants include Meta, Alibaba, DeepSeek, Moonshot AI, and Z.ai, labs whose open weights people download and build on, so a court-ordered release halt reaches the open supply directly. An expedited preliminary injunction motion was filed alongside the complaint. OSAIDefense has no campaign for this lawsuit yet, so you act in its forum and call your state attorney general office while the tracker catches up.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by posting the lawsuit in the OSAIDefense forum, reached from its campaigns page, and calling your state attorney general office.",
+   "confidence": "high, based on the Rhode Island Attorney General press release of December 16, 2026 for the filing, the four states, the defendants, and the relief requested",
+   "impacts": {
+    "Financial": "You keep downloading and selling work built on new open weights from the named labs. You spend your budget on building instead of waiting on a court-approved verifier.",
+    "Social": "You stand beside other open builders watching the same lawsuit. You build a bonding tie with people who track court action, not only bills.",
+    "Health": "You settle your position with one message this month instead of refreshing court news nightly. You keep locally run open tools available for private health and school work.",
+    "Moral": "You defend creating, using, and distributing open source AI against a court-ordered permission gate on release. You stand for inspecting a model yourself instead of asking a monitor first."
+   },
+   "sourced_from": "Rhode Island Attorney General press release, December 16, 2026",
+   "evidence": {
+    "primary": true,
+    "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+    "label": "Rhode Island Attorney General press release"
+   },
+   "url": "https://osaidefense.org/campaigns/",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The court denies the injunction, or any order leaves open weight release outside its scope.",
+    "The court grants a release halt, and open labs pause new weights while monitors review them."
+   ],
+   "diagnostic_evidence": "An injunction order naming only closed frontier training supports the first hypothesis. An order covering release by the named open labs supports the second.",
+   "assumptions": [
+    {
+     "text": "You download, build on, or sell work using open weights from labs the lawsuit names.",
+     "test": "You name one model from a named lab that you use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The court schedules an injunction hearing",
+    "OSAIDefense adds a campaign or tracker entry for the lawsuit",
+    "A named open lab pauses a planned release"
+   ],
+   "reroute_if": "The injunction is denied: move to Share and send the ruling to other builders. The halt is granted over open release: stay Ensure and act through any OSAIDefense campaign that opens. The case settles with monitors only: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your state attorney general office": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. Four attorneys general sued on December 16 asking a court to halt training and release of new high-risk models until independent verification, and the defendants include labs that release open weights people like me build on. A release halt would cut off tools I can inspect and run myself. Please do not join or support that halt. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that I can inspect and run on my own computer. A new four-state lawsuit asks a court to halt release of new models until outside verifiers approve them. Please do not support that halt, so open tools stay available. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed suit on December 16, 2026 in the U.S. District Court for the District of Rhode Island."
+    },
+    {
+     "type": "fact",
+     "text": "The complaint asks the court to halt continued training and release of new high-risk AI until independent verification shows the models are reasonably safe, with court-approved monitors, at least 10% of compute for safety research, and strict liability."
+    },
+    {
+     "type": "fact",
+     "text": "The defendants include Meta, Alibaba, DeepSeek, Moonshot AI, and Z.ai, and an expedited preliminary injunction motion was filed alongside the complaint."
+    },
+    {
+     "type": "judgment",
+     "text": "A court-ordered release halt over the named labs reaches the open weights people download and build on."
+    },
+    {
+     "type": "assumption",
+     "text": "You download, build on, or sell work using open weights from labs the lawsuit names."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by posting the lawsuit in the OSAIDefense forum, reached from its campaigns page, and calling your state attorney general office."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed suit on December 16, 2026 in the U.S. District Court for the District of Rhode Island.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Rhode Island Attorney General press release"
+    },
+    {
+     "claim": "The complaint asks the court to halt continued training and release of new high-risk AI until independent verification shows the models are reasonably safe, with court-approved monitors, at least 10% of compute for safety research, and strict liability.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Rhode Island Attorney General press release"
+    },
+    {
+     "claim": "The defendants include Meta, Alibaba, DeepSeek, Moonshot AI, and Z.ai, and an expedited preliminary injunction motion was filed alongside the complaint.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Rhode Island Attorney General press release"
+    },
+    {
+     "claim": "A court-ordered release halt over the named labs reaches the open weights people download and build on.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Rhode Island Attorney General press release"
+    },
+    {
+     "claim": "You download, build on, or sell work using open weights from labs the lawsuit names.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by posting the lawsuit in the OSAIDefense forum, reached from its campaigns page, and calling your state attorney general office.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSAIDefense campaigns page"
+    }
+   ]
+  },
+  {
+   "title": "Run NVIDIA CodonFM 5B on your own GPU and sell codon optimization scoring to RNA teams",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "NVIDIA released CodonFM, a family of open RNA foundation models that read protein-coding sequences one codon at a time, with the 5B model best for codon optimization and mRNA design. The code is Apache 2.0 and the weights use the NVIDIA Open Model License, and the card states the model is ready for commercial and non-commercial use. The training corpus is not released for a rebuild, so this is open weights plus open code, a subset of open source, not fully open source. No fully open source model does codon-level RNA scoring today, and that is the plain reason for the pick. The checkpoint is FP32 at 19.4 GB before activations, so you plan for a 40 GB card or larger, tested on A100 with Ampere and Hopper supported. A variant score is a research signal, not a clinical call, and designed sequences need experimental validation. You score synonymous variants and rank codon-optimized sequences privately for an RNA team that cannot send sequences to a hosted API, and you sell the scoring runs plus support.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a 40 GB class GPU and a first RNA team buyer.",
+   "confidence": "high, based on the NVIDIA CodonFM-Encodon-5B-v1 model card for licenses, commercial use, hardware floor, and limits",
+   "impacts": {
+    "Financial": "You sell private scoring runs and support, and the buyer pays no per-call model fee. You keep the pipeline skill and the customer relationship for the next construct.",
+    "Social": "You join builders who run open biology models on their own hardware. You build a bridging tie to RNA teams who share validation results.",
+    "Health": "You help a team pick sequences with better expression before wet-lab cycles. You keep patient-adjacent sequence data on local hardware instead of a hosted API.",
+    "Moral": "You defend using and distributing AI you can inspect where it touches medicine. You stand for a buyer who can read the code that scores their sequences."
+   },
+   "sourced_from": "NVIDIA CodonFM-Encodon-5B-v1 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "label": "NVIDIA CodonFM model card"
+   },
+   "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your scoring ranks match the buyer wet-lab results well enough to sell repeat runs.",
+    "The buyer needs clinical-grade calls the card disclaims, and the work stays a research demo."
+   ],
+   "diagnostic_evidence": "A buyer comparing your rankings against measured expression supports the first hypothesis. A buyer asking for clinical decisions supports the second.",
+   "assumptions": [
+    {
+     "text": "You have or can rent a 40 GB class GPU and can reach one RNA team with sequences to score.",
+     "test": "You name the GPU and the first team before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The weights download and score a sample sequence on your GPU",
+    "A team sends a first private sequence set",
+    "A buyer pays for a second scoring run"
+   ],
+   "reroute_if": "A fully open source codon model ships with rebuildable data and code: move to that model and keep the pipeline. No buyer appears this quarter: move to Share and publish your scoring notebook and limits.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "CodonFM code is Apache 2.0, weights use the NVIDIA Open Model License, and the card states ready for commercial and non-commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "The 5B checkpoint is FP32 at 19.4 GB before activations, plan for a 40 GB card or larger, tested on A100 with Ampere and Hopper supported."
+    },
+    {
+     "type": "fact",
+     "text": "A variant score is a research signal rather than a clinical call, and designed sequences need experimental validation."
+    },
+    {
+     "type": "judgment",
+     "text": "No fully open source model does codon-level RNA scoring today, so open weights plus open code is the buildable pick."
+    },
+    {
+     "type": "assumption",
+     "text": "You have or can rent a 40 GB class GPU and can reach one RNA team with sequences to score."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a 40 GB class GPU and a first RNA team buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "CodonFM code is Apache 2.0, weights use the NVIDIA Open Model License, and the card states ready for commercial and non-commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA CodonFM-Encodon-5B-v1 model card"
+    },
+    {
+     "claim": "The 5B checkpoint is FP32 at 19.4 GB before activations, plan for a 40 GB card or larger, tested on A100 with Ampere and Hopper supported.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA CodonFM-Encodon-5B-v1 model card"
+    },
+    {
+     "claim": "A variant score is a research signal rather than a clinical call, and designed sequences need experimental validation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA CodonFM-Encodon-5B-v1 model card"
+    },
+    {
+     "claim": "No fully open source model does codon-level RNA scoring today, so open weights plus open code is the buildable pick.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the board model rows"
+    },
+    {
+     "claim": "You have or can rent a 40 GB class GPU and can reach one RNA team with sequences to score.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter, because you need a 40 GB class GPU and a first RNA team buyer.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA CodonFM-Encodon-5B-v1 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
