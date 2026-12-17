@@ -66,7 +66,10 @@ def feat_item(o):
     return f'<div class="feat-wrap{" taped" if o.get("review") else ""}"><a class="feat" href="/opportunity/{slug(o["title"])}/">{esc(o["title"])} <span>&rarr;</span></a><div class="feat-meta">{meta}{kind_html(o)}</div>{tape_html(o)}</div>'
 def review_row(o,with_id=False):
     id_attr=f' id="opportunity-{slug(o["title"])}"' if with_id else ""
-    return f'<a class="review-row" data-dec="{esc(o["decision"])}"{id_attr} href="/opportunity/{slug(o["title"])}/"><span class="review-main"><span class="review-title">{esc(o["title"])}</span><span class="review-meta">{esc(o["decision"])}{kind_html(o)}<span class="review-tape">{esc(o["review"])}</span></span></span><span class="review-arrow" aria-hidden="true">&rarr;</span></a>'
+    # A compact row still carries its evidence state: a card without
+    # primary evidence shows the flag here, not only on its deep page.
+    flag='' if o.get("evidence",{}).get("primary") else '<span class="flag">LACKS PRIMARY EVIDENCE</span>'
+    return f'<a class="review-row" data-dec="{esc(o["decision"])}"{id_attr} href="/opportunity/{slug(o["title"])}/"><span class="review-main"><span class="review-title">{esc(o["title"])}</span><span class="review-meta">{esc(o["decision"])}{kind_html(o)}<span class="review-tape">{esc(o["review"])}</span>{flag}</span></span><span class="review-arrow" aria-hidden="true">&rarr;</span></a>'
 def review_box(items,dec,with_ids=False):
     if not items: return ""
     label=items[0]["review"]
@@ -214,6 +217,8 @@ assert featured_html.count('class="review-row"')==len(featured_unreviewed), "fea
 for _o in _reviewed:
     assert f'href="/opportunity/{slug(_o["title"])}/"' in opp_html, f"review row missing deep link: {_o['title']}"
     assert f'id="opportunity-{slug(_o["title"])}"' in opp_html, f"review row missing anchor: {_o['title']}"
+    if not _o.get("evidence",{}).get("primary"):
+        assert "LACKS PRIMARY EVIDENCE" in opp_html, f"review row hides evidence flag: {_o['title']}"
 if featured_unreviewed:
     assert f'{featured_unreviewed[0]["review"]} &middot; {len(featured_unreviewed)}' in featured_html, "featured review count wrong"
 for _o in featured_reviewed:

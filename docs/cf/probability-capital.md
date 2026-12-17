@@ -23,3 +23,5 @@ Deleted cards keep a redirect: a removed support ask redirects home, a removed o
 A likelihood judgment graded information 4 (doubtful) contradicts a likely or almost certain routed judgment; doubt fits an even chance estimate only, and the generator asserts it. Grant cohort ties are bridging, not bonding. A reroute never fires on evidence the diagnostic text says keeps the card put. Assumption review dates resolve before or on the routed step they gate.
 
 Model and showcase rows render their evidence line or LACKS PRIMARY EVIDENCE flag; computing ev_html without inserting it once hid all board evidence. Hide featured keeps one label with aria-pressed for the hidden state, Clear resets it, the filter row wraps so the button is visible at phone width, decision hashes restore the filter on load, and reload keeps anchor hashes. A mailto act link carries no target blank or external arrow.
+
+A compact not-yet-reviewed row carries the LACKS PRIMARY EVIDENCE flag when its card has no primary evidence; the flag never lives only on the deep page.

@@ -15362,6 +15362,229 @@
      "source_name": "Hydra 1 Flash model card"
     }
    ]
+  },
+  {
+   "title": "Apply on a rolling basis for up to $20,000 from BlueDot to build an open source AI audit tool",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "BlueDot Impact funds up to $20,000 for time and resources on AI safety or biosecurity, from exploring a direction to carrying out a concrete project. BlueDot says applying takes about 15 minutes, decisions average 5 days, and it pays one lump sum after checks. Open source release is not a stated program rule, so your proposal carries that commitment: you name one audit tool anyone can run on a fully open model, you ship it under a standard open source license, and you publish the checks so other people can repeat them. A tool people can inspect and rerun makes an open model safer to trust than a black box, with no permission step for the next builder.",
+   "likelihood": "Likely (about 70%) you can send a complete BlueDot Rapid Grant application this month for one open source AI audit tool.",
+   "confidence": "medium, based on the BlueDot Rapid Grants page for the amount, the rolling application, and the decision timing, with your project fit still to test",
+   "impacts": {
+    "Financial": "If BlueDot selects you, you gain up to $20,000 in one lump sum. You pay for your time and compute from a named payer.",
+    "Social": "If BlueDot selects you, you join its grantee community and build bridging ties with builders outside your usual circle. You show them a tool they can run themselves.",
+    "Health": "If BlueDot selects you, you work one bounded project with a clear end. You plan the build in daylight hours and keep your evenings for rest.",
+    "Moral": "If BlueDot selects you, you ship the audit tool in the open for anyone to check. You defend open models by making their checks public."
+   },
+   "sourced_from": "BlueDot Rapid Grants page",
+   "evidence": {
+    "primary": true,
+    "url": "https://bluedot.org/grants/rapid",
+    "label": "BlueDot Rapid Grants page"
+   },
+   "url": "https://bluedot.org/grants/rapid",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "BlueDot funds your open source audit tool proposal.",
+    "BlueDot passes, and you build a smaller version of the tool without the grant."
+   ],
+   "diagnostic_evidence": "A funding decision in your favor supports the first hypothesis. A rejection supports the second. Silence past 14 days after you apply supports neither yet and keeps the card at Exploit while you wait. No application sent by 2027-01-17 supports neither hypothesis and moves the card per its reroute rule.",
+   "assumptions": [
+    {
+     "text": "Your audit tool counts as a promising next step in AI safety for BlueDot.",
+     "test": "You match your proposal against the what we fund list on the Rapid Grants page before you send it.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "You can ship the tool under a standard open source license with public checks.",
+     "test": "You name the license and the public check list in the proposal itself.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "BlueDot replies with a decision",
+    "BlueDot asks for more detail on your plan",
+    "Fourteen days pass after you apply with no reply"
+   ],
+   "reroute_if": "BlueDot funds you: stay Exploit and build the tool in the open. BlueDot passes: move to Share and send this card to one builder who audits models. No application sent by 2027-01-17: move to Ignore with indicators standing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "BlueDot Impact funds up to $20,000 for time and resources on AI safety or biosecurity, and says it has awarded $4.6M across 1,420 grants."
+    },
+    {
+     "type": "fact",
+     "text": "BlueDot says applying takes about 15 minutes, decisions average 5 days, and it pays a single lump sum after any required checks."
+    },
+    {
+     "type": "judgment",
+     "text": "Open source release is not a stated BlueDot program rule, so the proposal itself must carry the open license commitment."
+    },
+    {
+     "type": "assumption",
+     "text": "Your audit tool counts as a promising next step in AI safety for BlueDot."
+    },
+    {
+     "type": "assumption",
+     "text": "You can ship the tool under a standard open source license with public checks."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can send a complete BlueDot Rapid Grant application this month for one open source AI audit tool."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "BlueDot Impact funds up to $20,000 for time and resources on AI safety or biosecurity, and says it has awarded $4.6M across 1,420 grants.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BlueDot Rapid Grants page"
+    },
+    {
+     "claim": "BlueDot says applying takes about 15 minutes, decisions average 5 days, and it pays a single lump sum after any required checks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BlueDot Rapid Grants page"
+    },
+    {
+     "claim": "Open source release is not a stated BlueDot program rule, so the proposal itself must carry the open license commitment.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BlueDot Rapid Grants page"
+    },
+    {
+     "claim": "Your audit tool counts as a promising next step in AI safety for BlueDot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "You can ship the tool under a standard open source license with public checks.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can send a complete BlueDot Rapid Grant application this month for one open source AI audit tool.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BlueDot Rapid Grants page"
+    }
+   ],
+   "money": {
+    "kind": "grant",
+    "amount_usd": 20000
+   }
+  },
+  {
+   "title": "Build a private in-browser image tool with Diffusers.js and Bonsai Image, then sell it to client sites",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Hugging Face released Diffusers.js on December 16, 2026. It runs diffusion models locally in a WebGPU browser, with no server and no API key, so prompts and generations stay on the visitor device. The library code is open source. The models keep their own licenses, and several listed models are noncommercial, so you bind the paid build to Bonsai Image: Apache 2.0 in the launch table, a 3.9 GB first download that the browser caches. Bonsai Image weights are open weights, a subset of open source, with no rebuild path stated. The tradeoff is plain: you pay no per generation server bill, and your visitor pays one large first download and needs a WebGPU browser. Diffusers.js is a preview and its API may change, so you pin the exact version you build against.",
+   "likelihood": "Even chance (about 50%) you can ship one client site this month that generates images in the visitor browser with Diffusers.js and Bonsai Image.",
+   "confidence": "medium, based on the Hugging Face Diffusers.js launch post for the local browser run, the Bonsai Image license and download size, and the preview warning, with your client fit still to test",
+   "impacts": {
+    "Financial": "You sell one private image tool to a client site and pay no per generation server bill. You price the build once and keep the margin.",
+    "Social": "You build bridging ties with site owners who want image tools with no account wall. You show them generations that never leave the visitor device.",
+    "Health": "You let the visitor GPU do the generation work while you check the result at planned times. You skip late night server babysitting.",
+    "Moral": "You defend open code and open weights by shipping both where people can inspect them. You name the noncommercial models plainly and keep them out of the paid build."
+   },
+   "sourced_from": "Hugging Face Diffusers.js launch post",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "label": "Hugging Face Diffusers.js launch post"
+   },
+   "url": "https://github.com/huggingface/diffusers.js",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays for a private in-browser image tool built on Diffusers.js and Bonsai Image.",
+    "Clients pass after a demo, and you keep the tool for your own sites."
+   ],
+   "diagnostic_evidence": "A paid client build supports the first hypothesis. Repeated passes after demos support the second. A demo that runs but draws no client reply yet supports neither and keeps the card at Exploit while you pitch. No working demo by 2027-01-17 supports neither hypothesis and moves the card per its reroute rule.",
+   "assumptions": [
+    {
+     "text": "Your client visitors use a WebGPU browser and accept a 3.9 GB first download.",
+     "test": "You run the Bonsai Image example end to end in Chrome or Edge and time the first download before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Bonsai Image generates one image end to end in your browser",
+    "One client sees a demo on their own machine",
+    "One client pays for the build"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the build. Clients pass after demos: move to Share and publish your build notes for other builders. No working demo by 2027-01-17: move to Ignore with indicators standing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Hugging Face released Diffusers.js to run diffusion models locally in a WebGPU browser, with no server and no API key."
+    },
+    {
+     "type": "fact",
+     "text": "The launch table lists Bonsai Image at a 3.9 GB download under Apache 2.0, and lists other models under noncommercial terms."
+    },
+    {
+     "type": "fact",
+     "text": "Hugging Face says Diffusers.js is in preview, its API may change, and builders should pin the exact version."
+    },
+    {
+     "type": "judgment",
+     "text": "The library code is open source and Bonsai Image weights are open weights, a subset of open source, with no rebuild path stated."
+    },
+    {
+     "type": "assumption",
+     "text": "Your client visitors use a WebGPU browser and accept a 3.9 GB first download."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can ship one client site this month that generates images in the visitor browser with Diffusers.js and Bonsai Image."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Hugging Face released Diffusers.js to run diffusion models locally in a WebGPU browser, with no server and no API key.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hugging Face Diffusers.js launch post"
+    },
+    {
+     "claim": "The launch table lists Bonsai Image at a 3.9 GB download under Apache 2.0, and lists other models under noncommercial terms.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hugging Face Diffusers.js launch post"
+    },
+    {
+     "claim": "Hugging Face says Diffusers.js is in preview, its API may change, and builders should pin the exact version.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hugging Face Diffusers.js launch post"
+    },
+    {
+     "claim": "The library code is open source and Bonsai Image weights are open weights, a subset of open source, with no rebuild path stated.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Hugging Face Diffusers.js launch post"
+    },
+    {
+     "claim": "Your client visitors use a WebGPU browser and accept a 3.9 GB first download.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can ship one client site this month that generates images in the visitor browser with Diffusers.js and Bonsai Image.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Hugging Face Diffusers.js launch post"
+    }
+   ]
   }
  ],
  "capital_definitions": {
