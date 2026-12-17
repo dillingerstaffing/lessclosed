@@ -607,137 +607,6 @@
    "openness": "both"
   },
   {
-   "title": "Wait for OpenEuroLLM Prelude 9B final data and chat version",
-   "decision": "Ignore",
-   "capital": "Financial, Moral, Social bonding",
-   "why": "The OpenEuroLLM consortium published Prelude 9B base weights and early training data. As of December 16, 2026, the consortium has not published the final training data, and it has not finished a chat version. You cannot rebuild the model exactly today, so it is not 7/7 today. Prelude is a 9B base model with no instruction tuning, so waiting saves you the fine-tuning, evaluation, and safety work a chat product needs. You also cannot offer it as a chat product today without that work of your own. Prelude 9B carries Apache 2.0 terms and sits at 6/7 open weights today, a subset of open source, and not 7/7 fully open source. You revisit it when final data, chat data, code, and configs let you test a rebuild. You use Apertus 8B Instruct, a fully open 7/7 chat model, for chat work today, and you revisit Prelude only when the consortium finishes it.",
-   "url": "https://huggingface.co/openeurollm/prelude-base",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/openeurollm/prelude-base",
-    "label": "model card"
-   },
-   "date": "2026-12-16",
-   "question_type": "estimative",
-   "likelihood": "Very unlikely (about 10%) you can sell this model as a finished chat product today, so you ignore it until the consortium publishes the final data and a chat version.",
-   "confidence": "medium, based on the OpenEuroLLM model card for the missing downloads as of 2026-12-16",
-   "grades": [
-    {
-     "claim": "The model card offers base weights and warmup training data, with final annealing data and a chat version still missing on 2026-12-16.",
-     "source": "B",
-     "information": "2",
-     "source_name": "OpenEuroLLM model card"
-    },
-    {
-     "claim": "Waiting protects your money better than promising a client an assistant today.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on OpenEuroLLM model card"
-    },
-    {
-     "claim": "The consortium still plans to publish the missing pieces.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "A chat version would make this model sellable to your clients.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you can sell this model as a finished chat product today, so you ignore it until the consortium publishes the final data and a chat version.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on OpenEuroLLM model card"
-    },
-    {
-     "claim": "Prelude 9B carries Apache 2.0 terms.",
-     "source": "B",
-     "information": "2",
-     "source_name": "OpenEuroLLM model card"
-    },
-    {
-     "claim": "Prelude 9B sits at 6/7 open weights today, a subset of open source, and not 7/7 fully open source.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the OpenEuroLLM Prelude model card"
-    },
-    {
-     "claim": "Apertus 8B Instruct is a fully open 7/7 chat model you can use for chat work today.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on this board's Apertus 8B row"
-    }
-   ],
-   "indicators": [
-    "Final annealing data downloads",
-    "Chat-ready instruct version releases"
-   ],
-   "reroute_if": "Both indicators fire and the chat version passes your own test: move to Exploit. Both indicators fire and you have not tested it yet: move to Ensure. Both indicators fire and the chat version fails your own test: stay Ignore with indicators standing. Only one indicator fires, or neither fires by 2027-06-01: stay Ignore.",
-   "impacts": {
-    "Financial": "You keep your paid hours for models you can use or sell today. You revisit Prelude with fresh eyes when the consortium publishes the final data and a chat version.",
-    "Social": "If people ask you about Prelude, you tell them it is not ready for chat yet. You keep their trust and your bonding ties inside that group when you answer plainly.",
-    "Health": "You skip late-night fixes for a chat version the consortium has not finished. You spend those evenings on rest or work you choose.",
-    "Moral": "You use Apertus 8B Instruct, a fully open 7/7 model people can rebuild today. You revisit Prelude when the consortium finishes the release."
-   },
-   "sourced_from": "OpenEuroLLM model card",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The model card offers base weights and warmup training data, with final annealing data and a chat version still missing on 2026-12-16."
-    },
-    {
-     "type": "judgment",
-     "text": "Waiting protects your money better than promising a client an assistant today."
-    },
-    {
-     "type": "assumption",
-     "text": "The consortium still plans to publish the missing pieces."
-    },
-    {
-     "type": "assumption",
-     "text": "A chat version would make this model sellable to your clients."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you can sell this model as a finished chat product today, so you ignore it until the consortium publishes the final data and a chat version."
-    },
-    {
-     "type": "fact",
-     "text": "Prelude 9B carries Apache 2.0 terms."
-    },
-    {
-     "type": "judgment",
-     "text": "Prelude 9B sits at 6/7 open weights today, a subset of open source, and not 7/7 fully open source."
-    },
-    {
-     "type": "judgment",
-     "text": "Apertus 8B Instruct is a fully open 7/7 chat model you can use for chat work today."
-    }
-   ],
-   "hypotheses": [
-    "The consortium publishes the final data and a chat version during 2027.",
-    "The consortium leaves Prelude as a base model and moves on."
-   ],
-   "assumptions": [
-    {
-     "text": "The consortium still plans to publish the missing pieces.",
-     "test": "Check the model card each quarter for a dated plan or new downloads.",
-     "review_date": "2027-06-01"
-    },
-    {
-     "text": "A chat version would make this model sellable to your clients.",
-     "test": "When a chat version downloads, ask one client whether it would pay for it; if none downloads by 2027-06-01, leave the assumption untested and stay Ignore.",
-     "review_date": "2027-06-01"
-    }
-   ],
-   "diagnostic_evidence": "Final annealing data and a chat version downloading from the model card support the first hypothesis. Only one of those downloads appearing by mid 2027 weakens both hypotheses and keeps the card at Ignore. No new downloads by mid 2027 supports the second.",
-   "openness": "open weights",
-   "links": []
-  },
-  {
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
@@ -5569,6 +5438,523 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the NIST page"
+    }
+   ]
+  },
+  {
+   "title": "Oppose the MONITOR Act plan for government approval before model release",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Senator Schiff introduced the MONITOR Act in December 2026. The bill would place government-assigned monitors inside frontier labs, require independent pre-deployment testing, and require Director-level federal approval before the most advanced systems reach the public. A Director could also order a developer to halt training or recall a deployed model, with civil penalties up to $1 million per violation per day. The announcement names no protection for people who publish downloadable open models. Approval before release turns publishing into permission, and permission systems favor the largest labs that can staff compliance teams. You contact your representative and senators through the Keep AI Open campaign and ask them to reject release approval and resident monitors, and to protect publishing, downloading, and running open models in any text that moves.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page.",
+   "confidence": "medium, based on the sponsor announcement, with bill text not yet read line by line",
+   "impacts": {
+    "Financial": "You keep selling and hosting open model services without pricing in a federal release approval. You spend your budget on building instead of compliance staff.",
+    "Social": "You contact Congress beside open builders in other states. You build a bridging tie between small developers and the offices that write the text.",
+    "Health": "You settle your position with one message this month instead of tracking the bill nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating, using, and distributing open source AI against approval before release. You stand for publishing lawful tools without asking permission first."
+   },
+   "sourced_from": "Senator Schiff announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+    "label": "sponsor announcement"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#monitor-act",
+   "links": [
+    {
+     "label": "Keep AI Open campaign at osaidefense.org",
+     "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or text gains a clear protection for publishing downloadable open models.",
+    "Release approval and resident monitors advance, so open publishing needs federal permission."
+   ],
+   "diagnostic_evidence": "Bill text with an open model protection, or no committee movement, supports the first hypothesis. A markup keeping Director-level approval with no open protection supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, host, or build on open models that a release approval regime could reach.",
+     "test": "You name one model or service you ship before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Bill text appears with a number and full definitions",
+    "A committee hearing or markup is scheduled",
+    "The text gains or lacks an open model protection"
+   ],
+   "reroute_if": "Text protects open publishing: move to Share and send the language to other builders. Approval advances without protection: stay Ensure and call before markup.",
+   "scripts": {
+    "Your representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I build and use open source AI. The MONITOR Act would require federal approval before advanced models reach the public and place government monitors inside labs. Please reject release approval and protect publishing, downloading, and running open models. Punish harmful conduct, not lawful open tools. Thank you.",
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I depend on open models anyone can download and inspect. Please oppose the MONITOR Act approval regime and keep creating, using, and distributing open source AI lawful without federal permission. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can download and check. Please do not make publishing them need government approval. Keep open models lawful for ordinary people. Thank you."
+   },
+   "featured": true,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The MONITOR Act would embed government-assigned monitors in frontier labs and require Director-level approval before deployment of the most advanced systems."
+    },
+    {
+     "type": "fact",
+     "text": "The bill would let the Director halt training or recall a deployed model, with civil penalties up to $1 million per violation per day."
+    },
+    {
+     "type": "judgment",
+     "text": "Approval before release turns publishing open models into permission and favors labs that can staff compliance teams."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, host, or build on open models that a release approval regime could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The MONITOR Act would embed government-assigned monitors in frontier labs and require Director-level approval before deployment of the most advanced systems.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Senator Schiff announcement"
+    },
+    {
+     "claim": "The bill would let the Director halt training or recall a deployed model, with civil penalties up to $1 million per violation per day.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Senator Schiff announcement"
+    },
+    {
+     "claim": "Approval before release turns publishing open models into permission and favors labs that can staff compliance teams.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the sponsor announcement"
+    },
+    {
+     "claim": "You publish, host, or build on open models that a release approval regime could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the sponsor announcement"
+    }
+   ]
+  },
+  {
+   "title": "Oppose Texas HB 1201 rogue AI reporting unless it protects open releases",
+   "decision": "Ensure",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Texas HB 1201 is prefiled for the 2027 session. The bill would require a frontier developer to report a rogue artificial intelligence incident within 24 hours for imminent threats and 72 hours otherwise, with civil penalties from $10,000 to $100,000 per late report and up to $1,000,000 for knowing concealment. A frontier model means training above 10 to the 25th power operations. The text excludes people who only purchase, license, integrate, or deploy another person's model, and it names no protection for a person who releases model weights openly and cannot watch every downstream use. Once weights are public, the releaser cannot recall copies or see incidents on machines they do not run. Texas readers contact state legislators through the state campaign and ask for an open release and small developer safeguard, or rejection, before committee action. Readers elsewhere share it as a 2027 statehouse warning.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message through the state campaign page before the session opens.",
+   "confidence": "high, based on the introduced bill text",
+   "impacts": {
+    "Financial": "You keep releasing and supporting open models without reserving cash for incident reporting penalties. You spend on building instead of monitoring strangers who run your weights.",
+    "Social": "You contact Texas legislators beside builders who release models nationally. You build a bridging tie between open releasers and the statehouse writing the duty.",
+    "Health": "You settle the ask before the session starts instead of watching prefiles at midnight. You keep a steadier week while the bill sits in committee.",
+    "Moral": "You defend creating, using, and distributing open source AI against duties no open releaser can meet. You stand for responsibility tied to control, not to publication."
+   },
+   "sourced_from": "Texas HB 1201 bill text",
+   "evidence": {
+    "primary": true,
+    "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01201I.HTM",
+    "label": "introduced bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#texas-hb-1201",
+   "links": [
+    {
+     "label": "State campaign at osaidefense.org",
+     "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill gains an open release safeguard, or it stalls before committee action.",
+    "The reporting duty passes with no open protection, so releasers carry risk for uses they cannot see."
+   ],
+   "diagnostic_evidence": "A committee substitute naming open releases supports the first hypothesis. A hearing or markup with the duty unchanged supports the second.",
+   "assumptions": [
+    {
+     "text": "You release, fine-tune, or support open models that Texas users can download and run.",
+     "test": "You name one model or service Texas users reach before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The bill gets a committee assignment or hearing",
+    "A substitute adds or lacks an open release safeguard",
+    "The session opens with the bill still prefiled"
+   ],
+   "reroute_if": "Text protects open releases: move to Share and send the safeguard language to builders in other states. The duty advances unchanged: stay Ensure and call before markup.",
+   "scripts": {
+    "Texas Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I build and use open source AI. HB 1201 would make frontier developers report rogue incidents within 24 to 72 hours, with penalties up to $1,000,000. Once model weights are published openly, the releaser cannot watch or recall copies. Please add an open release and small developer safeguard, or reject the bill. Thank you.",
+    "Texas Senator": "Hi, my name is [name] from [town], ZIP [zip]. I depend on open models anyone can download and inspect. Please make sure HB 1201 ties duties to control of a system, not to publishing open weights. Protect creating, using, and distributing open source AI. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can download and check. Please do not punish people who publish them for things strangers do later. Keep open models lawful for ordinary people. Thank you."
+   },
+   "featured": true,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "HB 1201 requires reporting a rogue incident within 24 hours for imminent threats and 72 hours otherwise, with penalties up to $1,000,000 for knowing concealment."
+    },
+    {
+     "type": "fact",
+     "text": "The bill defines a frontier model by training above 10 to the 25th power operations and excludes people who only deploy another person's model."
+    },
+    {
+     "type": "judgment",
+     "text": "A person who releases weights openly cannot watch or recall downstream copies, so an unguarded reporting duty punishes publication itself."
+    },
+    {
+     "type": "assumption",
+     "text": "You release, fine-tune, or support open models that Texas users can download and run."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message through the state campaign page before the session opens."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "HB 1201 requires reporting a rogue incident within 24 hours for imminent threats and 72 hours otherwise, with penalties up to $1,000,000 for knowing concealment.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Texas HB 1201 bill text"
+    },
+    {
+     "claim": "The bill defines a frontier model by training above 10 to the 25th power operations and excludes people who only deploy another person's model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Texas HB 1201 bill text"
+    },
+    {
+     "claim": "A person who releases weights openly cannot watch or recall downstream copies, so an unguarded reporting duty punishes publication itself.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the bill text"
+    },
+    {
+     "claim": "You release, fine-tune, or support open models that Texas users can download and run.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message through the state campaign page before the session opens.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the bill text"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for $1,000 to $5,000 in Modal GPU credits for one open AI project",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "both",
+   "why": "Modal for Builders gives compute credits to individual AI projects, separate from its venture-backed startup program. Most projects fall within $1,000 to $5,000 in credits, GPUs included, and larger grants may arrive in stages. Anyone with a specific project can apply, with no large following required. Modal encourages a public demo, write-up, or video when the work is ready, and its own example of a strong application fine-tunes an open-weight model. Open output is encouraged, not required, so you name the open model and the public artifact in your application yourself. You apply with one specific project: fine-tune or serve a fully open model, state the GPU hours you need, and promise the demo and write-up. Credits replace cash you would spend renting GPUs by the hour.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by submitting one specific project application and receiving a credit decision.",
+   "confidence": "medium, based on the Modal for Builders page, which states it backs a small number of projects",
+   "impacts": {
+    "Financial": "You run GPU training and inference on credits instead of your own cash. You keep $1,000 to $5,000 of compute budget for work that pays.",
+    "Social": "You show a public demo that Modal may feature on its channels. You build a bridging tie to builders who find your work there.",
+    "Health": "You finish the project on rented GPUs instead of babysitting a hot machine at home. You keep your nights and your electric bill calmer.",
+    "Moral": "You build on an open model and publish the demo and write-up for anyone to copy. You prove open tools do real work in public."
+   },
+   "sourced_from": "Modal for Builders page",
+   "evidence": {
+    "primary": true,
+    "url": "https://modal.com/builders",
+    "label": "Modal for Builders page"
+   },
+   "url": "https://modal.com/builders",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Modal approves your specific open project and stages credits as you ship.",
+    "Modal passes, or grants less than you asked, and you shrink the project to fit."
+   ],
+   "diagnostic_evidence": "An approval email naming a credit amount supports the first hypothesis. A pass, or a smaller staged grant, supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one specific open AI project with a GPU estimate and a public demo plan.",
+     "test": "You write the project, the model, and the GPU hours on one page before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Modal replies to your application by email",
+    "Credits land in your account",
+    "Your demo or write-up publishes"
+   ],
+   "reroute_if": "Credits land: stay Exploit and ship the demo. Modal passes twice: move to Share and send the program to a builder with a sharper project.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Most Modal for Builders projects fall within $1,000 to $5,000 in compute credits, and anyone with a specific AI project can apply."
+    },
+    {
+     "type": "fact",
+     "text": "Modal encourages a public demo, write-up, or video, and open output is encouraged rather than required."
+    },
+    {
+     "type": "judgment",
+     "text": "Naming a fully open model and a public artifact makes your application stronger and keeps the work open."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one specific open AI project with a GPU estimate and a public demo plan."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by submitting one specific project application and receiving a credit decision."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Most Modal for Builders projects fall within $1,000 to $5,000 in compute credits, and anyone with a specific AI project can apply.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Modal for Builders page"
+    },
+    {
+     "claim": "Modal encourages a public demo, write-up, or video, and open output is encouraged rather than required.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Modal for Builders page"
+    },
+    {
+     "claim": "Naming a fully open model and a public artifact makes your application stronger and keeps the work open.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Modal for Builders page"
+    },
+    {
+     "claim": "You have one specific open AI project with a GPU estimate and a public demo plan.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by submitting one specific project application and receiving a credit decision.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Modal for Builders page"
+    }
+   ]
+  },
+  {
+   "title": "Run DR Tulu 2 deep research on your own GPU and sell cited reports",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "open weights",
+   "why": "Ai2 released DR Tulu 2, a 4B deep research agent, in December 2026 under Apache 2.0. It searches, reads sources, and writes cited answers or long reports over up to 150 tool calls. Ai2 releases the weights, the DR-Anything framework for building training environments from a document collection, and simulated search environments, so you can retrain it on a client niche without paying per-search fees during training. The base model is Qwen3.5-4B, whose pretraining data and code stay closed, so this is open weights with an open post-training recipe, a subset of open source, and not 7/7 fully open source. No fully open 7/7 model in this window does deep research at this size, which is the plain reason for the pick. One session needs a GPU with 24 GB of memory and 32 GB of system RAM. Ai2 reports a 49.3 average across ten deep research benchmarks, near a model about 100 times its size, and those scores are Ai2 reported. You run it locally, check every citation yourself, and sell market, grant, or competitor research reports that never send client questions to a closed API.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by downloading the weights and producing one checked research report on your own GPU.",
+   "confidence": "medium, based on the Ai2 model card and its reported benchmark results",
+   "impacts": {
+    "Financial": "You sell cited research reports from a model you run yourself. You keep the margin a closed research API would take per seat.",
+    "Social": "You publish one niche environment or report method other builders can copy. You build a bridging tie to clients who need research they can inspect.",
+    "Health": "You let the agent read sources overnight instead of skimming tabs past midnight. You check citations in the morning with fresh eyes.",
+    "Moral": "You show research with sources anyone can open and verify. You defend creating, using, and distributing open source AI by shipping inspectable work."
+   },
+   "sourced_from": "Ai2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+    "label": "Ai2 model card"
+   },
+   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+   "links": [
+    {
+     "label": "DR Tulu 2 code repository",
+     "url": "https://github.com/allenai/dr-tulu2"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The agent produces reports your clients accept after your citation check.",
+    "Citations or coverage fall short on your niche, and retraining costs more than it returns."
+   ],
+   "diagnostic_evidence": "One paid report passing your citation check supports the first hypothesis. Repeated unsupported citations on your topics support the second.",
+   "assumptions": [
+    {
+     "text": "You have a GPU with 24 GB of memory, or a client niche where cited reports sell.",
+     "test": "You run one real question end to end and check every citation before you pitch.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your first local report finishes with citations",
+    "A client pays for a report or a niche version",
+    "Ai2 publishes new environments or weights"
+   ],
+   "reroute_if": "Reports sell: stay Exploit and retrain on the client niche. Citations keep failing your check: move to Ignore until a stronger open research model ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DR Tulu 2 is a 4B Apache 2.0 deep research agent, and Ai2 releases weights, the DR-Anything framework, and simulated search environments."
+    },
+    {
+     "type": "fact",
+     "text": "One session needs a GPU with 24 GB of memory and 32 GB of system RAM, per the model card."
+    },
+    {
+     "type": "judgment",
+     "text": "The closed Qwen3.5-4B base makes this open weights with an open post-training recipe, not 7/7 fully open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a GPU with 24 GB of memory, or a client niche where cited reports sell."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by downloading the weights and producing one checked research report on your own GPU."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DR Tulu 2 is a 4B Apache 2.0 deep research agent, and Ai2 releases weights, the DR-Anything framework, and simulated search environments.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 model card"
+    },
+    {
+     "claim": "One session needs a GPU with 24 GB of memory and 32 GB of system RAM, per the model card.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 model card"
+    },
+    {
+     "claim": "The closed Qwen3.5-4B base makes this open weights with an open post-training recipe, not 7/7 fully open source.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ai2 model card"
+    },
+    {
+     "claim": "You have a GPU with 24 GB of memory, or a client niche where cited reports sell.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by downloading the weights and producing one checked research report on your own GPU.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ai2 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Prelude v0.1 chat in 35 languages on your own machine and sell private multilingual help",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "open weights",
+   "why": "The OpenEuroLLM consortium released Prelude v0.1, the 9B chat version this board was waiting for, under Apache 2.0. It answers in 35 languages, 34 non-English European languages plus English, with a 262,144 token context and think and no-think modes. The consortium publishes the Phase 1 and Phase 2 fine-tuning datasets, materialization and merge scripts, and the executed training configs, so you can inspect and redo the chat training. The base pretraining data release still does not prove an exact end to end rebuild, so Prelude v0.1 sits at 6/7 open weights today, a subset of open source, and not 7/7 fully open source. Apertus 8B Instruct stays the fully open 7/7 pick for general chat. Prelude earns its place where a client needs European language coverage Apertus does not match. About 18 GB of weights means a 24 GB GPU or a 32 GB class workstation, less with quantization. You run it on your own machine and sell setup and support to clients who cannot send documents to a closed API.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by downloading Prelude v0.1 and answering one client question in their language on your own machine.",
+   "confidence": "medium, based on the OpenEuroLLM Prelude v0.1 model card",
+   "impacts": {
+    "Financial": "You sell private multilingual setup and support from a model you run yourself. You keep the margin a closed API would take per token.",
+    "Social": "You serve clients in their own language without sending their documents out. You build a bridging tie to European language communities near you.",
+    "Health": "You run the model on your schedule instead of chasing API outages and price changes. You keep calmer weeks while clients get answers.",
+    "Moral": "You use a model whose chat training data and scripts anyone can inspect. You defend creating, using, and distributing open source AI in 35 languages."
+   },
+   "sourced_from": "OpenEuroLLM model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/openeurollm/prelude-v0.1",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/openeurollm/prelude-v0.1",
+   "links": [
+    {
+     "label": "Post-training code and configs",
+     "url": "https://github.com/OpenEuroLLM/post-training-hub"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Prelude v0.1 answers well enough in your client languages to sell setup and support.",
+    "Quality in your languages falls short, and Apertus 8B Instruct serves the client better."
+   ],
+   "diagnostic_evidence": "One client accepting answers in their language supports the first hypothesis. Repeated errors your client catches support the second.",
+   "assumptions": [
+    {
+     "text": "You have a client or community that needs European language chat without a closed API.",
+     "test": "You answer five real questions in that language and have a speaker grade them.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Final base training data downloads for a rebuild test",
+    "A client pays for setup or support",
+    "The consortium releases a newer Prelude version"
+   ],
+   "reroute_if": "Clients accept the answers: stay Exploit and sell support. Quality falls short: move to Ignore and serve the client with Apertus 8B Instruct.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Prelude v0.1 is a 9B Apache 2.0 chat model covering 35 languages with a 262,144 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The consortium publishes Phase 1 and Phase 2 fine-tuning datasets, scripts, and executed configs."
+    },
+    {
+     "type": "judgment",
+     "text": "Prelude v0.1 sits at 6/7 open weights today because an exact end to end rebuild is not yet proven."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a client or community that needs European language chat without a closed API."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by downloading Prelude v0.1 and answering one client question in their language on your own machine."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Prelude v0.1 is a 9B Apache 2.0 chat model covering 35 languages with a 262,144 token context.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEuroLLM model card"
+    },
+    {
+     "claim": "The consortium publishes Phase 1 and Phase 2 fine-tuning datasets, scripts, and executed configs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEuroLLM model card"
+    },
+    {
+     "claim": "Prelude v0.1 sits at 6/7 open weights today because an exact end to end rebuild is not yet proven.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenEuroLLM model card"
+    },
+    {
+     "claim": "You have a client or community that needs European language chat without a closed API.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by downloading Prelude v0.1 and answering one client question in their language on your own machine.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenEuroLLM model card"
     }
    ]
   }
