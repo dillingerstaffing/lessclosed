@@ -13904,6 +13904,180 @@
      "source_name": "Sail for Startups page"
     }
    ]
+  },
+  {
+   "title": "Apply to Denvr AI Ascend for $1,000 to $25,000 in compute credits to train a fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Denvr offers early stage AI startups $1,000 to $25,000 in initial credits for Denvr AI Compute Services. Teams can unlock up to $500,000 in added reward credits based on compute spend, so you count only the initial credits in your plan. The program runs NVIDIA HGX H100, A100, and Intel Gaudi clusters, with virtualized or bare metal setups. Startups registered in and operating from the US, Canada, or the UK can apply, and Denvr reviews eligibility and your business. You propose training or fine tuning a fully open source model, publish your code and data recipe openly, and keep the finished model yours to distribute.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by submitting the Denvr AI Ascend form with one clear fully open model project.",
+   "confidence": "medium, based on the Denvr AI Ascend page for the credit range, the hardware, and the US, Canada, and UK eligibility rule",
+   "impacts": {
+    "Financial": "You gain $1,000 to $25,000 in initial Denvr credits if Denvr selects you. You train on H100, A100, or Gaudi clusters instead of paying for that compute yourself.",
+    "Social": "You build bridging ties with Denvr engineers and partner programs in Canada and beyond. You meet other startups building on open models.",
+    "Health": "You run long training jobs on Denvr clusters and check them at planned times. You keep your nights for sleep instead of watching a local run.",
+    "Moral": "You publish your code and data recipe openly and distribute a model anyone can rebuild. You defend creating, using, and distributing open source AI in public."
+   },
+   "sourced_from": "Denvr AI Ascend page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.denvr.com/ai-ascend",
+    "label": "Denvr AI Ascend page"
+   },
+   "url": "https://www.denvr.com/ai-ascend",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Denvr selects your startup and awards initial credits you spend training a fully open model.",
+    "Denvr passes, and you keep building on hardware and credits you already hold."
+   ],
+   "diagnostic_evidence": "An award reply naming your initial credit amount supports the first hypothesis. A pass, or silence by 2027-02-17 after you apply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You run an early stage AI startup registered in and operating from the US, Canada, or the UK.",
+     "test": "You draft the model, the training plan, and the credit use before you submit the form.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Denvr replies to your application",
+    "Denvr states your initial credit amount and access length",
+    "You publish a fully open model trained with the credits"
+   ],
+   "reroute_if": "Denvr selects you: stay Exploit and publish your model openly. Denvr passes: move to Share and send this program to a fitting founder.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Denvr offers $1,000 to $25,000 in initial credits for Denvr AI Compute Services, with up to $500,000 in added reward credits based on compute spend."
+    },
+    {
+     "type": "fact",
+     "text": "The program is open to startups registered in and operating from the US, Canada, and the UK, subject to eligibility review and business checks."
+    },
+    {
+     "type": "assumption",
+     "text": "You run an early stage AI startup registered in and operating from the US, Canada, or the UK."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this week by submitting the Denvr AI Ascend form with one clear fully open model project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Denvr offers $1,000 to $25,000 in initial credits for Denvr AI Compute Services, with up to $500,000 in added reward credits based on compute spend.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Denvr AI Ascend page"
+    },
+    {
+     "claim": "The program is open to startups registered in and operating from the US, Canada, and the UK, subject to eligibility review and business checks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Denvr AI Ascend page"
+    },
+    {
+     "claim": "You run an early stage AI startup registered in and operating from the US, Canada, or the UK.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by submitting the Denvr AI Ascend form with one clear fully open model project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Denvr AI Ascend page"
+    }
+   ]
+  },
+  {
+   "title": "Send this Conscience open health hardware call to a Canadian team by December 31: up to $1 million per project",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Conscience funds open hardware for therapeutic, diagnostic, and health research use through Open Hardware for Human Health. The call holds up to $4 million in total, with up to $1 million per project, paid as reimbursement of up to 50% of eligible costs over at most two years. Letters of intent close December 31, 2026, and Conscience reviews them as they arrive. Each project involves a Canadian small or medium business, carries out funded work in Canada, and shows matching funds. Fully open projects, with open hardware, software, and firmware, get priority, and teams can train models for embedded devices on partner compute. You send this call to one Canadian team that can pair an open device with a fully open model anyone can rebuild.",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by sending this Conscience call to one Canadian open health hardware team.",
+   "confidence": "high, based on the Conscience Open Hardware for Human Health page for the amounts, the December 31, 2026 letter deadline, and the Canadian partner rule",
+   "impacts": {
+    "Financial": "You help a Canadian team chase up to $1 million in Conscience funding for an open device. You open a path to paid partner work if the team needs your open model skills.",
+    "Social": "You build bridging ties with a Canadian health hardware team and its partners. You grow the circle of builders who ship open devices and open models together.",
+    "Health": "You help move an open diagnostic or research tool toward people who need it. You keep your own share to one message and protect your rest.",
+    "Moral": "You back fully open hardware, software, and firmware that anyone can study and rebuild. You defend creating, using, and distributing open source AI where it heals."
+   },
+   "sourced_from": "Conscience Open Hardware for Human Health page",
+   "evidence": {
+    "primary": true,
+    "url": "https://conscience.ca/open-hardware-for-human-health-oh3/",
+    "label": "Conscience Open Hardware for Human Health page"
+   },
+   "url": "https://conscience.ca/open-hardware-for-human-health-oh3/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A Canadian team you send this to files a letter of intent by December 31, 2026.",
+    "The team cannot line up a Canadian partner or matching funds in time, and the call closes without them."
+   ],
+   "diagnostic_evidence": "A reply naming a filed letter of intent supports the first hypothesis. Silence, or a reply naming a missing partner or match, supports the second.",
+   "assumptions": [
+    {
+     "text": "You know, or can reach, one Canadian team building open health hardware with a credible path to market.",
+     "test": "You send the call and ask whether they can file a letter of intent by December 31, 2026.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A Canadian team replies about the call",
+    "A team files a letter of intent by December 31, 2026",
+    "Conscience invites a team to a full proposal"
+   ],
+   "reroute_if": "A team files: stay Share and offer your open model help. No team can file by December 31, 2026: move to Ignore and watch for the next Conscience call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Conscience offers up to $1 million per project from a $4 million pool, as reimbursement of up to 50% of eligible costs, with letters of intent due December 31, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "Each project involves a Canadian small or medium business, carries out funded work in Canada, and fully open hardware, software, and firmware get priority."
+    },
+    {
+     "type": "assumption",
+     "text": "You know, or can reach, one Canadian team building open health hardware with a credible path to market."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by sending this Conscience call to one Canadian open health hardware team."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Conscience offers up to $1 million per project from a $4 million pool, as reimbursement of up to 50% of eligible costs, with letters of intent due December 31, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Conscience Open Hardware for Human Health page"
+    },
+    {
+     "claim": "Each project involves a Canadian small or medium business, carries out funded work in Canada, and fully open hardware, software, and firmware get priority.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Conscience Open Hardware for Human Health page"
+    },
+    {
+     "claim": "You know, or can reach, one Canadian team building open health hardware with a credible path to market.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by sending this Conscience call to one Canadian open health hardware team.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Conscience Open Hardware for Human Health page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
