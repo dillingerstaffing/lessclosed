@@ -18705,6 +18705,617 @@
    ],
    "scripts": {},
    "featured": false
+  },
+  {
+   "title": "Run MinervaE-20B-A3B-Instruct on your own GPU and sell private English and Italian document work",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "SapienzaNLP and Babelscape released MinervaE-20B-A3B-Instruct under Apache 2.0. The team publishes the weights, the SFT mixture of 3.41M conversations, the DPO mixture of 181K pairs, data sources, and training recipes for each stage. The model holds 20.49B total parameters with 3.4B active per token and a 65,536 token context, so plan on one 48 GB or larger GPU at full precision or a quantized build on a smaller card. You run it for a firm that needs private English and Italian chat, translation, and document work with an audit trail back to named training data. The tradeoff is plain: English and Italian are the characterized languages, math trails same class open weights models, and you check the training code and exact corpus files before you call it rebuildable end to end.",
+   "likelihood": "Even chance (about 50%) you run MinervaE-20B-A3B-Instruct on your own GPU and demo private English and Italian document work this month.",
+   "confidence": "medium, based on the MinervaE model card for license, data, and recipes, with training code and exact corpus files unchecked",
+   "impacts": {
+    "Financial": "You sell a private English and Italian document setup to one firm. You earn the install fee and the support retainer after.",
+    "Social": "You publish your setup notes for other builders to copy. You build a bridging tie to teams that need auditable models.",
+    "Health": "You keep client documents on a machine you control. You close the laptop at night with no hosted account to watch.",
+    "Moral": "You defend open source by running a model with named training data. You show the data sources to anyone who asks."
+   },
+   "sourced_from": "MinervaE model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A firm pays for private English and Italian document work on a model it can audit.",
+    "The firm picks a stronger hosted model and accepts the data exposure."
+   ],
+   "diagnostic_evidence": "A paid install supports the first hypothesis. A firm choosing hosted quality over auditability supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one firm with English and Italian documents it cannot send to a hosted API.",
+     "test": "You name the firm and one document task before you download the weights.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "The model answers on your GPU in English and Italian",
+    "A firm asks for a private demo"
+   ],
+   "reroute_if": "A firm pays: stay Exploit and sell the next setup. No firm bites by 2027-02-15: move to Share and publish the setup notes.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MinervaE-20B-A3B-Instruct is Apache 2.0, with 20.49B total parameters, 3.4B active per token, and a 65,536 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The team publishes the SFT mixture, the DPO mixture, data sources, and training recipes, and post-training behavior outside English and Italian is not characterized."
+    },
+    {
+     "type": "judgment",
+     "text": "A firm with private English and Italian documents will pay for a setup it can audit back to named training data."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one firm with English and Italian documents it cannot send to a hosted API."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you run MinervaE-20B-A3B-Instruct on your own GPU and demo private English and Italian document work this month."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MinervaE-20B-A3B-Instruct is Apache 2.0, with 20.49B total parameters, 3.4B active per token, and a 65,536 token context.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MinervaE model card"
+    },
+    {
+     "claim": "The team publishes the SFT mixture, the DPO mixture, data sources, and training recipes, and post-training behavior outside English and Italian is not characterized.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MinervaE model card"
+    },
+    {
+     "claim": "A firm with private English and Italian documents will pay for a setup it can audit back to named training data.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MinervaE model card"
+    },
+    {
+     "claim": "You can reach one firm with English and Italian documents it cannot send to a hosted API.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you run MinervaE-20B-A3B-Instruct on your own GPU and demo private English and Italian document work this month.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MinervaE model card"
+    }
+   ],
+   "scripts": {},
+   "featured": false
+  },
+  {
+   "title": "Move Cline users to a local open model before hosted credits end January 15",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Cline joined Replit and closed new account sign-ups on December 16, 2026. Cline credits and ClinePass end on January 15, 2027, and sign-in, the dashboard, and desktop connectors stop the same day. Cline itself stays Apache 2.0 on GitHub, and the extension, CLI, and desktop app keep working with your own provider key or a local model. Cline now checks hardware, recommends open models that fit, and sets one up in one click with no account. You sell a fixed fee migration to a small team: you point Cline at a local open model, you move settings and rules, and you test it on their real repo before January 15. The tradeoff is plain: the code is safe to build on, and the model bill and upkeep move to the customer, and that gap is the service.",
+   "likelihood": "Likely (about 70%) you move one Cline team to a local open model before January 15, 2027 if you offer the migration this week.",
+   "confidence": "medium, based on the Cline joining Replit page for dates and license, with team demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed migration fee from each team you move. You sell support after the move on the local setup.",
+    "Social": "You publish your migration checklist for other teams to copy. You build a bridging tie to teams leaving hosted credits.",
+    "Health": "You finish the move in planned sessions before the deadline. You avoid a January scramble when credits stop.",
+    "Moral": "You defend open source by keeping a team's agent running on code and weights it controls. You show the local setup in the open."
+   },
+   "sourced_from": "Cline joining Replit page",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.cline.bot/joining-replit",
+    "label": "Cline page"
+   },
+   "url": "https://docs.cline.bot/joining-replit",
+   "links": [
+    {
+     "label": "Cline announcement",
+     "url": "https://cline.bot/announcement"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "A team pays you to move Cline to a local open model before January 15.",
+    "Teams move themselves or switch tools, and no one pays for help."
+   ],
+   "diagnostic_evidence": "A paid migration supports the first hypothesis. Silence from teams you pitch supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one team that runs Cline on hosted credits today.",
+     "test": "You ask the team which provider it plans to use after January 15.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "A team books a migration session",
+    "January 15, 2027 arrives with credits ended"
+   ],
+   "reroute_if": "A team pays: stay Exploit and sell the next migration. No team bites by 2027-01-10: move to Share and publish the checklist.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cline closed new sign-ups on December 16, 2026, and Cline credits and ClinePass end on January 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Cline is Apache 2.0, and the extension, CLI, and desktop app keep working with your own key or a local model."
+    },
+    {
+     "type": "judgment",
+     "text": "A small team on hosted credits will pay a fixed fee to land on a local open model before the deadline."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one team that runs Cline on hosted credits today."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you move one Cline team to a local open model before January 15, 2027 if you offer the migration this week."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cline closed new sign-ups on December 16, 2026, and Cline credits and ClinePass end on January 15, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cline joining Replit page"
+    },
+    {
+     "claim": "Cline is Apache 2.0, and the extension, CLI, and desktop app keep working with your own key or a local model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cline joining Replit page"
+    },
+    {
+     "claim": "A small team on hosted credits will pay a fixed fee to land on a local open model before the deadline.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cline joining Replit page"
+    },
+    {
+     "claim": "You know one team that runs Cline on hosted credits today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you move one Cline team to a local open model before January 15, 2027 if you offer the migration this week.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cline joining Replit page"
+    }
+   ],
+   "scripts": {},
+   "featured": false
+  },
+  {
+   "title": "Sign the open letter asking Congress to reject ID registration for open model downloads",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The Open Intelligence Foundation published an open letter and public petition to Congress. The letter asks Congress to reject the TRACE Act, H.R. 11301, in its current form and to remove compulsory identity registration for lawful access to and publication of publicly available models. The letter also asks Congress to preserve the freedom to study, modify, distribute, and independently operate lawfully acquired models. You read the letter, you sign the form with your name and affiliation, and you send this card to one builder. You read the campaign and contact your representative through osaidefense.org, so your signature sits beside a constituent contact. Your email address is used only to confirm your signature and is never displayed publicly.",
+   "likelihood": "Almost certain (over 95%) you can complete the Share step today by signing the open letter and sending this card to one builder.",
+   "confidence": "medium, based on the open letter page for the asks and the sign form, with signature counts unpublished",
+   "impacts": {
+    "Financial": "You help keep model downloads free of identity registration friction. You keep publishing and downloading covered models for work.",
+    "Social": "You add a named small builder voice beside researchers and organizations. You build a bridging tie to builders who sign after you.",
+    "Health": "You sign once in a planned minute and close the task. You keep private local tools for sensitive work if open access survives.",
+    "Moral": "You defend anonymous inquiry and publication in public. You put your name on the record for open models."
+   },
+   "sourced_from": "Open Intelligence Foundation letter",
+   "evidence": {
+    "primary": true,
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "label": "open letter"
+   },
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Named small builders on the letter give lawmakers a constituency beyond large labs.",
+    "The letter gathers signatures and lawmakers ignore it."
+   ],
+   "diagnostic_evidence": "A representative reply naming small builders supports the first hypothesis. Silence from every office supports the second.",
+   "assumptions": [
+    {
+     "text": "You download or publish open models in your own work and can say so plainly.",
+     "test": "You write one sentence naming the model you use before you sign.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your signature is confirmed by email",
+    "A builder you send this card to signs"
+   ],
+   "reroute_if": "A builder signs after you: stay Share and send this card to one more builder. Congress moves the TRACE Act: move to Ensure and contact your representative through osaidefense.org.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The letter asks Congress to reject the TRACE Act in its current form and remove compulsory identity registration for lawful access to and publication of publicly available models."
+    },
+    {
+     "type": "fact",
+     "text": "The sign form uses your email only to confirm your signature and never displays it publicly."
+    },
+    {
+     "type": "judgment",
+     "text": "A named small builder signature beside a constituent contact gives lawmakers a case they can repeat."
+    },
+    {
+     "type": "assumption",
+     "text": "You download or publish open models in your own work and can say so plainly."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Share step today by signing the open letter and sending this card to one builder."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The letter asks Congress to reject the TRACE Act in its current form and remove compulsory identity registration for lawful access to and publication of publicly available models.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Open Intelligence Foundation letter"
+    },
+    {
+     "claim": "The sign form uses your email only to confirm your signature and never displays it publicly.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Open Intelligence Foundation letter"
+    },
+    {
+     "claim": "A named small builder signature beside a constituent contact gives lawmakers a case they can repeat.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Open Intelligence Foundation letter"
+    },
+    {
+     "claim": "You download or publish open models in your own work and can say so plainly.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Share step today by signing the open letter and sending this card to one builder.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Open Intelligence Foundation letter"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Apply to the Firecrawl Founding 100 and ship one open source build every 30 days",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Firecrawl opened applications for its Founding 100 ambassadors. Firecrawl pays entry tier ambassadors 250,000 credits each month across Firecrawl and Alexandria, a stated value of about $200 a month in credits, not cash. Firecrawl also pays $150 to $1,500 per approved post up to $2,500 a month, a $2,500 build bounty pool every two weeks, and 25 percent affiliate commission for 12 months. You apply with your profile and what you want to build, and you ship one public contribution every 30 days: a working open source repo, MCP server, or agent skill that runs end to end with a README. The tradeoff is plain: every payout and renewal sits at Firecrawl discretion, so you ship work you would keep anyway and treat the credits as a bonus.",
+   "likelihood": "Unlikely (about 30%) Firecrawl accepts you into the Founding 100 in this review round, because Firecrawl publishes no acceptance rate.",
+   "confidence": "medium, based on the Firecrawl ambassadors page for credits, bonuses, and review, with no acceptance rate published",
+   "impacts": {
+    "Financial": "You earn about $200 a month in stated credit value if Firecrawl accepts you. You can earn cash bonuses and affiliate share on top.",
+    "Social": "You take a numbered founding card and a private channel with the team. You build a bridging tie to builders who use your repo.",
+    "Health": "You ship one planned contribution each month on a set rhythm. You avoid unpaid maintenance nights by funding the work.",
+    "Moral": "You defend open source by shipping a public repo other builders can run. You keep the work open after the credits end."
+   },
+   "sourced_from": "Firecrawl ambassadors page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.firecrawl.dev/ambassadors",
+    "label": "program page"
+   },
+   "url": "https://www.firecrawl.dev/ambassadors",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Firecrawl accepts you and your monthly open source build earns credits and bonuses.",
+    "Firecrawl passes, and you keep the repo you built for the application."
+   ],
+   "diagnostic_evidence": "An acceptance email supports the first hypothesis. A rejection after weekly review supports the second.",
+   "assumptions": [
+    {
+     "text": "You can ship one working open source build using Firecrawl or Alexandria every 30 days.",
+     "test": "You name the first build and its README before you apply.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Firecrawl replies to your application",
+    "Your first contribution ships in public"
+   ],
+   "reroute_if": "Firecrawl accepts you: stay Exploit and ship monthly. Firecrawl passes: move to Share and send this card to a builder with a repo ready.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Firecrawl pays entry tier ambassadors 250,000 credits a month, a stated value of about $200 a month, plus approved post bonuses and a biweekly build pool."
+    },
+    {
+     "type": "fact",
+     "text": "You ship one public contribution every 30 days and Firecrawl reviews renewal monthly."
+    },
+    {
+     "type": "judgment",
+     "text": "A builder who ships monthly in public can turn the credits and bonuses into funded open source work."
+    },
+    {
+     "type": "assumption",
+     "text": "You can ship one working open source build using Firecrawl or Alexandria every 30 days."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) Firecrawl accepts you into the Founding 100 in this review round, because Firecrawl publishes no acceptance rate."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Firecrawl pays entry tier ambassadors 250,000 credits a month, a stated value of about $200 a month, plus approved post bonuses and a biweekly build pool.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Firecrawl ambassadors page"
+    },
+    {
+     "claim": "You ship one public contribution every 30 days and Firecrawl reviews renewal monthly.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Firecrawl ambassadors page"
+    },
+    {
+     "claim": "A builder who ships monthly in public can turn the credits and bonuses into funded open source work.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Firecrawl ambassadors page"
+    },
+    {
+     "claim": "You can ship one working open source build using Firecrawl or Alexandria every 30 days.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) Firecrawl accepts you into the Founding 100 in this review round, because Firecrawl publishes no acceptance rate.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Firecrawl ambassadors page"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "money": {
+    "kind": "credits",
+    "amount_usd": 200
+   }
+  },
+  {
+   "title": "Apply by December 31 for a Gem Fellowship grant up to $20,000 for your existing Ruby project",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Gem.coop and Contributed Systems fund the Gem Fellowship for individual Ruby developers. The fellowship pays $2,500 to $20,000 per project in $2,500 increments, funds at least five projects, and Contributed Systems committed $100,000 a year for three years. You apply by December 31, 2026 for an existing project, because the fellowship does not seed new projects, and you disclose any AI usage in the application. Decisions land in January 2027, and you get paid within one month after the work is substantially complete and publicly available. You propose maintenance or a feature for the open source Ruby tool you already run, including one that wraps an open model. The tradeoff is plain: you do the work first and the stipend follows checked public work.",
+   "likelihood": "Unlikely (about 30%) you win a Gem Fellowship in January 2027, because at least five projects split a fixed pool and no acceptance rate is published.",
+   "confidence": "medium, based on the Gem Fellowship page for amounts, deadline, and payout, with no acceptance rate published",
+   "impacts": {
+    "Financial": "You earn up to $20,000 in grant funding if the committee picks your project. You keep the tool and its users after.",
+    "Social": "You earn standing with five named Ruby community judges. You build a bridging tie to maintainers who read your final summary.",
+    "Health": "You do funded maintenance in planned hours each week. You trade unpaid nights for paid, bounded work.",
+    "Moral": "You defend open source by keeping a free tool maintained in public. You disclose your AI usage in the open."
+   },
+   "sourced_from": "Gem Fellowship page",
+   "evidence": {
+    "primary": true,
+    "url": "https://gem.coop/fellowship/",
+    "label": "fellowship page"
+   },
+   "url": "https://gem.coop/fellowship/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The committee funds your existing project and you ship the work in public.",
+    "Stronger proposals take the pool and you reuse the proposal elsewhere."
+   ],
+   "diagnostic_evidence": "A funding email in January supports the first hypothesis. A rejection supports the second.",
+   "assumptions": [
+    {
+     "text": "You maintain an existing open source Ruby project with work you can scope.",
+     "test": "You write the scoped work and requested amount before you apply.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your application is in by December 31, 2026",
+    "The committee replies in January 2027"
+   ],
+   "reroute_if": "The committee funds you: stay Exploit and ship the work. The committee passes: move to Share and send this card to a Ruby maintainer.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Gem Fellowship pays $2,500 to $20,000 per existing project, funds at least five projects, and applications close December 31, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "You disclose any AI usage, and payment follows within one month after the work is substantially complete and publicly available."
+    },
+    {
+     "type": "judgment",
+     "text": "A maintainer with scoped public work can turn the fellowship into paid maintenance time."
+    },
+    {
+     "type": "assumption",
+     "text": "You maintain an existing open source Ruby project with work you can scope."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you win a Gem Fellowship in January 2027, because at least five projects split a fixed pool and no acceptance rate is published."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Gem Fellowship pays $2,500 to $20,000 per existing project, funds at least five projects, and applications close December 31, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Gem Fellowship page"
+    },
+    {
+     "claim": "You disclose any AI usage, and payment follows within one month after the work is substantially complete and publicly available.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Gem Fellowship page"
+    },
+    {
+     "claim": "A maintainer with scoped public work can turn the fellowship into paid maintenance time.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Gem Fellowship page"
+    },
+    {
+     "claim": "You maintain an existing open source Ruby project with work you can scope.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you win a Gem Fellowship in January 2027, because at least five projects split a fixed pool and no acceptance rate is published.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Gem Fellowship page"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "money": {
+    "kind": "grant",
+    "amount_usd": 20000
+   }
+  },
+  {
+   "title": "Build a Forge agent app by December 22 for a $15,000 Codegeist first prize",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Atlassian runs Codegeist 2026 on its Forge platform with $120,000 in cash prizes. Three first prizes pay $15,000, and bonus prizes pay $1,500 each for best agents, best app with Atlassian MCP, Teamwork Graph integration, and Marketplace publication. You submit by December 22, 2026 at 12:00 PM Pacific with a public demo video under five minutes. Forge LLMs are optional and you do not need them to enter or win, so you connect an externally hosted agent running a fully open model you control. The tradeoff is plain: the deadline is days away, so you ship one narrow agent action for Jira or Confluence teams and skip the rest.",
+   "likelihood": "Very unlikely (about 10%) you win a $15,000 Codegeist first prize, because three first prizes serve a worldwide field and no entry count is published.",
+   "confidence": "medium, based on the Codegeist page for prizes, deadline, and optional Forge LLMs, with no entry count published",
+   "impacts": {
+    "Financial": "You earn $15,000 in cash if your app takes a first prize. You can earn a $1,500 bonus prize on the same entry.",
+    "Social": "You earn recognition on the Atlassian blog if you place. You build a bridging tie to teams that install your app.",
+    "Health": "You build one narrow action in planned sessions before the deadline. You stop at submission and keep the weekend after.",
+    "Moral": "You defend open source by proving an open model agent inside a closed workplace stack. You publish how the agent runs."
+   },
+   "sourced_from": "Codegeist 2026 page",
+   "evidence": {
+    "primary": true,
+    "url": "https://codegeist2026.devpost.com/",
+    "label": "hackathon page"
+   },
+   "url": "https://codegeist2026.devpost.com/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your narrow Forge agent places and Atlassian pays cash.",
+    "The field is stronger and you keep the app for the Marketplace."
+   ],
+   "diagnostic_evidence": "A winner announcement naming your app supports the first hypothesis. A results page without your app supports the second.",
+   "assumptions": [
+    {
+     "text": "You can ship one Forge app with a public demo video by December 22, 2026.",
+     "test": "You name the one agent action and record a test demo before you build.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your submission is complete on Devpost",
+    "Atlassian announces winners"
+   ],
+   "reroute_if": "You place: stay Exploit and publish the app. You miss: move to Share and send the demo to one Jira team.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Codegeist 2026 pays three $15,000 first prizes from a $120,000 cash pool, with submissions due December 22, 2026 at 12:00 PM Pacific."
+    },
+    {
+     "type": "fact",
+     "text": "Forge LLMs are optional, and you do not need them to enter or win."
+    },
+    {
+     "type": "judgment",
+     "text": "A narrow agent on a fully open model you host can compete without renting the platform model."
+    },
+    {
+     "type": "assumption",
+     "text": "You can ship one Forge app with a public demo video by December 22, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you win a $15,000 Codegeist first prize, because three first prizes serve a worldwide field and no entry count is published."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Codegeist 2026 pays three $15,000 first prizes from a $120,000 cash pool, with submissions due December 22, 2026 at 12:00 PM Pacific.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Codegeist 2026 page"
+    },
+    {
+     "claim": "Forge LLMs are optional, and you do not need them to enter or win.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Codegeist 2026 page"
+    },
+    {
+     "claim": "A narrow agent on a fully open model you host can compete without renting the platform model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Codegeist 2026 page"
+    },
+    {
+     "claim": "You can ship one Forge app with a public demo video by December 22, 2026.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you win a $15,000 Codegeist first prize, because three first prizes serve a worldwide field and no entry count is published.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Codegeist 2026 page"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "money": {
+    "kind": "cash",
+    "amount_usd": 15000
+   }
   }
  ],
  "capital_definitions": {
