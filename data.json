@@ -22320,6 +22320,300 @@
      "source_name": "analyst judgment based on the Cassava Technologies Africa AiPreneur Prize page"
     }
    ]
+  },
+  {
+   "title": "Run VLoop-7B on one GPU and sell private video question answering setup to training and safety teams",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Researchers at the University of Texas at Austin published VLoop-7B, a video model built on Qwen2.5-VL-7B-Instruct. The model card releases VLoop-7B under the Apache 2.0 license, and the base model carries the same license. VLoop encodes a video once and loops the question through its middle layers, so each extra loop adds only 1.2 percent to inference cost. The card reports a 64.2 average across six video benchmarks at 16 frames, against 60.3 for the base model. You install the vloop package on one GPU, answer questions over a client video archive on site, and sell the setup to a training or safety team that cannot upload its footage. Open weights here means you can run and sell work on the checkpoint, and no training data release makes it fully open source.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by installing the vloop package and answering sample questions over one local video.",
+   "confidence": "high, based on the VLoop-7B model card for the Apache 2.0 license, the base model, and the benchmark table, with client demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one private video question answering setup and one training session. You reuse the same install for the next team with a footage archive.",
+    "Social": "You build bridging ties with training and safety teams that guard their footage. You join the builders testing open weight video tools in public.",
+    "Health": "You run each question on your own machine in one bounded sitting. You finish the setup and close the session instead of carrying open ended client access.",
+    "Moral": "You defend creating, using, and distributing open source AI by earning from weights you run yourself. You show a small builder can sell video answers without renting a closed service."
+   },
+   "sourced_from": "VLoop-7B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/jbistanbul/VLoop-7B",
+    "label": "VLoop-7B model card"
+   },
+   "url": "https://huggingface.co/jbistanbul/VLoop-7B",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A training or safety team pays for a private setup over its own footage archive.",
+    "Teams keep uploading footage to a closed service, and your setup stays a demo."
+   ],
+   "diagnostic_evidence": "A paid setup or a signed pilot supports the first hypothesis. Repeated refusals citing the closed service support the second.",
+   "assumptions": [
+    {
+     "text": "You have one GPU that can run a 7B video model and can reach one team with a private footage archive.",
+     "test": "You answer sample questions over one local video and pitch one team this week.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for a private setup",
+    "The authors publish training data and code for a rebuild",
+    "A fully open source video model beats the benchmark average"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next setup. No team bites after real pitches: move to Ignore and keep VLoop-7B as a demo. Training data lands: retag open source and sell the rebuild story.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "VLoop-7B is built on Qwen2.5-VL-7B-Instruct and both carry the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "Each extra VLoop loop adds only 1.2 percent to inference cost, per the model card."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports a 64.2 average across six video benchmarks at 16 frames, against 60.3 for the base model."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one GPU that can run a 7B video model and can reach one team with a private footage archive."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this week by installing the vloop package and answering sample questions over one local video."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "VLoop-7B is built on Qwen2.5-VL-7B-Instruct and both carry the Apache 2.0 license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "VLoop-7B model card"
+    },
+    {
+     "claim": "Each extra VLoop loop adds only 1.2 percent to inference cost, per the model card.",
+     "source": "A",
+     "information": "2",
+     "source_name": "VLoop-7B model card"
+    },
+    {
+     "claim": "The card reports a 64.2 average across six video benchmarks at 16 frames, against 60.3 for the base model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "VLoop-7B model card results table"
+    },
+    {
+     "claim": "You have one GPU that can run a 7B video model and can reach one team with a private footage archive.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this week by installing the vloop package and answering sample questions over one local video.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the VLoop-7B model card"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Do not build a paid robot navigation product on NVIDIA Alpamayo 2 Edge for Robotics weights: the code is Apache 2.0, the weights are noncommercial",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "NVIDIA published Alpamayo 2 Edge for Robotics, a 2.6 billion parameter vision-language-action model for robot navigation indoors and outdoors. The repository license section splits the release in two. The source code carries the Apache 2.0 license, so you can read, run, and modify the code. The model weights on Hugging Face carry the NVIDIA License for non-commercial academic research use only, so a paid navigation product on this checkpoint breaks the terms. You skip the paid build on these weights, use the code and the evaluation for research, and sell navigation work on weights you can ship.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Alpamayo 2 Edge for Robotics product and picking weights you can sell.",
+   "confidence": "high, based on the Alpamayo 2 Edge for Robotics repository license section for the code and weights terms",
+   "impacts": {
+    "Financial": "You keep your money and time for a navigation path you can legally sell. You avoid a rebuild when a client asks for commercial terms.",
+    "Social": "You build bridging ties by warning other robot builders about the split license. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "NVIDIA Alpamayo 2 Edge for Robotics repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/NVlabs/alpamayo2-edge-robotics",
+    "label": "NVIDIA Alpamayo 2 Edge for Robotics repository"
+   },
+   "url": "https://github.com/NVlabs/alpamayo2-edge-robotics",
+   "question_type": "warning",
+   "hypotheses": [
+    "NVIDIA publishes commercial terms anyone can take, and a paid product becomes clean.",
+    "The weights stay non-commercial academic research only, and paid work needs different weights."
+   ],
+   "diagnostic_evidence": "A public commercial license supports the first hypothesis. The repository still naming non-commercial academic research use only supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell robot navigation work and can pick different weights for the paid path.",
+     "test": "You name one sellable navigation model before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "NVIDIA publishes public commercial terms for the weights",
+    "The weights move to a standard license",
+    "A fully open source navigation model ships"
+   ],
+   "reroute_if": "Public commercial terms land: move to Exploit and build the product. The license stays: stay Ignore and keep Alpamayo 2 Edge for Robotics to research.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Alpamayo 2 Edge for Robotics is a 2.6 billion parameter vision-language-action model for robot navigation."
+    },
+    {
+     "type": "fact",
+     "text": "The source code carries the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The model weights carry the NVIDIA License for non-commercial academic research use only."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell robot navigation work and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Alpamayo 2 Edge for Robotics product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Alpamayo 2 Edge for Robotics is a 2.6 billion parameter vision-language-action model for robot navigation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Alpamayo 2 Edge for Robotics repository"
+    },
+    {
+     "claim": "The source code carries the Apache 2.0 license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Alpamayo 2 Edge for Robotics repository license section"
+    },
+    {
+     "claim": "The model weights carry the NVIDIA License for non-commercial academic research use only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Alpamayo 2 Edge for Robotics repository license section"
+    },
+    {
+     "claim": "You were tempted to sell robot navigation work and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Alpamayo 2 Edge for Robotics product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Alpamayo 2 Edge for Robotics repository"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Send the Nebius Builder Program compute grants to an open AI team in Europe",
+   "decision": "Share",
+   "openness": "both",
+   "why": "Nebius runs a Builder Program that backs independent developers, open source builders, researchers, and small teams across Europe with compute grants. Nebius names open models, coding agents, inference infrastructure, and post-training tools as the work it wants to help. The program page states no per grant amount and no deadline, so you present the grant as compute help with terms on the page, never as a cash amount. You send the program page to one open AI team in Europe, so the compute lands on builders who keep their models runnable by others.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step today by sending the Nebius Builder Program page to one open AI team in Europe.",
+   "confidence": "medium, based on the Nebius Builder Program page for the audience and the compute grants, with per grant amount and deadline unstated on that page",
+   "impacts": {
+    "Financial": "You help one European team reach compute grants it would otherwise buy. You keep a named contact at a team that builds on open models.",
+    "Social": "You build bridging ties with European builders who ship open AI. You join the people who route real compute to small teams.",
+    "Health": "You send one message with the program page and finish in one short sitting. You keep your evening free.",
+    "Moral": "You defend creating, using, and distributing open source AI by routing compute to a team that builds in the open. You show small teams can get backing without renting a closed lab."
+   },
+   "sourced_from": "Nebius Builder Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://dev.nebius.com/builders-compute-grants",
+    "label": "Nebius Builder Program page"
+   },
+   "url": "https://dev.nebius.com/builders-compute-grants",
+   "question_type": "estimative",
+   "hypotheses": [
+    "The team you send this to applies and wins compute grants for open work.",
+    "The team does not apply, and your message still puts the program in front of a team that can use it later."
+   ],
+   "diagnostic_evidence": "A submitted application from the team supports the first hypothesis. A reply saying the team cannot apply supports the second.",
+   "assumptions": [
+    {
+     "text": "You know or can reach one open AI team in Europe that fits the program.",
+     "test": "You send the program page to one such team and count replies.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The team confirms it will apply",
+    "Nebius publishes per grant amounts or a deadline",
+    "A team you know wins compute grants"
+   ],
+   "reroute_if": "The team applies: stay Share and help with the application. Nebius states amounts you qualify for: move to Exploit and apply yourself. The program closes: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nebius backs independent developers, open source builders, researchers, and small teams across Europe with compute grants."
+    },
+    {
+     "type": "fact",
+     "text": "Nebius names open models, coding agents, inference infrastructure, and post-training tools as target work."
+    },
+    {
+     "type": "fact",
+     "text": "The program page states no per grant amount and no deadline."
+    },
+    {
+     "type": "assumption",
+     "text": "You know or can reach one open AI team in Europe that fits the program."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Share step today by sending the Nebius Builder Program page to one open AI team in Europe."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nebius backs independent developers, open source builders, researchers, and small teams across Europe with compute grants.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius Builder Program page"
+    },
+    {
+     "claim": "Nebius names open models, coding agents, inference infrastructure, and post-training tools as target work.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius Builder Program page"
+    },
+    {
+     "claim": "The program page states no per grant amount and no deadline.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Nebius Builder Program page"
+    },
+    {
+     "claim": "You know or can reach one open AI team in Europe that fits the program.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Share step today by sending the Nebius Builder Program page to one open AI team in Europe.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Nebius Builder Program page"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
   }
  ],
  "capital_definitions": {
