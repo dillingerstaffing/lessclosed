@@ -230,8 +230,12 @@ for o in money_items:
     assert o["money"]["kind"] in MONEY_KINDS and isinstance(o["money"]["amount_usd"],int) and o["money"]["amount_usd"]>0, f"money needs kind and positive amount_usd: {o['title']}"
 money_totals={k:sum(o["money"]["amount_usd"] for o in money_items if o["money"]["kind"]==k) for k in MONEY_KINDS}
 money_total=sum(money_totals.values())
+import re as _re
+def _pct(o):
+ m=_re.search(r"about (\d+)%",o.get("likelihood","")); return int(m.group(1))/100 if m else 0
+money_weighted=round(sum(o["money"]["amount_usd"]*_pct(o) for o in money_items))
 def usd(n): return "$"+f"{n:,}"
-money_html=f'<p class="money"><a href="/money/"><span class="total">{usd(money_total)} earnable now</span><span class="split"><b>{usd(money_totals["cash"])}</b> cash rewards &middot; <b>{usd(money_totals["grant"])}</b> grants &middot; <b>{usd(money_totals["credits"])}</b> credits <span aria-hidden="true">&rarr;</span></span></a></p>'
+money_html=f'<p class="money"><a href="/money/"><span class="total">{len(money_items)} ways to get paid</span><span class="split"><b>{usd(money_totals["cash"])}</b> cash rewards &middot; <b>{usd(money_totals["grant"])}</b> grants &middot; <b>{usd(money_totals["credits"])}</b> credits <span aria-hidden="true">&rarr;</span></span></a></p>'
 assert money_total==sum(money_totals.values()) and money_items, "money totals must trace to cards"
 defs = d["definitions"]
 legend = "".join(
@@ -281,29 +285,29 @@ evidence_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 pathlib.Path("evidence").mkdir(exist_ok=True)
 pathlib.Path("evidence/index.html").write_text(evidence_page)
 
-money_desc=f"{usd(money_total)} earnable now from {len(money_items)} opportunities: {usd(money_totals['cash'])} cash rewards, {usd(money_totals['grant'])} grants for named work, {usd(money_totals['credits'])} credits and discounts. Every dollar traces to a card."
+money_desc=f"{usd(money_total)} on the table from {len(money_items)} opportunities: {usd(money_totals['cash'])} cash rewards, {usd(money_totals['grant'])} grants for named work, {usd(money_totals['credits'])} credits and discounts. Every dollar traces to a card."
 money_sections=""
 for kind,label in MONEY_KINDS.items():
     items=sorted([o for o in money_items if o["money"]["kind"]==kind],key=lambda o:-o["money"]["amount_usd"])
-    money_sections+=f'<h2>{label} <span class="count">{usd(money_totals[kind])}</span></h2>'+"".join(f'<a class="money-row" href="/opportunity/{slug(o["title"])}/"><span>{esc(o["title"])}<span class="meta">{esc(o["decision"])} &middot; {OPENNESS_LABELS[o["openness"]]}</span></span><span class="amt">{usd(o["money"]["amount_usd"])}</span></a>' for o in items)
+    money_sections+=f'<h2>{label} <span class="count">{usd(money_totals[kind])}</span></h2>'+"".join(f'<a class="money-row" href="/opportunity/{slug(o["title"])}/"><span>{esc(o["title"])}<span class="meta">{esc(o["decision"])} &middot; {OPENNESS_LABELS[o["openness"]]} &middot; {int(_pct(o)*100)}% you can act</span></span><span class="amt">{usd(o["money"]["amount_usd"])}</span></a>' for o in items)
 money_og=f"og-money-{money_total}-{hashlib.sha256(json.dumps(money_items,sort_keys=True).encode()).hexdigest()[:8]}.png"
 money_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {CACHE_META}<meta name="build" content="{BUILD_ID}"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>{usd(money_total)} earnable now | Less Closed</title>
+<title>{usd(money_total)} on the table | Less Closed</title>
 <meta name="description" content="{esc(money_desc)}">
-<meta property="og:title" content="{usd(money_total)} earnable now">
+<meta property="og:title" content="{usd(money_total)} on the table">
 <meta property="og:description" content="{esc(money_desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="https://lessclosed.com/money/">
 <meta property="og:site_name" content="Less Closed"><meta property="og:image" content="https://lessclosed.com/money/{money_og}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(money_desc)}"><meta name="twitter:image:alt" content="{esc(money_desc)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@superpager"><meta name="twitter:creator" content="@superpager">
-<meta name="twitter:title" content="{usd(money_total)} earnable now">
+<meta name="twitter:title" content="{usd(money_total)} on the table">
 <meta name="twitter:description" content="{esc(money_desc)}"><meta name="twitter:image" content="https://lessclosed.com/money/{money_og}">
 <meta name="theme-color" content="#ffffff"><link rel="canonical" content="https://lessclosed.com/money/">
 {shared_css}
 </head><body><main class="deep"><div class="deep-head"><a class="wordmark" href="/">lessclosed<i>.</i></a></div>
-<p class="money"><span class="total">{usd(money_total)} earnable now</span><span class="split">Cash is a prize or bounty paid to you. A grant pays for named work. Credits pay a compute bill, not you. Amounts are the stated maximum in US dollars, counted once per card. Euro amounts and unstated amounts stay out until a card states dollars.</span></p>
+<p class="money"><span class="total">{len(money_items)} ways to get paid</span><span class="split">Cash is a prize or bounty paid to you. A grant pays for named work. Credits pay a compute bill, not you. Maximums, not a paycheck. One person will not win all of it. Weighted by the chance you can act on each card, not the chance you win: {usd(money_weighted)}. Amounts are the stated maximum in US dollars, counted once per card. Euro amounts and unstated amounts stay out until a card states dollars.</span></p>
 {money_sections}
 <p><button class="copylink" aria-live="polite" type="button" id="copylink">copy link</button></p>
 <script>document.getElementById("copylink").addEventListener("click",function(){{var b=this;function done(){{b.textContent="copied";setTimeout(function(){{b.textContent="copy link"}},1600)}}if(navigator.clipboard){{navigator.clipboard.writeText("https://lessclosed.com/money/").then(done,done)}}else{{done()}}}});</script>
@@ -547,7 +551,7 @@ def og_money(path):
         return ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",sz)
     dr.ellipse([60,60,108,108],fill=(194,65,12)); dr.text((128,62),"lessclosed.",font=font(44,True),fill="black")
     dr.text((60,180),usd(money_total),font=font(96,True),fill="black")
-    dr.text((60,300),"earnable now",font=font(44,True),fill=(194,65,12))
+    dr.text((60,300),"on the table",font=font(44,True),fill=(194,65,12))
     dr.line([60,400,W-60,400],fill="black",width=2)
     y=430
     for kind,label in MONEY_KINDS.items():
@@ -558,7 +562,7 @@ og_money(pathlib.Path("money")/money_og)
 for stale in pathlib.Path("money").glob("og-money-*.png"):
     if stale.name!=money_og: stale.unlink()
 assert money_og in money_page and (pathlib.Path("money")/money_og).exists(), "money preview missing"
-assert usd(money_total) in out and 'href="/money/"' in out, "homepage money total missing"
+assert "ways to get paid" in out and 'href="/money/"' in out, "homepage money total missing"
 assert f"{og_main_name}" in out, "main preview image filename does not match opportunity count"
 assert pathlib.Path(f"{og_main_name}").exists(), "main preview image missing for opportunity count"
 assert "capital gains" not in out.lower(), "banned phrase in index"
