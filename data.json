@@ -20644,6 +20644,214 @@
      "source_name": "analyst judgment based on the repository"
     }
    ]
+  },
+  {
+   "links": [],
+   "scripts": {},
+   "title": "Apply by January 29 for the MassRobotics Physical AI Fellowship and up to $200,000 in AWS credits",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "MassRobotics runs the Physical AI Fellowship with AWS and NVIDIA Inception. MassRobotics opened applications on November 30, 2026. You apply by January 29, 2027. The virtual program runs April 5 to June 8, 2027. MassRobotics invites robotics and physical AI startups from around the world. Selected companies get hands-on guidance from AWS scientists and solutions architects. Selected companies get access to the AWS AI stack and NVIDIA robotics software. Selected companies get one-to-one mentoring from NVIDIA experts. Fellows are eligible for up to $200,000 in AWS credits, not cash. You build your robot product on fully open source models you can rebuild and ship. You keep the product and the customer relationship after the program ends.",
+   "likelihood": "Unlikely (about 30%) you can submit a fitting application by January 29, 2027, because MassRobotics selects robotics and physical AI startups for a small cohort.",
+   "confidence": "medium, based on the MassRobotics fellowship announcement for the partners, dates, mentoring, and credit amount, with selection odds unpublished",
+   "impacts": {
+    "Financial": "You gain up to $200,000 in AWS credits if MassRobotics selects you. You spend those credits on training and simulation instead of your own compute money. Credits are not cash paid to you.",
+    "Social": "If MassRobotics selects you, you work with AWS and NVIDIA experts for nine weeks. You meet robotics partners, investors, and customers in the MassRobotics network and build bridging ties.",
+    "Health": "You join the virtual program from your own workspace. You keep your sleep schedule at home instead of traveling for nine weeks.",
+    "Moral": "You build your robot product on fully open source models you can rebuild and ship. You show buyers a robot they can inspect instead of a black box they must trust."
+   },
+   "sourced_from": "MassRobotics fellowship announcement",
+   "evidence": {
+    "label": "MassRobotics fellowship announcement",
+    "primary": true,
+    "url": "https://www.massrobotics.org/massrobotics-opens-applications-for-spring-2027-physical-ai-fellowship-with-aws-and-nvidia/"
+   },
+   "url": "https://www.massrobotics.org/physicalaifellowship",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "text": "MassRobotics opened applications on November 30, 2026, applications stay open through January 29, 2027, and the virtual program runs April 5 to June 8, 2027.",
+     "type": "fact"
+    },
+    {
+     "text": "Selected companies get AWS technical guidance, AWS AI stack and NVIDIA robotics software access, one-to-one NVIDIA mentoring, and eligibility for up to $200,000 in AWS credits.",
+     "type": "fact"
+    },
+    {
+     "text": "MassRobotics invites robotics and physical AI startups from around the world to apply.",
+     "type": "fact"
+    },
+    {
+     "text": "A robotics product built on fully open source models fits the fellowship work MassRobotics describes.",
+     "type": "judgment"
+    },
+    {
+     "text": "You run a robotics or physical AI startup with a product you can advance during the program.",
+     "type": "assumption"
+    },
+    {
+     "text": "Unlikely (about 30%) you can submit a fitting application by January 29, 2027, because MassRobotics selects robotics and physical AI startups for a small cohort.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MassRobotics opened applications on November 30, 2026, applications stay open through January 29, 2027, and the virtual program runs April 5 to June 8, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MassRobotics fellowship announcement"
+    },
+    {
+     "claim": "Selected companies get AWS technical guidance, AWS AI stack and NVIDIA robotics software access, one-to-one NVIDIA mentoring, and eligibility for up to $200,000 in AWS credits.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MassRobotics fellowship announcement"
+    },
+    {
+     "claim": "MassRobotics invites robotics and physical AI startups from around the world to apply.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MassRobotics fellowship announcement"
+    },
+    {
+     "claim": "A robotics product built on fully open source models fits the fellowship work MassRobotics describes.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the MassRobotics fellowship announcement"
+    },
+    {
+     "claim": "You run a robotics or physical AI startup with a product you can advance during the program.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can submit a fitting application by January 29, 2027, because MassRobotics selects robotics and physical AI startups for a small cohort.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the MassRobotics fellowship announcement"
+    }
+   ],
+   "hypotheses": [
+    "MassRobotics selects your robotics startup and you gain credits, mentoring, and network access.",
+    "MassRobotics passes on your startup, whether or not another open source robotics team is selected."
+   ],
+   "diagnostic_evidence": "An interview request or a selection notice supports the first hypothesis. Silence after January 29, 2027, with the cohort announced and no place for you, supports the second. Mentoring with no credits supports the second hypothesis and moves the card to Share.",
+   "assumptions": [
+    {
+     "text": "You run a robotics or physical AI startup with a product you can advance during the program.",
+     "test": "Write the product, the customer, and the engineering project before you apply.",
+     "review_date": "2027-01-29"
+    }
+   ],
+   "indicators": [
+    "MassRobotics replies to your application",
+    "MassRobotics announces the Spring 2027 cohort"
+   ],
+   "reroute_if": "Applications close on January 29, 2027 with no submission from you: move to Ignore for this cohort. MassRobotics selects you: stay Exploit and build on fully open source models. MassRobotics passes on your startup: move to Share and send the next cohort call to a fitting robotics team.",
+   "openness": "open source",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 200000
+   }
+  },
+  {
+   "links": [],
+   "scripts": {},
+   "title": "Sell always-on local inference setups on llama.cpp v1.2.0 service mode",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Moral",
+   "why": "The llama.cpp project published v1.2.0 in December 2026. The release adds service mode to llama-server. Service mode gives llama-server a local socket control endpoint and llama service commands. You run one always-on model service on a client machine. You start, stop, and check the service with the new commands. You load a fully open source model the client can rebuild and keep. You charge the client for the setup, the model choice, and the upkeep. The client keeps prompts and files on the client machine. You keep the service control socket local to that machine.",
+   "likelihood": "Likely (about 70%) you can run service mode on a client machine this week.",
+   "confidence": "medium, based on the llama.cpp v1.2.0 release notes, with client demand untested",
+   "impacts": {
+    "Financial": "You earn a setup fee and upkeep pay from a client. You reuse the setup for the next client.",
+    "Social": "You show the client the service on the client machine. You build a bonding tie and a referral can follow.",
+    "Health": "You check the service with one status command. You keep your nights free.",
+    "Moral": "You give the client a fully open source model the client can rebuild and keep."
+   },
+   "sourced_from": "llama.cpp v1.2.0 release notes",
+   "evidence": {
+    "label": "llama.cpp v1.2.0 release notes",
+    "primary": true,
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+   },
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+   "question_type": "descriptive",
+   "claims": [
+    {
+     "text": "The llama.cpp project published v1.2.0 in December 2026.",
+     "type": "fact"
+    },
+    {
+     "text": "The release adds service mode to llama-server with a local socket control endpoint and llama service commands.",
+     "type": "fact"
+    },
+    {
+     "text": "Service mode lets you run one always-on model service on a client machine and manage it with start, stop, and status commands.",
+     "type": "judgment"
+    },
+    {
+     "text": "A client near you wants private local inference and will pay for setup and upkeep.",
+     "type": "assumption"
+    },
+    {
+     "text": "Likely (about 70%) you can run service mode on a client machine this week.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The llama.cpp project published v1.2.0 in December 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "llama.cpp v1.2.0 release notes"
+    },
+    {
+     "claim": "The release adds service mode to llama-server with a local socket control endpoint and llama service commands.",
+     "source": "A",
+     "information": "2",
+     "source_name": "llama.cpp v1.2.0 release notes"
+    },
+    {
+     "claim": "Service mode lets you run one always-on model service on a client machine and manage it with start, stop, and status commands.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the llama.cpp v1.2.0 release notes"
+    },
+    {
+     "claim": "A client near you wants private local inference and will pay for setup and upkeep.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run service mode on a client machine this week.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on the llama.cpp v1.2.0 release notes"
+    }
+   ],
+   "hypotheses": [
+    "Clients pay you to install and maintain always-on local inference on service mode.",
+    "Clients run hosted APIs instead and your local setup offer finds no buyer."
+   ],
+   "diagnostic_evidence": "A paid setup or a paid upkeep month supports the first hypothesis. Three clear no replies from fitting clients support the second. A free trial with no paid follow-on supports the second hypothesis and moves the card to Share.",
+   "assumptions": [
+    {
+     "text": "A client near you wants private local inference and will pay for setup and upkeep.",
+     "test": "Offer the setup to three fitting clients and record each reply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for a local inference setup",
+    "llama.cpp publishes a service mode fix or follow-on release"
+   ],
+   "reroute_if": "Three fitting clients decline by 2027-01-17: move to Share and publish the setup notes for other builders. A client pays you: stay Exploit and sell the upkeep. The project removes service mode: move to Ignore.",
+   "openness": "open source"
   }
  ],
  "capital_definitions": {
