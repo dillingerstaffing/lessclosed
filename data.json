@@ -15921,6 +15921,113 @@
      "source_name": "Sequoia Open Source Fellowship page"
     }
    ]
+  },
+  {
+   "title": "Run Grafana O11y-1 Flash beside a client Grafana stack and sell private dashboard and incident setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Grafana Labs released O11y-1 Flash in December 2026 under Apache 2.0. The 27B model is a LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic observability agent turns, so the training data stays closed and this is open weights, a subset of open source, not fully open source. You pick it over a fully open general model for one plain reason: Grafana tuned it for the open source LGTM stack, so it finds services and signals, drafts dashboards, writes queries, and investigates incidents through the open source Grafana MCP server. The FP8 checkpoint is about 30.9 GB on disk and needs a workstation class GPU, not a laptop. You start the agent on a narrow service account, you check every query it writes, and client telemetry stays on infrastructure the client controls.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running O11y-1 Flash beside one client Grafana stack and selling one paid dashboard and incident setup.",
+   "confidence": "high, based on the Grafana release post for the Apache 2.0 license, the FP8 size, the workstation GPU floor, and the task results",
+   "impacts": {
+    "Financial": "You earn from private observability setup. You keep client telemetry off closed model APIs.",
+    "Social": "You build bridging ties with platform teams. You show open weights tooling beside open source Grafana.",
+    "Health": "You let the agent draft the first dashboard. You keep incident nights shorter and bounded.",
+    "Moral": "You defend weights people can run themselves. You name the subset limit plainly."
+   },
+   "sourced_from": "Grafana O11y-1 Flash release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+    "label": "Grafana O11y-1 Flash release post"
+   },
+   "url": "https://huggingface.co/grafanalabs/o11y-qwen38-fp8",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A platform team pays you to set up O11y-1 Flash beside its self-hosted Grafana stack.",
+    "The workstation GPU cost and query checking eat the margin, and you keep it as an internal demo."
+   ],
+   "diagnostic_evidence": "A paid setup on one real LGTM stack supports the first hypothesis. A trial where checked queries fail too often on client data supports the second.",
+   "assumptions": [
+    {
+     "text": "You have, or can rent, a workstation class GPU and know one team that runs self-hosted Grafana.",
+     "test": "You run the FP8 checkpoint against one test Grafana stack and check its dashboard draft before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "O11y-1 Flash answers through the Grafana MCP server on your test stack",
+    "You check one dashboard draft against real signals",
+    "One client starts a paid observability setup"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the private setup. Clients pass: move to Share and publish your serving and checking notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Grafana Labs released O11y-1 Flash, a 27B open weight model fine-tuned from Qwen3.8-27B, with BF16 and FP8 weights under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The FP8 checkpoint is about 30.9 GB on disk and Grafana ran its hands-on setup on a workstation class GPU, not an everyday laptop."
+    },
+    {
+     "type": "fact",
+     "text": "Grafana reports the fine-tune reliably solved 52 of 64 o11y-bench tasks across three attempts, and warns the model can write incorrect queries."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because Grafana describes a LoRA fine-tune on synthetic sessions and does not release that training data."
+    },
+    {
+     "type": "assumption",
+     "text": "You have, or can rent, a workstation class GPU and know one team that runs self-hosted Grafana."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running O11y-1 Flash beside one client Grafana stack and selling one paid dashboard and incident setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Grafana Labs released O11y-1 Flash, a 27B open weight model fine-tuned from Qwen3.8-27B, with BF16 and FP8 weights under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Grafana O11y-1 Flash release post"
+    },
+    {
+     "claim": "The FP8 checkpoint is about 30.9 GB on disk and Grafana ran its hands-on setup on a workstation class GPU, not an everyday laptop.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Grafana O11y-1 Flash release post"
+    },
+    {
+     "claim": "Grafana reports the fine-tune reliably solved 52 of 64 o11y-bench tasks across three attempts, and warns the model can write incorrect queries.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Grafana O11y-1 Flash release post"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because Grafana describes a LoRA fine-tune on synthetic sessions and does not release that training data.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Grafana O11y-1 Flash release post"
+    },
+    {
+     "claim": "You have, or can rent, a workstation class GPU and know one team that runs self-hosted Grafana.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running O11y-1 Flash beside one client Grafana stack and selling one paid dashboard and incident setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Grafana O11y-1 Flash release post"
+    }
+   ]
   }
  ],
  "capital_definitions": {
