@@ -27265,6 +27265,128 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Oppose the REVEAL Act unless open source maintainers are exempt from its provenance duties",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "Representatives Carter, Dingell, and Moylan introduced the REVEAL Act, and it requires companies that develop AI systems to embed secure, tamper resistant provenance signals in AI generated or AI altered images, videos, and audio. Social media platforms must provide a verification tool, and a new federal Commission on Artificial Intelligence Transparency would issue guidance and publish annual reports. The sponsor release names no exemption for open source, noncommercial, or volunteer maintainers, so a person who publishes open image or audio weights could carry a duty written for large companies. You contact your representative through osaidefense.org and ask them to oppose the bill unless open source maintainers get a clear exemption and any provenance standard stays open for anyone to implement.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose the REVEAL Act unless open source maintainers get a clear exemption.",
+   "confidence": "medium, based on the sponsor release for the duties, with bill text scope and committee action still open",
+   "impacts": {
+    "Financial": "You keep releasing open image, video, and audio tools without pricing in a provenance compliance program. You spend your budget on models and users instead of legal review.",
+    "Social": "You contact Congress beside open builders who publish media models. You build a bonding tie with creators who need provenance tools they can inspect.",
+    "Health": "You settle your position with one message today instead of tracking committee dates nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating and distributing open source AI while supporting provenance anyone can verify. You stand for duties that fit the builder who carries them."
+   },
+   "sourced_from": "Representative Carter REVEAL Act release",
+   "evidence": {
+    "primary": true,
+    "url": "https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure",
+    "label": "REVEAL Act sponsor release"
+   },
+   "url": "https://osaidefense.org/take-action/find-your-representatives/#reveal-act",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text exempts open source and noncommercial maintainers in plain words.",
+    "Provenance duties advance with no open source exemption."
+   ],
+   "diagnostic_evidence": "Amended text naming open source maintainers supports the first hypothesis. A committee vote keeping the duty with no exemption supports the second.",
+   "assumptions": [
+    {
+     "text": "You release or use open image, video, or audio models that a provenance duty could reach.",
+     "test": "You name one open media model you release or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The REVEAL Act gets a committee hearing date",
+    "Amendments name open source or noncommercial maintainers",
+    "The transparency commission design takes shape in text"
+   ],
+   "reroute_if": "Open source maintainers win an exemption: move to Exploit and build open provenance tooling. Duties advance with no exemption: stay Ensure and track committee votes. The bill stalls: stay Ensure and watch for a reintroduced version.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Representatives Carter, Dingell, and Moylan introduced the REVEAL Act to require provenance signals in AI generated or AI altered images, videos, and audio."
+    },
+    {
+     "type": "fact",
+     "text": "The bill requires companies that develop AI systems to embed secure, tamper resistant provenance signals."
+    },
+    {
+     "type": "fact",
+     "text": "The bill requires social media platforms to provide a verification tool and establishes a federal Commission on Artificial Intelligence Transparency."
+    },
+    {
+     "type": "fact",
+     "text": "The sponsor release names no exemption for open source, noncommercial, or volunteer maintainers."
+    },
+    {
+     "type": "assumption",
+     "text": "You release or use open image, video, or audio models that a provenance duty could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose the REVEAL Act unless open source maintainers get a clear exemption."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Representatives Carter, Dingell, and Moylan introduced the REVEAL Act to require provenance signals in AI generated or AI altered images, videos, and audio.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Representative Carter REVEAL Act release"
+    },
+    {
+     "claim": "The bill requires companies that develop AI systems to embed secure, tamper resistant provenance signals.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Representative Carter REVEAL Act release"
+    },
+    {
+     "claim": "The bill requires social media platforms to provide a verification tool and establishes a federal Commission on Artificial Intelligence Transparency.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Representative Carter REVEAL Act release"
+    },
+    {
+     "claim": "The sponsor release names no exemption for open source, noncommercial, or volunteer maintainers.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Representative Carter REVEAL Act release"
+    },
+    {
+     "claim": "You release or use open image, video, or audio models that a provenance duty could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and asking them to oppose the REVEAL Act unless open source maintainers get a clear exemption.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "Representative ask": "I am asking you to oppose the REVEAL Act unless open source and noncommercial maintainers are exempt. The bill requires AI developers to embed provenance signals in generated images, videos, and audio, and the sponsor release names no open source exemption. Please protect people who publish open models while you write provenance rules.",
+    "Open standard point": "Provenance helps people only when anyone can implement and check the standard. Please keep any required standard open, and exempt volunteer and noncommercial maintainers from duties written for large companies."
+   }
   }
  ],
  "capital_definitions": {
