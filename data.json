@@ -21870,6 +21870,245 @@
      "source_name": "NVIDIA Model Risk Bench repository"
     }
    ]
+  },
+  {
+   "title": "Oppose S. 5886, the CLAIM Act, unless it protects people who release open models",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Senators introduced S. 5886, the CLAIM Act, on December 9, 2026, and the Senate referred it to the Judiciary Committee. Section 3 makes a model developer liable regardless of the degree of care exercised for reasonably foreseeable injuries to a nonuser, when a system using the model engages in conduct that would be negligence, an intentional tort, or a crime for a human. The bill sets no size floor and gives open or noncommercial releases no safe harbor. Section 2 shifts developer status to a modifier only when that person substantially changes the weights and the injury arises from that change, so an unmodified open release stays with the person who trained and published it. You act through OSAIDefense and ask your senators and representative to oppose the bill unless it adds a safe harbor for open and noncommercial releases and puts liability on the deployer who controls the use.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 5886 unless it protects open releases.",
+   "confidence": "high, based on the S. 5886 bill text for the liability rule, the developer definition, and the modified open-weight shift",
+   "impacts": {
+    "Financial": "You help keep open model publishing free of strict liability suits aimed at the releaser. You spend one short message now instead of paying for legal review before every release later.",
+    "Social": "You build bonding ties with builders who publish models in public. You join the constituent voices lawmakers hear while the bill sits in committee.",
+    "Health": "You make one planned contact during the day and keep your evening. You avoid a rushed scramble if the committee moves the bill.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words. You keep faith with people who release weights for anyone to run."
+   },
+   "sourced_from": "S. 5886 bill text on govinfo.gov and the osaidefense.org forum findings",
+   "evidence": {
+    "label": "S. 5886 bill text",
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/xml/BILLS-119s5886is.xml"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-5886",
+   "links": [
+    {
+     "label": "Read the bill findings on the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org/posts/fiZJKCrr7RMJvBndz/draft-findings-six-2026-federal-and-california-ai-bills-not"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers add a safe harbor for open and noncommercial releases, and small publishers stay outside strict liability.",
+    "The bill advances as written, and people stop publishing open models because releasers carry the liability."
+   ],
+   "diagnostic_evidence": "An amendment adding an open release safe harbor supports the first hypothesis. A publisher pausing a public release and citing S. 5886 supports the second.",
+   "assumptions": [
+    {
+     "text": "You release, or build paid work on, open models that other people run.",
+     "test": "You name one open model you release or depend on before you contact lawmakers.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "S. 5886 gets a Judiciary Committee hearing or markup",
+    "An amendment adds a safe harbor for open or noncommercial releases",
+    "OSAIDefense adds S. 5886 to its reviewed policy tracker"
+   ],
+   "reroute_if": "A safe harbor for open releases lands: move to Share and send the amended text to other builders. The bill advances as written: stay Ensure and act through the OSAIDefense campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your senator or representative": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. S. 5886 would make a model developer liable regardless of the care they took, with no size floor and no protection for open releases. A small person who shares weights in public would carry liability for how strangers use them. Please oppose the bill unless it protects people who release open models and puts liability on the deployer who controls the use. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. S. 5886 could make a small person who shares an open tool liable for how strangers use it. Please oppose it unless it protects open releases. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senators introduced S. 5886 on December 9, 2026, and the Senate referred it to the Judiciary Committee."
+    },
+    {
+     "type": "fact",
+     "text": "Section 3 makes a developer liable regardless of the degree of care exercised for reasonably foreseeable injuries to a nonuser, under the conditions the section states."
+    },
+    {
+     "type": "fact",
+     "text": "Section 2 shifts developer status to a modifier only when that person substantially changes the weights and the injury arises from that change."
+    },
+    {
+     "type": "judgment",
+     "text": "An unmodified open release stays with the person who trained and published it, because the text gives open or noncommercial releases no safe harbor and sets no size floor."
+    },
+    {
+     "type": "assumption",
+     "text": "You release, or build paid work on, open models that other people run."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 5886 unless it protects open releases."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senators introduced S. 5886 on December 9, 2026, and the Senate referred it to the Judiciary Committee.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S. 5886 bill text on govinfo.gov"
+    },
+    {
+     "claim": "Section 3 makes a developer liable regardless of the degree of care exercised for reasonably foreseeable injuries to a nonuser, under the conditions the section states.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S. 5886 bill text on govinfo.gov"
+    },
+    {
+     "claim": "Section 2 shifts developer status to a modifier only when that person substantially changes the weights and the injury arises from that change.",
+     "source": "A",
+     "information": "2",
+     "source_name": "S. 5886 bill text on govinfo.gov"
+    },
+    {
+     "claim": "An unmodified open release stays with the person who trained and published it, because the text gives open or noncommercial releases no safe harbor and sets no size floor.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the S. 5886 bill text and the osaidefense.org Keep AI Open campaign"
+    },
+    {
+     "claim": "You release, or build paid work on, open models that other people run.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 5886 unless it protects open releases.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the S. 5886 bill text and the osaidefense.org Keep AI Open campaign"
+    }
+   ]
+  },
+  {
+   "title": "Sell two-arm robot cell setup with Ora, and keep the client station running on weights the client owns",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Amazon FAR published Ora on December 15, 2026, a 9B vision-language-action model that reasons in words and controls two robot arms at 30 Hz. The six checkpoints on Hugging Face carry the Apache 2.0 license, so a client can use and modify them commercially. Ora is open weights, a subset of open source: the paper, training code, and reinforcement learning infrastructure are still marked coming soon, so you cannot rebuild it from scratch today. You run the simulation playground first, then set up one two-arm station for a small shop that packs, sorts, or assembles. You sell the setup and the training session as a fixed fee, and the client keeps the weights on site. The tradeoff is plain: you gain a capable two-arm policy today, and you give up rebuildability until the training code lands.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running the Ora simulation playground on one GPU you control and filming one two-arm task.",
+   "confidence": "medium, based on the Amazon-FAR Ora model cards on Hugging Face for the license, the checkpoint sizes, and the coming soon training code",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one robot cell setup and one training session. You reuse the same station recipe for the next small shop with a packing task.",
+    "Social": "You build bridging ties with small shops that want robot help without a closed vendor contract. You join the builders testing open robot policies in public.",
+    "Health": "You test in simulation before you stand next to moving arms. You finish one bounded setup instead of carrying open ended support work.",
+    "Moral": "You defend creating, using, and distributing open source AI by putting open weights to work in a real shop. You show a small team can own its robot policy instead of renting a black box."
+   },
+   "sourced_from": "Amazon-FAR Ora model cards on Hugging Face",
+   "evidence": {
+    "label": "Amazon-FAR Ora checkpoint on Hugging Face",
+    "primary": true,
+    "url": "https://huggingface.co/Amazon-FAR/Ora-DFlash2-FP8"
+   },
+   "url": "https://github.com/amazon-far/Ora#usage",
+   "links": [
+    {
+     "label": "See all six Ora checkpoints on Hugging Face",
+     "url": "https://huggingface.co/collections/Amazon-FAR/ora-6b20afcb4bc1fc17457e350c"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A small shop pays you for one two-arm cell setup and asks for a second task after the first runs.",
+    "No client pays yet, and your filmed simulation run still proves the service in public."
+   ],
+   "diagnostic_evidence": "A paid setup engagement supports the first hypothesis. A published simulation demo with no buyer after outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "A small shop near you has a two-arm packing, sorting, or assembly task and will pay for setup help.",
+     "test": "You pitch the fixed fee setup to three shops with a repetitive two-hand task and count replies.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your simulation demo ships in public",
+    "A client books a fixed fee robot cell setup",
+    "Amazon FAR publishes the Ora paper and training code"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the second task setup. The training code lands: stay Exploit and offer rebuildable fine-tuning. No client pays after three pitches: move to Share and publish the demo for other builders.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Amazon FAR published Ora on December 15, 2026, a 9B model that reasons in words and controls two robot arms at 30 Hz."
+    },
+    {
+     "type": "fact",
+     "text": "The Ora checkpoints on Hugging Face carry the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The Ora model cards mark the paper, training code, and reinforcement learning infrastructure as coming soon."
+    },
+    {
+     "type": "judgment",
+     "text": "Ora is open weights, a subset of open source, because you cannot rebuild it from scratch until the training code lands."
+    },
+    {
+     "type": "assumption",
+     "text": "A small shop near you has a two-arm packing, sorting, or assembly task and will pay for setup help."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running the Ora simulation playground on one GPU you control and filming one two-arm task."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Amazon FAR published Ora on December 15, 2026, a 9B model that reasons in words and controls two robot arms at 30 Hz.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Amazon-FAR Ora model cards on Hugging Face"
+    },
+    {
+     "claim": "The Ora checkpoints on Hugging Face carry the Apache 2.0 license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Amazon-FAR Ora model cards on Hugging Face"
+    },
+    {
+     "claim": "The Ora model cards mark the paper, training code, and reinforcement learning infrastructure as coming soon.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Amazon-FAR Ora model cards on Hugging Face"
+    },
+    {
+     "claim": "Ora is open weights, a subset of open source, because you cannot rebuild it from scratch until the training code lands.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Amazon-FAR Ora model cards on Hugging Face"
+    },
+    {
+     "claim": "A small shop near you has a two-arm packing, sorting, or assembly task and will pay for setup help.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running the Ora simulation playground on one GPU you control and filming one two-arm task.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Amazon-FAR Ora model cards on Hugging Face"
+    }
+   ]
   }
  ],
  "capital_definitions": {
