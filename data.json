@@ -11471,6 +11471,703 @@
      "source_name": "analyst judgment based on the osaidefense forum post"
     }
    ]
+  },
+  {
+   "title": "Oppose New York S10731 unless it protects people who release open models",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "New York S10731, introduced October 28, 2026, would lower the frontier model line in the RAISE Act from more than 10^26 operations to more than 10^25. The bill defines deploy as making a model available to a third party for use, modification, copying, or combination with other software, which is what an open release does. The bill names an open source release, meaning public weights under a no-fee license with no field restriction, but it gives that release no clear protection from the duties. Penalties rise to up to $1 million per day for a first violation and $3 million per day after that. You contact your New York lawmakers through OSAIDefense and ask them to protect open release in the text before the bill moves.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your New York lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the S10731 bill text on the New York Senate site for the lower line, the deploy definition, the open source release definition, and the per day penalties",
+   "impacts": {
+    "Financial": "You help keep open models downloadable, so your work keeps its free base models. You spend one short call instead of rebuilding on a closed model later.",
+    "Social": "You build bonding ties with builders who release models in public. You grow the circle of New York voices lawmakers hear from.",
+    "Health": "You make one planned call and keep your evening. You avoid a rushed scramble if the bill moves fast.",
+    "Moral": "You defend creating, using, and distributing open source AI in plain words. You keep faith with builders who publish weights for anyone."
+   },
+   "sourced_from": "New York S10731 bill text, New York Senate",
+   "evidence": {
+    "primary": true,
+    "url": "https://legislation.nysenate.gov/pdf/bills/2025/s10731",
+    "label": "New York S10731 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-york-s10731",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers add a clear open release protection, and open models stay distributable in New York.",
+    "The bill passes as written, and large developers stop open releases to avoid per day penalties."
+   ],
+   "diagnostic_evidence": "An amendment protecting open source release supports the first hypothesis. A developer pausing an open release and citing S10731 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models a frontier developer could publish.",
+     "test": "You name one open model you depend on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "S10731 leaves the Rules committee",
+    "An amendment protects open source release",
+    "OSAIDefense adds S10731 to its tracker"
+   ],
+   "reroute_if": "An open release protection lands: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your New York state legislators": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. S10731 lowers the frontier line and counts making a model available for copying as deployment, which is what an open release does. The bill names open source release but does not protect it, and penalties reach $1 million per day. Please protect people who release open models before this bill moves. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. S10731 could scare large developers out of releasing open models because the bill sets heavy per day penalties and never protects open release. Please add that protection. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "S10731 was introduced October 28, 2026 and lowers the frontier model line from more than 10^26 operations to more than 10^25."
+    },
+    {
+     "type": "fact",
+     "text": "The bill defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software."
+    },
+    {
+     "type": "fact",
+     "text": "The bill defines open source release as public model weights under a license with no fee and no field restriction."
+    },
+    {
+     "type": "fact",
+     "text": "Penalties reach up to $1 million per day for a first violation and $3 million per day for a later violation."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models a frontier developer could publish."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your New York lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "S10731 was introduced October 28, 2026 and lowers the frontier model line from more than 10^26 operations to more than 10^25.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S10731 bill text"
+    },
+    {
+     "claim": "The bill defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S10731 bill text"
+    },
+    {
+     "claim": "The bill defines open source release as public model weights under a license with no fee and no field restriction.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S10731 bill text"
+    },
+    {
+     "claim": "Penalties reach up to $1 million per day for a first violation and $3 million per day for a later violation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S10731 bill text"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models a frontier developer could publish.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your New York lawmakers through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "New York S10731 bill text"
+    }
+   ]
+  },
+  {
+   "title": "Oppose Illinois frontier duties counting open release as deployment unless lawmakers add a protection",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Illinois Public Act 104-538, the Artificial Intelligence Safety Measures Act, takes effect January 1, 2027. The act counts a model trained above 10^26 operations as a frontier model, and it defines deploy as making a model available to a third party for use, modification, copying, or combination with other software. An open release does exactly that. The act never mentions open source. From January 1, 2028, large frontier developers owe a published framework and a yearly independent audit, and penalties reach $1 million for a first violation and $3 million after that. You contact your Illinois lawmakers through OSAIDefense and ask for an open release protection before the 2028 duties land.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your Illinois lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the Illinois act text on the General Assembly site for the January 1, 2027 start, the deploy definition, the 2028 framework and audit duties, and the penalties",
+   "impacts": {
+    "Financial": "You help keep frontier open models flowing to small builders like you. You spend one short call instead of paying for a closed replacement later.",
+    "Social": "You build bonding ties with Illinois builders who publish in the open. You join the voices lawmakers hear before the 2028 duties land.",
+    "Health": "You act on a known date and keep your schedule calm. You avoid a last minute scramble in late 2027.",
+    "Moral": "You defend creating, using, and distributing open source AI with a specific ask. You keep faith with people who release weights for anyone to inspect."
+   },
+   "sourced_from": "Illinois Artificial Intelligence Safety Measures Act text, Illinois General Assembly",
+   "evidence": {
+    "primary": true,
+    "url": "https://ilga.gov/Legislation/ILCS/Articles?ActID=4689&ChapterID=39&Chapter=PUBLIC SAFETY&MajorTopic=HEALTH AND SAFETY",
+    "label": "Illinois act text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#illinois",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Illinois lawmakers add an open release protection before 2028, and open frontier models stay available.",
+    "No protection lands, and large developers keep frontier models closed in Illinois."
+   ],
+   "diagnostic_evidence": "A filed amendment naming open source release supports the first hypothesis. A developer withholding an open release and citing Illinois supports the second.",
+   "assumptions": [
+    {
+     "text": "You use or plan to use open frontier models in work you sell or share.",
+     "test": "You name one open frontier model you rely on before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "An Illinois amendment names open source release",
+    "The January 1, 2027 duties start",
+    "OSAIDefense updates its Illinois tracker entry"
+   ],
+   "reroute_if": "An open release protection lands: move to Share and send the text to other builders. The 2028 duties approach with no protection: stay Ensure and act through the OSAIDefense state campaign.",
+   "scripts": {
+    "Your Illinois state legislators": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. The Artificial Intelligence Safety Measures Act counts making a model available for copying as deployment, which is what an open release does, and the act never mentions open source. Penalties reach $1 million and then $3 million. Please add an open release protection before the 2028 framework and audit duties land. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Illinois law could scare large developers out of releasing open models because it counts open release as deployment and never protects it. Please add that protection. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Illinois Public Act 104-538 takes effect January 1, 2027 and counts a model trained above 10^26 operations as a frontier model."
+    },
+    {
+     "type": "fact",
+     "text": "The act defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software."
+    },
+    {
+     "type": "fact",
+     "text": "From January 1, 2028, a large frontier developer must publish a frontier AI framework and retain a yearly independent audit."
+    },
+    {
+     "type": "fact",
+     "text": "Civil penalties reach $1 million for a first violation and $3 million for a later violation, recovered by the Attorney General."
+    },
+    {
+     "type": "assumption",
+     "text": "You use or plan to use open frontier models in work you sell or share."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting your Illinois lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Illinois Public Act 104-538 takes effect January 1, 2027 and counts a model trained above 10^26 operations as a frontier model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Illinois act text"
+    },
+    {
+     "claim": "The act defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Illinois act text"
+    },
+    {
+     "claim": "From January 1, 2028, a large frontier developer must publish a frontier AI framework and retain a yearly independent audit.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Illinois act text"
+    },
+    {
+     "claim": "Civil penalties reach $1 million for a first violation and $3 million for a later violation, recovered by the Attorney General.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Illinois act text"
+    },
+    {
+     "claim": "You use or plan to use open frontier models in work you sell or share.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting your Illinois lawmakers through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Illinois act text"
+    }
+   ]
+  },
+  {
+   "title": "Comment on Colorado SB26-189 rules so publishing open components stays outside developer duties",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Colorado SB26-189 takes effect January 1, 2027 for automated decision-making technology used in consequential decisions. The act counts a person as a developer when they build a component designed, marketed, intended, documented, advertised, configured, or contracted for use in a covered system. From January 1, 2027, a developer owes each deployer documentation on intended uses, training data categories, known limitations, and human review. The act never mentions open source. The Attorney General must adopt clarifying rules on or before January 1, 2027. You act through OSAIDefense and ask that publishing open code or weights, without marketing it for consequential decisions, stays outside developer duties.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting Colorado lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the signed SB26-189 chapter text on the Colorado legislature site for the January 1, 2027 start, the component developer definition, the documentation duties, and the rulemaking date",
+   "impacts": {
+    "Financial": "You help keep open components free to publish, so your builds keep their open parts. You spend one short call instead of hiring counsel to read new rules later.",
+    "Social": "You build bonding ties with Colorado builders who publish open components. You join the voices shaping the rules before they harden.",
+    "Health": "You act before a fixed January date and keep your plans steady. You avoid guessing at duties after the rules publish.",
+    "Moral": "You defend creating, using, and distributing open source AI at the component level. You keep faith with people who publish code for anyone to reuse."
+   },
+   "sourced_from": "Colorado SB26-189 signed chapter text, Colorado General Assembly",
+   "evidence": {
+    "primary": true,
+    "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+    "label": "Colorado SB26-189 chapter text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#colorado-sb26-189",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The clarifying rules keep plain open publication outside developer duties, and open components stay free to share.",
+    "The rules sweep in open publishers, and small builders stop posting components."
+   ],
+   "diagnostic_evidence": "Rule text naming open publication supports the first hypothesis. A builder pulling an open component and citing SB26-189 supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish or reuse open code or weights that someone could place in a consequential decision system.",
+     "test": "You name one open component you publish or reuse before you call.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The Attorney General publishes clarifying rules",
+    "Rule text names open publication",
+    "OSAIDefense updates its Colorado tracker entry"
+   ],
+   "reroute_if": "The rules protect open publication: move to Share and send the rule text to other builders. The rules sweep in open publishers: stay Ensure and act through the OSAIDefense state campaign.",
+   "scripts": {
+    "Your Colorado state legislators": "Hi, my name is [name] from [town], ZIP [zip]. I publish and reuse open source AI components. SB26-189 counts a component builder as a developer when the component is designed or documented for a covered system, and the act never mentions open source. Please make sure the clarifying rules keep plain open publication, without marketing for consequential decisions, outside developer duties. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Colorado rules could sweep in people who simply publish open code for anyone. Please protect plain open publication. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Colorado SB26-189 takes effect January 1, 2027 and applies to consequential decisions on or after that date."
+    },
+    {
+     "type": "fact",
+     "text": "The act counts a person as a developer when they develop a component designed, marketed, intended, documented, advertised, configured, or contracted for use in a covered system."
+    },
+    {
+     "type": "fact",
+     "text": "From January 1, 2027, a developer must give each deployer documentation on intended uses, training data categories, known limitations, and human review."
+    },
+    {
+     "type": "fact",
+     "text": "The Attorney General must adopt clarifying rules on or before January 1, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish or reuse open code or weights that someone could place in a consequential decision system."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting Colorado lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Colorado SB26-189 takes effect January 1, 2027 and applies to consequential decisions on or after that date.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Colorado SB26-189 chapter text"
+    },
+    {
+     "claim": "The act counts a person as a developer when they develop a component designed, marketed, intended, documented, advertised, configured, or contracted for use in a covered system.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Colorado SB26-189 chapter text"
+    },
+    {
+     "claim": "From January 1, 2027, a developer must give each deployer documentation on intended uses, training data categories, known limitations, and human review.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Colorado SB26-189 chapter text"
+    },
+    {
+     "claim": "The Attorney General must adopt clarifying rules on or before January 1, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Colorado SB26-189 chapter text"
+    },
+    {
+     "claim": "You publish or reuse open code or weights that someone could place in a consequential decision system.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting Colorado lawmakers through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Colorado SB26-189 chapter text"
+    }
+   ]
+  },
+  {
+   "title": "Build one agent with shared memory by January 17 for a $4,000 ContextCon grand prize",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "ContextCon, presented by Yugabyte on HackerEarth, pays a $10,000 prize pool: $4,000 grand prize, $2,500 runner-up, $1,500 second runner-up, and $1,000 each for best use of shared memory and people's choice. Submissions close January 17, 2027 at 11:59 PM PT. You build solo or in a team of up to four, free to enter, from anywhere. Every project uses Meko as its context layer and pairs it with any model and any MCP client, so you can run an open model. You submit a public or open-source GitHub repository with setup instructions and a demo video under 5 minutes. You put an open source license on your repository so anyone can reuse your work after judging.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by registering and starting one agent build before January 17, 2027.",
+   "confidence": "high, based on the ContextCon page on HackerEarth for the prize pool, the January 17 deadline, the team size, the Meko rule, and the public repository requirement",
+   "impacts": {
+    "Financial": "You gain a shot at $4,000 and keep an agent with shared memory you can sell as setup work. You enter free and start on free Meko access.",
+    "Social": "You build bridging ties with agent builders and Yugabyte judges who read your public repository. You join a global field shipping in the open.",
+    "Health": "You build to one fixed January deadline instead of an open-ended side project. You keep your evenings bounded by a five minute demo.",
+    "Moral": "You defend creating, using, and distributing open source AI by licensing your entry for reuse. You show an open model can carry real agent work."
+   },
+   "sourced_from": "ContextCon page, HackerEarth",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+    "label": "ContextCon page"
+   },
+   "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your agent places and wins prize money, and clients ask for the same shared memory setup.",
+    "Your agent does not place, and you keep the open repository as a demo for client work."
+   ],
+   "diagnostic_evidence": "A prize announcement naming your project supports the first hypothesis. Winners announced in February 2027 without your project supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one agent with an open model and Meko context before January 17, 2027.",
+     "test": "You register and connect one open model through Meko this week.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "You register and start building",
+    "Your public repository and demo video submit by January 17, 2027",
+    "Winners announce in February 2027"
+   ],
+   "reroute_if": "You win or place: stay Exploit and sell the shared memory setup. You do not place: move to Share and publish your build notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ContextCon pays a $10,000 prize pool with a $4,000 grand prize, presented by Yugabyte."
+    },
+    {
+     "type": "fact",
+     "text": "Submissions close January 17, 2027 at 11:59 PM PT, solo or in teams of up to four, free to enter."
+    },
+    {
+     "type": "fact",
+     "text": "Every project must use Meko as its context layer and may pair it with any model and any MCP client."
+    },
+    {
+     "type": "fact",
+     "text": "You submit a public or open-source GitHub repository with setup instructions and a demo video under 5 minutes."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one agent with an open model and Meko context before January 17, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by registering and starting one agent build before January 17, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ContextCon pays a $10,000 prize pool with a $4,000 grand prize, presented by Yugabyte.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ContextCon page"
+    },
+    {
+     "claim": "Submissions close January 17, 2027 at 11:59 PM PT, solo or in teams of up to four, free to enter.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ContextCon page"
+    },
+    {
+     "claim": "Every project must use Meko as its context layer and may pair it with any model and any MCP client.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ContextCon page"
+    },
+    {
+     "claim": "You submit a public or open-source GitHub repository with setup instructions and a demo video under 5 minutes.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ContextCon page"
+    },
+    {
+     "claim": "You can build one agent with an open model and Meko context before January 17, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by registering and starting one agent build before January 17, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "ContextCon page"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for $5,000 to $50,000 from Nosana and keep everything you create",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The Nosana Grant Program funds AI applications, infrastructure, and tooling on decentralized GPU compute with $5,000 to $50,000 in milestone-based support, paid in USDC, NOS, and GPU credits. Applications stay open year-round and the Grants Committee evaluates within about two weeks. Open-source contributors are a named eligible group, beside developers, startups, and researchers. The support is non-dilutive and everything you create stays yours, so you can release your work under an open source license and keep the rights. You apply with a project overview, roadmap, team details, and your plan for Nosana compute, then deliver milestones the Foundation verifies before each tranche.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a roadmap and a compute plan.",
+   "confidence": "high, based on the Nosana Grant Program page for the $5,000 to $50,000 range, the year-round applications, the two week review, and the ownership terms",
+   "impacts": {
+    "Financial": "You gain $5,000 to $50,000 in milestone support and GPU credits while you keep full ownership. You fund open work without selling equity.",
+    "Social": "You build bridging ties with decentralized compute builders and early adopters. You showcase your work across the Nosana ecosystem.",
+    "Health": "You build to funded milestones on a set cadence instead of unpaid nights. You keep your day job while tranches land.",
+    "Moral": "You defend creating, using, and distributing open source AI by releasing funded work openly. You show open builders can own what they make."
+   },
+   "sourced_from": "Nosana Grant Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://grants.nosana.com/",
+    "label": "Nosana Grant Program page"
+   },
+   "url": "https://grants.nosana.com/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Nosana accepts you and milestone tranches fund your open release.",
+    "Nosana passes, and you ship a smaller open version and reapply in a future cycle."
+   ],
+   "diagnostic_evidence": "An acceptance email with milestone terms supports the first hypothesis. Feedback with a reapply invitation supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one AI project that can run on decentralized GPU compute and ship in milestones.",
+     "test": "You write the overview, roadmap, and compute plan before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Nosana replies within about two weeks",
+    "Milestone terms get confirmed",
+    "Your first tranche releases after verified delivery"
+   ],
+   "reroute_if": "You get funded: stay Exploit and release each milestone openly. Nosana passes: move to Share and send the program to a builder who fits it better.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nosana offers $5,000 to $50,000 in milestone-based support in USDC, NOS, and GPU credits."
+    },
+    {
+     "type": "fact",
+     "text": "Applications are open year-round and evaluated within about two weeks by the Grants Committee."
+    },
+    {
+     "type": "fact",
+     "text": "Open-source contributors are a named eligible group for the program."
+    },
+    {
+     "type": "fact",
+     "text": "The support is non-dilutive and everything you create stays yours."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one AI project that can run on decentralized GPU compute and ship in milestones."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a roadmap and a compute plan."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nosana offers $5,000 to $50,000 in milestone-based support in USDC, NOS, and GPU credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nosana Grant Program page"
+    },
+    {
+     "claim": "Applications are open year-round and evaluated within about two weeks by the Grants Committee.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nosana Grant Program page"
+    },
+    {
+     "claim": "Open-source contributors are a named eligible group for the program.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nosana Grant Program page"
+    },
+    {
+     "claim": "The support is non-dilutive and everything you create stays yours.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nosana Grant Program page"
+    },
+    {
+     "claim": "You have one AI project that can run on decentralized GPU compute and ship in milestones.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a roadmap and a compute plan.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Nosana Grant Program page"
+    }
+   ]
+  },
+  {
+   "title": "Run Jiwawa1.2-3B on one GPU and sell private competition math tutoring",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by serving the model on one 32GB GPU and checking its answers on past competition problems.",
+   "confidence": "high, based on the Jiwawa1.2-3B model card for the Apache 2.0 license, the single GPU serving path, the open recipe parts, and the reported math scores",
+   "impacts": {
+    "Financial": "You sell private math tutoring and homework checking from one GPU you own. You keep student work inside the building and skip per-token bills.",
+    "Social": "You build bridging ties with tutoring centers and test-prep shops that guard student data. You join builders studying open recipes in public.",
+    "Health": "You run sessions on a set schedule with checked answers. You keep student records local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show an open recipe can be inspected stage by stage."
+   },
+   "sourced_from": "Jiwawa1.2-3B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Jiwawa/Jiwawa1.2-3B",
+    "label": "Jiwawa1.2-3B model card"
+   },
+   "url": "https://huggingface.co/Jiwawa/Jiwawa1.2-3B",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A tutoring center pays for private math help with checked answers on local hardware.",
+    "Centers pass, and you keep the model as a research demo for open recipe work."
+   ],
+   "diagnostic_evidence": "A paid pilot with one tutoring center supports the first hypothesis. Repeated passes after checked demos supports the second.",
+   "assumptions": [
+    {
+     "text": "You own or can rent one 32GB GPU and can check competition math answers yourself.",
+     "test": "You serve the model and grade twenty past problems before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The model serves locally through vLLM with the plugin",
+    "Checked answers match known solutions",
+    "A tutoring center starts a paid pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private tutoring setup. Centers pass: move to Share and publish your checking notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for weights, checkpoints, plugin, manifests, rollouts, and logs."
+    },
+    {
+     "type": "fact",
+     "text": "The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin."
+    },
+    {
+     "type": "fact",
+     "text": "The team publishes per-stage checkpoints, the public data mixture and manifests, and full training logs."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because it starts from Qwen3.5-4B and ships no standalone training codebase."
+    },
+    {
+     "type": "assumption",
+     "text": "You own or can rent one 32GB GPU and can check competition math answers yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by serving the model on one 32GB GPU and checking its answers on past competition problems."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for weights, checkpoints, plugin, manifests, rollouts, and logs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Jiwawa1.2-3B model card"
+    },
+    {
+     "claim": "The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Jiwawa1.2-3B model card"
+    },
+    {
+     "claim": "The team publishes per-stage checkpoints, the public data mixture and manifests, and full training logs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Jiwawa1.2-3B model card"
+    },
+    {
+     "claim": "The card reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Jiwawa1.2-3B model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because it starts from Qwen3.5-4B and ships no standalone training codebase.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Jiwawa1.2-3B model card"
+    },
+    {
+     "claim": "You own or can rent one 32GB GPU and can check competition math answers yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by serving the model on one 32GB GPU and checking its answers on past competition problems.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Jiwawa1.2-3B model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
