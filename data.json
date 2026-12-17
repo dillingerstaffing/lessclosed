@@ -15585,6 +15585,342 @@
      "source_name": "Hugging Face Diffusers.js launch post"
     }
    ]
+  },
+  {
+   "title": "Do not build a paid on-device voice product on Phonon small weights: the downloads are tiny, the weights are noncommercial",
+   "decision": "Ignore",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Gradium released Phonon 4.5M, 6.8M, and 13M text to speech models on December 15, 2026. The quantized downloads run 11.5 MB, 14.6 MB, and 22.1 MB with the codec included, and the 13M model runs 8.5 times faster than real time on one Pi 5 CPU core. That size makes the models the first pick for a paid voice in a browser, toy, car, or older phone. The trap sits in the license line: all three models are on Hugging Face under CC BY-NC 4.0, free for research and noncommercial use. These are open weights, a subset of open source, and the noncommercial term bars a paid product as released. You skip the paid build on these weights, prototype only where noncommercial use fits, and watch for a commercial license or a fully open release.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Phonon small weights product and picking a voice path you can sell.",
+   "confidence": "high, based on the Gradium Phonon release post for the December 15, 2026 date, the download sizes, and the CC BY-NC 4.0 license line",
+   "impacts": {
+    "Financial": "You keep your money and time for a voice path you can legally sell. You avoid building a product on weights that bar commercial use.",
+    "Social": "You build bridging ties by warning other builders about the license line. You earn trust for reading terms before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "Gradium Phonon small models release post, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/blog/phonon-small",
+    "label": "Gradium Phonon release post"
+   },
+   "url": "https://huggingface.co/blog/phonon-small",
+   "links": [
+    {
+     "label": "Read the Phonon 13M model repo",
+     "url": "https://huggingface.co/gradium/phonon-13m-en"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Gradium offers a commercial license or a fully open weights release, and a paid on-device voice product becomes clean.",
+    "The weights stay CC BY-NC 4.0, and paid products on them stay barred as released."
+   ],
+   "diagnostic_evidence": "A Gradium commercial license announcement supports the first hypothesis. The model repos still showing CC BY-NC 4.0 supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell on-device text to speech and can pick a different model for the paid path.",
+     "test": "You name one sellable voice model before you build the paid product.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Gradium announces a commercial Phonon license",
+    "Phonon small weights move to a commercial friendly license",
+    "A fully open tiny text to speech model ships"
+   ],
+   "reroute_if": "A commercial or fully open release lands: move to Exploit and build the paid voice service. The weights stay noncommercial: stay Ignore and use them only where noncommercial use fits.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Gradium released Phonon 4.5M, 6.8M, and 13M text to speech models on December 15, 2026, with quantized downloads of 11.5 MB, 14.6 MB, and 22.1 MB including the codec."
+    },
+    {
+     "type": "fact",
+     "text": "All three models are on Hugging Face under CC BY-NC 4.0, free for research and noncommercial use."
+    },
+    {
+     "type": "fact",
+     "text": "Phonon 13M runs 8.5 times faster than real time on one Pi 5 CPU core."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, and the noncommercial term bars a paid product as released."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell on-device text to speech and can pick a different model for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Phonon small weights product and picking a voice path you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Gradium released Phonon 4.5M, 6.8M, and 13M text to speech models on December 15, 2026, with quantized downloads of 11.5 MB, 14.6 MB, and 22.1 MB including the codec.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Gradium Phonon release post"
+    },
+    {
+     "claim": "All three models are on Hugging Face under CC BY-NC 4.0, free for research and noncommercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Gradium Phonon release post"
+    },
+    {
+     "claim": "Phonon 13M runs 8.5 times faster than real time on one Pi 5 CPU core.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Gradium Phonon release post"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, and the noncommercial term bars a paid product as released.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Gradium Phonon release post"
+    },
+    {
+     "claim": "You were tempted to sell on-device text to speech and can pick a different model for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Phonon small weights product and picking a voice path you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Gradium Phonon release post"
+    }
+   ]
+  },
+  {
+   "title": "Run Comfy Tatami in ComfyUI and sell tileable PBR material packs to game and 3D teams",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Comfy released Tatami on December 16, 2026. Five LoRAs fine-tuned from Marigold V2 turn one flat texture image into base color, normal, height, roughness, and ambient occlusion maps, and new tiling nodes make the input texture tile seamlessly. The weights ship under the Apache-2 license, which allows commercial use. This is open weights, a subset of open source, not fully open source, because the Qwen-Image-Edit base training corpus and code are not released. The subset pick earns its place plainly: Comfy states no base material estimation model was both open weight and licensed for commercial work before this release, since CHORD is research only and Patina is hosted only. The tradeoff is plain too: the end to end workflow runs in 130 seconds on an RTX Spark, it expects flat top-down textures, it performs best at 2K, and it predicts no metalness map in this release. You sell tileable material packs to indie game, archviz, and 3D teams, and you author metalness by hand where a material needs it.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by running Comfy Tatami in ComfyUI and selling one tileable material pack to a game or 3D team.",
+   "confidence": "medium, based on the Comfy Tatami release post for the Apache-2 license, the five maps, the 130 second RTX Spark workflow, and the flat texture and metalness limits, with your buyer fit still to test",
+   "impacts": {
+    "Financial": "You earn money selling tileable PBR material packs made on hardware you control. You price each pack instead of paying a hosted material service per map.",
+    "Social": "You build bridging ties with indie game and 3D teams who texture worlds. You show working open weights tooling in public.",
+    "Health": "You keep material runs in batches and review maps at planned times. You avoid hand painting every roughness and occlusion map.",
+    "Moral": "You defend using and distributing open weights AI people can inspect. You name the subset limit plainly and keep pushing for fully open source."
+   },
+   "sourced_from": "Comfy Tatami release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+    "label": "Comfy Tatami release post"
+   },
+   "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A game or 3D team pays you for tileable PBR material packs made with Comfy Tatami.",
+    "Buyers need metalness or scene photos the release cannot handle, and you keep the setup as a public demo."
+   ],
+   "diagnostic_evidence": "A paid pack a team drops into its engine supports the first hypothesis. Repeated buyer passes naming metalness or flat texture limits support the second.",
+   "assumptions": [
+    {
+     "text": "You have a workstation GPU that runs ComfyUI 0.49.0 or Comfy Desktop 1.3.0 and can judge PBR maps yourself.",
+     "test": "You run the text to material template end to end and inspect all five maps before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Comfy Tatami runs end to end in your ComfyUI",
+    "One tileable pack renders clean under new lighting",
+    "One team pays for a material pack"
+   ],
+   "reroute_if": "A pack pays: stay Exploit and sell tileable material packs. Buyers pass: move to Share and publish your workflow notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Comfy released Tatami on December 16, 2026 as five LoRAs fine-tuned from Marigold V2 that estimate base color, normal, height, roughness, and ambient occlusion maps."
+    },
+    {
+     "type": "fact",
+     "text": "The weights ship under the Apache-2 license, which allows commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "Comfy states no base material estimation model was both open weight and licensed for commercial work before this release."
+    },
+    {
+     "type": "fact",
+     "text": "The end to end workflow runs in 130 seconds on an RTX Spark, expects flat textures, performs best at 2K, and predicts no metalness map."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the Qwen-Image-Edit base training corpus and code are not released."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a workstation GPU that runs ComfyUI 0.49.0 or Comfy Desktop 1.3.0 and can judge PBR maps yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this month by running Comfy Tatami in ComfyUI and selling one tileable material pack to a game or 3D team."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Comfy released Tatami on December 16, 2026 as five LoRAs fine-tuned from Marigold V2 that estimate base color, normal, height, roughness, and ambient occlusion maps.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Comfy Tatami release post"
+    },
+    {
+     "claim": "The weights ship under the Apache-2 license, which allows commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Comfy Tatami release post"
+    },
+    {
+     "claim": "Comfy states no base material estimation model was both open weight and licensed for commercial work before this release.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Comfy Tatami release post"
+    },
+    {
+     "claim": "The end to end workflow runs in 130 seconds on an RTX Spark, expects flat textures, performs best at 2K, and predicts no metalness map.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Comfy Tatami release post"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the Qwen-Image-Edit base training corpus and code are not released.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Comfy Tatami release post"
+    },
+    {
+     "claim": "You have a workstation GPU that runs ComfyUI 0.49.0 or Comfy Desktop 1.3.0 and can judge PBR maps yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this month by running Comfy Tatami in ComfyUI and selling one tileable material pack to a game or 3D team.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Comfy Tatami release post"
+    }
+   ]
+  },
+  {
+   "title": "Apply on a rolling basis for the Sequoia Open Source Fellowship and keep ownership of your open AI project",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Sequoia takes fellowship applications on a rolling basis and will likely select 2 to 3 fellows per year. The fellowship supports open source creators and projects with real world adoption who make significant improvements to an existing project. The stated goal is to cover reasonable living expenses for 6 to 12 months. Sequoia takes no equity, expects no company or entity, sets no roadmap, and leaves ownership of your code with you, before and after the program. The page publishes no dollar amount, so this card carries no money total. You apply only if your open source AI project already has real users, and you name the significant improvement the funded months buy.",
+   "likelihood": "Very unlikely (about 10%) you can complete the Exploit step this year by winning one of the 2 to 3 Sequoia fellowship places for your open source AI project.",
+   "confidence": "medium, based on the Sequoia fellowship page for rolling applications, 2 to 3 fellows per year, living expense coverage, and no equity, with your project adoption still to prove",
+   "impacts": {
+    "Financial": "You win 6 to 12 months of living expenses to improve your open source AI project. You keep ownership and give up no equity.",
+    "Social": "You build bridging ties with maintainers and builders in the Sequoia network. You grow the circle of people who depend on your project.",
+    "Health": "You work at your own pace from anywhere for the funded months. You trade scramble work for one planned project push.",
+    "Moral": "You defend creating and distributing open source AI people can own. You keep your roadmap yours while a sponsor pays for the time."
+   },
+   "sourced_from": "Sequoia Open Source Fellowship page",
+   "evidence": {
+    "primary": true,
+    "url": "https://sequoiacap.com/oss",
+    "label": "Sequoia Open Source Fellowship page"
+   },
+   "url": "https://sequoiacap.com/oss#apply",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Sequoia selects you as one of its 2 to 3 fellows this year and covers your living expenses while you improve your open source AI project.",
+    "Sequoia passes, and you keep building the project without fellowship support."
+   ],
+   "diagnostic_evidence": "A selection notice from Sequoia supports the first hypothesis. A pass, or a year closing with other fellows named, supports the second.",
+   "assumptions": [
+    {
+     "text": "Your open source AI project already has real world adoption you can show with users, not stars alone.",
+     "test": "You list the real users and the significant improvement before you apply.",
+     "review_date": "2027-06-17"
+    }
+   ],
+   "indicators": [
+    "You submit the fellowship application",
+    "Sequoia replies about your project",
+    "Sequoia names its next fellows"
+   ],
+   "reroute_if": "Sequoia selects you: stay Exploit and ship the named improvement in public. Sequoia passes: move to Share and send the fellowship to a maintainer with stronger adoption.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Sequoia takes fellowship applications on a rolling basis and will likely select 2 to 3 fellows per year."
+    },
+    {
+     "type": "fact",
+     "text": "The fellowship supports open source creators and projects with real world adoption making significant improvements to an existing project."
+    },
+    {
+     "type": "fact",
+     "text": "The stated goal is to cover reasonable living expenses for 6 to 12 months, with no equity taken and no company or entity required."
+    },
+    {
+     "type": "fact",
+     "text": "Sequoia leaves ownership of your code with you and expects no influence over your roadmap."
+    },
+    {
+     "type": "assumption",
+     "text": "Your open source AI project already has real world adoption you can show with users, not stars alone."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you can complete the Exploit step this year by winning one of the 2 to 3 Sequoia fellowship places for your open source AI project."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Sequoia takes fellowship applications on a rolling basis and will likely select 2 to 3 fellows per year.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sequoia Open Source Fellowship page"
+    },
+    {
+     "claim": "The fellowship supports open source creators and projects with real world adoption making significant improvements to an existing project.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sequoia Open Source Fellowship page"
+    },
+    {
+     "claim": "The stated goal is to cover reasonable living expenses for 6 to 12 months, with no equity taken and no company or entity required.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sequoia Open Source Fellowship page"
+    },
+    {
+     "claim": "Sequoia leaves ownership of your code with you and expects no influence over your roadmap.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sequoia Open Source Fellowship page"
+    },
+    {
+     "claim": "Your open source AI project already has real world adoption you can show with users, not stars alone.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you can complete the Exploit step this year by winning one of the 2 to 3 Sequoia fellowship places for your open source AI project.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Sequoia Open Source Fellowship page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
