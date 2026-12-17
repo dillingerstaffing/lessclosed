@@ -4604,7 +4604,16 @@
     "Health": "You write one short comment today and stop at the December 18 deadline. You keep your evenings after you send it.",
     "Moral": "You show that a fully open model anyone can audit is safer to test than a black box model no one can inspect. You defend creating, using, and distributing open source AI with measured evidence."
    },
-   "links": [],
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
    "sourced_from": "NIST CSRC draft page",
    "claims": [
     {
@@ -5431,7 +5440,16 @@
     "label": "NIST framework page"
    },
    "url": "mailto:siframework@nist.gov",
-   "links": [],
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
    "question_type": "warning",
    "hypotheses": [
     "The final framework stays voluntary and proportionate for open model builders.",
@@ -6500,7 +6518,16 @@
     "label": "NIST comment notice"
    },
    "url": "mailto:SP-2400-801@nist.gov",
-   "links": [],
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
    "question_type": "warning",
    "hypotheses": [
     "The final practices name reproducibility and published artifacts, and stay voluntary guidance.",
@@ -7800,7 +7827,16 @@
     "label": "DFS industry letter"
    },
    "url": "mailto:innovation@dfs.ny.gov",
-   "links": [],
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
    "question_type": "warning",
    "hypotheses": [
     "DFS writes supervisory expectations that judge controls and auditability, and open agents pass on evidence.",
@@ -23642,6 +23678,677 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {}
+  },
+  {
+   "date": "2026-12-17",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "title": "Ask your senators to pass the Open Source AI Leadership Act with its no-ban protection for open models kept",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "review": "Not yet reviewed",
+   "featured": true,
+   "why": "Senator Tom Cotton introduced the Open Source AI Leadership Act on December 10, 2026. The bill is the Senate companion to H.R. 10152. The bill tells the Secretary of Commerce to support adoption of open models made by United States persons. The bill also tells the Secretary to publish risks of foreign adversary models. Section 4 says nothing in the bill lets the Secretary ban, restrict, or make unavailable an open model. Section 5 counts a model as open when its weights are publicly released, or when an open license permits use, modification, and redistribution of source code and weights. You read the campaign at osaidefense.org. You join the OSAIDefense forum. You contact your senators through osaidefense.org and ask them to pass the bill only with Section 4 kept word for word.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass the bill with Section 4 kept.",
+   "confidence": "high, based on the sponsor bill text for Sections 2, 4, and 5 and the sponsor release dated December 10, 2026 for the companion status",
+   "impacts": {
+    "Financial": "You gain federal support for adoption of open models you can download and sell work on. You keep Section 4 as a shield against a ban on the models your business runs.",
+    "Social": "You contact the Senate beside builders who want open models to stay downloadable. You build a bridging tie to teams working on the House companion bill.",
+    "Health": "You send one message today and settle your position in one sitting. You keep your evenings free from bill news while the Senate reads the text.",
+    "Moral": "You defend the right to download and distribute open models in plain words. You ask lawmakers to support open models without giving any official power to ban them."
+   },
+   "sourced_from": "Open Source AI Leadership Act sponsor bill text and sponsor release",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf",
+    "label": "bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#open-source-ai-leadership-act",
+   "question_type": "estimative",
+   "hypotheses": [
+    "The Senate passes the bill with Section 4 kept, and federal adoption support flows to open models.",
+    "The bill lapses with the Congress on January 3, 2027, or amended text weakens Section 4."
+   ],
+   "diagnostic_evidence": "A Senate vote keeping Section 4 supports the first hypothesis. Amended text dropping Section 4 supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, sell, or use open models made by United States persons.",
+     "test": "You name one open model you use for work before you write.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Senate committee markup scheduled",
+    "Amendments keep Section 4 word for word",
+    "The bill lapses on January 3, 2027"
+   ],
+   "reroute_if": "Amended text weakens Section 4: stay Ensure and ask senators to restore it. The bill passes with Section 4 kept: move to Share and send the clause to builders in other countries. The bill lapses: move to Ignore until sponsors reintroduce it.",
+   "scripts": {
+    "Your senators": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. The Open Source AI Leadership Act supports adoption of open models made by United States persons. Section 4 says nothing in the bill lets the Secretary of Commerce ban, restrict, or make unavailable an open model. Please pass the bill only with Section 4 kept word for word. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run. This bill supports American open models and says no official may ban them. Please support the bill and keep that protection. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator Tom Cotton introduced the Open Source AI Leadership Act on December 10, 2026 as the Senate companion to H.R. 10152."
+    },
+    {
+     "type": "fact",
+     "text": "Section 4 says nothing in the bill lets the Secretary of Commerce ban, restrict, or make unavailable an open model."
+    },
+    {
+     "type": "fact",
+     "text": "Section 5 counts a model as open when its weights are publicly released, or when an open license permits use, modification, and redistribution of source code and weights."
+    },
+    {
+     "type": "judgment",
+     "text": "Federal adoption support with a no-ban rule helps a small builder sell work on open models."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, sell, or use open models made by United States persons."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass the bill with Section 4 kept."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator Tom Cotton introduced the Open Source AI Leadership Act on December 10, 2026 as the Senate companion to H.R. 10152.",
+     "source": "B",
+     "information": "2",
+     "source_name": "sponsor release dated December 10, 2026"
+    },
+    {
+     "claim": "Section 4 says nothing in the bill lets the Secretary of Commerce ban, restrict, or make unavailable an open model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "sponsor bill text"
+    },
+    {
+     "claim": "Section 5 counts a model as open when its weights are publicly released, or when an open license permits use, modification, and redistribution of source code and weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "sponsor bill text"
+    },
+    {
+     "claim": "Federal adoption support with a no-ban rule helps a small builder sell work on open models.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the sponsor bill text"
+    },
+    {
+     "claim": "You build, sell, or use open models made by United States persons.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass the bill with Section 4 kept.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org campaign page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "title": "Comment by February 16 so NIST deepfake forensics tools stay open for anyone to inspect",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "review": "Not yet reviewed",
+   "why": "NIST published a request for information on December 17, 2026 about forensic practices in deepfake detection. NIST will use replies to build formal guidelines, a voluntary forensic benchmark, a challenge kit, and an evaluation framework. NIST says examiners need granular explanations of manipulations, not a bare real or fake score. You comment that the benchmark, the challenge kit, and the reference detection tools should be open source. A small newsroom, a defense expert, or a person accused with manipulated media can then run and inspect the same tools a large lab uses. You submit your comment at regulations.gov under docket NIST-2026-0232 by 5:00 p.m. Eastern Time on February 16, 2027. NIST will not accept comments for this notice by mail, email, or fax.",
+   "likelihood": "Very likely (about 90%) you can complete the Ensure step this month by filing your comment under docket NIST-2026-0232 at regulations.gov.",
+   "confidence": "high, based on the Federal Register notice dated December 17, 2026 for the docket, the deadline, and the planned guidelines, benchmark, and challenge kit",
+   "impacts": {
+    "Financial": "You gain open detection tools you can run for clients without a closed vendor license. You sell media checks with error rates you can show the client.",
+    "Social": "You file your comment beside newsrooms, examiners, and builders who need inspectable tools. You build a bridging tie to people who test media claims in public.",
+    "Health": "You write one comment in one sitting and settle your position early. You keep a private open tool ready for checking media sent to you.",
+    "Moral": "You defend open inspection when manipulated media can accuse a person. You ask NIST to publish tools everyone can examine, not scores no one can question."
+   },
+   "sourced_from": "Federal Register notice, FR Doc. 2026-25733",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25733.htm",
+    "label": "Federal Register notice"
+   },
+   "url": "https://www.regulations.gov",
+   "question_type": "warning",
+   "hypotheses": [
+    "NIST publishes the benchmark, challenge kit, and reference tools as open source anyone can inspect.",
+    "The guidelines point examiners to closed vendor tools with bare real or fake scores."
+   ],
+   "diagnostic_evidence": "Draft guidelines naming open source reference tools support the first hypothesis. Draft guidelines naming only closed vendor tools support the second.",
+   "assumptions": [
+    {
+     "text": "You check media, build detection tools, or could face a manipulated media claim.",
+     "test": "You name one media check you would run with an open tool before you comment.",
+     "review_date": "2027-02-16"
+    }
+   ],
+   "indicators": [
+    "NIST posts comments under docket NIST-2026-0232",
+    "Draft guidelines name open source tools",
+    "The challenge kit ships with source code"
+   ],
+   "reroute_if": "NIST publishes open tools: move to Exploit and sell media checks you run yourself. NIST points only to closed tools: stay Ensure and comment again on the draft guidelines. The comment period closes with no draft: move to Ignore until NIST publishes one.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NIST published the deepfake forensics request for information on December 17, 2026, with comments due by 5:00 p.m. Eastern Time on February 16, 2027 under docket NIST-2026-0232."
+    },
+    {
+     "type": "fact",
+     "text": "NIST will use replies to build formal guidelines, a voluntary forensic benchmark, a challenge kit, and an evaluation framework."
+    },
+    {
+     "type": "fact",
+     "text": "NIST says examiners need granular explanations of manipulations, not a bare real or fake score."
+    },
+    {
+     "type": "judgment",
+     "text": "Open source reference tools let a small builder run the same media checks a large lab runs."
+    },
+    {
+     "type": "assumption",
+     "text": "You check media, build detection tools, or could face a manipulated media claim."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ensure step this month by filing your comment under docket NIST-2026-0232 at regulations.gov."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NIST published the deepfake forensics request for information on December 17, 2026, with comments due by 5:00 p.m. Eastern Time on February 16, 2027 under docket NIST-2026-0232.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Federal Register notice, FR Doc. 2026-25733"
+    },
+    {
+     "claim": "NIST will use replies to build formal guidelines, a voluntary forensic benchmark, a challenge kit, and an evaluation framework.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Federal Register notice, FR Doc. 2026-25733"
+    },
+    {
+     "claim": "NIST says examiners need granular explanations of manipulations, not a bare real or fake score.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Federal Register notice, FR Doc. 2026-25733"
+    },
+    {
+     "claim": "Open source reference tools let a small builder run the same media checks a large lab runs.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Federal Register notice"
+    },
+    {
+     "claim": "You check media, build detection tools, or could face a manipulated media claim.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ensure step this month by filing your comment under docket NIST-2026-0232 at regulations.gov.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Federal Register notice"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Retrain the SmolSwarm recipe on a client's checkable tasks and sell the four-agent team setup",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "Hugging Face fine-tuned Qwen3.5-9B so four copies of SmolSwarm-9B collaborate on a shared message board and check each other's work with code. Four SmolSwarm-9B agents score 76.0 percent on AoPS-400, up from 67.7 percent for four base agents, on the model card. The fine-tune layer is fully open: the weights, the FineSwarms-Math training data, and the data generation, filtering, training, and evaluation code all ship. The base model pretraining data and recipe do not ship, so SmolSwarm-9B is open weights, not fully open source you can rebuild from scratch. The card warns training and evaluation cover competition math only. You rerun the published recipe on a client's own verifiable tasks, such as invoice arithmetic checks or code with unit tests. You sell a measured pilot on the client's tasks to a tutoring company or a software QA team, and you report the score before you promise more. The license is Apache 2.0.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by running the published recipe on one checkable task set and measuring the team score.",
+   "confidence": "medium, based on the SmolSwarm-9B model card for the team scores, the open recipe, the math-only limit, and the Apache 2.0 license",
+   "impacts": {
+    "Financial": "You sell a measured four-agent pilot to a tutoring company or a software QA team. You keep the recipe and the setup, so you run the same pilot for the next client.",
+    "Social": "You show your measured team scores to builders who run agent harnesses. You build a bonding tie with peers who check each other's work in public.",
+    "Health": "You run the pilot on your own machine and keep client tasks private. You finish one bounded test instead of chasing a general assistant promise.",
+    "Moral": "You sell only the score you measured on the client own tasks. You tell the client plainly that the base model is open weights, not fully open source."
+   },
+   "sourced_from": "SmolSwarm-9B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+    "label": "model card"
+   },
+   "url": "https://github.com/huggingface/smol-swarm",
+   "question_type": "estimative",
+   "hypotheses": [
+    "The recipe carries to your client checkable tasks, and the four-agent team beats one agent on the client's own score.",
+    "The recipe stays math-only in practice, and the team gain vanishes outside competition math."
+   ],
+   "diagnostic_evidence": "A pilot score on a client's tasks above the single-agent score supports the first hypothesis. A pilot score at or below the single-agent score supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one tutoring company or software QA team with checkable tasks.",
+     "test": "You name the client and the task set before you retrain.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your pilot team score on a client's tasks",
+    "A client pays for the pilot setup",
+    "Hugging Face publishes a non-math SmolSwarm recipe"
+   ],
+   "reroute_if": "The pilot beats one agent on a client's tasks: stay Exploit and sell the setup to the next client. The gain vanishes outside math: move to Ignore and stop selling the team setup. A fully open source base recipe ships: move to Share and send it to builders who need a rebuildable stack.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Four SmolSwarm-9B agents score 76.0 percent on AoPS-400, up from 67.7 percent for four base agents, on the model card."
+    },
+    {
+     "type": "fact",
+     "text": "The weights, training data, and data generation, filtering, training, and evaluation code ship, and the license is Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "Training and evaluation cover competition math only, and the base model pretraining data and recipe do not ship."
+    },
+    {
+     "type": "judgment",
+     "text": "A measured pilot on client checkable tasks is a sellable service for a tutoring company or a software QA team."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one tutoring company or software QA team with checkable tasks."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by running the published recipe on one checkable task set and measuring the team score."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Four SmolSwarm-9B agents score 76.0 percent on AoPS-400, up from 67.7 percent for four base agents, on the model card.",
+     "source": "B",
+     "information": "2",
+     "source_name": "SmolSwarm-9B model card"
+    },
+    {
+     "claim": "The weights, training data, and data generation, filtering, training, and evaluation code ship, and the license is Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SmolSwarm-9B model card"
+    },
+    {
+     "claim": "Training and evaluation cover competition math only, and the base model pretraining data and recipe do not ship.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SmolSwarm-9B model card"
+    },
+    {
+     "claim": "A measured pilot on client checkable tasks is a sellable service for a tutoring company or a software QA team.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SmolSwarm-9B model card"
+    },
+    {
+     "claim": "You can reach one tutoring company or software QA team with checkable tasks.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by running the published recipe on one checkable task set and measuring the team score.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SmolSwarm-9B model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Do not build a paid product on FLUNG 8B weights: the single-GPU flow model is noncommercial research only",
+   "decision": "Ignore",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "Black Forest Labs released FLUNG 8B, a 7.9B language flow transformer that drafts 128 tokens at once and runs on a single GPU. That shape makes it look ideal for a paid fast-drafting tool. The license bars that use. The model card says the weights and code ship under CC BY-NC 4.0 as a research artifact. The card says the model is not intended for commercial use or production deployment, and it lists both out of scope. No training data ships with the model, so you cannot rebuild it either. You read the license before you download FLUNG 8B for any paid work. You build your paid product on a fully open source model instead.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by reading the license on the model card and choosing a fully open source model for paid work.",
+   "confidence": "high, based on the FLUNG 8B model card for the CC BY-NC 4.0 license, the out-of-scope list, and the missing training data",
+   "impacts": {
+    "Financial": "You keep your paid product on weights you may legally sell. You save the rebuild cost you would pay after a client launch on barred weights.",
+    "Social": "You warn one peer builder before they prototype a client product on FLUNG 8B. You build a bonding tie with builders who read licenses first.",
+    "Health": "You settle the model choice in one short license read today. You keep your evenings free from a forced rebuild later.",
+    "Moral": "You respect the terms the publisher set for research weights. You defend open source by choosing models whose terms let everyone build."
+   },
+   "sourced_from": "FLUNG 8B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/black-forest-labs/flung-8b",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "question_type": "warning",
+   "hypotheses": [
+    "Black Forest Labs keeps FLUNG 8B noncommercial, and paid use stays barred.",
+    "Black Forest Labs releases a commercial or fully open source edition you may sell."
+   ],
+   "diagnostic_evidence": "A new license file permitting commercial use supports the second hypothesis. The CC BY-NC 4.0 card standing unchanged supports the first.",
+   "assumptions": [
+    {
+     "text": "You sell, or plan to sell, a product that drafts text fast on one GPU.",
+     "test": "You name the paid product before you download any weights.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The FLUNG license file changes",
+    "A commercial FLUNG edition ships",
+    "A fully open source flow model ships"
+   ],
+   "reroute_if": "A commercial or fully open source edition ships: move to Exploit and build the paid drafting tool on it. The noncommercial terms stand: stay Ignore and build on a fully open source model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "FLUNG 8B is a 7.9B language flow transformer that drafts 128 tokens at once and runs on a single GPU."
+    },
+    {
+     "type": "fact",
+     "text": "The weights and code ship under CC BY-NC 4.0, and the card lists commercial use and production deployment out of scope."
+    },
+    {
+     "type": "fact",
+     "text": "No training data ships with the model."
+    },
+    {
+     "type": "judgment",
+     "text": "A paid product built on FLUNG 8B would need a rebuild before you could legally sell it."
+    },
+    {
+     "type": "assumption",
+     "text": "You sell, or plan to sell, a product that drafts text fast on one GPU."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by reading the license on the model card and choosing a fully open source model for paid work."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "FLUNG 8B is a 7.9B language flow transformer that drafts 128 tokens at once and runs on a single GPU.",
+     "source": "B",
+     "information": "2",
+     "source_name": "FLUNG 8B model card"
+    },
+    {
+     "claim": "The weights and code ship under CC BY-NC 4.0, and the card lists commercial use and production deployment out of scope.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FLUNG 8B model card"
+    },
+    {
+     "claim": "No training data ships with the model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "FLUNG 8B model card"
+    },
+    {
+     "claim": "A paid product built on FLUNG 8B would need a rebuild before you could legally sell it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the FLUNG 8B model card"
+    },
+    {
+     "claim": "You sell, or plan to sell, a product that drafts text fast on one GPU.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by reading the license on the model card and choosing a fully open source model for paid work.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the FLUNG 8B model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Build a robot safety risk model with open source tools by January 31 for a $5,000 first prize from AMD and Zindi",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 5000
+   },
+   "why": "AMD and Zindi run a challenge where you predict contact risk from simulated robot sensor data. The prize pool is $10,000 cash: $5,000 for first place, $3,000 for second, and $2,000 for third. The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone. Prize eligibility also requires the free ROCm Certified Associate certification, AMD hardware or software such as ROCm in your solution, and registration on Zindi. AMD lists Phase One through February 14, 2027, and the same page says Phase 1 submissions close January 31, 2027, so you submit by January 31 to be safe. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable safety work in a separate open project. Eligible participants can also apply for $100 in AMD Developer Cloud credits, which is credits, not cash.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by registering on Zindi, finishing the free ROCm certification, and filing a first submission.",
+   "confidence": "high, based on the AMD challenge page for prizes, dates, and eligibility and the Zindi rules for open source tools and copyright assignment",
+   "impacts": {
+    "Financial": "You compete for a $5,000 cash first prize with open source tools only. You keep a reusable robot safety skill you can sell to automation teams after the challenge.",
+    "Social": "You join a worldwide field of robot safety builders on Zindi. You build a bridging tie to teams working on physical AI with open tools.",
+    "Health": "You work in simulation, so you test risky robot encounters without standing beside a real robot. You finish the free certification in bounded sittings.",
+    "Moral": "You build safety predictions with tools anyone can inspect. You read the copyright assignment rule before you enter, so you give only what you choose to give."
+   },
+   "sourced_from": "AMD challenge page and Zindi challenge rules",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.amd.com/en/blogs/2026/introducing-the-amd-global-physical-ai-behavioral-safety-challen.html",
+    "label": "AMD challenge page"
+   },
+   "url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your open source risk model scores well enough to reach the top 40 and Phase Two.",
+    "The field scores higher, and you keep the certification and the reusable safety skill without a prize."
+   ],
+   "diagnostic_evidence": "A public leaderboard score near the top 40 supports the first hypothesis. A score far below the top 40 after steady submissions supports the second.",
+   "assumptions": [
+    {
+     "text": "You can train a small risk model on simulated sensor data with open source tools.",
+     "test": "You file one baseline submission before you commit more time.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your public leaderboard rank",
+    "Zindi confirms the Phase One closing date",
+    "You finish the ROCm Certified Associate certification"
+   ],
+   "reroute_if": "You reach the top 40: stay Exploit and build the Phase Two closed-loop entry. Your score stalls far below the top 40: move to Share and publish your open approach for other builders. The rules drop the open source tool requirement: move to Ignore and keep your safety work in your own open project.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The prize pool is $10,000 cash, with $5,000 for first place, $3,000 for second, and $2,000 for third."
+    },
+    {
+     "type": "fact",
+     "text": "The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone."
+    },
+    {
+     "type": "fact",
+     "text": "AMD lists Phase One through February 14, 2027 and also says Phase 1 submissions close January 31, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Winners assign copyright in the winning solution code to Zindi."
+    },
+    {
+     "type": "assumption",
+     "text": "You can train a small risk model on simulated sensor data with open source tools."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month by registering on Zindi, finishing the free ROCm certification, and filing a first submission."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The prize pool is $10,000 cash, with $5,000 for first place, $3,000 for second, and $2,000 for third.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AMD challenge page"
+    },
+    {
+     "claim": "The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Zindi challenge rules"
+    },
+    {
+     "claim": "AMD lists Phase One through February 14, 2027 and also says Phase 1 submissions close January 31, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "AMD challenge page"
+    },
+    {
+     "claim": "Winners assign copyright in the winning solution code to Zindi.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Zindi challenge rules"
+    },
+    {
+     "claim": "You can train a small risk model on simulated sensor data with open source tools.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month by registering on Zindi, finishing the free ROCm certification, and filing a first submission.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the AMD challenge page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Send this Wikimedia Rapid Fund call to a Wikipedia community member by February 1: $500 to $5,000 for a small open software project",
+   "decision": "Share",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The Wikimedia Foundation Rapid Fund pays $500 to $5,000 as a grant for named project work over 1 to 12 months. Small-scale software development projects qualify. Works must be published under ethical, open access agreements, so a funded tool stays open by rule. An applicant must be a Wikimedia community member, or the team must involve relevant community members. Cycle 4 applications close February 1, 2027. You send this call to a Wikipedia community member who could lead a small open tool for editors, such as a citation checker built on a fully open model. You offer to join as the builder. Registration on the grantee portal can take two working days, so your contact registers early.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step this week by sending the call to one Wikipedia community member and offering to join as the builder.",
+   "confidence": "high, based on the Wikimedia Rapid Funds page for the grant range, the open access rule, the community member rule, and the February 1, 2027 deadline",
+   "impacts": {
+    "Financial": "You help a community member win up to $5,000 in grant money for named open software work. You gain a paid builder role on the project if the team hires you.",
+    "Social": "You connect your building skill to a Wikipedia community that needs open tools. You build a bridging tie between open model builders and editors.",
+    "Health": "You send one message this week and let the community member lead the application. You keep your own evenings free while the fund reviews the proposal.",
+    "Moral": "You route grant money toward software that stays open by rule. You help editors get a tool they can inspect, run, and share."
+   },
+   "sourced_from": "Wikimedia Rapid Funds page",
+   "evidence": {
+    "primary": true,
+    "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+    "label": "Rapid Funds page"
+   },
+   "url": "https://wmf.fluxx.io/",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your contact applies by February 1, 2027 and wins grant money for a small open tool.",
+    "No community member takes the lead, and the cycle closes without an application from your circle."
+   ],
+   "diagnostic_evidence": "A submitted application naming your contact supports the first hypothesis. Silence from every contact by late January supports the second.",
+   "assumptions": [
+    {
+     "text": "You know, or can reach, one Wikipedia community member with a small open tool idea.",
+     "test": "You name the person before you send the call.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "indicators": [
+    "Your contact registers on the grantee portal",
+    "An application is submitted by February 1, 2027",
+    "The fund announces Cycle 4 decisions"
+   ],
+   "reroute_if": "Your contact wins the grant: move to Exploit and build the open tool with the team. No contact applies: move to Ignore until the next cycle opens. The fund drops the open access rule: move to Ignore and stop sending the call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Rapid Fund pays $500 to $5,000 as a grant for named project work over 1 to 12 months, and small-scale software development projects qualify."
+    },
+    {
+     "type": "fact",
+     "text": "Works must be published under ethical, open access agreements."
+    },
+    {
+     "type": "fact",
+     "text": "An applicant must be a Wikimedia community member, or the team must involve relevant community members, and Cycle 4 closes February 1, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "A citation checker built on a fully open model fits the small open software project the fund describes."
+    },
+    {
+     "type": "assumption",
+     "text": "You know, or can reach, one Wikipedia community member with a small open tool idea."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Share step this week by sending the call to one Wikipedia community member and offering to join as the builder."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Rapid Fund pays $500 to $5,000 as a grant for named project work over 1 to 12 months, and small-scale software development projects qualify.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Wikimedia Rapid Funds page"
+    },
+    {
+     "claim": "Works must be published under ethical, open access agreements.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Wikimedia Rapid Funds page"
+    },
+    {
+     "claim": "An applicant must be a Wikimedia community member, or the team must involve relevant community members, and Cycle 4 closes February 1, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Wikimedia Rapid Funds page"
+    },
+    {
+     "claim": "A citation checker built on a fully open model fits the small open software project the fund describes.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Wikimedia Rapid Funds page"
+    },
+    {
+     "claim": "You know, or can reach, one Wikipedia community member with a small open tool idea.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Share step this week by sending the call to one Wikipedia community member and offering to join as the builder.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Wikimedia Rapid Funds page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
