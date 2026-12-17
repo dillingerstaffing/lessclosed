@@ -22614,6 +22614,442 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {}
+  },
+  {
+   "title": "Run NVIDIA Halos Safety Reasoner on one workstation GPU and sell driving simulation rollout review",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "NVIDIA released Halos Safety Reasoner on December 7, 2026. The 9.4 billion parameter model reviews recorded driving simulation rollouts. The model judges whether the ego vehicle caused a collision. The model judges whether the ego vehicle left the road. The model cites the observations a reviewer can inspect. NVIDIA states the model is ready for commercial or non-commercial use. NVIDIA distributes the full fine-tuned weights under OpenMDW-1.1. NVIDIA licenses the two example scripts under Apache-2.0. NVIDIA tested the model on an H100 and on a 48 GB RTX A6000 desktop card. NVIDIA describes the training data on the model card and does not offer the training data as a download, so the model is open weights, not fully open source. You download the weights, run the bundled example on one workstation GPU, and sell rollout review to a simulation team that keeps its clips on its own machine.",
+   "likelihood": "Likely (about 70%) you can download the weights and run the bundled example today on a workstation or rented GPU with 48 GB or more of memory.",
+   "confidence": "medium, based on the NVIDIA model card for the license, the commercial use statement, and the tested hardware, with your GPU access untested",
+   "impacts": {
+    "Financial": "You sell rollout review as a fixed fee setup and keep the fee. You reuse the same setup for the next simulation team.",
+    "Social": "You show simulation engineers a review report with cited evidence. You build bridging ties with teams that run their own models.",
+    "Health": "You run the review offline in one sitting at your desk. You keep your evening free from a hosted queue.",
+    "Moral": "You defend using and distributing open weights by shipping a tool a client owns. You keep client clips on the client machine."
+   },
+   "sourced_from": "NVIDIA Halos Safety Reasoner model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+    "label": "NVIDIA model card"
+   },
+   "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A simulation team pays you to set up rollout review on its own machine.",
+    "No team pays yet, and your working demo still proves you can run the model for the next buyer."
+   ],
+   "diagnostic_evidence": "A paid setup or a signed pilot supports the first hypothesis. A demo with no buyer after direct outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one driving simulation team with rollout clips to review.",
+     "test": "You show the example report to one such team and count replies.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A simulation team asks for a pilot",
+    "NVIDIA publishes the training data as a download",
+    "NVIDIA changes the weight license"
+   ],
+   "reroute_if": "NVIDIA publishes the training data and recipe: retag open source and keep Exploit. The license stops commercial use: move to Ignore. A team signs a pilot: stay Exploit and deliver.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA released Halos Safety Reasoner on December 7, 2026, and NVIDIA states the model is ready for commercial or non-commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "NVIDIA distributes the full fine-tuned weights under OpenMDW-1.1 and licenses the two example scripts under Apache-2.0."
+    },
+    {
+     "type": "fact",
+     "text": "NVIDIA tested the model on an H100 and on a 48 GB RTX A6000 desktop card."
+    },
+    {
+     "type": "fact",
+     "text": "The model judges whether the ego vehicle caused a collision and whether the ego vehicle left the road, and the model cites observations a reviewer can inspect."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one driving simulation team with rollout clips to review."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can download the weights and run the bundled example today on a workstation or rented GPU with 48 GB or more of memory."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA released Halos Safety Reasoner on December 7, 2026, and NVIDIA states the model is ready for commercial or non-commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Halos Safety Reasoner model card"
+    },
+    {
+     "claim": "NVIDIA distributes the full fine-tuned weights under OpenMDW-1.1 and licenses the two example scripts under Apache-2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Halos Safety Reasoner model card"
+    },
+    {
+     "claim": "NVIDIA tested the model on an H100 and on a 48 GB RTX A6000 desktop card.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Halos Safety Reasoner model card"
+    },
+    {
+     "claim": "The model judges whether the ego vehicle caused a collision and whether the ego vehicle left the road, and the model cites observations a reviewer can inspect.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Halos Safety Reasoner model card"
+    },
+    {
+     "claim": "You can reach one driving simulation team with rollout clips to review.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can download the weights and run the bundled example today on a workstation or rented GPU with 48 GB or more of memory.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Halos Safety Reasoner model card"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Do not build a hosted voice agent product on Fish Audio Realtime1-Mini-Thinker weights: hosted services need a separate written license",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Fish Audio publishes Realtime1-Mini-Thinker as open weights. The model takes speech in and gives text or tool calls out. The repository holds no speech output weights and no turn detector. Standard transformers cannot load the checkpoint, so you need custom FishOmniModel code to run the weights. Fish Audio licenses the model under the Fish Audio Community License Agreement Version 1.1. Research, non-commercial use, and commercial use below 500,000 dollars in annual gross revenue are free of charge. Hosted services require a separate written license from Fish Audio. Commercial use at or above the revenue threshold also requires a separate written license. You skip the hosted product and put your build time into a voice stack you can sell without asking permission.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by choosing a different voice stack for any hosted product.",
+   "confidence": "high, based on the Fish Audio model card license section and the serving notes on the same card",
+   "impacts": {
+    "Financial": "You keep your build budget for a voice stack you can charge for. You avoid a license negotiation before your first hosted sale.",
+    "Social": "You warn one builder about the hosted service term before that builder ships. You build bridging ties with builders who read licenses closely.",
+    "Health": "You make the call in one short sitting and close the tab. You keep your evening free from license worry.",
+    "Moral": "You defend distributing open source AI by refusing to call conditional weights free. You keep faith with buyers who need terms they can rely on."
+   },
+   "sourced_from": "Fish Audio Realtime1-Mini-Thinker model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+    "label": "Fish Audio model card"
+   },
+   "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+   "question_type": "warning",
+   "hypotheses": [
+    "Fish Audio keeps the hosted service term, and builders who skip the weights keep full freedom to sell.",
+    "Fish Audio drops the hosted service term, and the weights become a normal commercial input."
+   ],
+   "diagnostic_evidence": "A revised license with no hosted service term supports the second hypothesis. The current license text supports the first.",
+   "assumptions": [
+    {
+     "text": "You planned a hosted voice product, so the hosted service term reaches your plan.",
+     "test": "You name the product shape in one line and check the term against that shape.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Fish Audio revises the community license",
+    "Fish Audio publishes speech output weights in the same repository",
+    "Standard transformers loads the checkpoint"
+   ],
+   "reroute_if": "Fish Audio drops the hosted service term: move to Exploit and test the stack. The term stays: stay Ignore for hosted products.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fish Audio licenses Realtime1-Mini-Thinker under the Fish Audio Community License Agreement Version 1.1."
+    },
+    {
+     "type": "fact",
+     "text": "Hosted services and commercial use at or above 500,000 dollars in annual gross revenue require a separate written license from Fish Audio."
+    },
+    {
+     "type": "fact",
+     "text": "The repository holds only the speech in, text and tool call out reasoning model, with no speech synthesis and no turn detection."
+    },
+    {
+     "type": "fact",
+     "text": "Standard transformers cannot load the checkpoint, so running the weights requires custom FishOmniModel code."
+    },
+    {
+     "type": "assumption",
+     "text": "You planned a hosted voice product, so the hosted service term reaches your plan."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by choosing a different voice stack for any hosted product."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fish Audio licenses Realtime1-Mini-Thinker under the Fish Audio Community License Agreement Version 1.1.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Fish Audio Realtime1-Mini-Thinker model card"
+    },
+    {
+     "claim": "Hosted services and commercial use at or above 500,000 dollars in annual gross revenue require a separate written license from Fish Audio.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Fish Audio Realtime1-Mini-Thinker model card"
+    },
+    {
+     "claim": "The repository holds only the speech in, text and tool call out reasoning model, with no speech synthesis and no turn detection.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Fish Audio Realtime1-Mini-Thinker model card"
+    },
+    {
+     "claim": "Standard transformers cannot load the checkpoint, so running the weights requires custom FishOmniModel code.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Fish Audio Realtime1-Mini-Thinker model card"
+    },
+    {
+     "claim": "You planned a hosted voice product, so the hosted service term reaches your plan.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by choosing a different voice stack for any hosted product.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Fish Audio Realtime1-Mini-Thinker model card"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
+  },
+  {
+   "title": "Apply by January 15 for up to $250,000 a year from NIH to build open access curation tools for biomedical data",
+   "decision": "Exploit",
+   "openness": "open source",
+   "why": "The National Library of Medicine funds computational curation at scale for biomedical research assets under PAR-25-131. New applications are due January 15, 2027, by 5:00 PM local time of the applicant organization. Application budgets are limited to 250,000 dollars in direct costs per year. The maximum project period is 4 years. Projects that do not produce open access datasets or tools are non-responsive and NIH will not review them. Applicants may extend existing open-source tools and pipelines. Awardees must widely disseminate the results of their research, including software. You apply through ASSIST, Grants.gov Workspace, or an institutional system to system solution. You start registrations first if your organization lacks them, because a late registration can close this cycle for you.",
+   "likelihood": "Unlikely (about 30%) you can submit a complete application by January 15, 2027, unless your organization already holds the required registrations.",
+   "confidence": "medium, based on the NIH funding opportunity page for the deadline, the budget limit, and the open access requirement, with your registration state unknown",
+   "impacts": {
+    "Financial": "You win grant money for named open tooling work and pay yourself for that work. You keep a funded open source project on your record for the next application.",
+    "Social": "You meet biomedical data teams who need curation tools. You build bridging ties with researchers who publish open datasets.",
+    "Health": "You work on the application in planned sittings during the day. You keep your sleep by starting registrations now instead of at the deadline.",
+    "Moral": "You defend creating and distributing open source AI by building tools anyone can reuse. You publish the software so other teams can check your work."
+   },
+   "sourced_from": "NIH PAR-25-131 funding opportunity page",
+   "evidence": {
+    "primary": true,
+    "url": "https://grants.nih.gov/grants/guide/pa-files/par-25-131.html",
+    "label": "NIH funding opportunity"
+   },
+   "url": "https://grants.nih.gov/grants/guide/pa-files/par-25-131.html",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your organization holds the registrations and you submit a responsive application by January 15, 2027.",
+    "Registrations or scope stop this cycle, and your draft still serves the next due date in the same opportunity."
+   ],
+   "diagnostic_evidence": "A submitted application confirmation supports the first hypothesis. A missing registration on January 15 supports the second.",
+   "assumptions": [
+    {
+     "text": "Your organization can complete the required registrations before January 15, 2027.",
+     "test": "You check each registration status this week and write the dates down.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "NIH changes the January 15, 2027 due date",
+    "Your registrations clear",
+    "NIH posts a notice changing the open access requirement"
+   ],
+   "reroute_if": "Registrations cannot clear in time: move to Share and send the call to a registered team. You submit: stay Exploit and track review. NIH drops the open access requirement: recheck the goal fit before you apply.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "New applications under PAR-25-131 are due January 15, 2027, by 5:00 PM local time of the applicant organization."
+    },
+    {
+     "type": "fact",
+     "text": "Application budgets are limited to 250,000 dollars in direct costs per year and the maximum project period is 4 years."
+    },
+    {
+     "type": "fact",
+     "text": "Projects that do not produce open access datasets or tools are non-responsive and NIH will not review them."
+    },
+    {
+     "type": "fact",
+     "text": "Applicants may extend existing open-source tools, and awardees must widely disseminate the results of their research, including software."
+    },
+    {
+     "type": "assumption",
+     "text": "Your organization can complete the required registrations before January 15, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can submit a complete application by January 15, 2027, unless your organization already holds the required registrations."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "New applications under PAR-25-131 are due January 15, 2027, by 5:00 PM local time of the applicant organization.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH PAR-25-131 funding opportunity page"
+    },
+    {
+     "claim": "Application budgets are limited to 250,000 dollars in direct costs per year and the maximum project period is 4 years.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH PAR-25-131 funding opportunity page"
+    },
+    {
+     "claim": "Projects that do not produce open access datasets or tools are non-responsive and NIH will not review them.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH PAR-25-131 funding opportunity page"
+    },
+    {
+     "claim": "Applicants may extend existing open-source tools, and awardees must widely disseminate the results of their research, including software.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NIH PAR-25-131 funding opportunity page"
+    },
+    {
+     "claim": "Your organization can complete the required registrations before January 15, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can submit a complete application by January 15, 2027, unless your organization already holds the required registrations.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIH PAR-25-131 funding opportunity page"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "money": {
+    "kind": "grant",
+    "amount_usd": 250000
+   }
+  },
+  {
+   "title": "Send the Nebius PhD Fellowship to a PhD student by January 15: up to $120,000 for open post-training and inference work",
+   "decision": "Share",
+   "openness": "both",
+   "why": "Nebius offers a PhD Fellowship of up to 120,000 dollars per award, internship included. Applications are due January 15, and the fellowship period runs September 2027 to May 2028. Applicants must be full-time PhD students at an accredited university, starting in the second year or later. Fellows complete a mandatory 3-month internship, remote or in the Bay Area. Nebius names inference optimization, post-training, agentic systems, confidential AI computing, and agent security as research areas. Nebius states work that makes post-training pipelines more reproducible and open is especially valued. Nebius states no open source release mandate on the program page, so you present the fellowship as funding that values open work, never as a promise of open releases. You send the program page to one PhD student whose work keeps models runnable by others.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student.",
+   "confidence": "medium, based on the Nebius program page for the amount, the deadline, and the eligibility rules, with the January 15 year read from the September 2027 fellowship start on the same page",
+   "impacts": {
+    "Financial": "You help one PhD student reach up to 120,000 dollars in fellowship funding. You keep a named contact in a research lab that works in the open.",
+    "Social": "You build bridging ties with PhD researchers who publish reproducible work. You join the people who route real funding to open builders.",
+    "Health": "You send one message with the program page and finish in one short sitting. You keep your evening free.",
+    "Moral": "You defend creating open source AI by routing funding to a student who values open pipelines. You show open work can win backing without a closed lab."
+   },
+   "sourced_from": "Nebius PhD Fellowship Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://nebius.com/phd-fellowship-program",
+    "label": "Nebius program page"
+   },
+   "url": "https://nebius.com/phd-fellowship-program",
+   "question_type": "estimative",
+   "hypotheses": [
+    "The student you send this to applies by January 15 and wins a fellowship.",
+    "The student does not apply, and your message still puts the program in front of a lab that can use it next cycle."
+   ],
+   "diagnostic_evidence": "A submitted application from the student supports the first hypothesis. A reply saying the student cannot apply supports the second.",
+   "assumptions": [
+    {
+     "text": "You know or can reach one full-time PhD student in the second year or later.",
+     "test": "You send the program page to one such student and count replies.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "The student confirms an application",
+    "Nebius announces the fellows",
+    "Nebius adds an open source release mandate"
+   ],
+   "reroute_if": "The student applies: stay Share and help with the proposal. Nebius adds a release mandate: keep Share and state the stronger open fit. The program closes: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nebius offers up to 120,000 dollars per award, internship included, with applications due January 15 and a fellowship period of September 2027 to May 2028."
+    },
+    {
+     "type": "fact",
+     "text": "Applicants must be full-time PhD students at an accredited university and must complete a mandatory 3-month internship."
+    },
+    {
+     "type": "fact",
+     "text": "Nebius states work that makes post-training pipelines more reproducible and open is especially valued."
+    },
+    {
+     "type": "fact",
+     "text": "Nebius states no open source release mandate on the program page."
+    },
+    {
+     "type": "assumption",
+     "text": "You know or can reach one full-time PhD student in the second year or later."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nebius offers up to 120,000 dollars per award, internship included, with applications due January 15 and a fellowship period of September 2027 to May 2028.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius PhD Fellowship Program page"
+    },
+    {
+     "claim": "Applicants must be full-time PhD students at an accredited university and must complete a mandatory 3-month internship.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius PhD Fellowship Program page"
+    },
+    {
+     "claim": "Nebius states work that makes post-training pipelines more reproducible and open is especially valued.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius PhD Fellowship Program page"
+    },
+    {
+     "claim": "Nebius states no open source release mandate on the program page.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius PhD Fellowship Program page"
+    },
+    {
+     "claim": "You know or can reach one full-time PhD student in the second year or later.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Nebius PhD Fellowship Program page"
+    }
+   ],
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {}
   }
  ],
  "capital_definitions": {
