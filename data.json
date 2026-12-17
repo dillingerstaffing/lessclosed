@@ -16794,6 +16794,511 @@
      "source_name": "Ideogram 4.6 Dev model page"
     }
    ]
+  },
+  {
+   "title": "Run K2 Horizon 7B locally, audit its training record, and sell the private setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "IFM released K2 Horizon as six models from 0.9B to 375B. For every model IFM published intermediate checkpoints, training data or detailed data recipes, mixture compositions, training code, configurations, logs, evaluations, and final weights under Apache 2.0 for models and code. You run the 7B model on your own machine, trace one checkpoint through the published record, and sell that audited private setup to a business that cannot send documents to a closed service. The 7B size runs locally, and the full record is the audit trail a weights-only release cannot give you.",
+   "likelihood": "Likely (about 70%) you can run K2 Horizon 7B locally this week and trace one checkpoint through its published data, code, and logs.",
+   "confidence": "medium, based on the IFM K2 Horizon release post for the artifacts and license, with your hardware and first client untested",
+   "impacts": {
+    "Financial": "You earn setup and support fees from a client that keeps its model and documents on its own machine. You sell the audit trail beside the deployment, not just the chat box.",
+    "Social": "You publish your checkpoint audit where other builders can check it. You build bridging ties with teams choosing rebuildable models over weights-only releases.",
+    "Health": "You keep sensitive client documents on the client machine instead of sending them to a hosted service. You finish one bounded local install and keep your evenings for rest.",
+    "Moral": "You defend the right to create, use, and distribute open source AI by shipping on a model anyone can rebuild. You show the full record instead of asking anyone to trust a label."
+   },
+   "sourced_from": "IFM K2 Horizon release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://ifm.ai/blog/k2/",
+    "label": "IFM K2 Horizon release post"
+   },
+   "url": "https://huggingface.co/IFM/K2-Horizon-7B/blob/main/README.md",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The 7B artifacts are complete enough for you to audit and deploy this week.",
+    "A missing artifact or hardware limit slows your audit, and you fall back to a smaller K2 Horizon size."
+   ],
+   "diagnostic_evidence": "A downloaded checkpoint with matching logs and data recipe supports the first hypothesis. A missing 7B artifact on the model page supports the second.",
+   "assumptions": [
+    {
+     "text": "You have or can rent one GPU that can run a 7B model.",
+     "test": "You load the 7B weights once and run one long document before you pitch a client.",
+     "review_date": "2026-12-24"
+    }
+   ],
+   "indicators": [
+    "The 7B checkpoint, code, and logs download cleanly",
+    "One client accepts a private local setup",
+    "IFM publishes any missing 7B artifact"
+   ],
+   "reroute_if": "The 7B record has a gap you cannot close: move to Share and send the gap to builders repeating the fully open claim. A client signs: stay Exploit and ship the setup. No client after three pitches: move to Ignore for this quarter.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "IFM released six K2 Horizon models with intermediate checkpoints, training data or data recipes, mixture compositions, training code, configurations, logs, evaluations, and final weights."
+    },
+    {
+     "type": "fact",
+     "text": "The models and code carry the Apache 2.0 license, and datasets carry their own licenses such as ODC-BY."
+    },
+    {
+     "type": "judgment",
+     "text": "A private setup on a rebuildable 7B model gives a client a model it can keep, inspect, and move without a closed provider."
+    },
+    {
+     "type": "assumption",
+     "text": "You have or can rent one GPU that can run a 7B model."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run K2 Horizon 7B locally this week and trace one checkpoint through its published data, code, and logs."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "IFM released six K2 Horizon models with intermediate checkpoints, training data or data recipes, mixture compositions, training code, configurations, logs, evaluations, and final weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "IFM K2 Horizon release post"
+    },
+    {
+     "claim": "The models and code carry the Apache 2.0 license, and datasets carry their own licenses such as ODC-BY.",
+     "source": "A",
+     "information": "1",
+     "source_name": "IFM K2 Horizon release post"
+    },
+    {
+     "claim": "A private setup on a rebuildable 7B model gives a client a model it can keep, inspect, and move without a closed provider.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the IFM K2 Horizon release post"
+    },
+    {
+     "claim": "You have or can rent one GPU that can run a 7B model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run K2 Horizon 7B locally this week and trace one checkpoint through its published data, code, and logs.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the IFM K2 Horizon release post"
+    }
+   ]
+  },
+  {
+   "title": "Apply to the Kaggle Benchmark Fund to build an open benchmark for fully open models",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Kaggle and Google DeepMind committed $5 million across 2026 to 2027 for new AI benchmarks, and applications are open now on a rolling basis. The $5 million is the whole fund, not one team award, and Kaggle publishes no per team amount. You apply on the sponsorship track for universities and nonprofits or the partnerships track for companies, with open tasks and open scoring code that put fully open models on the board beside closed ones. Accepted teams also get free inference and compute, and Kaggle maintains the leaderboard as new models release.",
+   "likelihood": "Even chance (about 50%) you can submit a benchmark proposal this month through the track that fits your team.",
+   "confidence": "medium, based on the Kaggle Benchmark Fund post and fund page for the total, tracks, and rolling applications, with your proposal fit untested",
+   "impacts": {
+    "Financial": "You gain grant funding for hiring, data collection, and task creation if Kaggle accepts your team. You spend the fund money on the benchmark instead of your own savings.",
+    "Social": "You work beside Google DeepMind researchers and forward deployed engineers on the evaluation. You build bridging ties across the benchmark and open model communities.",
+    "Health": "You let Kaggle maintain scoring as new models release instead of rerunning leaderboards on unpaid nights. You keep a bounded project scope and your evenings for rest.",
+    "Moral": "You defend open source AI by making its claims checkable in public. You publish tasks and scoring code anyone can rerun instead of asking readers to trust a vendor chart."
+   },
+   "sourced_from": "Kaggle Benchmark Fund post and fund page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.kaggle.com/blog/5m-kaggle-benchmark-fund/",
+    "label": "Kaggle Benchmark Fund post"
+   },
+   "url": "https://www.kaggle.com/benchmarks/build",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Kaggle accepts your open benchmark proposal on one of the two tracks.",
+    "Kaggle passes, and you publish the task set yourself or reapply with a sharper domain."
+   ],
+   "diagnostic_evidence": "An acceptance note from Kaggle supports the first hypothesis. A pass with feedback on fit supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one real task set where fully open models should be scored in public.",
+     "test": "You write ten sample tasks with scoring rules before you apply.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Kaggle replies to your application",
+    "Your track confirms funding terms in writing",
+    "The fund page closes applications"
+   ],
+   "reroute_if": "Kaggle accepts your team: stay Exploit and build the benchmark. Kaggle passes: move to Share and send the task set to a team with a stronger domain fit. Applications close with no reply by 2027-06-01: move to Ignore for this fund.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kaggle and Google DeepMind committed $5 million across 2026 to 2027 to fund new AI benchmarks, with applications open now on a rolling basis."
+    },
+    {
+     "type": "fact",
+     "text": "Accepted teams get funding for hiring, data collection, and task creation, plus free model inference and compute and leaderboard maintenance."
+    },
+    {
+     "type": "judgment",
+     "text": "A benchmark with open tasks and open scoring code makes fully open model claims checkable by anyone."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one real task set where fully open models should be scored in public."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit a benchmark proposal this month through the track that fits your team."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kaggle and Google DeepMind committed $5 million across 2026 to 2027 to fund new AI benchmarks, with applications open now on a rolling basis.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle Benchmark Fund post"
+    },
+    {
+     "claim": "Accepted teams get funding for hiring, data collection, and task creation, plus free model inference and compute and leaderboard maintenance.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kaggle Benchmark Fund post and fund page"
+    },
+    {
+     "claim": "A benchmark with open tasks and open scoring code makes fully open model claims checkable by anyone.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kaggle Benchmark Fund post"
+    },
+    {
+     "claim": "You have one real task set where fully open models should be scored in public.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit a benchmark proposal this month through the track that fits your team.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kaggle Benchmark Fund post"
+    }
+   ]
+  },
+  {
+   "title": "Land a merged security patch in open source code and claim up to $20,000 from Google",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Google pays cash rewards for proactive security improvements in open source projects, up to $20,000 on its programs page. The program page lists tiers from $500 to $15,000 for tier 1 projects, with multipliers for memory safety work until the end of 2026. You pick an in-scope project that open AI stacks depend on, such as a parser or data loading library, land a merged fix, and claim the reward. The fix ships upstream to every user of that code, including fully open model deployments.",
+   "likelihood": "Likely (about 70%) you can land one merged security patch in an in-scope open source project this quarter.",
+   "confidence": "medium, based on the Google Open Source programs page and the Patch Rewards page for amounts and scope, with maintainer acceptance untested",
+   "impacts": {
+    "Financial": "You earn a cash reward from Google for one merged fix, with no company or cohort required. You price your security skill against a named payer and a stated ceiling.",
+    "Social": "You build bridging ties with maintainers of a project your own stack depends on. You earn standing from merged work anyone can read.",
+    "Health": "You finish one bounded patch with a clear done state instead of open ended maintenance. You keep the work inside hours you choose.",
+    "Moral": "You defend open source AI by hardening the public code it runs on. You give the fix to everyone instead of selling the weakness or sitting on it."
+   },
+   "sourced_from": "Google Open Source programs page and Patch Rewards page",
+   "evidence": {
+    "primary": true,
+    "url": "https://opensource.google/programs-and-services",
+    "label": "Google Open Source programs page"
+   },
+   "url": "https://bughunters.google.com/about/patch-rewards",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A maintainer merges your patch and Google pays a reward tier.",
+    "Your patch stalls in review or lands outside scope, and you pick a smaller in-scope fix."
+   ],
+   "diagnostic_evidence": "A merged pull request plus a reward decision supports the first hypothesis. A closed pull request or an out-of-scope reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can write one security fix a maintainer will merge.",
+     "test": "You open one small fix and get a maintainer response before you invest a week.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Your patch merges upstream",
+    "Google confirms your reward tier",
+    "The multiplier window ends with 2026"
+   ],
+   "reroute_if": "Google pays your claim: stay Exploit and pick the next in-scope fix. Your patch is rejected twice: move to Ignore for this project and choose another. The program pauses: move to Share and send the page to a maintainer who needs the upfront support.",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 20000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google Patch Rewards pays up to $20,000 for improving security in open source projects."
+    },
+    {
+     "type": "fact",
+     "text": "Reward tiers on the program page run from $500 to $15,000 for tier 1 projects, with multipliers for memory safety work until the end of 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "A merged security patch in code open AI stacks depend on protects every downstream user of that code."
+    },
+    {
+     "type": "assumption",
+     "text": "You can write one security fix a maintainer will merge."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can land one merged security patch in an in-scope open source project this quarter."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google Patch Rewards pays up to $20,000 for improving security in open source projects.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google Open Source programs page"
+    },
+    {
+     "claim": "Reward tiers on the program page run from $500 to $15,000 for tier 1 projects, with multipliers for memory safety work until the end of 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google Patch Rewards page"
+    },
+    {
+     "claim": "A merged security patch in code open AI stacks depend on protects every downstream user of that code.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Google Patch Rewards page"
+    },
+    {
+     "claim": "You can write one security fix a maintainer will merge.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can land one merged security patch in an in-scope open source project this quarter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Google Patch Rewards page"
+    }
+   ]
+  },
+  {
+   "title": "Send this NSF data provenance grant to a research team by January 20",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The National Science Foundation CICI program funds integrity, provenance, and authenticity work for scientific datasets used by AI systems, up to $900,000 per award for up to 3 years in the IPAAI track. Only United States universities and nonprofit research organizations may submit, and full proposals are due January 20, 2027. You send this call to one eligible team and offer to join as a collaborator on open provenance tooling for training data. Curated datasets from funded work must be shared publicly, which keeps the data layer of open models auditable.",
+   "likelihood": "Likely (about 70%) you can complete the Share step this week by sending this call to one eligible research team.",
+   "confidence": "medium, based on the NSF CICI solicitation for the track, amount, eligibility, and due date, with team fit untested",
+   "impacts": {
+    "Financial": "You gain a budgeted collaborator role if the team you send this to wins an award. You attach your open data work to a named payer instead of funding it alone.",
+    "Social": "You build bridging ties into a university research group working on data provenance. You earn credit for sending the right call before the deadline.",
+    "Health": "You send one message this week instead of tracking grant calendars nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend rebuildable open source AI by funding the provenance layer its training data needs. You help keep curated datasets public instead of enclosed."
+   },
+   "sourced_from": "NSF CICI solicitation NSF 25-531",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531/solicitation",
+    "label": "NSF CICI solicitation"
+   },
+   "url": "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531/solicitation",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One eligible team takes the call and submits by January 20, 2027.",
+    "No team can move in time, and you send the call again for the next January cycle."
+   ],
+   "diagnostic_evidence": "A team reply naming a draft supports the first hypothesis. Silence or a too-late reply from two teams supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one university or nonprofit research team that could submit by January 20, 2027.",
+     "test": "You name the team and its data work in your message before you send it.",
+     "review_date": "2027-01-20"
+    }
+   ],
+   "indicators": [
+    "The team replies before January 20, 2027",
+    "NSF publishes IPAAI awards",
+    "The solicitation updates its due dates"
+   ],
+   "reroute_if": "The team submits: stay Share and help with the open tooling plan. No team submits by January 20, 2027: move to Ignore until the next cycle opens. NSF funds your collaborator role: move to Exploit and do the funded work.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NSF CICI IPAAI awards run up to $900,000 total per award for up to 3 years for integrity, provenance, and authenticity work on scientific datasets used by AI systems."
+    },
+    {
+     "type": "fact",
+     "text": "Only United States institutions of higher education and nonprofit research organizations may submit, and full proposals are due the third Wednesday in January each year."
+    },
+    {
+     "type": "judgment",
+     "text": "Public provenance tooling for training data is part of what makes a model rebuildable instead of weights-only."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one university or nonprofit research team that could submit by January 20, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step this week by sending this call to one eligible research team."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NSF CICI IPAAI awards run up to $900,000 total per award for up to 3 years for integrity, provenance, and authenticity work on scientific datasets used by AI systems.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF CICI solicitation"
+    },
+    {
+     "claim": "Only United States institutions of higher education and nonprofit research organizations may submit, and full proposals are due the third Wednesday in January each year.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NSF CICI solicitation"
+    },
+    {
+     "claim": "Public provenance tooling for training data is part of what makes a model rebuildable instead of weights-only.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NSF CICI solicitation"
+    },
+    {
+     "claim": "You know one university or nonprofit research team that could submit by January 20, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step this week by sending this call to one eligible research team.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NSF CICI solicitation"
+    }
+   ]
+  },
+  {
+   "title": "Oppose California SB 11 unless open model development stays outside the state pause",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Senator Jerry McNerney introduced SB 11 on December 7, 2026 to temporarily halt self-improving AI development until safeguards in SB 813, SB 13, and related bills are enacted and implemented. The introduced text pauses automated training where a frontier model modifies itself or trains a successor without documented human evaluation and authorization before each iteration, with penalties up to $1,000,000 per day. The duties name California frontier developers, not you, and the text gives open development no plain protection. You contact your California senator and assemblymember through the Protect Open-Source Developers in Your Statehouse campaign and ask them to protect lawful open source and open weight development and publication, or vote no.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+   "confidence": "medium, based on the senator press release and the introduced bill text for the pause, penalties, and January 7, 2027 committee date",
+   "impacts": {
+    "Financial": "You keep access to successor open models your business can run and sell services around. You spend your budget on building instead of pricing in a state certification gate.",
+    "Social": "You contact Sacramento beside open builders in other districts. You build a bonding tie with publishers who depend on the same open model supply.",
+    "Health": "You settle your position with one message this month instead of tracking committee dates nightly. You keep local open tools available for private work.",
+    "Moral": "You defend creating, using, and distributing open source AI without a state pause first. You stand for lawful publication reaching the public on the builder terms."
+   },
+   "sourced_from": "Senator McNerney press release and SB 11 introduced text",
+   "evidence": {
+    "primary": true,
+    "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+    "label": "senator press release"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-sb-11",
+   "links": [
+    {
+     "label": "Check the state tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/state/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "The bill stalls, or amended text protects open development and publication in plain words.",
+    "The pause advances without open protection, and successor open models slow or move out of California."
+   ],
+   "diagnostic_evidence": "Amended text naming open development as protected supports the first hypothesis. A committee vote keeping the pause with no open protection supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, sell, host, or use open models that California law could reach.",
+     "test": "You name one open model or service you build, sell, host, or use before you write.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "SB 11 gets a committee hearing date from January 7, 2027",
+    "Amendments name open source development",
+    "The certification gate stays in the text"
+   ],
+   "reroute_if": "Text protects open development: move to Share and send the language to other state builders. The bill dies in committee: move to Ignore and stop tracking it. The pause advances without protection: stay Ensure and call before the floor vote.",
+   "scripts": {
+    "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 11 would pause automated training where a frontier model trains a successor without state certification first. Please protect lawful open source and open weight development, noncommercial research, and publication of lawfully created models in plain words, or vote no on SB 11. Thank you.",
+    "California Assemblymember": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. SB 11 would pause automated training where a frontier model trains a successor without state certification first. Please protect lawful open source and open weight development, noncommercial research, and publication of lawfully created models in plain words, or vote no on SB 11. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can inspect and run. SB 11 could let the state pause new model development before people like me ever see the result. Please protect open development and publication, and keep duties on the largest companies only. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Senator McNerney introduced SB 11 to temporarily halt self-improving AI development until safeguards in SB 813, SB 13, and related legislation are in place."
+    },
+    {
+     "type": "fact",
+     "text": "The introduced text pauses automated processes where a frontier model modifies itself or trains a successor without documented human evaluation and authorization before each training iteration, with penalties up to $1,000,000 per day."
+    },
+    {
+     "type": "judgment",
+     "text": "A state certification gate on successor training can slow the open models small builders depend on, even when duties name only frontier developers."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, sell, host, or use open models that California law could reach."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Senator McNerney introduced SB 11 to temporarily halt self-improving AI development until safeguards in SB 813, SB 13, and related legislation are in place.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Senator McNerney press release"
+    },
+    {
+     "claim": "The introduced text pauses automated processes where a frontier model modifies itself or trains a successor without documented human evaluation and authorization before each training iteration, with penalties up to $1,000,000 per day.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SB 11 introduced text as summarized from the Legislature file"
+    },
+    {
+     "claim": "A state certification gate on successor training can slow the open models small builders depend on, even when duties name only frontier developers.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the senator press release and introduced text"
+    },
+    {
+     "claim": "You build, sell, host, or use open models that California law could reach.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by sending one message to your California legislators through the statehouse campaign page.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the senator press release"
+    }
+   ]
   }
  ],
  "capital_definitions": {
