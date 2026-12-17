@@ -27387,6 +27387,277 @@
     "Representative ask": "I am asking you to oppose the REVEAL Act unless open source and noncommercial maintainers are exempt. The bill requires AI developers to embed provenance signals in generated images, videos, and audio, and the sponsor release names no open source exemption. Please protect people who publish open models while you write provenance rules.",
     "Open standard point": "Provenance helps people only when anyone can implement and check the standard. Please keep any required standard open, and exempt volunteer and noncommercial maintainers from duties written for large companies."
    }
+  },
+  {
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "links": [],
+   "question_type": "estimative",
+   "title": "Run Mistral Clipstral on one GPU and sell private photo and video search",
+   "why": "Mistral released Clipstral on November 30, 2026. Clipstral is a 1.24B open weight model that embeds images, videos, and multilingual text of any length into one shared space. Mistral publishes the weights and inference code on Hugging Face under Apache 2.0. Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC. You install Clipstral next to a client media archive. The client searches the archive with a sentence, a photo, or a video clip, and the archive never leaves client control. You charge for setup, indexing, and support, never per query. No training data release is stated, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work.",
+   "likelihood": "Likely (about 60%) you can complete the Exploit step this month if one client with a media archive pays for a private search trial on one GPU.",
+   "confidence": "high on license and deployment, based on the Mistral Clipstral release page, with client demand still unproven",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one private search setup and its support. The client keeps the archive on site, and privacy carries the price.",
+    "Social": "You show a client photo and video search running beside their own archive. You build a bridging tie with teams who refuse hosted search over private media.",
+    "Health": "You run one bounded indexing trial with a set archive size. You keep your hours set by the trial scope instead of an always on service.",
+    "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Mistral Clipstral release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "label": "Mistral Clipstral release page"
+   },
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "hypotheses": [
+    "A client with a media archive pays for a private Clipstral search trial and expands it.",
+    "Clients keep hosted search, and you keep the demo as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid private trial supports the first hypothesis. A month of outreach with no funded trial supports the second.",
+   "assumptions": [
+    {
+     "text": "One client with a photo or video archive will pay for a private search trial this month.",
+     "test": "You demo sentence search over a sample archive before you pitch a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client funds a private search trial",
+    "Sentence search finds the right clips in the client archive",
+    "A second client asks for private media search"
+   ],
+   "reroute_if": "A client pays for a trial: stay Exploit and sell the rollout. No client funds a trial this month: move to Share and publish your demo. A client needs audio search: move to Ignore for Clipstral and offer a model that embeds audio.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mistral released Clipstral on November 30, 2026, a 1.24B open weight model that embeds images, videos, and multilingual text of any length."
+    },
+    {
+     "type": "fact",
+     "text": "Mistral publishes the weights and inference code on Hugging Face under Apache 2.0, and Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC."
+    },
+    {
+     "type": "assumption",
+     "text": "One client with a photo or video archive will pay for a private search trial this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 60%) you can complete the Exploit step this month if one client with a media archive pays for a private search trial on one GPU."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mistral released Clipstral on November 30, 2026, a 1.24B open weight model that embeds images, videos, and multilingual text of any length.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral Clipstral release page"
+    },
+    {
+     "claim": "Mistral publishes the weights and inference code on Hugging Face under Apache 2.0, and Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral Clipstral release page"
+    },
+    {
+     "claim": "One client with a photo or video archive will pay for a private search trial this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 60%) you can complete the Exploit step this month if one client with a media archive pays for a private search trial on one GPU.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "links": [],
+   "question_type": "estimative",
+   "title": "Run EKA-1 for a client who needs code and reasoning in Indian and Global South languages",
+   "why": "Soket released EKA-1 on December 1, 2026, backed by the IndiaAI Mission. EKA-1 is an open weights math, code, and reasoning model with 26.3B total and 3.6B active parameters and a 64K context window. Soket states Apache 2.0 and coverage of 22 Indian languages, more than 40 Global South languages, and more than 40 programming languages. You offer a private EKA-1 deployment to a firm that needs code and reasoning in those languages without a hosted API. You charge for deployment, evaluation on the client languages, and guardrails. You check the Hugging Face download terms and license file yourself before you quote a client, and you test safety limits on client tasks before any rollout. No training data release is stated, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work.",
+   "likelihood": "Unlikely (about 35%) you can complete the Exploit step this month if one firm needing Indian or Global South language reasoning funds a private EKA-1 evaluation.",
+   "confidence": "medium, based on the Soket Project EKA page for release, size, languages, and Apache 2.0, with download terms and client demand still to check",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one private deployment and its language evaluation. The client pays for reasoning in their own languages on hardware they control.",
+    "Social": "You show a firm code and reasoning working in Indian and Global South languages. You build a bridging tie with teams underserved by English first hosted models.",
+    "Health": "You run one bounded evaluation with human review on client tasks. You keep your hours set by the evaluation scope instead of an always on service.",
+    "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Soket Project EKA page",
+   "evidence": {
+    "primary": true,
+    "url": "https://soket.ai/project-eka",
+    "label": "Soket Project EKA page"
+   },
+   "url": "https://soket.ai/project-eka",
+   "hypotheses": [
+    "A firm needing Indian or Global South language reasoning pays for a private EKA-1 evaluation and expands it.",
+    "Download terms or safety limits block the sale, and you keep the evaluation plan as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid private evaluation supports the first hypothesis. Blocked download terms or a month of outreach with no funded evaluation supports the second.",
+   "assumptions": [
+    {
+     "text": "One firm needing Indian or Global South language reasoning will fund a private EKA-1 evaluation this month.",
+     "test": "You verify the download terms and license file, then price one evaluation in writing before you pitch a firm.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A firm funds a private EKA-1 evaluation",
+    "EKA-1 passes the client language and code checks with human review",
+    "A second firm asks for multilingual private reasoning"
+   ],
+   "reroute_if": "A firm pays for an evaluation: stay Exploit and sell the rollout. Download terms bar the client use: move to Ignore for that client and offer a fully open model. No firm funds an evaluation this month: move to Share and publish your evaluation plan.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Soket released EKA-1 on December 1, 2026, backed by the IndiaAI Mission, at 26.3B total and 3.6B active parameters with a 64K context window."
+    },
+    {
+     "type": "fact",
+     "text": "Soket states Apache 2.0 and coverage of 22 Indian languages, more than 40 Global South languages, and more than 40 programming languages."
+    },
+    {
+     "type": "assumption",
+     "text": "One firm needing Indian or Global South language reasoning will fund a private EKA-1 evaluation this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you can complete the Exploit step this month if one firm needing Indian or Global South language reasoning funds a private EKA-1 evaluation."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Soket released EKA-1 on December 1, 2026, backed by the IndiaAI Mission, at 26.3B total and 3.6B active parameters with a 64K context window.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Soket Project EKA page"
+    },
+    {
+     "claim": "Soket states Apache 2.0 and coverage of 22 Indian languages, more than 40 Global South languages, and more than 40 programming languages.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Soket Project EKA page"
+    },
+    {
+     "claim": "One firm needing Indian or Global South language reasoning will fund a private EKA-1 evaluation this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you can complete the Exploit step this month if one firm needing Indian or Global South language reasoning funds a private EKA-1 evaluation.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "links": [],
+   "question_type": "estimative",
+   "title": "Sell a private Amazon Ergo deployment to a firm under the license revenue line, never token resale",
+   "why": "Amazon Frontier Model Research released Ergo on December 1, 2026. Ergo is a frontier open weights model for software engineering and agentic workflows, with 1.1 trillion total and 55 billion active parameters and a 1M token context. The smallest official checkpoint is about 626 GB, so you sell a rented GPU or client datacenter deployment, not a laptop install. The Amazon Ergo Open-Weights License lets you run, fine tune, modify, redistribute, and build Ergo into commercial products. A Model as a Service business with more than $20 million in group revenue needs a separate Amazon agreement, so you sell private deployment and support, never token resale. No training data release is stated, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if one firm under the revenue line will rent the hardware for a private Ergo trial.",
+   "confidence": "high on license and size, based on the Amazon Ergo model card and license, with hardware cost and client demand still unproven",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one private deployment and its guardrails. You keep client code on client controlled hardware, and privacy carries the price.",
+    "Social": "You show a firm frontier coding work running on hardware they control. You build a bridging tie with teams who refuse hosted black boxes.",
+    "Health": "You run one bounded trial with human review before any code merge. You keep your hours set by the trial scope instead of an always on service.",
+    "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Amazon Ergo model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "label": "Amazon Ergo model card"
+   },
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "hypotheses": [
+    "A firm under the revenue line pays for a private Ergo trial and expands it.",
+    "Hardware cost blocks the trial, and you keep the deployment plan as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid private trial supports the first hypothesis. A month of outreach with no funded trial supports the second.",
+   "assumptions": [
+    {
+     "text": "One firm under the $20 million Model as a Service revenue line will rent hardware for a private Ergo trial this month.",
+     "test": "You price one rented trial in writing before you pitch a firm.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A firm funds a rented hardware Ergo trial",
+    "Ergo passes the client coding checks with human review",
+    "A second firm asks for a private deployment"
+   ],
+   "reroute_if": "A firm pays for a trial: stay Exploit and sell the rollout. No firm funds hardware this month: move to Share and publish your deployment plan. License terms bar the client use: move to Ignore for that client and offer a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Amazon Frontier Model Research released Ergo on December 1, 2026, a frontier open weights model for software engineering and agentic workflows at 1.1 trillion total and 55 billion active parameters with a 1M token context."
+    },
+    {
+     "type": "fact",
+     "text": "The smallest official Ergo checkpoint is about 626 GB."
+    },
+    {
+     "type": "fact",
+     "text": "The Amazon Ergo Open-Weights License allows commercial products, and a Model as a Service business with more than $20 million in group revenue needs a separate Amazon agreement."
+    },
+    {
+     "type": "assumption",
+     "text": "One firm under the $20 million Model as a Service revenue line will rent hardware for a private Ergo trial this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month if one firm under the revenue line will rent the hardware for a private Ergo trial."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Amazon Frontier Model Research released Ergo on December 1, 2026, a frontier open weights model for software engineering and agentic workflows at 1.1 trillion total and 55 billion active parameters with a 1M token context.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Amazon Ergo model card"
+    },
+    {
+     "claim": "The smallest official Ergo checkpoint is about 626 GB.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Amazon Ergo model card"
+    },
+    {
+     "claim": "The Amazon Ergo Open-Weights License allows commercial products, and a Model as a Service business with more than $20 million in group revenue needs a separate Amazon agreement.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Amazon Ergo Open-Weights License"
+    },
+    {
+     "claim": "One firm under the $20 million Model as a Service revenue line will rent hardware for a private Ergo trial this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if one firm under the revenue line will rent the hardware for a private Ergo trial.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
