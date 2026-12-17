@@ -24349,6 +24349,240 @@
      "source_name": "analyst judgment based on the Wikimedia Rapid Funds page"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Submit a PyCon US 2027 talk proposal by December 19 on building open source AI with Python",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "PyCon US 2027 runs a dedicated track called The Future of AI with Python. The track invites talks on building open source implementations for Python developers. The call for proposals closes December 19, 2026. You may submit up to three proposals. You choose the Talks track and pick The Future of AI with Python in the Category field. Speakers present in person in Long Beach, California, May 14 to 16, 2027. Speaker travel grants are based on financial need, and you check a box on your speaker profile to ask for one. PyCon records talks and releases the recordings, so your open source AI work reaches people who never attend. You write the proposal in your own words, because PyCon rejects proposals written to a large extent by a language model.",
+   "likelihood": "Very likely (about 90%) you can complete the Exploit step by December 19 by writing one proposal in your own words and submitting it through Pretalx.",
+   "confidence": "high, based on the PyCon US 2027 proposal guidelines for the track, the December 19 deadline, the three proposal limit, and the travel grant rule",
+   "impacts": {
+    "Financial": "You earn a recorded talk you can send to clients who pay for open source AI work. You keep your travel cost down if PyCon grants you speaker travel help.",
+    "Social": "You meet Python builders who ship open source tools for a living. You build a bridging tie from your open model work into the Python community.",
+    "Health": "You write one short proposal this week and finish before the deadline rush. You plan one trip in May instead of chasing scattered online events.",
+    "Moral": "You show a room of builders how open source AI serves people who own their tools. You defend the right to build in public by teaching it in public."
+   },
+   "sourced_from": "PyCon US 2027 proposal guidelines",
+   "evidence": {
+    "primary": true,
+    "url": "https://us.pycon.org/2027/speaking/guidelines/",
+    "label": "proposal guidelines"
+   },
+   "url": "https://us.pycon.org/2027/speaking/guidelines/",
+   "question_type": "estimative",
+   "hypotheses": [
+    "PyCon accepts your talk and you present open source AI work in Long Beach in May 2027.",
+    "PyCon declines your talk and you keep the proposal as a talk you give to a local group instead."
+   ],
+   "diagnostic_evidence": "A speaker notification in February 2027 supports the first hypothesis. A decline notice supports the second. A travel grant offer after acceptance raises the financial gain and keeps the card at Exploit.",
+   "assumptions": [
+    {
+     "text": "You have one open source AI build or lesson you can explain in a 30 minute talk.",
+     "test": "You name the build and write the proposal title before you open Pretalx.",
+     "review_date": "2026-12-19"
+    }
+   ],
+   "indicators": [
+    "Your proposal is submitted by December 19, 2026",
+    "PyCon sends speaker notifications in February 2027",
+    "The schedule posts in early March 2027"
+   ],
+   "reroute_if": "PyCon accepts your talk: stay Exploit and apply for the speaker travel grant by February 19, 2027. PyCon declines your talk: move to Share and send the proposal to a local Python group that books speakers. The track drops open source topics: move to Ignore and spend the writing time on client work.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "PyCon US 2027 runs The Future of AI with Python track, and the track invites talks on building open source implementations for Python developers."
+    },
+    {
+     "type": "fact",
+     "text": "The call for proposals closes December 19, 2026, each person may submit up to three proposals, and speakers present in person in Long Beach, California, May 14 to 16, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Speaker travel grants are based on financial need, one speaker travel grant is allowed per accepted proposal, and travel grant applications close February 19, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "PyCon rejects proposals written solely or to a large extent by a large scale language model."
+    },
+    {
+     "type": "judgment",
+     "text": "A recorded PyCon talk on open source AI gives a small builder proof of skill that clients can watch before they pay."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one open source AI build or lesson you can explain in a 30 minute talk."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Exploit step by December 19 by writing one proposal in your own words and submitting it through Pretalx."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "PyCon US 2027 runs The Future of AI with Python track, and the track invites talks on building open source implementations for Python developers.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PyCon US 2027 proposal guidelines"
+    },
+    {
+     "claim": "The call for proposals closes December 19, 2026, each person may submit up to three proposals, and speakers present in person in Long Beach, California, May 14 to 16, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PyCon US 2027 proposal guidelines"
+    },
+    {
+     "claim": "Speaker travel grants are based on financial need, one speaker travel grant is allowed per accepted proposal, and travel grant applications close February 19, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PyCon US 2027 proposal guidelines"
+    },
+    {
+     "claim": "PyCon rejects proposals written solely or to a large extent by a large scale language model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PyCon US 2027 proposal guidelines"
+    },
+    {
+     "claim": "A recorded PyCon talk on open source AI gives a small builder proof of skill that clients can watch before they pay.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the PyCon US 2027 proposal guidelines"
+    },
+    {
+     "claim": "You have one open source AI build or lesson you can explain in a 30 minute talk.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Exploit step by December 19 by writing one proposal in your own words and submitting it through Pretalx.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the PyCon US 2027 proposal guidelines"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Apply by January 31 to join the OSTIF audit team and get paid to audit open source code",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The Open Source Technology Improvement Fund, OSTIF, opened its annual call for security teams on December 1, 2026. OSTIF sources, develops, and scopes security work on open source code, and it contracts audit teams from its network. You apply with a one page markdown file. You list your organization name, a named contact, links to public audit reports, your specialties, the people who would do each kind of work, and your hourly rates. You email the file to contactus@ostif.org and copy helen@ostif.org by January 31, 2027. OSTIF reviews applications on a rolling basis and answers every valid applicant by March 15, 2027. Applying does not place you in the network by itself. A small team that audits open source AI code gains a named payer pipeline for paid audit work.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by January 31 by writing the one page markdown file and emailing it to OSTIF.",
+   "confidence": "high, based on the OSTIF audit team open call page for the dates, the one page markdown file, the email addresses, and the March 15 response date",
+   "impacts": {
+    "Financial": "You put your hourly rates in front of a fund that pays teams to audit open source code. You earn paid audit work if OSTIF contracts your team for a project.",
+    "Social": "You join a network of security teams that audit critical open source projects. You build a bridging tie to maintainers who need audits before they ship.",
+    "Health": "You write one page this month instead of chasing audit clients one by one. You keep your evenings free while OSTIF reviews applications.",
+    "Moral": "You help open source projects find flaws before attackers do. You defend the right to distribute open code by making that code safer to run."
+   },
+   "sourced_from": "OSTIF audit team open call page",
+   "evidence": {
+    "primary": true,
+    "url": "https://ostif.org/audit-team-open-call-2026-2027/",
+    "label": "open call page"
+   },
+   "url": "https://ostif.org/audit-team-open-call-2026-2027/",
+   "question_type": "estimative",
+   "hypotheses": [
+    "OSTIF accepts your team into its audit network and contracts you for paid open source audits.",
+    "OSTIF declines your team this year and you keep the one page file as your audit services sheet."
+   ],
+   "diagnostic_evidence": "An OSTIF reply inviting you into the network supports the first hypothesis. A decline by March 15, 2027 supports the second. A first contracted audit confirms the financial gain.",
+   "assumptions": [
+    {
+     "text": "You or your team can point to public audit reports or public open source security work.",
+     "test": "You list the report links in the markdown file before you send it.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "Your markdown file is emailed by January 31, 2027",
+    "OSTIF answers by March 15, 2027",
+    "OSTIF scopes a first audit for your team"
+   ],
+   "reroute_if": "OSTIF accepts your team: stay Exploit and price the first scoped audit. OSTIF declines your team: move to Ensure and publish one public audit report before the next annual call. OSTIF stops contracting outside teams: move to Ignore and sell audits to maintainers directly.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OSTIF opened its annual audit team call on December 1, 2026, and submissions close January 31, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "You apply with a one page markdown file that lists your organization, a named contact, public audit report links, specialties, the people who would do the work, and hourly rates."
+    },
+    {
+     "type": "fact",
+     "text": "You email the file to contactus@ostif.org and copy helen@ostif.org, OSTIF reviews on a rolling basis, and every valid applicant gets a response by March 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Applying does not place you in the OSTIF auditor network by itself."
+    },
+    {
+     "type": "judgment",
+     "text": "A small team that audits open source AI code gains a named payer pipeline by joining the OSTIF network."
+    },
+    {
+     "type": "assumption",
+     "text": "You or your team can point to public audit reports or public open source security work."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by January 31 by writing the one page markdown file and emailing it to OSTIF."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OSTIF opened its annual audit team call on December 1, 2026, and submissions close January 31, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OSTIF audit team open call page"
+    },
+    {
+     "claim": "You apply with a one page markdown file that lists your organization, a named contact, public audit report links, specialties, the people who would do the work, and hourly rates.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OSTIF audit team open call page"
+    },
+    {
+     "claim": "You email the file to contactus@ostif.org and copy helen@ostif.org, OSTIF reviews on a rolling basis, and every valid applicant gets a response by March 15, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OSTIF audit team open call page"
+    },
+    {
+     "claim": "Applying does not place you in the OSTIF auditor network by itself.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OSTIF audit team open call page"
+    },
+    {
+     "claim": "A small team that audits open source AI code gains a named payer pipeline by joining the OSTIF network.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSTIF audit team open call page"
+    },
+    {
+     "claim": "You or your team can point to public audit reports or public open source security work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by January 31 by writing the one page markdown file and emailing it to OSTIF.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSTIF audit team open call page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
