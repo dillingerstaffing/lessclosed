@@ -4321,7 +4321,7 @@
    "review": "Not yet reviewed"
   },
   {
-   "title": "Apply on a rolling basis for up to $10,000 in Inference.net compute for open source AI",
+   "title": "Apply on a rolling basis for up to $10,000 in Inference.net compute to train or host one fully open model",
    "decision": "Exploit",
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -5287,7 +5287,7 @@
    "review": "Not yet reviewed"
   },
   {
-   "title": "Apply on a rolling basis for $1,000 to $5,000 in Modal GPU credits for one open AI project",
+   "title": "Apply on a rolling basis for $1,000 to $5,000 in Modal GPU credits to fine-tune or serve one fully open model",
    "decision": "Exploit",
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Moral",
@@ -12877,7 +12877,7 @@
    }
   },
   {
-   "title": "Apply for up to $10,000 in Sail credits to build on open models and persistent agent computers",
+   "title": "Apply for up to $10,000 in Sail credits to build on one fully open model",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -23430,7 +23430,7 @@
    ]
   },
   {
-   "title": "Apply for $1,000 in AWS Activate Founders credits to host an open model product",
+   "title": "Apply for $1,000 in AWS Activate Founders credits to host one fully open model",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Health, Moral",
@@ -25280,7 +25280,7 @@
    ]
   },
   {
-   "title": "Apply for $2,000 in Google Cloud Start credits to host your open source AI product",
+   "title": "Apply for $2,000 in Google Cloud Start credits to host one fully open model",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -25380,7 +25380,7 @@
    ]
   },
   {
-   "title": "Join Microsoft for Startups and unlock up to $5,000 in Azure credits after business verification",
+   "title": "Apply to Microsoft for Startups for up to $5,000 in Azure credits to host one fully open model",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -31724,6 +31724,452 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Run NVIDIA NVFP4 Qwen4-35B on one Blackwell GPU and sell private multimodal agent setups",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "NVIDIA published its NVFP4 build of Alibaba Qwen4-35B-A3B on December 17, 2026 under Apache 2.0. The checkpoint takes 46.88 GB against 113.65 GB for BF16, and it reads text and images with context up to 1,048,576 tokens. NVIDIA lists vLLM and SGLang on Blackwell hardware under Linux, and NVIDIA tested the SGLang command on one GB300 GPU. The release publishes no training data to rebuild the base model, so this is open weights, not fully open source. You serve the checkpoint on one Blackwell GPU, you run one client document and image job, and you sell the private setup.",
+   "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+    "label": "NVIDIA model card"
+   },
+   "date": "2026-12-18",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this quarter if you rent or own one Blackwell GPU and one client job passes your own test.",
+   "confidence": "medium, based on the NVIDIA model card for the license, the checkpoint size, and the serving path, with client demand and output quality on client work untested",
+   "grades": [
+    {
+     "claim": "NVIDIA published its NVFP4 build of Alibaba Qwen4-35B-A3B on December 17, 2026, and Apache 2.0 governs download and use.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "The checkpoint takes 46.88 GB against 113.65 GB for BF16, reads text and images, and carries context up to 1,048,576 tokens.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "NVIDIA lists vLLM and SGLang on Blackwell hardware under Linux, and NVIDIA tested the SGLang command on one GB300 GPU.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "A half size checkpoint on one Blackwell GPU gives a small firm a private setup it can sell without a closed model bill.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA model card"
+    },
+    {
+     "claim": "You can rent or own one Blackwell GPU and name one client with document and image work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this quarter if you rent or own one Blackwell GPU and one client job passes your own test.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA model card"
+    }
+   ],
+   "indicators": [
+    "Your client job test passes or fails",
+    "One client signs for a private setup",
+    "NVIDIA ships a new NVFP4 build"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until a new build fixes the miss.",
+   "impacts": {
+    "Financial": "You sell one private agent setup that runs on a Blackwell GPU you control. You pay no per token fee to a closed model provider for client documents and images.",
+    "Social": "You show local firms a large open weights model running under your control. You build bridging ties with teams that need private document work.",
+    "Health": "You run long document jobs on one rented GPU instead of nursing a home rig through the night. You keep client files off closed provider servers and sleep on a normal schedule.",
+    "Moral": "You put Apache 2.0 weights to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "NVIDIA model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA published its NVFP4 build of Alibaba Qwen4-35B-A3B on December 17, 2026, and Apache 2.0 governs download and use."
+    },
+    {
+     "type": "fact",
+     "text": "The checkpoint takes 46.88 GB against 113.65 GB for BF16, reads text and images, and carries context up to 1,048,576 tokens."
+    },
+    {
+     "type": "fact",
+     "text": "NVIDIA lists vLLM and SGLang on Blackwell hardware under Linux, and NVIDIA tested the SGLang command on one GB300 GPU."
+    },
+    {
+     "type": "judgment",
+     "text": "A half size checkpoint on one Blackwell GPU gives a small firm a private setup it can sell without a closed model bill."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent or own one Blackwell GPU and name one client with document and image work."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this quarter if you rent or own one Blackwell GPU and one client job passes your own test."
+    }
+   ],
+   "hypotheses": [
+    "Your client job passes and one client pays for a private setup.",
+    "The checkpoint misses on client work, or no client pays for the setup."
+   ],
+   "assumptions": [
+    {
+     "text": "You can rent or own one Blackwell GPU and name one client with document and image work.",
+     "test": "You price one Blackwell GPU rental and name the client before you spend money on serving time.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "diagnostic_evidence": "A paid client setup on your own document and image test supports the first hypothesis. A failed test or no paying client supports the second.",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "openness": "open weights"
+  },
+  {
+   "title": "Run the ngo-nepali LoRA on Qwen4-35B and sell private Nepali quoting and document setups",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Nepal Get Online released the ngo-nepali LoRA adapter for Qwen4-35B-A3B on December 17, 2026 under Apache 2.0. The rank 64 adapter takes 847 MiB, and a fused MLX 6-bit build for Apple Silicon takes about 46 GB. The adapter writes formal business Nepali, quotes exact NPR totals from a rate sheet, and refuses an item that is not on the sheet. Nepal Get Online lists Apache 2.0 training data sources and names the corpora it excluded on purpose. The base model training data stays unpublished, so this is open weights, not fully open source. You run one Nepali quote and document test with a Nepali speaker, and you sell the private setup to one business that quotes in Nepali.",
+   "url": "https://huggingface.co/nepalgetonline/ngo-nepali-35b-a3b",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nepalgetonline/ngo-nepali-35b-a3b",
+    "label": "ngo-nepali model card"
+   },
+   "date": "2026-12-18",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if a Nepali speaker checks your test output and one business pays for the setup.",
+   "confidence": "medium, based on the ngo-nepali model card for the license, the adapter size, and the data sources, with vendor run test sets and client demand untested",
+   "grades": [
+    {
+     "claim": "Nepal Get Online released the ngo-nepali LoRA adapter for Qwen4-35B-A3B on December 17, 2026 under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "The rank 64 adapter takes 847 MiB, and the fused MLX 6-bit build for Apple Silicon takes about 46 GB.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "The adapter writes formal business Nepali, quotes exact NPR totals from a rate sheet, and refuses an item that is not on the sheet.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "Nepal Get Online lists Apache 2.0 training data sources and names the corpora it excluded on purpose.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "A named language adapter with clean data provenance gives a small firm a private setup it can sell to businesses that quote in Nepali.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on ngo-nepali model card"
+    },
+    {
+     "claim": "You can name one business that quotes in Nepali and one Nepali speaker to check the output.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter if a Nepali speaker checks your test output and one business pays for the setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on ngo-nepali model card"
+    }
+   ],
+   "indicators": [
+    "Your Nepali quote test passes or fails",
+    "One business signs for a private setup",
+    "Nepal Get Online ships a new adapter"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until a new adapter fixes the miss.",
+   "impacts": {
+    "Financial": "You sell one private quoting and document setup that runs under the business roof. You pay no per quote fee to a closed model provider for rate sheets.",
+    "Social": "You show Nepali business owners a model that writes in their formal register. You build bridging ties with firms that quote and write in Nepali.",
+    "Health": "You draft quotes and documents by machine instead of retyping rate sheets by hand. You keep client prices on local hardware and protect your evenings.",
+    "Moral": "You put Apache 2.0 weights and named Apache 2.0 data sources to work in the open. You state plainly that the base rebuild path is not open."
+   },
+   "sourced_from": "ngo-nepali model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nepal Get Online released the ngo-nepali LoRA adapter for Qwen4-35B-A3B on December 17, 2026 under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The rank 64 adapter takes 847 MiB, and the fused MLX 6-bit build for Apple Silicon takes about 46 GB."
+    },
+    {
+     "type": "fact",
+     "text": "The adapter writes formal business Nepali, quotes exact NPR totals from a rate sheet, and refuses an item that is not on the sheet."
+    },
+    {
+     "type": "fact",
+     "text": "Nepal Get Online lists Apache 2.0 training data sources and names the corpora it excluded on purpose."
+    },
+    {
+     "type": "judgment",
+     "text": "A named language adapter with clean data provenance gives a small firm a private setup it can sell to businesses that quote in Nepali."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one business that quotes in Nepali and one Nepali speaker to check the output."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter if a Nepali speaker checks your test output and one business pays for the setup."
+    }
+   ],
+   "hypotheses": [
+    "Your quote test passes and one business pays for a private setup.",
+    "The output misses on formal Nepali, or no business pays for the setup."
+   ],
+   "assumptions": [
+    {
+     "text": "You can name one business that quotes in Nepali and one Nepali speaker to check the output.",
+     "test": "You ask the business for one rate sheet and ask the speaker to read one test quote before you sell anything.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "diagnostic_evidence": "A paid setup after a speaker checked test supports the first hypothesis. A failed test or no paying business supports the second.",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "openness": "open weights"
+  },
+  {
+   "title": "Connect one MiniCPM model to a board or robot by January 15 for the MiniCPM Spark grand prize, a Mac mini M6",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "OpenBMB opened the MiniCPM Spark Program Smart Hardware Track for December 11, 2026 to January 15, 2027. You connect one eligible MiniCPM model to a development board, a robot, or a smart device, with no restriction on the hardware platform. Award submissions close on January 15, 2027, and the grand prize is one Mac mini M6. OpenBMB also lends an official PineaCAM board, and final board shipping falls on January 8, 2027. The eligible models are open weights, and OpenBMB publishes no training data to rebuild them. You build one device that perceives, decides, and acts, and you submit the demo video and project description before January 15.",
+   "url": "https://openbmb.cn/docs/en/community/minicpm-spark-program-hardware",
+   "evidence": {
+    "primary": true,
+    "url": "https://openbmb.cn/docs/en/community/minicpm-spark-program-hardware",
+    "label": "OpenBMB hardware track page"
+   },
+   "date": "2026-12-18",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by January 15, 2027 if your device works on camera and the judges rank it in a prize place.",
+   "confidence": "medium, based on the OpenBMB hardware track page for the dates, the eligible models, and the prizes, with your build and the judging untested",
+   "grades": [
+    {
+     "claim": "OpenBMB runs the MiniCPM Spark Smart Hardware Track from December 11, 2026 to January 15, 2027, with no restriction on the hardware platform.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenBMB hardware track page"
+    },
+    {
+     "claim": "Award submissions close on January 15, 2027, and the grand prize is one Mac mini M6.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenBMB hardware track page"
+    },
+    {
+     "claim": "OpenBMB lends an official PineaCAM board, and final board shipping falls on January 8, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenBMB hardware track page"
+    },
+    {
+     "claim": "A dated hardware prize with a named open model family rewards a builder who ships one working device.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OpenBMB hardware track page"
+    },
+    {
+     "claim": "You own a board or robot, or OpenBMB ships you a PineaCAM board in time to build.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by January 15, 2027 if your device works on camera and the judges rank it in a prize place.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OpenBMB hardware track page"
+    }
+   ],
+   "indicators": [
+    "Your device demo works on camera",
+    "Award submissions close on January 15, 2027",
+    "OpenBMB names the prize winners"
+   ],
+   "reroute_if": "You submit by January 15, 2027: stay Exploit and wait for the judging. The deadline passes with no submission: move to Ignore for this round.",
+   "impacts": {
+    "Financial": "You win a Mac mini M6 if the judges rank your device first. You keep a working device demo you can show to every future client either way.",
+    "Social": "You join builders who connect open models to boards and robots. You build bridging ties with hardware teams that need model work.",
+    "Health": "You build one bounded device project to a January deadline. You test on a bench instead of carrying a model around all day.",
+    "Moral": "You put an open weights model inside a device anyone can inspect. You prove a small device can decide without a closed model behind it."
+   },
+   "sourced_from": "OpenBMB hardware track page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenBMB runs the MiniCPM Spark Smart Hardware Track from December 11, 2026 to January 15, 2027, with no restriction on the hardware platform."
+    },
+    {
+     "type": "fact",
+     "text": "Award submissions close on January 15, 2027, and the grand prize is one Mac mini M6."
+    },
+    {
+     "type": "fact",
+     "text": "OpenBMB lends an official PineaCAM board, and final board shipping falls on January 8, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "A dated hardware prize with a named open model family rewards a builder who ships one working device."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a board or robot, or OpenBMB ships you a PineaCAM board in time to build."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step by January 15, 2027 if your device works on camera and the judges rank it in a prize place."
+    }
+   ],
+   "hypotheses": [
+    "Your device works on camera and the judges rank it in a prize place.",
+    "The build slips past January 15, 2027, or the judges rank other devices first."
+   ],
+   "assumptions": [
+    {
+     "text": "You own a board or robot, or OpenBMB ships you a PineaCAM board in time to build.",
+     "test": "You check your bench for a board this week, or you apply for the PineaCAM board before January 8, 2027.",
+     "review_date": "2027-01-08"
+    }
+   ],
+   "diagnostic_evidence": "A submitted demo video before January 15, 2027 supports the first hypothesis. No submission by that date supports the second.",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "openness": "open weights"
+  },
+  {
+   "title": "Send the MiniCPM Spark Academic Track to one university researcher for up to $10,000 for public MiniCPM work",
+   "decision": "Share",
+   "capital": "Social bridging, Moral, Financial, Health",
+   "why": "OpenBMB and ModelBest Academy run the MiniCPM Spark Program Academic Track for university faculty, students, researchers, and labs. The first call runs from December 2026 to February 2027, and the portal stays open year round. Public work on the MiniCPM family can win a cash award of $1,000 or $3,000, and exceptional work can win $10,000. Submissions must be publicly checkable and must state how MiniCPM was used. OpenBMB encourages open code, data, and evaluation scripts with each submission. You pick one researcher who uses or plans to use MiniCPM, and you send this call to that researcher.",
+   "url": "https://openbmb.cn/docs/en/community/minicpm-spark-program-academic",
+   "evidence": {
+    "primary": true,
+    "url": "https://openbmb.cn/docs/en/community/minicpm-spark-program-academic",
+    "label": "OpenBMB academic track page"
+   },
+   "date": "2026-12-18",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can complete the Share step by 2027-01-18 by naming one fitting researcher and sending this call.",
+   "confidence": "medium, based on the OpenBMB academic track page for the eligibility rules, the award amounts, and the first call dates, with no named researcher yet",
+   "grades": [
+    {
+     "claim": "OpenBMB and ModelBest Academy run the MiniCPM Spark Academic Track for university faculty, students, researchers, and labs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenBMB academic track page"
+    },
+    {
+     "claim": "The first call runs from December 2026 to February 2027, and the portal stays open year round.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenBMB academic track page"
+    },
+    {
+     "claim": "Public MiniCPM work can win $1,000 or $3,000, and exceptional work can win $10,000.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenBMB academic track page"
+    },
+    {
+     "claim": "A researcher who receives a fitting, dated funding call from you has a concrete reason to reply.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OpenBMB academic track page"
+    },
+    {
+     "claim": "You can name one university researcher who uses or plans to use MiniCPM.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Share step by 2027-01-18 by naming one fitting researcher and sending this call.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on OpenBMB academic track page"
+    }
+   ],
+   "indicators": [
+    "The researcher replies and says they will submit",
+    "The first call closes in February 2027",
+    "OpenBMB names the scholarship winners"
+   ],
+   "reroute_if": "The researcher submits: stay Share and ask what they learn. The first call closes with no submission: move to Ignore for this call.",
+   "impacts": {
+    "Financial": "You keep your research hours for work you can win. A university researcher can win up to $10,000 for public MiniCPM work instead.",
+    "Social": "If a researcher outside your usual circle replies, you gain a bridging contact. You can ask that researcher about open model evaluation work.",
+    "Health": "You send the OpenBMB link in one short note during the day. You then leave the February 2027 call close with the researcher who owns it.",
+    "Moral": "You pass a funded call to a researcher who can win it. You help public MiniCPM work with open code and data reach the record."
+   },
+   "sourced_from": "OpenBMB academic track page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenBMB and ModelBest Academy run the MiniCPM Spark Academic Track for university faculty, students, researchers, and labs."
+    },
+    {
+     "type": "fact",
+     "text": "The first call runs from December 2026 to February 2027, and the portal stays open year round."
+    },
+    {
+     "type": "fact",
+     "text": "Public MiniCPM work can win $1,000 or $3,000, and exceptional work can win $10,000."
+    },
+    {
+     "type": "judgment",
+     "text": "A researcher who receives a fitting, dated funding call from you has a concrete reason to reply."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one university researcher who uses or plans to use MiniCPM."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Share step by 2027-01-18 by naming one fitting researcher and sending this call."
+    }
+   ],
+   "hypotheses": [
+    "A fitting researcher replies and submits public MiniCPM work.",
+    "No fitting researcher replies, or eligibility stops the submission."
+   ],
+   "assumptions": [
+    {
+     "text": "You can name one university researcher who uses or plans to use MiniCPM.",
+     "test": "You name the researcher and check the affiliation against the OpenBMB page before you send.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "diagnostic_evidence": "A reply that confirms a submission supports the first hypothesis. Silence or an eligibility block supports the second.",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "openness": "open weights"
   }
  ],
  "capital_definitions": {

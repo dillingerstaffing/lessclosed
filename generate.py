@@ -482,6 +482,12 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "apply-on-a-rolling-basis-for-up-to-10-000-in-inference-net-compute-for-open-source-ai":"apply-on-a-rolling-basis-for-up-to-10-000-in-inference-net-compute-to-train-or-host-one-fully-open-model",
+ "apply-on-a-rolling-basis-for-1-000-to-5-000-in-modal-gpu-credits-for-one-open-ai-project":"apply-on-a-rolling-basis-for-1-000-to-5-000-in-modal-gpu-credits-to-fine-tune-or-serve-one-fully-open-model",
+ "apply-for-up-to-10-000-in-sail-credits-to-build-on-open-models-and-persistent-agent-computers":"apply-for-up-to-10-000-in-sail-credits-to-build-on-one-fully-open-model",
+ "apply-for-1-000-in-aws-activate-founders-credits-to-host-an-open-model-product":"apply-for-1-000-in-aws-activate-founders-credits-to-host-one-fully-open-model",
+ "apply-for-2-000-in-google-cloud-start-credits-to-host-your-open-source-ai-product":"apply-for-2-000-in-google-cloud-start-credits-to-host-one-fully-open-model",
+ "join-microsoft-for-startups-and-unlock-up-to-5-000-in-azure-credits-after-business-verification":"apply-to-microsoft-for-startups-for-up-to-5-000-in-azure-credits-to-host-one-fully-open-model",
  "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-building-one-fully-open-model":"",
  "train-one-offline-gaming-agent-as-an-open-weights-model-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind":"train-one-offline-gaming-agent-as-a-fully-open-model-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind",
  "send-the-nebius-builder-program-compute-grants-to-an-open-ai-team-in-europe":"",
