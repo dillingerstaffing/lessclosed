@@ -29884,6 +29884,313 @@
    "scripts": {},
    "links": [],
    "question_type": "estimative"
+  },
+  {
+   "title": "Ask California to clarify SB 53 so publishing open weights stays outside frontier duties",
+   "decision": "Ensure",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "review": "Not yet reviewed",
+   "featured": true,
+   "why": "California SB 53 is enacted law. The law covers frontier developers who train models above 10^26 operations. The law defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software. The text never mentions weights, so publishing weights for anyone to download may count as deploying. The text also does not settle whether a small team that fine-tunes a large open model must count the original training run. If the state counts that run, the small team could face frontier developer duties for work it did not train. You ask California lawmakers through OSAIDefense to clarify the law in writing: publishing open weights is not a regulated deployment, and fine-tuning a model you did not train does not make you its frontier developer.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by asking California lawmakers through OSAIDefense to clarify SB 53.",
+   "confidence": "medium, based on the OSAIDefense tracker page checked against the statutory text on December 17, 2026, with its position still under review",
+   "impacts": {
+    "Financial": "You keep publishing open models without legal review on every release. You keep the margin on small team work.",
+    "Social": "You join builders asking California for one clear line. You build bonding ties with people who publish open models.",
+    "Health": "You plan releases around a clear rule. You sleep without guessing whether a download page created a state duty.",
+    "Moral": "You defend the right to distribute open weights. You keep publishing an act of sharing, not a regulated deployment."
+   },
+   "sourced_from": "OSAIDefense policy tracker and California SB 53 text",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53",
+    "label": "California SB 53 text"
+   },
+   "url": "https://osaidefense.org/policy-tracker/ca-2025-sb-53/",
+   "links": [
+    {
+     "label": "Act through the OSAIDefense statehouse campaign",
+     "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "California clarifies SB 53 so open weight publishing and fine-tuning a model you did not train stay outside frontier developer duties.",
+    "The ambiguity stands, and small teams pay for legal review or stop publishing and fine-tuning large open models."
+   ],
+   "diagnostic_evidence": "A written clarification or guidance naming open weights supports the first hypothesis. Enforcement or guidance counting the original training run against a fine-tuner supports the second.",
+   "assumptions": [
+    {
+     "text": "California lawmakers can still clarify an enacted law through amendment or guidance.",
+     "test": "You name one California lawmaker or committee that owns SB 53 follow-up before you write.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "California publishes guidance on deploy and fine-tuning under SB 53",
+    "OSAIDefense finishes its SB 53 review",
+    "A fine-tuner receives a frontier developer inquiry",
+    "An amendment names open weights"
+   ],
+   "reroute_if": "California clarifies both points in writing: move to Share and send the clarification to builders. The state counts the original run against fine-tuners: stay Ensure and oppose that reading through OSAIDefense. No movement by 2027-06-17: stay Ensure with indicators standing.",
+   "scripts": {
+    "Your California lawmakers": "Hi, my name is [name] from [town], ZIP [zip]. I build and use open source AI. California SB 53 does not settle whether publishing open weights counts as deploying a frontier model, or whether fine-tuning a large open model makes a small team its frontier developer. Please clarify both points in writing so publishing and fine-tuning open models stay outside frontier developer duties. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "California SB 53 is enacted law covering frontier developers who train models above 10^26 operations."
+    },
+    {
+     "type": "fact",
+     "text": "SB 53 defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software, and the definition never mentions weights."
+    },
+    {
+     "type": "fact",
+     "text": "The SB 53 text does not settle whether a person who fine-tunes another party model must count the original training run."
+    },
+    {
+     "type": "assumption",
+     "text": "California lawmakers can still clarify an enacted law through amendment or guidance."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by asking California lawmakers through OSAIDefense to clarify SB 53."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "California SB 53 is enacted law covering frontier developers who train models above 10^26 operations.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OSAIDefense policy tracker page checked against the statutory text on December 17, 2026"
+    },
+    {
+     "claim": "SB 53 defines deploy as making a frontier model available to a third party for use, modification, copying, or combination with other software, and the definition never mentions weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OSAIDefense policy tracker page checked against the statutory text on December 17, 2026"
+    },
+    {
+     "claim": "The SB 53 text does not settle whether a person who fine-tunes another party model must count the original training run.",
+     "source": "B",
+     "information": "3",
+     "source_name": "OSAIDefense analysis on its policy tracker page, position still under review"
+    },
+    {
+     "claim": "California lawmakers can still clarify an enacted law through amendment or guidance.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by asking California lawmakers through OSAIDefense to clarify SB 53.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OSAIDefense statehouse campaign page"
+    }
+   ]
+  },
+  {
+   "title": "Apply to GMI Cloud SCALE Cohort 3 for $500 in credits plus up to $4,500 in matching credits to host one fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "GMI Cloud opened Cohort 3 applications for its SCALE startup program, running spring 2027. GMI gives accepted teams $500 in MaaS credits on acceptance. GMI then matches your MaaS spend one to one up to $4,500 in credits when you publish a weekly build log and ship a product or beta. The page also lists partner credits up to $40,000 as upcoming, and GMI says Cohort 3 credit terms will be confirmed before kickoff, so this card counts only the $5,000 GMI states in its own phases. GMI Prime Inference loads open source and fine-tuned weights from Hugging Face onto dedicated NVIDIA GPUs. You apply with one fully open model at the center, you spend the credits hosting that model, and you keep the weights and the product yours. The tradeoff is plain: the matching half needs your own spend first, and the program wants a working product or a high fidelity prototype.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application.",
+   "confidence": "medium, based on the GMI Cloud SCALE page for the credit phases, the spring 2027 timing, and the Cohort 1 acceptance rate, with Cohort 3 terms still to be confirmed before kickoff",
+   "impacts": {
+    "Financial": "You gain $500 in credits from GMI Cloud on acceptance, plus up to $4,500 in matching credits as you spend. You host one fully open model on credits instead of cash.",
+    "Social": "If GMI accepts you, you join a small cohort of technical founders building in public. You build bridging ties with teams shipping on open models and NVIDIA GPUs.",
+    "Health": "You run inference on a dedicated endpoint instead of nursing a home GPU through the night. You plan your weeks around the product and keep your evenings for rest.",
+    "Moral": "You ship a product on a fully open model anyone can inspect and run. You prove open weights carry real inference load for a small firm."
+   },
+   "sourced_from": "GMI Cloud SCALE program page and Prime Inference page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.gmicloud.ai/en/company/scale",
+    "label": "GMI Cloud SCALE page"
+   },
+   "url": "https://www.gmicloud.ai/en/company/scale",
+   "links": [
+    {
+     "label": "See how Prime Inference hosts open weights",
+     "url": "https://www.gmicloud.ai/en/models/prime-inference"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "GMI accepts your team into Cohort 3 and you host one fully open model on the stated credits.",
+    "GMI passes, or the confirmed Cohort 3 terms shrink below the stated phases."
+   ],
+   "diagnostic_evidence": "An acceptance naming the credit phases supports the first hypothesis. A rejection, or confirmed terms below the stated phases, supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a working product or high fidelity prototype that needs scalable GPU inference.",
+     "test": "You name the product, the fully open model, and your current inference volume before you apply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "GMI announces the Cohort 3 deadline or cohort",
+    "GMI confirms Cohort 3 credit terms before kickoff",
+    "Your first MaaS credits land after acceptance"
+   ],
+   "reroute_if": "GMI accepts you: stay Exploit and host the fully open model on the credits. GMI passes or the terms shrink below the stated phases: move to Ignore for this cohort. Applications close with no application from you: move to Ignore for this cohort.",
+   "scripts": {},
+   "money": {
+    "kind": "credits",
+    "amount_usd": 5000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GMI Cloud opened Cohort 3 applications for SCALE, running spring 2027, for early stage AI startups with a working product or high fidelity prototype."
+    },
+    {
+     "type": "fact",
+     "text": "GMI states $500 in MaaS credits on acceptance and one to one MaaS matching up to $4,500 in credits, with partner credits up to $40,000 listed as upcoming and Cohort 3 terms to be confirmed before kickoff."
+    },
+    {
+     "type": "fact",
+     "text": "GMI Prime Inference loads open source and fine-tuned weights from Hugging Face onto dedicated NVIDIA GPUs."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a working product or high fidelity prototype that needs scalable GPU inference."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GMI Cloud opened Cohort 3 applications for SCALE, running spring 2027, for early stage AI startups with a working product or high fidelity prototype.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GMI Cloud SCALE page"
+    },
+    {
+     "claim": "GMI states $500 in MaaS credits on acceptance and one to one MaaS matching up to $4,500 in credits, with partner credits up to $40,000 listed as upcoming and Cohort 3 terms to be confirmed before kickoff.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GMI Cloud SCALE page"
+    },
+    {
+     "claim": "GMI Prime Inference loads open source and fine-tuned weights from Hugging Face onto dedicated NVIDIA GPUs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GMI Cloud Prime Inference page"
+    },
+    {
+     "claim": "You have a working product or high fidelity prototype that needs scalable GPU inference.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the GMI Cloud SCALE page and its Cohort 1 acceptance rate"
+    }
+   ]
+  },
+  {
+   "title": "Do not build a paid robot product on Motubrain 2.0 weights: the release is noncommercial share-alike",
+   "decision": "Ignore",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ShengShu Technology released Motubrain 2.0, a 20 billion parameter world action model for language guided robot manipulation, with inference code and model weights in December 2026. The repository carries the CC BY-NC-SA 4.0 license badge. That license bars commercial use and demands share-alike terms, so a paid robot product on these weights breaks the terms no matter how complete the release looks. You skip the paid build on these weights, you study the code and benchmarks for research, and you sell robot work on weights you can ship.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Motubrain 2.0 product and picking weights you can sell.",
+   "confidence": "high, based on the Motubrain 2.0 repository license badge and release notes",
+   "impacts": {
+    "Financial": "You keep your money and time for a robot path you can legally sell. You avoid a rebuild when a client asks for commercial terms.",
+    "Social": "You build bridging ties by warning other robot builders about the noncommercial terms. You earn trust for reading licenses before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "Motubrain 2.0 repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/shengshu-ai/Motubrain-2.0",
+    "label": "Motubrain 2.0 repository"
+   },
+   "url": "https://github.com/shengshu-ai/Motubrain-2.0",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "ShengShu publishes commercial terms anyone can take, and a paid product becomes clean.",
+    "The weights stay noncommercial share-alike, and paid work needs different weights."
+   ],
+   "diagnostic_evidence": "A public commercial license supports the first hypothesis. The repository still carrying CC BY-NC-SA 4.0 supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell robot work and can pick different weights for the paid path.",
+     "test": "You name one sellable robot model before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "ShengShu publishes public commercial terms for the weights",
+    "The weights move to a standard license",
+    "A fully open source robot model ships"
+   ],
+   "reroute_if": "Public commercial terms land: move to Exploit and build the product. The license stays: stay Ignore and keep Motubrain 2.0 to research.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Motubrain 2.0 is a 20 billion parameter world action model for language guided robot manipulation, with inference code and weights released in December 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The Motubrain 2.0 repository carries the CC BY-NC-SA 4.0 license, which bars commercial use and demands share-alike terms."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell robot work and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Motubrain 2.0 product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Motubrain 2.0 is a 20 billion parameter world action model for language guided robot manipulation, with inference code and weights released in December 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Motubrain 2.0 repository"
+    },
+    {
+     "claim": "The Motubrain 2.0 repository carries the CC BY-NC-SA 4.0 license, which bars commercial use and demands share-alike terms.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Motubrain 2.0 repository license badge"
+    },
+    {
+     "claim": "You were tempted to sell robot work and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid Motubrain 2.0 product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Motubrain 2.0 repository"
+    }
+   ]
   }
  ],
  "capital_definitions": {
