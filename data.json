@@ -32910,6 +32910,242 @@
      "source_name": "analyst judgment based on the CSC call announcement"
     }
    ]
+  },
+  {
+   "title": "Run Lento 1.0 and sell one supervised robot arm setup on Apache 2.0 weights the client owns",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Striding AI released Lento 1.0 on December 16, 2026. Lento 1.0 is a 27B robot policy built on Qwen3.8-27B, and the maker releases the weights under Apache 2.0. The maker trained Lento 1.0 only in simulation on 6,584 trajectories, with zero real robot demonstrations, and the card publishes no training data to rebuild it, so this is open weights, not fully open source. Open weights fits here because the robot action is new and the weights plus serving code download today. The maker reports 82.5 percent average success on a real Franka FR3 across four tasks, and that latency test used eight H100 GPUs. You rent GPU time, run Lento 1.0 through the open RUAInfer serving code, and sell one supervised tabletop setup where a human watches every move and the client keeps the weights.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if you rent GPU time at a price one client accepts and one lab or workshop pays for a supervised tabletop setup.",
+   "confidence": "low, based on the Lento 1.0 model card for the size, the Apache 2.0 licence, the simulation only training, and the self reported robot results, with client demand untested",
+   "impacts": {
+    "Financial": "You sell one supervised robot setup that runs on weights the client owns. You pay no per action fee to a closed model provider for each run.",
+    "Social": "You show labs a robot policy they can download and inspect. You build bridging ties with workshops that run tabletop arms.",
+    "Health": "You keep a human beside the arm for every paid demo. You run the setup in daylight and protect your sleep schedule.",
+    "Moral": "You put Apache 2.0 weights to work where the client can inspect what runs. You state plainly that training was simulation only and the rebuild path is not open."
+   },
+   "sourced_from": "Lento 1.0 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/striding-ai/Lento-1.0",
+    "label": "Lento 1.0 model card"
+   },
+   "url": "https://huggingface.co/striding-ai/Lento-1.0",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One lab or workshop pays for a supervised Lento 1.0 tabletop setup.",
+    "The GPU cost or the simulation only training blocks every sale."
+   ],
+   "diagnostic_evidence": "A paid supervised setup on client owned weights supports the first hypothesis. No paying client after outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "You can rent GPU time and reach one lab or workshop with a tabletop arm.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your first supervised Lento 1.0 demo finishes or fails",
+    "One client signs for a supervised robot setup",
+    "Striding AI releases the training data or a new Lento version"
+   ],
+   "reroute_if": "Your setup sells: stay Exploit and sell the next one. No client pays: move to Ignore until the training data or a cheaper serving path ships.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Striding AI released Lento 1.0 on December 16, 2026, as a 27B robot policy built on Qwen3.8-27B."
+    },
+    {
+     "type": "fact",
+     "text": "Striding AI releases the Lento 1.0 weights under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker trained Lento 1.0 only in simulation on 6,584 trajectories, with zero real robot demonstrations."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 82.5 percent average success on a real Franka FR3 across four tasks, with latency measured on eight H100 GPUs."
+    },
+    {
+     "type": "judgment",
+     "text": "A lab or workshop has a concrete reason to pay for a supervised setup on weights it owns."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent GPU time and reach one lab or workshop with a tabletop arm."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter if you rent GPU time at a price one client accepts and one lab or workshop pays for a supervised tabletop setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Striding AI released Lento 1.0 on December 16, 2026, as a 27B robot policy built on Qwen3.8-27B.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lento 1.0 model card"
+    },
+    {
+     "claim": "Striding AI releases the Lento 1.0 weights under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lento 1.0 model card"
+    },
+    {
+     "claim": "The maker trained Lento 1.0 only in simulation on 6,584 trajectories, with zero real robot demonstrations.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lento 1.0 model card"
+    },
+    {
+     "claim": "The maker reports 82.5 percent average success on a real Franka FR3 across four tasks, with latency measured on eight H100 GPUs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Lento 1.0 model card"
+    },
+    {
+     "claim": "A lab or workshop has a concrete reason to pay for a supervised setup on weights it owns.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Lento 1.0 model card"
+    },
+    {
+     "claim": "You can rent GPU time and reach one lab or workshop with a tabletop arm.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter if you rent GPU time at a price one client accepts and one lab or workshop pays for a supervised tabletop setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Lento 1.0 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Google GLR v4 on the client machine and sell one private avatar landmark setup",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Google released GLR v4.0, and the model card was current on December 18, 2026. GLR predicts 729 facial landmarks plus a confidence score for each point from one cropped face image. Google licenses the project and the model weights under Apache 2.0, and the card states no training data release, so this is open weights, not fully open source. Open weights fits here because the small variant is about 33 MB and runs on a plain CPU, so faces never leave the client machine. Google states the model serves graphics, avatar animation, and face analysis research, and Google rules out biometric identification, surveillance, and clinical use. You run GLR-Small on the client machine and sell one private avatar or animation landmark setup to a creator or XR team.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if you build one working landmark demo and one creator or XR team pays for a private setup.",
+   "confidence": "medium, based on the GLR v4 model card for the landmark count, the variant sizes, the Apache 2.0 licence, and the stated use limits, with client demand untested",
+   "impacts": {
+    "Financial": "You sell one private landmark setup that runs on the client machine. You pay no per frame fee to a closed model provider for each run.",
+    "Social": "You show creators a face tool that keeps every frame local. You build bridging ties with XR and animation teams.",
+    "Health": "You test the demo on your own face in short sessions. You finish the setup in daylight and protect your sleep schedule.",
+    "Moral": "You put Apache 2.0 weights to work where faces stay private. You refuse identification and surveillance work in plain words."
+   },
+   "sourced_from": "GLR v4 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/glr-v4",
+    "label": "GLR v4 model card"
+   },
+   "url": "https://huggingface.co/google/glr-v4",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One creator or XR team pays for a private GLR v4 landmark setup.",
+    "The single face limit or weak demand blocks every sale."
+   ],
+   "diagnostic_evidence": "A paid private setup supports the first hypothesis. No paying client after outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one working landmark demo and reach one creator or XR team.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your first GLR-Small demo finishes or fails",
+    "One client signs for a private landmark setup",
+    "Google ships a new GLR version or changes the licence"
+   ],
+   "reroute_if": "Your setup sells: stay Exploit and sell the next one. No client pays: move to Ignore until a multi face version ships.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GLR v4.0 predicts 729 facial landmarks plus a confidence score for each point from one cropped face image."
+    },
+    {
+     "type": "fact",
+     "text": "Google licenses the GLR project and model weights under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "GLR-Small is about 33 MB for CPU use, and GLR-Large is about 1.59 GB for offline fitting."
+    },
+    {
+     "type": "fact",
+     "text": "Google rules out biometric identification, surveillance, and clinical use for GLR."
+    },
+    {
+     "type": "judgment",
+     "text": "A creator or XR team has a concrete reason to pay for landmarks that never leave its machine."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one working landmark demo and reach one creator or XR team."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter if you build one working landmark demo and one creator or XR team pays for a private setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GLR v4.0 predicts 729 facial landmarks plus a confidence score for each point from one cropped face image.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "Google licenses the GLR project and model weights under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "GLR-Small is about 33 MB for CPU use, and GLR-Large is about 1.59 GB for offline fitting.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "Google rules out biometric identification, surveillance, and clinical use for GLR.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "A creator or XR team has a concrete reason to pay for landmarks that never leave its machine.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on GLR v4 model card"
+    },
+    {
+     "claim": "You can build one working landmark demo and reach one creator or XR team.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter if you build one working landmark demo and one creator or XR team pays for a private setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on GLR v4 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
