@@ -475,6 +475,13 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-building-one-fully-open-model":"",
+ "train-one-offline-gaming-agent-as-an-open-weights-model-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind":"train-one-offline-gaming-agent-as-a-fully-open-model-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind",
+ "send-the-nebius-builder-program-compute-grants-to-an-open-ai-team-in-europe":"",
+ "apply-to-the-sovereign-tech-fund-for-work-over-50-000-euros-if-you-maintain-open-ai-base-technology":"",
+ "comment-by-february-16-so-new-york-financial-regulators-hear-how-open-source-agents-differ-from-proprietary-ones":"",
+ "send-this-horizon-europe-call-to-a-european-energy-team-10-million-euros-per-project-for-open-source-ai-on-the-grid":"",
+ "apply-to-spiral-for-a-grant-to-build-open-source-ai":"apply-to-spiral-for-100-000-to-build-one-fully-open-model-you-cannot-sell",
  "apply-for-a-mozilla-foundation-fellowship-to-build-sovereign-open-ai-letters-close-december-17":"apply-by-december-17-for-a-mozilla-fellowship-up-to-125-000-to-build-open-ai-people-can-own-and-run",
  "apply-by-january-6-for-changemakers-support-to-build-open-source-ai-infrastructure":"apply-by-january-6-for-changemakers-support-if-you-already-lead-an-open-source-ai-initiative",
  "build-a-pubmed-search-tool-with-a-fully-open-model-for-the-nih-spark-prize":"build-a-pubmed-search-tool-with-a-fully-open-model-by-january-15-for-the-100-000-nih-spark-first-prize",
@@ -538,7 +545,7 @@ redirects={
  "apply-january-1-to-31-for-an-alpha-omega-grant-to-secure-the-open-source-ai-code-you-maintain":"apply-january-1-to-31-for-an-alpha-omega-grant-to-secure-one-fully-open-model-release-pipeline",
  "apply-to-the-neon-open-source-program-for-sponsorship-money-to-maintain-the-open-source-ai-code-you-ship":"apply-to-the-neon-open-source-program-for-sponsorship-money-to-maintain-one-fully-open-model",
  "apply-to-the-herodevs-fund-for-paid-time-fixing-flaws-in-the-open-source-ai-code-you-maintain":"apply-to-the-herodevs-fund-for-paid-time-fixing-flaws-in-one-fully-open-model",
- "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-on-your-open-source-ai-project":"apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-building-one-fully-open-model",
+ "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-on-your-open-source-ai-project":"",
  "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-building-open-source-ai-tooling":"apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-porting-one-fully-open-model-to-risc-v",
  "build-an-openclaw-workflow-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"build-an-openclaw-workflow-on-one-fully-open-model-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark",
  "register-by-december-18-for-the-synalinks-hackathon-and-ship-apache-2-0-weight-space-code-for-up-to-250-euros":"register-by-december-18-for-the-synalinks-hackathon-and-publish-one-small-open-model-under-apache-2-0-for-up-to-250-euros",
@@ -549,7 +556,7 @@ redirects={
  "send-this-lawmaker-outreach-prompt-to-a-builder-who-will-write-in-their-own-voice":"send-this-lawmaker-outreach-prompt-to-a-builder-who-will-write-against-one-bill-that-threatens-open-model-release",
  "build-one-agent-with-shared-memory-by-january-17-for-a-4-000-contextcon-grand-prize":"build-one-agent-with-shared-memory-on-a-fully-open-model-by-january-17-for-a-4-000-contextcon-grand-prize",
  "apply-on-a-rolling-basis-for-5-000-to-50-000-from-nosana-and-keep-everything-you-create":"apply-on-a-rolling-basis-for-5-000-to-50-000-from-nosana-to-train-or-host-one-fully-open-model",
- "build-one-offline-gaming-agent-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind":"train-one-offline-gaming-agent-as-an-open-weights-model-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind",
+ "build-one-offline-gaming-agent-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind":"train-one-offline-gaming-agent-as-a-fully-open-model-by-march-1-for-a-share-of-50-000-from-kaggle-and-google-deepmind",
  "send-an-nsf-sbir-project-pitch-now-for-up-to-305-000-to-build-open-source-ai-your-small-business-owns":"send-an-nsf-sbir-project-pitch-now-for-up-to-305-000-to-build-one-fully-open-model-your-small-business-owns",
  "apply-on-a-rolling-basis-for-the-sequoia-open-source-fellowship-and-keep-ownership-of-your-open-ai-project":"apply-on-a-rolling-basis-for-the-sequoia-open-source-fellowship-to-improve-one-fully-open-model",
  "enter-the-nia-start-up-challenge-by-january-15-for-a-24-000-cash-finalist-prize-to-build-open-ai-for-healthy-aging":"enter-the-nia-start-up-challenge-by-january-15-for-a-24-000-cash-finalist-prize-by-fine-tuning-one-fully-open-model-for-healthy-aging",

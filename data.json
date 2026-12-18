@@ -1408,7 +1408,7 @@
    "links": []
   },
   {
-   "title": "Apply to Spiral for a grant to build open source AI",
+   "title": "Apply to Spiral for $100,000 to build one fully open model you cannot sell",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
    "why": "Spiral says it is earmarking millions of dollars for open source AI grants. A Spiral grant typically pays $100K USD over 12 months, remote and worldwide, for one open source AI project over the long term, with travel stipend eligibility and a network of almost a hundred former grantees. Spiral bars you from selling the funded work. The tradeoff is plain: you give up selling the funded work and you gain a paid year to build it in the open. You state your bar in the proposal: 7/7 rebuildable open source. You send a detailed proposal to grants@spiral.xyz. You ask Spiral which standard open source license your project must use, so other people can still sell with it.",
@@ -4655,113 +4655,6 @@
    }
   },
   {
-   "title": "Apply to the Sovereign Tech Fund for work over 50,000 euros if you maintain open AI base technology",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "The Sovereign Tech Fund commissions work on open digital base technologies. Your proposed work must cost more than 50,000 euros. Your component must already exist with a history and a community, because the fund rejects prototypes and speculative projects. Your code must carry a license that lets anyone freely reuse, change, and redistribute it. You apply through the fund application platform with an expression of interest first, and the fund says the full process takes six months on average. You name the open AI builders who depend on your inference, training, or model tooling library. You apply only for a library that one named fully open model directly needs to train, run, or reach users, and you name that model and the builders who depend on it.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter by sending one expression of interest for work costing more than 50,000 euros.",
-   "confidence": "medium, based on the Sovereign Tech Fund program page, with selection and timing set by the fund",
-   "impacts": {
-    "Financial": "You gain a commission worth more than 50,000 euros if the fund selects your component. You pay maintainers from that commission instead of unpaid nights.",
-    "Social": "You name the projects that depend on your component in one public application. If one dependent maintainer backs your case, you build a bridging tie across the open AI stack.",
-    "Health": "You fund maintenance work in planned hours instead of emergency nights. You keep a steadier week while the component stays healthy.",
-    "Moral": "You keep base technology open under a license anyone can reuse. You defend creating, using, and distributing open source AI at the layer every builder stands on."
-   },
-   "sourced_from": "Sovereign Tech Fund program page",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.sovereign.tech/programs/fund",
-    "label": "program page"
-   },
-   "url": "https://apply.sovereign.tech",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "The fund selects your component and commissions the maintenance work you proposed.",
-    "The fund passes, because your component reads as one product rather than base technology others depend on."
-   ],
-   "diagnostic_evidence": "A reply asking for a full proposal supports the first hypothesis. A pass naming weak ecosystem impact supports the second.",
-   "assumptions": [
-    {
-     "text": "You maintain an established open source component that other open AI builders already depend on.",
-     "test": "You list three open source projects that depend on your component before you apply.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "indicators": [
-    "The fund replies to your expression of interest",
-    "The fund asks for a full proposal",
-    "A dependent project backs your application"
-   ],
-   "reroute_if": "The fund selects your component: stay Exploit and publish the work plan openly. The fund passes: move to Share and send this fund to one maintainer whose component fits better.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The Sovereign Tech Fund commissions work on open digital base technologies, and the estimated cost of the proposed work must exceed 50,000 euros."
-    },
-    {
-     "type": "fact",
-     "text": "The fund requires an established open source component with a history and community, and it rejects prototypes and speculative or recently launched projects."
-    },
-    {
-     "type": "fact",
-     "text": "Supported code must carry a license that lets anyone freely reuse, change, and redistribute it, with OSI-approved or FSF Free and Libre licenses acceptable."
-    },
-    {
-     "type": "judgment",
-     "text": "Inference, training, or model tooling libraries that open AI builders depend on fit the base technology test better than one new model."
-    },
-    {
-     "type": "assumption",
-     "text": "You maintain an established open source component that other open AI builders already depend on."
-    },
-    {
-     "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step this quarter by sending one expression of interest for work costing more than 50,000 euros."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The Sovereign Tech Fund commissions work on open digital base technologies, and the estimated cost of the proposed work must exceed 50,000 euros.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sovereign Tech Fund program page"
-    },
-    {
-     "claim": "The fund requires an established open source component with a history and community, and it rejects prototypes and speculative or recently launched projects.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sovereign Tech Fund program page"
-    },
-    {
-     "claim": "Supported code must carry a license that lets anyone freely reuse, change, and redistribute it, with OSI-approved or FSF Free and Libre licenses acceptable.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sovereign Tech Fund program page"
-    },
-    {
-     "claim": "Inference, training, or model tooling libraries that open AI builders depend on fit the base technology test better than one new model.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the program page"
-    },
-    {
-     "claim": "You maintain an established open source component that other open AI builders already depend on.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter by sending one expression of interest for work costing more than 50,000 euros.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the program page"
-    }
-   ]
-  },
-  {
    "title": "Oppose Virginia emergency compute shutdown power over open models before the 2027 session",
    "decision": "Ensure",
    "date": "2026-12-16",
@@ -4876,7 +4769,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "GitHub runs the Secure Open Source Fund for maintainers of open source projects, including projects critical to the AI stack. Each selected project receives $10,000, paid as $6,000 during the program and $2,000 at each of the 6 month and 12 month check-ins. You also get a 3 week security education program, GitHub Security Lab office hours, Copilot and AutoFix access, and $10,000 in Azure credits. Applications stay open on a rolling basis and one application keeps you eligible for future sessions. You must be 18 or older, maintain the project, hold a clear open source license, and show community traction and a governance structure. You apply with the security fixes your open AI library, inference tool, or agent framework needs most. You apply as maintainer of the training or inference code for one named fully open model, and your security fixes keep that model downloadable and runnable.",
+   "why": "GitHub runs the Secure Open Source Fund for maintainers of open source projects, including projects critical to the AI stack. Each selected project receives $10,000, paid as $6,000 during the program and $2,000 at each of the 6 month and 12 month check-ins. You also get a 3 week security education program and GitHub Security Lab office hours. Applications stay open on a rolling basis and one application keeps you eligible for future sessions. You must be 18 or older, maintain the project, hold a clear open source license, and show community traction and a governance structure. You apply with the security fixes your open AI library, inference tool, or agent framework needs most. You apply as maintainer of the training or inference code for one named fully open model, and your security fixes keep that model downloadable and runnable.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter by sending one application for a project you maintain.",
    "confidence": "high, based on the GitHub fund page and GitHub blog post",
    "impacts": {
@@ -7029,103 +6922,6 @@
    ]
   },
   {
-   "title": "Apply January 18 to February 2 to mentor Google Summer of Code contributors building one fully open model",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "Google announced Summer of Code 2027 on its open source blog. Mentoring organization applications run January 18 to February 2, 2027, and your organization must be an active open source project with a solid community for 1.5 years that has already released software under an OSI-approved license. Google asks every community to state a clear AI tool usage policy before applying. Contributor applications run March 15 to 30, 2027, and new contributors spend three months starting in May building real software beside mentors and releasing open source code. You prepare your project ideas and AI policy now so you can apply the week the window opens. Your contributor projects build training, evaluation, or distribution code and data for one named fully open model.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by preparing your organization application before January 18, 2027.",
-   "confidence": "high, based on the Google Open Source Blog announcement for the dates, the 1.5 year community rule, and the AI policy ask",
-   "impacts": {
-    "Financial": "You gain paid contributor time on your open source AI project for three months. You ship roadmap work a small shop could not fund alone.",
-    "Social": "You mentor new contributors who can become long-term maintainers. You build bridging ties across a global open source community.",
-    "Health": "You share maintenance load with mentored contributors instead of carrying it alone. You keep your evenings for rest and plan the summer around scoped projects instead of nightly triage.",
-    "Moral": "You grow a project that stays under an OSI-approved license for everyone. You defend creating, using, and distributing open source AI by teaching newcomers in public."
-   },
-   "sourced_from": "Google Open Source Blog announcement",
-   "evidence": {
-    "primary": true,
-    "url": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html",
-    "label": "Google Summer of Code 2027 announcement"
-   },
-   "url": "https://summerofcode.withgoogle.com/programs/2027",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Google accepts your organization and contributors build on your project all summer.",
-    "Google passes this year, and you apply again with a stronger community record."
-   ],
-   "diagnostic_evidence": "An acceptance message from Google supports the first hypothesis. A pass message supports the second.",
-   "assumptions": [
-    {
-     "text": "Your project has a solid community for 1.5 years and released software under an OSI-approved license.",
-     "test": "You name the license, the first release date, and three active community members before you apply.",
-     "review_date": "2027-01-18"
-    }
-   ],
-   "indicators": [
-    "Organization applications open January 18, 2027",
-    "Google accepts or passes your organization",
-    "Contributor applications open March 15, 2027"
-   ],
-   "reroute_if": "Google accepts your organization: stay Exploit and recruit contributors in March. Google passes: move to Share and send your project ideas to an accepted organization.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Mentoring organization applications for Google Summer of Code 2027 run January 18 to February 2, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "An organization must be an active open source project with a solid community for 1.5 years that released software under an OSI-approved license."
-    },
-    {
-     "type": "fact",
-     "text": "Contributor applications run March 15 to 30, 2027, and contributors build for three months starting in May beside mentors."
-    },
-    {
-     "type": "assumption",
-     "text": "Your project has a solid community for 1.5 years and released software under an OSI-approved license."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step this month by preparing your organization application before January 18, 2027."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Mentoring organization applications for Google Summer of Code 2027 run January 18 to February 2, 2027.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Google Open Source Blog announcement"
-    },
-    {
-     "claim": "An organization must be an active open source project with a solid community for 1.5 years that released software under an OSI-approved license.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Google Open Source Blog announcement"
-    },
-    {
-     "claim": "Contributor applications run March 15 to 30, 2027, and contributors build for three months starting in May beside mentors.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Google Open Source Blog announcement"
-    },
-    {
-     "claim": "Your project has a solid community for 1.5 years and released software under an OSI-approved license.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you can complete the Exploit step this month by preparing your organization application before January 18, 2027.",
-     "source": "B",
-     "information": "3",
-     "source_name": "Google Open Source Blog announcement"
-    }
-   ]
-  },
-  {
    "title": "Apply January 8 to February 7 for a paid RISC-V mentorship porting one fully open model to RISC-V",
    "decision": "Exploit",
    "date": "2026-12-16",
@@ -7456,123 +7252,6 @@
      "source_name": "analyst judgment based on the statehouse campaign page"
     }
    ]
-  },
-  {
-   "title": "Comment by February 16 so New York financial regulators hear how open source agents differ from proprietary ones",
-   "decision": "Ensure",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "both",
-   "why": "The New York Department of Financial Services issued a request for information on consumer-facing agentic AI on December 3, 2026, addressed to regulated entities and interested stakeholders. Question 2 asks the extent to which consumers use open-source or open-weight agents versus proprietary agents for financial purposes. Question 24 asks how risks change based on whether the agentic system is proprietarily developed versus open source. The letter itself notes that open-source models let security researchers evaluate the code. You email one short answer by February 16, 2027 to innovation@dfs.ny.gov with the subject line Request for Information Regarding Agentic AI, and you state the auditability case in plain words: you can inspect the code and weights, run the agent on your own machine, and show a regulator exactly what it did. DFS says responses will inform potential supervisory and regulatory actions, so you put that record in before rules are written.",
-   "likelihood": "Very likely (about 90%) you can complete the Ensure step this month by emailing one short answer to DFS before February 16.",
-   "confidence": "high, based on the DFS industry letter for the questions, the deadline, the submission address, and the stated use of responses",
-   "impacts": {
-    "Financial": "You help keep consumer finance work open to small open deployments that a regulator can inspect. You win work where a client can show an examiner the exact code and weights you shipped.",
-    "Social": "You put your name beside builders who answer regulators with evidence. You build a bridging tie to finance readers who use DFS language.",
-    "Health": "You send one short email and close the tab. You keep your week for building instead of watching a comment docket.",
-    "Moral": "You defend creating, using, and distributing open source AI where money moves. You stand for agents anyone can inspect over agents nobody can check."
-   },
-   "sourced_from": "DFS industry letter, December 3, 2026",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
-    "label": "DFS industry letter"
-   },
-   "url": "mailto:innovation@dfs.ny.gov",
-   "links": [
-    {
-     "label": "Check the policy tracker at osaidefense.org",
-     "url": "https://osaidefense.org/policy-tracker/"
-    },
-    {
-     "label": "Join the OSAIDefense forum",
-     "url": "https://forum.osaidefense.org"
-    }
-   ],
-   "question_type": "warning",
-   "hypotheses": [
-    "DFS writes supervisory expectations that judge controls and auditability, and open agents pass on evidence.",
-    "DFS writes expectations around a known corporate developer, and open agents carry extra burden by default."
-   ],
-   "diagnostic_evidence": "Guidance naming inspectable code and local control as strengths supports the first hypothesis. Guidance treating no corporate developer as a risk by itself supports the second.",
-   "assumptions": [
-    {
-     "text": "You build or sell open agent work that finance clients or consumers could use.",
-     "test": "You write three bullets naming one open agent use and one control you can show.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "indicators": [
-    "The response window closes February 16, 2027",
-    "DFS publishes guidance or supervisory expectations on agentic AI",
-    "Finance buyers cite DFS language in agent requirements"
-   ],
-   "reroute_if": "Guidance rewards auditable open agents: move to Share and send it to finance buyers you pitch. Guidance burdens open agents by default: stay Ensure and answer the next DFS step with other builders.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "DFS issued the request on December 3, 2026 to regulated entities and interested stakeholders, with responses due February 16, 2027 by email."
-    },
-    {
-     "type": "fact",
-     "text": "Question 2 asks about open-source or open-weight agent use versus proprietary, and question 24 asks how risks change for open source versus proprietary systems."
-    },
-    {
-     "type": "fact",
-     "text": "DFS says responses will inform potential supervisory and regulatory actions."
-    },
-    {
-     "type": "judgment",
-     "text": "A named answer on auditability helps rules judge controls instead of ownership model."
-    },
-    {
-     "type": "assumption",
-     "text": "You build or sell open agent work that finance clients or consumers could use."
-    },
-    {
-     "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Ensure step this month by emailing one short answer to DFS before February 16."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "DFS issued the request on December 3, 2026 to regulated entities and interested stakeholders, with responses due February 16, 2027 by email.",
-     "source": "A",
-     "information": "1",
-     "source_name": "DFS industry letter"
-    },
-    {
-     "claim": "Question 2 asks about open-source or open-weight agent use versus proprietary, and question 24 asks how risks change for open source versus proprietary systems.",
-     "source": "A",
-     "information": "1",
-     "source_name": "DFS industry letter"
-    },
-    {
-     "claim": "DFS says responses will inform potential supervisory and regulatory actions.",
-     "source": "A",
-     "information": "1",
-     "source_name": "DFS industry letter"
-    },
-    {
-     "claim": "A named answer on auditability helps rules judge controls instead of ownership model.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the DFS industry letter"
-    },
-    {
-     "claim": "You build or sell open agent work that finance clients or consumers could use.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very likely (about 90%) you can complete the Ensure step this month by emailing one short answer to DFS before February 16.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the DFS industry letter"
-    }
-   ],
-   "review": "Not yet reviewed"
   },
   {
    "title": "Fine-tune NVIDIA GR00T N1.7 on your robot demonstrations and sell the manipulation cell",
@@ -8095,103 +7774,6 @@
      "source": "B",
      "information": "3",
      "source_name": "NSF Translation to Practice solicitation"
-    }
-   ]
-  },
-  {
-   "title": "Send this Horizon Europe call to a European energy team: 10 million euros per project for open source AI on the grid",
-   "decision": "Share",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "Horizon Europe topic HORIZON-CL5-2027-02-D3-24 funds large scale validation of open source generative AI tools and models for real-time grid monitoring, balancing, forecasting, and consumer empowerment in a distributed energy system. The call budget is 20 million euros, the expected contribution is 10 million euros per project at a 70 percent financing rate, and the call closes March 31, 2027. Small and medium enterprises can take part, and the work runs on operational grids in Europe, so a team there must lead. You send the call to one European energy or open source team you know, with the topic code and the closing date in your message.",
-   "likelihood": "Likely (about 70%) you can complete the Share step this month by sending the topic code and closing date to one European team that works on grid software.",
-   "confidence": "medium, based on the Horizon Europe call listing for the topic, budget, financing rate, eligibility, and closing date",
-   "impacts": {
-    "Financial": "You gain a shot at paid partner work if a consortium you alert wins a project. You earn goodwill with a team that hires open source help across borders.",
-    "Social": "You build a bridging tie to European grid and open source builders. You join the short list of people who send useful calls before deadlines.",
-    "Health": "You spend one message instead of months writing a consortium bid you cannot lead. You keep your own building hours for work you control.",
-    "Moral": "You defend creating, using, and distributing open source AI where it runs public infrastructure. You help open tools, not black boxes, watch over the grid."
-   },
-   "sourced_from": "Horizon Europe call listing",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.fundingprogrammesportal.gov.cy/en/call/large-scale-operational-validation-and-upscaling-of-state-of-the-art-generative-ai-tools-and-models-powering-a-next-generation-digital-energy-system-en-2026/",
-    "label": "Horizon Europe call listing"
-   },
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "A European team forms a consortium around open source grid AI and submits by March 31, 2027.",
-    "No team you know can lead, and the call still teaches you where open grid money flows."
-   ],
-   "diagnostic_evidence": "A team reply naming consortium partners supports the first hypothesis. Passes citing missing grid access support the second.",
-   "assumptions": [
-    {
-     "text": "You know one European team that works on grid software or open source AI.",
-     "test": "You name the team and the topic code in your message before you send.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "indicators": [
-    "A team replies and starts a consortium",
-    "A proposal goes in by March 31, 2027",
-    "Funded projects publish open source grid tools"
-   ],
-   "reroute_if": "A team invites you in as a partner: move to Exploit and do your slice. Nobody can lead by February: move to Ignore and stop tracking this call.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Topic HORIZON-CL5-2027-02-D3-24 validates open source generative AI tools for real-time grid monitoring, balancing, and forecasting."
-    },
-    {
-     "type": "fact",
-     "text": "The call budget is 20 million euros with an expected 10 million euros per project at 70 percent financing."
-    },
-    {
-     "type": "fact",
-     "text": "The call closes March 31, 2027, and small and medium enterprises can take part."
-    },
-    {
-     "type": "assumption",
-     "text": "You know one European team that works on grid software or open source AI."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Share step this month by sending the topic code and closing date to one European team that works on grid software."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Topic HORIZON-CL5-2027-02-D3-24 validates open source generative AI tools for real-time grid monitoring, balancing, and forecasting.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Horizon Europe call listing"
-    },
-    {
-     "claim": "The call budget is 20 million euros with an expected 10 million euros per project at 70 percent financing.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Horizon Europe call listing"
-    },
-    {
-     "claim": "The call closes March 31, 2027, and small and medium enterprises can take part.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Horizon Europe call listing"
-    },
-    {
-     "claim": "You know one European team that works on grid software or open source AI.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you can complete the Share step this month by sending the topic code and closing date to one European team that works on grid software.",
-     "source": "B",
-     "information": "3",
-     "source_name": "Horizon Europe call listing"
     }
    ]
   },
@@ -13199,7 +12781,7 @@
    ]
   },
   {
-   "title": "Train one offline gaming agent as an open weights model by March 1 for a share of $50,000 from Kaggle and Google DeepMind",
+   "title": "Train one offline gaming agent as a fully open model by March 1 for a share of $50,000 from Kaggle and Google DeepMind",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -20680,104 +20262,6 @@
    "scripts": {}
   },
   {
-   "title": "Send the Nebius Builder Program compute grants to an open AI team in Europe",
-   "decision": "Share",
-   "openness": "both",
-   "why": "Nebius runs a Builder Program that backs independent developers, open source builders, researchers, and small teams across Europe with compute grants. Nebius names open models, coding agents, inference infrastructure, and post-training tools as the work it wants to help. The program page states no per grant amount and no deadline, so you present the grant as compute help with terms on the page, never as a cash amount. You send the program page to one open AI team in Europe, so the compute lands on builders who keep their models runnable by others.",
-   "likelihood": "Very likely (about 90%) you can complete the Share step today by sending the Nebius Builder Program page to one open AI team in Europe.",
-   "confidence": "medium, based on the Nebius Builder Program page for the audience and the compute grants, with per grant amount and deadline unstated on that page",
-   "impacts": {
-    "Financial": "You help one European team reach compute grants it would otherwise buy. You keep a named contact at a team that builds on open models.",
-    "Social": "You build bridging ties with European builders who ship open AI. You join the people who route real compute to small teams.",
-    "Health": "You send one message with the program page and finish in one short sitting. You keep your evening free.",
-    "Moral": "You defend creating, using, and distributing open source AI by routing compute to a team that builds in the open. You show small teams can get backing without renting a closed lab."
-   },
-   "sourced_from": "Nebius Builder Program page",
-   "evidence": {
-    "primary": true,
-    "url": "https://dev.nebius.com/builders-compute-grants",
-    "label": "Nebius Builder Program page"
-   },
-   "url": "https://dev.nebius.com/builders-compute-grants",
-   "question_type": "estimative",
-   "hypotheses": [
-    "The team you send this to applies and wins compute grants for open work.",
-    "The team does not apply, and your message still puts the program in front of a team that can use it later."
-   ],
-   "diagnostic_evidence": "A submitted application from the team supports the first hypothesis. A reply saying the team cannot apply supports the second.",
-   "assumptions": [
-    {
-     "text": "You know or can reach one open AI team in Europe that fits the program.",
-     "test": "You send the program page to one such team and count replies.",
-     "review_date": "2027-01-17"
-    }
-   ],
-   "indicators": [
-    "The team confirms it will apply",
-    "Nebius publishes per grant amounts or a deadline",
-    "A team you know wins compute grants"
-   ],
-   "reroute_if": "The team applies: stay Share and help with the application. Nebius states amounts you qualify for: move to Exploit and apply yourself. The program closes: move to Ignore.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Nebius backs independent developers, open source builders, researchers, and small teams across Europe with compute grants."
-    },
-    {
-     "type": "fact",
-     "text": "Nebius names open models, coding agents, inference infrastructure, and post-training tools as target work."
-    },
-    {
-     "type": "fact",
-     "text": "The program page states no per grant amount and no deadline."
-    },
-    {
-     "type": "assumption",
-     "text": "You know or can reach one open AI team in Europe that fits the program."
-    },
-    {
-     "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Share step today by sending the Nebius Builder Program page to one open AI team in Europe."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Nebius backs independent developers, open source builders, researchers, and small teams across Europe with compute grants.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Nebius Builder Program page"
-    },
-    {
-     "claim": "Nebius names open models, coding agents, inference infrastructure, and post-training tools as target work.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Nebius Builder Program page"
-    },
-    {
-     "claim": "The program page states no per grant amount and no deadline.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Nebius Builder Program page"
-    },
-    {
-     "claim": "You know or can reach one open AI team in Europe that fits the program.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very likely (about 90%) you can complete the Share step today by sending the Nebius Builder Program page to one open AI team in Europe.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Nebius Builder Program page"
-    }
-   ],
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "links": [],
-   "scripts": {}
-  },
-  {
    "title": "Run NVIDIA Halos Safety Reasoner on one workstation GPU and sell driving simulation rollout review",
    "decision": "Exploit",
    "openness": "open weights",
@@ -27826,7 +27310,7 @@
    "title": "Fine-tune Molmo 3 4B or 8B on client images now that Ai2 released the fine-tuning code",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "Ai2 released the Molmo 3 4B and 8B weights on December 3, 2026. On December 17, 2026, Ai2 released code for fine-tuning both models on your own data and tasks. Ai2 plans to release the full training data set early next year, so today Molmo 3 is open weights with training code, not yet fully rebuildable open source. Molmo 3 points at objects, segments them, and reasons about 3D space in images and video. You fine-tune the 4B model on one client image set, such as shelf photos or equipment inspections, and sell the tuned deployment the client can run itself.",
+   "why": "Ai2 released the Molmo 3 4B and 8B weights on December 3, 2026. On December 17, 2026, Ai2 released code for fine-tuning both models on your own data and tasks. Ai2 plans to release the full training data set early next year, so today Molmo 3 is open weights with training code, not yet fully rebuildable open source. Molmo 3 points at objects, segments them, and reasons about 3D space in images and video. You fine-tune the 4B model on one client image set, such as shelf photos or equipment inspections, and sell the tuned deployment the client can run itself. Ai2 states a research and educational intent for Molmo 3, and some training datasets carry academic and noncommercial limits, so you check those terms before you quote a paid client job.",
    "url": "https://allenai.org/blog/molmo3",
    "evidence": {
     "primary": true,
@@ -29691,7 +29175,7 @@
   {
    "title": "Send this Massachusetts call to a Massachusetts nonprofit by January 29: up to $1,000,000 to fine-tune one model and release it under an open source license",
    "decision": "Share",
-   "openness": "open source",
+   "openness": "both",
    "capital": "Financial, Social bridging, Health, Moral",
    "why": "MassTech will fund Massachusetts teams that develop, fine-tune, or adapt AI models in priority sectors. Applications close January 29, 2027, and the lead applicant must be a Massachusetts college, university, or nonprofit. A respondent may request up to $1,000,000 for capital work, with a 25 percent match, and every awardee must share at least one public artifact. The program names release of models under open-source licenses as a benefit, and it does not require that release on every project. You send this call to one Massachusetts nonprofit and you ask that team to commit in its proposal to release the model, the training data it can share, and the code under an open source license.",
    "url": "https://aihub.masstech.org/massachusetts-ai-models-innovation-challenge",
@@ -29790,9 +29274,9 @@
   {
    "title": "Send this Nebius research grant to one academic researcher this month for GPU credits to train and publish one fully open model",
    "decision": "Share",
-   "openness": "open source",
+   "openness": "both",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "Nebius gives academic researchers GPU cloud credits, and Nebius sets the amount for each proposal. Applications stay open year-round, and a complete proposal sent by the last day of a month enters that month review cycle. Nebius does not require an open release on this page. You send this grant to one academic researcher and you ask that researcher to commit in the proposal to publish the trained model, the training data it can share, and the training code under an open source license. You spend the credits on training a fully open model, and you keep the public acknowledgement Nebius asks for.",
+   "why": "Nebius gives academic researchers GPU cloud credits, and Nebius sets the amount for each proposal. Applications stay open year-round, and a complete proposal sent by the last day of a month enters that month review cycle. Nebius does not require an open release on this page. You send this grant to one academic researcher and you ask that researcher to commit in the proposal to publish the trained model, the training data it can share, and the training code under an open source license. The researcher spends the credits on training the model and keeps the public acknowledgement Nebius asks for.",
    "url": "https://nebius.com/nebius-research-grants",
    "evidence": {
     "primary": true,
@@ -30375,7 +29859,7 @@
    "title": "Send this SGLang hackathon to one team of 3 to 5 by January 4: deploy Qwen4-35B on AMD hardware for a RMB 8,000 first prize",
    "decision": "Share",
    "openness": "open weights",
-   "why": "SGLang, Datawhale, AMD, and ModelScope run the Build on SGLang hackathon online from January 11 to January 17, 2027. Registration closes on January 4, 2027, and each team holds 3 to 5 members, so a solo reader cannot enter alone. AMD gives each team exclusive use of one Radeon PRO W7900D, and each team deploys an open source large model on that card with SGLang. The rules recommend Qwen4-35B and DaisyRose-27B, and the inference track benchmarks the fixed Q4 quantized Qwen4-35B weights. Submissions close on January 15, 2027 at 24:00 Beijing time, and first place pays RMB 8,000 plus an AMD Radeon RX 9070 XT 16GB card. The event is open to developers in China, and overseas developers may join after registering on the ADP China site. You send this call to one team that can field 3 to 5 members, and that team registers before January 4.",
+   "why": "SGLang, Datawhale, AMD, and ModelScope run the Build on SGLang hackathon online from January 11 to January 17, 2027. Registration closes on January 4, 2027, and each team holds 3 to 5 members, so a solo reader cannot enter alone. AMD gives each team exclusive use of one Radeon PRO W7900D, and each team deploys an open weights large model on that card with SGLang. The rules recommend Qwen4-35B and DaisyRose-27B, and the inference track benchmarks the fixed Q4 quantized Qwen4-35B weights. Submissions close on January 15, 2027 at 24:00 Beijing time, and first place pays RMB 8,000 plus an AMD Radeon RX 9070 XT 16GB card. The event is open to developers in China, and overseas developers may join after registering on the ADP China site. You send this call to one team that can field 3 to 5 members, and that team registers before January 4.",
    "url": "https://zero-to-sglang.datawhale.cc/eng/hackathon/rules.html",
    "evidence": {
     "primary": true,
@@ -30566,7 +30050,7 @@
    "title": "Do not sell EmbeddingGemma for Biomedicine as open source: Google gates it under HAI-DEF terms",
    "decision": "Ignore",
    "openness": "open weights",
-   "why": "Google released EmbeddingGemma for Biomedicine on December 17, 2026. The model maps medical images, clinical text, and single-cell profiles into one embedding space, and it runs offline at roughly 550 MB for text only and 880 MB for text and images. Google calls the model open, and Google distributes the download under the Health AI Developer Foundations Terms of Use, not under a standard open source license. The release does not publish training data or training code to rebuild it, so the model is gated weights, not 7/7 rebuildable open source. You read the HAI-DEF terms before you quote a client, you validate on the client data before you promise accuracy, and you sell private medical search on weights whose terms you can state in plain words.",
+   "why": "Google released EmbeddingGemma for Biomedicine on December 17, 2026. The model maps medical images, clinical text, and single-cell profiles into one embedding space, and it runs offline at roughly 550 MB for text only and 880 MB for text and images. Google calls the model open, and Google distributes the download under the Health AI Developer Foundations Terms of Use, not under a standard open source license. The release does not publish training data or training code to rebuild it, so the model is gated weights, not 7/7 rebuildable open source. You read the HAI-DEF terms before you quote a client, you validate on the client data before you promise accuracy, and you quote no client until the HAI-DEF terms clearly allow that use.",
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
    "evidence": {
     "primary": true,
@@ -31195,6 +30679,273 @@
      "source_name": "analyst judgment based on the Vast.ai Startup Program page"
     }
    ]
+  },
+  {
+   "title": "Run ERNIE 5.5 Flash Preview on rented GPUs and sell private spreadsheet and document agent setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Baidu released ERNIE 5.5 Flash Preview weights under the Apache License 2.0, and that license covers the Preview weights only. The model holds 280 billion parameters in total and uses 14 billion per token, with a context window of 1,048,576 tokens. Baidu trained it for coding, knowledge work, and long agent tasks, and Baidu serves it in production with SGLang or vLLM. Baidu calls the Preview an intermediate checkpoint, so some capabilities may still fall short because training is not finished. The release publishes no training data or training code to rebuild it, so this is open weights, not fully open source. You rent enough GPUs to serve the quantized weights, you test the model on one client spreadsheet and document set, and you sell the private setup only after your own test passes.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this quarter if you rent GPUs that fit the quantized weights and your own document test passes.",
+   "confidence": "medium, based on the Baidu model card for the license, the size, and the serving path, with client demand and Preview quality on your documents untested",
+   "impacts": {
+    "Financial": "You sell one private document agent setup that runs on GPUs you rent for the job. You pay no per token fee to a closed model provider for client documents.",
+    "Social": "You show local firms a large model running under your control on rented hardware. You build bridging ties with teams that need private document work.",
+    "Health": "You run long document jobs on rented GPUs instead of nursing a home rig through the night. You keep client files off closed provider servers and sleep on a normal schedule.",
+    "Moral": "You put an Apache 2.0 weights model to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "Baidu ERNIE 5.5 Flash Preview model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+    "label": "Baidu ERNIE 5.5 Flash Preview model card"
+   },
+   "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your document test passes and one client pays for a private setup.",
+    "The Preview checkpoint falls short on client documents, or GPU rental eats the margin."
+   ],
+   "diagnostic_evidence": "A paid client setup on your own test documents supports the first hypothesis. A failed test or a rental quote above your price supports the second.",
+   "assumptions": [
+    {
+     "text": "You can rent GPUs that fit the quantized weights and you have one client document set to test on.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Baidu ships the finished ERNIE 5.5 Flash release",
+    "Your document test passes or fails",
+    "One client signs for a private setup"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until Baidu ships the finished release.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Baidu released ERNIE 5.5 Flash Preview weights under the Apache License 2.0, covering the Preview weights only, with 280 billion total parameters, 14 billion active per token, and a 1,048,576 token context window."
+    },
+    {
+     "type": "fact",
+     "text": "Baidu calls the Preview an intermediate checkpoint with training not finished, and Baidu serves it in production with SGLang or vLLM."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent GPUs that fit the quantized weights and you have one client document set to test on."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this quarter if you rent GPUs that fit the quantized weights and your own document test passes."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Baidu released ERNIE 5.5 Flash Preview weights under the Apache License 2.0, covering the Preview weights only, with 280 billion total parameters, 14 billion active per token, and a 1,048,576 token context window.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Baidu ERNIE 5.5 Flash Preview model card"
+    },
+    {
+     "claim": "Baidu calls the Preview an intermediate checkpoint with training not finished, and Baidu serves it in production with SGLang or vLLM.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Baidu ERNIE 5.5 Flash Preview model card"
+    },
+    {
+     "claim": "You can rent GPUs that fit the quantized weights and you have one client document set to test on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this quarter if you rent GPUs that fit the quantized weights and your own document test passes.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Baidu ERNIE 5.5 Flash Preview model card"
+    }
+   ],
+   "featured": false
+  },
+  {
+   "title": "Send a two to five person Earth system team to Jena by January 26 to fine-tune the open source WeatherGenerator model",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The WeatherGenerator project runs its first Community Hackathon in Jena, Germany, from January 26 to January 28, 2027. Each team runs and fine-tunes WeatherGenerator, the open source Earth system model, for its own application. The project provides the tutorial, technical mentoring, pretrained checkpoints, and the compute to fine-tune during the event. Participation is free, travel and lodging are self funded, and a limited number of needs based travel grants may be available. Teams hold two to five people from research institutes, weather services, agencies, small firms, and industry, and applications are accepted on a rolling basis until capacity is reached. You send this call to one Earth system team that can travel to Jena, and that team applies while places remain.",
+   "likelihood": "Likely (about 70%) you can complete the Share step this month by sending this call to one Earth system team that can field two to five people and travel to Jena.",
+   "confidence": "medium, based on the ECMWF event page for the dates, the team size, and the provided compute, with remaining capacity unconfirmed",
+   "impacts": {
+    "Financial": "You route one team to free training, mentoring, checkpoints, and compute for three days. You spend no money on the event itself.",
+    "Social": "You build bridging ties with the team you send this call to. You become the person who routes real open model chances to builders.",
+    "Health": "You send one message in one short sitting during the day. You keep your own week free from travel you do not need to take.",
+    "Moral": "You put more hands on an open source model that anyone can run and rebuild. You defend distribution by growing the community that carries it."
+   },
+   "sourced_from": "ECMWF WeatherGenerator Community Hackathon page",
+   "evidence": {
+    "primary": true,
+    "url": "https://events.ecmwf.int/event/582/",
+    "label": "ECMWF WeatherGenerator Community Hackathon page"
+   },
+   "url": "https://events.ecmwf.int/event/582/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One team you send this call to applies and gets a place in Jena.",
+    "Capacity fills, or no team you know can travel to Jena in January."
+   ],
+   "diagnostic_evidence": "An acceptance from the team supports the first hypothesis. A full capacity notice or silence from every team supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one Earth system team of two to five people that can travel to Jena.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "One team replies that it will apply",
+    "The event page says capacity is reached",
+    "The hackathon runs January 26 to 28, 2027"
+   ],
+   "reroute_if": "The team gets a place: stay Share and ask what it fine-tuned. Capacity fills with no team entered: move to Ignore for this cycle.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The WeatherGenerator Community Hackathon runs in Jena, Germany, from January 26 to January 28, 2027, and each team runs and fine-tunes the open source WeatherGenerator model for its own application."
+    },
+    {
+     "type": "fact",
+     "text": "Participation is free with travel self funded, the project provides mentoring, pretrained checkpoints, and compute, teams hold two to five people, and applications are accepted on a rolling basis until capacity is reached."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one Earth system team of two to five people that can travel to Jena."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step this month by sending this call to one Earth system team that can field two to five people and travel to Jena."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The WeatherGenerator Community Hackathon runs in Jena, Germany, from January 26 to January 28, 2027, and each team runs and fine-tunes the open source WeatherGenerator model for its own application.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ECMWF WeatherGenerator Community Hackathon page"
+    },
+    {
+     "claim": "Participation is free with travel self funded, the project provides mentoring, pretrained checkpoints, and compute, teams hold two to five people, and applications are accepted on a rolling basis until capacity is reached.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ECMWF WeatherGenerator Community Hackathon page"
+    },
+    {
+     "claim": "You know one Earth system team of two to five people that can travel to Jena.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step this month by sending this call to one Earth system team that can field two to five people and travel to Jena.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ECMWF WeatherGenerator Community Hackathon page"
+    }
+   ],
+   "featured": false
+  },
+  {
+   "title": "Fund the Measuring AI Safety project to fine-tune and open source an evaluator model that replaces frontier model juries",
+   "decision": "Share",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "One independent researcher is raising about $30,000 on Manifund to fine-tune an open weights model that grades AI safety tests, replacing a jury of closed frontier models. The budget names 2,400 H100 GPU hours for model development and 1,200 H100 hours for benchmarking, and the researcher can start with $15,000 on a narrower plan. The researcher states the resulting model, frameworks, and datasets will be open sourced through arXiv, GitHub, and Hugging Face. The work takes four to six months, the researcher works alone, and external funding raised so far is $0. You send this project to one funder who wants safety grading that anyone can run, or you fund a slice yourself if the open release commitment is written into your grant.",
+   "likelihood": "Even chance (about 50%) you can complete the Share step this quarter by sending this project to one funder who backs open evaluator models.",
+   "confidence": "low, based on the Manifund project page for the budget and the open release plan, with one solo researcher and no external funding raised yet",
+   "impacts": {
+    "Financial": "You route money toward an evaluator model anyone can run without paying closed model juries. You gain a grading tool your own open model work can use for free.",
+    "Social": "You build bridging ties with the researcher and the funder you connect. You become known for routing money to open releases, not closed services.",
+    "Health": "You send one message in one short sitting during the day. You let a funded researcher carry the months of grading work.",
+    "Moral": "You help replace closed model juries with an evaluator anyone can inspect and rerun. You keep faith with open release by funding the model, the code, and the data together."
+   },
+   "sourced_from": "Manifund Measuring AI Safety project page",
+   "evidence": {
+    "primary": true,
+    "url": "https://manifund.org/projects/measuring-ai-safety",
+    "label": "Manifund Measuring AI Safety project page"
+   },
+   "url": "https://manifund.org/projects/measuring-ai-safety",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One funder you send this to backs the project and the open evaluator model ships.",
+    "No funder steps up, or the fine-tuned evaluator cannot match the closed jury."
+   ],
+   "diagnostic_evidence": "A funded project page and a public model release support the first hypothesis. A stalled raise or a published negative result supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one funder who backs open evaluator models, or you can fund a slice yourself.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The project raises its $15,000 starting amount",
+    "The researcher names the base open weights model",
+    "The evaluator model, frameworks, and datasets publish in the open"
+   ],
+   "reroute_if": "Funding lands: stay Share and track the open release. The raise stalls: move to Ignore until a funder appears.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Measuring AI Safety project seeks about $30,000, can start with $15,000, and budgets 2,400 H100 GPU hours for model development and 1,200 H100 hours for benchmarking."
+    },
+    {
+     "type": "fact",
+     "text": "The researcher plans to fine-tune an open weights model in the 4 billion to 32 billion range and open source the resulting model, frameworks, and datasets, with $0 in external funding raised so far."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one funder who backs open evaluator models, or you can fund a slice yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Share step this quarter by sending this project to one funder who backs open evaluator models."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Measuring AI Safety project seeks about $30,000, can start with $15,000, and budgets 2,400 H100 GPU hours for model development and 1,200 H100 hours for benchmarking.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Manifund Measuring AI Safety project page"
+    },
+    {
+     "claim": "The researcher plans to fine-tune an open weights model in the 4 billion to 32 billion range and open source the resulting model, frameworks, and datasets, with $0 in external funding raised so far.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Manifund Measuring AI Safety project page"
+    },
+    {
+     "claim": "You know one funder who backs open evaluator models, or you can fund a slice yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Share step this quarter by sending this project to one funder who backs open evaluator models.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Manifund Measuring AI Safety project page"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
