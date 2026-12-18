@@ -32368,6 +32368,222 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Run Relic-Y2K-20B-Chat and sell checked forecasting audits on weights the client owns",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "General Reasoning released Relic-Y2K-20B-Chat on December 17, 2026. The 20B model trained only on text written before January 1, 2000, so a forecast it makes about later years can be checked against what actually happened. General Reasoning releases the chat weights under Apache 2.0, and the release publishes no training data to rebuild it, so this is open weights, not fully open source. The maker says the model trails modern models of similar size and is not capable enough to make scientific discoveries. You run Relic on one large workstation GPU, or a quantized build, and you sell a checked forecasting audit where every claim gets scored against the real record.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if you run the 20B weights at a price one client accepts and one client pays for a checked audit.",
+   "confidence": "low, based on the Relic-Y2K-20B-Chat model card for the size, the pre-2000 training claim, the Apache 2.0 licence, and the stated limits, with client demand untested",
+   "impacts": {
+    "Financial": "You sell one forecasting audit that runs on weights the client owns. You pay no per forecast fee to a closed model provider for each run.",
+    "Social": "You show forecasting teams a model they can inspect and rerun. You build bridging ties with teams that score their own predictions.",
+    "Health": "You let the model draft the forecast while you check it against the record. You finish the audit in daylight and protect your sleep schedule.",
+    "Moral": "You put Apache 2.0 weights to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "Relic-Y2K-20B-Chat model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+    "label": "Relic-Y2K-20B-Chat model card"
+   },
+   "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One client pays for a checked forecasting audit on Relic weights.",
+    "The run cost or the weak general skills block every sale."
+   ],
+   "diagnostic_evidence": "A paid audit scored against the real record supports the first hypothesis. No paying client after outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "You can run the 20B weights at a cost one client accepts.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your first scored audit finishes or fails",
+    "One client signs for a forecasting audit",
+    "General Reasoning ships the promised technical report"
+   ],
+   "reroute_if": "Your audit sells: stay Exploit and sell the next one. No client pays: move to Ignore until a larger Relic model ships.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "General Reasoning released Relic-Y2K-20B-Chat on December 17, 2026, as a 20B model trained only on text written before January 1, 2000."
+    },
+    {
+     "type": "fact",
+     "text": "General Reasoning releases the Relic-Y2K-20B-Chat weights under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker says Relic-Y2K-20B-Chat trails modern models of similar size and is not capable enough to make scientific discoveries."
+    },
+    {
+     "type": "judgment",
+     "text": "A forecasting team has a concrete reason to pay for an audit it can score against the real record."
+    },
+    {
+     "type": "assumption",
+     "text": "You can run the 20B weights at a cost one client accepts."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter if you run the 20B weights at a price one client accepts and one client pays for a checked audit."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "General Reasoning released Relic-Y2K-20B-Chat on December 17, 2026, as a 20B model trained only on text written before January 1, 2000.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Relic-Y2K-20B-Chat model card"
+    },
+    {
+     "claim": "General Reasoning releases the Relic-Y2K-20B-Chat weights under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Relic-Y2K-20B-Chat model card"
+    },
+    {
+     "claim": "The maker says Relic-Y2K-20B-Chat trails modern models of similar size and is not capable enough to make scientific discoveries.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Relic-Y2K-20B-Chat model card"
+    },
+    {
+     "claim": "A forecasting team has a concrete reason to pay for an audit it can score against the real record.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Relic-Y2K-20B-Chat model card"
+    },
+    {
+     "claim": "You can run the 20B weights at a cost one client accepts.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter if you run the 20B weights at a price one client accepts and one client pays for a checked audit.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on Relic-Y2K-20B-Chat model card"
+    }
+   ]
+  },
+  {
+   "title": "Send this Horizon Europe call to one European energy consortium by March 31: about 10 million euros to validate open source AI models on a live grid",
+   "decision": "Share",
+   "date": "2026-12-18",
+   "capital": "Social bridging, Moral, Financial, Health",
+   "openness": "open source",
+   "why": "The European Commission opened topic HORIZON-CL5-2027-02-D3-24 on December 3, 2026, and the topic closes on March 31, 2027. The topic budget is 20 million euros, with about 10 million euros of EU contribution per project and about two projects expected. Each project must validate and scale secure, frugal, locally deployed open source generative AI tools and models for real time grid monitoring, balancing, and forecasting on a demo site and an operational grid. You pick one European energy consortium that can lead a Horizon Europe proposal, and you send this call to that consortium.",
+   "likelihood": "Even chance (about 50%) you can complete the Share step by 2027-01-18 by naming one fitting European energy consortium and sending this call.",
+   "confidence": "medium, based on the European Commission work programme for the topic scope, the budget, and the March 31, 2027 close, with no named consortium yet",
+   "impacts": {
+    "Financial": "You keep your proposal hours for work you can win. A European consortium can win about 10 million euros to validate open source grid models instead.",
+    "Social": "If a consortium outside your usual circle replies, you gain a bridging contact. You can ask that consortium about open model grid work.",
+    "Health": "You send the call link in one short note during the day. You then leave the March 2027 deadline with the consortium that owns it.",
+    "Moral": "You pass a funded call to a team that can win it. You help open source models reach a live grid where people can inspect what runs."
+   },
+   "sourced_from": "European Commission Horizon Europe work programme",
+   "evidence": {
+    "primary": true,
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-8-climate-energy-and-mobility_horizon-2026-2027_en.pdf",
+    "label": "European Commission work programme"
+   },
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-24",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The consortium replies and says it will propose.",
+    "The March 31, 2027 close passes with no proposal."
+   ],
+   "diagnostic_evidence": "A reply naming a proposal plan supports the first hypothesis. Silence through the close supports the second.",
+   "assumptions": [
+    {
+     "text": "You can name one European energy consortium that can lead a Horizon Europe proposal.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "The consortium replies and says it will propose",
+    "The topic closes on March 31, 2027",
+    "The Commission names the funded projects"
+   ],
+   "reroute_if": "The consortium proposes: stay Share and ask what it learns. The topic closes with no proposal: move to Ignore for this call.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The European Commission opened topic HORIZON-CL5-2027-02-D3-24 on December 3, 2026, and the topic closes on March 31, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "The topic budget is 20 million euros, with about 10 million euros of EU contribution per project."
+    },
+    {
+     "type": "fact",
+     "text": "Each project must validate and scale open source generative AI tools and models on a demo site and an operational grid."
+    },
+    {
+     "type": "judgment",
+     "text": "A consortium that receives a fitting, dated funding call from you has a concrete reason to reply."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one European energy consortium that can lead a Horizon Europe proposal."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Share step by 2027-01-18 by naming one fitting European energy consortium and sending this call."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The European Commission opened topic HORIZON-CL5-2027-02-D3-24 on December 3, 2026, and the topic closes on March 31, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "European Commission work programme"
+    },
+    {
+     "claim": "The topic budget is 20 million euros, with about 10 million euros of EU contribution per project.",
+     "source": "A",
+     "information": "2",
+     "source_name": "European Commission work programme"
+    },
+    {
+     "claim": "Each project must validate and scale open source generative AI tools and models on a demo site and an operational grid.",
+     "source": "A",
+     "information": "2",
+     "source_name": "European Commission work programme"
+    },
+    {
+     "claim": "A consortium that receives a fitting, dated funding call from you has a concrete reason to reply.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on European Commission work programme"
+    },
+    {
+     "claim": "You can name one European energy consortium that can lead a Horizon Europe proposal.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Share step by 2027-01-18 by naming one fitting European energy consortium and sending this call.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on European Commission work programme"
+    }
+   ]
   }
  ],
  "capital_definitions": {
