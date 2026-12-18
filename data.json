@@ -31415,6 +31415,115 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Send this Swiss AI Initiative call to one ETH domain team by February 1: CHF 1.7 million dedicated to open, reusable AI models",
+   "decision": "Share",
+   "openness": "both",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "The Swiss AI Initiative opened a Flagship Project call to develop open, reusable AI models and resources. Stage 1 pre-proposals run January 4 to February 1, 2027, and the main applicant must hold a professor level post at an ETH domain institution. The Initiative dedicates CHF 1.7 million across the selected projects, individual requests may pass CHF 1 million, and projects needing more than 1 million GPU hours get Clariden vCluster compute for up to 18 months. You send this call to one ETH domain team and you ask that team to commit in its pre-proposal to release the model weights, the training data it can share, and the code openly.",
+   "url": "https://www.epfl.ch/research/funding/swiss-ai-initiative-flagship-project/",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.epfl.ch/research/funding/swiss-ai-initiative-flagship-project/",
+    "label": "EPFL Swiss AI Initiative Flagship Project page"
+   },
+   "sourced_from": "EPFL Swiss AI Initiative Flagship Project page",
+   "likelihood": "Likely (about 70%) you can complete the Share step by January 15, 2027 if one ETH domain team replies to your send about an open model pre-proposal.",
+   "confidence": "high, based on the EPFL call page for the dates, the main applicant rule, the CHF 1.7 million dedication, and the compute offer",
+   "impacts": {
+    "Financial": "You gain a partner role when the team you sent this call to wins and pays you for model work. You keep a path to grant funded open model work you cannot lead yourself.",
+    "Social": "You build bridging ties with a Swiss research team that trains foundation models in the open. You meet the partners that team brings to its pre-proposal.",
+    "Health": "You send one short message with the deadline and the open release ask. You keep your week free from writing a full pre-proposal alone.",
+    "Moral": "You steer public money toward a model the public can download and reuse. You defend open release where the funder already asks for open, reusable models."
+   },
+   "hypotheses": [
+    "One ETH domain team replies and writes an open release commitment into its pre-proposal.",
+    "Teams you reach keep their models closed or miss the February 1 deadline."
+   ],
+   "diagnostic_evidence": "A reply naming an open release commitment supports the first hypothesis. Replies with no open release commitment support the second.",
+   "assumptions": [
+    {
+     "text": "You know or can reach one professor level team at an ETH domain institution.",
+     "test": "You send the call to one named ETH domain team.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "One ETH domain team replies to your send",
+    "One pre-proposal names an open release commitment",
+    "Stage 1 closes February 1, 2027"
+   ],
+   "reroute_if": "One team commits to open release: stay Share and help that team meet the deadline. No team replies by January 25, 2027: move to Ignore and stop sending this call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Stage 1 pre-proposals open January 4, 2027 and close February 1, 2027 at 17:00 CET on the online submission platform."
+    },
+    {
+     "type": "fact",
+     "text": "The main applicant must be affiliated with an ETH domain institution and hold a Full, Associate, or Tenure-Track Professor post or similar."
+    },
+    {
+     "type": "fact",
+     "text": "The Initiative dedicates CHF 1.7 million to the selected Flagship Projects, individual requests may exceed CHF 1 million, and grants run up to 18 months with Clariden vCluster compute for projects requiring more than 1 million GPU hours."
+    },
+    {
+     "type": "fact",
+     "text": "The call aims to develop open, reusable AI models and resources, including large language models and multimodal AI."
+    },
+    {
+     "type": "assumption",
+     "text": "You know or can reach one professor level team at an ETH domain institution."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step by January 15, 2027 if one ETH domain team replies to your send about an open model pre-proposal."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Stage 1 pre-proposals open January 4, 2027 and close February 1, 2027 at 17:00 CET on the online submission platform.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EPFL Swiss AI Initiative Flagship Project page"
+    },
+    {
+     "claim": "The main applicant must be affiliated with an ETH domain institution and hold a Full, Associate, or Tenure-Track Professor post or similar.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EPFL Swiss AI Initiative Flagship Project page"
+    },
+    {
+     "claim": "The Initiative dedicates CHF 1.7 million to the selected Flagship Projects, individual requests may exceed CHF 1 million, and grants run up to 18 months with Clariden vCluster compute for projects requiring more than 1 million GPU hours.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EPFL Swiss AI Initiative Flagship Project page"
+    },
+    {
+     "claim": "The call aims to develop open, reusable AI models and resources, including large language models and multimodal AI.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EPFL Swiss AI Initiative Flagship Project page"
+    },
+    {
+     "claim": "You know or can reach one professor level team at an ETH domain institution.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step by January 15, 2027 if one ETH domain team replies to your send about an open model pre-proposal.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
   }
  ],
  "capital_definitions": {
