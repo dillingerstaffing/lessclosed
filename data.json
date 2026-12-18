@@ -30917,6 +30917,284 @@
    "scripts": {},
    "links": [],
    "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Run LongCat-AudioDiT2 on one CUDA GPU and sell private English and Chinese voiceover setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Meituan released LongCat-AudioDiT2 weights under the MIT License, with bundled UMT5 components under Apache 2.0. The release gives you a 2.5B autoregressive model and a 3.5B non-autoregressive model for English and Chinese text to speech, plus training code with PEFT LoRA instructions. No training data release is stated on the model card, so you treat this as open weights, not a fully open rebuild. You run the model on one CUDA GPU for a client who needs private voiceover in English or Chinese. You clone a voice only with the voice owner's written consent. The tradeoff is plain: you gain a permissive license and a small model, and you give up the training data you would need to rebuild it from scratch.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if you have one CUDA GPU and a client who needs private English or Chinese voiceover.",
+   "confidence": "medium, based on the LongCat-AudioDiT2 model card for the license, model sizes, and training code, with client demand still untested",
+   "impacts": {
+    "Financial": "You charge a setup fee for a private voiceover system the client runs on their own GPU. You keep the fee because the MIT weights carry no royalty.",
+    "Social": "You show the demo to one studio or course maker who needs English and Chinese narration. You build a bridging tie with a buyer outside your usual circle.",
+    "Health": "You batch voiceover jobs on your own machine and check them in daylight hours. You keep your evenings free instead of recording takes late at night.",
+    "Moral": "You ship voice work on weights anyone can inspect and run. You ask for written consent before you clone any voice, and you keep that promise."
+   },
+   "sourced_from": "LongCat-AudioDiT2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+    "label": "LongCat-AudioDiT2 model card"
+   },
+   "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "You run LongCat-AudioDiT2 for a paying client and the client accepts the voice quality.",
+    "The voice quality or GPU fit fails your test and no client pays for the setup."
+   ],
+   "diagnostic_evidence": "A paid setup with accepted output supports the first hypothesis. A failed quality test on your GPU supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one CUDA GPU and can reach a client who needs private English or Chinese voiceover.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Meituan changes the weights license",
+    "A client asks for a second language pair or a second voice",
+    "Training data is released for a full rebuild"
+   ],
+   "reroute_if": "You sell one setup: stay Exploit and offer the same private voiceover setup to the next client. Quality fails on your GPU: move to Ignore until a smaller or better checkpoint ships.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Meituan released LongCat-AudioDiT2 weights under the MIT License, with bundled UMT5 components under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The release gives a 2.5B autoregressive model, a 3.5B non-autoregressive model, and training code with PEFT LoRA instructions, and the card states no training data release."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one CUDA GPU and can reach a client who needs private English or Chinese voiceover."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if you have one CUDA GPU and a client who needs private English or Chinese voiceover."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Meituan released LongCat-AudioDiT2 weights under the MIT License, with bundled UMT5 components under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongCat-AudioDiT2 model card"
+    },
+    {
+     "claim": "The release gives a 2.5B autoregressive model, a 3.5B non-autoregressive model, and training code with PEFT LoRA instructions, and the card states no training data release.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongCat-AudioDiT2 model card"
+    },
+    {
+     "claim": "You have one CUDA GPU and can reach a client who needs private English or Chinese voiceover.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if you have one CUDA GPU and a client who needs private English or Chinese voiceover.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the LongCat-AudioDiT2 model card"
+    }
+   ]
+  },
+  {
+   "title": "Apply to the FlexAI Startup Program for $1,000 in credit to fine-tune and host one open weights model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. This card counts only the $1,000 credit, because the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one open weights model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights yours. FlexAI reviews applications within 10 business days.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application.",
+   "confidence": "medium, based on the FlexAI Startup Program page for the credit, discounts, and eligibility bar, with acceptance still untested",
+   "impacts": {
+    "Financial": "You gain $1,000 in Token Factory credit from FlexAI on acceptance. You spend the credit fine-tuning and hosting one open weights model instead of paying cash.",
+    "Social": "If FlexAI accepts you, you join a program built for AI-native startups shipping in production. You build bridging ties with founders running open models at scale.",
+    "Health": "You run inference on FlexAI instead of nursing a home GPU through the night. You plan your weeks around the product and keep your evenings for rest.",
+    "Moral": "You ship a product on an open weights model anyone can inspect and run. You prove open weights carry real production load for a small firm."
+   },
+   "sourced_from": "FlexAI Startup Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://flex.ai/startups",
+    "label": "FlexAI Startup Program page"
+   },
+   "url": "https://flex.ai/startups",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "FlexAI accepts your team and you spend the $1,000 credit fine-tuning and hosting one open weights model.",
+    "FlexAI passes, or your team does not meet the eligibility bar."
+   ],
+   "diagnostic_evidence": "An acceptance naming the $1,000 credit supports the first hypothesis. A rejection supports the second.",
+   "assumptions": [
+    {
+     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one open weights model.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "FlexAI changes the credit amount or eligibility bar",
+    "Your application gets a decision within 10 business days",
+    "Your first credit lands after acceptance"
+   ],
+   "reroute_if": "FlexAI accepts you: stay Exploit and spend the credit on the open weights model. FlexAI passes: move to Ignore until your workload or backing clears the bar.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "FlexAI gives accepted startups $1,000 in Token Factory credit, then 50% off the first 3 months and 30% off the next 3 months."
+    },
+    {
+     "type": "fact",
+     "text": "FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings, as the workload proves out."
+    },
+    {
+     "type": "fact",
+     "text": "FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff, and reviews applications within 10 business days."
+    },
+    {
+     "type": "assumption",
+     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one open weights model."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "FlexAI gives accepted startups $1,000 in Token Factory credit, then 50% off the first 3 months and 30% off the next 3 months.",
+     "source": "A",
+     "information": "2",
+     "source_name": "FlexAI Startup Program page"
+    },
+    {
+     "claim": "FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings, as the workload proves out.",
+     "source": "A",
+     "information": "2",
+     "source_name": "FlexAI Startup Program page"
+    },
+    {
+     "claim": "FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff, and reviews applications within 10 business days.",
+     "source": "A",
+     "information": "2",
+     "source_name": "FlexAI Startup Program page"
+    },
+    {
+     "claim": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one open weights model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the FlexAI Startup Program page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 1000
+   }
+  },
+  {
+   "title": "Apply to Vast.ai for dollar-for-dollar GPU credit matching and train or host one fully open model",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Vast.ai matches your checked GPU compute spend in credits, dollar for dollar, up to a cap Vast.ai sets when it approves your application. Vast.ai shows examples of spending $500, $1,000, or $2,500 and getting the same amount back in credits. Vast.ai gives no upfront credit, so you spend first and this card counts no dollar amount. Vast.ai wants companies that already train models, run inference, or scale a production workload. Vast.ai does not want teams still evaluating AI or looking for free compute with no committed spend. You apply with one fully open model at the center, you spend on Vast.ai GPUs to train or host that model, and you spend the matched credits on the same model. The tradeoff is plain: your budget goes twice as far, and only after you pay the first half.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if you already pay for GPU compute and Vast.ai approves your credit match.",
+   "confidence": "medium, based on the Vast.ai Startup Program page for the dollar-for-dollar match and the fit bar, with your approved cap still unknown",
+   "impacts": {
+    "Financial": "You spend on Vast.ai GPUs to train or host one fully open model, and Vast.ai matches that spend in credits. You run the same model twice as long on one budget.",
+    "Social": "If Vast.ai approves you, you join a program for companies already shipping on GPUs. You build bridging ties with teams training and hosting open models.",
+    "Health": "You rent GPUs by the second instead of nursing a home rig through the night. You finish training runs on a schedule and keep your evenings for rest.",
+    "Moral": "You train and host a fully open model anyone can inspect and rebuild. You prove a small firm can carry open model work on rented GPUs."
+   },
+   "sourced_from": "Vast.ai Startup Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://vast.ai/startup",
+    "label": "Vast.ai Startup Program page"
+   },
+   "url": "https://vast.ai/startup",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Vast.ai approves your match and you spend the matched credits on one fully open model.",
+    "Vast.ai passes, or the approved cap is too small to matter."
+   ],
+   "diagnostic_evidence": "An approval naming your match cap supports the first hypothesis. A rejection supports the second.",
+   "assumptions": [
+    {
+     "text": "You already pay for GPU compute to train or host one fully open model.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Vast.ai changes the match terms or fit bar",
+    "Your application gets a decision and a named cap",
+    "Your first matched credits land after checked spend"
+   ],
+   "reroute_if": "Vast.ai approves you: stay Exploit and spend the matched credits on the fully open model. Vast.ai passes: move to Ignore until you have committed GPU spend.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Vast.ai matches checked GPU compute spend in credits, dollar for dollar, up to a cap set on approval, with examples of $500, $1,000, and $2,500 spent and matched."
+    },
+    {
+     "type": "fact",
+     "text": "Vast.ai gives no upfront credit and wants companies already training models, running inference, or scaling a production workload, not teams seeking free compute with no committed spend."
+    },
+    {
+     "type": "assumption",
+     "text": "You already pay for GPU compute to train or host one fully open model."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter if you already pay for GPU compute and Vast.ai approves your credit match."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Vast.ai matches checked GPU compute spend in credits, dollar for dollar, up to a cap set on approval, with examples of $500, $1,000, and $2,500 spent and matched.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Vast.ai Startup Program page"
+    },
+    {
+     "claim": "Vast.ai gives no upfront credit and wants companies already training models, running inference, or scaling a production workload, not teams seeking free compute with no committed spend.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Vast.ai Startup Program page"
+    },
+    {
+     "claim": "You already pay for GPU compute to train or host one fully open model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter if you already pay for GPU compute and Vast.ai approves your credit match.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Vast.ai Startup Program page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
