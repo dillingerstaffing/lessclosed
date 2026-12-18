@@ -28156,6 +28156,620 @@
    "diagnostic_evidence": "UK downloads with no legal challenge support the first hypothesis. A granted Supreme Court appeal or new legislation supports the second. A memorization finding supports neither and reroutes the card.",
    "openness": "both",
    "links": []
+  },
+  {
+   "title": "Enter the AI-Tx Challenge by January 5 in an open weights tier for a share of $12,500 cash from Harvard",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "The AI-Tx Challenge asks your system to write actionability reports on treatment options for rare genetic diseases. Tier 1 requires open weights at or under 32B total parameters. Tier 2 requires open weights at or under 500B total parameters. Closed models sit outside those tiers, and the judges distinguish open from proprietary systems in evaluation. Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended and the split set after submissions arrive. Final submissions close January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone. You build your system on open weights you can download and run, so the work stays yours after the deadline.",
+   "url": "https://aitxchallenge.org/participate/",
+   "evidence": {
+    "primary": true,
+    "url": "https://aitxchallenge.org/faq/",
+    "label": "AI-Tx Challenge FAQ"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Even chance (about 50%) you can submit one open weights system in Tier 1 or Tier 2 by January 5, 2027.",
+   "confidence": "medium, based on the AI-Tx Challenge FAQ for tier rules, deadline, and prize payment, with your build time over the holidays untested",
+   "grades": [
+    {
+     "claim": "Tier 1 requires open weights at or under 32B total parameters and Tier 2 requires open weights at or under 500B total parameters.",
+     "source": "A",
+     "information": "2",
+     "source_name": "AI-Tx Challenge FAQ"
+    },
+    {
+     "claim": "Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended.",
+     "source": "A",
+     "information": "2",
+     "source_name": "AI-Tx Challenge FAQ"
+    },
+    {
+     "claim": "Final submissions are due January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone.",
+     "source": "A",
+     "information": "2",
+     "source_name": "AI-Tx Challenge FAQ"
+    },
+    {
+     "claim": "Entering an open weights tier puts your system in the prize pool the challenge reserves for downloadable weights.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on AI-Tx Challenge FAQ"
+    },
+    {
+     "claim": "You can build a report system that clears the tier checks by January 5, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "The judges score your reports well enough to place in your tier.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can submit one open weights system in Tier 1 or Tier 2 by January 5, 2027.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on AI-Tx Challenge FAQ"
+    }
+   ],
+   "indicators": [
+    "Your submission receipt names an open weights tier",
+    "Winners are announced with an open weights system taking a tier prize",
+    "The deadline passes with no submission from you"
+   ],
+   "reroute_if": "Your system wins a tier prize: stay Exploit and publish how you built it. You submit and do not place: move to Share and publish the system and reports. The deadline passes with no submission: move to Ignore for this challenge.",
+   "impacts": {
+    "Financial": "You gain a share of the $12,500 cash pool if your open weights system wins its tier. You keep a runnable system you can sell or reuse after judging.",
+    "Social": "You meet rare disease researchers who judge and read the reports. You build bridging ties with builders who chose open weights tiers.",
+    "Health": "You work to a fixed January deadline in short daily sittings. You keep your sleep by submitting early instead of building through the last night.",
+    "Moral": "You show an open weights system doing careful medical research work in public. You defend the right to run and inspect the model behind the report."
+   },
+   "sourced_from": "AI-Tx Challenge FAQ",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tier 1 requires open weights at or under 32B total parameters and Tier 2 requires open weights at or under 500B total parameters."
+    },
+    {
+     "type": "fact",
+     "text": "Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended."
+    },
+    {
+     "type": "fact",
+     "text": "Final submissions are due January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone."
+    },
+    {
+     "type": "judgment",
+     "text": "Entering an open weights tier puts your system in the prize pool the challenge reserves for downloadable weights."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build a report system that clears the tier checks by January 5, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "The judges score your reports well enough to place in your tier."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can submit one open weights system in Tier 1 or Tier 2 by January 5, 2027."
+    }
+   ],
+   "hypotheses": [
+    "You submit an open weights system and compete for a tier prize.",
+    "The build runs long and the January deadline passes without a submission."
+   ],
+   "assumptions": [
+    {
+     "text": "You can build a report system that clears the tier checks by January 5, 2027.",
+     "test": "Run one end to end report on a sample case this week and time the build.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "The judges score your reports well enough to place in your tier.",
+     "test": "Score your sample reports against the challenge rubric before you submit.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "A submission receipt in Tier 1 or Tier 2 supports the first hypothesis. No receipt by January 5, 2027 supports the second.",
+   "openness": "open weights",
+   "links": [],
+   "money": {
+    "kind": "cash",
+    "amount_usd": 12500
+   }
+  },
+  {
+   "title": "Apply to Featherless for free compute and hosting for one openly licensed model",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Featherless opened applications for a pilot sponsorship cohort of 3 to 5 projects. The program gives free compute and model hosting to independent researchers, fine-tuners, and small teams building open-weight models. Featherless reviews openness, potential impact, and technical fit, and it prioritises openly licensed projects under licenses such as MIT and Apache 2.0. Selected creators receive onboarding and compute access within two weeks, as credits or hosted inference access, with no dollar amount stated. You apply with one model you will release under an open license, so the compute trains and serves a model anyone can download.",
+   "url": "https://featherless.ai/sponsorship",
+   "evidence": {
+    "primary": true,
+    "url": "https://featherless.ai/sponsorship",
+    "label": "Featherless sponsorship program page"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 65%) you can submit one application for an openly licensed model by 2027-01-17.",
+   "confidence": "medium, based on the Featherless sponsorship page for cohort size and selection focus, with your project fit for a small pilot untested",
+   "grades": [
+    {
+     "claim": "Featherless opened applications for a pilot sponsorship cohort of 3 to 5 projects with free compute and model hosting.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Featherless sponsorship program page"
+    },
+    {
+     "claim": "The program serves independent researchers, fine-tuners, and small teams building open-weight models, and it prioritises openly licensed projects.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Featherless sponsorship program page"
+    },
+    {
+     "claim": "Selected creators receive onboarding and compute access within two weeks, as credits or hosted inference access.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Featherless sponsorship program page"
+    },
+    {
+     "claim": "Applying with one openly licensed model puts your project inside the selection focus Featherless states.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Featherless sponsorship program page"
+    },
+    {
+     "claim": "Featherless selects your project for the pilot cohort.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Your model fits the Featherless technical stack.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 65%) you can submit one application for an openly licensed model by 2027-01-17.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Featherless sponsorship program page"
+    }
+   ],
+   "indicators": [
+    "Featherless replies with onboarding or compute access",
+    "Your model serves live on Featherless hosting",
+    "The pilot cohort fills with no reply to you"
+   ],
+   "reroute_if": "Featherless selects you: stay Exploit, train or host the model, and release it under an open license. Featherless passes or the cohort fills: move to Ignore for this cohort and recheck when it expands. Silence by 2027-01-17: move to Ignore for this application.",
+   "impacts": {
+    "Financial": "You gain free compute and hosting if Featherless selects your model. You spend your own money on building instead of GPU rental and serving bills.",
+    "Social": "You join a small pilot cohort of open model builders. You build bridging ties with teams Featherless features across its platform.",
+    "Health": "You hand hosting and serving upkeep to Featherless if you are selected. You keep your evenings free from watching a server you run alone.",
+    "Moral": "You release your model under an open license with hosting anyone can reach. You defend the right to distribute open AI models by shipping one."
+   },
+   "sourced_from": "Featherless sponsorship program page",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Featherless opened applications for a pilot sponsorship cohort of 3 to 5 projects with free compute and model hosting."
+    },
+    {
+     "type": "fact",
+     "text": "The program serves independent researchers, fine-tuners, and small teams building open-weight models, and it prioritises openly licensed projects."
+    },
+    {
+     "type": "fact",
+     "text": "Selected creators receive onboarding and compute access within two weeks, as credits or hosted inference access."
+    },
+    {
+     "type": "judgment",
+     "text": "Applying with one openly licensed model puts your project inside the selection focus Featherless states."
+    },
+    {
+     "type": "assumption",
+     "text": "Featherless selects your project for the pilot cohort."
+    },
+    {
+     "type": "assumption",
+     "text": "Your model fits the Featherless technical stack."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 65%) you can submit one application for an openly licensed model by 2027-01-17."
+    }
+   ],
+   "hypotheses": [
+    "Featherless selects your openly licensed model for free compute and hosting.",
+    "The small pilot cohort fills before your project is picked."
+   ],
+   "assumptions": [
+    {
+     "text": "Featherless selects your project for the pilot cohort.",
+     "test": "Submit the application and watch for a reply within two weeks.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "Your model fits the Featherless technical stack.",
+     "test": "Name your model size and serving needs in the application and ask before you build around it.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "An onboarding reply supports the first hypothesis. A rejection, a filled cohort, or silence by 2027-01-17 supports the second.",
+   "openness": "both",
+   "links": []
+  },
+  {
+   "title": "Run femto-mini-1.0 on one 8 GB GPU and sell private agentic coding setup a small dev shop owns",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "femtoAI published femto-mini-1.0 on December 16, 2026, a 6.19 GB GGUF build of Inkling 2 Mini under Apache 2.0, the same license as the base model. It is open weights, not fully open source: femto fine-tuned with compression in the loop and does not publish that training data or recipe, so nobody can rebuild it end to end. The trade is plain: a 26.4B model with 3.4B active parameters runs agentic coding on an 8 GB GPU with 237,568 tokens of context in the maker test, at about 71 tokens a second on an RTX 3070. It needs femto llama.cpp build, and stock llama.cpp, Ollama, and LM Studio will refuse it or give wrong output. You pin that fork, test it on the client repo, and sell a fixed fee setup that never sends code out.",
+   "url": "https://huggingface.co/femtoAI/femto-mini-1.0_26B_GGUF",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/femtoAI/femto-mini-1.0_26B_GGUF",
+    "label": "femto-mini-1.0 model card"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can run femto-mini-1.0 on one 8 GB GPU and finish one client repo test by 2027-01-17.",
+   "confidence": "medium, based on the femto-mini-1.0 model card for size, license, and maker benchmarks, with your hardware and client repo results untested",
+   "grades": [
+    {
+     "claim": "femtoAI published femto-mini-1.0 as a 6.19 GB GGUF build of Inkling 2 Mini under Apache 2.0, the same license as the base model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "femto-mini-1.0 model card"
+    },
+    {
+     "claim": "The maker test fits 237,568 tokens of context on an 8 GB RTX 3070 and decodes at about 71 tokens a second.",
+     "source": "A",
+     "information": "2",
+     "source_name": "femto-mini-1.0 model card"
+    },
+    {
+     "claim": "The file needs femto llama.cpp build, and stock llama.cpp, Ollama, and LM Studio will refuse it or give wrong output.",
+     "source": "A",
+     "information": "2",
+     "source_name": "femto-mini-1.0 model card"
+    },
+    {
+     "claim": "Pinning the femto runtime and testing on the client repo turns a maker benchmark into a setup you can sell.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on femto-mini-1.0 model card"
+    },
+    {
+     "claim": "Your 8 GB card runs the build at usable speed on a real repo.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "A small dev shop pays for private agentic coding on its own hardware.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can run femto-mini-1.0 on one 8 GB GPU and finish one client repo test by 2027-01-17.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on femto-mini-1.0 model card"
+    }
+   ],
+   "indicators": [
+    "Your test finishes a coding task inside the long context window",
+    "A client pays for the pinned setup",
+    "The fork breaks on your card or driver"
+   ],
+   "reroute_if": "Your repo test passes and a client pays: stay Exploit and sell the setup again. The build fails on common 8 GB cards: move to Ignore until the runtime lands in mainline llama.cpp. No buyer by 2027-01-17: move to Share and publish your setup notes.",
+   "impacts": {
+    "Financial": "You sell a fixed fee coding setup that runs on hardware a small shop already owns. You keep the fee without paying per token for a closed model.",
+    "Social": "You become the builder who made a 26B class agent run on an 8 GB card. You build bridging ties with dev shops that cannot send code out.",
+    "Health": "You test one setup in one sitting on your own card. You keep your evenings free from babysitting a hosted agent bill.",
+    "Moral": "You hand the client weights and a pinned runtime the client owns. You defend the right to run open models without asking a vendor each month."
+   },
+   "sourced_from": "femto-mini-1.0 model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "femtoAI published femto-mini-1.0 as a 6.19 GB GGUF build of Inkling 2 Mini under Apache 2.0, the same license as the base model."
+    },
+    {
+     "type": "fact",
+     "text": "The maker test fits 237,568 tokens of context on an 8 GB RTX 3070 and decodes at about 71 tokens a second."
+    },
+    {
+     "type": "fact",
+     "text": "The file needs femto llama.cpp build, and stock llama.cpp, Ollama, and LM Studio will refuse it or give wrong output."
+    },
+    {
+     "type": "judgment",
+     "text": "Pinning the femto runtime and testing on the client repo turns a maker benchmark into a setup you can sell."
+    },
+    {
+     "type": "assumption",
+     "text": "Your 8 GB card runs the build at usable speed on a real repo."
+    },
+    {
+     "type": "assumption",
+     "text": "A small dev shop pays for private agentic coding on its own hardware."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can run femto-mini-1.0 on one 8 GB GPU and finish one client repo test by 2027-01-17."
+    }
+   ],
+   "hypotheses": [
+    "The 8 GB build runs well enough that a small shop pays for the setup.",
+    "Fork friction or weak results stop the sale."
+   ],
+   "assumptions": [
+    {
+     "text": "Your 8 GB card runs the build at usable speed on a real repo.",
+     "test": "Load the GGUF with the femto build and run one coding task end to end.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "A small dev shop pays for private agentic coding on its own hardware.",
+     "test": "Offer one fixed fee pilot to a shop that cannot send code out.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "A finished client repo task and a paid pilot support the first hypothesis. Load failures or no buyer by 2027-01-17 support the second.",
+   "openness": "open weights",
+   "links": []
+  },
+  {
+   "title": "Index one paper and patent collection with SPECTER3-base and sell private literature search a research team owns",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Ai2 released SPECTER3 in December 2026, four embedding models for scientific papers and patents, with training datasets, evaluation code, and results. SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, fine-tuned from an existing open embedder, so it is open weights with data and code for the fine-tuning stage, not a fully rebuildable open source model. The card licenses it under Apache 2.0 and also says it is intended for research and educational use under Ai2 Responsible Use Guidelines, so you read those guidelines before you charge a client. Ai2 scores base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation. You embed a client collection once on the client machine, add task instructions per query type, and hand over the index and weights so nothing leaves the building.",
+   "url": "https://huggingface.co/allenai/specter3-base",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/allenai/specter3-base",
+    "label": "SPECTER3-base model card"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can index one paper collection with SPECTER3-base and finish one client search test by 2027-01-17.",
+   "confidence": "medium, based on the SPECTER3-base model card for license, size, and Ai2 evaluation, with your client collection quality untested",
+   "grades": [
+    {
+     "claim": "Ai2 released SPECTER3 as four embedding models for scientific and patent literature, with models, data, evaluation results, and code.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SPECTER3-base model card"
+    },
+    {
+     "claim": "SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, licensed under Apache 2.0 and intended for research and educational use under Ai2 Responsible Use Guidelines.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SPECTER3-base model card"
+    },
+    {
+     "claim": "Ai2 scores SPECTER3-base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SPECTER3-base model card"
+    },
+    {
+     "claim": "Embedding a client collection once on the client machine turns an open embedder into private search you can sell.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on SPECTER3-base model card"
+    },
+    {
+     "claim": "The Ai2 guidelines allow the paid setup you plan to sell.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "SPECTER3-base ranks a client collection better than the tool the client uses now.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can index one paper collection with SPECTER3-base and finish one client search test by 2027-01-17.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on SPECTER3-base model card"
+    }
+   ],
+   "indicators": [
+    "A client query test beats the current search tool",
+    "A research team pays for the private index",
+    "The guidelines block the paid use you planned"
+   ],
+   "reroute_if": "The query test wins and the guidelines allow your sale: stay Exploit and sell the setup again. The guidelines block paid use: move to Ignore for selling and use it for research only. No buyer by 2027-01-17: move to Share and publish your indexing notes.",
+   "impacts": {
+    "Financial": "You sell a private literature search setup with no per query API bill. You keep the fee while the client keeps the index and weights.",
+    "Social": "You meet research teams that guard unpublished papers and patents. You build bridging ties with groups that need search inside their own walls.",
+    "Health": "You embed the collection once and reuse the index for every query. You keep your evenings free from running a hosted search service.",
+    "Moral": "You read the Ai2 guidelines before you charge and tell the client what they say. You defend open model rights by honoring the terms printed on the card."
+   },
+   "sourced_from": "SPECTER3-base model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released SPECTER3 as four embedding models for scientific and patent literature, with models, data, evaluation results, and code."
+    },
+    {
+     "type": "fact",
+     "text": "SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, licensed under Apache 2.0 and intended for research and educational use under Ai2 Responsible Use Guidelines."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 scores SPECTER3-base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation."
+    },
+    {
+     "type": "judgment",
+     "text": "Embedding a client collection once on the client machine turns an open embedder into private search you can sell."
+    },
+    {
+     "type": "assumption",
+     "text": "The Ai2 guidelines allow the paid setup you plan to sell."
+    },
+    {
+     "type": "assumption",
+     "text": "SPECTER3-base ranks a client collection better than the tool the client uses now."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can index one paper collection with SPECTER3-base and finish one client search test by 2027-01-17."
+    }
+   ],
+   "hypotheses": [
+    "A research team pays for private search on weights it owns.",
+    "Guideline limits or weak ranking stop the sale."
+   ],
+   "assumptions": [
+    {
+     "text": "The Ai2 guidelines allow the paid setup you plan to sell.",
+     "test": "Read the Responsible Use Guidelines in full before you quote a price.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "SPECTER3-base ranks a client collection better than the tool the client uses now.",
+     "test": "Run ten real client queries against both tools and compare the top results.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "A paid setup after a won query test supports the first hypothesis. A guideline block or no buyer by 2027-01-17 supports the second.",
+   "openness": "open weights",
+   "links": []
+  },
+  {
+   "title": "Do not build a paid avatar product on Vidu S3 weights for clients in the United States or Europe",
+   "decision": "Ignore",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Shengshu AI released Vidu S3 real-time video weights under the Vidu S3 Community Model License Agreement dated December 6, 2026. It is restricted open weights under a custom license, not open source, and no training data or training code release was found on the card. The license names the European Union, the United Kingdom, the United States, and the Republic of Korea as Excluded Territories. It grants commercial rights solely within the remaining territory, and revenue above $1,000,000 a year from Vidu S3 products needs separate written authorization. You skip a paid avatar or live video product on these weights for clients in the excluded territories. You build on a licensed model instead, or you get written authorization first.",
+   "url": "https://huggingface.co/GensPI/Vidu-S3/blob/main/LICENSE",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/GensPI/Vidu-S3/blob/main/LICENSE",
+    "label": "Vidu S3 Community Model License Agreement"
+   },
+   "date": "2026-12-17",
+   "question_type": "warning",
+   "likelihood": "Very likely (about 90%) you can complete the Ignore step today by reading the territory clause and choosing a licensed model for paid work.",
+   "confidence": "high, based on the Vidu S3 license text for the excluded territories and revenue threshold, with any future license change still unseen",
+   "grades": [
+    {
+     "claim": "The Vidu S3 license dated December 6, 2026 names the European Union, the United Kingdom, the United States, and the Republic of Korea as Excluded Territories.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Vidu S3 Community Model License Agreement"
+    },
+    {
+     "claim": "The license grants commercial rights solely within the territory outside the excluded list.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Vidu S3 Community Model License Agreement"
+    },
+    {
+     "claim": "Revenue above $1,000,000 a year from Vidu S3 products needs separate written authorization.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Vidu S3 Community Model License Agreement"
+    },
+    {
+     "claim": "Skipping these weights for excluded territory clients keeps your paid work inside rights you actually hold.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Vidu S3 Community Model License Agreement"
+    },
+    {
+     "claim": "Shengshu grants you written authorization for your client territory.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "A licensed video model covers the client work you would have built on Vidu S3.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ignore step today by reading the territory clause and choosing a licensed model for paid work.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on Vidu S3 Community Model License Agreement"
+    }
+   ],
+   "indicators": [
+    "Shengshu changes the license or grants written authorization",
+    "A licensed model covers the client video work",
+    "Clients in allowed territory ask for the build"
+   ],
+   "reroute_if": "Written authorization or a license change arrives: move to Exploit and test a paid build. The territory clause stands: stay Ignore for excluded territory clients and use a licensed model.",
+   "impacts": {
+    "Financial": "You keep your money by skipping a build you cannot sell to United States or European clients. You spend your hours on a model with rights you can read.",
+    "Social": "You tell a client plainly why these weights cannot carry a paid product here. You build a bridging tie with clients who value clear rights.",
+    "Health": "You make one license check in one short sitting. You keep your evening free from a build a territory clause could strand.",
+    "Moral": "You defend open source rights by refusing to call restricted weights open. You keep faith with clients who need rights that cover their own country."
+   },
+   "sourced_from": "Vidu S3 Community Model License Agreement",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Vidu S3 license dated December 6, 2026 names the European Union, the United Kingdom, the United States, and the Republic of Korea as Excluded Territories."
+    },
+    {
+     "type": "fact",
+     "text": "The license grants commercial rights solely within the territory outside the excluded list."
+    },
+    {
+     "type": "fact",
+     "text": "Revenue above $1,000,000 a year from Vidu S3 products needs separate written authorization."
+    },
+    {
+     "type": "judgment",
+     "text": "Skipping these weights for excluded territory clients keeps your paid work inside rights you actually hold."
+    },
+    {
+     "type": "assumption",
+     "text": "Shengshu grants you written authorization for your client territory."
+    },
+    {
+     "type": "assumption",
+     "text": "A licensed video model covers the client work you would have built on Vidu S3."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ignore step today by reading the territory clause and choosing a licensed model for paid work."
+    }
+   ],
+   "hypotheses": [
+    "The territory clause blocks paid work for your clients and you skip the build.",
+    "Written authorization or a license change opens the build."
+   ],
+   "assumptions": [
+    {
+     "text": "Shengshu grants you written authorization for your client territory.",
+     "test": "Ask Shengshu in writing before you spend money on a build.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "A licensed video model covers the client work you would have built on Vidu S3.",
+     "test": "Test one licensed model on the client brief this week.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "The license text as published supports the first hypothesis. Written authorization from Shengshu supports the second.",
+   "openness": "open weights",
+   "links": []
   }
  ],
  "capital_definitions": {
