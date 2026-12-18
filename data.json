@@ -10753,7 +10753,7 @@
     "url": "https://arxiv.org/abs/2612.24263v1",
     "label": "Bienenelfe-Mini paper"
    },
-   "url": "https://arxiv.org/abs/2612.24263v1",
+   "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
    "links": [],
    "question_type": "descriptive",
    "hypotheses": [
@@ -19332,7 +19332,8 @@
      "information": "3",
      "source_name": "analyst judgment based on the OSAIDefense state campaign page"
     }
-   ]
+   ],
+   "featured": true
   },
   {
    "title": "Do not sell API, on-premise, or on-device products on Kanana weights: Kakao must grant a separate commercial license",
@@ -21103,7 +21104,7 @@
   {
    "title": "Run a Lampas ring of rented GPUs and sell frontier size open model serving without a datacenter contract",
    "decision": "Exploit",
-   "openness": "open source",
+   "openness": "both",
    "why": "Pluralis Research published Lampas, open source code under the Apache License 2.0 that serves a model as a ring of rented GPUs over the public internet, each GPU holding one slice of the layers. Pluralis served DeepSeek V4 Pro, a 1.6T parameter model, on 11 RTX PRO 6000 GPUs across seven countries at a median of 17.8 tokens per second per sequence. Each model weights keep their own licence, so you check the weights licence before you sell work on a checkpoint. The reproduce path rents machines by the hour, and their Pro ring took about 16 hours and cost about 545 dollars, so you price a measured pilot, not a promise. You sell ring setup and operations to a client who wants frontier size open weights without a datacenter contract, and you sell operations, not privacy, because activations cross the public internet.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by renting a small Lampas ring and measuring tokens per second for one client workload.",
    "confidence": "medium, based on the Pluralis Lampas blog post and repository for the licence, the ring results, and the reproduce cost, with client demand untested",
@@ -27710,7 +27711,7 @@
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
    "why": "Modal announced its Life Sciences Grant Program on December 15, 2026. Researchers in academia and industry can receive up to $20,000 per project in Modal credits, not cash. Modal names biological foundation model post-training as a priority. Supported work must plan to contribute to open science through source code, publishing model weights, or public manuscripts. You commit in your application to publishing the post-trained weights, so the credits train an open weights model instead of a closed one. The announcement states no deadline, so you apply on a rolling basis.",
-   "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+   "url": "https://modal.com/academics",
    "evidence": {
     "primary": true,
     "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
