@@ -4,7 +4,7 @@
   "domain": "lessclosed.com",
   "author": "@superpager",
   "author_url": "https://x.com/superpager",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "question": "How open is it, exactly?",
   "policy_link": {
    "label": "osaidefense.org",
@@ -28714,7 +28714,16 @@
    "featured": true,
    "review": "Not yet reviewed",
    "scripts": {},
-   "links": [],
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
    "question_type": "warning",
    "claims": [
     {
@@ -29179,7 +29188,16 @@
    "date": "2026-12-17",
    "featured": true,
    "scripts": {},
-   "links": [],
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
    "question_type": "warning",
    "review": "Not yet reviewed"
   },
@@ -31524,6 +31542,188 @@
    "scripts": {},
    "links": [],
    "question_type": "estimative"
+  },
+  {
+   "title": "Train one early literacy speech model by January 19 for the $20,000 first prize and release it under MIT",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "The MIT Gabrieli Lab, the MIT Senseable Intelligence Group, and the Florida Center for Reading Research sponsor Where the Wild Features Are. You train a model on kindergarten literacy screening scores and audio recordings, and your model predicts end of year reading scores. Phase 1 model submissions close January 19, 2027. The top 15 teams on the private leaderboard enter Phase 2, and judges pick the winners from write-ups due February 8, 2027. First place pays $20,000 from a $50,000 prize pool. Prize winners must release their solution under the MIT License. The rules bar uploading competition data to ChatGPT, Claude, or Gemini, and the rules allow open source model weights you load in an environment you can wipe. You enroll on the competition page, download the data, and submit predictions there. Teams can have up to 5 members.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by January 19, 2027 if you train on the screening data and your predictions reach the top 15 on the private leaderboard.",
+   "confidence": "medium, based on the competition page for the prizes, the deadlines, and the MIT release rule, with your model quality against other teams untested",
+   "impacts": {
+    "Financial": "You win $20,000 cash if judges pick your write-up for first place. You keep an MIT licensed speech model you can show to every future client.",
+    "Social": "You join early literacy researchers at MIT and Florida State with a public model. You build bridging ties with teams who need open speech model work.",
+    "Health": "You train on your own machine instead of sending child audio to a closed service. You work to one clear January deadline and protect your sleep schedule.",
+    "Moral": "You release your winning solution under MIT for anyone to rebuild. You prove an open model can find reading risk a closed model cannot show its work for."
+   },
+   "sourced_from": "Where the Wild Features Are competition page",
+   "evidence": {
+    "primary": true,
+    "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/page/9/",
+    "label": "Competition page"
+   },
+   "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/page/9/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your model reaches the top 15 and judges pick your write-up for a prize.",
+    "Your model misses the top 15, or judges pick other write-ups."
+   ],
+   "diagnostic_evidence": "Your private leaderboard rank at the January 19 close supports the first hypothesis. A rank below 15 supports the second.",
+   "assumptions": [
+    {
+     "text": "You have GPU time for speech model training and one held out split to test predictions on.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-19"
+    }
+   ],
+   "indicators": [
+    "Your leaderboard rank rises or stalls",
+    "The January 19, 2027 Phase 1 close arrives",
+    "The organizers invite the top 15 teams to Phase 2"
+   ],
+   "reroute_if": "You reach the top 15: stay Exploit and write the Phase 2 write-up. You miss the top 15: move to Share and publish your model and findings under MIT.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Phase 1 submissions close January 19, 2027, first place pays $20,000 from a $50,000 pool, and prize winners must release their solution under the MIT License."
+    },
+    {
+     "type": "fact",
+     "text": "The rules bar uploading competition data to ChatGPT, Claude, or Gemini, and the rules allow open source model weights loaded in an environment you can wipe."
+    },
+    {
+     "type": "assumption",
+     "text": "You have GPU time for speech model training and one held out split to test predictions on."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step by January 19, 2027 if you train on the screening data and your predictions reach the top 15 on the private leaderboard."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Phase 1 submissions close January 19, 2027, first place pays $20,000 from a $50,000 pool, and prize winners must release their solution under the MIT License.",
+     "source": "A",
+     "information": "2",
+     "source_name": "competition page"
+    },
+    {
+     "claim": "The rules bar uploading competition data to ChatGPT, Claude, or Gemini, and the rules allow open source model weights loaded in an environment you can wipe.",
+     "source": "A",
+     "information": "2",
+     "source_name": "competition page"
+    },
+    {
+     "claim": "You have GPU time for speech model training and one held out split to test predictions on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by January 19, 2027 if you train on the screening data and your predictions reach the top 15 on the private leaderboard.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the competition page"
+    }
+   ],
+   "featured": false,
+   "money": {
+    "kind": "cash",
+    "amount_usd": 20000
+   }
+  },
+  {
+   "title": "Retrain SPAR-9B from its open robot data and code, then sell supervised robot arm setup on weights the client owns",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Meituan Robotics released SPAR-9B in December 2026. SPAR trains the Qwen3.5-9B vision language model to control robots in text and JSON. The release gives you open weight checkpoints for each training stage, a Stage 1 corpus of 306K real robot episodes from 6 open source RoboDesk sources, a simulation Co-SFT dataset, and the full training and serving code under Apache 2.0. SPAR-9B is open weights, not fully open source, because the Qwen3.5-9B base pretraining data and code are not part of this release. You still rebuild the robot model from the open base with the published data and code, and that rebuild path is why this card uses an open weights model. You clone the repo, run the LIBERO evaluation in simulation first, and serve the Fast checkpoint on one 24 GB GPU. You then sell supervised setup for AgileX Piper, YAM, or SO-101 stations, and the client keeps the weights on site.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by 2027-03-01 if you pass the simulation evaluation and show one supervised robot arm demo to a buyer.",
+   "confidence": "low, based on the SPAR repo and model card for the checkpoints, data, and code, with your hardware access and buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when a buyer pays you to install a robot arm model the buyer owns. You keep a retrainable robot stack you can sell again at the next site.",
+    "Social": "You meet robotics builders who publish checkpoints, data, and code in the open. You build bridging ties with shops that need supervised automation help.",
+    "Health": "You test in simulation before you stand next to a moving arm. You keep a human supervisor in the loop and protect your hands and your sleep.",
+    "Moral": "You leave the client with weights, data, and code the client can inspect and retrain. You defend distribution by handing over control, not only access."
+   },
+   "sourced_from": "SPAR repo and SPAR-9B-CPT model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/manyuan97/SPAR-9B-CPT",
+    "label": "SPAR-9B-CPT model card"
+   },
+   "url": "https://github.com/manyuan97/spar",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your simulation evaluation passes and a buyer pays for supervised setup.",
+    "Your evaluation falls short, or no buyer wants a supervised robot arm yet."
+   ],
+   "diagnostic_evidence": "A passing LIBERO evaluation and one buyer meeting support the first hypothesis. Failed closed loop runs support the second.",
+   "assumptions": [
+    {
+     "text": "You have one 24 GB GPU and access to a Piper, YAM, or SO-101 station for the demo.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-03-01"
+    }
+   ],
+   "indicators": [
+    "Your LIBERO evaluation passes or fails",
+    "A buyer agrees to a supervised demo",
+    "The SPAR team releases new checkpoints or data"
+   ],
+   "reroute_if": "Your evaluation passes: stay Exploit and sell supervised setup. Your evaluation fails: move to Share and publish your run notes for the next builder.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SPAR released open weight checkpoints, a 306K episode Stage 1 corpus from 6 open source RoboDesk sources, a simulation Co-SFT dataset, and training and serving code under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "SPAR-9B is open weights, not fully open source, because the Qwen3.5-9B base pretraining data and code are not part of this release."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one 24 GB GPU and access to a Piper, YAM, or SO-101 station for the demo."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step by 2027-03-01 if you pass the simulation evaluation and show one supervised robot arm demo to a buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SPAR released open weight checkpoints, a 306K episode Stage 1 corpus from 6 open source RoboDesk sources, a simulation Co-SFT dataset, and training and serving code under Apache 2.0.",
+     "source": "B",
+     "information": "2",
+     "source_name": "SPAR repo README and model card"
+    },
+    {
+     "claim": "SPAR-9B is open weights, not fully open source, because the Qwen3.5-9B base pretraining data and code are not part of this release.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SPAR repo and model card"
+    },
+    {
+     "claim": "You have one 24 GB GPU and access to a Piper, YAM, or SO-101 station for the demo.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by 2027-03-01 if you pass the simulation evaluation and show one supervised robot arm demo to a buyer.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SPAR repo"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
