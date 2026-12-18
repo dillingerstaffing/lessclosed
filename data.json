@@ -32170,6 +32170,204 @@
    "scripts": {},
    "featured": false,
    "openness": "open weights"
+  },
+  {
+   "title": "Run Granite Switch 4.1.2 8B as the private router and guardrail in front of an open model you sell",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "IBM released Granite Switch 4.1.2 on December 17, 2026. IBM retrained the Decision adapter for Granite 4.1 8B, and the 8B score rose from 48.2 to 64.4 on the Jev Decision Index. One checkpoint bundles query clarification, answerability, hallucination detection, and citation adapters, and you call them through vLLM or an MCP server. The model card licenses Granite Switch 4.1 8B Preview under Apache 2.0. IBM publishes no adapter training data to rebuild it, so this is open weights, not fully open source. You put Switch in front of an open model behind it, never a closed model, and you sell a private helpdesk setup that routes each question, screens prompt injection, and cites its sources on one GPU the client controls.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if your routing test passes on one client question set and one client pays for the setup.",
+   "confidence": "medium, based on the IBM Granite Switch 4.1.2 post and model card for the adapter scores, the bundled functions, and the Apache 2.0 license, with client demand and routing quality on client questions untested",
+   "impacts": {
+    "Financial": "You sell one private helpdesk routing setup that runs on hardware the client controls. You pay no per call fee to a closed model provider for routing, screening, or citation checks.",
+    "Social": "You show operations teams a router and guardrail running under their own roof. You build bridging ties with teams that need private internal search.",
+    "Health": "You let one checkpoint screen and route questions instead of hand sorting tickets all day. You keep internal documents off closed provider servers and protect your evenings.",
+    "Moral": "You put Apache 2.0 weights to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "IBM Granite Switch 4.1.2 post",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "label": "IBM Granite Switch 4.1.2 post"
+   },
+   "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b-preview",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your routing test passes and one client pays for a private setup.",
+    "Routing misses too often on client questions, or no client pays for it."
+   ],
+   "diagnostic_evidence": "A paid client setup on your own routing test supports the first hypothesis. A failed routing test supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one GPU that fits an 8B checkpoint and one client question set to test on.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your routing test passes or fails",
+    "One client signs for a private routing setup",
+    "IBM ships a new Granite Switch release"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until a new release fixes the routing.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "IBM released Granite Switch 4.1.2 on December 17, 2026, and the retrained 8B Decision adapter rose from 48.2 to 64.4 on the Jev Decision Index."
+    },
+    {
+     "type": "fact",
+     "text": "One Granite Switch checkpoint bundles query clarification, answerability, hallucination detection, and citation adapters, callable through vLLM or an MCP server."
+    },
+    {
+     "type": "fact",
+     "text": "The Granite Switch 4.1 8B Preview model card licenses the checkpoint under Apache 2.0, and IBM publishes no adapter training data to rebuild it."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one GPU that fits an 8B checkpoint and one client question set to test on."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step this quarter if your routing test passes on one client question set and one client pays for the setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "IBM released Granite Switch 4.1.2 on December 17, 2026, and the retrained 8B Decision adapter rose from 48.2 to 64.4 on the Jev Decision Index.",
+     "source": "A",
+     "information": "2",
+     "source_name": "IBM Granite Switch 4.1.2 post"
+    },
+    {
+     "claim": "One Granite Switch checkpoint bundles query clarification, answerability, hallucination detection, and citation adapters, callable through vLLM or an MCP server.",
+     "source": "A",
+     "information": "2",
+     "source_name": "IBM Granite Switch 4.1.2 post"
+    },
+    {
+     "claim": "The Granite Switch 4.1 8B Preview model card licenses the checkpoint under Apache 2.0, and IBM publishes no adapter training data to rebuild it.",
+     "source": "A",
+     "information": "2",
+     "source_name": "IBM Granite Switch 4.1.2 post"
+    },
+    {
+     "claim": "You have one GPU that fits an 8B checkpoint and one client question set to test on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter if your routing test passes on one client question set and one client pays for the setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on IBM Granite Switch 4.1.2 post"
+    }
+   ],
+   "featured": false
+  },
+  {
+   "title": "Fine-tune WeatherNext 2 Mini on one local variable and sell a private forecast setup with uncertainty bands",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Google DeepMind and Google Research developed WeatherNext 2, and the Hugging Face Transformers port landed on December 3, 2026. The Mini checkpoint holds 56.7 million parameters at 1 degree resolution and runs on modest hardware. The docs give a fine-tuning path with the original ensemble CRPS loss, and each ensemble member draws its own noise vector, so you show uncertainty bands instead of one false exact number. Google DeepMind releases the weights under CC BY 4.0 and the code under Apache 2.0. The release publishes no training data to rebuild it, so this is open weights, not fully open source. You fine-tune Mini on one client variable, such as wind at one site, and you sell decision support with the ECMWF initial conditions named as the live dependency, never an operational warning system.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if you secure ECMWF initial conditions, your fine-tune beats the base checkpoint on held out client data, and one client pays.",
+   "confidence": "low, based on the WeatherNext 2 Transformers doc for the Mini size, the fine-tuning loss, the ensemble path, and the CC BY 4.0 weights license, with data access, forecast skill on client data, and client demand untested",
+   "impacts": {
+    "Financial": "You sell one private forecast setup that runs on hardware the client controls. You pay no per forecast fee to a closed model provider for each ensemble run.",
+    "Social": "You show site operators a forecast model they can inspect and rerun. You build bridging ties with teams that plan around local weather.",
+    "Health": "You let the ensemble run the forecast instead of hand checking model maps through the night. You plan site work in daylight and protect your sleep schedule.",
+    "Moral": "You put CC BY 4.0 weights to work with attribution where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "WeatherNext 2 Transformers doc",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/docs/transformers/model_doc/weathernext2",
+    "label": "WeatherNext 2 Transformers doc"
+   },
+   "url": "https://huggingface.co/docs/transformers/model_doc/weathernext2",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your fine-tune beats the base checkpoint and one client pays for a private setup.",
+    "Data access blocks the run, the fine-tune adds no skill, or no client pays for it."
+   ],
+   "diagnostic_evidence": "A paid client setup with held out skill gains supports the first hypothesis. Blocked data or no skill gain supports the second.",
+   "assumptions": [
+    {
+     "text": "You can secure ECMWF initial conditions and one client variable with held out history to test on.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your held out skill test passes or fails",
+    "One client signs for a private forecast setup",
+    "Google DeepMind ships a new WeatherNext release"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until data access or a new release changes the skill.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The WeatherNext 2 Transformers port landed on December 3, 2026, and the Mini checkpoint holds 56.7 million parameters at 1 degree resolution."
+    },
+    {
+     "type": "fact",
+     "text": "The WeatherNext 2 doc gives a fine-tuning path with the original ensemble CRPS loss and ensemble members drawn from separate noise vectors."
+    },
+    {
+     "type": "fact",
+     "text": "Google DeepMind releases WeatherNext 2 weights under CC BY 4.0 and the code under Apache 2.0, with ECMWF HRES analysis as the initial conditions."
+    },
+    {
+     "type": "assumption",
+     "text": "You can secure ECMWF initial conditions and one client variable with held out history to test on."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter if you secure ECMWF initial conditions, your fine-tune beats the base checkpoint on held out client data, and one client pays."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The WeatherNext 2 Transformers port landed on December 3, 2026, and the Mini checkpoint holds 56.7 million parameters at 1 degree resolution.",
+     "source": "A",
+     "information": "2",
+     "source_name": "WeatherNext 2 Transformers doc"
+    },
+    {
+     "claim": "The WeatherNext 2 doc gives a fine-tuning path with the original ensemble CRPS loss and ensemble members drawn from separate noise vectors.",
+     "source": "A",
+     "information": "2",
+     "source_name": "WeatherNext 2 Transformers doc"
+    },
+    {
+     "claim": "Google DeepMind releases WeatherNext 2 weights under CC BY 4.0 and the code under Apache 2.0, with ECMWF HRES analysis as the initial conditions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "WeatherNext 2 Transformers doc"
+    },
+    {
+     "claim": "You can secure ECMWF initial conditions and one client variable with held out history to test on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter if you secure ECMWF initial conditions, your fine-tune beats the base checkpoint on held out client data, and one client pays.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on WeatherNext 2 Transformers doc"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
