@@ -28770,6 +28770,410 @@
    "diagnostic_evidence": "The license text as published supports the first hypothesis. Written authorization from Shengshu supports the second.",
    "openness": "open weights",
    "links": []
+  },
+  {
+   "title": "Run Swan 1.0 on one GPU and sell Hindi and Hinglish voice setup a client owns",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "MyJellyLabs released Swan 1.0 on December 13, 2026 under Apache-2.0. Swan 1.0 is a 2 billion parameter voice model that makes 48 kHz speech and targets Hindi, Hinglish, and Indian English while keeping 30 base languages. The card names training corpora under CC-BY-4.0 and Apache-2.0, and it gives a Tesla T4 path plus edge and CPU paths. The card does not release the full training code and recipe, so Swan 1.0 is open weights, a subset of open source, not 7/7 rebuildable open source. The Hindi and Hinglish fit is the reason to pick it over a fully open model with weaker Hindi. You run Swan 1.0 on client hardware, you use only voices the client has consent to use, and you sell the private voice setup.",
+   "url": "https://huggingface.co/myjellylabs/Swan-1.0",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/myjellylabs/Swan-1.0",
+    "label": "Swan 1.0 model card"
+   },
+   "sourced_from": "Swan 1.0 model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Swan 1.0 on one GPU and showing Hindi voice setup to one buyer.",
+   "confidence": "medium, based on the Swan 1.0 model card for license, languages, and hardware paths, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private Hindi and Hinglish voice. You keep the margin a hosted voice service would take per minute.",
+    "Social": "You meet support and media teams who serve Hindi speakers. You build bridging ties with buyers in a market you do not yet serve.",
+    "Health": "You test voice lines on sample text before the sales call. You keep your evenings free from recording retakes.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private Swan 1.0 voice setup.",
+    "Buyers keep hosted voice services and you keep Swan 1.0 as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer who needs Hindi or Hinglish voice and holds consent for the voices used.",
+     "test": "You play one Hindi sample line in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Swan 1.0 speaks one Hindi line on your GPU",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling Swan 1.0 setup.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Swan 1.0 is a 2 billion parameter 48 kHz voice model under Apache-2.0, and it targets Hindi, Hinglish, and Indian English while keeping 30 base languages."
+    },
+    {
+     "type": "fact",
+     "text": "The Swan 1.0 card names training corpora under CC-BY-4.0 and Apache-2.0, gives a Tesla T4 path, and bars unauthorized voice cloning, impersonation, disinformation, and fraud."
+    },
+    {
+     "type": "fact",
+     "text": "The Swan 1.0 card does not release the full training code and recipe, so Swan 1.0 is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer who needs Hindi or Hinglish voice and holds consent for the voices used."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Swan 1.0 on one GPU and showing Hindi voice setup to one buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Swan 1.0 is a 2 billion parameter 48 kHz voice model under Apache-2.0, and it targets Hindi, Hinglish, and Indian English while keeping 30 base languages.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Swan 1.0 model card"
+    },
+    {
+     "claim": "The Swan 1.0 card names training corpora under CC-BY-4.0 and Apache-2.0, gives a Tesla T4 path, and bars unauthorized voice cloning, impersonation, disinformation, and fraud.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Swan 1.0 model card"
+    },
+    {
+     "claim": "The Swan 1.0 card does not release the full training code and recipe, so Swan 1.0 is open weights, not 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Swan 1.0 model card"
+    },
+    {
+     "claim": "You can reach one buyer who needs Hindi or Hinglish voice and holds consent for the voices used.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Swan 1.0 on one GPU and showing Hindi voice setup to one buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Send this DOE Genesis Mission call to a US research team that can lead an open weight science model by January 15",
+   "decision": "Share",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "The Department of Energy announced up to $20 million for Genesis Mission Platform projects, with individual awards up to $2 million. Topic Area 1 pays to develop open weight science models, so the open model is the funded work itself. Applications need a lead institution and at least one collaborating institution, projects must build on existing products or tools, and applications are due January 15, 2027 at 5:00 p.m. Eastern. The announcement names no licence for the weights, so you ask the team to state an open licence in the proposal. You send this call to one US research team that can lead, and you offer to join as the builder who ships the open release.",
+   "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+    "label": "Department of Energy announcement"
+   },
+   "sourced_from": "Department of Energy announcement",
+   "likelihood": "Likely (about 70%) you can complete the Share step today by sending this call to one US research team that can lead an application.",
+   "confidence": "high, based on the Department of Energy announcement for the amount, topic, gates, and deadline",
+   "impacts": {
+    "Financial": "You help a research team chase an award up to $2 million for open weight science work. You earn a place in the project if the team wins and brings you in.",
+    "Social": "You connect a science team to a funded open model call. You build bridging ties between lab researchers and open model builders.",
+    "Health": "You help science teams run models they can inspect on their own machines. You support work that keeps people and places safer.",
+    "Moral": "You push funded science weights toward an open licence anyone can use. You defend the right to create and distribute open models."
+   },
+   "hypotheses": [
+    "A team you send this call to applies by January 15, 2027 for Topic Area 1.",
+    "No team you know can lead, and the call closes without your referral."
+   ],
+   "diagnostic_evidence": "A submitted application from your referral supports the first hypothesis. Silence by January 15, 2027 supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one US research team that can lead an application with a collaborating institution.",
+     "test": "You name the team and send the announcement before you count this step done.",
+     "review_date": "2027-01-08"
+    }
+   ],
+   "indicators": [
+    "Applications close on January 15, 2027 at 5:00 p.m. Eastern",
+    "The Department of Energy names the selected projects",
+    "A selected project states an open licence for its weights"
+   ],
+   "reroute_if": "Your referral wins an award: stay Share and send the published weights to builders. No referral applies: move to Ignore for this call and watch the next Genesis Mission call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Department of Energy announced up to $20 million for Genesis Mission Platform projects, with individual awards up to $2 million, and Topic Area 1 covers open weight science models."
+    },
+    {
+     "type": "fact",
+     "text": "Applications need a lead institution and at least one collaborating institution, projects must build on existing products, tools, or capabilities, and applications are due January 15, 2027 at 5:00 p.m. Eastern."
+    },
+    {
+     "type": "fact",
+     "text": "The announcement names no licence for the weights a project releases."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one US research team that can lead an application with a collaborating institution."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step today by sending this call to one US research team that can lead an application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Department of Energy announced up to $20 million for Genesis Mission Platform projects, with individual awards up to $2 million, and Topic Area 1 covers open weight science models.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Department of Energy announcement"
+    },
+    {
+     "claim": "Applications need a lead institution and at least one collaborating institution, projects must build on existing products, tools, or capabilities, and applications are due January 15, 2027 at 5:00 p.m. Eastern.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Department of Energy announcement"
+    },
+    {
+     "claim": "The announcement names no licence for the weights a project releases.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Department of Energy announcement"
+    },
+    {
+     "claim": "You know one US research team that can lead an application with a collaborating institution.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step today by sending this call to one US research team that can lead an application.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Apply for Fly.io startup credits up to $100,000 and spend them hosting one fully open model",
+   "decision": "Exploit",
+   "openness": "both",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Fly.io gives startup credits that pay for Machines usage, not you. A bootstrapped registered company can get up to $1,000, a venture backed startup up to $25,000, and a top tier venture or accelerator backed startup up to $100,000. Credits cover Machines, Sprites, Managed Postgres, volumes, and bandwidth, they expire one year after Fly.io adds them, and your organization needs a payment method on file before Fly.io adds credits. Fly.io states no open output rule, so the open model comes from your action: you spend the credits hosting one fully open model in a Docker image and you keep the weights downloadable. The credits pay a hosting bill, not you.",
+   "url": "https://fly.io/startups/",
+   "evidence": {
+    "primary": true,
+    "url": "https://fly.io/startups/",
+    "label": "Fly.io startup credits page"
+   },
+   "sourced_from": "Fly.io startup credits page",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if your registered company meets one Fly.io credit tier and Fly.io accepts your application.",
+   "confidence": "medium, based on the Fly.io startup credits page for tiers, covered usage, and expiry, with acceptance at Fly.io discretion",
+   "impacts": {
+    "Financial": "You earn credits that pay a hosting bill, not you. You keep your cash for hardware and client work while the open model serves users.",
+    "Social": "You show your open model product to Fly.io reviewers and startup peers. You build bridging ties with founders who ship in public.",
+    "Health": "You let a hosted machine carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
+    "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by keeping the release open."
+   },
+   "hypotheses": [
+    "Fly.io accepts your company and grants credits you spend on hosting one fully open model.",
+    "Fly.io declines, and you keep hosting on hardware you own."
+   ],
+   "diagnostic_evidence": "A credit grant supports the first hypothesis. A decline supports the second.",
+   "assumptions": [
+    {
+     "text": "Your company is registered and meets one Fly.io credit tier.",
+     "test": "You apply with your Fly.io organization slug and record the tier Fly.io offers.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Fly.io grants startup credits to your organization",
+    "Credits cover a hosting bill you would have paid",
+    "Your fully open model serves users from the credited account"
+   ],
+   "reroute_if": "Fly.io grants credits: stay Exploit and spend them on hosting. Fly.io declines: move to Share and send the program to a company that meets a tier. Terms bar open distribution: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fly.io offers up to $1,000 for bootstrapped registered companies, up to $25,000 for venture backed startups, and up to $100,000 for top tier venture or accelerator backed startups."
+    },
+    {
+     "type": "fact",
+     "text": "Fly.io credits cover Machines, Sprites, Managed Postgres, volumes, and bandwidth, expire one year after Fly.io adds them, and need a payment method on file first."
+    },
+    {
+     "type": "fact",
+     "text": "Fly.io states no open output rule on the startup credits page."
+    },
+    {
+     "type": "assumption",
+     "text": "Your company is registered and meets one Fly.io credit tier."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step this month if your registered company meets one Fly.io credit tier and Fly.io accepts your application."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fly.io offers up to $1,000 for bootstrapped registered companies, up to $25,000 for venture backed startups, and up to $100,000 for top tier venture or accelerator backed startups.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fly.io startup credits page"
+    },
+    {
+     "claim": "Fly.io credits cover Machines, Sprites, Managed Postgres, volumes, and bandwidth, expire one year after Fly.io adds them, and need a payment method on file first.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fly.io startup credits page"
+    },
+    {
+     "claim": "Fly.io states no open output rule on the startup credits page.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fly.io startup credits page"
+    },
+    {
+     "claim": "Your company is registered and meets one Fly.io credit tier.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step this month if your registered company meets one Fly.io credit tier and Fly.io accepts your application.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 100000
+   }
+  },
+  {
+   "title": "Claim about $1,000 in DeepInfra Nemotron credits as an NVIDIA Inception member and evaluate one open Nemotron model",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption. You qualify if you are a current NVIDIA Inception member, your startup is under five years old, and you raised between $250,000 and $10 million. The credits pay for hosted inference, not you, and Nemotron weights are open weights, a subset of open source, not 7/7 rebuildable open source. You spend the tokens evaluating one open Nemotron model on your real workload, you publish the scores, and you move the winning setup to weights you run yourself. You never resell the tokens.",
+   "url": "https://deepinfra.com/blog/nvidia-inception-deepstart",
+   "evidence": {
+    "primary": true,
+    "url": "https://deepinfra.com/blog/nvidia-inception-deepstart",
+    "label": "DeepInfra NVIDIA Inception offer page"
+   },
+   "sourced_from": "DeepInfra NVIDIA Inception offer page",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month, because the raised capital gate excludes bootstrapped readers and DeepInfra must accept your claim.",
+   "confidence": "medium, based on the DeepInfra offer page for the token amount, gates, and expiry, with acceptance at DeepInfra discretion",
+   "impacts": {
+    "Financial": "You save about $1,000 in inference spend while you evaluate an open Nemotron model. You sell the setup you prove, not the tokens.",
+    "Social": "You show NVIDIA builders scores from a real workload. You build bridging ties with Inception members who share evaluation playbooks.",
+    "Health": "You run batch evaluations on credits instead of watching a meter. You stop when the run finishes and keep your evenings free.",
+    "Moral": "You test open weights in public and publish what you find. You defend distribution by moving clients to weights they keep."
+   },
+   "hypotheses": [
+    "DeepInfra accepts your claim and you evaluate one open Nemotron model on the credits.",
+    "The raised capital gate excludes you, or DeepInfra declines, and you evaluate on hardware you own."
+   ],
+   "diagnostic_evidence": "Deposited credits and published scores support the first hypothesis. A decline supports the second.",
+   "assumptions": [
+    {
+     "text": "You are a current NVIDIA Inception member and your startup raised between $250,000 and $10 million.",
+     "test": "You confirm your Inception membership and raised amount before you claim.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The DeepInfra offer stays open to Inception members",
+    "Credits land in your DeepInfra account",
+    "Your Nemotron evaluation scores publish"
+   ],
+   "reroute_if": "You spend the credits and publish scores: stay Exploit and sell the setup. The gate excludes you: move to Share and send the offer to a funded Inception member. DeepInfra ends the offer: move to Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption."
+    },
+    {
+     "type": "fact",
+     "text": "DeepInfra requires current NVIDIA Inception membership, a startup under five years old, and $250,000 to $10 million raised, with one grant per company."
+    },
+    {
+     "type": "fact",
+     "text": "Nemotron weights are open weights, not 7/7 rebuildable open source, and the credits pay for hosted inference."
+    },
+    {
+     "type": "assumption",
+     "text": "You are a current NVIDIA Inception member and your startup raised between $250,000 and $10 million."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step this month, because the raised capital gate excludes bootstrapped readers and DeepInfra must accept your claim."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption.",
+     "source": "A",
+     "information": "2",
+     "source_name": "DeepInfra NVIDIA Inception offer page"
+    },
+    {
+     "claim": "DeepInfra requires current NVIDIA Inception membership, a startup under five years old, and $250,000 to $10 million raised, with one grant per company.",
+     "source": "A",
+     "information": "2",
+     "source_name": "DeepInfra NVIDIA Inception offer page"
+    },
+    {
+     "claim": "Nemotron weights are open weights, not 7/7 rebuildable open source, and the credits pay for hosted inference.",
+     "source": "A",
+     "information": "2",
+     "source_name": "DeepInfra NVIDIA Inception offer page"
+    },
+    {
+     "claim": "You are a current NVIDIA Inception member and your startup raised between $250,000 and $10 million.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step this month, because the raised capital gate excludes bootstrapped readers and DeepInfra must accept your claim.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 1000
+   }
   }
  ],
  "capital_definitions": {
