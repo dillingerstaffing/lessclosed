@@ -30649,6 +30649,273 @@
    "scripts": {},
    "links": [],
    "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Run NVIDIA Cosmos3-Edge on a Jetson Orin Nano Super and sell private live camera captioning to small workspaces",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "NVIDIA published a Jetson build in December 2026 that runs Cosmos3-Edge through TensorRT Edge-LLM and shows captions beside a browser camera feed. You need an Orin Nano Super 8GB, and NVIDIA says the first on-device build takes more than an hour. The Cosmos3-Edge card says the 4B model is ready for commercial and non-commercial use and released under OpenMDW1.1. NVIDIA lists private and public training data with no full rebuild recipe, so Cosmos3-Edge is open weights, a subset of open source, not 7/7 rebuildable open source. You sell a workspace camera assistant that captions objects and events on site, and the footage never leaves the building.",
+   "url": "https://github.com/NVIDIA-AI-IOT/live-vision-cosmos-demo",
+   "evidence": {
+    "primary": true,
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+    "label": "NVIDIA Jetson build guide"
+   },
+   "sourced_from": "NVIDIA Jetson build guide",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by captioning one live camera feed with Cosmos3-Edge on a Jetson Orin Nano Super and showing the captions to one workspace owner.",
+   "confidence": "medium, based on the NVIDIA Jetson build guide for the hardware and setup path and the Cosmos3-Edge card for the license, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one workspace pays for private camera captioning on a Jetson it owns. You keep the margin a hosted video service would take per camera.",
+    "Social": "You meet workshop and office owners who cannot send camera footage out. You build bridging ties with buyers who need eyes on site.",
+    "Health": "You test captions on one camera in one planned sitting. You keep your evenings free from watching recorded footage by hand.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One workspace pays you for private Cosmos3-Edge camera captioning.",
+    "Workspaces keep hosted cameras and you keep Cosmos3-Edge as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one workspace owner with a camera feed that should stay on site.",
+     "test": "You caption one live feed in front of one owner.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Cosmos3-Edge captions one live feed on your Jetson",
+    "One owner watches a live demo",
+    "One owner asks your setup price"
+   ],
+   "reroute_if": "One owner signs: stay Exploit and sell the same setup to the next workspace. No owner takes a demo by 2027-02-17: move to Ignore and stop selling Cosmos3-Edge setup.",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA published a December 2026 Jetson build that runs Cosmos3-Edge through TensorRT Edge-LLM on an Orin Nano Super 8GB and shows captions beside a browser camera feed."
+    },
+    {
+     "type": "fact",
+     "text": "The Cosmos3-Edge card says the 4B model is ready for commercial and non-commercial use under OpenMDW1.1, and NVIDIA lists private training data with no full rebuild recipe, so the model is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one workspace owner with a camera feed that should stay on site."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by captioning one live camera feed with Cosmos3-Edge on a Jetson Orin Nano Super and showing the captions to one workspace owner."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA published a December 2026 Jetson build that runs Cosmos3-Edge through TensorRT Edge-LLM on an Orin Nano Super 8GB and shows captions beside a browser camera feed.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Jetson build guide"
+    },
+    {
+     "claim": "The Cosmos3-Edge card says the 4B model is ready for commercial and non-commercial use under OpenMDW1.1, and NVIDIA lists private training data with no full rebuild recipe, so the model is open weights, not 7/7 rebuildable open source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Cosmos3-Edge model card"
+    },
+    {
+     "claim": "You can reach one workspace owner with a camera feed that should stay on site.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by captioning one live camera feed with Cosmos3-Edge on a Jetson Orin Nano Super and showing the captions to one workspace owner.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Jetson build guide"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Run EmbeddingGemma 2 on a laptop and sell private search across text, images, audio, and video",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Google DeepMind released EmbeddingGemma 2 under Apache 2.0. The 740M model maps text, images, video, and audio into one 768 dimensional space, and you load only the encoders you need, so text only runs at 270M on a laptop or phone. Google gives an 8K token context and Matryoshka sizes down to 128 dimensions, and Google warns you to run bfloat16 or float32 because float16 returns NaN. The card describes pre-training data with a January 2025 cutoff and does not release that data or a rebuild recipe, so EmbeddingGemma 2 is open weights, a subset of open source, not 7/7 rebuildable open source. This base model carries Apache 2.0, unlike the gated biomedicine variant. You sell private search over a buyer file set that never leaves the buyer machine.",
+   "url": "https://huggingface.co/google/embeddinggemma-2",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/embeddinggemma-2",
+    "label": "Google EmbeddingGemma 2 model card"
+   },
+   "sourced_from": "Google EmbeddingGemma 2 model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by indexing one buyer file set with EmbeddingGemma 2 on a laptop and showing private search to that buyer.",
+   "confidence": "medium, based on the Google model card for the license, sizes, and precision warning, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private multimodal search on a laptop the buyer owns. You keep the margin a hosted embedding service would take per file.",
+    "Social": "You meet teams whose files mix documents, photos, and recordings. You build bridging ties with buyers who need one search box inside their own walls.",
+    "Health": "You index a sample file set in one sitting at your desk. You keep your evenings free from sorting buyer files by hand.",
+    "Moral": "You put Apache 2.0 weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private EmbeddingGemma 2 search.",
+    "Buyers keep hosted search and you keep EmbeddingGemma 2 as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer with mixed files that cannot leave the buyer machine.",
+     "test": "You search one sample file set in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "EmbeddingGemma 2 indexes one sample file set on your laptop",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling EmbeddingGemma 2 setup.",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google DeepMind released EmbeddingGemma 2 under Apache 2.0, and the 740M model maps text, images, video, and audio into one 768 dimensional space with a text only path at 270M."
+    },
+    {
+     "type": "fact",
+     "text": "Google warns you to run bfloat16 or float32 because float16 returns NaN, and the card does not release pre-training data or a rebuild recipe, so the model is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer with mixed files that cannot leave the buyer machine."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by indexing one buyer file set with EmbeddingGemma 2 on a laptop and showing private search to that buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google DeepMind released EmbeddingGemma 2 under Apache 2.0, and the 740M model maps text, images, video, and audio into one 768 dimensional space with a text only path at 270M.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Google EmbeddingGemma 2 model card"
+    },
+    {
+     "claim": "Google warns you to run bfloat16 or float32 because float16 returns NaN, and the card does not release pre-training data or a rebuild recipe, so the model is open weights, not 7/7 rebuildable open source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Google EmbeddingGemma 2 model card"
+    },
+    {
+     "claim": "You can reach one buyer with mixed files that cannot leave the buyer machine.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by indexing one buyer file set with EmbeddingGemma 2 on a laptop and showing private search to that buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Google EmbeddingGemma 2 model card"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Run NVIDIA Nemotron Nano 12B v2 VL in NVFP4 and sell private invoice and camera clip reading",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "NVIDIA pins Nemotron Nano 12B v2 VL in NVFP4 as the perception model in its December 2026 Jetson factory robot reference build. The model card lists image summarization, optical character recognition, and interactive questions on images, with context up to 128K and single image inference. NVIDIA governs use under the NVIDIA Open License Agreement, and the card lists private and internal training data with no rebuild recipe, so this checkpoint is open weights, a subset of open source, not 7/7 rebuildable open source. You serve it with vLLM on hardware the client owns, and you sell private invoice, form, and camera clip reading where the documents never leave the building. You test accuracy on client samples first, because NVIDIA reports its own benchmark scores.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-NVFP4-QAD",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-NVFP4-QAD",
+    "label": "NVIDIA Nemotron Nano VL model card"
+   },
+   "sourced_from": "NVIDIA Nemotron Nano VL model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by reading sample invoices and camera clips with Nemotron Nano 12B v2 VL in NVFP4 and showing the answers to one buyer.",
+   "confidence": "medium, based on the NVIDIA model card for the license and use cases and the Jetson guide for the reference build, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private invoice and clip reading on hardware the buyer owns. You keep the margin a hosted document service would take per page.",
+    "Social": "You meet operations teams who cannot send invoices or footage out. You build bridging ties with buyers who need reading done inside their own walls.",
+    "Health": "You test sample invoices in one planned sitting. You keep your evenings free from retyping forms by hand.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private Nemotron Nano VL document reading.",
+    "Buyers keep hosted document services and you keep the checkpoint as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer with invoices or clips that cannot leave the buyer building.",
+     "test": "You read one sample invoice set in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The checkpoint reads sample invoices on your hardware",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling this checkpoint setup.",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA pins Nemotron Nano 12B v2 VL in NVFP4 as the perception model in its December 2026 Jetson factory robot reference build."
+    },
+    {
+     "type": "fact",
+     "text": "The model card lists image summarization, optical character recognition, and interactive questions on images under the NVIDIA Open License Agreement, with private training data and no rebuild recipe, so the checkpoint is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer with invoices or clips that cannot leave the buyer building."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by reading sample invoices and camera clips with Nemotron Nano 12B v2 VL in NVFP4 and showing the answers to one buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA pins Nemotron Nano 12B v2 VL in NVFP4 as the perception model in its December 2026 Jetson factory robot reference build.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Jetson build guide"
+    },
+    {
+     "claim": "The model card lists image summarization, optical character recognition, and interactive questions on images under the NVIDIA Open License Agreement, with private training data and no rebuild recipe, so the checkpoint is open weights, not 7/7 rebuildable open source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Nemotron Nano VL model card"
+    },
+    {
+     "claim": "You can reach one buyer with invoices or clips that cannot leave the buyer building.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by reading sample invoices and camera clips with Nemotron Nano 12B v2 VL in NVFP4 and showing the answers to one buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Nemotron Nano VL model card"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
   }
  ],
  "capital_definitions": {
