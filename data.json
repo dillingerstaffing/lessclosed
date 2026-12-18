@@ -29472,6 +29472,418 @@
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
+  },
+  {
+   "title": "Retrain Ai2 ManiFlow-tb on ToyBlocks v2 data and show a checked robot block setup you can rebuild",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Ai2 released ToyBlocks v2 on December 16, 2026 with retrained ManiFlow models and new training datasets. ManiFlow-tb is a 322.5 million parameter robot action model for stacking three blocks with a Franka arm. Ai2 releases the weights and the training code under Apache License 2.0, and the card names the three training sets and the full training config. The card names CLIP and T5-small encoders without stating their provenance, so ManiFlow-tb is open weights here, a subset of open source, with no 7/7 claim. The domain is narrow tabletop block stacking, and the card states the model has not undergone safety benchmarking. You download the weights, you run the ToyBlocks evaluation in simulation, you retrain one variant on data you generate, and you show a supervised demo a buyer can inspect end to end.",
+   "url": "https://huggingface.co/allenai/maniflow-tb",
+   "evidence": {
+    "primary": true,
+    "url": "https://allenai.org/blog/toyblocks",
+    "label": "Ai2 ToyBlocks v2 update"
+   },
+   "sourced_from": "Ai2 ToyBlocks v2 update and ManiFlow-tb model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by downloading ManiFlow-tb, running its ToyBlocks evaluation, and showing one checked block-stacking demo to one robotics buyer.",
+   "confidence": "medium, based on the ManiFlow-tb model card for license, data, config, and scores, and the Ai2 update for the December 16 release, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn demo and setup fees when one lab pays for a supervised block-handling setup it can inspect. You keep the margin a closed robot policy license would take.",
+    "Social": "You meet robotics teams who can check your training data and your failures. You build bridging ties with labs outside your current market.",
+    "Health": "You test the policy in simulation during the day before any arm moves. You keep your evenings free from unsafe trial runs.",
+    "Moral": "You put weights and training code a buyer can keep on hardware the buyer owns. You defend distribution by shipping a model anyone can download and retrain."
+   },
+   "hypotheses": [
+    "One lab pays you for a supervised ManiFlow-tb demo and retraining setup.",
+    "Labs keep closed robot policies and you keep ManiFlow-tb as a public demo."
+   ],
+   "diagnostic_evidence": "A signed demo agreement supports the first hypothesis. Repeated refusals after simulation demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one robotics buyer or lab that wants a supervised tabletop block-handling demo it can inspect and retrain.",
+     "test": "You show one simulation evaluation run to one robotics buyer or lab.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "ManiFlow-tb evaluation runs on your machine",
+    "One buyer watches a simulation demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same checked setup to the next lab. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling ManiFlow-tb setup.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released ToyBlocks v2 on December 16, 2026 with retrained ManiFlow models, new training datasets, and a detailed technical report."
+    },
+    {
+     "type": "fact",
+     "text": "The ManiFlow-tb card releases model weights and training code under Apache License 2.0, names three stack-3 training sets, and gives the full training config for 200,000 steps on 8 GPUs."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports 82.9 percent simulation success for the RGB policy and 69.2 percent zero-shot success on a physical FR3 over 52 trials, and it states the model has not undergone safety benchmarking."
+    },
+    {
+     "type": "fact",
+     "text": "The card names CLIP and T5-small encoders without stating their provenance, so this card claims open weights, a subset of open source, and does not claim 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one robotics buyer or lab that wants a supervised tabletop block-handling demo it can inspect and retrain."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by downloading ManiFlow-tb, running its ToyBlocks evaluation, and showing one checked block-stacking demo to one robotics buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ai2 released ToyBlocks v2 on December 16, 2026 with retrained ManiFlow models, new training datasets, and a detailed technical report.",
+     "source": "B",
+     "information": "2",
+     "source_name": "ManiFlow-tb model card and Ai2 ToyBlocks update"
+    },
+    {
+     "claim": "The ManiFlow-tb card releases model weights and training code under Apache License 2.0, names three stack-3 training sets, and gives the full training config for 200,000 steps on 8 GPUs.",
+     "source": "B",
+     "information": "2",
+     "source_name": "ManiFlow-tb model card and Ai2 ToyBlocks update"
+    },
+    {
+     "claim": "The card reports 82.9 percent simulation success for the RGB policy and 69.2 percent zero-shot success on a physical FR3 over 52 trials, and it states the model has not undergone safety benchmarking.",
+     "source": "B",
+     "information": "2",
+     "source_name": "ManiFlow-tb model card and Ai2 ToyBlocks update"
+    },
+    {
+     "claim": "The card names CLIP and T5-small encoders without stating their provenance, so this card claims open weights, a subset of open source, and does not claim 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "ManiFlow-tb model card and Ai2 ToyBlocks update"
+    },
+    {
+     "claim": "You can reach one robotics buyer or lab that wants a supervised tabletop block-handling demo it can inspect and retrain.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by downloading ManiFlow-tb, running its ToyBlocks evaluation, and showing one checked block-stacking demo to one robotics buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [
+    {
+     "label": "ToyBlocks code on GitHub",
+     "url": "https://github.com/allenai/ToyBlocks"
+    }
+   ],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Comment by January 8 so EU guidance judges open model makers on safeguards they control, not downstream misuse",
+   "decision": "Ensure",
+   "openness": "both",
+   "capital": "Moral, Financial, Social bridging",
+   "why": "The European Commission opened a consultation on draft guidelines for two AI Act prohibitions that apply from December 2, 2026. Responses close January 8, 2027 at 22:00 CET, and the Commission seeks feedback from general-purpose AI model developers and the general public. The draft guidelines clarify provider and deployer responsibilities, scope, and appropriate mitigation measures. You send one response with one ask: judge an open model maker on safeguards reasonable for an open release, and place provider duties for a harmful modified system on the person who modifies and deploys that system. You do not ask the Commission to weaken either prohibition. You ask the guidance to name a duty an open releaser can actually meet after download.",
+   "url": "https://ec.europa.eu/eusurvey/runner/2ff3b8cb-71d7-0e3e-eb6b-3337f31f3364",
+   "evidence": {
+    "primary": true,
+    "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "label": "European Commission consultation page"
+   },
+   "sourced_from": "European Commission consultation page",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step by January 8, 2027 by sending one consultation response that asks EU guidance to judge open model makers on safeguards they control.",
+   "confidence": "medium, based on the European Commission consultation page for the deadline, the scope, and who may respond, with the final guidance unwritten",
+   "impacts": {
+    "Financial": "You keep selling and hosting open model setups for EU buyers under a duty you can meet. You avoid paying for post-download control no open releaser can deliver.",
+    "Social": "You build bridging ties with EU open model makers who answer the same consultation. You meet hosts and repositories who carry the same duty question.",
+    "Health": "You send one short response from your desk before the deadline. You sleep without an impossible duty hanging over models you already released.",
+    "Moral": "You defend the right to release open models in writing, on the record. You protect strangers who will download and build on models you never see."
+   },
+   "hypotheses": [
+    "The final guidance judges open releasers on safeguards reasonable for an open release and places duties for harmful modified systems on the modifier.",
+    "The final guidance leaves open releasers answerable for downstream misuse they cannot control."
+   ],
+   "diagnostic_evidence": "The final guidelines support the first hypothesis if they name release-strategy safeguards. Final text with no open release wording supports the second.",
+   "assumptions": [
+    {
+     "text": "You release, host, or plan to release open models that EU users download and modify.",
+     "test": "You name one open model you released or host that EU users can download.",
+     "review_date": "2027-01-08"
+    }
+   ],
+   "indicators": [
+    "Your response is submitted before January 8, 2027",
+    "The Commission publishes final guidelines",
+    "Final text names open release safeguards"
+   ],
+   "reroute_if": "The final guidance names safeguards reasonable for an open release: move to Ignore and stop spending time on this consultation. The final guidance leaves open releasers answerable for downstream misuse: stay Ensure and answer the next stage.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The European Commission consultation on draft guidelines for the two new AI Act prohibitions is open until January 8, 2027 at 22:00 CET."
+    },
+    {
+     "type": "fact",
+     "text": "The Commission page says the draft guidelines clarify provider and deployer responsibilities, scope, and the relevance of appropriate mitigation measures, and it seeks feedback from general-purpose AI model developers and the general public."
+    },
+    {
+     "type": "fact",
+     "text": "The two prohibitions apply from December 2, 2026 and cover AI systems that generate non-consensual intimate material and child sexual abuse material."
+    },
+    {
+     "type": "assumption",
+     "text": "You release, host, or plan to release open models that EU users download and modify."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step by January 8, 2027 by sending one consultation response that asks EU guidance to judge open model makers on safeguards they control."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The European Commission consultation on draft guidelines for the two new AI Act prohibitions is open until January 8, 2027 at 22:00 CET.",
+     "source": "A",
+     "information": "1",
+     "source_name": "European Commission consultation page"
+    },
+    {
+     "claim": "The Commission page says the draft guidelines clarify provider and deployer responsibilities, scope, and the relevance of appropriate mitigation measures, and it seeks feedback from general-purpose AI model developers and the general public.",
+     "source": "A",
+     "information": "1",
+     "source_name": "European Commission consultation page"
+    },
+    {
+     "claim": "The two prohibitions apply from December 2, 2026 and cover AI systems that generate non-consensual intimate material and child sexual abuse material.",
+     "source": "A",
+     "information": "1",
+     "source_name": "European Commission consultation page"
+    },
+    {
+     "claim": "You release, host, or plan to release open models that EU users download and modify.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step by January 8, 2027 by sending one consultation response that asks EU guidance to judge open model makers on safeguards they control.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": true,
+   "scripts": {},
+   "links": [],
+   "question_type": "warning",
+   "review": "Not yet reviewed"
+  },
+  {
+   "title": "Send this Massachusetts call to a Massachusetts nonprofit by January 29: up to $1,000,000 to fine-tune one model and release it under an open source license",
+   "decision": "Share",
+   "openness": "open source",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "MassTech will fund Massachusetts teams that develop, fine-tune, or adapt AI models in priority sectors. Applications close January 29, 2027, and the lead applicant must be a Massachusetts college, university, or nonprofit. A respondent may request up to $1,000,000 for capital work, with a 25 percent match, and every awardee must share at least one public artifact. The program names release of models under open-source licenses as a benefit, and it does not require that release on every project. You send this call to one Massachusetts nonprofit and you ask that team to commit in its proposal to release the model, the training data it can share, and the code under an open source license.",
+   "url": "https://aihub.masstech.org/massachusetts-ai-models-innovation-challenge",
+   "evidence": {
+    "primary": true,
+    "url": "https://aihub.masstech.org/massachusetts-ai-models-innovation-challenge",
+    "label": "MassTech challenge page"
+   },
+   "sourced_from": "MassTech challenge page",
+   "likelihood": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit and getting a reply about an open model proposal.",
+   "confidence": "high, based on the MassTech challenge page for the deadline, the lead applicant rule, the amount, the match, and the public artifact rule",
+   "impacts": {
+    "Financial": "You gain a paid partner role when the nonprofit you sent this call to wins and subcontracts model work to you. You keep a path to grant-funded open model work you cannot lead yourself.",
+    "Social": "You build bridging ties with a Massachusetts research team in a sector you do not yet serve. You meet industry partners the nonprofit brings to the proposal.",
+    "Health": "You send one short message with the deadline and the open release ask. You keep your week free from writing a full proposal alone.",
+    "Moral": "You steer public money toward a model the public can download and rebuild. You defend open release where the funder already names it as a benefit."
+   },
+   "hypotheses": [
+    "One Massachusetts nonprofit replies and writes an open release commitment into its proposal.",
+    "Nonprofits you reach keep their models closed or miss the January 29 deadline."
+   ],
+   "diagnostic_evidence": "A reply naming an open license commitment supports the first hypothesis. Replies with no open release commitment support the second.",
+   "assumptions": [
+    {
+     "text": "You know or can reach one Massachusetts nonprofit, college, or university team in a priority sector.",
+     "test": "You send the call to one named Massachusetts nonprofit team.",
+     "review_date": "2027-01-10"
+    }
+   ],
+   "indicators": [
+    "One nonprofit replies to your send",
+    "One proposal names an open source license",
+    "Applications close January 29, 2027"
+   ],
+   "reroute_if": "One nonprofit commits to open release: stay Share and help that team meet the deadline. No nonprofit replies by January 20, 2027: move to Ignore and stop sending this call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MassTech released the Massachusetts AI Models Innovation Challenge notice on December 7, 2026, with questions due December 19, 2026 and applications due January 29, 2027 at 5:00 PM EST."
+    },
+    {
+     "type": "fact",
+     "text": "The lead applicant must be a college, university, or nonprofit legally organized in Massachusetts, private companies may partner under that lead, and respondents may request up to $1,000,000 with a 25 percent match."
+    },
+    {
+     "type": "fact",
+     "text": "Every awardee must contribute at least one publicly shareable artifact, and the program page names release of models under open-source licenses as an ecosystem benefit."
+    },
+    {
+     "type": "assumption",
+     "text": "You know or can reach one Massachusetts nonprofit, college, or university team in a priority sector."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit and getting a reply about an open model proposal."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MassTech released the Massachusetts AI Models Innovation Challenge notice on December 7, 2026, with questions due December 19, 2026 and applications due January 29, 2027 at 5:00 PM EST.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MassTech challenge page"
+    },
+    {
+     "claim": "The lead applicant must be a college, university, or nonprofit legally organized in Massachusetts, private companies may partner under that lead, and respondents may request up to $1,000,000 with a 25 percent match.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MassTech challenge page"
+    },
+    {
+     "claim": "Every awardee must contribute at least one publicly shareable artifact, and the program page names release of models under open-source licenses as an ecosystem benefit.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MassTech challenge page"
+    },
+    {
+     "claim": "You know or can reach one Massachusetts nonprofit, college, or university team in a priority sector.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit and getting a reply about an open model proposal.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Send this Nebius research grant to one academic researcher this month for GPU credits to train and publish one fully open model",
+   "decision": "Share",
+   "openness": "open source",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Nebius gives academic researchers GPU cloud credits, and Nebius sets the amount for each proposal. Applications stay open year-round, and a complete proposal sent by the last day of a month enters that month review cycle. Nebius does not require an open release on this page. You send this grant to one academic researcher and you ask that researcher to commit in the proposal to publish the trained model, the training data it can share, and the training code under an open source license. You spend the credits on training a fully open model, and you keep the public acknowledgement Nebius asks for.",
+   "url": "https://nebius.com/nebius-research-grants",
+   "evidence": {
+    "primary": true,
+    "url": "https://nebius.com/nebius-research-grants",
+    "label": "Nebius research grants page"
+   },
+   "sourced_from": "Nebius research grants page",
+   "likelihood": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher and getting a reply about a fully open model proposal.",
+   "confidence": "high, based on the Nebius research grants page for eligibility, the monthly cycle, and the per-proposal credit amount",
+   "impacts": {
+    "Financial": "You gain a paid collaborator role when the researcher you sent this grant to wins credits and needs model work. You keep training compute off your own card bill.",
+    "Social": "You build bridging ties with an academic lab that publishes its models. You meet researchers who can check and reuse your training work.",
+    "Health": "You send one short message before month end. You keep your evenings free from grant hunting for compute.",
+    "Moral": "You steer free compute toward a model anyone can download and rebuild. You defend open release by naming it in the proposal itself."
+   },
+   "hypotheses": [
+    "One researcher replies and writes a fully open release commitment into a Nebius proposal.",
+    "Researchers you reach spend credits on closed models or skip the monthly cycle."
+   ],
+   "diagnostic_evidence": "A reply naming an open license commitment supports the first hypothesis. Replies with no open release commitment support the second.",
+   "assumptions": [
+    {
+     "text": "You know or can reach one academic researcher who wants GPU credits to train a model.",
+     "test": "You send the grant to one named academic researcher.",
+     "review_date": "2026-12-31"
+    }
+   ],
+   "indicators": [
+    "One researcher replies to your send",
+    "One proposal names a fully open release",
+    "Nebius decides by the end of next month"
+   ],
+   "reroute_if": "One researcher commits to fully open release: stay Share and help that proposal meet month end. No researcher replies by January 15, 2027: move to Ignore and stop sending this grant.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nebius research grants give GPU cloud credits in an amount set individually for each proposal, and applications stay open year-round with monthly review cycles."
+    },
+    {
+     "type": "fact",
+     "text": "Eligible applicants are postgraduate students, PhD students, postdoctoral researchers, faculty, and researchers at accredited academic or nonprofit research organizations."
+    },
+    {
+     "type": "fact",
+     "text": "Complete proposals submitted by the last day of a month enter that month review cycle, and Nebius decides by the end of the next calendar month."
+    },
+    {
+     "type": "assumption",
+     "text": "You know or can reach one academic researcher who wants GPU credits to train a model."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher and getting a reply about a fully open model proposal."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nebius research grants give GPU cloud credits in an amount set individually for each proposal, and applications stay open year-round with monthly review cycles.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Nebius research grants page"
+    },
+    {
+     "claim": "Eligible applicants are postgraduate students, PhD students, postdoctoral researchers, faculty, and researchers at accredited academic or nonprofit research organizations.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Nebius research grants page"
+    },
+    {
+     "claim": "Complete proposals submitted by the last day of a month enter that month review cycle, and Nebius decides by the end of the next calendar month.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Nebius research grants page"
+    },
+    {
+     "claim": "You know or can reach one academic researcher who wants GPU credits to train a model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher and getting a reply about a fully open model proposal.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
   }
  ],
  "capital_definitions": {
