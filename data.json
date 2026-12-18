@@ -30191,6 +30191,464 @@
      "source_name": "analyst judgment based on the Motubrain 2.0 repository"
     }
    ]
+  },
+  {
+   "title": "Run Luxical-Two on one client CPU and sell private document grouping with no GPU",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "DatologyAI released Luxical-Two in December 2026 with all code and model weights under Apache-2.0. Luxical-Two is a lexical-dense embedding model that runs on commodity CPUs and covers multilingual prose, source code, and technical text in over 150 non-English languages. The release describes the training distribution and its four teacher models, and it does not release the training data, so Luxical-Two is open weights, a subset of open source, not 7/7 rebuildable open source. The authors state they do not recommend Luxical-Two off the shelf for short query search, so you sell document grouping, near-duplicate detection, and document matching, and you do not sell search. You run it on hardware the client owns, and the client documents never leave the client machine.",
+   "url": "https://huggingface.co/DatologyAI/luxical-two",
+   "evidence": {
+    "primary": true,
+    "url": "https://arxiv.org/html/2612.17639",
+    "label": "DatologyAI Luxical 2.0 report"
+   },
+   "sourced_from": "DatologyAI Luxical 2.0 report",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Luxical-Two on one client CPU and showing document grouping to one buyer.",
+   "confidence": "medium, based on the DatologyAI Luxical 2.0 report for the license, the CPU path, the language coverage, and the search caution, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private document grouping on a CPU the buyer owns. You keep the margin a hosted embedding service would take per document.",
+    "Social": "You meet records and data teams who cannot send documents out. You build bridging ties with buyers who need matching inside their own walls.",
+    "Health": "You test grouping on sample documents in one sitting at your desk. You keep your evenings free from nursing a GPU job.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private Luxical-Two document grouping.",
+    "Buyers keep hosted embedding services and you keep Luxical-Two as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer with documents that cannot leave the buyer machine.",
+     "test": "You group one sample document set in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Luxical-Two groups one sample document set on your CPU",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling Luxical-Two setup.",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DatologyAI released Luxical-Two in December 2026 with all code and model weights under Apache-2.0, and the model runs on commodity CPUs across multilingual prose, source code, and technical text."
+    },
+    {
+     "type": "fact",
+     "text": "The release does not release the training data, so Luxical-Two is open weights, not 7/7 rebuildable open source, and the authors do not recommend it off the shelf for short query search."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer with documents that cannot leave the buyer machine."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Luxical-Two on one client CPU and showing document grouping to one buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DatologyAI released Luxical-Two in December 2026 with all code and model weights under Apache-2.0, and the model runs on commodity CPUs across multilingual prose, source code, and technical text.",
+     "source": "B",
+     "information": "2",
+     "source_name": "DatologyAI Luxical 2.0 report"
+    },
+    {
+     "claim": "The release does not release the training data, so Luxical-Two is open weights, not 7/7 rebuildable open source, and the authors do not recommend it off the shelf for short query search.",
+     "source": "B",
+     "information": "2",
+     "source_name": "DatologyAI Luxical 2.0 report"
+    },
+    {
+     "claim": "You can reach one buyer with documents that cannot leave the buyer machine.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Luxical-Two on one client CPU and showing document grouping to one buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the DatologyAI Luxical 2.0 report"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Run Kreflux-Reward-9B on one 24 GB GPU and sell private answer grading for open models",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Kreflux released Kreflux-Reward-9B on December 14, 2026 under Apache-2.0. Kreflux-Reward-9B is a 7.94 billion parameter reward model built on Qwen3.5-9B, and its weights take about 14.8 GB, so one 24 GB card runs it. You give it a prompt and a candidate answer, and it returns one score without generating text. Kreflux states the model serves best-of-N reranking, training data filtering, and preference labeling, and Kreflux scored it at 75.21 overall on RewardBench 2 in its own evaluation. The exact preference pair set and a training script are not stated as released, so Kreflux-Reward-9B is open weights, a subset of open source, not 7/7 rebuildable open source. You pair its scores with rule-based checks, and you sell private answer grading to one team running an open model on its own GPU.",
+   "url": "https://huggingface.co/Kreflux-AI/Kreflux-Reward-9B",
+   "evidence": {
+    "primary": true,
+    "url": "https://kreflux.com/news/kreflux-reward-9b",
+    "label": "Kreflux release page"
+   },
+   "sourced_from": "Kreflux release page",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Kreflux-Reward-9B on one 24 GB GPU and grading sample answers for one buyer.",
+   "confidence": "medium, based on the Kreflux release page for the license, the weight size, and the maker-run RewardBench 2 score, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one team pays for private answer grading on its own GPU. You keep the margin a hosted judge service would take per answer.",
+    "Social": "You meet teams who fine-tune open models and need labels they can keep. You build bridging ties with builders who grade answers in private.",
+    "Health": "You grade sample answers in one sitting and check the scores by eye. You keep your evenings free from hand labeling training pairs.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One team pays you for private Kreflux-Reward-9B answer grading.",
+    "Teams keep hosted judges and you keep Kreflux-Reward-9B as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one team that runs an open model and needs private answer grading.",
+     "test": "You grade one sample answer set in front of one team.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Kreflux-Reward-9B scores sample answers on your GPU",
+    "One team watches a live demo",
+    "One team asks your setup price"
+   ],
+   "reroute_if": "One team signs: stay Exploit and sell the same setup to the next team. No team takes a demo by 2027-02-17: move to Ignore and stop selling Kreflux-Reward-9B setup.",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kreflux released Kreflux-Reward-9B on December 14, 2026 under Apache-2.0, and the 7.94 billion parameter reward model returns one score for a prompt and a candidate answer."
+    },
+    {
+     "type": "fact",
+     "text": "The weights take about 14.8 GB, Kreflux scored the model at 75.21 overall on RewardBench 2 in its own evaluation, and the exact preference pair set is not stated as released, so the model is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one team that runs an open model and needs private answer grading."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Kreflux-Reward-9B on one 24 GB GPU and grading sample answers for one buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kreflux released Kreflux-Reward-9B on December 14, 2026 under Apache-2.0, and the 7.94 billion parameter reward model returns one score for a prompt and a candidate answer.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Kreflux release page"
+    },
+    {
+     "claim": "The weights take about 14.8 GB, Kreflux scored the model at 75.21 overall on RewardBench 2 in its own evaluation, and the exact preference pair set is not stated as released, so the model is open weights, not 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Kreflux release page"
+    },
+    {
+     "claim": "You can reach one team that runs an open model and needs private answer grading.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by running Kreflux-Reward-9B on one 24 GB GPU and grading sample answers for one buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kreflux release page"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Send this SGLang hackathon to one team of 3 to 5 by January 4: deploy Qwen4-35B on AMD hardware for a RMB 8,000 first prize",
+   "decision": "Share",
+   "openness": "open weights",
+   "why": "SGLang, Datawhale, AMD, and ModelScope run the Build on SGLang hackathon online from January 11 to January 17, 2027. Registration closes on January 4, 2027, and each team holds 3 to 5 members, so a solo reader cannot enter alone. AMD gives each team exclusive use of one Radeon PRO W7900D, and each team deploys an open source large model on that card with SGLang. The rules recommend Qwen4-35B and DaisyRose-27B, and the inference track benchmarks the fixed Q4 quantized Qwen4-35B weights. Submissions close on January 15, 2027 at 24:00 Beijing time, and first place pays RMB 8,000 plus an AMD Radeon RX 9070 XT 16GB card. The event is open to developers in China, and overseas developers may join after registering on the ADP China site. You send this call to one team that can field 3 to 5 members, and that team registers before January 4.",
+   "url": "https://zero-to-sglang.datawhale.cc/eng/hackathon/rules.html",
+   "evidence": {
+    "primary": true,
+    "url": "https://zero-to-sglang.datawhale.cc/eng/hackathon/rules.html",
+    "label": "Build on SGLang rules page"
+   },
+   "sourced_from": "Build on SGLang rules page",
+   "likelihood": "Likely (about 70%) you can complete the Share step by 2027-01-04 by sending this hackathon to one team of 3 to 5 who can register before registration closes.",
+   "confidence": "medium, based on the Build on SGLang rules page for the dates, the team size, the hardware, and the prizes, with the team you send it to untested",
+   "impacts": {
+    "Financial": "You help one team chase RMB 8,000 and a graphics card with hardware AMD provides. You spend no money on GPU rental for the build week.",
+    "Social": "You build bridging ties with the team you send this call to. You become the person who routes real build chances to builders.",
+    "Health": "You send one message in one short sitting during the day. You keep your own week free from a seven day build you cannot enter alone.",
+    "Moral": "You route a team toward deploying an open model on hardware it controls for the week. You defend distribution by putting more builders on open weights."
+   },
+   "hypotheses": [
+    "One team you send this call to registers before January 4, 2027.",
+    "No team you know can field 3 to 5 members before registration closes."
+   ],
+   "diagnostic_evidence": "A registration confirmation from the team supports the first hypothesis. Silence from every team you send it to supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one team of 3 to 5 builders who can register through the ADP China site.",
+     "test": "You send the rules page to one team and ask for a yes or no.",
+     "review_date": "2027-01-04"
+    }
+   ],
+   "indicators": [
+    "One team replies that it will register",
+    "Registration closes on January 4, 2027",
+    "The team submits by January 15, 2027"
+   ],
+   "reroute_if": "The team registers: stay Share and ask the team what it shipped. Registration closes with no team entered: move to Ignore for this cycle.",
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Build on SGLang hackathon runs online from January 11 to January 17, 2027, registration closes on January 4, 2027, and each team holds 3 to 5 members."
+    },
+    {
+     "type": "fact",
+     "text": "AMD gives each team exclusive use of one Radeon PRO W7900D, the rules recommend Qwen4-35B and DaisyRose-27B, and first place pays RMB 8,000 plus an AMD Radeon RX 9070 XT 16GB card."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one team of 3 to 5 builders who can register through the ADP China site."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step by 2027-01-04 by sending this hackathon to one team of 3 to 5 who can register before registration closes."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Build on SGLang hackathon runs online from January 11 to January 17, 2027, registration closes on January 4, 2027, and each team holds 3 to 5 members.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Build on SGLang rules page"
+    },
+    {
+     "claim": "AMD gives each team exclusive use of one Radeon PRO W7900D, the rules recommend Qwen4-35B and DaisyRose-27B, and first place pays RMB 8,000 plus an AMD Radeon RX 9070 XT 16GB card.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Build on SGLang rules page"
+    },
+    {
+     "claim": "You know one team of 3 to 5 builders who can register through the ADP China site.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step by 2027-01-04 by sending this hackathon to one team of 3 to 5 who can register before registration closes.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Build on SGLang rules page"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
+  },
+  {
+   "title": "Quote Executive Order 14409 to your representative: federal frontier review stays voluntary, with no license to publish open models",
+   "decision": "Ensure",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "capital": "Moral, Financial, Social bonding",
+   "why": "The President signed Executive Order 14409 on June 2, 2026. Section 3 directs agencies to design a voluntary framework under which developers may give the government access to covered frontier models for up to 30 days before release to other trusted partners. Section 3(c) states that nothing in that section authorizes a mandatory governmental licensing, preclearance, or permitting requirement for the development, publication, release, or distribution of new AI models, including frontier models. Lawmakers will weigh new AI bills in 2027, and a voluntary framework can harden into a gate if nobody quotes the limit. You read the policy tracker at osaidefense.org. You join the OSAIDefense forum. You contact your representative through osaidefense.org and ask them to keep frontier review voluntary and to bar any federal license to publish open models.",
+   "url": "https://osaidefense.org/take-action/find-your-representatives/#executive-order-14409",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/eo-14409.pdf",
+    "label": "Executive Order 14409 text"
+   },
+   "sourced_from": "osaidefense.org",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and quoting the no-licensing line in Executive Order 14409.",
+   "confidence": "medium, based on the Executive Order 14409 text for the voluntary framework and the no-licensing line, and the osaidefense.org representative action page for how to contact your representative",
+   "impacts": {
+    "Financial": "You keep publishing and downloading open models for paid work with no federal license step. You save the work time a preclearance queue would take from every release.",
+    "Social": "You ask one peer what their representative said about voluntary review. If that peer replies, you compare replies and build a bonding tie.",
+    "Health": "You send the message in one short sitting during the day. You keep your evening free from bill news.",
+    "Moral": "You tell your representative where you stand before a bill forces the choice. You defend open release with this message, and you keep faith even if no one else sees it."
+   },
+   "hypotheses": [
+    "Lawmakers keep frontier review voluntary and write no license to publish open models.",
+    "A 2027 bill turns voluntary review into a mandatory gate on model release."
+   ],
+   "diagnostic_evidence": "A 2027 bill with an explicit bar on licensing open model release supports the first hypothesis. A bill with preclearance duties supports the second.",
+   "assumptions": [
+    {
+     "text": "Your representative will weigh AI bills in 2027 where the voluntary line matters.",
+     "test": "You check the osaidefense.org policy tracker for new bills each month.",
+     "review_date": "2027-03-01"
+    }
+   ],
+   "indicators": [
+    "A 2027 bill proposes mandatory preclearance for model release",
+    "A bill expressly bars licensing open model publication",
+    "Agencies publish the voluntary framework"
+   ],
+   "reroute_if": "A preclearance bill lands: stay Ensure and oppose that bill by number through osaidefense.org. Lawmakers write the no-licensing line into law: move to Ignore with indicators standing. No bill and no framework by 2027-07-01: move to Ignore with indicators standing.",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "Policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I build and use open source AI. Executive Order 14409 set up a voluntary framework for frontier model review, and section 3(c) states that nothing in that section authorizes a mandatory governmental licensing, preclearance, or permitting requirement for the development, publication, release, or distribution of new AI models. Please keep that line in any AI bill you support: review stays voluntary, and nobody needs a federal license to publish an open model. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools that anyone can download and run. Please keep government review of new AI models voluntary, the way Executive Order 14409 states it, and do not require a federal license before someone publishes a model. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Executive Order 14409, signed June 2, 2026, directs agencies to design a voluntary framework for government access to covered frontier models for up to 30 days before release to other trusted partners."
+    },
+    {
+     "type": "fact",
+     "text": "Section 3(c) states that nothing in that section authorizes a mandatory governmental licensing, preclearance, or permitting requirement for the development, publication, release, or distribution of new AI models, including frontier models."
+    },
+    {
+     "type": "assumption",
+     "text": "Your representative will weigh AI bills in 2027 where the voluntary line matters."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and quoting the no-licensing line in Executive Order 14409."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Executive Order 14409, signed June 2, 2026, directs agencies to design a voluntary framework for government access to covered frontier models for up to 30 days before release to other trusted partners.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Executive Order 14409 text"
+    },
+    {
+     "claim": "Section 3(c) states that nothing in that section authorizes a mandatory governmental licensing, preclearance, or permitting requirement for the development, publication, release, or distribution of new AI models, including frontier models.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Executive Order 14409 text"
+    },
+    {
+     "claim": "Your representative will weigh AI bills in 2027 where the voluntary line matters.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your representative through osaidefense.org and quoting the no-licensing line in Executive Order 14409.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org representative action page"
+    }
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Do not sell EmbeddingGemma for Biomedicine as open source: Google gates it under HAI-DEF terms",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Google released EmbeddingGemma for Biomedicine on December 17, 2026. The model maps medical images, clinical text, and single-cell profiles into one embedding space, and it runs offline at roughly 550 MB for text only and 880 MB for text and images. Google calls the model open, and Google distributes the download under the Health AI Developer Foundations Terms of Use, not under a standard open source license. The release does not publish training data or training code to rebuild it, so the model is gated weights, not 7/7 rebuildable open source. You read the HAI-DEF terms before you quote a client, you validate on the client data before you promise accuracy, and you sell private medical search on weights whose terms you can state in plain words.",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "evidence": {
+    "primary": true,
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "label": "Google release post"
+   },
+   "sourced_from": "Google release post",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid EmbeddingGemma for Biomedicine build until you read the HAI-DEF terms.",
+   "confidence": "high, based on the Google release post for the release date, the sizes, and the HAI-DEF terms named as the download terms",
+   "impacts": {
+    "Financial": "You keep your money and time for a medical search path whose terms you can sell. You avoid a rebuild when a client lawyer reads the HAI-DEF terms.",
+    "Social": "You build bridging ties by warning other health builders about the gated terms. You earn trust for reading licenses before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "hypotheses": [
+    "Google moves the model to a standard open license anyone can take, and a paid build becomes clean.",
+    "The download stays under HAI-DEF terms, and paid work needs terms you state first."
+   ],
+   "diagnostic_evidence": "A standard open license on the download supports the first hypothesis. The HAI-DEF terms still gating the download supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell private medical search and can pick different weights for the paid path.",
+     "test": "You name one sellable embedding model before you build.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Google publishes the model under a standard open license",
+    "The HAI-DEF terms change for commercial use",
+    "A fully open source medical embedding model ships"
+   ],
+   "reroute_if": "A standard open license lands: move to Exploit and build the product. The terms stay gated: stay Ignore and keep EmbeddingGemma for Biomedicine to evaluation you can defend.",
+   "question_type": "warning",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google released EmbeddingGemma for Biomedicine on December 17, 2026, and the model maps medical images, clinical text, and single-cell profiles into one embedding space at roughly 550 MB for text only."
+    },
+    {
+     "type": "fact",
+     "text": "Google distributes the download under the Health AI Developer Foundations Terms of Use, not under a standard open source license, and the release does not publish training data or training code to rebuild it."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell private medical search and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid EmbeddingGemma for Biomedicine build until you read the HAI-DEF terms."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google released EmbeddingGemma for Biomedicine on December 17, 2026, and the model maps medical images, clinical text, and single-cell profiles into one embedding space at roughly 550 MB for text only.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Google release post"
+    },
+    {
+     "claim": "Google distributes the download under the Health AI Developer Foundations Terms of Use, not under a standard open source license, and the release does not publish training data or training code to rebuild it.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Google release post"
+    },
+    {
+     "claim": "You were tempted to sell private medical search and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid EmbeddingGemma for Biomedicine build until you read the HAI-DEF terms.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Google release post"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "capital": "Financial, Social bridging, Health, Moral"
   }
  ],
  "capital_definitions": {
