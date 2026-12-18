@@ -19623,7 +19623,7 @@
    "openness": "both",
    "featured": true,
    "review": "Not yet reviewed",
-   "why": "Senators introduced S. 5886, the CLAIM Act, on December 9, 2026, and the Senate referred it to the Judiciary Committee. Section 3 makes a model developer liable regardless of the degree of care exercised for reasonably foreseeable injuries to a nonuser, when a system using the model engages in conduct that would be negligence, an intentional tort, or a crime for a human. The bill sets no size floor and gives open or noncommercial releases no safe harbor. Section 2 shifts developer status to a modifier only when that person substantially changes the weights and the injury arises from that change, so an unmodified open release stays with the person who trained and published it. You act through OSAIDefense and ask your senators and representative to oppose the bill unless it adds a safe harbor for open and noncommercial releases and puts liability on the deployer who controls the use.",
+   "why": "Senators introduced S. 5886, the CLAIM Act, on December 9, 2026, and the Senate referred it to the Judiciary Committee. Section 3 makes a model developer liable regardless of the degree of care exercised for reasonably foreseeable injuries to a nonuser, when a system using the model engages in conduct that would be negligence, an intentional tort, or a crime for a human. The bill sets no size floor and gives open or noncommercial releases no safe harbor. Section 2 shifts developer status to a modifier only when that person substantially changes the weights and the injury arises from that change, so an unmodified open release stays with the person who trained and published it. Representatives introduced the House companion, H.R. 11312, on December 9, 2026, and the House referred it to the Judiciary Committee. You act through OSAIDefense and ask your senators and representative to oppose the bill unless it adds a safe harbor for open and noncommercial releases and puts liability on the deployer who controls the use.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your senators and representative through the OSAIDefense campaign and asking them to oppose S. 5886 unless it protects open releases.",
    "confidence": "high, based on the S. 5886 bill text for the liability rule, the developer definition, and the modified open-weight shift",
    "impacts": {
@@ -19640,6 +19640,10 @@
    },
    "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-5886",
    "links": [
+    {
+     "label": "Read the H.R. 11312 record on govinfo.gov",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih"
+    },
     {
      "label": "Read the bill findings on the OSAIDefense forum",
      "url": "https://forum.osaidefense.org/posts/fiZJKCrr7RMJvBndz/draft-findings-six-2026-federal-and-california-ai-bills-not"
@@ -19669,7 +19673,8 @@
    "indicators": [
     "S. 5886 gets a Judiciary Committee hearing or markup",
     "An amendment adds a safe harbor for open or noncommercial releases",
-    "OSAIDefense adds S. 5886 to its reviewed policy tracker"
+    "OSAIDefense adds S. 5886 to its reviewed policy tracker",
+    "H.R. 11312 gets a House Judiciary Committee hearing or markup"
    ],
    "reroute_if": "A safe harbor for open releases lands: move to Share and send the amended text to other builders. The bill advances as written: stay Ensure and act through the OSAIDefense campaign. The bill dies in committee: move to Ignore and stop tracking it.",
    "scripts": {
@@ -19680,6 +19685,10 @@
     {
      "type": "fact",
      "text": "Senators introduced S. 5886 on December 9, 2026, and the Senate referred it to the Judiciary Committee."
+    },
+    {
+     "type": "fact",
+     "text": "Representatives introduced the House companion, H.R. 11312, on December 9, 2026, and the House referred it to the Judiciary Committee."
     },
     {
      "type": "fact",
@@ -19708,6 +19717,12 @@
      "source": "A",
      "information": "2",
      "source_name": "S. 5886 bill text on govinfo.gov"
+    },
+    {
+     "claim": "Representatives introduced the House companion, H.R. 11312, on December 9, 2026, and the House referred it to the Judiciary Committee.",
+     "source": "A",
+     "information": "2",
+     "source_name": "H.R. 11312 record on govinfo.gov"
     },
     {
      "claim": "Section 3 makes a developer liable regardless of the degree of care exercised for reasonably foreseeable injuries to a nonuser, under the conditions the section states.",
@@ -22996,11 +23011,11 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
-   "why": "Sakana AI released Sakana Code on December 15, 2026. The Rust core engine and CLI sit on GitHub under Apache 2.0, so you read the control loop, tools, and sandbox policy before you trust them with client code. Sakana marks the core and CLI experimental, with no guaranteed support. The default Fugu Max v2 model is a closed hosted API with no published weights, and reporting says inputs may be used for training unless you opt out. You claim $10 in credits for sign-ins through January 31, 2027, test the harness on your own code, and sell a setup only after you swap the model client to a fully open model you control. The tradeoff is plain: you keep an auditable agent layer, and you maintain young code yourself. You drop the credit claim, because the credits feed a closed default model. You run one named fully open model that you control for the client setup.",
-   "likelihood": "Likely (about 70%) you can fork Sakana Code, claim the credits, and finish a tested coding agent setup this month.",
+   "why": "Sakana AI released Sakana Code on December 15, 2026. The Rust core engine and CLI sit on GitHub under Apache 2.0, so you read the control loop, tools, and sandbox policy before you trust them with client code. Sakana marks the core and CLI experimental, with no guaranteed support. The default Fugu Max v2 model is a closed hosted API with no published weights, and reporting says inputs may be used for training unless you opt out. You test the harness on your own code, and sell a setup only after you swap the model client to a fully open model you control. The tradeoff is plain: you keep an auditable agent layer, and you maintain young code yourself. You drop the credit claim, because the credits feed a closed default model. You run one named fully open model that you control for the client setup.",
+   "likelihood": "Likely (about 70%) you can fork Sakana Code and finish a tested coding agent setup this month.",
    "confidence": "medium, based on the Sakana Code repository for the license and product status, with the credit terms from release reporting",
    "impacts": {
-    "Financial": "You claim $10 in credits to test the harness, then you sell a coding agent setup built on code you can read and keep.",
+    "Financial": "You sell a coding agent setup built on code you can read and keep. You charge for the setup and support, not for a closed model seat.",
     "Social": "You show clients and peers an agent layer they can inspect line by line. You build a bonding tie with builders who audit their tools.",
     "Health": "You test the harness on your own code first, in one sitting. You keep client deadlines calm because you set the support terms yourself.",
     "Moral": "You defend the right to run and modify open source AI tooling. You refuse to sell a closed hosted model as private."
@@ -23061,7 +23076,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can fork Sakana Code, claim the credits, and finish a tested coding agent setup this month."
+     "text": "Likely (about 70%) you can fork Sakana Code and finish a tested coding agent setup this month."
     }
    ],
    "grades": [
@@ -23096,16 +23111,12 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can fork Sakana Code, claim the credits, and finish a tested coding agent setup this month.",
+     "claim": "Likely (about 70%) you can fork Sakana Code and finish a tested coding agent setup this month.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Sakana Code repository"
     }
-   ],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 10
-   }
+   ]
   },
   {
    "title": "Run SpecCAD-8B on your own GPU and sell checked CAD program drafting to machine shops",
