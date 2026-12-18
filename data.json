@@ -9670,7 +9670,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "The Dark Factory Hackathon runs a build window from December 14 to 21, 2026, with registration and submissions closing December 21 at 17:00 UTC. BAND and Starfield put up $3,500 in prizes for the top three teams of 1 to 6 people. Your team builds a factory of at least three coding agent seats in BAND Desktop, then lets the factory build one service, Exposure, in four stages with no human steering. The hackathon focuses on open weight models, which are open source without the training data to rebuild them, and open weight models through an API are enough to compete with no GPU required. You submit a public GitHub repository with your mandates and factory notes, so the work stays inspectable after judging. Every agent seat runs one named open weights model that you control, with no closed model seat.",
+   "why": "The Dark Factory Hackathon runs a build window from December 14 to 21, 2026, with registration and submissions closing December 21 at 17:00 UTC. BAND and Starfield put up $3,500 in prizes for the top three teams of 1 to 6 people. Your team builds a factory of at least three coding agent seats in BAND Desktop, then lets the factory build one service, Exposure, in four stages with no human steering. The hackathon focuses on open weight models, a subset of open source that ships weights without the training data to rebuild them, and open weight models through an API are enough to compete with no GPU required. You submit a public GitHub repository with your mandates and factory notes, so the work stays inspectable after judging. Every agent seat runs one named open weights model that you control, with no closed model seat.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026.",
    "confidence": "high, based on the Dark Factory Hackathon page for the prize pool, the December 21 deadline, the three seat rule, and the public repository requirement",
    "impacts": {
@@ -30520,19 +30520,19 @@
    ]
   },
   {
-   "title": "Apply to the FlexAI Startup Program for $1,000 in credit to fine-tune and host one open weights model",
+   "title": "Apply to the FlexAI Startup Program for $1,000 in credit to fine-tune and host one fully open model",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. This card counts only the $1,000 credit, because the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one open weights model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights yours. FlexAI reviews applications within 10 business days.",
+   "openness": "open source",
+   "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. This card counts only the $1,000 credit, because the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one fully open model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights, data, and code yours to rebuild and redistribute. FlexAI reviews applications within 10 business days.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application.",
    "confidence": "medium, based on the FlexAI Startup Program page for the credit, discounts, and eligibility bar, with acceptance still untested",
    "impacts": {
-    "Financial": "You gain $1,000 in Token Factory credit from FlexAI on acceptance. You spend the credit fine-tuning and hosting one open weights model instead of paying cash.",
-    "Social": "If FlexAI accepts you, you join a program built for AI-native startups shipping in production. You build bridging ties with founders running open models at scale.",
+    "Financial": "You gain $1,000 in Token Factory credit from FlexAI on acceptance. You spend the credit fine-tuning and hosting one fully open model instead of paying cash.",
+    "Social": "If FlexAI accepts you, you join a program built for AI-native startups shipping in production. You build bridging ties with founders running fully open models at scale.",
     "Health": "You run inference on FlexAI instead of nursing a home GPU through the night. You plan your weeks around the product and keep your evenings for rest.",
-    "Moral": "You ship a product on an open weights model anyone can inspect and run. You prove open weights carry real production load for a small firm."
+    "Moral": "You ship a product on a fully open model anyone can inspect and run. You prove fully open models carry real production load for a small firm."
    },
    "sourced_from": "FlexAI Startup Program page",
    "evidence": {
@@ -30544,13 +30544,13 @@
    "links": [],
    "question_type": "estimative",
    "hypotheses": [
-    "FlexAI accepts your team and you spend the $1,000 credit fine-tuning and hosting one open weights model.",
+    "FlexAI accepts your team and you spend the $1,000 credit fine-tuning and hosting one fully open model.",
     "FlexAI passes, or your team does not meet the eligibility bar."
    ],
    "diagnostic_evidence": "An acceptance naming the $1,000 credit supports the first hypothesis. A rejection supports the second.",
    "assumptions": [
     {
-     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one open weights model.",
+     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one fully open model.",
      "test": "You check the named condition before you spend money or time on this step.",
      "review_date": "2027-01-17"
     }
@@ -30577,7 +30577,7 @@
     },
     {
      "type": "assumption",
-     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one open weights model."
+     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one fully open model."
     },
     {
      "type": "judgment",
@@ -30604,7 +30604,7 @@
      "source_name": "FlexAI Startup Program page"
     },
     {
-     "claim": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one open weights model.",
+     "claim": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one fully open model.",
      "source": "F",
      "information": "6",
      "source_name": "no source, analyst assumption in the register"
@@ -32582,6 +32582,332 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on European Commission work programme"
+    }
+   ]
+  },
+  {
+   "title": "Ask Illinois lawmakers to clarify that publishing open weights is not deployment under SB 315 before duties start January 1",
+   "decision": "Ensure",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "why": "Illinois SB 315 is enacted law as Public Act 104-0538, not a proposal. The enrolled text never mentions open source or open weight models. Coverage turns on compute over 10^26 operations including fine-tuning, and large frontier developer status turns on over $500,000,000 in annual gross revenue with affiliates. Large developers must file disclosure statements and pay fees from January 1, 2027, and publish frameworks with annual third-party audits from January 1, 2028. The deploy definition may count publishing weights for anyone to download, and the text does not say whether a fine-tuner must count the original training run. You read the SB 315 tracker page at osaidefense.org. You contact your Illinois lawmakers through osaidefense.org and ask them to clarify that publishing open weights is not deployment and that a small fine-tune does not make you a frontier developer.",
+   "url": "https://osaidefense.org/take-action/#il-sb-315",
+   "evidence": {
+    "primary": true,
+    "url": "https://osaidefense.org/policy-tracker/il-2026-sb-315/",
+    "label": "osaidefense.org SB 315 tracker checked against the enrolled text"
+   },
+   "sourced_from": "osaidefense.org policy tracker",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your Illinois lawmakers through osaidefense.org and asking them to clarify that publishing open weights is not deployment.",
+   "confidence": "medium, based on the osaidefense.org tracker checked against the enrolled SB 315 text on December 17, 2026, with the deploy reading still untested in court or agency guidance",
+   "impacts": {
+    "Financial": "You keep downloading, fine-tuning, and publishing open models for paid work with no filing question hanging over a release. You save the legal review a vague deploy definition forces on every Illinois release.",
+    "Social": "You ask one Illinois builder what their lawmaker replied. If that builder replies, you compare replies and build a bonding tie.",
+    "Health": "You send the message in one short sitting during the day. You keep your evening free from bill news.",
+    "Moral": "You defend the right to publish open weights before a vague definition hardens into a gate. You keep faith with open release even if no one else sees the message."
+   },
+   "hypotheses": [
+    "Illinois lawmakers or the agency clarify that publishing open weights is not deployment and small fine-tunes stay outside frontier developer status.",
+    "The vague deploy wording stands, and large developers release fewer models openly to avoid the filing and audit duties."
+   ],
+   "diagnostic_evidence": "A clarification bill or agency guidance naming open weights supports the first hypothesis. Silence through January 1, 2027 with fewer open releases supports the second.",
+   "assumptions": [
+    {
+     "text": "Illinois lawmakers can still clarify the deploy and fine-tuning questions before the January 1, 2027 duties start.",
+     "test": "You check the osaidefense.org policy tracker for clarification bills or agency guidance each month.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "A clarification bill or agency guidance names publishing open weights",
+    "The January 1, 2027 disclosure duties start with no clarification",
+    "A large developer cites SB 315 when withholding an open release"
+   ],
+   "reroute_if": "Lawmakers clarify that publishing open weights is not deployment: move to Ignore with indicators standing. Duties start with no clarification: stay Ensure and ask again with the first filing deadline named.",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "scripts": {
+    "Illinois lawmaker": "Hi, my name is [name] and I live in [town], ZIP [zip]. I build and use open source AI. SB 315 is now law, and its text never mentions open source or open weight models. The deploy definition could be read to count publishing weights for anyone to download, and the text does not say whether a small fine-tune of a large open model counts the original training run. Please clarify both points before the January 1, 2027 duties start: publishing open weights is not deployment, and a small fine-tuner is not a frontier developer. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can download and run. Please make clear that sharing an open model for download is not the same as deploying a frontier model, so small builders and schools keep access. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Illinois SB 315 is enacted law as Public Act 104-0538, and the enrolled text does not mention open source or open weight models."
+    },
+    {
+     "type": "fact",
+     "text": "Coverage turns on compute over 10^26 operations including fine-tuning, and large frontier developer status turns on over $500,000,000 in annual gross revenue with affiliates."
+    },
+    {
+     "type": "fact",
+     "text": "Large frontier developers must file disclosure statements and pay fees from January 1, 2027, and publish frameworks with annual third-party audits from January 1, 2028."
+    },
+    {
+     "type": "judgment",
+     "text": "The deploy definition may count publishing weights for anyone to download, and the text does not say whether a fine-tuner must count the original training run."
+    },
+    {
+     "type": "assumption",
+     "text": "Illinois lawmakers can still clarify the deploy and fine-tuning questions before the January 1, 2027 duties start."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your Illinois lawmakers through osaidefense.org and asking them to clarify that publishing open weights is not deployment."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Illinois SB 315 is enacted law as Public Act 104-0538, and the enrolled text does not mention open source or open weight models.",
+     "source": "B",
+     "information": "2",
+     "source_name": "osaidefense.org policy tracker checked against the enrolled text"
+    },
+    {
+     "claim": "Coverage turns on compute over 10^26 operations including fine-tuning, and large frontier developer status turns on over $500,000,000 in annual gross revenue with affiliates.",
+     "source": "B",
+     "information": "2",
+     "source_name": "osaidefense.org policy tracker checked against the enrolled text"
+    },
+    {
+     "claim": "Large frontier developers must file disclosure statements and pay fees from January 1, 2027, and publish frameworks with annual third-party audits from January 1, 2028.",
+     "source": "B",
+     "information": "2",
+     "source_name": "osaidefense.org policy tracker checked against the enrolled text"
+    },
+    {
+     "claim": "The deploy definition may count publishing weights for anyone to download, and the text does not say whether a fine-tuner must count the original training run.",
+     "source": "B",
+     "information": "3",
+     "source_name": "osaidefense.org analysis of SB 315"
+    },
+    {
+     "claim": "Illinois lawmakers can still clarify the deploy and fine-tuning questions before the January 1, 2027 duties start.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your Illinois lawmakers through osaidefense.org and asking them to clarify that publishing open weights is not deployment.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the osaidefense.org take-action page"
+    }
+   ]
+  },
+  {
+   "title": "Seed one endangered open model archive through OpenFace so the weights stay downloadable",
+   "decision": "Ensure",
+   "openness": "both",
+   "featured": false,
+   "date": "2026-12-18",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "why": "OpenFace preserves open models and datasets across BitTorrent v2 swarms, HTTP WebSeeds, and HF_ENDPOINT mirrors. The project is MIT licensed and noncommercial, with zero central storage, so anyone can mirror it. Its endangered Tier-0 list names archives with the fewest active copies, and you can cross-seed weights you already hold by SHA-256 with zero extra disk. You pick one endangered archive whose license allows redistribution. You seed that archive from spare disk so the weights stay downloadable if the original host drops them.",
+   "url": "https://openface.co",
+   "evidence": {
+    "primary": true,
+    "url": "https://openface.co",
+    "label": "OpenFace homepage"
+   },
+   "sourced_from": "OpenFace homepage",
+   "likelihood": "Very likely (about 90%) you can complete the Ensure step today by picking one endangered archive on OpenFace and seeding it from spare disk.",
+   "confidence": "medium, based on the OpenFace homepage for the swarm design and endangered list, with live seeder counts still loading when checked",
+   "impacts": {
+    "Financial": "You keep a model you rely on downloadable without paying a host to store it. You gain a pull path that saves a rebuild or a paid replacement later.",
+    "Social": "You join the seeders keeping one named archive alive. You build a bonding tie with builders who rescue the same endangered models.",
+    "Health": "You set the seeder running once and let spare disk do the work. You keep your evenings free while the swarm carries the archive.",
+    "Moral": "You defend distribution itself: an open model nobody can download is open in name only. You keep faith with open release at small cost to yourself."
+   },
+   "hypotheses": [
+    "Your seeding raises the copy count on one endangered archive and the weights stay downloadable.",
+    "The archive loses its last copies before enough seeders join, and the weights disappear from easy reach."
+   ],
+   "diagnostic_evidence": "A rising active copy count on your archive supports the first hypothesis. The archive dropping off the endangered list with zero copies supports the second.",
+   "assumptions": [
+    {
+     "text": "You have spare disk and upload bandwidth for one endangered archive.",
+     "test": "You check free disk and upload speed before you start the seeder.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your archive gains active copies",
+    "An endangered archive reaches zero copies",
+    "OpenFace adds a mirror or tracker failover"
+   ],
+   "reroute_if": "Your archive reaches ten or more copies: stay Ensure and pick the next endangered archive. OpenFace stops serving its catalog: move to Ignore for this network and seed through another archive.",
+   "question_type": "warning",
+   "links": [],
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenFace preserves open models and datasets across BitTorrent v2 swarms, HTTP WebSeeds, and HF_ENDPOINT mirrors, with MIT licensing, noncommercial terms, and zero central storage."
+    },
+    {
+     "type": "fact",
+     "text": "OpenFace lists endangered Tier-0 archives with the fewest active copies and invites volunteer seeders, cross-seeding of existing weights with zero extra disk, and independent mirrors."
+    },
+    {
+     "type": "judgment",
+     "text": "A second independent distribution network adds redundancy that one seeding network alone does not give a model at risk of disappearing."
+    },
+    {
+     "type": "assumption",
+     "text": "You have spare disk and upload bandwidth for one endangered archive."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you can complete the Ensure step today by picking one endangered archive on OpenFace and seeding it from spare disk."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenFace preserves open models and datasets across BitTorrent v2 swarms, HTTP WebSeeds, and HF_ENDPOINT mirrors, with MIT licensing, noncommercial terms, and zero central storage.",
+     "source": "B",
+     "information": "2",
+     "source_name": "OpenFace homepage"
+    },
+    {
+     "claim": "OpenFace lists endangered Tier-0 archives with the fewest active copies and invites volunteer seeders, cross-seeding of existing weights with zero extra disk, and independent mirrors.",
+     "source": "B",
+     "information": "2",
+     "source_name": "OpenFace homepage"
+    },
+    {
+     "claim": "A second independent distribution network adds redundancy that one seeding network alone does not give a model at risk of disappearing.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenFace homepage"
+    },
+    {
+     "claim": "You have spare disk and upload bandwidth for one endangered archive.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you can complete the Ensure step today by picking one endangered archive on OpenFace and seeding it from spare disk.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenFace homepage"
+    }
+   ]
+  },
+  {
+   "title": "Send the Finnish LUMI Extreme Scale call to one Finnish team by January 17: up to 2 million GPU hours to train one fully open model",
+   "decision": "Share",
+   "openness": "open source",
+   "featured": false,
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "CSC opened the Finnish LUMI Extreme Scale Access call on December 16, 2026, and the call closes January 17, 2027 at 23:59 EET. Projects run 12 months from about April 2027 and can receive up to 2 million GPU hours and or 50 million CPU core hours, from a pool of 8.7 million GPU hours. Applicants must be researchers in Finnish higher education, research institutions, or private enterprises, and each team must show benchmarks on LUMI. CSC states that results and generated IP should be open. You pick one Finnish team that can lead this proposal. You send the call and ask that team to train one fully open model and release the weights, training data, and code openly.",
+   "url": "https://link.webropolsurveys.com/S/DDC43F91A4A4D636",
+   "evidence": {
+    "primary": true,
+    "url": "https://csc.fi/en/news/finnish-lumi-extreme-scale-access-call-2027-open/",
+    "label": "CSC LUMI Extreme Scale call announcement"
+   },
+   "sourced_from": "CSC call announcement",
+   "likelihood": "Likely (about 70%) you can complete the Share step by January 10, 2027 by naming one Finnish team and sending this call with the open release ask.",
+   "confidence": "medium, based on the CSC announcement for the pool, eligibility, open IP expectation, and January 17, 2027 close, with no named Finnish team yet",
+   "impacts": {
+    "Financial": "You keep your proposal hours for work you can win. A Finnish team can win up to 2 million GPU hours to train a fully open model instead.",
+    "Social": "If a Finnish team outside your usual circle replies, you gain a bridging contact. You can ask that team what extreme scale training taught it.",
+    "Health": "You send the call link in one short note during the day. You then leave the January deadline with the team that owns it.",
+    "Moral": "You pass a funded compute call to a team that can win it. You help a fully open model get trained where anyone can inspect and rebuild it."
+   },
+   "hypotheses": [
+    "The Finnish team replies and says it will propose with an open release commitment.",
+    "The January 17, 2027 close passes with no proposal from your team."
+   ],
+   "diagnostic_evidence": "A reply naming a proposal plan supports the first hypothesis. Silence through the close supports the second.",
+   "assumptions": [
+    {
+     "text": "You can name one Finnish team that can show LUMI benchmarks and lead an extreme scale proposal.",
+     "test": "You check the named condition before you spend time on this step.",
+     "review_date": "2027-01-10"
+    }
+   ],
+   "indicators": [
+    "The Finnish team replies and says it will propose",
+    "The call closes on January 17, 2027",
+    "CSC names the funded projects"
+   ],
+   "reroute_if": "The team proposes: stay Share and ask what it learns. The call closes with no proposal: move to Ignore for this call.",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "CSC opened the Finnish LUMI Extreme Scale Access call on December 16, 2026, and the call closes January 17, 2027 at 23:59 EET."
+    },
+    {
+     "type": "fact",
+     "text": "Projects run 12 months from about April 2027 and can receive up to 2 million GPU hours and or 50 million CPU core hours, from a pool of 8.7 million GPU hours."
+    },
+    {
+     "type": "fact",
+     "text": "Applicants must be researchers in Finnish higher education, research institutions, or private enterprises, must show benchmarks on LUMI, and results and generated IP should be open."
+    },
+    {
+     "type": "judgment",
+     "text": "A Finnish team that receives a fitting, dated compute call with a clear open release ask has a concrete reason to reply."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one Finnish team that can show LUMI benchmarks and lead an extreme scale proposal."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step by January 10, 2027 by naming one Finnish team and sending this call with the open release ask."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "CSC opened the Finnish LUMI Extreme Scale Access call on December 16, 2026, and the call closes January 17, 2027 at 23:59 EET.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CSC call announcement"
+    },
+    {
+     "claim": "Projects run 12 months from about April 2027 and can receive up to 2 million GPU hours and or 50 million CPU core hours, from a pool of 8.7 million GPU hours.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CSC call announcement"
+    },
+    {
+     "claim": "Applicants must be researchers in Finnish higher education, research institutions, or private enterprises, must show benchmarks on LUMI, and results and generated IP should be open.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CSC call announcement"
+    },
+    {
+     "claim": "A Finnish team that receives a fitting, dated compute call with a clear open release ask has a concrete reason to reply.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the CSC call announcement"
+    },
+    {
+     "claim": "You can name one Finnish team that can show LUMI benchmarks and lead an extreme scale proposal.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step by January 10, 2027 by naming one Finnish team and sending this call with the open release ask.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the CSC call announcement"
     }
    ]
   }

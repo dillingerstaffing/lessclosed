@@ -482,6 +482,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "apply-to-the-flexai-startup-program-for-1-000-in-credit-to-fine-tune-and-host-one-open-weights-model":"apply-to-the-flexai-startup-program-for-1-000-in-credit-to-fine-tune-and-host-one-fully-open-model",
  "apply-on-a-rolling-basis-for-up-to-10-000-in-inference-net-compute-for-open-source-ai":"apply-on-a-rolling-basis-for-up-to-10-000-in-inference-net-compute-to-train-or-host-one-fully-open-model",
  "apply-on-a-rolling-basis-for-1-000-to-5-000-in-modal-gpu-credits-for-one-open-ai-project":"apply-on-a-rolling-basis-for-1-000-to-5-000-in-modal-gpu-credits-to-fine-tune-or-serve-one-fully-open-model",
  "apply-for-up-to-10-000-in-sail-credits-to-build-on-open-models-and-persistent-agent-computers":"apply-for-up-to-10-000-in-sail-credits-to-build-on-one-fully-open-model",
