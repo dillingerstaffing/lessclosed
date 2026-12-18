@@ -29174,6 +29174,304 @@
     "kind": "credits",
     "amount_usd": 1000
    }
+  },
+  {
+   "title": "Comment by January 26 so UK chatbot duties keep downloaded open models and model repositories outside the new duties",
+   "decision": "Ensure",
+   "openness": "both",
+   "capital": "Moral, Financial, Social bridging",
+   "why": "The UK government opened a public consultation on December 8, 2026 on bringing AI chatbots into the Online Safety Act illegal content duties. Responses close January 26, 2027, and any individual or organisation may respond. The consultation says the proposed definition would not target a model a person downloads and runs locally without an internet connection. The same page says the government will keep its approach to offline chatbots under review. The consultation also says some code and model repositories that let users create, share, and download models already sit under the Act, including the illegal content duties. You respond online and ask for three lines in the final rules: downloaded models run locally stay outside chatbot duties, a repository that only hosts model files carries no chatbot duty for what a downloader later runs, and a small host serving an open model it did not train carries duties sized to a host, not to the model maker. The consultation names no open source exemption today, so your response asks the government to write the protection in, not to keep one that exists.",
+   "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+   "evidence": {
+    "primary": true,
+    "url": "https://assets.publishing.service.gov.uk/media/6b16e85ab9dd7b976712407c/E03725333_CP_1706_AI_Chatbots_PRINT.pdf",
+    "label": "UK consultation document"
+   },
+   "sourced_from": "UK consultation document",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step by January 26, 2027 by sending one consultation response that asks the UK to keep downloaded open models and model repositories outside chatbot duties.",
+   "confidence": "medium, based on the UK consultation document for the deadline, the offline model wording, and the repository wording, with the final rules unwritten",
+   "impacts": {
+    "Financial": "You keep selling private setups built on downloaded open models in the UK market. You avoid paying for duty compliance built for a hosted chatbot service.",
+    "Social": "You build bridging ties with UK builders and repository maintainers who answer the same consultation. You meet people who host and download open models in that market.",
+    "Health": "You send one short response from your desk before the deadline. You sleep without a new duty hanging over models you already run.",
+    "Moral": "You defend the right to download, run, and share open models in writing, on the record. You protect strangers who will download models you never see."
+   },
+   "hypotheses": [
+    "The final rules keep downloaded local models outside chatbot duties and size repository duties to hosting.",
+    "The final rules pull repositories and small open model hosts into full chatbot duties."
+   ],
+   "diagnostic_evidence": "The government response to the consultation supports the first hypothesis if it names the offline exclusion. Draft regulations naming repositories as chatbot providers support the second.",
+   "assumptions": [
+    {
+     "text": "You sell, host, or plan to sell work built on downloaded open models to UK buyers.",
+     "test": "You name one UK buyer or one UK host who would carry the new duties.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "Your response is submitted before January 26, 2027",
+    "The government publishes its consultation response",
+    "Draft rules name downloaded models or repositories"
+   ],
+   "reroute_if": "The final rules keep downloaded models and mere repositories outside chatbot duties: move to Ignore and stop spending time on this consultation. Draft rules pull repositories in: stay Ensure and answer the next stage.",
+   "date": "2026-12-17",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {},
+   "links": [],
+   "question_type": "warning",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The UK consultation opened December 8, 2026, responses close January 26, 2027, and any individual or organisation may respond."
+    },
+    {
+     "type": "fact",
+     "text": "The consultation says the proposed definition would not target a model a person downloads and runs locally offline, and the government will keep its approach to offline chatbots under review."
+    },
+    {
+     "type": "fact",
+     "text": "The consultation says some code and model repositories that let users create, share, and download models already sit under the Online Safety Act, including the illegal content duties."
+    },
+    {
+     "type": "assumption",
+     "text": "You sell, host, or plan to sell work built on downloaded open models to UK buyers."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step by January 26, 2027 by sending one consultation response that asks the UK to keep downloaded open models and model repositories outside chatbot duties."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The UK consultation opened December 8, 2026, responses close January 26, 2027, and any individual or organisation may respond.",
+     "source": "A",
+     "information": "1",
+     "source_name": "UK consultation document"
+    },
+    {
+     "claim": "The consultation says the proposed definition would not target a model a person downloads and runs locally offline, and the government will keep its approach to offline chatbots under review.",
+     "source": "A",
+     "information": "1",
+     "source_name": "UK consultation document"
+    },
+    {
+     "claim": "The consultation says some code and model repositories that let users create, share, and download models already sit under the Online Safety Act, including the illegal content duties.",
+     "source": "A",
+     "information": "1",
+     "source_name": "UK consultation document"
+    },
+    {
+     "claim": "You sell, host, or plan to sell work built on downloaded open models to UK buyers.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step by January 26, 2027 by sending one consultation response that asks the UK to keep downloaded open models and model repositories outside chatbot duties.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Email fal for free compute to train and release one fully open model, with no degree required",
+   "decision": "Exploit",
+   "openness": "open source",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "fal runs a research grants program that gives free compute resources to researchers and developers working on open source initiatives. The program page states a $50,000 average grant check and $2,000,000 in total grants across 12 companies incubated. The average is not a promised amount for your award, and the page states no per award cap, duration, or deadline. Anyone may apply and no formal degree is required. You email grants@fal.ai with your project description, your goals, and links to your work, and you name the fully open model you will train with the compute and release with weights, code, and data so others can rebuild it. The Moondream author states on the page that a fal grant accelerated training for that open model.",
+   "url": "https://fal.ai/grants",
+   "evidence": {
+    "primary": true,
+    "url": "https://fal.ai/grants",
+    "label": "fal research grants page"
+   },
+   "sourced_from": "fal research grants page",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by emailing fal one grant application that names the fully open model you will train and release.",
+   "confidence": "medium, based on the fal research grants page for free compute, eligibility, and the email route, with award size and timing unstated",
+   "impacts": {
+    "Financial": "You train on compute fal pays for instead of compute you rent by the hour. You keep your cash for the work only you can do.",
+    "Social": "You build bridging ties with the fal team and other grant builders. You meet people who release open models and can test yours.",
+    "Health": "You send one email application in one sitting. You skip a long form and keep your evenings for training runs.",
+    "Moral": "You spend the compute on a model anyone can download, rebuild, and redistribute. You defend open release by shipping one more fully open model."
+   },
+   "hypotheses": [
+    "fal awards you compute and you train and release one fully open model with it.",
+    "fal declines or stays silent and you train on your own hardware at smaller scale."
+   ],
+   "diagnostic_evidence": "A reply from fal naming compute terms supports the first hypothesis. Silence past January 17, 2027 supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one fully open model project ready to describe, with work links fal can open.",
+     "test": "You draft the application email and open every link in it yourself.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Your application email is sent to grants@fal.ai",
+    "fal replies with questions or terms",
+    "Your first training run starts on grant compute"
+   ],
+   "reroute_if": "fal awards compute: stay Exploit and train the named model. No reply by 2027-02-17: move to Ignore and stop waiting on fal.",
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "fal gives free compute resources to researchers and developers working on open source initiatives, and anyone may apply with no formal degree required."
+    },
+    {
+     "type": "fact",
+     "text": "The fal page states a $50,000 average grant check, $2,000,000 in total grants, and 12 companies incubated, with no per award cap or deadline stated."
+    },
+    {
+     "type": "fact",
+     "text": "You apply by emailing grants@fal.ai a project description, goals, and links to relevant work."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one fully open model project ready to describe, with work links fal can open."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by emailing fal one grant application that names the fully open model you will train and release."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "fal gives free compute resources to researchers and developers working on open source initiatives, and anyone may apply with no formal degree required.",
+     "source": "B",
+     "information": "2",
+     "source_name": "fal research grants page"
+    },
+    {
+     "claim": "The fal page states a $50,000 average grant check, $2,000,000 in total grants, and 12 companies incubated, with no per award cap or deadline stated.",
+     "source": "B",
+     "information": "2",
+     "source_name": "fal research grants page"
+    },
+    {
+     "claim": "You apply by emailing grants@fal.ai a project description, goals, and links to relevant work.",
+     "source": "B",
+     "information": "2",
+     "source_name": "fal research grants page"
+    },
+    {
+     "claim": "You have one fully open model project ready to describe, with work links fal can open.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by emailing fal one grant application that names the fully open model you will train and release.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Fine-tune Bilge-9B-base and sell private Turkish document work a client runs in house",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "TUBITAK BILGEM released Bilge-9B-base, a 9 billion parameter foundation model trained from scratch on Turkish, English, math, and code data with a Turkish first approach. The card states the model is a base model that continues text rather than following chat instructions, so you fine-tune it before client use. The license is the Bilge Community License, identifier bilge-community-1.0, which folds in Apache License 2.0 with additional terms and a trademark and naming policy. The card releases no training data and no training code, so Bilge-9B-base is open weights, a subset of open source, not 7/7 rebuildable open source. The Turkish first training is the reason to pick it over a fully open model with weaker Turkish. You read the additional license terms first, you fine-tune on client documents, and you sell the private setup the client runs in house.",
+   "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+    "label": "Bilge-9B-base model card"
+   },
+   "sourced_from": "Bilge-9B-base model card",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by fine-tuning Bilge-9B-base and showing private Turkish document work to one buyer.",
+   "confidence": "medium, based on the Bilge-9B-base model card for training, base model form, and license, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private Turkish document work. You keep the margin a hosted service would take per document.",
+    "Social": "You build bridging ties with Turkish speaking teams and buyers. You meet people in a market your current models serve poorly.",
+    "Health": "You test fine-tuned answers on sample documents before the sales call. You keep your evenings free from rework after delivery.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private Bilge-9B-base Turkish document setup.",
+    "Buyers keep hosted services and you keep Bilge-9B-base as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer who needs private Turkish document work and holds the documents to fine-tune on.",
+     "test": "You answer one Turkish document question live in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Bilge-9B-base answers one Turkish prompt on your GPU",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling Bilge-9B-base setup.",
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Bilge-9B-base is a 9 billion parameter foundation model trained from scratch on Turkish, English, math, and code data, and it continues text rather than following chat instructions."
+    },
+    {
+     "type": "fact",
+     "text": "The Bilge Community License, identifier bilge-community-1.0, folds in Apache License 2.0 with additional terms and a trademark and naming policy."
+    },
+    {
+     "type": "fact",
+     "text": "The Bilge-9B-base card releases no training data and no training code, so the model is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer who needs private Turkish document work and holds the documents to fine-tune on."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by fine-tuning Bilge-9B-base and showing private Turkish document work to one buyer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Bilge-9B-base is a 9 billion parameter foundation model trained from scratch on Turkish, English, math, and code data, and it continues text rather than following chat instructions.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Bilge-9B-base model card"
+    },
+    {
+     "claim": "The Bilge Community License, identifier bilge-community-1.0, folds in Apache License 2.0 with additional terms and a trademark and naming policy.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Bilge-9B-base model card"
+    },
+    {
+     "claim": "The Bilge-9B-base card releases no training data and no training code, so the model is open weights, not 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Bilge-9B-base model card"
+    },
+    {
+     "claim": "You can reach one buyer who needs private Turkish document work and holds the documents to fine-tune on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by 2027-01-17 by fine-tuning Bilge-9B-base and showing private Turkish document work to one buyer.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
   }
  ],
  "capital_definitions": {
