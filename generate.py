@@ -55,6 +55,10 @@ assert len(act_urls)==len(set(act_urls)), "duplicate opportunity: two cards shar
 titles=[o["title"] for o in opps]
 assert len(titles)==len(set(titles)), "duplicate opportunity title"
 order=["Exploit","Ensure","Share","Ignore"]
+# A mistyped decision would silently drop a card from the main list
+# while still counting in the total and preview, so reject it here.
+for o in opps:
+    assert o["decision"] in order, f"decision must be one of {order}: {o['title']}"
 def tape_html(o):
     return f'<div class="tape" aria-hidden="true">{esc(o["review"])}</div>' if o.get("review") else ""
 OPENNESS_LABELS={"open source":"Open source","open weights":"Open weights","both":"Open source + open weights"}
@@ -174,6 +178,9 @@ for o in opps:
     if o.get("scripts"):
         assert o["url"].startswith("https://osaidefense.org/"), f"government call card act must route to osaidefense.org: {o['title']}"
     assert "\u2014" not in copy and "\u2014" not in o["title"], f"em dash in copy: {o['title']}"
+    # The copy check above misses scripts, indicators, reroute, claims,
+    # and link labels, so scan the whole card record too.
+    assert "\u2014" not in json.dumps(o, ensure_ascii=False), f"em dash in card record: {o['title']}"
     # Supplement rule: a card sourced from osaidefense.org links back
     # there (bill review, forum) beside its one act link.
     if "osaidefense" in o.get("sourced_from",""):
