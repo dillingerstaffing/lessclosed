@@ -24248,6 +24248,2430 @@
      "source_name": "analyst judgment based on the CSC call announcement"
     }
    ]
+  },
+  {
+   "title": "Run Prelude v0.1 chat in 35 languages on your own machine and sell private multilingual help",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "open weights",
+   "why": "The OpenEuroLLM consortium released Prelude v0.1, the 9B chat version this board was waiting for, under Apache 2.0. It answers in 35 languages, 34 non-English European languages plus English, with a 262,144 token context and think and no-think modes. The consortium publishes the Phase 1 and Phase 2 fine-tuning datasets, materialization and merge scripts, and the executed training configs, so you can inspect and redo the chat training. The base pretraining data release still does not prove an exact end to end rebuild, so Prelude v0.1 sits at 6/7 open weights today, a subset of open source, and not 7/7 fully open source. Apertus 8B Instruct stays the fully open 7/7 pick for general chat. Prelude earns its place where a client needs European language coverage Apertus does not match. About 18 GB of weights means a 24 GB GPU or a 32 GB class workstation, less with quantization. You run it on your own machine and sell setup and support to clients who cannot send documents to a closed API. Your customer type is small exporters, hotels, and online sellers who work in many languages. Their recurring pain is plain: staff lose hours answering the same questions from documents they cannot upload to a cloud service. You reach them through Upwork and niche seller communities, with no enterprise sales cycle. You test a price of $750 for setup plus $150 a month for support, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small exporters, hotels, and online sellers who work in many languages through Upwork and niche seller communities.",
+   "confidence": "medium, based on the OpenEuroLLM Prelude v0.1 model card",
+   "impacts": {
+    "Financial": "You sell private multilingual setup and support from a model you run yourself. You keep the margin a closed API would take per token.",
+    "Social": "You serve clients in their own language without sending their documents out. You build a bridging tie to European language communities near you.",
+    "Health": "You run the model on your schedule instead of chasing API outages and price changes. You keep calmer weeks while clients get answers.",
+    "Moral": "You use a model whose chat training data and scripts anyone can inspect. You defend creating, using, and distributing open source AI in 35 languages."
+   },
+   "sourced_from": "OpenEuroLLM model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/openeurollm/prelude-v0.1",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/openeurollm/prelude-v0.1",
+   "links": [
+    {
+     "label": "Post-training code and configs",
+     "url": "https://github.com/OpenEuroLLM/post-training-hub"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Prelude v0.1 answers well enough in your client languages to sell setup and support.",
+    "Quality in your languages falls short, and Apertus 8B Instruct serves the client better."
+   ],
+   "diagnostic_evidence": "One client accepting answers in their language supports the first hypothesis. Repeated errors your client catches support the second.",
+   "assumptions": [
+    {
+     "text": "You have a client or community that needs European language chat without a closed API.",
+     "test": "You answer five real questions in that language and have a speaker grade them.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "Final base training data downloads for a rebuild test",
+    "A client pays for setup or support",
+    "The consortium releases a newer Prelude version"
+   ],
+   "reroute_if": "Clients accept the answers: stay Exploit and sell support. Quality falls short: move to Ignore and serve the client with Apertus 8B Instruct.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Prelude v0.1 is a 9B Apache 2.0 chat model covering 35 languages with a 262,144 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The consortium publishes Phase 1 and Phase 2 fine-tuning datasets, scripts, and executed configs."
+    },
+    {
+     "type": "judgment",
+     "text": "Prelude v0.1 sits at 6/7 open weights today because an exact end to end rebuild is not yet proven."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a client or community that needs European language chat without a closed API."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small exporters, hotels, and online sellers who work in many languages through Upwork and niche seller communities."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Prelude v0.1 is a 9B Apache 2.0 chat model covering 35 languages with a 262,144 token context.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEuroLLM model card"
+    },
+    {
+     "claim": "The consortium publishes Phase 1 and Phase 2 fine-tuning datasets, scripts, and executed configs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "OpenEuroLLM model card"
+    },
+    {
+     "claim": "Prelude v0.1 sits at 6/7 open weights today because an exact end to end rebuild is not yet proven.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenEuroLLM model card"
+    },
+    {
+     "claim": "You have a client or community that needs European language chat without a closed API.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small exporters, hotels, and online sellers who work in many languages through Upwork and niche seller communities.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the OpenEuroLLM model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Granite Docling V2 on your own machine and sell private PDF to structured data conversion",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "IBM Granite Docling V2 2B converts a page image into structured markup with headings, lists, tables with merged and header cells, formulas, code, and pictures with captions, and the open Docling toolkit exports the result to Markdown, HTML, or JSON. The card releases it under Apache 2.0, and a 500M sibling covers smaller machines. The checkpoint needs about 6 GB in bfloat16 or about 4 GB as an 8 bit copy, and it runs in Transformers, vLLM, and MLX on Apple silicon. Training data for a rebuild is not on the card, so this is open weights plus an open toolkit, a subset of open source, not fully open source. A general fully open chat model loses table and layout structure that this specialist emits natively, and that is the plain reason for the pick. You sell private conversion of scanned PDFs, invoices, and forms to accountants, law offices, and clinics that cannot upload their archives. Your customer type is bookkeepers, accountants, and property managers. Their recurring pain is plain: staff retype scanned invoices, forms, and PDFs by hand every week. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $400 for a pilot batch plus $150 a month for recurring conversion, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
+   "confidence": "high, based on the Granite Docling V2 model card for the Apache 2.0 license, structured output, memory floor, and runtimes",
+   "impacts": {
+    "Financial": "You sell private conversion batches and support, and the buyer pays no per page model fee. You keep the pipeline skill and the customer relationship for the next archive.",
+    "Social": "You join builders who run document models on their own hardware. You build a bridging tie to back offices that share what a clean table export saves them.",
+    "Health": "You keep clinic and counsel documents on local hardware instead of a hosted service. You finish a conversion batch in one sitting and keep your evening free.",
+    "Moral": "You defend using and distributing AI you can inspect where it reads private records. You stand for a buyer who can read the code that parses their files."
+   },
+   "sourced_from": "Granite Docling V2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "label": "Granite Docling V2 model card"
+   },
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Your tables and layout survive the buyer spot check, and the buyer pays for repeat archives.",
+    "The buyer scans are too rough or handwritten, and cleanup eats the margin."
+   ],
+   "diagnostic_evidence": "A buyer comparing your JSON tables against the paper original supports the first hypothesis. A buyer asking you to hand fix every page supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a machine with about 6 GB free for the checkpoint and can reach one buyer with documents that cannot be uploaded.",
+     "test": "You name the machine and the first buyer before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "The weights download and convert a sample page on your machine",
+    "A buyer sends a first private document batch",
+    "A buyer pays for a second archive"
+   ],
+   "reroute_if": "A fully open source document model ships with rebuildable data and code: move to that model and keep the pipeline. No buyer appears this quarter: move to Share and publish your setup notes and limits.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Granite Docling V2 2B converts a page image into structured markup with tables, formulas, layout, and picture captions, exported to Markdown, HTML, or JSON."
+    },
+    {
+     "type": "fact",
+     "text": "The card releases it under Apache 2.0, the checkpoint needs about 6 GB in bfloat16 or about 4 GB at 8 bit, and it runs in Transformers, vLLM, and MLX."
+    },
+    {
+     "type": "fact",
+     "text": "Training data for a rebuild is not on the card, so it is open weights plus an open toolkit, a subset of open source, not fully open source."
+    },
+    {
+     "type": "judgment",
+     "text": "A general fully open chat model loses table and layout structure this specialist emits natively, so open weights is the buildable pick."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a machine with about 6 GB free for the checkpoint and can reach one buyer with documents that cannot be uploaded."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Granite Docling V2 2B converts a page image into structured markup with tables, formulas, layout, and picture captions, exported to Markdown, HTML, or JSON.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Granite Docling V2 model card"
+    },
+    {
+     "claim": "The card releases it under Apache 2.0, the checkpoint needs about 6 GB in bfloat16 or about 4 GB at 8 bit, and it runs in Transformers, vLLM, and MLX.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Granite Docling V2 model card"
+    },
+    {
+     "claim": "Training data for a rebuild is not on the card, so it is open weights plus an open toolkit, a subset of open source, not fully open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Granite Docling V2 model card"
+    },
+    {
+     "claim": "A general fully open chat model loses table and layout structure this specialist emits natively, so open weights is the buildable pick.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Granite Docling V2 model card"
+    },
+    {
+     "claim": "You have a machine with about 6 GB free for the checkpoint and can reach one buyer with documents that cannot be uploaded.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Granite Docling V2 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run MiniCPM5-15B-A2.5B on a phone or PC and sell a private on-device work agent",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0 for the repository and the weights. It is open weights, not fully open source: parts of the training corpus and parts of the post-training data are released, so nobody can rebuild it end to end. You pick it anyway for one plain reason: it runs an agent on the device itself, about 3 GB of memory at 30 tokens a second on a phone in the maker test, and it works with Codex and Claude Code style harnesses. The trade is clear: you give up rebuild rights and gain a private agent on hardware a small firm already owns. You download the GGUF build, wire it into one client workflow, and sell setup plus support. Your customer type is solo professionals and small offices. Their recurring pain is plain: drafting, summarizing, and document help keep going to hosted services that see private material. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $600 for setup plus $125 a month for support, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo professionals and small offices through local outreach and Upwork.",
+   "confidence": "high, based on the MiniCPM5-15B-A2.5B model card on huggingface.co for the Apache 2.0 license, the partial data release, and the on-device speed test",
+   "impacts": {
+    "Financial": "You earn setup and support fees from firms that will not send data to a cloud API. You keep the margin because the model runs on hardware the client owns.",
+    "Social": "You build a bridging tie to local firms that need private automation. You join the builders shipping agents that run on the device.",
+    "Health": "You keep client data on the device and off your own servers. You sleep without holding another firm records overnight.",
+    "Moral": "You defend using and distributing open weights anyone can inspect and run. You show a private agent beats a rented one for small firms."
+   },
+   "sourced_from": "MiniCPM5-15B-A2.5B model card on huggingface.co",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "label": "MiniCPM5-15B-A2.5B model card"
+   },
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "links": [
+    {
+     "label": "Get the GGUF build for llama.cpp",
+     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "The model holds up on real client tasks at phone and PC speed, and firms pay for private setup.",
+    "Agent quality falls short on real work, and clients stay with cloud tools."
+   ],
+   "diagnostic_evidence": "A client paying for a second workflow supports the first hypothesis. Repeated task failures on your own test set support the second.",
+   "assumptions": [
+    {
+     "text": "You have a phone or PC that can run a quantized 15B model and one firm that values private data.",
+     "test": "You name the device and the firm before you download the model.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "You run one full agent task on your own device",
+    "A firm asks for a paid pilot",
+    "OpenBMB releases more of the training data"
+   ],
+   "reroute_if": "A fully open source model matches this on-device speed: move to Exploit on that model and switch your offer. The model fails your task tests: move to Ignore and stop selling it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0 for the repository and the weights, with 15B total and 2.5B active parameters."
+    },
+    {
+     "type": "fact",
+     "text": "Parts of the training corpus and parts of the post-training data are released, so the model is open weights and not rebuildable end to end."
+    },
+    {
+     "type": "fact",
+     "text": "The maker test reports about 3 GB of memory at 30 tokens a second on a phone, with Codex and Claude Code harness compatibility."
+    },
+    {
+     "type": "judgment",
+     "text": "You pick it for on-device agent speed on hardware a small firm already owns, and you give up rebuild rights to get it."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a phone or PC that can run a quantized 15B model and one firm that values private data."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo professionals and small offices through local outreach and Upwork."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0 for the repository and the weights, with 15B total and 2.5B active parameters.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "Parts of the training corpus and parts of the post-training data are released, so the model is open weights and not rebuildable end to end.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "The maker test reports about 3 GB of memory at 30 tokens a second on a phone, with Codex and Claude Code harness compatibility.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "You pick it for on-device agent speed on hardware a small firm already owns, and you give up rebuild rights to get it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on MiniCPM5-15B-A2.5B model card on huggingface.co"
+    },
+    {
+     "claim": "You have a phone or PC that can run a quantized 15B model and one firm that values private data.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo professionals and small offices through local outreach and Upwork.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on MiniCPM5-15B-A2.5B model card on huggingface.co"
+    }
+   ]
+  },
+  {
+   "title": "Run NVIDIA Kumo Forecast and Anomaly on your own machine and sell private forecasting",
+   "decision": "Exploit",
+   "date": "2026-12-16",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "NVIDIA publishes four Kumo foundation models for structured data, and Kumo Forecast and Kumo Anomaly carry Apache 2.0 weights licenses. They are open weights: NVIDIA does not release the training data, so nobody can rebuild them. You pick them for one plain reason: they predict from your rows in one forward pass with no training pipeline, on CPU or small GPU class hardware. Kumo Forecast reads a time series of at least 512 rows and returns future values. Kumo Anomaly needs no labels and returns a score and a flag per time step. You download the weights, run one client sales or sensor table locally, and sell forecasting that never leaves the building. Your customer type is small retailers and online sellers. Their recurring pain is plain: stockouts and overstock eat margin because nobody forecasts from the sales spreadsheet. You reach them through Upwork and local retailer outreach, with no enterprise sales cycle. You test a price of $500 for the first forecast plus $200 a month for refreshes, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small retailers and online sellers through Upwork and local retailer outreach.",
+   "confidence": "high, based on the NVIDIA Kumo model comparison docs on docs.nvidia.com for the Apache 2.0 weights licenses, the row requirements, and the no-training design",
+   "impacts": {
+    "Financial": "You earn forecasting fees from firms that keep sales and sensor data in house. You keep the margin because the models run on hardware you already own.",
+    "Social": "You build a bridging tie to local firms with tables nobody analyzes. You join the builders putting open weights to paid work.",
+    "Health": "You keep client tables on your own machine and off cloud dashboards. You finish one forecast in one sitting instead of building a training pipeline.",
+    "Moral": "You defend using open weights anyone can download and inspect. You show small firms gain from models they control."
+   },
+   "sourced_from": "NVIDIA Kumo model docs on docs.nvidia.com",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.nvidia.com/sdgm/structured-data-models/models",
+    "label": "NVIDIA Kumo model docs"
+   },
+   "url": "https://docs.nvidia.com/sdgm/structured-data-models/models",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Kumo forecasts beat a spreadsheet baseline on a real client table, and the firm pays for monthly runs.",
+    "Forecast quality matches a simple baseline, and firms see no reason to pay."
+   ],
+   "diagnostic_evidence": "A client paying for a second table supports the first hypothesis. A backtest tying a moving average supports the second.",
+   "assumptions": [
+    {
+     "text": "You can get one client time series with at least 512 rows to test on.",
+     "test": "You name the client and the table before you download the weights.",
+     "review_date": "2027-01-16"
+    }
+   ],
+   "indicators": [
+    "You run one backtest against a simple baseline",
+    "A firm asks for a paid monthly forecast",
+    "NVIDIA releases training data or code for Kumo"
+   ],
+   "reroute_if": "A fully open source forecasting model matches this quality: move to Exploit on that model and switch your offer. Backtests tie a simple baseline: move to Ignore and stop selling it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA Kumo Forecast and Kumo Anomaly carry Apache 2.0 weights licenses, and all four Kumo models download weights from Hugging Face on first use."
+    },
+    {
+     "type": "fact",
+     "text": "Kumo Forecast reads a time series of at least 512 rows and returns future values, and Kumo Anomaly needs no labels and returns a score and a flag per time step."
+    },
+    {
+     "type": "fact",
+     "text": "The Kumo models predict in one forward pass with no training pipeline and no retraining schedule."
+    },
+    {
+     "type": "judgment",
+     "text": "You pick Kumo for paid forecasting on small hardware with no training pipeline, and you give up rebuild rights to get it."
+    },
+    {
+     "type": "assumption",
+     "text": "You can get one client time series with at least 512 rows to test on."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small retailers and online sellers through Upwork and local retailer outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA Kumo Forecast and Kumo Anomaly carry Apache 2.0 weights licenses, and all four Kumo models download weights from Hugging Face on first use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "Kumo Forecast reads a time series of at least 512 rows and returns future values, and Kumo Anomaly needs no labels and returns a score and a flag per time step.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "The Kumo models predict in one forward pass with no training pipeline and no retraining schedule.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "You pick Kumo for paid forecasting on small hardware with no training pipeline, and you give up rebuild rights to get it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA Kumo model docs on docs.nvidia.com"
+    },
+    {
+     "claim": "You can get one client time series with at least 512 rows to test on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small retailers and online sellers through Upwork and local retailer outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on NVIDIA Kumo model docs on docs.nvidia.com"
+    }
+   ]
+  },
+  {
+   "title": "Run Cyclade-1 on a laptop CPU and sell private website checks",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Cyclade-1 is a 28.4M parameter web perception model in a 29.7 MiB INT8 ONNX file under Apache License 2.0, built to run locally on CPU with no screenshots sent to cloud APIs. It powers an open TypeScript engine and MCP server, and the card reports about 10.86 ms ONNX latency on an Apple M5 Pro with four threads. This is open weights plus open code, a subset of open source: the card shows no training dataset or training code, so you cannot rebuild it end to end. The makers disclose failed hard gates in their own benchmarks, so you pilot on client sites before you sell production automation. You sell scheduled checkout, signup, and form checks that run on a laptop you own. Your customer type is small online shops and service businesses. Their recurring pain is plain: broken checkout, signup, and contact forms lose sales and leads in silence. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $300 for setup plus $75 a month for scheduled checks, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among small online shops and service businesses through local outreach and Upwork.",
+   "confidence": "medium, based on the Cyclade-1 model card for the Apache 2.0 license, the CPU runtime, the latency, and the disclosed failed gates",
+   "impacts": {
+    "Financial": "You sell private website checks to local agencies and small firms. You run them on a laptop you own and skip cloud screenshot bills.",
+    "Social": "You build bridging ties with agencies stuck on no-API vendor portals. You show local automation work in public.",
+    "Health": "You schedule checks and read short reports on your own time. You keep client screenshots local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show private local tools beat cloud surveillance of client sites."
+   },
+   "sourced_from": "Cyclade-1 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Cyclade-AI/cyclade-1",
+    "label": "Cyclade-1 model card"
+   },
+   "url": "https://huggingface.co/Cyclade-AI/cyclade-1",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A local agency pays for scheduled private website checks on your laptop.",
+    "Agencies pass after your pilot, and you keep Cyclade-1 as a demo tool."
+   ],
+   "diagnostic_evidence": "A paid pilot on real client sites supports the first hypothesis. Repeated passes after pilot reports supports the second.",
+   "assumptions": [
+    {
+     "text": "You own a modern laptop and can judge website check results yourself.",
+     "test": "You run checks on three real sites and grade every report before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Cyclade-1 runs locally on your laptop CPU",
+    "Checks pass on three real client sites",
+    "One agency starts a paid pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private website checks. Agencies pass: move to Share and publish your pilot notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cyclade-1 is a 28.4M parameter model in a 29.7 MiB INT8 ONNX file under Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The model runs locally on CPU with no screenshots sent to external cloud APIs."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports about 10.86 ms ONNX latency on an Apple M5 Pro with four threads."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights plus open code, a subset of open source, because the card shows no training dataset or training code."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a modern laptop and can judge website check results yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among small online shops and service businesses through local outreach and Upwork."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cyclade-1 is a 28.4M parameter model in a 29.7 MiB INT8 ONNX file under Apache License 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "The model runs locally on CPU with no screenshots sent to external cloud APIs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "The card reports about 10.86 ms ONNX latency on an Apple M5 Pro with four threads.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "The release is open weights plus open code, a subset of open source, because the card shows no training dataset or training code.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Cyclade-1 model card"
+    },
+    {
+     "claim": "You own a modern laptop and can judge website check results yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among small online shops and service businesses through local outreach and Upwork.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Cyclade-1 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Magenta RealTime 3 on a Mac and sell live accompaniment for performers and venues",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Magenta RealTime 3 is a 2.3B parameter streaming model from Google that listens to live audio and plays bass, drums, or other parts back in real time, in stereo 48 kHz, fully on device. The code is Apache 2.0 and the weights are CC BY 4.0, and Google claims no rights in outputs you generate, so you can charge for performances and setups with attribution. This is open weights plus open code, a subset of open source: the roughly 71,000 hours of stock music training data and the training recipe stay unpublished, so you cannot rebuild it end to end. Real-time use needs a strong Apple silicon Mac, and no evaluation metrics are published yet, so you test with real performers before you sell a show. You sell live accompaniment setups to solo performers, churches, and small venues. Your customer type is solo performers, churches, and small venues. Their recurring pain is plain: backing musicians cost money and cancel, and rehearsals stall without accompaniment. You reach them through local performer, church, and venue outreach, with no enterprise sales cycle. You test a price of $400 to $900 for setup plus a show fee, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo performers, churches, and small venues through local performer, church, and venue outreach.",
+   "confidence": "medium, based on the Magenta RealTime 3 model card for the licenses, the on-device design, and the missing evaluation metrics",
+   "impacts": {
+    "Financial": "You sell live accompaniment setups and show support to performers and venues. You run everything on a Mac you own and keep the output rights.",
+    "Social": "You build bridging ties with musicians and small venues. You show open tools on a real stage, not in a demo video.",
+    "Health": "You rehearse with the model at home on your own time. You keep show nights planned instead of scrambling for a band.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You credit the makers and keep the music yours."
+   },
+   "sourced_from": "Magenta RealTime 3 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/magenta-realtime-3",
+    "label": "Magenta RealTime 3 model card"
+   },
+   "url": "https://github.com/magenta/magenta-realtime",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A performer or venue pays for a live accompaniment setup on your Mac.",
+    "Performers pass after your test, and you keep Magenta RealTime 3 for your own shows."
+   ],
+   "diagnostic_evidence": "A paid booking after a live test supports the first hypothesis. Repeated passes after live tests supports the second.",
+   "assumptions": [
+    {
+     "text": "You own or can borrow a strong Apple silicon Mac and can judge live audio quality yourself.",
+     "test": "You run a full rehearsal with one performer and record the result before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Magenta RealTime 3 runs in real time on your Mac",
+    "One performer passes a live test",
+    "One venue books a paid show"
+   ],
+   "reroute_if": "A booking pays: stay Exploit and sell the live accompaniment setups. Performers pass: move to Share and publish your rehearsal notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Magenta RealTime 3 is a 2.3B parameter streaming model that generates synchronized accompaniment from live audio input, on device, in stereo 48 kHz."
+    },
+    {
+     "type": "fact",
+     "text": "The code is Apache 2.0, the weights are CC BY 4.0, and Google claims no rights in outputs you generate."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights plus open code, a subset of open source, because the training data and recipe stay unpublished."
+    },
+    {
+     "type": "assumption",
+     "text": "You own or can borrow a strong Apple silicon Mac and can judge live audio quality yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo performers, churches, and small venues through local performer, church, and venue outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Magenta RealTime 3 is a 2.3B parameter streaming model that generates synchronized accompaniment from live audio input, on device, in stereo 48 kHz.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Magenta RealTime 3 model card"
+    },
+    {
+     "claim": "The code is Apache 2.0, the weights are CC BY 4.0, and Google claims no rights in outputs you generate.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Magenta RealTime 3 model card"
+    },
+    {
+     "claim": "The release is open weights plus open code, a subset of open source, because the training data and recipe stay unpublished.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Magenta RealTime 3 model card"
+    },
+    {
+     "claim": "You own or can borrow a strong Apple silicon Mac and can judge live audio quality yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo performers, churches, and small venues through local performer, church, and venue outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Magenta RealTime 3 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run SAMTok-v2-2B on your own GPU and sell private photo region labeling and cutouts",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "SAMTok-v2-2B landed December 11, 2026 under Apache 2.0, built on a Qwen3.5-2B base, so the base training corpus and code stay closed and this is open weights, a subset of open source, not fully open source. It represents each object as two tokens and decodes them to a pixel mask, covering referring segmentation, dense grounded captioning, region understanding, and general visual questions. You need Python 3.10 or later, PyTorch matching your CUDA driver, transformers 5.6 or later, and the separate SAMTok-v2-Tokenizer checkpoint. The card states use of the base Qwen models and SAM 2.1 weights stays under their respective licenses, so you check those terms before you redistribute anything. You sell private region labeling and cutouts for inventory, listing, and inspection photos that never leave your machine. Your customer type is online sellers and small inventory businesses. Their recurring pain is plain: manual photo cutouts, region labels, and listing preparation eat listing time. You reach them through Upwork, Fiverr, and local seller outreach, with no enterprise sales cycle. You test a price of $150 to $400 per photo batch, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
+   "confidence": "medium, based on the SAMTok-v2-2B model card for the Apache 2.0 license, the Qwen3.5 base, and the tokenizer requirement; the card states no memory floor",
+   "impacts": {
+    "Financial": "You earn from private region labeling. You keep client photos off closed services.",
+    "Social": "You build bridging ties with sellers and inspectors. You show open weights tooling in public.",
+    "Health": "You keep labeling batches on your schedule. You review masks instead of hand tracing.",
+    "Moral": "You defend open weights people can inspect. You name the subset limit plainly."
+   },
+   "sourced_from": "SAMTok-v2-2B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/MSALabPKU/SAMTok-v2-2B",
+    "label": "SAMTok-v2-2B model card"
+   },
+   "url": "https://huggingface.co/MSALabPKU/SAMTok-v2-2B",
+   "links": [
+    {
+     "label": "Get the SAMTok-v2 tokenizer checkpoint",
+     "url": "https://huggingface.co/MSALabPKU/SAMTok-v2-Tokenizer"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays you to label regions and cut out objects in private photos with SAMTok-v2-2B.",
+    "Mask quality on client photos needs too much hand fixing, and you keep the setup as a public demo."
+   ],
+   "diagnostic_evidence": "A paid batch with masks the client accepts supports the first hypothesis. A test batch needing heavy hand fixing supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a CUDA GPU that runs the 2B model and tokenizer, and you can judge mask quality yourself.",
+     "test": "You label twenty real client style photos and grade every mask before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "SAMTok-v2-2B and its tokenizer run on your GPU",
+    "Masks pass on twenty real photos",
+    "One client starts a paid labeling batch"
+   ],
+   "reroute_if": "A batch pays: stay Exploit and sell the private region labeling. Clients pass: move to Share and publish your mask quality notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SAMTok-v2-2B is built on Qwen3.5-2B and released under Apache 2.0, with base Qwen and SAM 2.1 weights under their respective licenses."
+    },
+    {
+     "type": "fact",
+     "text": "The model represents each object as two tokens decoded to a pixel mask and needs the separate SAMTok-v2-Tokenizer checkpoint."
+    },
+    {
+     "type": "fact",
+     "text": "The card requires Python 3.10 or later, PyTorch matching your CUDA driver, and transformers 5.6 or later."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the Qwen3.5 base training corpus and code are not released."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a CUDA GPU that runs the 2B model and tokenizer, and you can judge mask quality yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SAMTok-v2-2B is built on Qwen3.5-2B and released under Apache 2.0, with base Qwen and SAM 2.1 weights under their respective licenses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "The model represents each object as two tokens decoded to a pixel mask and needs the separate SAMTok-v2-Tokenizer checkpoint.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "The card requires Python 3.10 or later, PyTorch matching your CUDA driver, and transformers 5.6 or later.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the Qwen3.5 base training corpus and code are not released.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SAMTok-v2-2B model card"
+    },
+    {
+     "claim": "You have a CUDA GPU that runs the 2B model and tokenizer, and you can judge mask quality yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SAMTok-v2-2B model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Loyal 6GB on a laptop and sell private local assistant setups",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant that runs on your own computer. The card licenses it under Apache 2.0, and it is built on Qwen3.8-27B, also Apache 2.0. This is open weights, a subset of open source: no training data release is stated, so you cannot rebuild it end to end, and the card calls this a first checkpoint while training continues. It earns its place over a fully open pick on size alone: a 27B class assistant fits next to your other apps on a laptop. It needs a patched llama.cpp build, not stock llama.cpp, and its benchmarks are maker reported. You install it for people who want an assistant that keeps their questions on their own machine, and you test it on their real tasks before you charge. Your customer type is privacy conscious professionals and small offices. Their recurring pain is plain: drafting, questions, and document help need answers without sending material to hosted services. You reach them through local outreach and referrals, with no enterprise sales cycle. You test a price of $300 to $600 for setup, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among privacy conscious professionals and small offices through local outreach and referrals.",
+   "confidence": "medium, based on the Loyal 6GB model card for the size, the Apache 2.0 license, and the patched llama.cpp run path, with maker benchmark claims still to test on your work",
+   "impacts": {
+    "Financial": "You sell local assistant setup and support to people who will not send their questions to a hosted model. You keep the fee and pay no per token bill.",
+    "Social": "You build bridging ties with privacy minded households and small firms outside your usual circle. You show a 27B class assistant running on an ordinary laptop.",
+    "Health": "You keep client questions on machines you control and skip hosted outage scrambles. You test at planned times and keep your nights calm.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You keep each client in control of their own machine and data."
+   },
+   "sourced_from": "Loyal 6GB model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "label": "Loyal 6GB model card"
+   },
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays for a private Loyal 6GB laptop setup after a pilot on real tasks.",
+    "Clients pass after your pilot, and you keep Loyal 6GB for your own local assistant work."
+   ],
+   "diagnostic_evidence": "A paid pilot supports the first hypothesis. Repeated passes after pilots on real tasks support the second.",
+   "assumptions": [
+    {
+     "text": "You own a laptop that can run a 6.16 GB model file and you can build the patched llama.cpp the card requires.",
+     "test": "You build the patched llama.cpp, run Loyal 6GB, and finish one real assistant task before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Loyal 6GB runs on your laptop at usable speed",
+    "One client passes a pilot on real tasks",
+    "One client pays for a setup"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the private setups. Clients pass: move to Share and publish your local run notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant on your own computer."
+    },
+    {
+     "type": "fact",
+     "text": "The card licenses Loyal 6GB under Apache 2.0 and states it is built on Qwen3.8-27B, also Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The card calls this a first checkpoint while training continues, and the file needs a patched llama.cpp build."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end."
+    },
+    {
+     "type": "assumption",
+     "text": "You own a laptop that can run a 6.16 GB model file and you can build the patched llama.cpp the card requires."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among privacy conscious professionals and small offices through local outreach and referrals."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant on your own computer.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "The card licenses Loyal 6GB under Apache 2.0 and states it is built on Qwen3.8-27B, also Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "The card calls this a first checkpoint while training continues, and the file needs a patched llama.cpp build.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Loyal 6GB model card"
+    },
+    {
+     "claim": "You own a laptop that can run a 6.16 GB model file and you can build the patched llama.cpp the card requires.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among privacy conscious professionals and small offices through local outreach and referrals.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Loyal 6GB model card"
+    }
+   ]
+  },
+  {
+   "title": "Host Perplexity Hydra 1 Flash and sell checked research reports",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Perplexity released Hydra 1 Flash weights under the MIT license on December 16, 2026. It is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for single agent and multi agent web research, with a Rust harness and CLI from Perplexity. This is open weights, a subset of open source: no training data release is stated on the card, so you cannot rebuild it end to end. It earns its place over a fully open pick on checked quality: independent Vals AI evaluations on the card rank it the top open weight model on Legal Research Bench v2 as of December 16, 2026. The weights are server class, so you rent GPU capacity or use a hosted endpoint, run the harness on client questions, and sell reports you check yourself before delivery. Your customer type is consultants and small professional firms. Their recurring pain is plain: research and report preparation take slow billable hours every week. You reach them through Upwork and local professional outreach, with no enterprise sales cycle. You test a price of $250 to $600 per checked report, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among consultants and small professional firms through Upwork and local professional outreach.",
+   "confidence": "medium, based on the Hydra 1 Flash model card for the MIT weights, the size, and the independent Vals AI results it reports, with your own report quality still to test",
+   "impacts": {
+    "Financial": "You sell checked research reports to firms that need sourced answers fast. You pay for GPU time only when a client question is running.",
+    "Social": "You build bridging ties with law, finance, and consulting teams outside your usual circle. You show open weights matching closed research tools on their questions.",
+    "Health": "You let agents do the long reading while you check the result at planned times. You skip all night manual research sprints.",
+    "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You check every report yourself before a client relies on it."
+   },
+   "sourced_from": "Hydra 1 Flash model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "label": "Hydra 1 Flash model card"
+   },
+   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A firm pays for a checked Hydra 1 Flash research report after a trial question.",
+    "Firms pass after your trial, and you keep Hydra 1 Flash for your own research work."
+   ],
+   "diagnostic_evidence": "A paid report supports the first hypothesis. Repeated passes after trial questions support the second.",
+   "assumptions": [
+    {
+     "text": "You can rent or reach hosted GPU capacity for a 321B parameter model and you can judge research report quality yourself.",
+     "test": "You run one full research question end to end and check every source before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Hydra 1 Flash answers one research question end to end",
+    "One firm passes a trial question",
+    "One firm pays for a checked report"
+   ],
+   "reroute_if": "A firm pays: stay Exploit and sell the checked reports. Firms pass: move to Share and publish your harness run notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Hydra 1 Flash is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for web research."
+    },
+    {
+     "type": "fact",
+     "text": "The card licenses the Hydra 1 Flash weights under the MIT license and links a Rust harness and CLI from Perplexity."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports independent Vals AI evaluations ranking Hydra 1 Flash the top open weight model on Legal Research Bench v2 as of December 16, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent or reach hosted GPU capacity for a 321B parameter model and you can judge research report quality yourself."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among consultants and small professional firms through Upwork and local professional outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Hydra 1 Flash is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for web research.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "The card licenses the Hydra 1 Flash weights under the MIT license and links a Rust harness and CLI from Perplexity.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "The card reports independent Vals AI evaluations ranking Hydra 1 Flash the top open weight model on Legal Research Bench v2 as of December 16, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because no training data release is stated on the card, so you cannot rebuild it end to end.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Hydra 1 Flash model card"
+    },
+    {
+     "claim": "You can rent or reach hosted GPU capacity for a 321B parameter model and you can judge research report quality yourself.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among consultants and small professional firms through Upwork and local professional outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Hydra 1 Flash model card"
+    }
+   ]
+  },
+  {
+   "title": "Run Param 2 Embedding 1B on one 8 GB GPU and sell private search across English and 22 Indian languages",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "BharatGen released Param 2 Embedding 1B on December 16, 2026 under Apache 2.0. The 1.42 billion parameter encoder covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free, with inputs up to 2,048 tokens. The page states no training data or training code release, so this is open weights, a subset of open source, not fully open source. The 79.97 MTEB Indic score is BharatGen own evaluation, and the page names weaker retrieval alone, similarity, Manipuri, English, and code results, so you test on client documents before you promise quality. Serving needs trust remote code because the model has its own model type, so you pin and read that code before you run it for a client. You sell private meaning search over contracts, catalogues, and help documents that never leave your machine. Your customer type is Indian and diaspora small firms with multilingual records. Their recurring pain is plain: staff cannot find material across English and Indian language contracts, catalogues, and help documents. You reach them through Upwork and niche business communities, with no enterprise sales cycle. You test a price of $500 to $1,200 for a private search setup, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities.",
+   "confidence": "medium, based on the BharatGen release page for the Apache 2.0 license and the 8 GB floor; the headline score is the maker own evaluation",
+   "impacts": {
+    "Financial": "You sell private multilingual search setup and indexing per client. You charge for work on one small GPU instead of a closed embedding bill.",
+    "Social": "You build bridging ties with teams serving readers in Indian languages. You show working open weights tooling in public.",
+    "Health": "You index in batches on your own schedule. You keep client documents local and your evenings bounded.",
+    "Moral": "You defend using and distributing open weights AI people can inspect. You name the subset limit plainly and keep pushing for fully open source."
+   },
+   "sourced_from": "BharatGen Param 2 Embedding 1B release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://bharatgen.com/blogs/introducing-param-2-embedding-model/",
+    "label": "BharatGen release page"
+   },
+   "url": "https://bharatgen.com/blogs/introducing-param-2-embedding-model/",
+   "links": [],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "A client pays you to index and search private documents across English and Indian languages with Param 2 Embedding 1B.",
+    "Retrieval quality on client documents falls short, and you keep the setup as a public demo."
+   ],
+   "diagnostic_evidence": "A paid indexing pilot with searches the client accepts supports the first hypothesis. A test set where the right document misses the top results supports the second.",
+   "assumptions": [
+    {
+     "text": "You have a GPU with at least 8 GB free and can judge search quality in the client languages.",
+     "test": "You index one real document set and grade fifty real questions before you pitch.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Param 2 Embedding 1B runs on your GPU",
+    "Fifty graded questions pass on client documents",
+    "One client starts a paid indexing pilot"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell the private search setup. Clients pass: move to Share and publish your graded question notes for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Param 2 Embedding 1B is a 1.42 billion parameter encoder released under Apache 2.0 on December 16, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "It covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free."
+    },
+    {
+     "type": "fact",
+     "text": "The 79.97 MTEB Indic score is BharatGen own evaluation, and retrieval alone and similarity score lower."
+    },
+    {
+     "type": "fact",
+     "text": "Serving requires trust remote code because the model has its own model type."
+    },
+    {
+     "type": "judgment",
+     "text": "The release is open weights, a subset of open source, because the page states no training data or training code release."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a GPU with at least 8 GB free and can judge search quality in the client languages."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Param 2 Embedding 1B is a 1.42 billion parameter encoder released under Apache 2.0 on December 16, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "It covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "The 79.97 MTEB Indic score is BharatGen own evaluation, and retrieval alone and similarity score lower.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "Serving requires trust remote code because the model has its own model type.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "The release is open weights, a subset of open source, because the page states no training data or training code release.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    },
+    {
+     "claim": "You have a GPU with at least 8 GB free and can judge search quality in the client languages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BharatGen Param 2 Embedding 1B release page"
+    }
+   ]
+  },
+  {
+   "title": "Run MinervaE-20B-A3B-Instruct on your own GPU and sell private English and Italian document work",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "SapienzaNLP and Babelscape released MinervaE-20B-A3B-Instruct under Apache 2.0. The team publishes the weights, the SFT mixture of 3.41M conversations, the DPO mixture of 181K pairs, data sources, and training recipes for each stage. The model holds 20.49B total parameters with 3.4B active per token and a 65,536 token context, so plan on one 48 GB or larger GPU at full precision or a quantized build on a smaller card. You run it for a firm that needs private English and Italian chat, translation, and document work with an audit trail back to named training data. The tradeoff is plain: English and Italian are the characterized languages, math trails same class open weights models, and you check the training code and exact corpus files before you call it rebuildable end to end. Your customer type is Italian facing importers, agencies, and small firms. Their recurring pain is plain: English and Italian translation and document work recur and cannot go to a cloud service. You reach them through Upwork and niche trade or business groups, with no enterprise sales cycle. You test a price of $200 to $500 per document batch or $600 for setup, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among Italian facing importers, agencies, and small firms through Upwork and niche trade or business groups.",
+   "confidence": "medium, based on the MinervaE model card for license, data, and recipes, with training code and exact corpus files unchecked",
+   "impacts": {
+    "Financial": "You sell a private English and Italian document setup to one firm. You earn the install fee and the support retainer after.",
+    "Social": "You publish your setup notes for other builders to copy. You build a bridging tie to teams that need auditable models.",
+    "Health": "You keep client documents on a machine you control. You close the laptop at night with no hosted account to watch.",
+    "Moral": "You defend open source by running a model with named training data. You show the data sources to anyone who asks."
+   },
+   "sourced_from": "MinervaE model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+    "label": "model card"
+   },
+   "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "A firm pays for private English and Italian document work on a model it can audit.",
+    "The firm picks a stronger hosted model and accepts the data exposure."
+   ],
+   "diagnostic_evidence": "A paid install supports the first hypothesis. A firm choosing hosted quality over auditability supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one firm with English and Italian documents it cannot send to a hosted API.",
+     "test": "You name the firm and one document task before you download the weights.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "The model answers on your GPU in English and Italian",
+    "A firm asks for a private demo"
+   ],
+   "reroute_if": "A firm pays: stay Exploit and sell the next setup. No firm bites by 2027-02-15: move to Share and publish the setup notes.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MinervaE-20B-A3B-Instruct is Apache 2.0, with 20.49B total parameters, 3.4B active per token, and a 65,536 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The team publishes the SFT mixture, the DPO mixture, data sources, and training recipes, and post-training behavior outside English and Italian is not characterized."
+    },
+    {
+     "type": "judgment",
+     "text": "A firm with private English and Italian documents will pay for a setup it can audit back to named training data."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one firm with English and Italian documents it cannot send to a hosted API."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among Italian facing importers, agencies, and small firms through Upwork and niche trade or business groups."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MinervaE-20B-A3B-Instruct is Apache 2.0, with 20.49B total parameters, 3.4B active per token, and a 65,536 token context.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MinervaE model card"
+    },
+    {
+     "claim": "The team publishes the SFT mixture, the DPO mixture, data sources, and training recipes, and post-training behavior outside English and Italian is not characterized.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MinervaE model card"
+    },
+    {
+     "claim": "A firm with private English and Italian documents will pay for a setup it can audit back to named training data.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MinervaE model card"
+    },
+    {
+     "claim": "You can reach one firm with English and Italian documents it cannot send to a hosted API.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among Italian facing importers, agencies, and small firms through Upwork and niche trade or business groups.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MinervaE model card"
+    }
+   ],
+   "scripts": {},
+   "featured": false
+  },
+  {
+   "title": "Move Cline users to a local open model before hosted credits end January 15",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Cline joined Replit and closed new account sign-ups on December 16, 2026. Cline credits and ClinePass end on January 15, 2027, and sign-in, the dashboard, and desktop connectors stop the same day. Cline itself stays Apache 2.0 on GitHub, and the extension, CLI, and desktop app keep working with your own provider key or a local model. Cline now checks hardware, recommends open models that fit, and sets one up in one click with no account. You sell a fixed fee migration to a small team: you point Cline at a local open model, you move settings and rules, and you test it on their real repo before January 15. The tradeoff is plain: the code is safe to build on, and the model bill and upkeep move to the customer, and that gap is the service. Your customer type is small teams already using Cline. Their recurring pain is plain: hosted credits and sign-in end January 15, 2027, so their coding workflow breaks unless they move. You reach them through the Cline community, Upwork, and direct team outreach, with no enterprise sales cycle. You test a price of $300 to $800 for a fixed fee migration, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 55%) you complete the Exploit step this quarter by landing one paying client among small teams already using Cline through the Cline community, Upwork, and direct team outreach.",
+   "confidence": "medium, based on the Cline joining Replit page for dates and license, with team demand untested",
+   "impacts": {
+    "Financial": "You earn a fixed migration fee from each team you move. You sell support after the move on the local setup.",
+    "Social": "You publish your migration checklist for other teams to copy. You build a bridging tie to teams leaving hosted credits.",
+    "Health": "You finish the move in planned sessions before the deadline. You avoid a January scramble when credits stop.",
+    "Moral": "You defend open source by keeping a team's agent running on code and weights it controls. You show the local setup in the open."
+   },
+   "sourced_from": "Cline joining Replit page",
+   "evidence": {
+    "primary": true,
+    "url": "https://docs.cline.bot/joining-replit",
+    "label": "Cline page"
+   },
+   "url": "https://docs.cline.bot/joining-replit",
+   "links": [
+    {
+     "label": "Cline announcement",
+     "url": "https://cline.bot/announcement"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "A team pays you to move Cline to a local open model before January 15.",
+    "Teams move themselves or switch tools, and no one pays for help."
+   ],
+   "diagnostic_evidence": "A paid migration supports the first hypothesis. Silence from teams you pitch supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one team that runs Cline on hosted credits today.",
+     "test": "You ask the team which provider it plans to use after January 15.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "A team books a migration session",
+    "January 15, 2027 arrives with credits ended"
+   ],
+   "reroute_if": "A team pays: stay Exploit and sell the next migration. No team bites by 2027-01-10: move to Share and publish the checklist.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cline closed new sign-ups on December 16, 2026, and Cline credits and ClinePass end on January 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Cline is Apache 2.0, and the extension, CLI, and desktop app keep working with your own key or a local model."
+    },
+    {
+     "type": "judgment",
+     "text": "A small team on hosted credits will pay a fixed fee to land on a local open model before the deadline."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one team that runs Cline on hosted credits today."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 55%) you complete the Exploit step this quarter by landing one paying client among small teams already using Cline through the Cline community, Upwork, and direct team outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cline closed new sign-ups on December 16, 2026, and Cline credits and ClinePass end on January 15, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cline joining Replit page"
+    },
+    {
+     "claim": "Cline is Apache 2.0, and the extension, CLI, and desktop app keep working with your own key or a local model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cline joining Replit page"
+    },
+    {
+     "claim": "A small team on hosted credits will pay a fixed fee to land on a local open model before the deadline.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cline joining Replit page"
+    },
+    {
+     "claim": "You know one team that runs Cline on hosted credits today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 55%) you complete the Exploit step this quarter by landing one paying client among small teams already using Cline through the Cline community, Upwork, and direct team outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cline joining Replit page"
+    }
+   ],
+   "scripts": {},
+   "featured": false
+  },
+  {
+   "title": "Run LinnetTTS on any CPU and sell offline voice for kiosks, apps, and phone systems",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "VoxRT publishes LinnetTTS, a 41.4M parameter English text to speech model that streams 24 kHz audio and runs in real time on one phone or desktop CPU core through a Rust runtime with Linux, Python, Android, and iOS bindings. The code, weights, tokenizer, and two built in voices carry Apache 2.0 for commercial and closed source products with no fees to VoxRT. The card names every public training corpus and its license, and the recordings are not redistributed and the training library is not included, so Linnet is open weights with open runtime code, not fully open source. The voice encoder is also closed, and custom voices come from VoxRT Studio on custom terms, so you sell the two built in voices and the offline runtime, never a cloned brand voice you cannot ship. Your customer type is small businesses, app makers, and phone system operators. Their recurring pain is plain: voiceover, prompts, and text to speech cost money and need an offline option. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $250 to $750 for setup or $100 to $300 per prompt pack, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among small businesses, app makers, and phone system operators through local outreach and Upwork.",
+   "confidence": "medium, based on the Linnet model card for size, license, runtime, and training data manifest, with your product fit untested",
+   "impacts": {
+    "Financial": "You earn setup and support fees for voice that costs your client no per character fee. You sell one offline install instead of a metered voice bill.",
+    "Social": "You publish your CPU voice demo where embedded builders can copy it. You build bridging ties with kiosk, accessibility, and phone system makers.",
+    "Health": "You keep spoken text on the device instead of sending it to a hosted voice service. You finish one bounded integration and keep your evenings for rest.",
+    "Moral": "You defend open weights by shipping voice anyone can inspect and redistribute under Apache 2.0. You name the closed encoder limit before a client plans around it."
+   },
+   "sourced_from": "Linnet model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/VoxRT/linnet-en-35m",
+    "label": "Linnet model card"
+   },
+   "url": "https://huggingface.co/VoxRT/linnet-en-35m",
+   "links": [
+    {
+     "label": "LinnetTTS code on GitHub",
+     "url": "https://github.com/VoxRT/LinnetTTS"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Linnet voice quality passes in your product shell and one client pays for the offline setup.",
+    "Buyers need a custom voice or another language, and the built in voices do not close the sale."
+   ],
+   "diagnostic_evidence": "A client accepting the built in voice in a live shell supports the first hypothesis. A custom voice requirement in writing supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one product or client that needs English voice output without a network.",
+     "test": "You synthesize twenty real product sentences and play them for one buyer before you quote.",
+     "review_date": "2026-12-31"
+    }
+   ],
+   "indicators": [
+    "The runtime speaks on your target device",
+    "One client accepts a built in voice",
+    "VoxRT opens the encoder or training library"
+   ],
+   "reroute_if": "A client signs: stay Exploit and ship the voice setup. Buyers demand custom voices you cannot ship: move to Share and send the card to a builder selling built in voices. Quality fails your test: move to Ignore until a new release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LinnetTTS is a 41.4M parameter English text to speech model that streams 24 kHz audio and runs in real time on a single phone or desktop CPU core."
+    },
+    {
+     "type": "fact",
+     "text": "The code, weights, tokenizer, and two built in voices carry Apache 2.0, including commercial and closed source products, with no license fees to VoxRT."
+    },
+    {
+     "type": "judgment",
+     "text": "Offline voice with no per character fee fits kiosks, phone systems, and accessibility tools that cannot depend on a network."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one product or client that needs English voice output without a network."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among small businesses, app makers, and phone system operators through local outreach and Upwork."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LinnetTTS is a 41.4M parameter English text to speech model that streams 24 kHz audio and runs in real time on a single phone or desktop CPU core.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Linnet model card"
+    },
+    {
+     "claim": "The code, weights, tokenizer, and two built in voices carry Apache 2.0, including commercial and closed source products, with no license fees to VoxRT.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Linnet model card"
+    },
+    {
+     "claim": "Offline voice with no per character fee fits kiosks, phone systems, and accessibility tools that cannot depend on a network.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Linnet model card"
+    },
+    {
+     "claim": "You have one product or client that needs English voice output without a network.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among small businesses, app makers, and phone system operators through local outreach and Upwork.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Linnet model card"
+    }
+   ]
+  },
+  {
+   "links": [
+    {
+     "label": "Model code on GitHub",
+     "url": "https://github.com/NVIDIA/structured-data-models"
+    }
+   ],
+   "scripts": {},
+   "title": "Sell private table classification with NVIDIA Kumo-Labs TLP, and keep client rows on site",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "NVIDIA published Kumo-Labs Tabular Language Prediction on December 15, 2026. NVIDIA releases the model under the OpenMDW-1.1 license for commercial use, with model code on GitHub. The weights are open weights, not fully open source, because NVIDIA has not released the training corpus yet. You pick this model for one plain reason: plain language column descriptions guide the prediction, so a client needs few labeled rows and no feature engineering project. You run classification on churn, claims, or fraud tables on the client machine. Client rows stay on site. Your customer type is small subscription and online shops. Their recurring pain is plain: churn and lead classification recur, and customer rows cannot be uploaded to a hosted service. You reach them through Upwork and local outreach, with no enterprise sales cycle. You test a price of $1,500 for a fixed pilot, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small subscription and online shops through Upwork and local outreach.",
+   "confidence": "medium, based on the NVIDIA Kumo-Labs TLP post for the OpenMDW-1.1 license and the classification limits, with accuracy on your client table untested",
+   "impacts": {
+    "Financial": "You charge a client for private classification on tables the client already owns. You skip a long feature engineering project and keep the margin.",
+    "Social": "You show operations teams a working demo on a public table. You build bridging ties with firms that guard their customer records.",
+    "Health": "You keep clinic and insurer tables on the client machine. You protect patient records while you still give staff useful flags.",
+    "Moral": "You give a small firm table prediction without an upload to a cloud vendor. You defend using and distributing open model work on the client terms."
+   },
+   "sourced_from": "NVIDIA Kumo-Labs TLP post",
+   "evidence": {
+    "label": "NVIDIA Kumo-Labs TLP post",
+    "primary": true,
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+   },
+   "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+   "question_type": "descriptive",
+   "claims": [
+    {
+     "text": "NVIDIA published Kumo-Labs Tabular Language Prediction on December 15, 2026, under the OpenMDW-1.1 license for commercial use, with model code on GitHub.",
+     "type": "fact"
+    },
+    {
+     "text": "NVIDIA trained the model on over 1 million generated examples and says the corpus will be released soon, so the weights are open weights today, not fully open source.",
+     "type": "fact"
+    },
+    {
+     "text": "The model does classification only, on up to 10 target classes, and needs text descriptions of the table and columns.",
+     "type": "fact"
+    },
+    {
+     "text": "A client near you will pay for private table classification on site.",
+     "type": "assumption"
+    },
+    {
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small subscription and online shops through Upwork and local outreach.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA published Kumo-Labs Tabular Language Prediction on December 15, 2026, under the OpenMDW-1.1 license for commercial use, with model code on GitHub.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Kumo-Labs TLP post"
+    },
+    {
+     "claim": "NVIDIA trained the model on over 1 million generated examples and says the corpus will be released soon, so the weights are open weights today, not fully open source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Kumo-Labs TLP post"
+    },
+    {
+     "claim": "The model does classification only, on up to 10 target classes, and needs text descriptions of the table and columns.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Kumo-Labs TLP post"
+    },
+    {
+     "claim": "A client near you will pay for private table classification on site.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small subscription and online shops through Upwork and local outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA Kumo-Labs TLP post"
+    }
+   ],
+   "hypotheses": [
+    "Clients pay you for private table classification and keep their rows on site.",
+    "Clients keep uploading tables to cloud tools and your on site offer finds no buyer."
+   ],
+   "diagnostic_evidence": "A paid classification job supports the first hypothesis. Three clear no replies from fitting clients support the second. NVIDIA releasing the training corpus supports a stronger open claim and keeps the card Exploit.",
+   "assumptions": [
+    {
+     "text": "A client near you will pay for private table classification on site.",
+     "test": "Offer the classification job to three fitting clients and record each reply.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client pays for private table classification",
+    "NVIDIA releases the Kumo-Labs TLP training corpus"
+   ],
+   "reroute_if": "Three fitting clients decline by 2027-01-17: move to Share and publish your demo notes. A client pays you: stay Exploit and sell the next table job. NVIDIA restricts commercial use: move to Ignore.",
+   "openness": "open weights"
+  },
+  {
+   "date": "2026-12-17",
+   "links": [],
+   "title": "Sell private live interpretation setup with LIVoice-Simul-4B outside the European Union",
+   "decision": "Exploit",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "open weights",
+   "why": "LIVoice-Simul-4B does streaming speech-to-speech translation between Chinese, English, Japanese, and Korean. The merged weights are about 14 GB in one directory. The weights carry Apache 2.0, and the license file says the model is not intended for use within the European Union. The download is gated, so you request access first. No training data ships, so this is open weights, not fully open source you can rebuild. One BF16 NVIDIA GPU serves one real-time session. You sell on-premise meeting interpretation to a cross-border team that cannot send meeting audio to a cloud service. You check translations by hand before anyone acts on them in a high-stakes meeting. Your customer type is US importers and manufacturers who meet Chinese, Japanese, or Korean partners. Their recurring pain is plain: interpreters cost money for every meeting and meeting audio stays private. You reach them through local trade groups and niche community outreach, with no enterprise sales cycle. You test a price of $2,500 for setup plus support, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among US importers and manufacturers who meet Chinese, Japanese, or Korean partners through local trade groups and niche community outreach.",
+   "confidence": "medium, based on the LIVoice-Simul-4B model card for the languages, size, gated download, and European Union restriction, with client demand still untested",
+   "impacts": {
+    "Financial": "You sell private interpretation setup to teams that keep meeting audio local. You keep the server setup, so you price the next team from work you already did.",
+    "Social": "You meet cross-border teams who need Chinese, English, Japanese, or Korean interpretation. You build a bridging tie between teams that cannot share a cloud service.",
+    "Health": "You run one bounded session on your own GPU and check the output yourself. You keep your own meeting audio at home while you test.",
+    "Moral": "You tell each client plainly that the model is open weights and not for European Union use. You defend open distribution by running weights anyone approved can download."
+   },
+   "sourced_from": "LIVoice-Simul-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+    "label": "model card"
+   },
+   "url": "https://github.com/Tencent/LIVoice-Simul",
+   "question_type": "estimative",
+   "hypotheses": [
+    "A cross-border team pays for private interpretation that keeps audio local.",
+    "Gated access, four languages, or translation errors keep teams on cloud interpreters."
+   ],
+   "diagnostic_evidence": "A paid on-premise session supports the first hypothesis. A refused access request or failed accuracy check supports the second.",
+   "assumptions": [
+    {
+     "text": "You serve clients outside the European Union in the four supported languages.",
+     "test": "You name one client team and its language pair before you request access.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Gated access is granted",
+    "The European Union restriction stays in the license file",
+    "More languages ship in the weights"
+   ],
+   "reroute_if": "Access stays gated with no reply: move to Share and send the card to teams who can wait. The restriction lifts and training data ships: stay Exploit with wider reach. Translation checks fail on client speech: move to Ignore for paid meetings.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LIVoice-Simul-4B translates speech between Chinese, English, Japanese, and Korean in ten directions."
+    },
+    {
+     "type": "fact",
+     "text": "The merged weights are about 14 GB, the download is gated, and one BF16 NVIDIA GPU serves one real-time session."
+    },
+    {
+     "type": "fact",
+     "text": "The weights carry Apache 2.0 and the license file says the model is not intended for use within the European Union."
+    },
+    {
+     "type": "judgment",
+     "text": "Private audio is the selling point that can carry a four-language open weights interpreter."
+    },
+    {
+     "type": "assumption",
+     "text": "You serve clients outside the European Union in the four supported languages."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among US importers and manufacturers who meet Chinese, Japanese, or Korean partners through local trade groups and niche community outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LIVoice-Simul-4B translates speech between Chinese, English, Japanese, and Korean in ten directions.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "The merged weights are about 14 GB, the download is gated, and one BF16 NVIDIA GPU serves one real-time session.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "The weights carry Apache 2.0 and the license file says the model is not intended for use within the European Union.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "Private audio is the selling point that can carry a four-language open weights interpreter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on LIVoice-Simul-4B model card"
+    },
+    {
+     "claim": "You serve clients outside the European Union in the four supported languages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among US importers and manufacturers who meet Chinese, Japanese, or Korean partners through local trade groups and niche community outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on LIVoice-Simul-4B model card"
+    }
+   ]
+  },
+  {
+   "title": "Run SpecCAD-8B on your own GPU and sell checked CAD program drafting to machine shops",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "The SpecCAD release puts code, training code, tests, and 36 checkpoints on Hugging Face under Apache 2.0. The companion dataset carries a CC BY 4.0 license. You download one 4B or 8B checkpoint, not the full 628.7 GiB set. You run the clause verifier on every draft program before a shop sees it. The scores on the card are author reported, and the repository showed no downloads when checked. The base model pretraining data and recipe are not in this release, so you do not call the full stack fully open source at 7/7. You sell the checked draft and the verifier report, and you keep client drawings on your own hardware. Your customer type is small machine shops. Their recurring pain is plain: CAD drafting backlogs delay quotes and jobs. You reach them through local outreach with checked drafts and a verifier report, with no enterprise sales cycle. You test a price of $500 per draft batch or $1,500 for a pilot, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small machine shops through local outreach with checked drafts and a verifier report.",
+   "confidence": "low, based on the SpecCAD model card for the license, code, and checkpoint inventory, with author reported scores and no independent use yet",
+   "impacts": {
+    "Financial": "You charge a machine shop for setup, checked first drafts, and revision rounds. You keep the model on your own GPU, so you pay no hosted model bill per draft.",
+    "Social": "You show engineering teams a verifier report they can rerun themselves. You build a bridging tie with shops that trust checked work over raw output.",
+    "Health": "You let the verifier catch clause errors before you review a draft. You spend your review time on the few clauses that still fail.",
+    "Moral": "You sell CAD help built on code and weights anyone can inspect. You state the base model limit plainly instead of calling the stack fully open."
+   },
+   "sourced_from": "SpecCAD model card on Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/yiweinanzi/CAD",
+    "label": "SpecCAD model card"
+   },
+   "url": "https://huggingface.co/yiweinanzi/CAD",
+   "links": [
+    {
+     "label": "Read the companion dataset card",
+     "url": "https://huggingface.co/datasets/yiweinanzi/CAD_data"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The 8B checkpoint and clause verifier produce drafts a shop accepts after small revisions, so the setup sells.",
+    "The author reported scores do not hold on real shop drawings, so the release serves only as a research reference."
+   ],
+   "diagnostic_evidence": "A checked draft from a real shop drawing that the shop accepts with small revisions supports the first hypothesis. Drafts that fail the verifier or need full redraws support the second.",
+   "assumptions": [
+    {
+     "text": "You have a GPU that fits one 8B checkpoint and a shop willing to test one drawing.",
+     "test": "You run one real drawing end to end and time the revision work before you quote a price.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Independent users publish SpecCAD results",
+    "The dataset or checkpoint license changes",
+    "A shop pays for a second checked draft"
+   ],
+   "reroute_if": "A shop accepts a checked draft: stay Exploit and sell the next draft. Drafts fail on real drawings: move to Ensure and sell nothing until your own test passes. The license closes: move to Ignore and keep your downloaded copy under its stated terms.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The SpecCAD release puts code, training code, tests, and 36 checkpoints on Hugging Face under Apache 2.0, and the companion dataset carries a CC BY 4.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "All 36 checkpoints total 628.7 GiB, so you download one 4B or 8B checkpoint instead of the full set."
+    },
+    {
+     "type": "fact",
+     "text": "The scores on the SpecCAD card are author reported, and the repository showed no downloads when checked on December 17, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "The base model pretraining data and recipe are not in this release, so the full stack is not fully open source at 7/7."
+    },
+    {
+     "type": "assumption",
+     "text": "You have a GPU that fits one 8B checkpoint and a shop willing to test one drawing."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small machine shops through local outreach with checked drafts and a verifier report."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The SpecCAD release puts code, training code, tests, and 36 checkpoints on Hugging Face under Apache 2.0, and the companion dataset carries a CC BY 4.0 license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SpecCAD model card and companion dataset card"
+    },
+    {
+     "claim": "All 36 checkpoints total 628.7 GiB, so you download one 4B or 8B checkpoint instead of the full set.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SpecCAD model card"
+    },
+    {
+     "claim": "The scores on the SpecCAD card are author reported, and the repository showed no downloads when checked on December 17, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SpecCAD model card"
+    },
+    {
+     "claim": "The base model pretraining data and recipe are not in this release, so the full stack is not fully open source at 7/7.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SpecCAD model card"
+    },
+    {
+     "claim": "You have a GPU that fits one 8B checkpoint and a shop willing to test one drawing.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small machine shops through local outreach with checked drafts and a verifier report.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the SpecCAD model card"
+    }
+   ]
+  },
+  {
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "links": [],
+   "question_type": "estimative",
+   "title": "Run Mistral Clipstral on one GPU and sell private photo and video search",
+   "why": "Mistral released Clipstral on November 30, 2026. Clipstral is a 1.24B open weight model that embeds images, videos, and multilingual text of any length into one shared space. Mistral publishes the weights and inference code on Hugging Face under Apache 2.0. Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC. You install Clipstral next to a client media archive. The client searches the archive with a sentence, a photo, or a video clip, and the archive never leaves client control. You charge for setup, indexing, and support, never per query. No training data release is stated, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work. Your customer type is photographers, videographers, brokerages, and small firms with media archives. Their recurring pain is plain: staff lose time finding photos and clips by description. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $2,500 for setup plus $200 a month for support, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among photographers, videographers, brokerages, and small firms with media archives through local outreach and Upwork.",
+   "confidence": "high on license and deployment, based on the Mistral Clipstral release page, with client demand still unproven",
+   "impacts": {
+    "Financial": "You earn a fixed fee for one private search setup and its support. The client keeps the archive on site, and privacy carries the price.",
+    "Social": "You show a client photo and video search running beside their own archive. You build a bridging tie with teams who refuse hosted search over private media.",
+    "Health": "You run one bounded indexing trial with a set archive size. You keep your hours set by the trial scope instead of an always on service.",
+    "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
+   },
+   "sourced_from": "Mistral Clipstral release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "label": "Mistral Clipstral release page"
+   },
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "hypotheses": [
+    "A client with a media archive pays for a private Clipstral search trial and expands it.",
+    "Clients keep hosted search, and you keep the demo as a portfolio piece."
+   ],
+   "diagnostic_evidence": "A paid private trial supports the first hypothesis. A month of outreach with no funded trial supports the second.",
+   "assumptions": [
+    {
+     "text": "One client with a photo or video archive will pay for a private search trial this month.",
+     "test": "You demo sentence search over a sample archive before you pitch a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "A client funds a private search trial",
+    "Sentence search finds the right clips in the client archive",
+    "A second client asks for private media search"
+   ],
+   "reroute_if": "A client pays for a trial: stay Exploit and sell the rollout. No client funds a trial this month: move to Share and publish your demo. A client needs audio search: move to Ignore for Clipstral and offer a model that embeds audio.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mistral released Clipstral on November 30, 2026, a 1.24B open weight model that embeds images, videos, and multilingual text of any length."
+    },
+    {
+     "type": "fact",
+     "text": "Mistral publishes the weights and inference code on Hugging Face under Apache 2.0, and Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC."
+    },
+    {
+     "type": "assumption",
+     "text": "One client with a photo or video archive will pay for a private search trial this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among photographers, videographers, brokerages, and small firms with media archives through local outreach and Upwork."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mistral released Clipstral on November 30, 2026, a 1.24B open weight model that embeds images, videos, and multilingual text of any length.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral Clipstral release page"
+    },
+    {
+     "claim": "Mistral publishes the weights and inference code on Hugging Face under Apache 2.0, and Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral Clipstral release page"
+    },
+    {
+     "claim": "One client with a photo or video archive will pay for a private search trial this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among photographers, videographers, brokerages, and small firms with media archives through local outreach and Upwork.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "title": "Run Apriel Agent Preview on infrastructure you control and sell one private workflow agent setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ServiceNow CoreAI released Apriel Agent Preview as open weights under the MIT license, post-trained from Gemma 4 26B-A4B-it. About 26 billion parameters sit in the checkpoint and 4 billion stay active per token, so you rent or own one serious GPU and keep client files inside walls you control. The post-training targets workflows across applications, policy-governed customer service, knowledge-grounded support, and spreadsheet analysis, with tool calls in the output. Training data for a rebuild is not released, so Apriel Agent Preview is open weights at 6/7, a subset of open source, not fully open source at 7/7. You pick these open weights for the enterprise workflow training and the MIT terms, and you keep a human approving every consequential action. You sell one scoped setup, you measure finished tasks on client work, and you price the supervision, not the token. Your customer type is small operations and customer service teams. Their recurring pain is plain: spreadsheet, support, and cross application workflow work recurs every week. You reach them through Upwork and local outreach, with no enterprise sales cycle. You test a price of $2,500 for a scoped pilot with human approval, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small operations and customer service teams through Upwork and local outreach.",
+   "confidence": "medium, based on the Apriel Agent Preview model card and technical report for the MIT terms, the 26B total and 4B active size, and the workflow focus",
+   "impacts": {
+    "Financial": "You earn setup and supervision fees from one client who keeps files and tool calls on infrastructure you control.",
+    "Social": "You build bridging ties with operations owners who need workflow help and show them an agent stack they can own.",
+    "Health": "You let the agent carry repetitive case updates while you watch, and you keep your attention on judgment calls.",
+    "Moral": "You defend distributing open models by shipping MIT weights in a paid service with honest 6/7 labeling."
+   },
+   "sourced_from": "Apriel Agent Preview model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+    "label": "Apriel Agent Preview model card"
+   },
+   "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+   "links": [
+    {
+     "label": "Read the technical report",
+     "url": "https://arxiv.org/abs/2612.25636v1"
+    }
+   ],
+   "question_type": "descriptive",
+   "hypotheses": [
+    "Apriel Agent Preview finishes scoped workflow tasks well enough that a client pays for setup and supervision.",
+    "Apriel Agent Preview misses instructions or tool arguments too often, and you sell scripting and a fully open model instead."
+   ],
+   "diagnostic_evidence": "One paid workflow task finished under human approval supports the first hypothesis. Repeated wrong tool arguments on your own test cases, or silence from every prospect by the review date, supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one client or prospect with a scoped workflow and access to a GPU that holds BF16 weights near 52 GB or a quantized serving path you test first.",
+     "test": "You run ten named workflow tasks on your own copies and count finished tasks before you pitch a client.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Apriel Agent Preview finishes your ten test tasks",
+    "A client pays for one private workflow setup",
+    "ServiceNow releases training data or a smaller checkpoint"
+   ],
+   "reroute_if": "A client pays: stay Exploit and productize the supervision. Tasks keep failing: move to Ignore and wait for a stronger open release. Training data ships: stay Exploit and recheck the 7/7 rebuild claim.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ServiceNow CoreAI released Apriel Agent Preview as open weights under the MIT license, post-trained from Gemma 4 26B-A4B-it, with about 26 billion total parameters and 4 billion active per token."
+    },
+    {
+     "type": "fact",
+     "text": "The model card targets workflows across applications, policy-governed customer service, knowledge-grounded support, and spreadsheet analysis, and it warns that deployers scope tool permissions and keep human review for consequential actions."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one client or prospect with a scoped workflow and access to a GPU that holds BF16 weights near 52 GB or a quantized serving path you test first."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small operations and customer service teams through Upwork and local outreach."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ServiceNow CoreAI released Apriel Agent Preview as open weights under the MIT license, post-trained from Gemma 4 26B-A4B-it, with about 26 billion total parameters and 4 billion active per token.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Apriel Agent Preview model card"
+    },
+    {
+     "claim": "The model card targets workflows across applications, policy-governed customer service, knowledge-grounded support, and spreadsheet analysis, and it warns that deployers scope tool permissions and keep human review for consequential actions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Apriel Agent Preview model card"
+    },
+    {
+     "claim": "You have one client or prospect with a scoped workflow and access to a GPU that holds BF16 weights near 52 GB or a quantized serving path you test first.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small operations and customer service teams through Upwork and local outreach.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Apriel Agent Preview model card"
+    }
+   ]
+  },
+  {
+   "title": "Index one paper and patent collection with SPECTER3-base and sell private literature search a research team owns",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "Ai2 released SPECTER3 in December 2026, four embedding models for scientific papers and patents, with training datasets, evaluation code, and results. SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, fine-tuned from an existing open embedder, so it is open weights with data and code for the fine-tuning stage, not a fully rebuildable open source model. The card licenses it under Apache 2.0 and also says it is intended for research and educational use under Ai2 Responsible Use Guidelines, so you read those guidelines before you charge a client. Ai2 scores base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation. You embed a client collection once on the client machine, add task instructions per query type, and hand over the index and weights so nothing leaves the building. Your customer type is small research teams, patent consultants, and R and D firms. Their recurring pain is plain: private paper and patent collections are slow to search and cannot go to public tools. You reach them through niche research communities and Upwork, with no enterprise sales cycle. You test a price of $750 to $2,500 for indexing and setup, and you charge only after a paid pilot proves quality on their real work.",
+   "url": "https://huggingface.co/allenai/specter3-base",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/allenai/specter3-base",
+    "label": "SPECTER3-base model card"
+   },
+   "date": "2026-12-17",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among small research teams, patent consultants, and R and D firms through niche research communities and Upwork.",
+   "confidence": "medium, based on the SPECTER3-base model card for license, size, and Ai2 evaluation, with your client collection quality untested",
+   "grades": [
+    {
+     "claim": "Ai2 released SPECTER3 as four embedding models for scientific and patent literature, with models, data, evaluation results, and code.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SPECTER3-base model card"
+    },
+    {
+     "claim": "SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, licensed under Apache 2.0 and intended for research and educational use under Ai2 Responsible Use Guidelines.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SPECTER3-base model card"
+    },
+    {
+     "claim": "Ai2 scores SPECTER3-base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SPECTER3-base model card"
+    },
+    {
+     "claim": "Embedding a client collection once on the client machine turns an open embedder into private search you can sell.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on SPECTER3-base model card"
+    },
+    {
+     "claim": "The Ai2 guidelines allow the paid setup you plan to sell.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "SPECTER3-base ranks a client collection better than the tool the client uses now.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among small research teams, patent consultants, and R and D firms through niche research communities and Upwork.",
+     "source": "A",
+     "information": "3",
+     "source_name": "analyst judgment based on SPECTER3-base model card"
+    }
+   ],
+   "indicators": [
+    "A client query test beats the current search tool",
+    "A research team pays for the private index",
+    "The guidelines block the paid use you planned"
+   ],
+   "reroute_if": "The query test wins and the guidelines allow your sale: stay Exploit and sell the setup again. The guidelines block paid use: move to Ignore for selling and use it for research only. No buyer by 2027-01-17: move to Share and publish your indexing notes.",
+   "impacts": {
+    "Financial": "You sell a private literature search setup with no per query API bill. You keep the fee while the client keeps the index and weights.",
+    "Social": "You meet research teams that guard unpublished papers and patents. You build bridging ties with groups that need search inside their own walls.",
+    "Health": "You embed the collection once and reuse the index for every query. You keep your evenings free from running a hosted search service.",
+    "Moral": "You read the Ai2 guidelines before you charge and tell the client what they say. You defend open model rights by honoring the terms printed on the card."
+   },
+   "sourced_from": "SPECTER3-base model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released SPECTER3 as four embedding models for scientific and patent literature, with models, data, evaluation results, and code."
+    },
+    {
+     "type": "fact",
+     "text": "SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, licensed under Apache 2.0 and intended for research and educational use under Ai2 Responsible Use Guidelines."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 scores SPECTER3-base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation."
+    },
+    {
+     "type": "judgment",
+     "text": "Embedding a client collection once on the client machine turns an open embedder into private search you can sell."
+    },
+    {
+     "type": "assumption",
+     "text": "The Ai2 guidelines allow the paid setup you plan to sell."
+    },
+    {
+     "type": "assumption",
+     "text": "SPECTER3-base ranks a client collection better than the tool the client uses now."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among small research teams, patent consultants, and R and D firms through niche research communities and Upwork."
+    }
+   ],
+   "hypotheses": [
+    "A research team pays for private search on weights it owns.",
+    "Guideline limits or weak ranking stop the sale."
+   ],
+   "assumptions": [
+    {
+     "text": "The Ai2 guidelines allow the paid setup you plan to sell.",
+     "test": "Read the Responsible Use Guidelines in full before you quote a price.",
+     "review_date": "2027-01-17"
+    },
+    {
+     "text": "SPECTER3-base ranks a client collection better than the tool the client uses now.",
+     "test": "Run ten real client queries against both tools and compare the top results.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "diagnostic_evidence": "A paid setup after a won query test supports the first hypothesis. A guideline block or no buyer by 2027-01-17 supports the second.",
+   "openness": "open weights",
+   "links": []
+  },
+  {
+   "title": "Run Swan 1.0 on one GPU and sell Hindi and Hinglish voice setup a client owns",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "MyJellyLabs released Swan 1.0 on December 13, 2026 under Apache-2.0. Swan 1.0 is a 2 billion parameter voice model that makes 48 kHz speech and targets Hindi, Hinglish, and Indian English while keeping 30 base languages. The card names training corpora under CC-BY-4.0 and Apache-2.0, and it gives a Tesla T4 path plus edge and CPU paths. The card does not release the full training code and recipe, so Swan 1.0 is open weights, a subset of open source, not 7/7 rebuildable open source. The Hindi and Hinglish fit is the reason to pick it over a fully open model with weaker Hindi. You run Swan 1.0 on client hardware, you use only voices the client has consent to use, and you sell the private voice setup. Your customer type is Indian creators, training providers, and small businesses serving Hindi or Hinglish customers. Their recurring pain is plain: voiceover and announcements need repeated recording in the right language mix. You reach them through Fiverr, Upwork, and Indian creator or business communities, with no enterprise sales cycle. You test a price of $150 to $500 per project or $400 to $1,000 for a private setup, and you charge only after a paid pilot proves quality on their real work.",
+   "url": "https://huggingface.co/myjellylabs/Swan-1.0",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/myjellylabs/Swan-1.0",
+    "label": "Swan 1.0 model card"
+   },
+   "sourced_from": "Swan 1.0 model card",
+   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
+   "confidence": "medium, based on the Swan 1.0 model card for license, languages, and hardware paths, with buyer demand untested",
+   "impacts": {
+    "Financial": "You earn setup fees when one buyer pays for private Hindi and Hinglish voice. You keep the margin a hosted voice service would take per minute.",
+    "Social": "You meet support and media teams who serve Hindi speakers. You build bridging ties with buyers in a market you do not yet serve.",
+    "Health": "You test voice lines on sample text before the sales call. You keep your evenings free from recording retakes.",
+    "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
+   },
+   "hypotheses": [
+    "One buyer pays you for private Swan 1.0 voice setup.",
+    "Buyers keep hosted voice services and you keep Swan 1.0 as a demo."
+   ],
+   "diagnostic_evidence": "A signed setup agreement supports the first hypothesis. Repeated refusals after live demos support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one buyer who needs Hindi or Hinglish voice and holds consent for the voices used.",
+     "test": "You play one Hindi sample line in front of one buyer.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Swan 1.0 speaks one Hindi line on your GPU",
+    "One buyer watches a live demo",
+    "One buyer asks your setup price"
+   ],
+   "reroute_if": "One buyer signs: stay Exploit and sell the same setup to the next buyer. No buyer takes a demo by 2027-02-17: move to Ignore and stop selling Swan 1.0 setup.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Swan 1.0 is a 2 billion parameter 48 kHz voice model under Apache-2.0, and it targets Hindi, Hinglish, and Indian English while keeping 30 base languages."
+    },
+    {
+     "type": "fact",
+     "text": "The Swan 1.0 card names training corpora under CC-BY-4.0 and Apache-2.0, gives a Tesla T4 path, and bars unauthorized voice cloning, impersonation, disinformation, and fraud."
+    },
+    {
+     "type": "fact",
+     "text": "The Swan 1.0 card does not release the full training code and recipe, so Swan 1.0 is open weights, not 7/7 rebuildable open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one buyer who needs Hindi or Hinglish voice and holds consent for the voices used."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Swan 1.0 is a 2 billion parameter 48 kHz voice model under Apache-2.0, and it targets Hindi, Hinglish, and Indian English while keeping 30 base languages.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Swan 1.0 model card"
+    },
+    {
+     "claim": "The Swan 1.0 card names training corpora under CC-BY-4.0 and Apache-2.0, gives a Tesla T4 path, and bars unauthorized voice cloning, impersonation, disinformation, and fraud.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Swan 1.0 model card"
+    },
+    {
+     "claim": "The Swan 1.0 card does not release the full training code and recipe, so Swan 1.0 is open weights, not 7/7 rebuildable open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Swan 1.0 model card"
+    },
+    {
+     "claim": "You can reach one buyer who needs Hindi or Hinglish voice and holds consent for the voices used.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "date": "2026-12-17",
+   "featured": false,
+   "scripts": {},
+   "links": [],
+   "question_type": "estimative"
+  },
+  {
+   "title": "Run LongCat-AudioDiT2 on one CUDA GPU and sell private English and Chinese voiceover setup",
+   "decision": "Exploit",
+   "date": "2026-12-17",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Meituan released LongCat-AudioDiT2 weights under the MIT License, with bundled UMT5 components under Apache 2.0. The release gives you a 2.5B autoregressive model and a 3.5B non-autoregressive model for English and Chinese text to speech, plus training code with PEFT LoRA instructions. No training data release is stated on the model card, so you treat this as open weights, not a fully open rebuild. You run the model on one CUDA GPU for a client who needs private voiceover in English or Chinese. You clone a voice only with the voice owner's written consent. The tradeoff is plain: you gain a permissive license and a small model, and you give up the training data you would need to rebuild it from scratch. Your customer type is creators, e-learning sellers, and small businesses needing English or Chinese narration. Their recurring pain is plain: voiceover cost and turnaround recur for videos and training. You reach them through Fiverr, Upwork, and creator communities, with no enterprise sales cycle. You test a price of $100 to $400 per project or $300 to $800 for a private setup, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among creators, e-learning sellers, and small businesses needing English or Chinese narration through Fiverr, Upwork, and creator communities.",
+   "confidence": "medium, based on the LongCat-AudioDiT2 model card for the license, model sizes, and training code, with client demand still untested",
+   "impacts": {
+    "Financial": "You charge a setup fee for a private voiceover system the client runs on their own GPU. You keep the fee because the MIT weights carry no royalty.",
+    "Social": "You show the demo to one studio or course maker who needs English and Chinese narration. You build a bridging tie with a buyer outside your usual circle.",
+    "Health": "You batch voiceover jobs on your own machine and check them in daylight hours. You keep your evenings free instead of recording takes late at night.",
+    "Moral": "You ship voice work on weights anyone can inspect and run. You ask for written consent before you clone any voice, and you keep that promise."
+   },
+   "sourced_from": "LongCat-AudioDiT2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+    "label": "LongCat-AudioDiT2 model card"
+   },
+   "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "You run LongCat-AudioDiT2 for a paying client and the client accepts the voice quality.",
+    "The voice quality or GPU fit fails your test and no client pays for the setup."
+   ],
+   "diagnostic_evidence": "A paid setup with accepted output supports the first hypothesis. A failed quality test on your GPU supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one CUDA GPU and can reach a client who needs private English or Chinese voiceover.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "Meituan changes the weights license",
+    "A client asks for a second language pair or a second voice",
+    "Training data is released for a full rebuild"
+   ],
+   "reroute_if": "You sell one setup: stay Exploit and offer the same private voiceover setup to the next client. Quality fails on your GPU: move to Ignore until a smaller or better checkpoint ships.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Meituan released LongCat-AudioDiT2 weights under the MIT License, with bundled UMT5 components under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The release gives a 2.5B autoregressive model, a 3.5B non-autoregressive model, and training code with PEFT LoRA instructions, and the card states no training data release."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one CUDA GPU and can reach a client who needs private English or Chinese voiceover."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among creators, e-learning sellers, and small businesses needing English or Chinese narration through Fiverr, Upwork, and creator communities."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Meituan released LongCat-AudioDiT2 weights under the MIT License, with bundled UMT5 components under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongCat-AudioDiT2 model card"
+    },
+    {
+     "claim": "The release gives a 2.5B autoregressive model, a 3.5B non-autoregressive model, and training code with PEFT LoRA instructions, and the card states no training data release.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongCat-AudioDiT2 model card"
+    },
+    {
+     "claim": "You have one CUDA GPU and can reach a client who needs private English or Chinese voiceover.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among creators, e-learning sellers, and small businesses needing English or Chinese narration through Fiverr, Upwork, and creator communities.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the LongCat-AudioDiT2 model card"
+    }
+   ]
+  },
+  {
+   "title": "Run the ngo-nepali LoRA on Qwen4-35B and sell private Nepali quoting and document setups",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Nepal Get Online released the ngo-nepali LoRA adapter for Qwen4-35B-A3B on December 17, 2026 under Apache 2.0. The rank 64 adapter takes 847 MiB, and a fused MLX 6-bit build for Apple Silicon takes about 46 GB. The adapter writes formal business Nepali, quotes exact NPR totals from a rate sheet, and refuses an item that is not on the sheet. Nepal Get Online lists Apache 2.0 training data sources and names the corpora it excluded on purpose. The base model training data stays unpublished, so this is open weights, not fully open source. You run one Nepali quote and document test with a Nepali speaker, and you sell the private setup to one business that quotes in Nepali. Your customer type is Nepali suppliers, agencies, and service businesses that quote in formal Nepali. Their recurring pain is plain: manual quoting is slow and wrong NPR totals slip in from rate sheets. You reach them through local Nepali business outreach and diaspora or trade communities, with no enterprise sales cycle. You test a price of $300 to $800 for setup, with client hardware or rental on top, and you charge only after a paid pilot proves quality on their real work.",
+   "url": "https://huggingface.co/nepalgetonline/ngo-nepali-35b-a3b",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nepalgetonline/ngo-nepali-35b-a3b",
+    "label": "ngo-nepali model card"
+   },
+   "date": "2026-12-18",
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among Nepali suppliers, agencies, and service businesses that quote in formal Nepali through local Nepali business outreach and diaspora or trade communities.",
+   "confidence": "medium, based on the ngo-nepali model card for the license, the adapter size, and the data sources, with vendor run test sets and client demand untested",
+   "grades": [
+    {
+     "claim": "Nepal Get Online released the ngo-nepali LoRA adapter for Qwen4-35B-A3B on December 17, 2026 under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "The rank 64 adapter takes 847 MiB, and the fused MLX 6-bit build for Apple Silicon takes about 46 GB.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "The adapter writes formal business Nepali, quotes exact NPR totals from a rate sheet, and refuses an item that is not on the sheet.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "Nepal Get Online lists Apache 2.0 training data sources and names the corpora it excluded on purpose.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ngo-nepali model card"
+    },
+    {
+     "claim": "A named language adapter with clean data provenance gives a small firm a private setup it can sell to businesses that quote in Nepali.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on ngo-nepali model card"
+    },
+    {
+     "claim": "You can name one business that quotes in Nepali and one Nepali speaker to check the output.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among Nepali suppliers, agencies, and service businesses that quote in formal Nepali through local Nepali business outreach and diaspora or trade communities.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on ngo-nepali model card"
+    }
+   ],
+   "indicators": [
+    "Your Nepali quote test passes or fails",
+    "One business signs for a private setup",
+    "Nepal Get Online ships a new adapter"
+   ],
+   "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until a new adapter fixes the miss.",
+   "impacts": {
+    "Financial": "You sell one private quoting and document setup that runs under the business roof. You pay no per quote fee to a closed model provider for rate sheets.",
+    "Social": "You show Nepali business owners a model that writes in their formal register. You build bridging ties with firms that quote and write in Nepali.",
+    "Health": "You draft quotes and documents by machine instead of retyping rate sheets by hand. You keep client prices on local hardware and protect your evenings.",
+    "Moral": "You put Apache 2.0 weights and named Apache 2.0 data sources to work in the open. You state plainly that the base rebuild path is not open."
+   },
+   "sourced_from": "ngo-nepali model card",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nepal Get Online released the ngo-nepali LoRA adapter for Qwen4-35B-A3B on December 17, 2026 under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The rank 64 adapter takes 847 MiB, and the fused MLX 6-bit build for Apple Silicon takes about 46 GB."
+    },
+    {
+     "type": "fact",
+     "text": "The adapter writes formal business Nepali, quotes exact NPR totals from a rate sheet, and refuses an item that is not on the sheet."
+    },
+    {
+     "type": "fact",
+     "text": "Nepal Get Online lists Apache 2.0 training data sources and names the corpora it excluded on purpose."
+    },
+    {
+     "type": "judgment",
+     "text": "A named language adapter with clean data provenance gives a small firm a private setup it can sell to businesses that quote in Nepali."
+    },
+    {
+     "type": "assumption",
+     "text": "You can name one business that quotes in Nepali and one Nepali speaker to check the output."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among Nepali suppliers, agencies, and service businesses that quote in formal Nepali through local Nepali business outreach and diaspora or trade communities."
+    }
+   ],
+   "hypotheses": [
+    "Your quote test passes and one business pays for a private setup.",
+    "The output misses on formal Nepali, or no business pays for the setup."
+   ],
+   "assumptions": [
+    {
+     "text": "You can name one business that quotes in Nepali and one Nepali speaker to check the output.",
+     "test": "You ask the business for one rate sheet and ask the speaker to read one test quote before you sell anything.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "diagnostic_evidence": "A paid setup after a speaker checked test supports the first hypothesis. A failed test or no paying business supports the second.",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "openness": "open weights"
+  },
+  {
+   "title": "Run Google GLR v4 on the client machine and sell one private avatar landmark setup",
+   "decision": "Exploit",
+   "date": "2026-12-18",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Google released GLR v4.0, and the model card was current on December 18, 2026. GLR predicts 729 facial landmarks plus a confidence score for each point from one cropped face image. Google licenses the project and the model weights under Apache 2.0, and the card states no training data release, so this is open weights, not fully open source. Open weights fits here because the small variant is about 33 MB and runs on a plain CPU, so faces never leave the client machine. Google states the model serves graphics, avatar animation, and face analysis research, and Google rules out biometric identification, surveillance, and clinical use. You run GLR-Small on the client machine and sell one private avatar or animation landmark setup to a creator or XR team. Your customer type is indie creators, VTubers, and small XR teams. Their recurring pain is plain: avatar and animation landmark setup keeps sending face images to hosted services. You reach them through Fiverr and creator or XR communities, with no enterprise sales cycle. You test a price of $250 to $800 for setup and integration, and you charge only after a paid pilot proves quality on their real work.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among indie creators, VTubers, and small XR teams through Fiverr and creator or XR communities.",
+   "confidence": "medium, based on the GLR v4 model card for the landmark count, the variant sizes, the Apache 2.0 licence, and the stated use limits, with client demand untested",
+   "impacts": {
+    "Financial": "You sell one private landmark setup that runs on the client machine. You pay no per frame fee to a closed model provider for each run.",
+    "Social": "You show creators a face tool that keeps every frame local. You build bridging ties with XR and animation teams.",
+    "Health": "You test the demo on your own face in short sessions. You finish the setup in daylight and protect your sleep schedule.",
+    "Moral": "You put Apache 2.0 weights to work where faces stay private. You refuse identification and surveillance work in plain words."
+   },
+   "sourced_from": "GLR v4 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/google/glr-v4",
+    "label": "GLR v4 model card"
+   },
+   "url": "https://huggingface.co/google/glr-v4",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One creator or XR team pays for a private GLR v4 landmark setup.",
+    "The single face limit or weak demand blocks every sale."
+   ],
+   "diagnostic_evidence": "A paid private setup supports the first hypothesis. No paying client after outreach supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one working landmark demo and reach one creator or XR team.",
+     "test": "You check the named condition before you spend money or time on this step.",
+     "review_date": "2027-01-18"
+    }
+   ],
+   "indicators": [
+    "Your first GLR-Small demo finishes or fails",
+    "One client signs for a private landmark setup",
+    "Google ships a new GLR version or changes the licence"
+   ],
+   "reroute_if": "Your setup sells: stay Exploit and sell the next one. No client pays: move to Ignore until a multi face version ships.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GLR v4.0 predicts 729 facial landmarks plus a confidence score for each point from one cropped face image."
+    },
+    {
+     "type": "fact",
+     "text": "Google licenses the GLR project and model weights under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "GLR-Small is about 33 MB for CPU use, and GLR-Large is about 1.59 GB for offline fitting."
+    },
+    {
+     "type": "fact",
+     "text": "Google rules out biometric identification, surveillance, and clinical use for GLR."
+    },
+    {
+     "type": "judgment",
+     "text": "A creator or XR team has a concrete reason to pay for landmarks that never leave its machine."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one working landmark demo and reach one creator or XR team."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among indie creators, VTubers, and small XR teams through Fiverr and creator or XR communities."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GLR v4.0 predicts 729 facial landmarks plus a confidence score for each point from one cropped face image.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "Google licenses the GLR project and model weights under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "GLR-Small is about 33 MB for CPU use, and GLR-Large is about 1.59 GB for offline fitting.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "Google rules out biometric identification, surveillance, and clinical use for GLR.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GLR v4 model card"
+    },
+    {
+     "claim": "A creator or XR team has a concrete reason to pay for landmarks that never leave its machine.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on GLR v4 model card"
+    },
+    {
+     "claim": "You can build one working landmark demo and reach one creator or XR team.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among indie creators, VTubers, and small XR teams through Fiverr and creator or XR communities.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on GLR v4 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {

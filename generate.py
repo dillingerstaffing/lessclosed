@@ -604,7 +604,6 @@ redirects={
  "comment-by-december-18-so-the-nist-agent-attack-list-counts-auditable-open-models":"",
  "apply-on-a-rolling-basis-for-10-000-from-the-github-secure-open-source-fund-to-secure-one-fully-open-model-release":"",
  "run-nvidia-nemotron-3-5-decision-8b-on-your-own-gpu-to-route-agent-choices-for-less":"",
- "run-prelude-v0-1-chat-in-35-languages-on-your-own-machine-and-sell-private-multilingual-help":"",
  "post-train-an-olmicro-fully-open-base-model-on-modest-hardware-and-sell-the-specialized-result":"",
  "apply-to-the-neon-open-source-program-for-sponsorship-money-to-maintain-one-fully-open-model":"",
  "apply-to-the-herodevs-fund-for-paid-time-fixing-flaws-in-one-fully-open-model":"",
@@ -612,38 +611,25 @@ redirects={
  "fine-tune-nvidia-gr00t-n1-7-on-your-robot-demonstrations-and-sell-the-manipulation-cell":"",
  "run-nvidia-codonfm-5b-on-your-own-gpu-and-sell-codon-optimization-scoring-to-rna-teams":"",
  "register-by-december-18-for-the-synalinks-hackathon-and-publish-one-small-open-model-under-apache-2-0-for-up-to-250-euros":"",
- "run-granite-docling-v2-on-your-own-machine-and-sell-private-pdf-to-structured-data-conversion":"",
- "run-minicpm5-15b-a2-5b-on-a-phone-or-pc-and-sell-a-private-on-device-work-agent":"",
- "run-nvidia-kumo-forecast-and-anomaly-on-your-own-machine-and-sell-private-forecasting":"",
  "run-wemm-embedding-omni-0-9b-on-your-own-machine-and-sell-private-search-over-text-images-audio-and-video":"",
  "run-sico-gui-4b-on-your-own-gpu-and-sell-supervised-android-automation-setup-to-small-businesses":"",
  "run-bienenelfe-mini-on-one-gpu-and-sell-private-english-and-german-document-work":"",
  "run-fm-pochi-32b-on-rented-gpus-and-sell-checked-proof-drafting":"",
  "run-zgcm-1-5-27b-on-one-gpu-and-sell-a-private-office-agent":"",
- "run-cyclade-1-on-a-laptop-cpu-and-sell-private-website-checks":"",
  "run-zaya1-5-8b-diffusion-on-one-gpu-and-sell-fast-private-coding-agent-work":"",
- "run-magenta-realtime-3-on-a-mac-and-sell-live-accompaniment-for-performers-and-venues":"",
  "run-nanbeige4-3-3b-on-your-own-machine-and-sell-private-office-and-coding-agent-setups":"",
  "run-grafana-gavel-1-flash-on-one-24-gb-gpu-and-sell-private-agent-session-grading":"",
- "run-samtok-v2-2b-on-your-own-gpu-and-sell-private-photo-region-labeling-and-cutouts":"",
- "run-loyal-6gb-on-a-laptop-and-sell-private-local-assistant-setups":"",
- "host-perplexity-hydra-1-flash-and-sell-checked-research-reports":"",
  "build-a-private-in-browser-image-tool-with-diffusers-js-and-bonsai-image-then-sell-it-to-client-sites":"",
- "run-param-2-embedding-1b-on-one-8-gb-gpu-and-sell-private-search-across-english-and-22-indian-languages":"",
  "run-k2-horizon-7b-locally-audit-its-training-record-and-sell-the-private-setup":"",
  "fine-tune-inkling-2-mini-base-on-one-nvidia-dgx-spark-and-sell-private-multimodal-setups":"",
  "run-qwen4-35b-a3b-locally-and-sell-private-multimodal-agent-setups":"",
  "fine-tune-openeurollm-prelude-9b-for-a-client-who-needs-many-languages":"",
  "install-opensky-with-one-local-open-model-and-sell-private-voice-control-setups-that-run-on-the-client-desktop":"",
- "run-minervae-20b-a3b-instruct-on-your-own-gpu-and-sell-private-english-and-italian-document-work":"",
- "move-cline-users-to-a-local-open-model-before-hosted-credits-end-january-15":"",
  "run-theta-200m-on-your-own-gpu-and-sell-model-zoo-search-and-audit-demos":"",
  "run-nvidia-nemotron-3-5-bolt-e2b-on-a-small-machine-and-sell-private-local-assistants":"",
- "run-linnettts-on-any-cpu-and-sell-offline-voice-for-kiosks-apps-and-phone-systems":"",
  "run-matilda-quokka-1-40b-on-rented-gpus-and-sell-private-coding-and-maths-reasoning":"",
  "run-sabi-noema-1-5-on-your-own-machine-and-sell-private-coding-agent-setups":"",
  "run-nvidia-nv-reasyn-142m-v3-on-your-own-gpu-and-sell-private-synthesis-route-screening":"",
- "sell-private-table-classification-with-nvidia-kumo-labs-tlp-and-keep-client-rows-on-site":"",
  "sell-robot-cell-perception-setup-on-nvidia-scenefields-v1-and-cheap-jetson-hardware":"",
  "sell-a-fixed-fee-model-risk-audit-with-nvidia-model-risk-bench-for-teams-running-open-models":"",
  "sell-two-arm-robot-cell-setup-with-ora-and-keep-the-client-station-running-on-weights-the-client-owns":"",
@@ -652,17 +638,13 @@ redirects={
  "run-a-lampas-ring-of-rented-gpus-and-sell-frontier-size-open-model-serving-without-a-datacenter-contract":"",
  "measure-nvidia-solospec-on-a-client-nemotron-workload-and-sell-the-serving-speedup-you-can-prove":"",
  "retrain-the-smolswarm-recipe-on-a-client-s-checkable-tasks-and-sell-the-four-agent-team-setup":"",
- "sell-private-live-interpretation-setup-with-livoice-simul-4b-outside-the-european-union":"",
  "run-mistral-5-nano-on-one-gpu-and-sell-private-cyber-defense-setups":"",
  "fork-the-sakana-code-harness-run-one-fully-open-model-you-control-and-sell-an-auditable-coding-agent-setup":"",
- "run-speccad-8b-on-your-own-gpu-and-sell-checked-cad-program-drafting-to-machine-shops":"",
  "sell-a-tokenizers-v1-migration-check-for-one-fully-open-model-deployment-you-ship-and-support":"",
  "run-cellgemma-on-one-gpu-and-sell-private-perturbation-screens-to-small-research-labs":"",
  "sell-a-private-mistral-5-flash-deployment-to-a-firm-under-the-license-revenue-line-never-token-resale":"",
- "run-mistral-clipstral-on-one-gpu-and-sell-private-photo-and-video-search":"",
  "run-eka-1-for-a-client-who-needs-code-and-reasoning-in-indian-and-global-south-languages":"",
  "sell-a-private-amazon-ergo-deployment-to-a-firm-under-the-license-revenue-line-never-token-resale":"",
- "run-apriel-agent-preview-on-infrastructure-you-control-and-sell-one-private-workflow-agent-setup":"",
  "run-manta-4b-on-one-16-gb-gpu-and-sell-research-validation-never-diagnosis":"",
  "check-the-transcribepsy2-license-phrase-then-sell-private-on-device-transcription-in-25-european-languages":"",
  "train-one-household-task-policy-on-a-heir-slice-and-sell-a-robot-demo-built-only-on-data-you-may-redistribute":"",
@@ -670,23 +652,18 @@ redirects={
  "fine-tune-molmo-3-4b-or-8b-on-client-images-now-that-ai2-released-the-fine-tuning-code":"",
  "run-eta0-27b-in-simulation-first-then-sell-supervised-robot-task-setup-on-weights-the-client-owns":"",
  "test-one-open-model-for-memorized-works-then-distribute-its-weights-in-the-uk-under-the-getty-ruling":"",
- "index-one-paper-and-patent-collection-with-specter3-base-and-sell-private-literature-search-a-research-team-owns":"",
- "run-swan-1-0-on-one-gpu-and-sell-hindi-and-hinglish-voice-setup-a-client-owns":"",
  "fine-tune-bilge-9b-base-and-sell-private-turkish-document-work-a-client-runs-in-house":"",
  "retrain-ai2-maniflow-tb-on-toyblocks-v2-data-and-show-a-checked-robot-block-setup-you-can-rebuild":"",
  "run-luxical-two-on-one-client-cpu-and-sell-private-document-grouping-with-no-gpu":"",
  "run-kreflux-reward-9b-on-one-24-gb-gpu-and-sell-private-answer-grading-for-open-models":"",
  "run-nvidia-cosmos3-edge-on-a-jetson-orin-nano-super-and-sell-private-live-camera-captioning-to-small-workspaces":"",
- "run-longcat-audiodit2-on-one-cuda-gpu-and-sell-private-english-and-chinese-voiceover-setup":"",
  "run-ernie-5-5-flash-preview-on-rented-gpus-and-sell-private-spreadsheet-and-document-agent-setups":"",
  "run-arbiter-ms-on-one-workstation-and-sell-private-candidate-ranking-to-small-metabolomics-labs":"",
  "retrain-spar-9b-from-its-open-robot-data-and-code-then-sell-supervised-robot-arm-setup-on-weights-the-client-owns":"",
  "run-nvidia-nvfp4-qwen4-35b-on-one-blackwell-gpu-and-sell-private-multimodal-agent-setups":"",
- "run-the-ngo-nepali-lora-on-qwen4-35b-and-sell-private-nepali-quoting-and-document-setups":"",
  "fine-tune-weathernext-2-mini-on-one-local-variable-and-sell-a-private-forecast-setup-with-uncertainty-bands":"",
  "run-relic-y2k-20b-chat-and-sell-checked-forecasting-audits-on-weights-the-client-owns":"",
  "run-lento-1-0-and-sell-one-supervised-robot-arm-setup-on-apache-2-0-weights-the-client-owns":"",
- "run-google-glr-v4-on-the-client-machine-and-sell-one-private-avatar-landmark-setup":"",
  "self-host-a-nvidia-nim-container-running-a-fully-open-model-then-ship-that-same-model":"self-host-a-nvidia-nim-container-running-a-fully-open-model-for-your-own-work",
  "oppose-the-four-state-lawsuit-that-would-halt-release-of-new-high-risk-models-until-independent-verification":"send-the-four-state-lawsuit-filing-to-other-open-builders-so-they-can-act-with-full-facts",
  "apply-to-together-ai-for-up-to-15-000-in-credits-and-fine-tune-a-fully-open-model":"apply-to-together-ai-for-up-to-15-000-in-credits-for-selected-startups-and-fine-tune-a-fully-open-model",
@@ -707,12 +684,13 @@ for _o in opps:
     _t=_o['title'].lower()
     assert not any(b in _t for b in ('claude ultra','codex api credits','ruby project','graphql community grant','maintain your open source project')), f"scope gate: {_o['title']}"
 
-# Plausibility gate (Chris, 2026-12-18): a card implying someone will
-# pay the reader needs proof a real payer exists. Expired calls and
-# invented audit or setup services never return under these titles.
+# Plausibility gate (Chris, 2026-12-18, corrected 2026-12-19): no named
+# payer is required. Cards must be realistic business opportunities: a
+# real customer type, recurring pain, reachable channel, supportable
+# deliverable, plausible price. Expired calls never return.
 for _o in opps:
     _t=_o['title'].lower()
-    assert not any(b in _t for b in ('mozilla fellowship up to $125,000','synalinks hackathon','forecasting audits','fixed fee model risk audit','tokenizers v1 migration check')), f"plausibility gate: {_o['title']}"
+    assert not any(b in _t for b in ('mozilla fellowship up to $125,000','synalinks hackathon')), f"plausibility gate: {_o['title']}"
 current={slug(o['title']) for o in opps}
 by_slug={slug(o['title']):o for o in opps}
 for old,new in redirects.items():
