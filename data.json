@@ -446,6 +446,93 @@
  ],
  "opportunities": [
   {
+   "title": "Sell textured 3D prop batches to indie game studios with GameAsset-Tex-4B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "GameAsset.dev released GameAsset-Tex-4B on December 23, 2026, with model weights under the Apache License 2.0. The LoRA textures a 3D mesh from multiple views at 2K resolution inside standard ComfyUI, runs locally on any 12 GB or larger NVIDIA GPU, and peaks at 8.29 GB of video memory in FP8. The card states the base model, text conditioning, and training dataset are Apache 2.0 or CC0, and the code and training recipe are published. It is open weights, not fully open source, because the exact training run is not packaged for rebuild. You sell to indie game studios and solo 3D asset sellers who hand paint textures for props or pay per asset. You charge $300 to $900 for a batch of textured props, or $500 to set up the local ComfyUI workflow on hardware they own, and you start with one paid sample textured from their own mesh.",
+   "likelihood": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
+   "confidence": "medium, based on the GameAsset-Tex-4B model card for license, hardware, and training provenance, with quality on your client meshes still unrun",
+   "impacts": {
+    "Financial": "You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
+    "Social": "You build a bridging tie with indie developers and asset sellers who texture props by hand today. You earn referrals when a batch ships on schedule.",
+    "Health": "You run one bounded sample batch in planned sittings. You stop at the review instead of texturing a full catalog on spec.",
+    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that GameAsset-Tex-4B is open weights, not fully open source."
+   },
+   "sourced_from": "GameAsset-Tex-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
+    "label": "GameAsset-Tex-4B model card"
+   },
+   "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
+   "links": [],
+   "hypotheses": [
+    "An indie studio pays for textured prop batches after GameAsset-Tex-4B passes review on its own meshes.",
+    "Texture quality or cleanup time keeps GameAsset-Tex-4B a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid sample that passes studio review supports the first hypothesis. Heavy cleanup or a refused sample supports the second.",
+   "indicators": [
+    "The workflow runs on a 12 GB GPU you own or rent",
+    "One named studio or asset seller agrees to a paid sample",
+    "Sample textures pass review with cleanup time inside your quoted price"
+   ],
+   "reroute_if": "Your sample passes and one studio signs: stay on Exploit and sell batches. Cleanup eats the margin twice: move to Ignore for this model and keep the client on hand texturing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GameAsset-Tex-4B is an Apache License 2.0 multi-view 2K 3D mesh texturing LoRA that runs locally in ComfyUI on a 12 GB or larger NVIDIA GPU, peaking at 8.29 GB of video memory in FP8."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states the base model and text conditioning are Apache 2.0 and the training dataset is CC0."
+    },
+    {
+     "type": "assumption",
+     "text": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GameAsset-Tex-4B is an Apache License 2.0 multi-view 2K 3D mesh texturing LoRA that runs locally in ComfyUI on a 12 GB or larger NVIDIA GPU, peaking at 8.29 GB of video memory in FP8.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GameAsset-Tex-4B model card"
+    },
+    {
+     "claim": "The model card states the base model and text conditioning are Apache 2.0 and the training dataset is CC0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GameAsset-Tex-4B model card"
+    },
+    {
+     "claim": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review.",
+     "test": "You texture one named studio mesh as a paid sample and ask for a signed batch order before you quote a batch price.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
    "title": "Sell one private triage setup on SenseNova-Decision-4B",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -3233,7 +3320,7 @@
    "openness": "open source",
    "money": {
     "kind": "cash",
-    "amount_usd": 2000
+    "amount_usd": 200
    }
   },
   {
@@ -4705,7 +4792,7 @@
    ],
    "money": {
     "kind": "cash",
-    "amount_usd": 3000
+    "amount_usd": 500
    }
   },
   {
@@ -5240,7 +5327,7 @@
    ],
    "money": {
     "kind": "credits",
-    "amount_usd": 5000
+    "amount_usd": 1000
    }
   },
   {
@@ -5581,7 +5668,7 @@
    ],
    "money": {
     "kind": "grant",
-    "amount_usd": 100000
+    "amount_usd": 10000
    }
   },
   {
@@ -6131,7 +6218,7 @@
    ],
    "money": {
     "kind": "grant",
-    "amount_usd": 200000
+    "amount_usd": 50000
    }
   },
   {
@@ -9381,7 +9468,7 @@
    ],
    "money": {
     "kind": "grant",
-    "amount_usd": 50000
+    "amount_usd": 5000
    }
   },
   {
@@ -10603,7 +10690,7 @@
    ],
    "money": {
     "kind": "credits",
-    "amount_usd": 25000
+    "amount_usd": 1000
    }
   },
   {
@@ -13551,7 +13638,7 @@
    "featured": false,
    "money": {
     "kind": "grant",
-    "amount_usd": 4000
+    "amount_usd": 1500
    }
   },
   {
@@ -13786,20 +13873,20 @@
    "review": "Not yet reviewed"
   },
   {
-   "title": "Ask Governor Hochul to veto or delay New York A6578B, or post your training data summary by January 1",
+   "title": "Post your training data summary by January 1, 2027 under New York Chapter 507, and ask Albany to protect small open developers",
    "decision": "Ensure",
-   "date": "2026-12-17",
+   "date": "2026-12-23",
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "both",
    "featured": true,
    "review": "Not yet reviewed",
-   "why": "New York A6578B, the Artificial Intelligence Training Data Transparency Act, passed both chambers and reached the governor on December 8, 2026. If signed, the text takes effect at once and requires every developer of a generative model or service made available to New Yorkers, paid or free, to post a training data summary on their website on or before January 1, 2027, covering models released on or after January 1, 2022, and again before each later release or substantial modification. Developer means anyone who designs, codes, produces, or substantially modifies a model for public use, and the only exemptions are aircraft operation and federal-only defense models. You contact the governor through the Protect Open-Source Developers in Your Statehouse campaign and ask for a veto or delay until small and open source developers are protected, and you start your own dataset summary now so a signature cannot catch you unprepared.",
-   "likelihood": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page and starting your own dataset summary.",
-   "confidence": "medium, based on the Assembly bill record and bill text for status, duty, and exemptions, with the governor decision still open",
+   "why": "Governor Hochul signed New York A6578B, the Artificial Intelligence Training Data Transparency Act, on December 19, 2026, as Chapter 507, and the law took effect at once. Every developer of a generative model or service made available to New Yorkers, paid or free, must post a training data summary on their website on or before January 1, 2027, covering models released on or after January 1, 2022, and again before each later release or substantial modification. Developer means anyone who designs, codes, produces, or substantially modifies a model for public use, and the text names no small developer or open source exemption. You post your own dataset summary before January 1, 2027, and you contact Albany through the Protect Open-Source Developers in Your Statehouse campaign to ask for a chapter amendment that protects small and open source developers in plain words.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this week by posting one dataset summary and sending one message through the statehouse campaign page.",
+   "confidence": "high, based on the Assembly bill record showing signed chapter 507 on December 19, 2026, and the bill text for the January 1, 2027 duty and exemptions",
    "impacts": {
-    "Financial": "You keep selling and publishing open models in New York without a rushed January compliance scramble. You spend your hours building instead of reconstructing dataset records under deadline.",
+    "Financial": "You keep selling and publishing open models in New York with one summary posted before the deadline. You spend your hours building instead of reconstructing dataset records under deadline.",
     "Social": "You contact Albany beside open builders facing the same January duty. You build a bonding tie with publishers who share the same exposure.",
-    "Health": "You settle your position and start one bounded summary this week instead of tracking the governor nightly. You keep your evenings for rest once the summary is posted.",
+    "Health": "You settle your position and post one bounded summary this week instead of tracking Albany nightly. You keep your evenings for rest once the summary is posted.",
     "Moral": "You defend creating and distributing open source AI without paperwork sized for large labs. You stand for duties that fit the builder who carries them."
    },
    "sourced_from": "New York Assembly A6578B record and bill text",
@@ -13817,10 +13904,10 @@
    ],
    "question_type": "warning",
    "hypotheses": [
-    "The governor vetoes or delays the bill, or a chapter amendment protects small and open source developers.",
-    "The governor signs the text as passed, and every public developer owes a summary by January 1, 2027."
+    "A chapter amendment protects small and open source developers before the January 1, 2027 posting duty bites.",
+    "Chapter 507 stays as passed, and every public developer owes a summary by January 1, 2027."
    ],
-   "diagnostic_evidence": "A veto message or amendment naming small developers supports the first hypothesis. A signed chapter with the January duty intact supports the second.",
+   "diagnostic_evidence": "An amendment naming small developers supports the first hypothesis. January 1, 2027 arriving with the duty intact supports the second.",
    "assumptions": [
     {
      "text": "You publish, fine tune, or sell a generative model or service that New Yorkers can use.",
@@ -13829,23 +13916,23 @@
     }
    ],
    "indicators": [
-    "The governor signs, vetoes, or lets the bill become law",
     "A chapter amendment names small or open source developers",
-    "January 1, 2027 arrives with the duty in force"
+    "January 1, 2027 arrives with the duty in force",
+    "Your summary is posted on your website"
    ],
-   "reroute_if": "The governor vetoes or the text protects small developers: move to Share and send the language to builders in other states. The bill becomes law as passed: stay Ensure and post your summary before January 1. The duty is repealed: move to Ignore and stop tracking it.",
+   "reroute_if": "An amendment protects small developers: move to Share and send the language to builders in other states. The duty stays as passed: stay Ensure and keep your summary current before each release. The duty is repealed: move to Ignore and stop tracking it.",
    "scripts": {
-    "Governor Hochul": "Hello, my name is [name] from [town], ZIP [zip]. I build and publish open source AI. A6578B would make every developer, including a solo open source builder, post a training data summary by January 1 with no small developer exemption. Please veto or delay A6578B until it protects small and open source developers in plain words. Thank you.",
-    "If you are not technical": "Hello, my name is [name] from [town], ZIP [zip]. I use open AI tools anyone can inspect and run. A6578B could bury small open builders in paperwork meant for large labs. Please veto or delay it until small and open source developers are protected. Thank you."
+    "Your state lawmakers": "Hello, my name is [name] from [town], ZIP [zip]. I build and publish open source AI. Chapter 507 makes every developer, including a solo open source builder, post a training data summary by January 1, 2027, with no small developer exemption. Please amend it to protect small and open source developers in plain words. Thank you.",
+    "If you are not technical": "Hello, my name is [name] from [town], ZIP [zip]. I use open AI tools anyone can inspect and run. Chapter 507 could bury small open builders in paperwork meant for large labs. Please amend it so small and open source developers are protected. Thank you."
    },
    "claims": [
     {
      "type": "fact",
-     "text": "The Assembly record shows A6578B passed both chambers and was delivered to the governor on December 8, 2026."
+     "text": "The Assembly record shows A6578B was signed as chapter 507 on December 19, 2026."
     },
     {
      "type": "fact",
-     "text": "The bill text requires a developer to post training data documentation on or before January 1, 2027, and before each later public release made available to New Yorkers, paid or free, for models released on or after January 1, 2022."
+     "text": "The law requires a developer to post training data documentation on or before January 1, 2027, and before each later public release made available to New Yorkers, paid or free, for models released on or after January 1, 2022."
     },
     {
      "type": "judgment",
@@ -13857,27 +13944,27 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page and starting your own dataset summary."
+     "text": "Likely (about 70%) you can complete the Ensure step this week by posting one dataset summary and sending one message through the statehouse campaign page."
     }
    ],
    "grades": [
     {
-     "claim": "The Assembly record shows A6578B passed both chambers and was delivered to the governor on December 8, 2026.",
+     "claim": "The Assembly record shows A6578B was signed as chapter 507 on December 19, 2026.",
      "source": "A",
      "information": "1",
      "source_name": "New York Assembly A6578B record"
     },
     {
-     "claim": "The bill text requires a developer to post training data documentation on or before January 1, 2027, and before each later public release made available to New Yorkers, paid or free, for models released on or after January 1, 2022.",
+     "claim": "The law requires a developer to post training data documentation on or before January 1, 2027, and before each later public release made available to New Yorkers, paid or free, for models released on or after January 1, 2022.",
      "source": "A",
      "information": "1",
-     "source_name": "A6578B bill text"
+     "source_name": "Chapter 507 bill text in the Assembly record"
     },
     {
      "claim": "The text names no small developer or open source exemption, so a solo builder who fine tunes and publishes a model can owe the same summary as a large lab.",
-     "source": "B",
+     "source": "C",
      "information": "3",
-     "source_name": "analyst judgment based on the A6578B bill text"
+     "source_name": "analyst judgment from the bill text"
     },
     {
      "claim": "You publish, fine tune, or sell a generative model or service that New Yorkers can use.",
@@ -13886,10 +13973,10 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page and starting your own dataset summary.",
-     "source": "B",
+     "claim": "Likely (about 70%) you can complete the Ensure step this week by posting one dataset summary and sending one message through the statehouse campaign page.",
+     "source": "C",
      "information": "3",
-     "source_name": "analyst judgment based on the Assembly record and bill text"
+     "source_name": "analyst judgment from the cited source and the stated gates"
     }
    ]
   },
@@ -15505,7 +15592,7 @@
    "openness": "open source",
    "money": {
     "kind": "credits",
-    "amount_usd": 1000
+    "amount_usd": 100
    },
    "why": "CloudRift runs an AI Grant that provides 100 to 1,000 dollars in GPU credits, not cash, to train models, build tools, or create tutorials. Projects built with its open source Emmy ML compiler get top priority, and open source maintainers, indie developers, researchers, and students are named eligible groups. You fill out a short form stating what you are building, what GPUs you need, and why the project matters. CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month. The only stated obligation is to mention CloudRift when you publish. You apply with one open source AI project, ask for the credits your run needs, and spend any award on rented GPUs for work anyone can inspect. You spend the GPU credits training or fine-tuning one named fully open model, and you publish the weights and the recipe.",
    "likelihood": "Very likely (about 90%) you can complete the Exploit step today by submitting the CloudRift AI Grant form for one open source project.",
@@ -16814,7 +16901,7 @@
    ],
    "money": {
     "kind": "grant",
-    "amount_usd": 5000
+    "amount_usd": 1000
    }
   },
   {
@@ -21480,7 +21567,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "GMI Cloud opened Cohort 3 applications for its SCALE startup program, running spring 2027. GMI gives accepted teams $500 in MaaS credits on acceptance. GMI then matches your MaaS spend one to one up to $4,500 in credits when you publish a weekly build log and ship a product or beta. The page also lists partner credits up to $40,000 as upcoming, and GMI says Cohort 3 credit terms will be confirmed before kickoff, so this card counts only the $5,000 GMI states in its own phases. GMI Prime Inference loads open source and fine-tuned weights from Hugging Face onto dedicated NVIDIA GPUs. You apply with one fully open model at the center, you spend the credits hosting that model, and you keep the weights and the product yours. The tradeoff is plain: the matching half needs your own spend first, and the program wants a working product or a high fidelity prototype. Matching credits require spending your own money first, so this card counts only the $500 grant credits.",
+   "why": "GMI Cloud opened Cohort 3 applications for its SCALE startup program, running spring 2027. GMI gives accepted teams $500 in MaaS credits on acceptance. GMI then matches your MaaS spend one to one up to $4,500 in credits when you publish a weekly build log and ship a product or beta. The page also lists partner credits up to $40,000 as upcoming, and GMI says Cohort 3 credit terms will be confirmed before kickoff, so this card counts only the $500 in grant credits. GMI Prime Inference loads open source and fine-tuned weights from Hugging Face onto dedicated NVIDIA GPUs. You apply with one fully open model at the center, you spend the credits hosting that model, and you keep the weights and the product yours. The tradeoff is plain: the matching half needs your own spend first, and the program wants a working product or a high fidelity prototype. Matching credits require spending your own money first, so this card counts only the $500 grant credits.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application.",
    "confidence": "medium, based on the GMI Cloud SCALE page for the credit phases, the spring 2027 timing, and the Cohort 1 acceptance rate, with Cohort 3 terms still to be confirmed before kickoff",
    "impacts": {

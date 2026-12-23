@@ -482,6 +482,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "ask-governor-hochul-to-veto-or-delay-new-york-a6578b-or-post-your-training-data-summary-by-january-1":"post-your-training-data-summary-by-january-1-2027-under-new-york-chapter-507-and-ask-albany-to-protect-small-open-developers",
  "build-a-forge-agent-app-on-one-self-hosted-fully-open-model-by-december-22-for-a-15-000-codegeist-first-prize":"",
  "build-an-agent-factory-where-every-seat-runs-an-open-model-by-december-21-for-a-share-of-3-500-from-band-and-starfield":"",
  "apply-by-december-20-for-the-m3-fellowship-for-senior-security-professionals-3-000-to-4-000-a-month-to-audit-one-open-model-in-public":"",
