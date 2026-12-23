@@ -3016,7 +3016,7 @@
     },
     {
      "label": "Forum",
-     "url": "https://forum.osaidefense.org/"
+     "url": "https://forum.osaidefense.org"
     }
    ],
    "scripts": {
@@ -3141,7 +3141,7 @@
     },
     {
      "label": "Forum",
-     "url": "https://forum.osaidefense.org/"
+     "url": "https://forum.osaidefense.org"
     }
    ],
    "scripts": {
@@ -27157,6 +27157,423 @@
     "kind": "cash",
     "amount_usd": 1250
    }
+  },
+  {
+   "title": "Build one shelter fundraising system on a fully open model by February 28 for a $5,000 PetFinder category award",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "PetFinder.my runs the AI Fur Good Kaggle hackathon from December 15, 2026, and you accept the rules by February 21, 2027 and submit by February 28, 2027 at 11:59 PM UTC. You build one working digital fundraising system for shelters and rescuers, powered by one fully open model you run and can release. You attach a public Kaggle Notebook that runs end to end, a live demo link, and a writeup naming who pays, how money reaches shelters, and your monthly cost per 1,000 active users. Judges pay $20,000, $10,000, and $5,000 on the main track and $5,000 for each of three category awards, and the money total counts one $5,000 category award, not the $50,000 pool. Winners license the winning submission and its source code under an OSI-approved license such as Apache 2.0 or MIT, with no limit on commercial or nonprofit use. The contest allows paid APIs, so you keep the open claim honest by building on a fully open model and releasing your model and code openly. Competition data is noncommercial only, and teams hold at most five people.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by joining on Kaggle this week and shipping one working fundraising system on a fully open model by February 28, 2027.",
+   "confidence": "high, based on the PetFinder.my hackathon page for the dates and submission rules and the Kaggle rules for the prize tiers and winner license",
+   "impacts": {
+    "Financial": "PetFinder.my pays $5,000 for one category award. You keep a public fundraising demo shelters can reuse either way.",
+    "Social": "You build bridging ties with shelter teams and Kaggle builders. You join people shipping open models for animal care.",
+    "Health": "You build to one fixed February deadline. You keep the scope to one system judges can test.",
+    "Moral": "You defend distributing open source AI by releasing the winning model and code under an open license. You help shelters fund food, rescue, and vet care."
+   },
+   "sourced_from": "PetFinder.my AI Fur Good page and Kaggle competition rules",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.petfinder.my/AIFurGood",
+    "label": "PetFinder.my AI Fur Good page"
+   },
+   "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+   "links": [
+    {
+     "label": "Kaggle competition rules",
+     "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good/rules"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your system wins one category award, and shelters ask you to run the same open setup for them.",
+    "Your system does not place, and you keep the public notebook and demo as proof of work."
+   ],
+   "diagnostic_evidence": "A winner announcement naming your team on April 30, 2027 supports the first hypothesis. Winners announced without your team supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one working fundraising system on a fully open model before February 28, 2027.",
+     "test": "You join on Kaggle this week and run one open model on the starter data.",
+     "review_date": "2027-02-21"
+    }
+   ],
+   "indicators": [
+    "You accept the Kaggle rules by February 21, 2027",
+    "Your writeup, notebook, and live demo submit by February 28, 2027",
+    "Winners are announced April 30, 2027"
+   ],
+   "reroute_if": "You win: stay Exploit and sell the same open fundraising setup to shelters. You do not place: move to Share and publish your build notes for other builders.",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 5000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "PetFinder.my runs AI Fur Good on Kaggle, entries close February 21, 2027, and final submissions close February 28, 2027 at 11:59 PM UTC."
+    },
+    {
+     "type": "fact",
+     "text": "Judges pay $20,000, $10,000, and $5,000 on the main track and $5,000 for each of three category awards."
+    },
+    {
+     "type": "fact",
+     "text": "Winners license the winning submission and source code under an OSI-approved license such as Apache 2.0 or MIT, and competition data is noncommercial only."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one working fundraising system on a fully open model before February 28, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by joining on Kaggle this week and shipping one working fundraising system on a fully open model by February 28, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "PetFinder.my runs AI Fur Good on Kaggle, entries close February 21, 2027, and final submissions close February 28, 2027 at 11:59 PM UTC.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PetFinder.my hackathon page and Kaggle rules"
+    },
+    {
+     "claim": "Judges pay $20,000, $10,000, and $5,000 on the main track and $5,000 for each of three category awards.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PetFinder.my hackathon page and Kaggle rules"
+    },
+    {
+     "claim": "Winners license the winning submission and source code under an OSI-approved license such as Apache 2.0 or MIT, and competition data is noncommercial only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PetFinder.my hackathon page and Kaggle rules"
+    },
+    {
+     "claim": "You can build one working fundraising system on a fully open model before February 28, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by joining on Kaggle this week and shipping one working fundraising system on a fully open model by February 28, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "PetFinder.my hackathon page and Kaggle rules"
+    }
+   ]
+  },
+  {
+   "title": "Send this $700 a week NCSA summer call to one undergraduate who will build and openly share machine learning models",
+   "decision": "Share",
+   "date": "2026-12-23",
+   "capital": "Social bridging, Moral, Financial, Health",
+   "openness": "open source",
+   "why": "The National Center for Supercomputing Applications runs FoDOMMaT, a 10 week on-site summer program at the University of Illinois from May 24 to July 30, 2027. Ten undergraduates train in machine learning, work nine weeks on one research project with two mentors, and openly share their models and tools. Projects lead to open source models or tools. Each fellow gains a $700 a week stipend, paid housing, a meal plan, and one round trip to campus, and the money total counts the $7,000 stipend for 10 weeks. Applicants must be United States citizens or permanent residents, enrolled toward a baccalaureate or associate degree, at least 18, and able to work full time, with some Python and machine learning exposure. Applications run December 15, 2026 to February 15, 2027, and offers go out on a rolling basis, so your student gains by applying early. You pick one enrolled undergraduate and send this call this week.",
+   "likelihood": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled undergraduate who can apply by February 15, 2027.",
+   "confidence": "high, based on the NCSA FoDOMMaT page for the stipend, dates, eligibility, and open sharing of models and tools",
+   "impacts": {
+    "Financial": "You help one student gain a $7,000 stipend plus housing, meals, and travel for one summer.",
+    "Social": "You build a bridging tie with a student who brings open models back to a home campus.",
+    "Health": "You send one short message this week. Your student gains a paid summer with housing and meals covered.",
+    "Moral": "You help one student create and distribute open source models in public. You widen who gets to build open AI."
+   },
+   "sourced_from": "NCSA FoDOMMaT program page, University of Illinois",
+   "evidence": {
+    "primary": true,
+    "url": "https://reu.ncsa.illinois.edu/",
+    "label": "NCSA FoDOMMaT page"
+   },
+   "url": "https://reu.ncsa.illinois.edu/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your student applies early and wins one of the 10 places, then openly shares a model or tool.",
+    "Your student misses the February 15 close or the cohort fills, and you send the next summer call instead."
+   ],
+   "diagnostic_evidence": "An acceptance offer to your student supports the first hypothesis. No application by February 15, 2027 supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one enrolled undergraduate who meets the citizenship, degree, and Python rules.",
+     "test": "You ask that student this week and count a yes or a no.",
+     "review_date": "2027-02-15"
+    }
+   ],
+   "indicators": [
+    "Your student confirms an application before February 15, 2027",
+    "NCSA sends rolling offers",
+    "The cohort starts May 24, 2027"
+   ],
+   "reroute_if": "Your student applies: stay Share and ask what model the project shares first. No student applies by February 15: move to Ignore for this call.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "FoDOMMaT is a 10 week on-site NCSA program from May 24 to July 30, 2027 for 10 undergraduates who openly share their models and tools."
+    },
+    {
+     "type": "fact",
+     "text": "Each fellow gains a $700 a week stipend, paid housing, a meal plan, and one round trip to campus."
+    },
+    {
+     "type": "fact",
+     "text": "Applications run December 15, 2026 to February 15, 2027, and applicants must be United States citizens or permanent residents enrolled toward a degree."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one enrolled undergraduate who meets the citizenship, degree, and Python rules."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled undergraduate who can apply by February 15, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "FoDOMMaT is a 10 week on-site NCSA program from May 24 to July 30, 2027 for 10 undergraduates who openly share their models and tools.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NCSA FoDOMMaT program page"
+    },
+    {
+     "claim": "Each fellow gains a $700 a week stipend, paid housing, a meal plan, and one round trip to campus.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NCSA FoDOMMaT program page"
+    },
+    {
+     "claim": "Applications run December 15, 2026 to February 15, 2027, and applicants must be United States citizens or permanent residents enrolled toward a degree.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NCSA FoDOMMaT program page"
+    },
+    {
+     "claim": "You know one enrolled undergraduate who meets the citizenship, degree, and Python rules.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled undergraduate who can apply by February 15, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "NCSA FoDOMMaT program page"
+    }
+   ]
+  },
+  {
+   "title": "Oppose Texas SB 594 product liability for model weights given away free unless open releases get a safe harbor",
+   "decision": "Ensure",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "why": "Texas SB 594, filed for the 90th Legislature, treats an artificial intelligence system in any form, including model weights or other files distributed for download, as a product for Texas products liability law. The text covers a system sold, licensed, offered free of charge, or incorporated into another product, and it gives open or noncommercial releases no exemption. Deploy means making a system available for use by others, and develop includes fine-tuning or retraining. The bill does not ban release, and it states limits: development, deployment, or use alone does not make a person a manufacturer or seller, and the elements, burden, defenses, and protections of products liability law stay in place. The proposed effective date is September 1, 2027 for claims accruing on or after that date. You act through OSAIDefense and ask Texas lawmakers for a safe harbor for open and noncommercial model releases before the session convenes January 12, 2027.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting Texas lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the SB 594 introduced bill text for the model weights product rule, the free of charge coverage, and the stated limits",
+   "impacts": {
+    "Financial": "You help keep free open releases outside product liability costs built for sellers. You spend one short message now instead of legal costs later.",
+    "Social": "You build bonding ties with builders who publish weights for anyone. You join the voices Texas lawmakers hear before January 12.",
+    "Health": "You make one planned contact and keep your evening. You avoid a rushed scramble if the bill moves in session.",
+    "Moral": "You defend distributing open source AI without a seller liability trap. You keep faith with people who give models away."
+   },
+   "sourced_from": "Texas SB 594 introduced bill text, Texas Legislature",
+   "evidence": {
+    "primary": true,
+    "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00594I.htm",
+    "label": "Texas SB 594 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#texas-sb-594",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Lawmakers add a safe harbor for open and noncommercial releases, and free weight publishers stay outside seller liability.",
+    "The bill passes as written, and small builders stop distributing open weights where Texas claims can reach them."
+   ],
+   "diagnostic_evidence": "An amendment adding an open release safe harbor supports the first hypothesis. A builder pausing Texas distribution and citing SB 594 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models someone could download in Texas.",
+     "test": "You name one open model you depend on before you contact lawmakers.",
+     "review_date": "2027-01-12"
+    }
+   ],
+   "indicators": [
+    "SB 594 gets a committee hearing",
+    "An amendment adds an open release safe harbor",
+    "OSAIDefense adds SB 594 to its tracker"
+   ],
+   "reroute_if": "A safe harbor lands: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "scripts": {
+    "Your Texas lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. Texas SB 594 treats model weights distributed for download as a product for products liability, even when a person gives the model away free, with no exemption for open or noncommercial releases. Please add a safe harbor for open model releases. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. SB 594 could treat a free download like a sold product in a liability suit. Please protect people who share open tools for free. Thank you."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SB 594 treats an artificial intelligence system, including model weights distributed for download, as a product for Texas products liability, even when offered free of charge."
+    },
+    {
+     "type": "fact",
+     "text": "SB 594 states that development, deployment, or use alone does not make a person a manufacturer or seller, and existing elements, burden, defenses, and protections stay in place."
+    },
+    {
+     "type": "fact",
+     "text": "The proposed effective date is September 1, 2027 for claims accruing on or after that date."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models someone could download in Texas."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting Texas lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SB 594 treats an artificial intelligence system, including model weights distributed for download, as a product for Texas products liability, even when offered free of charge.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Texas SB 594 introduced bill text"
+    },
+    {
+     "claim": "SB 594 states that development, deployment, or use alone does not make a person a manufacturer or seller, and existing elements, burden, defenses, and protections stay in place.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Texas SB 594 introduced bill text"
+    },
+    {
+     "claim": "The proposed effective date is September 1, 2027 for claims accruing on or after that date.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Texas SB 594 introduced bill text"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models someone could download in Texas.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting Texas lawmakers through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Texas SB 594 introduced bill text"
+    }
+   ]
+  },
+  {
+   "title": "Sell checked Urdu newspaper transcription batches with Waraq, a 2B open weights OCR model that runs on a laptop",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Waraq reads printed Urdu Nastaliq from newspaper articles and book lines. The maker fine-tuned a 2B vision model from Qwen3-VL-2B-Instruct and released the weights under Apache-2.0, free for commercial use, with code in a public repository. The Q8_0 file is 1.7 GiB plus a 0.8 GiB image part, so you run it with llama.cpp on a laptop class machine and keep client scans on site. In the maker tests it posted the lowest character error rate among open commercially usable models on three of four public sets: 4.89 percent on clear newspaper, 10.17 percent on low resolution newspaper, and 12.55 percent on printed lines. It is weak on 1908 book pages at 33.00 percent, and the maker warns you to check names, numbers, and legal and medical text, crop full pages into articles first, and treat handwriting, signs, tables, and mixed Urdu and English as untested. One training set of 30,000 lines carries an MIT label but unclear sentence and font terms, so you call Waraq open weights, not fully open source. You sell one pilot batch to an Urdu newspaper archive, library, publisher, or document shop that now pays for manual transcription, at $300 to $900 with human spot checks, then per page pricing. You reach buyers by direct outreach to archives and digitization vendors, with no enterprise sales cycle for a pilot.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months.",
+   "confidence": "medium, based on the Waraq model card for the Apache-2.0 weights, file sizes, error rates, and stated limits, with quality numbers run by the maker",
+   "impacts": {
+    "Financial": "You earn $300 to $900 from one archive for a checked pilot batch. You then sell per page transcription the archive can budget.",
+    "Social": "You build bridging ties with Urdu archives and publishers. You join people keeping printed Urdu searchable.",
+    "Health": "You run transcription on your own machine in bounded batches. You keep client scans private and your schedule in your hands.",
+    "Moral": "You run open weights under a standard license and state the training data caveat plainly. You help printed Urdu stay readable for the next reader."
+   },
+   "sourced_from": "Waraq model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Hami23/waraq-urdu-ocr",
+    "label": "Waraq model card"
+   },
+   "url": "https://huggingface.co/Hami23/waraq-urdu-ocr",
+   "links": [
+    {
+     "label": "Waraq code repository",
+     "url": "https://github.com/Hamikha/waraq"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One archive pays for a pilot batch and orders per page transcription after spot checks pass.",
+    "Archives reject the error rate on their scans, and you keep Waraq as a demo while you sell a different niche."
+   ],
+   "diagnostic_evidence": "A paid pilot invoice supports the first hypothesis. Two archive trials failing spot checks on clear print support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach Urdu archives, libraries, or document shops that pay for transcription today.",
+     "test": "You send five pilot offers with one sample page transcribed and checked.",
+     "review_date": "2027-02-23"
+    }
+   ],
+   "indicators": [
+    "You run Waraq on one sample article on your machine",
+    "One archive agrees to a paid pilot batch",
+    "Spot checks pass on names and numbers"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell per page batches. Trials fail on clear print: move to Ignore for paid transcription and share your test notes instead.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Waraq is a 2B vision model fine-tuned from Qwen3-VL-2B-Instruct, released under Apache-2.0, with a 1.7 GiB Q8_0 file plus a 0.8 GiB image part for llama.cpp."
+    },
+    {
+     "type": "fact",
+     "text": "Maker tests report character error rates of 4.89 percent on clear newspaper, 10.17 percent on low resolution newspaper, 12.55 percent on printed lines, and 33.00 percent on 1908 book pages."
+    },
+    {
+     "type": "fact",
+     "text": "The maker warns users to check names, numbers, and legal and medical text, and one 30,000 line training set has unclear sentence and font terms."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach Urdu archives, libraries, or document shops that pay for transcription today."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Waraq is a 2B vision model fine-tuned from Qwen3-VL-2B-Instruct, released under Apache-2.0, with a 1.7 GiB Q8_0 file plus a 0.8 GiB image part for llama.cpp.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Waraq model card"
+    },
+    {
+     "claim": "Maker tests report character error rates of 4.89 percent on clear newspaper, 10.17 percent on low resolution newspaper, 12.55 percent on printed lines, and 33.00 percent on 1908 book pages.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Waraq model card"
+    },
+    {
+     "claim": "The maker warns users to check names, numbers, and legal and medical text, and one 30,000 line training set has unclear sentence and font terms.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Waraq model card"
+    },
+    {
+     "claim": "You can reach Urdu archives, libraries, or document shops that pay for transcription today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Waraq model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
