@@ -28607,6 +28607,105 @@
      "source_name": "analyst judgment based on the S. 5927 bill text"
     }
    ]
+  },
+  {
+   "title": "Sell overnight repo sweeps with INTELLECT-4, an MIT open weights coding model",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Prime Intellect released INTELLECT-4 with weights on Hugging Face under the MIT License, so you can sell work you do with it. The model holds 284B total parameters with 13B active, reads text only, and carries a 1M token context. The maker post-trained it from DeepSeek-V4-Flash-Base and co-trained it for Prime Agent, its open harness for long-running repo work, and published prime-rl, verifiers, and Prime Agent beside the weights. No rebuildable base training data release is stated, so this is open weights plus an open post-training stack, not fully open source. Pick it for this one job because the harness co-training fits repo-wide sweeps that fully open models on this board do not claim. Tradeoffs stay plain: self-hosting takes multi-GPU vLLM on a nightly build, so a solo builder runs paid Prime Inference instead, client code goes to that host only with client consent, and maker benchmarks are vendor-run with no independent check yet. Your customer type is small software agencies and web shops with dependency upgrades, test backfill, and repo cleanups eating senior developer time. You reach them through Upwork and direct local agency outreach with one sample sweep on a public repo. You test a price of $1,000 to $2,500 for one fixed-price overnight sweep with a human-reviewed diff and test report.",
+   "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "label": "Prime Intellect INTELLECT-4 release page"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for an overnight repo sweep.",
+   "confidence": "medium, based on the Prime Intellect release page and model card for license, size, and harness, with benchmarks vendor-run and demand untested",
+   "hypotheses": [
+    "Your sample sweep lands one agency client who pays for a reviewed diff and test report.",
+    "The diff quality, hosting consent step, or price fails the client test, or no client pays."
+   ],
+   "diagnostic_evidence": "A paid sweep after a sample on a public repo supports the first hypothesis. Failed client reviews of the diff support the second.",
+   "assumptions": [
+    {
+     "text": "You have one public repo for a sample sweep and one agency owner with a cleanup backlog.",
+     "test": "Run one sample sweep, review every diff line yourself, and show the test report before you charge.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your sample sweep diff passes its own test report",
+    "One agency pays for a fixed-price sweep",
+    "An independent INTELLECT-4 evaluation appears"
+   ],
+   "reroute_if": "Your sample passes client review: stay Exploit and sell the sweep. Your sample fails review twice: move to Ignore until an independent evaluation or a stronger release lands.",
+   "impacts": {
+    "Financial": "You earn $1,000 to $2,500 for one fixed-price overnight sweep. You sell the reviewed diff and test report, not raw model output.",
+    "Social": "You show agency owners a sweep they can inspect line by line. You build bridging ties with shops that keep cleanup backlogs.",
+    "Health": "You run the sweep overnight in planned sessions. You keep your days for review work instead of manual cleanup.",
+    "Moral": "You run MIT weights any client can download and inspect. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "Prime Intellect INTELLECT-4 release page and model card",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "INTELLECT-4 holds 284B total parameters with 13B active, reads text only, carries a 1M token context, and is released under the MIT License."
+    },
+    {
+     "type": "fact",
+     "text": "The maker post-trained INTELLECT-4 from DeepSeek-V4-Flash-Base, co-trained it for the Prime Agent harness, and published prime-rl, verifiers, and Prime Agent beside the weights."
+    },
+    {
+     "type": "fact",
+     "text": "Self-hosting INTELLECT-4 takes multi-GPU vLLM on a nightly build until the maker-stated vLLM release lands."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one public repo for a sample sweep and one agency owner with a cleanup backlog."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for an overnight repo sweep."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "INTELLECT-4 holds 284B total parameters with 13B active, reads text only, carries a 1M token context, and is released under the MIT License.",
+     "source": "A",
+     "information": "2",
+     "source_name": "INTELLECT-4 model card"
+    },
+    {
+     "claim": "The maker post-trained INTELLECT-4 from DeepSeek-V4-Flash-Base, co-trained it for the Prime Agent harness, and published prime-rl, verifiers, and Prime Agent beside the weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Prime Intellect INTELLECT-4 release page"
+    },
+    {
+     "claim": "Self-hosting INTELLECT-4 takes multi-GPU vLLM on a nightly build until the maker-stated vLLM release lands.",
+     "source": "A",
+     "information": "2",
+     "source_name": "INTELLECT-4 model card quickstart"
+    },
+    {
+     "claim": "You have one public repo for a sample sweep and one agency owner with a cleanup backlog.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for an overnight repo sweep.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the INTELLECT-4 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
