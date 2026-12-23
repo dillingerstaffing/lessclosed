@@ -446,6 +446,93 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one private triage setup on SenseNova-Decision-4B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "SenseTime released SenseNova-Decision-4B on December 23, 2026, under the Apache License 2.0. The 4 billion parameter model extends a Qwen3.5 vision language backbone and returns structured JSON instead of prose: option probabilities, true or false probabilities, scores, image boxes, and video start and end times, across text, image, or video input with up to 256K context. The card says a Q8 build expected December 24 uses just over 6 GB of video memory and runs on an RTX 3060 8GB class card. It is open weights, not fully open source, because you cannot rebuild it from published data. The card warns that a high predicted probability does not guarantee a correct answer and tells you to route uncertain calls to a reviewer, so you sell triage with human review, never autonomous decisions. You sell to small online sellers, marketplace operators, and support teams who route tickets, sort listings, or search video by hand or pay per call. You charge $500 to $2,000 to set up and test the model on their own queue, then $99 to $299 a month for support, and you start with one paid pilot scored against their past decisions.",
+   "likelihood": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
+   "confidence": "medium, based on the SenseNova-Decision-4B model card for license, outputs, and hardware, with accuracy on your client queue still unrun",
+   "impacts": {
+    "Financial": "You charge one seller or support team a setup fee after a paid pilot matches its past decisions. You keep monthly support income while the client data stays on its own machine.",
+    "Social": "You build a bridging tie with sellers and support leads who sort work by hand today. You earn referrals when the queue moves faster with a reviewer still in charge.",
+    "Health": "You run one bounded pilot in planned sittings. You stop at the pilot score instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that SenseNova-Decision-4B is open weights, not fully open source."
+   },
+   "sourced_from": "SenseNova-Decision-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+    "label": "SenseNova-Decision-4B model card"
+   },
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "links": [],
+   "hypotheses": [
+    "A small seller or support team pays for a private triage setup after SenseNova-Decision-4B matches its past decisions on a scored pilot.",
+    "Accuracy or calibration on real queues keeps SenseNova-Decision-4B a research release for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that matches past client decisions at an agreed rate supports the first hypothesis. Weak accuracy, poor calibration, or a refused pilot supports the second.",
+   "indicators": [
+    "The Q8 build runs on hardware your client can own or rent",
+    "One named seller or support team agrees to a paid pilot",
+    "Pilot calls match past decisions at the agreed rate with uncertain calls routed to a reviewer"
+   ],
+   "reroute_if": "Your pilot passes and one client signs: stay on Exploit and sell support. Accuracy misses twice: move to Ignore for this model and keep the client on a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SenseNova-Decision-4B is a 4 billion parameter multimodal decision model released December 23, 2026, under the Apache License 2.0, returning structured JSON probabilities, scores, boxes, and video times instead of prose."
+    },
+    {
+     "type": "fact",
+     "text": "The model card warns that a high predicted probability does not guarantee a correct answer and advises routing uncertain predictions to a reviewer."
+    },
+    {
+     "type": "assumption",
+     "text": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SenseNova-Decision-4B is a 4 billion parameter multimodal decision model released December 23, 2026, under the Apache License 2.0, returning structured JSON probabilities, scores, boxes, and video times instead of prose.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SenseNova-Decision-4B model card"
+    },
+    {
+     "claim": "The model card warns that a high predicted probability does not guarantee a correct answer and advises routing uncertain predictions to a reviewer.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SenseNova-Decision-4B model card"
+    },
+    {
+     "claim": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot.",
+     "test": "You score SenseNova-Decision-4B against one named client past decisions and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
    "title": "Sell one Finnish private setup on Poro-3-35B-A3B",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
