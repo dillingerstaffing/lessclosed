@@ -27574,6 +27574,210 @@
      "source_name": "Waraq model card"
     }
    ]
+  },
+  {
+   "title": "Sell offline Khmer transcription setups with Krama Khmer ASR v3, a 345M open weights model that runs on a laptop CPU",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Krama Khmer ASR v3 turns Khmer speech into Khmer text and runs offline. The maker fine-tuned 345M parameters from Google embeddinggemma-2 on 1,744 hours of Khmer speech and released the weights under Apache-2.0, free for commercial use. The INT8 ONNX file is 366 MB, so you run it on a laptop CPU with no cloud account and keep client audio on site. In maker tests it posted character error rates of 2.76 percent on DDD, 4.02 percent on NXKMER, 5.19 percent on unseen FLEURS, and 2.51 percent on unseen iAny speakers, at about 9 times realtime in its most accurate mode. It writes Khmer script only, with no English letters or digits, so spoken English comes back transliterated and a human must check names and numbers. The training corpus mixes upstream licenses and a custom set with no release stated, so you call Krama open weights, not fully open source. You sell one offline setup to a Khmer podcaster, YouTube creator, translation agency, or language school that now pays for manual transcription or sends audio to a cloud service, at $500 to $1,500 for setup or $5 to $15 per audio hour with human review. You reach buyers by direct outreach in Khmer creator and diaspora communities, with no enterprise sales cycle for a pilot.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months.",
+   "confidence": "medium, based on the Krama model card for the Apache-2.0 weights, file sizes, error rates, and stated limits, with quality numbers run by the maker",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 from one creator or agency for an offline setup. You then sell reviewed transcription by the audio hour.",
+    "Social": "You build bridging ties with Khmer creators and language schools. You join people keeping spoken Khmer searchable.",
+    "Health": "You run transcription on your own machine in bounded batches. You keep client audio private and your schedule in your hands.",
+    "Moral": "You run open weights under a standard license and state the Khmer-only limit plainly. You help spoken Khmer stay readable for the next listener."
+   },
+   "sourced_from": "Krama Khmer ASR v3 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Nukthean/krama-asr-khmer",
+    "label": "Krama model card"
+   },
+   "url": "https://huggingface.co/Nukthean/krama-asr-khmer",
+   "links": [
+    {
+     "label": "Krama code and offline web app",
+     "url": "https://github.com/NukThean/krama-asr-khmer"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One Khmer creator or agency pays for a pilot and orders reviewed transcription after spot checks pass.",
+    "Buyers reject Khmer-only output or the error rate on their audio, and you keep Krama as a demo while you sell a different niche."
+   ],
+   "diagnostic_evidence": "A paid pilot invoice supports the first hypothesis. Two buyer trials failing spot checks on clear Khmer speech support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach Khmer creators, agencies, or language schools that pay for transcription today.",
+     "test": "You send five pilot offers with one sample clip transcribed and checked.",
+     "review_date": "2027-02-23"
+    }
+   ],
+   "indicators": [
+    "You run Krama on one sample clip on your machine",
+    "One buyer agrees to a paid pilot",
+    "Spot checks pass on names and numbers"
+   ],
+   "reroute_if": "A pilot pays: stay Exploit and sell reviewed batches. Trials fail on clear speech: move to Ignore for paid transcription and share your test notes instead.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Krama Khmer ASR v3 has 345M parameters, Apache-2.0 weights, a 366 MB INT8 ONNX file, and offline CPU support."
+    },
+    {
+     "type": "fact",
+     "text": "Maker tests report character error rates of 2.76 percent on DDD, 4.02 percent on NXKMER, 5.19 percent on unseen FLEURS, and 2.51 percent on unseen iAny."
+    },
+    {
+     "type": "fact",
+     "text": "Krama writes Khmer script only, with no English letters or digits, and its training corpus mixes upstream licenses."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach Khmer creators, agencies, or language schools that pay for transcription today."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Krama Khmer ASR v3 has 345M parameters, Apache-2.0 weights, a 366 MB INT8 ONNX file, and offline CPU support.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Krama model card"
+    },
+    {
+     "claim": "Maker tests report character error rates of 2.76 percent on DDD, 4.02 percent on NXKMER, 5.19 percent on unseen FLEURS, and 2.51 percent on unseen iAny.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Krama model card"
+    },
+    {
+     "claim": "Krama writes Khmer script only, with no English letters or digits, and its training corpus mixes upstream licenses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Krama model card"
+    },
+    {
+     "claim": "You can reach Khmer creators, agencies, or language schools that pay for transcription today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Krama model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell private on-device meeting notes setups with Notesmith-4B, a 4B open weights model that runs on a phone",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Notesmith-4B turns a recording transcript into structured notes with a summary, topic sections, decisions, and action items with owners and deadlines. The maker fine-tuned a 4B model and released the weights under Apache-2.0, free for commercial use, in a 2.7 GB GGUF file and a 2.4 GB MLX file built to run on a phone. You pair it with an open speech model, so a client recording never leaves the device. In maker tests on 60 held-out recordings it kept 93.5 percent of key facts with 1.55 errors per note and 6 invented statements across 60 notes. The maker states the training data is not released, so you call Notesmith open weights, not fully open source, and you tell every buyer to check names, numbers, and dates. You sell one private setup to a solo consultant, coach, realtor, or small agency that now pays per seat for a cloud note taker or spends 20 to 30 minutes writing up each meeting, at $500 to $2,000 for setup and customization. You reach buyers by direct local outreach, with no enterprise sales cycle for one office.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by landing one paid private notes setup in the next two months.",
+   "confidence": "medium, based on the Notesmith-4B model card for the Apache-2.0 weights, file sizes, error rates, and stated limits, with quality numbers run by the maker",
+   "impacts": {
+    "Financial": "You earn $500 to $2,000 from one consultant or small firm for a private setup. You then sell support the firm can budget.",
+    "Social": "You build bridging ties with local consultants and small firms. You become the person who keeps their client calls private.",
+    "Health": "You run notes on the client device in bounded batches. You keep sensitive recordings private and your schedule in your hands.",
+    "Moral": "You run open weights under a standard license and state the training data limit plainly. You help people own the record of their own meetings."
+   },
+   "sourced_from": "Notesmith-4B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/JayKayDude/Notesmith-4B",
+    "label": "Notesmith-4B model card"
+   },
+   "url": "https://huggingface.co/JayKayDude/Notesmith-4B",
+   "links": [
+    {
+     "label": "Notesmith-4B GGUF files",
+     "url": "https://huggingface.co/JayKayDude/Notesmith-4B-GGUF"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One consultant or small firm pays for a setup and keeps using private notes after a trial week.",
+    "Buyers reject the error rate on their meetings, and you keep Notesmith as a demo while you sell a different niche."
+   ],
+   "diagnostic_evidence": "A paid setup invoice supports the first hypothesis. Two buyer trials failing checks on names, numbers, and dates support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach consultants, coaches, realtors, or small agencies that pay for cloud note takers today.",
+     "test": "You send five pilot offers with one sample transcript turned into checked notes.",
+     "review_date": "2027-02-23"
+    }
+   ],
+   "indicators": [
+    "You run Notesmith-4B on one sample transcript on your machine",
+    "One buyer agrees to a paid setup",
+    "Checks pass on names, numbers, and dates"
+   ],
+   "reroute_if": "A setup pays: stay Exploit and sell support. Trials fail on names and numbers: move to Ignore for paid notes and share your test notes instead.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Notesmith-4B is a 4B model with Apache-2.0 weights, a 2.7 GB GGUF file, and a 2.4 GB MLX file built to run on a phone."
+    },
+    {
+     "type": "fact",
+     "text": "Maker tests on 60 held-out recordings report 93.5 percent key-fact coverage, 1.55 errors per note, and 6 invented statements across 60 notes."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states the training data is not released and tells users to check names, numbers, dates, and doses."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach consultants, coaches, realtors, or small agencies that pay for cloud note takers today."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you can complete the Exploit step by landing one paid private notes setup in the next two months."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Notesmith-4B is a 4B model with Apache-2.0 weights, a 2.7 GB GGUF file, and a 2.4 GB MLX file built to run on a phone.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Notesmith-4B model card"
+    },
+    {
+     "claim": "Maker tests on 60 held-out recordings report 93.5 percent key-fact coverage, 1.55 errors per note, and 6 invented statements across 60 notes.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Notesmith-4B model card"
+    },
+    {
+     "claim": "The maker states the training data is not released and tells users to check names, numbers, dates, and doses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Notesmith-4B model card"
+    },
+    {
+     "claim": "You can reach consultants, coaches, realtors, or small agencies that pay for cloud note takers today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you can complete the Exploit step by landing one paid private notes setup in the next two months.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Notesmith-4B model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
