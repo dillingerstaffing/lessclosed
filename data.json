@@ -27995,6 +27995,302 @@
      "source_name": "TinyASR model card"
     }
    ]
+  },
+  {
+   "title": "Ask Albany to exempt open model repositories from New York Chapter 573 provenance duties before June 17, 2027",
+   "decision": "Ensure",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "Your New York lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. New York Chapter 573 covers a person who fine-tunes an open audio or visual model and gives it away free, and it covers the repositories that host those models, with no open source exemption. Please add an exemption for open model releases and the repositories that host them before June 17, 2027. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. Chapter 573 could push the sites that share those tools to remove them for New York. Please protect people who share open tools for free. Thank you."
+   },
+   "why": "New York signed S6954B as Chapter 573 on December 19, 2026. The act takes effect on the 180th day after signing, June 17, 2027, and it covers systems created or modified after that date. A provider includes a person who substantially modifies a synthetic content system made publicly available to a New York resident, regardless of compensation, so a free fine-tune of an open audio or visual model counts. A hosting platform includes an online repository that makes such a system available, and the platform must not make a system available when it knows the provider does not apply provenance data as the act requires. The text states no open source or small developer exemption, and the attorney general can seek a civil penalty of not more than $25,000 for each violation. You act through OSAIDefense and ask Albany for an exemption for open model releases and the repositories that host them before June 17, 2027.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting New York lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the New York S6954B bill text for the provider and repository definitions, the provenance duty, and the June 17, 2027 effective date",
+   "impacts": {
+    "Financial": "You help keep free open releases outside provenance build costs built for large platforms. You spend one short message now instead of legal costs later.",
+    "Social": "You build bonding ties with builders who publish open audio and visual models. You join the voices Albany hears before the June 17, 2027 start.",
+    "Health": "You make one planned contact and keep your evening. You avoid a rushed scramble if repositories start removing models.",
+    "Moral": "You defend distributing open source AI without a platform gate on free releases. You keep faith with people who give models away."
+   },
+   "sourced_from": "New York S6954B bill text, New York State Assembly",
+   "evidence": {
+    "primary": true,
+    "url": "https://nyassembly.gov/leg/?bn=S06954&term=2025&Summary=Y&Actions=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y&Text=Y",
+    "label": "New York S6954B bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-york-chapter-573",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Albany adds an exemption for open releases and repositories, and free model publishing stays open in New York.",
+    "The act starts as written, and repositories remove or geo-block open audio and visual models for New York residents."
+   ],
+   "diagnostic_evidence": "An amendment exempting open releases supports the first hypothesis. A repository notice citing Chapter 573 supports the second.",
+   "assumptions": [
+    {
+     "text": "You publish, fine-tune, or host open audio or visual models that New York residents can download.",
+     "test": "You name one open audio or visual model you publish, fine-tune, or host before you contact lawmakers.",
+     "review_date": "2027-06-17"
+    }
+   ],
+   "indicators": [
+    "A chapter amendment bill for Chapter 573 is filed",
+    "OSAIDefense adds Chapter 573 to its tracker",
+    "A model repository posts a provenance rule for New York"
+   ],
+   "reroute_if": "An exemption lands: move to Share and send the amended text to other builders. The act starts as written: stay Ensure and act through the OSAIDefense state campaign. Repositories keep hosting open models with no New York block after June 17, 2027: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "New York signed S6954B as Chapter 573 on December 19, 2026, and the act takes effect on the 180th day after signing, June 17, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Chapter 573 covers a provider who substantially modifies a synthetic content system made publicly available to a New York resident, regardless of compensation, and a hosting platform that is an online repository making such a system available."
+    },
+    {
+     "type": "fact",
+     "text": "Chapter 573 bars a hosting platform from making a system available when the platform knows the provider does not apply provenance data as the section requires, and it states no open source or small developer exemption."
+    },
+    {
+     "type": "assumption",
+     "text": "You publish, fine-tune, or host open audio or visual models that New York residents can download."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting New York lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "New York signed S6954B as Chapter 573 on December 19, 2026, and the act takes effect on the 180th day after signing, June 17, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S6954B bill text and actions, New York State Assembly"
+    },
+    {
+     "claim": "Chapter 573 covers a provider who substantially modifies a synthetic content system made publicly available to a New York resident, regardless of compensation, and a hosting platform that is an online repository making such a system available.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S6954B bill text, New York State Assembly"
+    },
+    {
+     "claim": "Chapter 573 bars a hosting platform from making a system available when the platform knows the provider does not apply provenance data as the section requires, and it states no open source or small developer exemption.",
+     "source": "A",
+     "information": "1",
+     "source_name": "New York S6954B bill text, New York State Assembly"
+    },
+    {
+     "claim": "You publish, fine-tune, or host open audio or visual models that New York residents can download.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting New York lawmakers through the OSAIDefense state campaign.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the New York S6954B bill text"
+    }
+   ]
+  },
+  {
+   "title": "Send this Ai2 Open Ecosystem internship to one enrolled research student by January 8, 2027",
+   "decision": "Share",
+   "date": "2026-12-23",
+   "capital": "Social bridging, Moral, Financial, Health",
+   "openness": "open source",
+   "why": "Ai2 seeks Research Interns for its Open Ecosystem team, working on fully open foundation models like Olmo and Molmo. Interns define and lead a research project, train and release leading models, and build open-source software for the research community. The internship lasts 12 weeks from Ai2 offices in Seattle, with flexible start dates in 2027. Pay follows enrollment at annual rates of $94,320 for undergraduates, $106,110 for masters students, and $140,000 for PhD students, so the 12 weeks pay a share of the annual rate, and the listing states no share formula. Candidates are PhD candidates or masters and undergraduate students with a strong research background, and visa sponsorship is available. Applications close January 8, 2027 at 11:00pm Pacific Time, so you pick one enrolled research student and send this call this week.",
+   "likelihood": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled research student who can apply by January 8, 2027.",
+   "confidence": "high, based on the Ai2 Open Ecosystem internship listing for the fully open model work, the 12 week term, the annual pay rates, and the January 8, 2027 close",
+   "impacts": {
+    "Financial": "You help one student gain 12 weeks of paid research work on fully open models. You keep the annual rate honest and never count it as 12 week pay.",
+    "Social": "You build a bridging tie with a student who brings open model skills back to a home campus. You join the people who route talent into open AI.",
+    "Health": "You send one short message this week. Your student gains a paid summer with a mentor and a clear project.",
+    "Moral": "You help one student create and distribute open source models in public. You widen who gets to build open AI."
+   },
+   "sourced_from": "Ai2 Open Ecosystem internship listing, Allen Institute for AI",
+   "evidence": {
+    "primary": true,
+    "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350",
+    "label": "Ai2 Open Ecosystem internship listing"
+   },
+   "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your student applies by January 8, 2027 and wins a place, then trains and releases a fully open model.",
+    "Your student misses the January 8 close or Ai2 picks other candidates, and you send the next open model call instead."
+   ],
+   "diagnostic_evidence": "An application receipt before January 8, 2027 supports the first hypothesis. A closed listing with no application supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one enrolled research student who can work from Seattle for 12 weeks in 2027.",
+     "test": "You name the student and check enrollment and Seattle availability before you send the call.",
+     "review_date": "2027-01-08"
+    }
+   ],
+   "indicators": [
+    "The listing closes on January 8, 2027",
+    "Your student sends an application receipt",
+    "Ai2 posts the next Open Ecosystem call"
+   ],
+   "reroute_if": "Your student applies: stay Share and send the next open model call when it opens. The listing closes with no application: move to Ignore for this cycle. Ai2 reopens the call: move back to Share and send it again.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 Open Ecosystem interns work on fully open foundation models like Olmo and Molmo, train and release leading models, and build open-source software for the research community."
+    },
+    {
+     "type": "fact",
+     "text": "The internship lasts 12 weeks in Seattle, pays annual rates of $94,320 for undergraduates, $106,110 for masters students, and $140,000 for PhD students, and applications close January 8, 2027 at 11:00pm Pacific Time."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one enrolled research student who can work from Seattle for 12 weeks in 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled research student who can apply by January 8, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ai2 Open Ecosystem interns work on fully open foundation models like Olmo and Molmo, train and release leading models, and build open-source software for the research community.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 Open Ecosystem internship listing"
+    },
+    {
+     "claim": "The internship lasts 12 weeks in Seattle, pays annual rates of $94,320 for undergraduates, $106,110 for masters students, and $140,000 for PhD students, and applications close January 8, 2027 at 11:00pm Pacific Time.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ai2 Open Ecosystem internship listing"
+    },
+    {
+     "claim": "You know one enrolled research student who can work from Seattle for 12 weeks in 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled research student who can apply by January 8, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ai2 Open Ecosystem internship listing"
+    }
+   ]
+  },
+  {
+   "title": "Skip the GLM-5.4 license panic: the security review gate binds only model-as-a-service operators above $1 billion",
+   "decision": "Ignore",
+   "date": "2026-12-23",
+   "capital": "Financial, Health, Social bonding, Moral",
+   "openness": "open weights",
+   "why": "Z.AI published GLM-5.4 weights under a custom GLM-5.4 License. The license grants use, copy, modify, publish, distribute, sublicense, sell, run, deploy, and fine-tune rights for the weights and the inference and training code. Clause 2 adds one gate: if you or your affiliates run a model-as-a-service business, meaning third parties control inputs, parameters, or training data through your API, and group revenue exceeds $1 billion in any consecutive 12 months, you must pass a Z.AI security review before commercial use. End-user products with the model embedded in specific features and mere request relaying sit outside that definition. This is open weights, a subset of open source, under a custom license, so you state that plainly and you never call it fully open source. For a solo builder or small business, the gate does not bind today, so you ignore the panic, keep the license text with any copy you ship, and recheck the gate before you ever sell model access at scale.",
+   "likelihood": "Very unlikely (about 10%) you can complete the Ignore step wrong by skipping GLM-5.4 today, because the license gate only binds model-as-a-service operators above $1 billion in revenue.",
+   "confidence": "high, based on the GLM-5.4 license text for the granted rights, the $1 billion model-as-a-service gate, and the embedded product carve-out",
+   "impacts": {
+    "Financial": "You keep your money and your build time for work the license clearly allows. You avoid paying for legal review you do not need at your size.",
+    "Social": "You build bonding ties with builders who read license text before they repeat a claim. You share the gate number, not the panic.",
+    "Health": "You check one license clause and keep your evening. You skip a week of worry over a gate built for billion dollar operators.",
+    "Moral": "You defend distributing open weights with the terms stated plainly. You name the custom license and never dress it as fully open source."
+   },
+   "sourced_from": "GLM-5.4 license text, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE",
+    "label": "GLM-5.4 license text"
+   },
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The gate stays at $1 billion for model-as-a-service operators, and small builders keep shipping under the granted rights.",
+    "Z.AI lowers the gate or widens the definition, and small sellers of model access face a security review."
+   ],
+   "diagnostic_evidence": "The license text holding the $1 billion gate supports the first hypothesis. A revised license with a lower gate supports the second.",
+   "assumptions": [
+    {
+     "text": "Your revenue and your affiliates revenue stay at or below $1 billion in any 12 months.",
+     "test": "You check your revenue and any affiliate revenue against the $1 billion gate before you sell model access.",
+     "review_date": "2027-06-23"
+    }
+   ],
+   "indicators": [
+    "Z.AI revises the GLM-5.4 license gate",
+    "Your model-as-a-service revenue nears $1 billion",
+    "A customer asks for the security review in writing"
+   ],
+   "reroute_if": "The gate drops toward small operators: move to Ensure and warn other builders. The gate holds: stay Ignore and keep shipping under the granted rights. You plan model access at scale: move to Exploit only after you read the current license text again.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The GLM-5.4 license grants use, copy, modify, publish, distribute, sublicense, sell, run, deploy, and fine-tune rights for the weights, parameters, configuration files, and inference and training code."
+    },
+    {
+     "type": "fact",
+     "text": "The GLM-5.4 license requires a Z.AI security review before commercial use only when the licensee or its affiliates run a model-as-a-service business and group revenue exceeds $1 billion in any consecutive 12 months."
+    },
+    {
+     "type": "fact",
+     "text": "The GLM-5.4 license carves out end-user products with model capabilities embedded in specific features and mere relaying of requests to models hosted by others."
+    },
+    {
+     "type": "assumption",
+     "text": "Your revenue and your affiliates revenue stay at or below $1 billion in any 12 months."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you can complete the Ignore step wrong by skipping GLM-5.4 today, because the license gate only binds model-as-a-service operators above $1 billion in revenue."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The GLM-5.4 license grants use, copy, modify, publish, distribute, sublicense, sell, run, deploy, and fine-tune rights for the weights, parameters, configuration files, and inference and training code.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GLM-5.4 license text, Hugging Face"
+    },
+    {
+     "claim": "The GLM-5.4 license requires a Z.AI security review before commercial use only when the licensee or its affiliates run a model-as-a-service business and group revenue exceeds $1 billion in any consecutive 12 months.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GLM-5.4 license text, Hugging Face"
+    },
+    {
+     "claim": "The GLM-5.4 license carves out end-user products with model capabilities embedded in specific features and mere relaying of requests to models hosted by others.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GLM-5.4 license text, Hugging Face"
+    },
+    {
+     "claim": "Your revenue and your affiliates revenue stay at or below $1 billion in any 12 months.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you can complete the Ignore step wrong by skipping GLM-5.4 today, because the license gate only binds model-as-a-service operators above $1 billion in revenue.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the GLM-5.4 license text"
+    }
+   ]
   }
  ],
  "capital_definitions": {
