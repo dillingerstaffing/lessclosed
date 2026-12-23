@@ -17891,6 +17891,7 @@
     "label": "Google Cloud startup program page"
    },
    "url": "https://cloud.google.com/startup",
+   "links": [],
    "question_type": "estimative",
    "hypotheses": [
     "Google accepts your startup and grants $2,000 in credits you spend on hosting.",
@@ -17987,6 +17988,7 @@
     "label": "Microsoft for Startups page"
    },
    "url": "https://startups.microsoft.com/",
+   "links": [],
    "question_type": "estimative",
    "hypotheses": [
     "Microsoft verifies your business and unlocks credits you spend on hosting.",
@@ -26959,7 +26961,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "Maincode released Matilda Quokka 1, a 39.1 billion parameter open weights reasoning model, with weights on Hugging Face under the Apache 2.0 licence. Maincode reports the highest average across 24 benchmarks in its own harness, strongest in maths, code, and tools, and no independent evaluation backs those scores yet. Quokka joins pretrained layers from two open 27B models through a custom Relay part, so stock local runners may not load it and support takes real work. Small software and research teams guard code and documents they cannot send to a hosted service, and they still pay per token for reasoning help. You test Quokka on one team workload first, then test a $1,000 to $2,500 setup price for the install, the workload test, and one month of fixes. Quokka is open weights, not fully open source, because Maincode does not publish the training data and code needed to rebuild it.",
+   "why": "Maincode released Matilda Quokka 1, a 39.1 billion parameter open weights reasoning model, with weights on Hugging Face under the Apache 2.0 licence. Maincode reports the highest average across 24 benchmarks in its own harness, strongest in maths, code, and tools, and no independent evaluation backs those scores yet. Quokka joins pretrained layers from two open 27B models through a custom Relay part, so stock local runners may not load it and support takes real work. Small software and research teams guard code and documents they cannot send to a hosted service, and they still pay per token for reasoning help. You test Quokka on one team workload first, then test a $1,000 to $2,500 setup price for the install, the workload test, and one month of fixes. You reach that team through local software meetups, your existing client list, or an Upwork listing for private model setups. Quokka is open weights, not fully open source, because Maincode does not publish the training data and code needed to rebuild it.",
    "likelihood": "Unlikely (about 30%) you land one paying private Quokka setup client this quarter, because the scores are Maincode own harness and the custom Relay part raises support risk.",
    "confidence": "low, based on the Maincode release page for license, size, and method, with no independent evaluation and local loading still unproven by you",
    "impacts": {
@@ -27039,6 +27041,122 @@
     }
    ],
    "date": "2026-12-23"
+  },
+  {
+   "title": "Build a VisionPsy2 vision agent by January 17 for 1,250 USDT",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Tether runs the VisionPsy Hackathon online on DoraHacks from January 11 to 17, 2027, and registration and submissions close January 17 at 16:00 UTC. You build with QVAC VisionPsy2-850M, a small vision model that runs on your own device and answers questions about a photo, a document, or a screenshot. You pick one track: an everyday app, a local computer use agent that reads the screen, or a LoRA fine-tune that predicts the next move in a game. You submit a public code repository with setup commands, a demo video of two minutes or less, and a results file with one hard case. Judges pay 1,250 USDT for first place, 750 USDT for second, 500 USDT for third, and 250 USDT for one Community Reach project, and you can enter and win entirely online. The money total counts the 1,250 USDT first prize only, not the 2,750 USDT pool, and Tether pays in USDT, not dollars. VisionPsy2 is open weights under Apache 2.0, not fully open source, because Tether does not publish the training data and code needed to rebuild it, and Tether steers the model toward research and educational use.",
+   "likelihood": "Likely (about 70%) you can complete the Exploit step by registering now and shipping one VisionPsy2 project before January 17, 2027.",
+   "confidence": "high, based on the DoraHacks event page for the dates, tracks, submission rules, and prize tiers, and the VisionPsy2 model page for the Apache 2.0 weights and research use note",
+   "impacts": {
+    "Financial": "Tether pays 1,250 USDT for first place. You keep a public vision demo for clients either way.",
+    "Social": "You build bridging ties with builders and judges. You join a field shipping small models in the open.",
+    "Health": "You build in one fixed week in January. You keep the work bounded by a two minute demo.",
+    "Moral": "You run and fine-tune open weights under a standard license. You state plainly that VisionPsy2 is not fully open source."
+   },
+   "sourced_from": "VisionPsy Hackathon page, DoraHacks",
+   "evidence": {
+    "primary": true,
+    "url": "https://dorahacks.io/hackathon/visionpsy",
+    "label": "VisionPsy Hackathon page"
+   },
+   "url": "https://dorahacks.io/hackathon/visionpsy",
+   "links": [
+    {
+     "label": "VisionPsy2-850M weights",
+     "url": "https://huggingface.co/qvac/VisionPsy2-850M"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your project places and wins USDT, and clients ask for the same on-device vision setup.",
+    "Your project does not place, and you keep the public repository as a demo for client work."
+   ],
+   "diagnostic_evidence": "A prize announcement naming your project supports the first hypothesis. Judging on January 18 to 19, 2027 without your project supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one VisionPsy2 project on hardware you own during the January 11 to 17 window.",
+     "test": "You register now and run the VisionPsy2 example on your machine this week.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "You register on DoraHacks",
+    "Your public repository, demo video, and results file submit by January 17, 2027",
+    "Judges announce places on January 18 to 19, 2027"
+   ],
+   "reroute_if": "You place: stay Exploit and sell on-device vision setups. You do not place: move to Share and publish your build notes and hard cases for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tether runs the VisionPsy Hackathon online on DoraHacks from January 11 to 17, 2027, and registration and submissions close January 17 at 16:00 UTC."
+    },
+    {
+     "type": "fact",
+     "text": "Judges pay 1,250 USDT for first place, 750 USDT for second, 500 USDT for third, and 250 USDT for one Community Reach project."
+    },
+    {
+     "type": "fact",
+     "text": "You submit a public code repository with setup commands, a demo video of two minutes or less, and a results file with one hard case."
+    },
+    {
+     "type": "fact",
+     "text": "VisionPsy2-850M weights carry Apache 2.0, and Tether steers the model toward research and educational use."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one VisionPsy2 project on hardware you own during the January 11 to 17 window."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Exploit step by registering now and shipping one VisionPsy2 project before January 17, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tether runs the VisionPsy Hackathon online on DoraHacks from January 11 to 17, 2027, and registration and submissions close January 17 at 16:00 UTC.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DoraHacks event page"
+    },
+    {
+     "claim": "Judges pay 1,250 USDT for first place, 750 USDT for second, 500 USDT for third, and 250 USDT for one Community Reach project.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DoraHacks event page"
+    },
+    {
+     "claim": "You submit a public code repository with setup commands, a demo video of two minutes or less, and a results file with one hard case.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DoraHacks event page"
+    },
+    {
+     "claim": "VisionPsy2-850M weights carry Apache 2.0, and Tether steers the model toward research and educational use.",
+     "source": "A",
+     "information": "2",
+     "source_name": "VisionPsy2 model page"
+    },
+    {
+     "claim": "You can build one VisionPsy2 project on hardware you own during the January 11 to 17 window.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Exploit step by registering now and shipping one VisionPsy2 project before January 17, 2027.",
+     "source": "B",
+     "information": "3",
+     "source_name": "DoraHacks event page"
+    }
+   ],
+   "money": {
+    "kind": "cash",
+    "amount_usd": 1250
+   }
   }
  ],
  "capital_definitions": {
