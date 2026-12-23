@@ -27778,6 +27778,117 @@
      "source_name": "Notesmith-4B model card"
     }
    ]
+  },
+  {
+   "title": "Build one small open model tool by January 30 for a typical $100 to $500 Lightchain reward",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Lightchain runs Build with Lightchain for anyone, solo or as a team, with builds due January 30, 2027 at 23:59 UTC. Lightchain serves open models such as gpt-oss and Qwen3, and a live model must do real work in your tool. Winning projects share a $5,500 reward pool, and Lightchain states a typical reward of $100 to $500 per winning project. The money totals count $100, the low end of that typical range. Approved builders get an API key with 1,000 LCAI in credits, and the credits have no cash value, so they are not counted. You publish new code on GitHub under MIT or a similar permissive license, you join the Lightchain Discord, and you arrange to transfer the repository to the Lightchain DAO, ideally whether or not you win. You can stay on as maintainer after the transfer. Submitting a project does not guarantee a reward, and the program may end early if its budget runs out.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted tool.",
+   "confidence": "medium, based on the Lightchain program page for the deadline, reward range, and repository transfer, with entry count unknown",
+   "impacts": {
+    "Financial": "You earn $100 to $500 if your tool wins. You keep the maintainer role and public build record.",
+    "Social": "You build bridging ties with Lightchain builders. You show one tool a named open model powers.",
+    "Health": "You build one small tool in bounded sessions. You keep the scope small enough to hand over.",
+    "Moral": "You publish code under a permissive license. You name the open model and transfer the repository as stated."
+   },
+   "sourced_from": "Lightchain program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools",
+    "label": "Lightchain program announcement"
+   },
+   "url": "https://build-with-lightchain.vercel.app/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your small tool wins a typical reward and the DAO keeps it running with you as maintainer.",
+    "Your tool wins no reward, and you keep the public build and the community ties."
+   ],
+   "diagnostic_evidence": "A reward notice from the program team supports the first hypothesis. A review close with no reward supports the second.",
+   "assumptions": [
+    {
+     "text": "You can finish one small new tool that a named open model powers before January 30, 2027.",
+     "test": "You apply with one named track, one named model, and one user who needs the tool.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "Your application is approved and your key arrives",
+    "Your tool runs a live named open model on a real input",
+    "You submit the GitHub link, demo, and job reference by January 30, 2027"
+   ],
+   "reroute_if": "You win a reward: stay Exploit and maintain the tool in public. The budget ends early or you win nothing: move to Share and publish what you built and learned.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Build with Lightchain accepts anyone, solo or as a team, with builds due January 30, 2027 at 23:59 UTC, and a live Lightchain model must do real work in the tool."
+    },
+    {
+     "type": "fact",
+     "text": "Winning projects share a $5,500 reward pool with a typical reward of $100 to $500 per winning project, and submitting does not guarantee a reward."
+    },
+    {
+     "type": "fact",
+     "text": "Builders publish new code under MIT or a similar permissive license and arrange to transfer the repository to the Lightchain DAO, ideally whether or not they win."
+    },
+    {
+     "type": "fact",
+     "text": "The 1,000 LCAI in credits have no cash value and the program may end early if its budget runs out."
+    },
+    {
+     "type": "assumption",
+     "text": "You can finish one small new tool that a named open model powers before January 30, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted tool."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Build with Lightchain accepts anyone, solo or as a team, with builds due January 30, 2027 at 23:59 UTC, and a live Lightchain model must do real work in the tool.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Lightchain program page"
+    },
+    {
+     "claim": "Winning projects share a $5,500 reward pool with a typical reward of $100 to $500 per winning project, and submitting does not guarantee a reward.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Lightchain program page"
+    },
+    {
+     "claim": "Builders publish new code under MIT or a similar permissive license and arrange to transfer the repository to the Lightchain DAO, ideally whether or not they win.",
+     "source": "B",
+     "information": "1",
+     "source_name": "Lightchain program page"
+    },
+    {
+     "claim": "The 1,000 LCAI in credits have no cash value and the program may end early if its budget runs out.",
+     "source": "B",
+     "information": "1",
+     "source_name": "Lightchain program terms"
+    },
+    {
+     "claim": "You can finish one small new tool that a named open model powers before January 30, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted tool.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Lightchain program page"
+    }
+   ],
+   "money": {
+    "kind": "cash",
+    "amount_usd": 100
+   }
   }
  ],
  "capital_definitions": {
