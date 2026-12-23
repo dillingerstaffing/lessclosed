@@ -28291,6 +28291,94 @@
      "source_name": "analyst judgment based on the GLM-5.4 license text"
     }
    ]
+  },
+  {
+   "title": "Do not build a paid driving product on ReTranDrive weights: the code is Apache, the weights are noncommercial",
+   "decision": "Ignore",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Afari Intelligent Drive and East China University of Science and Technology released the ReTranDrive Stage-3 checkpoint on December 22, 2026. The model card reports a PDMS score of 94.40 on navtest for this vision-language-action driving model. The source code carries the Apache License 2.0. The weights carry CC BY-NC-SA 4.0 for academic and non-commercial research use only, because they inherit the NAVSIM and OpenScene dataset terms. You skip the paid driving build on these weights, you study the code and the method for research, and you sell driving work only on weights you can ship.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid ReTranDrive product and picking weights you can sell.",
+   "confidence": "high, based on the ReTranDrive model card license section read on December 23, 2026",
+   "impacts": {
+    "Financial": "You keep your money and time for a driving path you can legally sell. You avoid a rebuild when a client asks for commercial terms.",
+    "Social": "You build bridging ties by warning other driving builders about the noncommercial terms. You earn trust for reading licenses before you ship.",
+    "Health": "You skip a build that could force a painful rewrite later. You keep your schedule calm and your options open.",
+    "Moral": "You defend honest open source labeling in plain words. You reward releases that truly let anyone create, use, and distribute."
+   },
+   "sourced_from": "ReTranDrive model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/AFARI-Research/ReTranDrive",
+    "label": "ReTranDrive model card"
+   },
+   "url": "https://huggingface.co/AFARI-Research/ReTranDrive",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "Afari publishes commercial terms anyone can take, and a paid product becomes clean.",
+    "The weights stay noncommercial share-alike, and paid work needs different weights."
+   ],
+   "diagnostic_evidence": "A public commercial license supports the first hypothesis. The model card still carrying CC BY-NC-SA 4.0 supports the second.",
+   "assumptions": [
+    {
+     "text": "You were tempted to sell driving work and can pick different weights for the paid path.",
+     "test": "You name one sellable driving model before you build.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Afari publishes public commercial terms for the weights",
+    "The weights move to a standard license",
+    "A fully open source driving model ships"
+   ],
+   "reroute_if": "Public commercial terms land: move to Exploit and build the product. The license stays: stay Ignore and keep ReTranDrive to research.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Afari Intelligent Drive and East China University of Science and Technology released the ReTranDrive Stage-3 checkpoint on December 22, 2026, reporting a PDMS score of 94.40 on navtest."
+    },
+    {
+     "type": "fact",
+     "text": "The ReTranDrive source code carries the Apache License 2.0, and the weights carry CC BY-NC-SA 4.0 for academic and non-commercial research use only."
+    },
+    {
+     "type": "assumption",
+     "text": "You were tempted to sell driving work and can pick different weights for the paid path."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid ReTranDrive product and picking weights you can sell."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Afari Intelligent Drive and East China University of Science and Technology released the ReTranDrive Stage-3 checkpoint on December 22, 2026, reporting a PDMS score of 94.40 on navtest.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ReTranDrive model card"
+    },
+    {
+     "claim": "The ReTranDrive source code carries the Apache License 2.0, and the weights carry CC BY-NC-SA 4.0 for academic and non-commercial research use only.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ReTranDrive model card license section"
+    },
+    {
+     "claim": "You were tempted to sell driving work and can pick different weights for the paid path.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by passing on a paid ReTranDrive product and picking weights you can sell.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ReTranDrive model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
