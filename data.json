@@ -610,7 +610,7 @@
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
-   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. You build one private Apertus 8B deployment for document translation before a client signs: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to small law offices and accounting firms that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs. You sell nothing until one named prospect signs a paid pilot. You build the smallest demo only after that signature, and you count no client revenue before it. You reach one small law office or accounting firm through local outreach and test a $2,000 to $5,000 setup price with a paid pilot before you quote monthly operations.",
+   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. You build one small private Apertus 8B demo for document translation before a client signs: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to small law offices and accounting firms that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs. You sell the full deployment only after one named prospect signs a paid pilot. You build the full deployment after that signature, and you count no client revenue before it. You reach one small law office or accounting firm through local outreach and test a $2,000 to $5,000 setup price with a paid pilot before you quote monthly operations.",
    "url": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509",
    "evidence": {
     "primary": true,
@@ -8783,7 +8783,7 @@
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month by registering and starting one agent build before January 17, 2027.",
    "confidence": "high, based on the ContextCon page on HackerEarth for the prize pool, the January 17 deadline, the team size, the Meko rule, and the public repository requirement",
    "impacts": {
-    "Financial": "You enter free and start on free Meko access.",
+    "Financial": "ContextCon pays you the $4,000 grand prize if judges pick your shared memory agent. You enter free, you start on free Meko access, and you keep a public agent you show clients.",
     "Social": "You build bridging ties with agent builders and Yugabyte judges who read your public repository. You join a global field shipping in the open.",
     "Health": "You build to one fixed January deadline instead of an open-ended side project. You keep your evenings bounded by a five minute demo.",
     "Moral": "You defend creating, using, and distributing open source AI by licensing your entry for reuse. You show an open model can carry real agent work."
@@ -11864,7 +11864,7 @@
    "likelihood": "Likely (about 70%) you can complete the Exploit step by January 12, 2027 by shipping one public open source scouting tool with a JetBrains tool in the build.",
    "confidence": "high, based on the official hackathon rules for the January 12, 2027 deadline, the $6,000 cash category prizes, and the public open source repository rule",
    "impacts": {
-    "Financial": "You save the cost of doing this work alone. You count no client revenue.",
+    "Financial": "Cloud9 and JetBrains pay you $6,000 cash if judges pick your scouting tool as one category winner. You keep a public tool coaches can hire you to extend.",
     "Social": "You build bridging ties with coaches, analysts, and open source builders. You show your work where teams already gather.",
     "Health": "You scope one small tool and protect your rest. You ship a demo, not a season long platform.",
     "Moral": "You defend creating and distributing open source AI in public. You publish the license where every reader can see it."
@@ -15005,7 +15005,7 @@
    "likelihood": "Very likely (about 90%) you can complete the Exploit step today by submitting the CloudRift AI Grant form for one open source project.",
    "confidence": "high, based on the CloudRift AI Grant page for the amount, eligibility, and review cadence, with your award untested",
    "impacts": {
-    "Financial": "You gain up to 1,000 dollars in GPU credits from CloudRift if CloudRift selects your project. You run training or benchmarks you would otherwise pay for by the hour.",
+    "Financial": "You gain $100 in GPU credits at the low end of the CloudRift range if CloudRift selects your project, and CloudRift may award up to $1,000. You run training or benchmarks you would otherwise pay for by the hour.",
     "Social": "You build bridging ties with open source maintainers and compiler builders in the grantee pool. You join the builders CloudRift names in public when you ship.",
     "Health": "You submit one short form in one sitting and wait for a dated decision. You keep your evenings free while the review runs.",
     "Moral": "You defend creating open source AI by spending credits on work anyone can inspect. You show small builders can get compute without renting a closed lab."
@@ -15554,7 +15554,7 @@
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month by registering on Zindi, finishing the free ROCm certification, and filing a first submission.",
    "confidence": "high, based on the AMD challenge page for prizes, dates, and eligibility and the Zindi rules for open source tools and copyright assignment",
    "impacts": {
-    "Financial": "You save the cost of doing this work alone. You count no client revenue.",
+    "Financial": "AMD and Zindi pay you $5,000 cash if your robot safety model takes first place. You keep the ROCm certification and a safety demo you show small robot builders.",
     "Social": "You join a worldwide field of robot safety builders on Zindi. You build a bridging tie to teams working on physical AI with open tools.",
     "Health": "You work in simulation, so you test risky robot encounters without standing beside a real robot. You finish the free certification in bounded sittings.",
     "Moral": "You build safety predictions with tools anyone can inspect. You read the copyright assignment rule before you enter, so you give only what you choose to give."
@@ -17875,7 +17875,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Google runs a Start tier that gives a young startup $2,000 in Google Cloud credits. You qualify if your startup is under two years old, you run a working product, you state a clear business model, and you plan to seek venture funding soon. You apply with a business email that matches your public website domain and a Google Cloud billing account that a user on that domain owns. You spend the credits on Google first party cloud products, and Google names deploying open weight models as a supported use, so you host a fully open source model on a virtual machine and keep the weights downloadable. The credits pay a cloud bill, not you.",
+   "why": "Google runs a Start tier that gives a young startup $2,000 in Google Cloud credits. You qualify if your startup is under two years old, you run a working product, you state a clear business model, and you plan to seek venture funding soon. You apply with a business email that matches your public website domain and a Google Cloud billing account that a user on that domain owns. You spend the credits on Google first party cloud products, and Google names deploying open weight models as a supported use, so you host a fully open source model on a virtual machine and keep the weights downloadable. The credits pay a cloud bill, not you. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application.",
    "confidence": "medium, based on the Google Cloud startup page for the amount and gates, with acceptance still at Google discretion",
    "impacts": {
@@ -17891,10 +17891,6 @@
     "label": "Google Cloud startup program page"
    },
    "url": "https://cloud.google.com/startup",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 2000
-   },
    "question_type": "estimative",
    "hypotheses": [
     "Google accepts your startup and grants $2,000 in credits you spend on hosting.",
@@ -18381,7 +18377,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The money total counts the $500 low end until Akamai names your figure.",
+   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The money total counts the $500 low end until Akamai names your figure. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
    "confidence": "medium, based on the Akamai Rise page for the range, gates, and GPU coverage, with your amount inside the range still set by Akamai",
    "impacts": {
@@ -18419,10 +18415,6 @@
    "reroute_if": "Akamai grants credits that cover your GPU run: stay Exploit and run the open model. Akamai passes or grants too little: move to Ignore for this program and use another credit program.",
    "featured": false,
    "scripts": {},
-   "money": {
-    "kind": "credits",
-    "amount_usd": 500
-   },
    "claims": [
     {
      "type": "fact",
@@ -18850,9 +18842,9 @@
    "openness": "both",
    "money": {
     "kind": "grant",
-    "amount_usd": 46200
+    "amount_usd": 30800
    },
-   "why": "Preference Model pays fellows $15,400 a month full time for 12 weeks minimum, plus up to $10,000 a month in compute, onsite in San Francisco. You must hold US work authorization, and Preference Model sponsors no new visas for the fellowship. You run experiments on small to medium open models, you train probes or use LoRA fine-tuning on small open models, and you aim to publish a paper or blog post. You apply with a project that audits one named open model and publishes your eval code, so the paid work strengthens open models anyone can rerun.",
+   "why": "Preference Model pays fellows $15,400 a month full time for 12 weeks minimum, plus up to $10,000 a month in compute, onsite in San Francisco. You must hold US work authorization, and Preference Model sponsors no new visas for the fellowship. You run experiments on small to medium open models, you train probes or use LoRA fine-tuning on small open models, and you aim to publish a paper or blog post. You apply with a project that audits one named open model and publishes your eval code, so the paid work strengthens open models anyone can rerun. The money totals count two full months at $15,400, because no primary source names how many monthly payments a 12 week fellowship makes.",
    "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
    "evidence": {
     "primary": true,
@@ -19548,7 +19540,7 @@
    },
    "date": "2026-12-17",
    "question_type": "estimative",
-   "likelihood": "Even chance (about 50%) you can submit one open weights system in Tier 1 or Tier 2 by January 5, 2027.",
+   "likelihood": "Unlikely (about 30%) you submit one tested open weights system in Tier 1 or Tier 2 by January 5, 2027 starting cold over the holidays, because a treatment report system needs testing before judges see it.",
    "confidence": "medium, based on the AI-Tx Challenge FAQ for tier rules, deadline, and prize payment, with your build time over the holidays untested",
    "grades": [
     {
@@ -19588,7 +19580,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can submit one open weights system in Tier 1 or Tier 2 by January 5, 2027.",
+     "claim": "Unlikely (about 30%) you submit one tested open weights system in Tier 1 or Tier 2 by January 5, 2027 starting cold over the holidays, because a treatment report system needs testing before judges see it.",
      "source": "A",
      "information": "3",
      "source_name": "analyst judgment based on AI-Tx Challenge FAQ"
@@ -19634,7 +19626,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can submit one open weights system in Tier 1 or Tier 2 by January 5, 2027."
+     "text": "Unlikely (about 30%) you submit one tested open weights system in Tier 1 or Tier 2 by January 5, 2027 starting cold over the holidays, because a treatment report system needs testing before judges see it."
     }
    ],
    "hypotheses": [
@@ -20231,7 +20223,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption. You qualify if you are a current NVIDIA Inception member, your startup is under five years old, and you raised between $250,000 and $10 million. The credits pay for hosted inference, not you, and Nemotron weights are open weights, a subset of open source, not 7/7 rebuildable open source. You spend the tokens evaluating one open Nemotron model on your real workload, you publish the scores, and you move the winning setup to weights you run yourself. You never resell the tokens.",
+   "why": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption. You qualify if you are a current NVIDIA Inception member, your startup is under five years old, and you raised between $250,000 and $10 million. The credits pay for hosted inference, not you, and Nemotron weights are open weights, a subset of open source, not 7/7 rebuildable open source. You spend the tokens evaluating one open Nemotron model on your real workload, you publish the scores, and you move the winning setup to weights you run yourself. You never resell the tokens. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
    "url": "https://deepinfra.com/blog/nvidia-inception-deepstart",
    "evidence": {
     "primary": true,
@@ -20323,11 +20315,7 @@
    "featured": false,
    "scripts": {},
    "links": [],
-   "question_type": "estimative",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 1000
-   }
+   "question_type": "estimative"
   },
   {
    "title": "Comment by January 26 so UK chatbot duties keep downloaded open models and model repositories outside the new duties",
@@ -21625,7 +21613,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. This card counts only the $1,000 credit, because the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one fully open model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights, data, and code yours to rebuild and redistribute. FlexAI reviews applications within 10 business days.",
+   "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. The $1,000 credit is the stated amount, and the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one fully open model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights, data, and code yours to rebuild and redistribute. FlexAI reviews applications within 10 business days. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application.",
    "confidence": "medium, based on the FlexAI Startup Program page for the credit, discounts, and eligibility bar, with acceptance still untested",
    "impacts": {
@@ -21715,11 +21703,7 @@
      "information": "3",
      "source_name": "analyst judgment based on the FlexAI Startup Program page"
     }
-   ],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 1000
-   }
+   ]
   },
   {
    "title": "Apply to Vast.ai for dollar-for-dollar GPU credit matching and train or host one fully open model",
@@ -22087,11 +22071,11 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Vesuvius Challenge offers $150,000 for the best model that detects ink directly in a 3D CT volume, with a deadline of January 10, 2027. Your method takes one crop of at most 2.5 millimeters per side and uses no segmentation or outside crop information. The organizers expect a winning method to reveal at least ten consecutive letters in at least five reserved scroll regions. Your code, model weights, and training data must reach the public under an open license by the deadline, and the prize page accepts noncommercial licenses, so you release yours under a permissive license to keep the model fully open. You start from the public checkpoints and data the rules allow, and you submit through the official form before the deadline.",
+   "why": "Vesuvius Challenge offers $150,000 for the best model that detects ink directly in a 3D CT volume, with a deadline of January 10, 2027. Your method takes one crop of at most 2.5 millimeters per side and uses no segmentation or outside crop information. The organizers expect a winning method to reveal at least ten consecutive letters in at least five reserved scroll regions. Your code, model weights, and training data must reach the public under an open license by the deadline, and the prize page accepts noncommercial licenses, so you release yours under a permissive license to keep the model fully open. You start from the public checkpoints and data the rules allow, and you submit through the official form before the deadline. You enter only if you already hold a working ink detection checkpoint and a team that can run it, because a cold start cannot plausibly reach the winning bar by January 10.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step and qualify for the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead.",
    "confidence": "medium, based on the Vesuvius Challenge prize page and announcement for the amount, the deadline, and the open release rule, with your model quality against other teams untested",
    "impacts": {
-    "Financial": "You save the cost of doing this work alone. You count no client revenue.",
+    "Financial": "Vesuvius Challenge pays you $150,000 if your open source 3D ink model wins the prize. You keep a public model and code other scroll teams can hire you to extend.",
     "Social": "You join the scroll reading community with a public model and public training data. You build bridging ties with researchers who need open model work.",
     "Health": "You train one model on public data instead of hand tracing letters for months. You work to one clear deadline and protect your sleep schedule.",
     "Moral": "You release code, weights, and training data under a permissive license for anyone to rebuild. You prove an open model can recover text a closed model cannot show its work for."
@@ -22189,7 +22173,7 @@
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if your firmware rebuilds cleanly and your transcript score reaches the shortlist.",
    "confidence": "medium, based on the Zindi FarmEdge rules page for the prize pool, the open stack rule, and the ESP32 evaluation, with your transcript score against other entrants untested",
    "impacts": {
-    "Financial": "You save the cost of doing this work alone. You count no client revenue.",
+    "Financial": "Zindi pays you $400 cash if your crop model takes the top FarmEdge prize. You keep a reproducible ESP32 firmware project small farms can hire you to adapt.",
     "Social": "You show farm and hardware teams a crop model running on a classic ESP32. You build bridging ties with teams that need open edge models.",
     "Health": "You let a small chip watch crops instead of walking fields to check every plant. You keep farm data on local hardware and protect your time.",
     "Moral": "You build with open source packages and openly available pretrained models only. You prove a fully open stack can run where a closed cloud model cannot reach."
@@ -22282,7 +22266,7 @@
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if your agent solves unfamiliar radio network problems inside the simulation budget.",
    "confidence": "medium, based on the Zindi challenge rules and organizer clarification for the prize pool and the required model, with your agent score on unseen problems untested",
    "impacts": {
-    "Financial": "You save the cost of doing this work alone. You count no client revenue.",
+    "Financial": "Zindi pays you a share of the 30,000 euro pool if your radio network agent wins a cash prize. You keep an agent built on the required open weights model that network teams can hire you to extend.",
     "Social": "You show radio network teams an agent running on an open weights model. You build bridging ties with teams that need private network optimization.",
     "Health": "You let the agent run simulation experiments instead of hand tuning network settings all night. You keep the work inside one clear simulation budget.",
     "Moral": "You build on the required open weights model with an open source stack. You prove an open model can make engineering decisions a closed model would hide."
@@ -22480,7 +22464,7 @@
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step and take a prize place by January 19, because judges rank the top 15 write-ups.",
    "confidence": "medium, based on the competition page for the prizes, the deadlines, and the MIT release rule, with your model quality against other teams untested",
    "impacts": {
-    "Financial": "You save the cost of doing this work alone. You count no client revenue.",
+    "Financial": "The sponsors pay you $20,000 if your early literacy speech model takes first place. You keep an MIT licensed model schools and reading programs can hire you to adapt.",
     "Social": "You join early literacy researchers at MIT and Florida State with a public model. You build bridging ties with teams who need open speech model work.",
     "Health": "You train on your own machine instead of sending child audio to a closed service. You work to one clear January deadline and protect your sleep schedule.",
     "Moral": "You release your winning solution under MIT for anyone to rebuild. You prove an open model can find reading risk a closed model cannot show its work for."
@@ -26570,6 +26554,105 @@
     "kind": "cash",
     "amount_usd": 100
    }
+  },
+  {
+   "title": "Sell private stem separation to indie musicians with Inworld Voice Isolator v1.5",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Inworld published Voice Isolator v1.5 on December 22, 2026. Code and weights are Apache-2.0, so you can sell work you make with it. The offline model holds 130.9M parameters and runs on CUDA, Apple silicon, or CPU, so your own machine can do the work. With the vocals policy it separates vocals and accompaniment in stereo from a finished mix. The release describes its training data without releasing it, and its internal evaluation set is not distributed, so this is open weights, not fully open source. Known limits stay on the card: vocals can lose brightness under loud drums and can drop sustained or processed notes, so you prove quality on a free 30 second sample split before you charge. Your customer type is indie musicians, remixers, and small podcast producers who need stems from a finished mix they no longer have multitracks for, a recurring pain when a collaborator, label, or sync placement asks for a vocal only or instrumental version. You reach them through Fiverr and Upwork stem separation listings, local studios, and musician communities. You test a price of $75 to $200 per track stem pack, or $250 for a local setup the client owns.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a stem pack or a local setup.",
+   "confidence": "medium, based on the model card for license, size, hardware, and limits, with demand untested",
+   "impacts": {
+    "Financial": "You earn $75 to $200 per stem pack. You earn $250 for a local setup the client owns, with no hosted per minute fee.",
+    "Social": "You show indie musicians a local stem split. You build bridging ties with musicians who need private audio work.",
+    "Health": "You split stems in one local pass. You skip hours of hand editing and keep client songs off hosted services.",
+    "Moral": "You run Apache-2.0 weights clients can inspect. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "Inworld Voice Isolator v1.5 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inworld/voice-isolator-v1.5",
+    "label": "Inworld Voice Isolator v1.5 model card"
+   },
+   "url": "https://github.com/inworld-ai/voice-isolator",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your sample split passes a client listening test and one client pays for a stem pack or setup.",
+    "The split loses too much vocal brightness on client mixes, or no client pays for it."
+   ],
+   "diagnostic_evidence": "A paid stem pack or setup after a sample split supports the first hypothesis. A failed listening test on a client mix supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one finished mix to test on and one musician who needs stems from it.",
+     "test": "Run the vocals policy on a 30 second sample and let the musician judge the split before you charge.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your sample split passes or fails a client listening test",
+    "One client pays for a stem pack or local setup",
+    "Inworld ships a new Voice Isolator release"
+   ],
+   "reroute_if": "Your sample split passes: stay Exploit and sell the stem pack. Your sample split fails on client mixes: move to Ignore until a new release fixes the sound.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Inworld published Voice Isolator v1.5 on December 22, 2026, and code and weights are Apache-2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The offline model holds 130.9M parameters, runs on CUDA, Apple silicon, or CPU, and its vocals policy separates vocals and accompaniment in stereo."
+    },
+    {
+     "type": "fact",
+     "text": "Vocals can lose brightness under loud drums and can drop sustained or processed notes, and the internal evaluation set is not distributed."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one finished mix to test on and one musician who needs stems from it."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a stem pack or a local setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Inworld published Voice Isolator v1.5 on December 22, 2026, and code and weights are Apache-2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Inworld Voice Isolator v1.5 model card"
+    },
+    {
+     "claim": "The offline model holds 130.9M parameters, runs on CUDA, Apple silicon, or CPU, and its vocals policy separates vocals and accompaniment in stereo.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Inworld Voice Isolator v1.5 model card"
+    },
+    {
+     "claim": "Vocals can lose brightness under loud drums and can drop sustained or processed notes, and the internal evaluation set is not distributed.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Inworld Voice Isolator v1.5 model card"
+    },
+    {
+     "claim": "You have one finished mix to test on and one musician who needs stems from it.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a stem pack or a local setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Voice Isolator v1.5 model card"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
