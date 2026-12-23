@@ -446,636 +446,6 @@
  ],
  "opportunities": [
   {
-   "title": "Test ZONOS3-Small on one rented 80 GB GPU before you sell tagged transcripts and dubbed samples",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "Zyphra released ZONOS3-Small under Apache License 2.0 in December 2026. The mixture of experts audio model holds 61 billion total parameters with 3.9 billion active, and one checkpoint does controllable text to speech with voice cloning, speech recognition with tagged transcripts, speech translation, and audio questions. With 8 bit experts the weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, which you rent by the hour for a pilot instead of buying. Zyphra calls this release a base checkpoint, so you test it on client audio before you sell anything. It is open weights, not fully open source, because Zyphra publishes weights and runtimes with no training data or rebuild recipe, and no fully open source model on this board does tagged multilingual recognition plus controllable speech in one checkpoint, which is the plain reason for the pick. Your customer type is small podcast and video localization studios and call quality firms that pay per minute today. You reach them through producer and studio outreach. You test a price of $750 for a paid pilot on 5 to 10 hours of their audio, one tagged transcript set plus one dubbed sample they check, then you price per finished hour with rented GPU time inside the quote. You sell finished checked work, never access by the token.",
-   "likelihood": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
-   "confidence": "medium, based on the Zyphra release page for license, tasks, and hardware, with quality on your client audio still unrun",
-   "impacts": {
-    "Financial": "You charge one studio or call quality firm for a paid pilot, then per finished hour. You keep the margin after rented GPU time, because Apache License 2.0 lets you sell work from weights you host.",
-    "Social": "You build a bridging tie with studios and firms that hold client audio they cannot send out today. You earn referrals when a tagged transcript and a dubbed sample pass their check on schedule.",
-    "Health": "You run one bounded pilot in planned sittings on rented hardware. You stop at the client review instead of processing a full archive on spec.",
-    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that ZONOS3-Small is open weights, not fully open source, and that it is a base checkpoint you tested before selling."
-   },
-   "sourced_from": "Zyphra ZONOS3-Small release page",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.zyphra.com/our-work/zonos3-small",
-    "label": "Zyphra ZONOS3-Small release page"
-   },
-   "url": "https://www.zyphra.com/our-work/zonos3-small",
-   "links": [],
-   "hypotheses": [
-    "A studio or call quality firm pays for tagged transcripts and dubbed samples after ZONOS3-Small passes review on its own audio.",
-    "Base checkpoint errors or rented GPU cost keep ZONOS3-Small a demo for your buyers."
-   ],
-   "diagnostic_evidence": "A paid pilot that passes client review supports the first hypothesis. Heavy correction time or GPU cost above the quote supports the second.",
-   "indicators": [
-    "The 8 bit weights load on one rented 80 GB GPU",
-    "One named studio or firm agrees to a paid pilot",
-    "Pilot transcripts and dubbed sample pass review inside your quoted price"
-   ],
-   "reroute_if": "Your pilot passes and one client signs: stay on Exploit and sell finished hours. Correction time eats the margin twice: move to Ignore for this checkpoint and keep the client on hand transcription.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "ZONOS3-Small is a 61 billion total, 3.9 billion active mixture of experts audio model released under Apache License 2.0 for text to speech, speech recognition with tagged transcripts, speech translation, and audio questions."
-    },
-    {
-     "type": "fact",
-     "text": "Zyphra states 8 bit expert weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, and calls this release a base checkpoint."
-    },
-    {
-     "type": "assumption",
-     "text": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "ZONOS3-Small is a 61 billion total, 3.9 billion active mixture of experts audio model released under Apache License 2.0 for text to speech, speech recognition with tagged transcripts, speech translation, and audio questions.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Zyphra ZONOS3-Small release page"
-    },
-    {
-     "claim": "Zyphra states 8 bit expert weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, and calls this release a base checkpoint.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Zyphra ZONOS3-Small release page"
-    },
-    {
-     "claim": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host.",
-     "test": "You run one named client pilot on rented hardware and ask for a signed per finished hour order before you quote a full price.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Sell private speaker labeled meeting transcripts with dots.scribe-mini",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "Dots Studio updated dots.scribe-mini on December 23, 2026, with weights under the Apache License 2.0. The 2.35B model transcribes Mandarin and English meetings and labels each turn with a speaker, start and end times, and text, in segments up to 40 minutes with 20 minutes recommended. It runs on CPU in FP32 with about 9.4 GB for the weights alone, or on a BF16 capable NVIDIA GPU, and audio stays on your machine. Speaker labels are local to one recording and do not identify people. It is open weights, not fully open source, because no training data or rebuild recipe ships with the weights, and no fully open source model on this board does speaker labeled Mandarin and English meeting transcription at this size, which is the plain reason for the pick. Your customer type is small firms and podcast or interview producers with recurring meetings they cannot upload. You reach them through local business and producer outreach. You test a price of $400 to $900 for a local setup they own, or $60 to $120 for one checked hour of meeting audio, and you start with one paid sample from their own recording.",
-   "likelihood": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings.",
-   "confidence": "medium, based on the dots.scribe-mini model card for license, hardware, and segment limits, with quality on your client recordings still unrun",
-   "impacts": {
-    "Financial": "You charge one firm or producer for a local setup or a checked hour of meeting audio. You keep the fee without per minute API bills, because the model runs on hardware you or the client own.",
-    "Social": "You build a bridging tie with firms and producers who hold meetings they cannot upload today. You earn referrals when a transcript lands on schedule with speakers named right.",
-    "Health": "You run one bounded sample recording in planned sittings. You stop at the sample review instead of transcribing a full archive on spec.",
-    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that dots.scribe-mini is open weights, not fully open source, and that speaker labels do not identify people."
-   },
-   "sourced_from": "dots.scribe-mini model card",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/dots-studio/dots.scribe-mini",
-    "label": "dots.scribe-mini model card"
-   },
-   "url": "https://huggingface.co/dots-studio/dots.scribe-mini",
-   "links": [],
-   "hypotheses": [
-    "A firm or producer pays for speaker labeled local transcripts after dots.scribe-mini passes review on its own recordings.",
-    "Speaker label drift or cleanup time keeps dots.scribe-mini a demo for your buyers."
-   ],
-   "diagnostic_evidence": "A paid sample that passes client review supports the first hypothesis. Drifting speaker labels or heavy cleanup supports the second.",
-   "indicators": [
-    "The model runs on a CPU or GPU you own",
-    "One named firm or producer agrees to a paid sample",
-    "Sample speaker labels and times pass review inside your quoted price"
-   ],
-   "reroute_if": "Your sample passes and one client signs: stay on Exploit and sell setups. Cleanup eats the margin twice: move to Ignore for this model and keep the client on hand transcription.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "dots.scribe-mini is a 2.35B Apache License 2.0 model that transcribes Mandarin and English meetings with a speaker label, start and end times, and text per turn, in segments up to 40 minutes with 20 minutes recommended."
-    },
-    {
-     "type": "fact",
-     "text": "The model card states CPU inference in FP32 needs about 9.4 GB for the weights alone, a BF16 capable NVIDIA GPU also works, and audio stays on your machine."
-    },
-    {
-     "type": "assumption",
-     "text": "A small firm or producer you can reach holds recurring English or Mandarin meetings or interviews, cannot send the audio to a cloud transcriber, and will pay for speaker labeled transcripts that stay local."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "dots.scribe-mini is a 2.35B Apache License 2.0 model that transcribes Mandarin and English meetings with a speaker label, start and end times, and text per turn, in segments up to 40 minutes with 20 minutes recommended.",
-     "source": "A",
-     "information": "2",
-     "source_name": "dots.scribe-mini model card"
-    },
-    {
-     "claim": "The model card states CPU inference in FP32 needs about 9.4 GB for the weights alone, a BF16 capable NVIDIA GPU also works, and audio stays on your machine.",
-     "source": "A",
-     "information": "2",
-     "source_name": "dots.scribe-mini model card"
-    },
-    {
-     "claim": "A small firm or producer you can reach holds recurring English or Mandarin meetings or interviews, cannot send the audio to a cloud transcriber, and will pay for speaker labeled transcripts that stay local.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "A small firm or producer you can reach holds recurring English or Mandarin meetings or interviews, cannot send the audio to a cloud transcriber, and will pay for speaker labeled transcripts that stay local.",
-     "test": "You transcribe one named client recording as a paid sample and ask for a signed setup or batch order before you quote a full price.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Sell textured 3D prop batches to indie game studios with GameAsset-Tex-4B",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "GameAsset.dev released GameAsset-Tex-4B on December 23, 2026, with model weights under the Apache License 2.0. The LoRA textures a 3D mesh from multiple views at 2K resolution inside standard ComfyUI, runs locally on any 12 GB or larger NVIDIA GPU, and peaks at 8.29 GB of video memory in FP8. The card states the base model, text conditioning, and training dataset are Apache 2.0 or CC0, and the code and training recipe are published. It is open weights, not fully open source, because the exact training run is not packaged for rebuild. You sell to indie game studios and solo 3D asset sellers who hand paint textures for props or pay per asset. You charge $300 to $900 for a batch of textured props, or $500 to set up the local ComfyUI workflow on hardware they own, and you start with one paid sample textured from their own mesh.",
-   "likelihood": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
-   "confidence": "medium, based on the GameAsset-Tex-4B model card for license, hardware, and training provenance, with quality on your client meshes still unrun",
-   "impacts": {
-    "Financial": "You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
-    "Social": "You build a bridging tie with indie developers and asset sellers who texture props by hand today. You earn referrals when a batch ships on schedule.",
-    "Health": "You run one bounded sample batch in planned sittings. You stop at the review instead of texturing a full catalog on spec.",
-    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that GameAsset-Tex-4B is open weights, not fully open source."
-   },
-   "sourced_from": "GameAsset-Tex-4B model card",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
-    "label": "GameAsset-Tex-4B model card"
-   },
-   "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
-   "links": [],
-   "hypotheses": [
-    "An indie studio pays for textured prop batches after GameAsset-Tex-4B passes review on its own meshes.",
-    "Texture quality or cleanup time keeps GameAsset-Tex-4B a demo for your buyers."
-   ],
-   "diagnostic_evidence": "A paid sample that passes studio review supports the first hypothesis. Heavy cleanup or a refused sample supports the second.",
-   "indicators": [
-    "The workflow runs on a 12 GB GPU you own or rent",
-    "One named studio or asset seller agrees to a paid sample",
-    "Sample textures pass review with cleanup time inside your quoted price"
-   ],
-   "reroute_if": "Your sample passes and one studio signs: stay on Exploit and sell batches. Cleanup eats the margin twice: move to Ignore for this model and keep the client on hand texturing.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "GameAsset-Tex-4B is an Apache License 2.0 multi-view 2K 3D mesh texturing LoRA that runs locally in ComfyUI on a 12 GB or larger NVIDIA GPU, peaking at 8.29 GB of video memory in FP8."
-    },
-    {
-     "type": "fact",
-     "text": "The model card states the base model and text conditioning are Apache 2.0 and the training dataset is CC0."
-    },
-    {
-     "type": "assumption",
-     "text": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "GameAsset-Tex-4B is an Apache License 2.0 multi-view 2K 3D mesh texturing LoRA that runs locally in ComfyUI on a 12 GB or larger NVIDIA GPU, peaking at 8.29 GB of video memory in FP8.",
-     "source": "A",
-     "information": "2",
-     "source_name": "GameAsset-Tex-4B model card"
-    },
-    {
-     "claim": "The model card states the base model and text conditioning are Apache 2.0 and the training dataset is CC0.",
-     "source": "A",
-     "information": "2",
-     "source_name": "GameAsset-Tex-4B model card"
-    },
-    {
-     "claim": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review.",
-     "test": "You texture one named studio mesh as a paid sample and ask for a signed batch order before you quote a batch price.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Sell one private triage setup on SenseNova-Decision-4B",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "SenseTime released SenseNova-Decision-4B on December 23, 2026, under the Apache License 2.0. The 4 billion parameter model extends a Qwen3.5 vision language backbone and returns structured JSON instead of prose: option probabilities, true or false probabilities, scores, image boxes, and video start and end times, across text, image, or video input with up to 256K context. The card says a Q8 build expected December 24 uses just over 6 GB of video memory and runs on an RTX 3060 8GB class card. It is open weights, not fully open source, because you cannot rebuild it from published data. The card warns that a high predicted probability does not guarantee a correct answer and tells you to route uncertain calls to a reviewer, so you sell triage with human review, never autonomous decisions. You sell to small online sellers, marketplace operators, and support teams who route tickets, sort listings, or search video by hand or pay per call. You charge $500 to $2,000 to set up and test the model on their own queue, then $99 to $299 a month for support, and you start with one paid pilot scored against their past decisions.",
-   "likelihood": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
-   "confidence": "medium, based on the SenseNova-Decision-4B model card for license, outputs, and hardware, with accuracy on your client queue still unrun",
-   "impacts": {
-    "Financial": "You charge one seller or support team a setup fee after a paid pilot matches its past decisions. You keep monthly support income while the client data stays on its own machine.",
-    "Social": "You build a bridging tie with sellers and support leads who sort work by hand today. You earn referrals when the queue moves faster with a reviewer still in charge.",
-    "Health": "You run one bounded pilot in planned sittings. You stop at the pilot score instead of supporting an unproven setup.",
-    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that SenseNova-Decision-4B is open weights, not fully open source."
-   },
-   "sourced_from": "SenseNova-Decision-4B model card",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
-    "label": "SenseNova-Decision-4B model card"
-   },
-   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
-   "links": [],
-   "hypotheses": [
-    "A small seller or support team pays for a private triage setup after SenseNova-Decision-4B matches its past decisions on a scored pilot.",
-    "Accuracy or calibration on real queues keeps SenseNova-Decision-4B a research release for your buyers."
-   ],
-   "diagnostic_evidence": "A paid pilot that matches past client decisions at an agreed rate supports the first hypothesis. Weak accuracy, poor calibration, or a refused pilot supports the second.",
-   "indicators": [
-    "The Q8 build runs on hardware your client can own or rent",
-    "One named seller or support team agrees to a paid pilot",
-    "Pilot calls match past decisions at the agreed rate with uncertain calls routed to a reviewer"
-   ],
-   "reroute_if": "Your pilot passes and one client signs: stay on Exploit and sell support. Accuracy misses twice: move to Ignore for this model and keep the client on a fully open model.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "SenseNova-Decision-4B is a 4 billion parameter multimodal decision model released December 23, 2026, under the Apache License 2.0, returning structured JSON probabilities, scores, boxes, and video times instead of prose."
-    },
-    {
-     "type": "fact",
-     "text": "The model card warns that a high predicted probability does not guarantee a correct answer and advises routing uncertain predictions to a reviewer."
-    },
-    {
-     "type": "assumption",
-     "text": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "SenseNova-Decision-4B is a 4 billion parameter multimodal decision model released December 23, 2026, under the Apache License 2.0, returning structured JSON probabilities, scores, boxes, and video times instead of prose.",
-     "source": "A",
-     "information": "2",
-     "source_name": "SenseNova-Decision-4B model card"
-    },
-    {
-     "claim": "The model card warns that a high predicted probability does not guarantee a correct answer and advises routing uncertain predictions to a reviewer.",
-     "source": "A",
-     "information": "2",
-     "source_name": "SenseNova-Decision-4B model card"
-    },
-    {
-     "claim": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot.",
-     "test": "You score SenseNova-Decision-4B against one named client past decisions and ask for a signed paid pilot before you quote a setup fee.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Sell one Finnish private setup on Poro-3-35B-A3B",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "AMD Silo AI and TurkuNLP released Poro-3-35B-A3B, a bilingual English and Finnish reasoning model with 35 billion total parameters and about 3 billion active per token, under the Apache License 2.0. The release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, plus training datasets and recipes in the playbook, so you can adapt the model and show your work. It is open weights, not fully open source, because you cannot rebuild the Qwen base model from published data. That trade earns its place only where Finnish quality is the job. The card warns that no full safety review has run and that medical, legal, and financial advice needs human oversight. You sell to Finnish firms, agencies, and software vendors whose customers write in Finnish and whose staff lose time fixing English first model output. You charge EUR 2,000 to EUR 5,000 to set up and test the model on their Finnish documents, then EUR 300 to EUR 800 a month for support. You reach buyers through Finnish business networks and agencies, and you start with one paid pilot on real support replies.",
-   "likelihood": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
-   "confidence": "medium, based on the Poro-3 model card for license, size, and limits, with quality scores measured by the release team and your client test still unrun",
-   "impacts": {
-    "Financial": "You charge one Finnish firm a setup fee after a paid pilot passes on its documents. You keep monthly support income while the firm keeps its data on its own machine.",
-    "Social": "You build a bridging tie with Finnish owners and agencies who need bilingual tools. You earn referrals when staff stop fixing English first output.",
-    "Health": "You run one bounded pilot in planned sittings. You stop at the pilot result instead of supporting an unproven setup.",
-    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that Poro-3 is open weights, not fully open source."
-   },
-   "sourced_from": "Poro-3-35B-A3B model card",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
-    "label": "Poro-3-35B-A3B model card"
-   },
-   "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
-   "links": [
-    {
-     "label": "Poro 3 playbook from AMD Silo AI",
-     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html"
-    }
-   ],
-   "hypotheses": [
-    "A Finnish firm pays for a private setup after Poro-3 handles its Finnish documents well.",
-    "Finnish quality or hardware cost keeps Poro-3 a research release for your buyers."
-   ],
-   "diagnostic_evidence": "A paid pilot with correct Finnish support replies on client documents supports the first hypothesis. Weak Finnish output or a refused pilot supports the second.",
-   "indicators": [
-    "Poro-3 runs on hardware your client can own or rent",
-    "One Finnish firm agrees to a paid pilot",
-    "Finnish replies pass staff review without heavy fixes"
-   ],
-   "reroute_if": "Your pilot passes and one firm signs: stay on Exploit and sell support. Finnish quality misses twice: move to Ignore for this model and keep the client on a fully open model.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Poro-3-35B-A3B is a bilingual English and Finnish reasoning model, 35 billion total parameters and about 3 billion active, released under the Apache License 2.0."
-    },
-    {
-     "type": "fact",
-     "text": "The Poro 3 release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, and the card warns that no full safety review has run."
-    },
-    {
-     "type": "assumption",
-     "text": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Poro-3-35B-A3B is a bilingual English and Finnish reasoning model, 35 billion total parameters and about 3 billion active, released under the Apache License 2.0.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Poro-3-35B-A3B model card"
-    },
-    {
-     "claim": "The Poro 3 release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, and the card warns that no full safety review has run.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Poro-3-35B-A3B model card"
-    },
-    {
-     "claim": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot.",
-     "test": "You show Poro-3 on one named firm Finnish documents and ask for a signed paid pilot before you quote a setup fee.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Test Pack of Pups before you sell one private assistant",
-   "decision": "Ensure",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "LoyalAI released Pack of Pups, a 35 billion parameter ternary mixture of experts model with about 3 billion parameters active per token, under the Apache License 2.0. The download is 16.05 GB and the weights take 11.6 GB, with a 4.4 GB lookup table that can stay on the SSD. The catch sits in the official path: unpacking needs about 112 GB of free disk and the card example serves the unpacked model on one H200. Small download does not yet mean small machine. LoyalAI reports keeping about 92 percent of the base model score across seven tests, with instruction following the weak spot, and scores come from the first checkpoint. It is open weights, not fully open source, because you cannot rebuild it from published data. You test the unpacked model on document questions and tool calls for one small law, accounting, or consulting firm that cannot send client material to a cloud API. You sell one fixed setup only after your test passes on hardware the firm can own or rent and one named firm agrees to a paid pilot.",
-   "likelihood": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test.",
-   "confidence": "medium, based on the Pack of Pups model card for license, size, and serving path, with benchmark scores measured by LoyalAI and your local test still unrun",
-   "impacts": {
-    "Financial": "You test one small download model before you spend client money. You charge a setup fee only after a firm signs a paid pilot.",
-    "Social": "You show a small firm a private assistant running under its control. You build a bridging tie with owners who guard client records.",
-    "Health": "You run one bounded test in planned sittings. You stop at the test result instead of supporting an unproven setup.",
-    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that Pack of Pups is open weights, not fully open source."
-   },
-   "sourced_from": "Pack of Pups model card",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
-    "label": "Pack of Pups model card"
-   },
-   "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
-   "links": [],
-   "hypotheses": [
-    "Pack of Pups passes document and tool call tests on hardware a small firm can own or rent.",
-    "The 112 GB unpack path and weak instruction following keep Pack of Pups a research model for now."
-   ],
-   "diagnostic_evidence": "A clean run with correct document answers and tool calls supports the first hypothesis. A failed unpack, slow serving, or missed instructions support the second.",
-   "indicators": [
-    "The unpack step finishes and vLLM loads the model",
-    "Pack of Pups answers your document test and calls tools correctly",
-    "One named firm agrees to a paid pilot"
-   ],
-   "reroute_if": "Your test passes and one firm signs a paid pilot: move to Exploit. The unpack path or instruction following fails twice: move to Ignore until a small machine runtime ships.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Pack of Pups is a 35 billion parameter ternary mixture of experts model under the Apache License 2.0, with a 16.05 GB download and 11.6 GB of weights."
-    },
-    {
-     "type": "fact",
-     "text": "The official Pack of Pups path unpacks to about 112 GB on disk and the card example serves on one H200 with vLLM."
-    },
-    {
-     "type": "assumption",
-     "text": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test."
-    },
-    {
-     "type": "judgment",
-     "text": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Pack of Pups is a 35 billion parameter ternary mixture of experts model under the Apache License 2.0, with a 16.05 GB download and 11.6 GB of weights.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Pack of Pups model card"
-    },
-    {
-     "claim": "The official Pack of Pups path unpacks to about 112 GB on disk and the card example serves on one H200 with vLLM.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Pack of Pups model card"
-    },
-    {
-     "claim": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test.",
-     "test": "You show the local test to one named firm and ask for a signed paid pilot before you quote a setup fee.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Test NVIDIA Dory2.0 4B locally at two loops before you sell one private reasoning setup",
-   "decision": "Ensure",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license. NVIDIA says the model is ready for commercial use and supports English only. One checkpoint runs one to four loops, so you set cheap requests to one loop and hard requests to two or four loops without switching models. That loop trade is why this open weights model earns a test beside a fully open model, not instead of one. NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness. Runtime support still sits in review branches for vLLM and llama.cpp, so you build the pinned llama.cpp branch and run the GGUF checkpoint on your own machine first. You test it on private document questions and code help for a small firm that cannot send records out. You sell one fixed setup only after your test passes and one named firm agrees to a paid pilot.",
-   "likelihood": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions.",
-   "confidence": "medium, based on the NVIDIA model card for license, formats, and runtime status, with benchmark scores measured by NVIDIA and your local test still unrun",
-   "impacts": {
-    "Financial": "You test one small model before you spend client money. You charge a fixed setup fee only after a firm signs a paid pilot.",
-    "Social": "You show a small firm a private setup running on its own machine. You build a bridging tie with owners who guard their records.",
-    "Health": "You run one bounded local test in planned sittings. You stop at the test result instead of supporting an unproven setup.",
-    "Moral": "You exercise your right to run and sell work on open weights you can inspect. You state plainly that Dory2.0 is open weights, not fully open source."
-   },
-   "sourced_from": "NVIDIA Dory2.0 model card",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-    "label": "NVIDIA Dory2.0 model card"
-   },
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "links": [
-    {
-     "label": "NVIDIA Dory2.0 research page",
-     "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
-    }
-   ],
-   "hypotheses": [
-    "The pinned runtime branch runs Dory2.0 well enough that a small firm pays for a private setup.",
-    "Runtime friction or weak answers on real documents keep Dory2.0 a research model for now."
-   ],
-   "diagnostic_evidence": "A clean local run at two loops with correct answers on your document test supports the first hypothesis. A failed build or wrong answers on that test supports the second.",
-   "indicators": [
-    "The pinned llama.cpp branch builds and loads the GGUF checkpoint",
-    "Dory2.0 answers your document test at two loops",
-    "One named firm agrees to a paid pilot",
-    "vLLM or llama.cpp ships Dory2.0 support in a release"
-   ],
-   "reroute_if": "Your local test passes and one firm signs a paid pilot: move to Exploit. The branch build fails or answers miss your test twice: move to Ignore until a runtime release ships.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license, ready for commercial use, English only."
-    },
-    {
-     "type": "fact",
-     "text": "One Dory2.0 checkpoint runs one to four loops, and NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness."
-    },
-    {
-     "type": "fact",
-     "text": "Dory2.0 runtime support still sits in review branches for vLLM and llama.cpp, not in a release."
-    },
-    {
-     "type": "assumption",
-     "text": "A small firm near you cannot send records out and will pay for a private setup that passes a document test."
-    },
-    {
-     "type": "judgment",
-     "text": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license, ready for commercial use, English only.",
-     "source": "A",
-     "information": "2",
-     "source_name": "NVIDIA Dory2.0 model card"
-    },
-    {
-     "claim": "One Dory2.0 checkpoint runs one to four loops, and NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness.",
-     "source": "A",
-     "information": "3",
-     "source_name": "NVIDIA Dory2.0 model card, scores measured by NVIDIA"
-    },
-    {
-     "claim": "Dory2.0 runtime support still sits in review branches for vLLM and llama.cpp, not in a release.",
-     "source": "A",
-     "information": "2",
-     "source_name": "NVIDIA Dory2.0 model card"
-    },
-    {
-     "claim": "A small firm near you cannot send records out and will pay for a private setup that passes a document test.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "assumptions": [
-    {
-     "text": "A small firm near you cannot send records out and will pay for a private setup that passes a document test.",
-     "test": "You show the local test to one named firm and ask for a signed paid pilot before you quote a setup fee.",
-     "review_date": "2027-01-23"
-    }
-   ],
-   "date": "2026-12-23"
-  },
-  {
    "title": "Oppose registration for covered model downloads (TRACE Act, H.R. 11301)",
    "decision": "Ensure",
    "capital": "Moral, Financial, Social bonding",
@@ -1240,7 +610,7 @@
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
    "decision": "Ensure",
    "capital": "Financial, Moral, Social bridging",
-   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. You build one private Apertus 8B deployment for document translation before a client signs: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to law offices, clinics, and local authorities that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs. You sell nothing until one named prospect signs a paid pilot. You build the smallest demo only after that signature, and you count no client revenue before it.",
+   "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. You build one private Apertus 8B deployment for document translation before a client signs: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to small law offices and accounting firms that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs. You sell nothing until one named prospect signs a paid pilot. You build the smallest demo only after that signature, and you count no client revenue before it. You reach one small law office or accounting firm through local outreach and test a $2,000 to $5,000 setup price with a paid pilot before you quote monthly operations.",
    "url": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509",
    "evidence": {
     "primary": true,
@@ -1303,7 +673,7 @@
    ],
    "reroute_if": "A client signs by 2027-03-01: move to Exploit. No reachable client after the reference build by 2027-03-01: move to Ignore. A first meeting or a published reference deployment: stay Ensure and ask for a paid pilot. The build or the 8B quality test fails by 2027-03-01: stay Ensure with a smaller scope, or move to Ignore if no smaller scope passes your test. A meeting but no signed paid pilot by 2027-03-01: move to Ignore.",
    "impacts": {
-    "Financial": "You own a demo you can show in one meeting. You earn deployment and setup fees when your first client that cannot send documents out signs, and operations fees each month after.",
+    "Financial": "You earn a $2,000 to $5,000 setup fee when one small firm signs a paid pilot for a deployment inside its own walls. You keep monthly operations fees after the pilot passes.",
     "Social": "You meet owners at law offices, clinics, and local authorities while you show the demo. Each owner who takes a meeting gives you a bridging contact in a new buyer group.",
     "Health": "You test the demo before the client meeting. You sleep the night before instead of fixing the demo at midnight.",
     "Moral": "You leave buyers with a 7/7 rebuildable model inside their own walls. You defend distribution by giving buyers control, not only access."
@@ -2180,7 +1550,7 @@
    "title": "Apply to the Research Software Catalyst Fund for up to $50,000, proposals due December 31",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "The Research Software Catalyst Fund pays exploratory grants up to $50,000 for three to six months of work. You apply as an individual, not as a company, because the fund bars LLCs and other for-profit organisations. You propose a verification tool for fully open models, such as a checker that traces one 7/7 release through its data, code, and checkpoints. The fund names agentic verification tools as a fit and requires an open license on the output. You write five plain pages and you submit them by December 31, 2026. Your checker shows which files exist and match. It does not retrain the model.",
+   "why": "The Research Software Catalyst Fund pays exploratory grants up to $50,000 for three to six months of work. You apply as an individual, not as a company, because the fund bars LLCs and other for-profit organisations. You propose a verification tool for fully open models, such as a checker that traces one 7/7 release through its data, code, and checkpoints. The fund names agentic verification tools as a fit and requires an open license on the output. You write five plain pages and you submit them by December 31, 2026. Your checker shows which files exist and match. It does not retrain the model. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://researchsoftwarecatalyst.fund/apply/",
    "evidence": {
     "primary": true,
@@ -2301,11 +1671,7 @@
    },
    "sourced_from": "Research Software Catalyst Fund apply and what-we-fund pages",
    "openness": "open source",
-   "links": [],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 50000
-   }
+   "links": []
   },
   {
    "title": "Spot audit one fully open model end to end, then share the check",
@@ -3164,7 +2530,7 @@
    "decision": "Exploit",
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Moral",
-   "why": "Templar offers up to $20,000 in compute credits, not cash, plus early access to Templar Training and team support for closely aligned projects. Independent researchers and small teams can apply, and you need no university affiliation. Templar reviews proposals on a rolling basis until January 15, 2027. One listed area is tools of freedom: tools for open, private, and censorship-resistant access to AI. You propose training, auditing, or reproducing a fully open source AI model at 7/7, rebuildable by the people who use it, and you publish your code and findings openly, including a negative result. Credits cover H100 and A100 rentals and serverless endpoints for the funded project, and usage and expiry terms come with each award. Awardees and their projects are listed publicly.",
+   "why": "Templar offers up to $20,000 in compute credits, not cash, plus early access to Templar Training and team support for closely aligned projects. Independent researchers and small teams can apply, and you need no university affiliation. Templar reviews proposals on a rolling basis until January 15, 2027. One listed area is tools of freedom: tools for open, private, and censorship-resistant access to AI. You propose training, auditing, or reproducing a fully open source AI model at 7/7, rebuildable by the people who use it, and you publish your code and findings openly, including a negative result. Credits cover H100 and A100 rentals and serverless endpoints for the funded project, and usage and expiry terms come with each award. Awardees and their projects are listed publicly. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Even chance (about 50%) you can submit a fitting proposal by January 15, 2027.",
    "confidence": "low, based on the Templar Community Grants page for the amount, areas, and deadline, with your proposal untested",
    "impacts": {
@@ -3274,11 +2640,7 @@
     "Templar lists awardees after January 15, 2027"
    ],
    "reroute_if": "Applications close on January 15, 2027 with no submission from you: move to Ignore for this round. Templar selects you: stay Exploit and publish your code and findings openly. Templar passes on your proposal: move to Share and send the next call to a fitting builder. No award and no pass by 2027-03-01: move to Share and send the next call to a fitting builder. Early access with no credits: move to Share and send the next call to a fitting builder.",
-   "openness": "open source",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 20000
-   }
+   "openness": "open source"
   },
   {
    "title": "Apply by January 8 for a $100,000 RJI fellowship to build open source AI for newsrooms",
@@ -3989,7 +3351,7 @@
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
    "openness": "open source",
-   "why": "The U.S. National Science Foundation runs PESOSE, a program that funds ecosystems around existing open-source products, including machine learning models and AI tools. Track 1 pays up to $300,000 to scope and plan an ecosystem. Tracks 2 and 3 pay up to $1,500,000 each to expand an ecosystem or improve its safety, security, and privacy. Full proposals are due March 2, 2027. U.S. small businesses with strong research or engineering capability may submit, and Track 1 and Track 2 winners must join mandatory I-Corps for PESOSE activities. You propose an ecosystem around a fully open 7/7 model or tool, such as Olmo 3 or Apertus, so anyone can rebuild what you build. You never make a 6/7 open weights model the pick. You propose the ecosystem around one named fully open model, such as Olmo 3 or Apertus, covering its training data, training code, and distribution.",
+   "why": "The U.S. National Science Foundation runs PESOSE, a program that funds ecosystems around existing open-source products, including machine learning models and AI tools. Track 1 pays up to $300,000 to scope and plan an ecosystem. Tracks 2 and 3 pay up to $1,500,000 each to expand an ecosystem or improve its safety, security, and privacy. Full proposals are due March 2, 2027. U.S. small businesses with strong research or engineering capability may submit, and Track 1 and Track 2 winners must join mandatory I-Corps for PESOSE activities. You propose an ecosystem around a fully open 7/7 model or tool, such as Olmo 3 or Apertus, so anyone can rebuild what you build. You never make a 6/7 open weights model the pick. You propose the ecosystem around one named fully open model, such as Olmo 3 or Apertus, covering its training data, training code, and distribution. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
    "evidence": {
     "primary": true,
@@ -4089,11 +3451,7 @@
     "Moral": "If NSF selects you, you build governance around a fully open 7/7 model. You defend creating, using, and distributing open source AI."
    },
    "sourced_from": "NSF PESOSE solicitation NSF 26-506",
-   "links": [],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 300000
-   }
+   "links": []
   },
   {
    "title": "Oppose the AI Safety Commission Act (H.R. 11453) before it burdens open developers",
@@ -4641,7 +3999,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Inference.net offers up to $10,000 in free compute resources, not cash, to developers and researchers building open-source AI projects. Inference.net reviews and awards grants on a rolling basis, with no fixed application deadline. Eligible work includes novel LLM applications, inference performance optimization, and developer tools. You submit the application form on the grants page and propose a fully open source AI project at 7/7, rebuildable by the people who use it, with your code published openly. The page states no license requirement, decision timeline, or credit expiry, so you ask for those terms in your application. You spend the compute training, fine-tuning, or hosting one named fully open model, and you publish the result.",
+   "why": "Inference.net offers up to $10,000 in free compute resources, not cash, to developers and researchers building open-source AI projects. Inference.net reviews and awards grants on a rolling basis, with no fixed application deadline. Eligible work includes novel LLM applications, inference performance optimization, and developer tools. You submit the application form on the grants page and propose a fully open source AI project at 7/7, rebuildable by the people who use it, with your code published openly. The page states no license requirement, decision timeline, or credit expiry, so you ask for those terms in your application. You spend the compute training, fine-tuning, or hosting one named fully open model, and you publish the result. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Even chance (about 50%) you can submit a fitting application this week with a public repository and a clear compute plan.",
    "confidence": "low, based on the Inference.net grants page for the amount, eligible work, and rolling review, with your project fit and award terms still untested",
    "impacts": {
@@ -4730,11 +4088,7 @@
     "Inference.net replies to your application",
     "Inference.net lists new grant recipients"
    ],
-   "reroute_if": "Inference.net selects you: stay Exploit and publish your code openly. Inference.net passes: move to Share and send this grant to a fitting builder. No reply by 2027-02-16: move to Share and send this grant to a fitting builder.",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 10000
-   }
+   "reroute_if": "Inference.net selects you: stay Exploit and publish your code openly. Inference.net passes: move to Share and send this grant to a fitting builder. No reply by 2027-02-16: move to Share and send this grant to a fitting builder."
   },
   {
    "title": "Oppose the Independent AI Examiner Act unless it protects open model releases",
@@ -8418,7 +7772,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Together AI runs a selection-based Startup Accelerator for AI startups. The Build tier covers startups that raised up to $5M and gives up to $15,000 in free platform credits plus 3 hours of forward deployed engineering time. Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters. The credits pay the training bill while the model stays yours to distribute.",
+   "why": "Together AI runs a selection-based Startup Accelerator for AI startups. The Build tier covers startups that raised up to $5M and gives up to $15,000 in free platform credits plus 3 hours of forward deployed engineering time. Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters. The credits pay the training bill while the model stays yours to distribute. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Likely (about 70%) you can submit a complete application this week with one fine-tuning plan for a fully open model.",
    "confidence": "high, based on the Together AI Startup Accelerator page for the Build tier limit, the credit amount, and the covered services",
    "impacts": {
@@ -8517,11 +7871,7 @@
      "information": "3",
      "source_name": "analyst judgment based on Together AI Startup Accelerator page"
     }
-   ],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 15000
-   }
+   ]
   },
   {
    "title": "Apply by January 8 for a Berkman Klein fellowship, up to $75,000 residential or $10,000 practitioner track, with a public open output",
@@ -10119,7 +9469,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Anthropic pays fellows a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months of full-time research. Fellows primarily use external infrastructure such as open source models and public APIs, and the goal is a public output such as a paper. Anthropic runs multiple cohorts a year and reviews applications on a rolling basis, though the January cohort cutoff passed on October 30 and no next start date is stated. You need Python fluency and work authorization in the US, UK, or Canada, and no PhD is required. You apply now and pitch a project you run on open source models and publish in public. Your pitch names one fully open model, uses no closed API, and publishes the model artifacts or the evaluation code and data. No open cohort date is published today. You join the waitlist and you count no pay until Anthropic names a cohort and selects you. No cohort is open today, so this card counts no pay in the money totals.",
+   "why": "Anthropic pays fellows a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months of full-time research. Fellows primarily use external infrastructure such as open source models and public APIs, and the goal is a public output such as a paper. Anthropic runs multiple cohorts a year and reviews applications on a rolling basis, though the January cohort cutoff passed on October 30 and no next start date is stated. You need Python fluency and work authorization in the US, UK, or Canada, and no PhD is required. You apply now and pitch a project you run on open source models and publish in public. Your pitch names one fully open model, uses no closed API, and publishes the model artifacts or the evaluation code and data. No next cohort date is published today, so the rolling application is the waitlist for that cohort. You count no pay until Anthropic names a cohort and selects you, and this card counts no pay in the money totals.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by submitting a rolling Anthropic Fellows application built on open source models.",
    "confidence": "medium, based on the Anthropic Fellows posting for the stipend, compute funding, rolling review, and public output goal",
    "impacts": {
@@ -11499,7 +10849,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "BlueDot Impact funds up to $20,000 for time and resources on AI safety or biosecurity, from exploring a direction to carrying out a concrete project. BlueDot says applying takes about 15 minutes, decisions average 5 days, and it pays one lump sum after checks. Open source release is not a stated program rule, so your proposal carries that commitment: you name one audit tool anyone can run on a fully open model, you ship it under a standard open source license, and you publish the checks so other people can repeat them. A tool people can inspect and rerun makes an open model safer to trust than a black box, with no permission step for the next builder.",
+   "why": "BlueDot Impact funds up to $20,000 for time and resources on AI safety or biosecurity, from exploring a direction to carrying out a concrete project. BlueDot says applying takes about 15 minutes, decisions average 5 days, and it pays one lump sum after checks. Open source release is not a stated program rule, so your proposal carries that commitment: you name one audit tool anyone can run on a fully open model, you ship it under a standard open source license, and you publish the checks so other people can repeat them. A tool people can inspect and rerun makes an open model safer to trust than a black box, with no permission step for the next builder. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Likely (about 70%) you can send a complete BlueDot Rapid Grant application this month for one open source AI audit tool.",
    "confidence": "medium, based on the BlueDot Rapid Grants page for the amount, the rolling application, and the decision timing, with your project fit still to test",
    "impacts": {
@@ -11603,11 +10953,7 @@
      "information": "3",
      "source_name": "BlueDot Rapid Grants page"
     }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 20000
-   }
+   ]
   },
   {
    "title": "Do not build a paid on-device voice product on Phonon small weights: the downloads are tiny, the weights are noncommercial",
@@ -14359,7 +13705,7 @@
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Moral",
-   "why": "MassRobotics runs the Physical AI Fellowship with AWS and NVIDIA Inception. MassRobotics opened applications on November 30, 2026. You apply by January 29, 2027. The virtual program runs April 5 to June 8, 2027. MassRobotics invites robotics and physical AI startups from around the world. Selected companies get hands-on guidance from AWS scientists and solutions architects. Selected companies get access to the AWS AI stack and NVIDIA robotics software. Selected companies get one-to-one mentoring from NVIDIA experts. Fellows are eligible for up to $200,000 in AWS credits, not cash. You build your robot product on fully open source models you can rebuild and ship. You keep the product and the customer relationship after the program ends. You apply with one named fully open robotics model, and you spend the AWS credits training and serving that model.",
+   "why": "MassRobotics runs the Physical AI Fellowship with AWS and NVIDIA Inception. MassRobotics opened applications on November 30, 2026. You apply by January 29, 2027. The virtual program runs April 5 to June 8, 2027. MassRobotics invites robotics and physical AI startups from around the world. Selected companies get hands-on guidance from AWS scientists and solutions architects. Selected companies get access to the AWS AI stack and NVIDIA robotics software. Selected companies get one-to-one mentoring from NVIDIA experts. Fellows are eligible for up to $200,000 in AWS credits, not cash. You build your robot product on fully open source models you can rebuild and ship. You keep the product and the customer relationship after the program ends. You apply with one named fully open robotics model, and you spend the AWS credits training and serving that model. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step if the MassRobotics fellowship selects your startup for its small cohort, even though you can submit by January 29.",
    "confidence": "medium, based on the MassRobotics fellowship announcement for the partners, dates, mentoring, and credit amount, with selection odds unpublished",
    "impacts": {
@@ -14457,11 +13803,7 @@
     "MassRobotics announces the Spring 2027 cohort"
    ],
    "reroute_if": "Applications close on January 29, 2027 with no submission from you: move to Ignore for this cohort. MassRobotics selects you: stay Exploit and build on fully open source models. MassRobotics passes on your startup: move to Share and send the next cohort call to a fitting robotics team.",
-   "openness": "open source",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 200000
-   }
+   "openness": "open source"
   },
   {
    "links": [
@@ -14889,7 +14231,7 @@
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Moral",
-   "why": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page. Koyeb sells GPU instances for inference endpoints and fine-tuning. You apply for the credits and deploy a fully open source model you can rebuild and keep. You serve customers from Koyeb GPUs while the credits last. You keep the model, the code, and the customer relationship when the credits end. Credits are not cash paid to you.",
+   "why": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page. Koyeb sells GPU instances for inference endpoints and fine-tuning. You apply for the credits and deploy a fully open source model you can rebuild and keep. You serve customers from Koyeb GPUs while the credits last. You keep the model, the code, and the customer relationship when the credits end. Credits are not cash paid to you. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this week by applying for Koyeb credits for a startup that fits the early stage offer.",
    "confidence": "medium, based on the Koyeb pricing page for the $30,000 credit offer and GPU inference use, with selection terms unpublished on that page",
    "impacts": {
@@ -14977,11 +14319,7 @@
     "Koyeb changes the credit amount on its pricing page"
    ],
    "reroute_if": "Koyeb rejects your startup: move to Share and send the offer to a fitting founder. Koyeb grants credits: stay Exploit and deploy a fully open source model. Koyeb ends the offer: move to Ignore.",
-   "openness": "open source",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 30000
-   }
+   "openness": "open source"
   },
   {
    "title": "Apply by January 3 for the SAIGE fellowship: 3,000 euros a month to build open evaluations for open models",
@@ -18742,7 +18080,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Microsoft runs a startup program that gives early stage software founders Azure credits. You join from the idea or product stage, and you unlock up to $5,000 in credits after Microsoft verifies your business. You can unlock more credits over time as your product adopts more Azure services, and Microsoft names virtual machines and Azure Machine Learning as eligible services, so you host a fully open source model on a credited machine and keep the weights downloadable. The credits pay a cloud bill, not you.",
+   "why": "Microsoft runs a startup program that gives early stage software founders Azure credits. You join from the idea or product stage, and you unlock up to $5,000 in credits after Microsoft verifies your business. You can unlock more credits over time as your product adopts more Azure services, and Microsoft names virtual machines and Azure Machine Learning as eligible services, so you host a fully open source model on a credited machine and keep the weights downloadable. The credits pay a cloud bill, not you. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits.",
    "confidence": "medium, based on the Microsoft for Startups page for the amounts and gates, with your unlocked amount still set by verification and usage",
    "impacts": {
@@ -18758,10 +18096,6 @@
     "label": "Microsoft for Startups page"
    },
    "url": "https://startups.microsoft.com/",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 5000
-   },
    "question_type": "estimative",
    "hypotheses": [
     "Microsoft verifies your business and unlocks credits you spend on hosting.",
@@ -20198,7 +19532,7 @@
    "title": "Apply on a rolling basis for up to $20,000 in Modal credits to post-train a biological foundation model and publish its weights",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "Modal announced its Life Sciences Grant Program on December 15, 2026. Researchers in academia and industry can receive up to $20,000 per project in Modal credits, not cash. Modal names biological foundation model post-training as a priority. Supported work must plan to contribute to open science through source code, publishing model weights, or public manuscripts. You commit in your application to publishing the post-trained weights, so the credits train an open weights model instead of a closed one. The announcement states no deadline, so you apply on a rolling basis.",
+   "why": "Modal announced its Life Sciences Grant Program on December 15, 2026. Researchers in academia and industry can receive up to $20,000 per project in Modal credits, not cash. Modal names biological foundation model post-training as a priority. Supported work must plan to contribute to open science through source code, publishing model weights, or public manuscripts. You commit in your application to publishing the post-trained weights, so the credits train an open weights model instead of a closed one. The announcement states no deadline, so you apply on a rolling basis. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://modal.com/academics",
    "evidence": {
     "primary": true,
@@ -20304,11 +19638,7 @@
    ],
    "diagnostic_evidence": "A credit award supports the first hypothesis. A rejection, an affiliation requirement you cannot meet, or silence 30 days after submission supports the second. Receipt confirmation alone keeps the card at Exploit while you wait.",
    "openness": "open weights",
-   "links": [],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 20000
-   }
+   "links": []
   },
   {
    "title": "Enter the AI-Tx Challenge by January 5 in an open weights tier for a share of $12,500 cash from Harvard",
@@ -26526,6 +25856,723 @@
      "source_name": "analyst judgment based on GLR v4 model card"
     }
    ]
+  },
+  {
+   "title": "Test NVIDIA Dory2.0 4B locally at two loops before you sell one private reasoning setup",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license. NVIDIA says the model is ready for commercial use and supports English only. One checkpoint runs one to four loops, so you set cheap requests to one loop and hard requests to two or four loops without switching models. That loop trade is why this open weights model earns a test beside a fully open model, not instead of one. NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness. Runtime support still sits in review branches for vLLM and llama.cpp, so you build the pinned llama.cpp branch and run the GGUF checkpoint on your own machine first. You test it on private document questions and code help for a small firm that cannot send records out. You sell one fixed setup only after your test passes and one named firm agrees to a paid pilot. You reach one small firm that cannot send records out through local outreach or Upwork and test a $1,000 to $2,500 setup price only after the pinned runtime passes on that firm own questions.",
+   "likelihood": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions.",
+   "confidence": "medium, based on the NVIDIA model card for license, formats, and runtime status, with benchmark scores measured by NVIDIA and your local test still unrun",
+   "impacts": {
+    "Financial": "You test one small model before you spend client money. You charge a $1,000 to $2,500 setup fee only after one firm signs a paid pilot.",
+    "Social": "You show a small firm a private setup running on its own machine. You build a bridging tie with owners who guard their records.",
+    "Health": "You run one bounded local test in planned sittings. You stop at the test result instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run and sell work on open weights you can inspect. You state plainly that Dory2.0 is open weights, not fully open source."
+   },
+   "sourced_from": "NVIDIA Dory2.0 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "label": "NVIDIA Dory2.0 model card"
+   },
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "links": [
+    {
+     "label": "NVIDIA Dory2.0 research page",
+     "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+    }
+   ],
+   "hypotheses": [
+    "The pinned runtime branch runs Dory2.0 well enough that a small firm pays for a private setup.",
+    "Runtime friction or weak answers on real documents keep Dory2.0 a research model for now."
+   ],
+   "diagnostic_evidence": "A clean local run at two loops with correct answers on your document test supports the first hypothesis. A failed build or wrong answers on that test supports the second.",
+   "indicators": [
+    "The pinned llama.cpp branch builds and loads the GGUF checkpoint",
+    "Dory2.0 answers your document test at two loops",
+    "One named firm agrees to a paid pilot",
+    "vLLM or llama.cpp ships Dory2.0 support in a release"
+   ],
+   "reroute_if": "Your local test passes and one firm signs a paid pilot: move to Exploit. The branch build fails or answers miss your test twice: move to Ignore until a runtime release ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license, ready for commercial use, English only."
+    },
+    {
+     "type": "fact",
+     "text": "One Dory2.0 checkpoint runs one to four loops, and NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness."
+    },
+    {
+     "type": "fact",
+     "text": "Dory2.0 runtime support still sits in review branches for vLLM and llama.cpp, not in a release."
+    },
+    {
+     "type": "assumption",
+     "text": "A small firm near you cannot send records out and will pay for a private setup that passes a document test."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license, ready for commercial use, English only.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Dory2.0 model card"
+    },
+    {
+     "claim": "One Dory2.0 checkpoint runs one to four loops, and NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness.",
+     "source": "A",
+     "information": "3",
+     "source_name": "NVIDIA Dory2.0 model card, scores measured by NVIDIA"
+    },
+    {
+     "claim": "Dory2.0 runtime support still sits in review branches for vLLM and llama.cpp, not in a release.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Dory2.0 model card"
+    },
+    {
+     "claim": "A small firm near you cannot send records out and will pay for a private setup that passes a document test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small firm near you cannot send records out and will pay for a private setup that passes a document test.",
+     "test": "You show the local test to one named firm and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Test Pack of Pups before you sell one private assistant",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "LoyalAI released Pack of Pups, a 35 billion parameter ternary mixture of experts model with about 3 billion parameters active per token, under the Apache License 2.0. The download is 16.05 GB and the weights take 11.6 GB, with a 4.4 GB lookup table that can stay on the SSD. The catch sits in the official path: unpacking needs about 112 GB of free disk and the card example serves the unpacked model on one H200. Small download does not yet mean small machine. LoyalAI reports keeping about 92 percent of the base model score across seven tests, with instruction following the weak spot, and scores come from the first checkpoint. It is open weights, not fully open source, because you cannot rebuild it from published data. You test the unpacked model on document questions and tool calls for one small law, accounting, or consulting firm that cannot send client material to a cloud API. You sell one fixed setup only after your test passes on hardware the firm can own or rent and one named firm agrees to a paid pilot. You reach one small law, accounting, or consulting firm through local outreach or Upwork and test a $1,500 to $3,000 setup price only after the local test passes on that firm own documents.",
+   "likelihood": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test.",
+   "confidence": "medium, based on the Pack of Pups model card for license, size, and serving path, with benchmark scores measured by LoyalAI and your local test still unrun",
+   "impacts": {
+    "Financial": "You test one small download model before you spend client money. You charge a $1,500 to $3,000 setup fee only after one firm signs a paid pilot.",
+    "Social": "You show a small firm a private assistant running under its control. You build a bridging tie with owners who guard client records.",
+    "Health": "You run one bounded test in planned sittings. You stop at the test result instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that Pack of Pups is open weights, not fully open source."
+   },
+   "sourced_from": "Pack of Pups model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+    "label": "Pack of Pups model card"
+   },
+   "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+   "links": [],
+   "hypotheses": [
+    "Pack of Pups passes document and tool call tests on hardware a small firm can own or rent.",
+    "The 112 GB unpack path and weak instruction following keep Pack of Pups a research model for now."
+   ],
+   "diagnostic_evidence": "A clean run with correct document answers and tool calls supports the first hypothesis. A failed unpack, slow serving, or missed instructions support the second.",
+   "indicators": [
+    "The unpack step finishes and vLLM loads the model",
+    "Pack of Pups answers your document test and calls tools correctly",
+    "One named firm agrees to a paid pilot"
+   ],
+   "reroute_if": "Your test passes and one firm signs a paid pilot: move to Exploit. The unpack path or instruction following fails twice: move to Ignore until a small machine runtime ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Pack of Pups is a 35 billion parameter ternary mixture of experts model under the Apache License 2.0, with a 16.05 GB download and 11.6 GB of weights."
+    },
+    {
+     "type": "fact",
+     "text": "The official Pack of Pups path unpacks to about 112 GB on disk and the card example serves on one H200 with vLLM."
+    },
+    {
+     "type": "assumption",
+     "text": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Pack of Pups is a 35 billion parameter ternary mixture of experts model under the Apache License 2.0, with a 16.05 GB download and 11.6 GB of weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pack of Pups model card"
+    },
+    {
+     "claim": "The official Pack of Pups path unpacks to about 112 GB on disk and the card example serves on one H200 with vLLM.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pack of Pups model card"
+    },
+    {
+     "claim": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test.",
+     "test": "You show the local test to one named firm and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Sell one Finnish private setup on Poro-3-35B-A3B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "AMD Silo AI and TurkuNLP released Poro-3-35B-A3B, a bilingual English and Finnish reasoning model with 35 billion total parameters and about 3 billion active per token, under the Apache License 2.0. The release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, plus training datasets and recipes in the playbook, so you can adapt the model and show your work. It is open weights, not fully open source, because you cannot rebuild the Qwen base model from published data. That trade earns its place only where Finnish quality is the job. The card warns that no full safety review has run and that medical, legal, and financial advice needs human oversight. You sell to Finnish firms, agencies, and software vendors whose customers write in Finnish and whose staff lose time fixing English first model output. You charge EUR 2,000 to EUR 5,000 to set up and test the model on their Finnish documents, then EUR 300 to EUR 800 a month for support. You reach buyers through Finnish business networks and agencies, and you start with one paid pilot on real support replies.",
+   "likelihood": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
+   "confidence": "medium, based on the Poro-3 model card for license, size, and limits, with quality scores measured by the release team and your client test still unrun",
+   "impacts": {
+    "Financial": "You charge one Finnish firm a setup fee after a paid pilot passes on its documents. You keep monthly support income while the firm keeps its data on its own machine.",
+    "Social": "You build a bridging tie with Finnish owners and agencies who need bilingual tools. You earn referrals when staff stop fixing English first output.",
+    "Health": "You run one bounded pilot in planned sittings. You stop at the pilot result instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that Poro-3 is open weights, not fully open source."
+   },
+   "sourced_from": "Poro-3-35B-A3B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+    "label": "Poro-3-35B-A3B model card"
+   },
+   "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+   "links": [
+    {
+     "label": "Poro 3 playbook from AMD Silo AI",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html"
+    }
+   ],
+   "hypotheses": [
+    "A Finnish firm pays for a private setup after Poro-3 handles its Finnish documents well.",
+    "Finnish quality or hardware cost keeps Poro-3 a research release for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot with correct Finnish support replies on client documents supports the first hypothesis. Weak Finnish output or a refused pilot supports the second.",
+   "indicators": [
+    "Poro-3 runs on hardware your client can own or rent",
+    "One Finnish firm agrees to a paid pilot",
+    "Finnish replies pass staff review without heavy fixes"
+   ],
+   "reroute_if": "Your pilot passes and one firm signs: stay on Exploit and sell support. Finnish quality misses twice: move to Ignore for this model and keep the client on a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Poro-3-35B-A3B is a bilingual English and Finnish reasoning model, 35 billion total parameters and about 3 billion active, released under the Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The Poro 3 release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, and the card warns that no full safety review has run."
+    },
+    {
+     "type": "assumption",
+     "text": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Poro-3-35B-A3B is a bilingual English and Finnish reasoning model, 35 billion total parameters and about 3 billion active, released under the Apache License 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Poro-3-35B-A3B model card"
+    },
+    {
+     "claim": "The Poro 3 release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, and the card warns that no full safety review has run.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Poro-3-35B-A3B model card"
+    },
+    {
+     "claim": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot.",
+     "test": "You show Poro-3 on one named firm Finnish documents and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Sell one private triage setup on SenseNova-Decision-4B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "SenseTime released SenseNova-Decision-4B on December 23, 2026, under the Apache License 2.0. The 4 billion parameter model extends a Qwen3.5 vision language backbone and returns structured JSON instead of prose: option probabilities, true or false probabilities, scores, image boxes, and video start and end times, across text, image, or video input with up to 256K context. The card says a Q8 build expected December 24 uses just over 6 GB of video memory and runs on an RTX 3060 8GB class card. It is open weights, not fully open source, because you cannot rebuild it from published data. The card warns that a high predicted probability does not guarantee a correct answer and tells you to route uncertain calls to a reviewer, so you sell triage with human review, never autonomous decisions. You sell to small online sellers, marketplace operators, and support teams who route tickets, sort listings, or search video by hand or pay per call. You charge $500 to $2,000 to set up and test the model on their own queue, then $99 to $299 a month for support, and you start with one paid pilot scored against their past decisions.",
+   "likelihood": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
+   "confidence": "medium, based on the SenseNova-Decision-4B model card for license, outputs, and hardware, with accuracy on your client queue still unrun",
+   "impacts": {
+    "Financial": "You charge one seller or support team a setup fee after a paid pilot matches its past decisions. You keep monthly support income while the client data stays on its own machine.",
+    "Social": "You build a bridging tie with sellers and support leads who sort work by hand today. You earn referrals when the queue moves faster with a reviewer still in charge.",
+    "Health": "You run one bounded pilot in planned sittings. You stop at the pilot score instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that SenseNova-Decision-4B is open weights, not fully open source."
+   },
+   "sourced_from": "SenseNova-Decision-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+    "label": "SenseNova-Decision-4B model card"
+   },
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "links": [],
+   "hypotheses": [
+    "A small seller or support team pays for a private triage setup after SenseNova-Decision-4B matches its past decisions on a scored pilot.",
+    "Accuracy or calibration on real queues keeps SenseNova-Decision-4B a research release for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that matches past client decisions at an agreed rate supports the first hypothesis. Weak accuracy, poor calibration, or a refused pilot supports the second.",
+   "indicators": [
+    "The Q8 build runs on hardware your client can own or rent",
+    "One named seller or support team agrees to a paid pilot",
+    "Pilot calls match past decisions at the agreed rate with uncertain calls routed to a reviewer"
+   ],
+   "reroute_if": "Your pilot passes and one client signs: stay on Exploit and sell support. Accuracy misses twice: move to Ignore for this model and keep the client on a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "SenseNova-Decision-4B is a 4 billion parameter multimodal decision model released December 23, 2026, under the Apache License 2.0, returning structured JSON probabilities, scores, boxes, and video times instead of prose."
+    },
+    {
+     "type": "fact",
+     "text": "The model card warns that a high predicted probability does not guarantee a correct answer and advises routing uncertain predictions to a reviewer."
+    },
+    {
+     "type": "assumption",
+     "text": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "SenseNova-Decision-4B is a 4 billion parameter multimodal decision model released December 23, 2026, under the Apache License 2.0, returning structured JSON probabilities, scores, boxes, and video times instead of prose.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SenseNova-Decision-4B model card"
+    },
+    {
+     "claim": "The model card warns that a high predicted probability does not guarantee a correct answer and advises routing uncertain predictions to a reviewer.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SenseNova-Decision-4B model card"
+    },
+    {
+     "claim": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small seller or support team you can reach routes tickets or listings by hand or pays per call and will pay for a private triage setup that passes a scored pilot.",
+     "test": "You score SenseNova-Decision-4B against one named client past decisions and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Sell textured 3D prop batches to indie game studios with GameAsset-Tex-4B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "GameAsset.dev released GameAsset-Tex-4B on December 23, 2026, with model weights under the Apache License 2.0. The LoRA textures a 3D mesh from multiple views at 2K resolution inside standard ComfyUI, runs locally on any 12 GB or larger NVIDIA GPU, and peaks at 8.29 GB of video memory in FP8. The card states the base model, text conditioning, and training dataset are Apache 2.0 or CC0, and the code and training recipe are published. It is open weights, not fully open source, because the exact training run is not packaged for rebuild. You sell to indie game studios and solo 3D asset sellers who hand paint textures for props or pay per asset. You charge $300 to $900 for a batch of textured props, or $500 to set up the local ComfyUI workflow on hardware they own, and you start with one paid sample textured from their own mesh.",
+   "likelihood": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
+   "confidence": "medium, based on the GameAsset-Tex-4B model card for license, hardware, and training provenance, with quality on your client meshes still unrun",
+   "impacts": {
+    "Financial": "You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
+    "Social": "You build a bridging tie with indie developers and asset sellers who texture props by hand today. You earn referrals when a batch ships on schedule.",
+    "Health": "You run one bounded sample batch in planned sittings. You stop at the review instead of texturing a full catalog on spec.",
+    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that GameAsset-Tex-4B is open weights, not fully open source."
+   },
+   "sourced_from": "GameAsset-Tex-4B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
+    "label": "GameAsset-Tex-4B model card"
+   },
+   "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
+   "links": [],
+   "hypotheses": [
+    "An indie studio pays for textured prop batches after GameAsset-Tex-4B passes review on its own meshes.",
+    "Texture quality or cleanup time keeps GameAsset-Tex-4B a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid sample that passes studio review supports the first hypothesis. Heavy cleanup or a refused sample supports the second.",
+   "indicators": [
+    "The workflow runs on a 12 GB GPU you own or rent",
+    "One named studio or asset seller agrees to a paid sample",
+    "Sample textures pass review with cleanup time inside your quoted price"
+   ],
+   "reroute_if": "Your sample passes and one studio signs: stay on Exploit and sell batches. Cleanup eats the margin twice: move to Ignore for this model and keep the client on hand texturing.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GameAsset-Tex-4B is an Apache License 2.0 multi-view 2K 3D mesh texturing LoRA that runs locally in ComfyUI on a 12 GB or larger NVIDIA GPU, peaking at 8.29 GB of video memory in FP8."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states the base model and text conditioning are Apache 2.0 and the training dataset is CC0."
+    },
+    {
+     "type": "assumption",
+     "text": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GameAsset-Tex-4B is an Apache License 2.0 multi-view 2K 3D mesh texturing LoRA that runs locally in ComfyUI on a 12 GB or larger NVIDIA GPU, peaking at 8.29 GB of video memory in FP8.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GameAsset-Tex-4B model card"
+    },
+    {
+     "claim": "The model card states the base model and text conditioning are Apache 2.0 and the training dataset is CC0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "GameAsset-Tex-4B model card"
+    },
+    {
+     "claim": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "An indie studio or asset seller you can reach hand paints prop textures or pays per asset and will pay for a textured batch that passes review.",
+     "test": "You texture one named studio mesh as a paid sample and ask for a signed batch order before you quote a batch price.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Sell private speaker labeled meeting transcripts with dots.scribe-mini",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Dots Studio updated dots.scribe-mini on December 23, 2026, with weights under the Apache License 2.0. The 2.35B model transcribes Mandarin and English meetings and labels each turn with a speaker, start and end times, and text, in segments up to 40 minutes with 20 minutes recommended. It runs on CPU in FP32 with about 9.4 GB for the weights alone, or on a BF16 capable NVIDIA GPU, and audio stays on your machine. Speaker labels are local to one recording and do not identify people. It is open weights, not fully open source, because no training data or rebuild recipe ships with the weights, and no fully open source model on this board does speaker labeled Mandarin and English meeting transcription at this size, which is the plain reason for the pick. Your customer type is small firms and podcast or interview producers with recurring meetings they cannot upload. You reach them through local business and producer outreach. You test a price of $400 to $900 for a local setup they own, or $60 to $120 for one checked hour of meeting audio, and you start with one paid sample from their own recording.",
+   "likelihood": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings.",
+   "confidence": "medium, based on the dots.scribe-mini model card for license, hardware, and segment limits, with quality on your client recordings still unrun",
+   "impacts": {
+    "Financial": "You charge one firm or producer for a local setup or a checked hour of meeting audio. You keep the fee without per minute API bills, because the model runs on hardware you or the client own.",
+    "Social": "You build a bridging tie with firms and producers who hold meetings they cannot upload today. You earn referrals when a transcript lands on schedule with speakers named right.",
+    "Health": "You run one bounded sample recording in planned sittings. You stop at the sample review instead of transcribing a full archive on spec.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that dots.scribe-mini is open weights, not fully open source, and that speaker labels do not identify people."
+   },
+   "sourced_from": "dots.scribe-mini model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/dots-studio/dots.scribe-mini",
+    "label": "dots.scribe-mini model card"
+   },
+   "url": "https://huggingface.co/dots-studio/dots.scribe-mini",
+   "links": [],
+   "hypotheses": [
+    "A firm or producer pays for speaker labeled local transcripts after dots.scribe-mini passes review on its own recordings.",
+    "Speaker label drift or cleanup time keeps dots.scribe-mini a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid sample that passes client review supports the first hypothesis. Drifting speaker labels or heavy cleanup supports the second.",
+   "indicators": [
+    "The model runs on a CPU or GPU you own",
+    "One named firm or producer agrees to a paid sample",
+    "Sample speaker labels and times pass review inside your quoted price"
+   ],
+   "reroute_if": "Your sample passes and one client signs: stay on Exploit and sell setups. Cleanup eats the margin twice: move to Ignore for this model and keep the client on hand transcription.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "dots.scribe-mini is a 2.35B Apache License 2.0 model that transcribes Mandarin and English meetings with a speaker label, start and end times, and text per turn, in segments up to 40 minutes with 20 minutes recommended."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states CPU inference in FP32 needs about 9.4 GB for the weights alone, a BF16 capable NVIDIA GPU also works, and audio stays on your machine."
+    },
+    {
+     "type": "assumption",
+     "text": "A small firm or producer you can reach holds recurring English or Mandarin meetings or interviews, cannot send the audio to a cloud transcriber, and will pay for speaker labeled transcripts that stay local."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "dots.scribe-mini is a 2.35B Apache License 2.0 model that transcribes Mandarin and English meetings with a speaker label, start and end times, and text per turn, in segments up to 40 minutes with 20 minutes recommended.",
+     "source": "A",
+     "information": "2",
+     "source_name": "dots.scribe-mini model card"
+    },
+    {
+     "claim": "The model card states CPU inference in FP32 needs about 9.4 GB for the weights alone, a BF16 capable NVIDIA GPU also works, and audio stays on your machine.",
+     "source": "A",
+     "information": "2",
+     "source_name": "dots.scribe-mini model card"
+    },
+    {
+     "claim": "A small firm or producer you can reach holds recurring English or Mandarin meetings or interviews, cannot send the audio to a cloud transcriber, and will pay for speaker labeled transcripts that stay local.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small firm or producer you can reach holds recurring English or Mandarin meetings or interviews, cannot send the audio to a cloud transcriber, and will pay for speaker labeled transcripts that stay local.",
+     "test": "You transcribe one named client recording as a paid sample and ask for a signed setup or batch order before you quote a full price.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Test ZONOS3-Small on one rented 80 GB GPU before you sell tagged transcripts and dubbed samples",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Zyphra released ZONOS3-Small under Apache License 2.0 in December 2026. The mixture of experts audio model holds 61 billion total parameters with 3.9 billion active, and one checkpoint does controllable text to speech with voice cloning, speech recognition with tagged transcripts, speech translation, and audio questions. With 8 bit experts the weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, which you rent by the hour for a pilot instead of buying. Zyphra calls this release a base checkpoint, so you test it on client audio before you sell anything. It is open weights, not fully open source, because Zyphra publishes weights and runtimes with no training data or rebuild recipe, and no fully open source model on this board does tagged multilingual recognition plus controllable speech in one checkpoint, which is the plain reason for the pick. Your customer type is small podcast and video localization studios and call quality firms that pay per minute today. You reach them through producer and studio outreach. You test a price of $750 for a paid pilot on 5 to 10 hours of their audio, one tagged transcript set plus one dubbed sample they check, then you price per finished hour with rented GPU time inside the quote. You sell finished checked work, never access by the token.",
+   "likelihood": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
+   "confidence": "medium, based on the Zyphra release page for license, tasks, and hardware, with quality on your client audio still unrun",
+   "impacts": {
+    "Financial": "You charge one studio or call quality firm for a paid pilot, then per finished hour. You keep the margin after rented GPU time, because Apache License 2.0 lets you sell work from weights you host.",
+    "Social": "You build a bridging tie with studios and firms that hold client audio they cannot send out today. You earn referrals when a tagged transcript and a dubbed sample pass their check on schedule.",
+    "Health": "You run one bounded pilot in planned sittings on rented hardware. You stop at the client review instead of processing a full archive on spec.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that ZONOS3-Small is open weights, not fully open source, and that it is a base checkpoint you tested before selling."
+   },
+   "sourced_from": "Zyphra ZONOS3-Small release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.zyphra.com/our-work/zonos3-small",
+    "label": "Zyphra ZONOS3-Small release page"
+   },
+   "url": "https://www.zyphra.com/our-work/zonos3-small",
+   "links": [],
+   "hypotheses": [
+    "A studio or call quality firm pays for tagged transcripts and dubbed samples after ZONOS3-Small passes review on its own audio.",
+    "Base checkpoint errors or rented GPU cost keep ZONOS3-Small a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that passes client review supports the first hypothesis. Heavy correction time or GPU cost above the quote supports the second.",
+   "indicators": [
+    "The 8 bit weights load on one rented 80 GB GPU",
+    "One named studio or firm agrees to a paid pilot",
+    "Pilot transcripts and dubbed sample pass review inside your quoted price"
+   ],
+   "reroute_if": "Your pilot passes and one client signs: stay on Exploit and sell finished hours. Correction time eats the margin twice: move to Ignore for this checkpoint and keep the client on hand transcription.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ZONOS3-Small is a 61 billion total, 3.9 billion active mixture of experts audio model released under Apache License 2.0 for text to speech, speech recognition with tagged transcripts, speech translation, and audio questions."
+    },
+    {
+     "type": "fact",
+     "text": "Zyphra states 8 bit expert weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, and calls this release a base checkpoint."
+    },
+    {
+     "type": "assumption",
+     "text": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ZONOS3-Small is a 61 billion total, 3.9 billion active mixture of experts audio model released under Apache License 2.0 for text to speech, speech recognition with tagged transcripts, speech translation, and audio questions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Zyphra ZONOS3-Small release page"
+    },
+    {
+     "claim": "Zyphra states 8 bit expert weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, and calls this release a base checkpoint.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Zyphra ZONOS3-Small release page"
+    },
+    {
+     "claim": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host.",
+     "test": "You run one named client pilot on rented hardware and ask for a signed per finished hour order before you quote a full price.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Sell one private coding setup on Muse Glimmer 1.5 to a small software shop",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Meta Superintelligence Labs released Muse Glimmer 1.5 in December 2026 under the Apache License 2.0. The model holds about 29.6 billion parameters with a perception encoder, takes text, image, and video input, and states a context length above one million tokens. Meta ships INT4 and NVFP4 four bit builds for local deployment and a local inference engine that serves tool calling on your own computer. You run the INT4 build on one 24 GB GPU at a shorter context or on a 32 GB machine for the full context, and you prove it on one shop own repo before you quote. You reach one small software shop or agency through local outreach or Upwork and test a $750 to $1,500 setup price for the install, the repo test, and one month of fixes. Muse Glimmer 1.5 is open weights, not fully open source, because Meta does not publish the training data and code needed to rebuild it.",
+   "likelihood": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove the INT4 build on that shop own repo and hardware.",
+   "confidence": "medium, based on the Muse Glimmer 1.5 model card for license, size, context, and local builds, with quality on your client repo still unrun",
+   "impacts": {
+    "Financial": "You charge one small software shop $750 to $1,500 for a private coding setup on hardware the shop owns. You keep the fee without a per token bill, because the Apache License 2.0 weights run on that machine.",
+    "Social": "You build a bridging tie with software shops that guard client code and cannot send it out. You earn referrals when the setup passes a repo test the shop chose.",
+    "Health": "You run one bounded repo test in planned sittings on local hardware. You stop at the shop review instead of tuning the setup without a signed pilot.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that Muse Glimmer 1.5 is open weights, not fully open source."
+   },
+   "sourced_from": "Muse Glimmer 1.5 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "label": "Muse Glimmer 1.5 model card"
+   },
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "links": [],
+   "hypotheses": [
+    "A small software shop pays for a private Muse Glimmer 1.5 coding setup after the INT4 build passes a test on its own repo.",
+    "Slow local speed or weak tool calling on real repo work keeps Muse Glimmer 1.5 a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that passes the shop repo review supports the first hypothesis. Slow answers or failed tool calls on that repo support the second.",
+   "indicators": [
+    "The INT4 build runs on a 24 GB GPU or a 32 GB machine you can test",
+    "One named software shop agrees to a paid repo test",
+    "The setup finishes shop chosen coding tasks inside your quoted price"
+   ],
+   "reroute_if": "Your repo test passes and one shop signs: stay on Exploit and sell setups. Speed or tool calling fails twice: move to Ignore for this model and keep the shop on its current tools.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Muse Glimmer 1.5 is an about 29.6 billion parameter model released by Meta Superintelligence Labs in December 2026 under the Apache License 2.0, with text, image, and video input and a stated context length above one million tokens."
+    },
+    {
+     "type": "fact",
+     "text": "Meta ships INT4 and NVFP4 four bit builds for local deployment and a local inference engine that supports tool calling and multiple sessions on your own computer."
+    },
+    {
+     "type": "assumption",
+     "text": "A small software shop or agency you can reach holds client code it cannot send to a hosted model, owns or will buy a 24 GB GPU machine or a 32 GB Mac, and will pay for a private coding setup that runs on its own hardware."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove the INT4 build on that shop own repo and hardware."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Muse Glimmer 1.5 is an about 29.6 billion parameter model released by Meta Superintelligence Labs in December 2026 under the Apache License 2.0, with text, image, and video input and a stated context length above one million tokens.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Muse Glimmer 1.5 model card"
+    },
+    {
+     "claim": "Meta ships INT4 and NVFP4 four bit builds for local deployment and a local inference engine that supports tool calling and multiple sessions on your own computer.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Muse Glimmer 1.5 model card"
+    },
+    {
+     "claim": "A small software shop or agency you can reach holds client code it cannot send to a hosted model, owns or will buy a 24 GB GPU machine or a 32 GB Mac, and will pay for a private coding setup that runs on its own hardware.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove the INT4 build on that shop own repo and hardware.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small software shop or agency you can reach holds client code it cannot send to a hosted model, owns or will buy a 24 GB GPU machine or a 32 GB Mac, and will pay for a private coding setup that runs on its own hardware.",
+     "test": "You run the INT4 build on one named shop repo and ask for a signed paid pilot at $750 to $1,500 before you quote support.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
   }
  ],
  "capital_definitions": {
