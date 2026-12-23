@@ -28706,6 +28706,105 @@
      "source_name": "analyst judgment based on the INTELLECT-4 model card"
     }
    ]
+  },
+  {
+   "title": "Sell human checked cited briefs with Ichnia-base to boutique research firms",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The Ichnia Project Team at Ant Group published Ichnia-base weights on Hugging Face under Apache License, Version 2.0. The 35B research model activates about 3B parameters per token, searches and visits sources through tools you supply, and records candidate answers with supporting evidence, conflicting evidence, and open questions in a structured research state. The runtime checks that quotations and URLs in a state update appear in tool outputs. The release excludes the specialized Ichnia-med weights, and the card gives no training code to rebuild the checkpoint, so this is open weights, a subset of open source, not fully open source. You run the BF16 checkpoint, about 72 GB across two GPUs in the official example, on rented GPUs for batch work. Your customer type is a boutique consulting firm, market research shop, or newsletter analyst who spends hours assembling cited competitor or policy briefs and needs conflicting evidence shown, not hidden. You reach them through direct outreach and niche analyst communities, with no enterprise sales cycle. You sell one human checked brief first, with every citation opened and checked by you before delivery. You test a price of $399 for one brief, then a monthly retainer a small firm can budget. Benchmark scores on the card are the team own harness at up to 300 research turns per task, so you state that limit plainly and you sell the checked brief, not the scores.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a human checked cited brief built with Ichnia-base.",
+   "confidence": "medium, based on the Ichnia-base model card for the Apache-2.0 weights, evidence state, and serving example, with benchmark scores team reported and demand untested",
+   "impacts": {
+    "Financial": "You earn $399 for one human checked cited brief. You then sell a monthly retainer a small firm can budget.",
+    "Social": "You build bridging ties with boutique research firms. You become the person who shows conflicting evidence instead of hiding it.",
+    "Health": "You run research batches on rented GPUs in planned sittings. You keep client questions off closed research services.",
+    "Moral": "You run open weights under a standard license and state the rebuild limit plainly. You help readers check every claim against its source."
+   },
+   "sourced_from": "Ichnia-base model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/AQ-MedAI/Ichnia",
+    "label": "Ichnia-base model card"
+   },
+   "url": "https://huggingface.co/AQ-MedAI/Ichnia",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One boutique firm pays for a checked cited brief after seeing conflicting evidence handled well on a sample question.",
+    "Team reported scores do not hold on client questions, and checking costs erase the margin."
+   ],
+   "diagnostic_evidence": "A paid brief after a sample supports the first hypothesis. A sample with citations you cannot check supports the second.",
+   "assumptions": [
+    {
+     "text": "You can serve Ichnia-base on rented GPUs and supply search and visit tools it can call.",
+     "test": "Serve Ichnia-base with vLLM across two GPUs and produce one brief with checked quotations before you list the offer.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your sample brief passes citation checks on a real client question",
+    "One boutique firm pays for a checked cited brief",
+    "An independent evaluation of Ichnia-base appears"
+   ],
+   "reroute_if": "Your sample passes and a client pays: stay Exploit and sell briefs. Citations fail checks on client questions: move to Ignore until independent scores land.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ichnia-base is a 35B research model from the Ichnia Project Team at Ant Group, activating about 3B parameters per token, with Apache-2.0 weights on Hugging Face."
+    },
+    {
+     "type": "fact",
+     "text": "The model records candidate answers with supporting evidence, conflicting evidence, and open questions, and the runtime checks quotations and URLs against tool outputs."
+    },
+    {
+     "type": "fact",
+     "text": "The release excludes Ichnia-med weights, the BF16 checkpoint is about 72 GB, and the official example splits it across two GPUs."
+    },
+    {
+     "type": "assumption",
+     "text": "You can serve Ichnia-base on rented GPUs and supply search and visit tools it can call."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a human checked cited brief built with Ichnia-base."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ichnia-base is a 35B research model from the Ichnia Project Team at Ant Group, activating about 3B parameters per token, with Apache-2.0 weights on Hugging Face.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ichnia-base model card"
+    },
+    {
+     "claim": "The model records candidate answers with supporting evidence, conflicting evidence, and open questions, and the runtime checks quotations and URLs against tool outputs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ichnia-base model card"
+    },
+    {
+     "claim": "The release excludes Ichnia-med weights, the BF16 checkpoint is about 72 GB, and the official example splits it across two GPUs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ichnia-base model card"
+    },
+    {
+     "claim": "You can serve Ichnia-base on rented GPUs and supply search and visit tools it can call.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a human checked cited brief built with Ichnia-base.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ichnia-base model card"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
