@@ -28379,6 +28379,110 @@
      "source_name": "analyst judgment based on the ReTranDrive model card"
     }
    ]
+  },
+  {
+   "title": "Sell motion capture batches with CAST to indie game teams",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "CAST checkpoints published on December 23, 2026 recover motion from one ordinary video and transfer it to a character with a different skeleton. The code is MIT and the checkpoints exclude the frozen DINO backbone, so you pair the CAST-B DINOv2 checkpoint with Apache-2.0 DINOv2 backbone weights and you skip the DINOv3 checkpoints, whose backbone carries its own custom license and holds the only live streaming variant. The training data and a full rebuild recipe are not released, so this is open weights, a subset of open source, not fully open source. The reference setup is Linux with Python 3.10, PyTorch 2.7, and CUDA 12.8, so you need an NVIDIA GPU and you sell finished offline batches, not live capture. Your customer type is indie game developers, VTubers, and small animation studios who need character animation from reference video and cannot justify a mocap suit or a studio session each time a move changes. You reach them through Fiverr and Upwork animation listings, itch.io developer communities, and local game meetups. You prove quality on one short sample clip retargeted to the client rig before you charge. You test a price of $50 to $200 per cleaned clip batch, or $300 to $1,500 to set up the local pipeline for one character rig.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a motion batch or a local setup.",
+   "confidence": "low, based on the CAST model card and code repository for the checkpoints, licenses, and setup, with demand and output quality on a client rig untested",
+   "impacts": {
+    "Financial": "You earn $50 to $200 a batch. You earn $300 to $1,500 for one rig setup.",
+    "Social": "You build bridging ties with indie teams. You show them local motion capture.",
+    "Health": "You finish batches on your own GPU. You keep client video off hosted services.",
+    "Moral": "You run weights clients can inspect. You state the rebuild limit plainly."
+   },
+   "sourced_from": "CAST model card and code repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/pupang/CAST",
+    "label": "CAST model card"
+   },
+   "url": "https://github.com/fankewen/CAST",
+   "links": [
+    {
+     "label": "DINOv2 code and weights, Apache-2.0",
+     "url": "https://github.com/facebookresearch/dinov2"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your sample clip retargets cleanly to a client rig and one indie team pays for a batch or setup.",
+    "Foot sliding, joint flips, or setup friction make cleanup cost more than hand animation, and no client pays."
+   ],
+   "diagnostic_evidence": "A paid batch after a sample clip on the client rig supports the first hypothesis. A sample the client rejects for cleanup cost supports the second.",
+   "assumptions": [
+    {
+     "text": "You have an NVIDIA GPU and one rigged character to test a sample clip on.",
+     "test": "Run the CAST-B DINOv2 checkpoint on one reference clip and judge the retargeted motion in Blender before you list the offer.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your sample clip passes or fails on a real client rig",
+    "One indie team pays for a batch or a local setup",
+    "CAST ships a DINOv2 causal checkpoint or a new release"
+   ],
+   "reroute_if": "Your sample passes and a client pays: stay Exploit and sell batches. Cleanup eats the margin: move to Ignore until a better checkpoint lands.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "CAST checkpoints published on December 23, 2026 recover motion from one video and transfer it to characters with different skeleton topologies."
+    },
+    {
+     "type": "fact",
+     "text": "The CAST code is MIT, the checkpoints exclude the frozen DINO backbone, and DINOv2 code and pretrained weights are Apache-2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The reference setup is Linux with Python 3.10, PyTorch 2.7, and CUDA 12.8, and the causal live checkpoint uses the DINOv3 backbone."
+    },
+    {
+     "type": "assumption",
+     "text": "You have an NVIDIA GPU and one rigged character to test a sample clip on."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a motion batch or a local setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "CAST checkpoints published on December 23, 2026 recover motion from one video and transfer it to characters with different skeleton topologies.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CAST model card"
+    },
+    {
+     "claim": "The CAST code is MIT, the checkpoints exclude the frozen DINO backbone, and DINOv2 code and pretrained weights are Apache-2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CAST code repository and DINOv2 repository"
+    },
+    {
+     "claim": "The reference setup is Linux with Python 3.10, PyTorch 2.7, and CUDA 12.8, and the causal live checkpoint uses the DINOv3 backbone.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CAST code repository"
+    },
+    {
+     "claim": "You have an NVIDIA GPU and one rigged character to test a sample clip on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a motion batch or a local setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the CAST model card and code repository"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
