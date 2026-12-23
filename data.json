@@ -4,7 +4,7 @@
   "domain": "lessclosed.com",
   "author": "@superpager",
   "author_url": "https://x.com/superpager",
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "question": "How open is it, exactly?",
   "policy_link": {
    "label": "osaidefense.org",
@@ -445,6 +445,109 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "Test NVIDIA Dory2.0 4B locally at two loops before you sell one private reasoning setup",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license. NVIDIA says the model is ready for commercial use and supports English only. One checkpoint runs one to four loops, so you set cheap requests to one loop and hard requests to two or four loops without switching models. That loop trade is why this open weights model earns a test beside a fully open model, not instead of one. NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness. Runtime support still sits in review branches for vLLM and llama.cpp, so you build the pinned llama.cpp branch and run the GGUF checkpoint on your own machine first. You test it on private document questions and code help for a small firm that cannot send records out. You sell one fixed setup only after your test passes and one named firm agrees to a paid pilot.",
+   "likelihood": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions.",
+   "confidence": "medium, based on the NVIDIA model card for license, formats, and runtime status, with benchmark scores measured by NVIDIA and your local test still unrun",
+   "impacts": {
+    "Financial": "You test one small model before you spend client money. You charge a fixed setup fee only after a firm signs a paid pilot.",
+    "Social": "You show a small firm a private setup running on its own machine. You build a bridging tie with owners who guard their records.",
+    "Health": "You run one bounded local test in planned sittings. You stop at the test result instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run and sell work on open weights you can inspect. You state plainly that Dory2.0 is open weights, not fully open source."
+   },
+   "sourced_from": "NVIDIA Dory2.0 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "label": "NVIDIA Dory2.0 model card"
+   },
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "links": [
+    {
+     "label": "NVIDIA Dory2.0 research page",
+     "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+    }
+   ],
+   "hypotheses": [
+    "The pinned runtime branch runs Dory2.0 well enough that a small firm pays for a private setup.",
+    "Runtime friction or weak answers on real documents keep Dory2.0 a research model for now."
+   ],
+   "diagnostic_evidence": "A clean local run at two loops with correct answers on your document test supports the first hypothesis. A failed build or wrong answers on that test supports the second.",
+   "indicators": [
+    "The pinned llama.cpp branch builds and loads the GGUF checkpoint",
+    "Dory2.0 answers your document test at two loops",
+    "One named firm agrees to a paid pilot",
+    "vLLM or llama.cpp ships Dory2.0 support in a release"
+   ],
+   "reroute_if": "Your local test passes and one firm signs a paid pilot: move to Exploit. The branch build fails or answers miss your test twice: move to Ignore until a runtime release ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license, ready for commercial use, English only."
+    },
+    {
+     "type": "fact",
+     "text": "One Dory2.0 checkpoint runs one to four loops, and NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness."
+    },
+    {
+     "type": "fact",
+     "text": "Dory2.0 runtime support still sits in review branches for vLLM and llama.cpp, not in a release."
+    },
+    {
+     "type": "assumption",
+     "text": "A small firm near you cannot send records out and will pay for a private setup that passes a document test."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA released Dory2.0 4B on December 22, 2026 with open weights in BF16, NVFP4, and GGUF formats under the OpenMDW 1.1 license, ready for commercial use, English only.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Dory2.0 model card"
+    },
+    {
+     "claim": "One Dory2.0 checkpoint runs one to four loops, and NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops in its own harness.",
+     "source": "A",
+     "information": "3",
+     "source_name": "NVIDIA Dory2.0 model card, scores measured by NVIDIA"
+    },
+    {
+     "claim": "Dory2.0 runtime support still sits in review branches for vLLM and llama.cpp, not in a release.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Dory2.0 model card"
+    },
+    {
+     "claim": "A small firm near you cannot send records out and will pay for a private setup that passes a document test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you complete the Ensure step this month by building the pinned runtime branch and passing one local test on real document questions.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small firm near you cannot send records out and will pay for a private setup that passes a document test.",
+     "test": "You show the local test to one named firm and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
   {
    "title": "Oppose registration for covered model downloads (TRACE Act, H.R. 11301)",
    "decision": "Ensure",
@@ -7894,228 +7997,6 @@
    }
   },
   {
-   "title": "Apply by December 20 for the M3 Fellowship for senior security professionals: $3,000 to $4,000 a month to audit one open model in public",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "The M3 Fellowship pays senior security professionals $3,000 to $4,000 a month for a remote build phase of 10 hours a week, starting with one month and extending by two more for projects that clear the bar. A funded week in London runs February 7 to 13, 2027, with flights, hotel, and food covered and no stipend that week. You keep your job, you pick your project direction, and the one requirement is that your output gets published, such as open source code, a paper, or a new org. You need a CV or LinkedIn profile, no prior AI safety experience, and the final deadline is December 20, 2026 at 11:59pm AoE. You propose one open source tool that helps people audit, secure, or run open models safely, then publish the code for anyone to inspect. Your project audits or evaluates one named open model, and you publish the findings and the code.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step this week by submitting one application with a CV and one open source project idea before December 20, 2026.",
-   "confidence": "high, based on the M3 Fellowship page for the stipend, the London week, the publish requirement, and the December 20 deadline",
-   "impacts": {
-    "Financial": "You gain $3,000 to $4,000 a month for up to three months while you keep your job.",
-    "Social": "You build bridging ties with security professionals and AI security organizations in one funded London week. You join a cohort that refers work and collaborators to each other.",
-    "Health": "You work 10 hours a week on a set schedule instead of unpaid nights. You keep your sleep and your day job while the project moves.",
-    "Moral": "You defend creating, using, and distributing open source AI by publishing security code anyone can inspect. You show open tools can be audited in public instead of trusted blindly."
-   },
-   "sourced_from": "M3 Fellowship page",
-   "evidence": {
-    "primary": true,
-    "url": "https://m3fellowship.com/",
-    "label": "M3 Fellowship page"
-   },
-   "url": "https://apply.m3fellowship.com/",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "M3 accepts you and the stipend funds three months of published open source work.",
-    "M3 passes, and you build a smaller version of the tool in public anyway."
-   ],
-   "diagnostic_evidence": "An offer email from M3 supports the first hypothesis. A rejection or silence after the deadline supports the second.",
-   "assumptions": [
-    {
-     "text": "You are a senior security professional who can spend a week in London in February 2027.",
-     "test": "You name your security experience and check the London dates against your job before you apply.",
-     "review_date": "2026-12-20"
-    }
-   ],
-   "indicators": [
-    "M3 replies to your application",
-    "Decisions go out in mid-January 2027",
-    "Your project output gets published"
-   ],
-   "reroute_if": "An offer lands: stay Exploit and publish the open source output. M3 passes: move to Share and send the fellowship to a senior security peer next round.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "M3 pays $3,000 to $4,000 a month for a remote build phase of 10 hours a week, starting with one month and extending by two more."
-    },
-    {
-     "type": "fact",
-     "text": "The London week runs February 7 to 13, 2027 with flights, hotel, and food covered."
-    },
-    {
-     "type": "fact",
-     "text": "The one requirement is that your output gets published, such as open source code, a paper, or a new org."
-    },
-    {
-     "type": "fact",
-     "text": "The final deadline is December 20, 2026 at 11:59pm AoE, and you need a CV or LinkedIn profile."
-    },
-    {
-     "type": "assumption",
-     "text": "You are a senior security professional who can spend a week in London in February 2027."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step this week by submitting one application with a CV and one open source project idea before December 20, 2026."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "M3 pays $3,000 to $4,000 a month for a remote build phase of 10 hours a week, starting with one month and extending by two more.",
-     "source": "A",
-     "information": "1",
-     "source_name": "M3 Fellowship page"
-    },
-    {
-     "claim": "The London week runs February 7 to 13, 2027 with flights, hotel, and food covered.",
-     "source": "A",
-     "information": "1",
-     "source_name": "M3 Fellowship page"
-    },
-    {
-     "claim": "The one requirement is that your output gets published, such as open source code, a paper, or a new org.",
-     "source": "A",
-     "information": "1",
-     "source_name": "M3 Fellowship page"
-    },
-    {
-     "claim": "The final deadline is December 20, 2026 at 11:59pm AoE, and you need a CV or LinkedIn profile.",
-     "source": "A",
-     "information": "1",
-     "source_name": "M3 Fellowship page"
-    },
-    {
-     "claim": "You are a senior security professional who can spend a week in London in February 2027.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you can complete the Exploit step this week by submitting one application with a CV and one open source project idea before December 20, 2026.",
-     "source": "B",
-     "information": "3",
-     "source_name": "M3 Fellowship page"
-    }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 12000
-   }
-  },
-  {
-   "title": "Build an agent factory where every seat runs an open model by December 21 for a share of $3,500 from BAND and Starfield",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "both",
-   "why": "The Dark Factory Hackathon runs a build window from December 14 to 21, 2026, with registration and submissions closing December 21 at 17:00 UTC. BAND and Starfield put up $3,500 in prizes for the top three teams of 1 to 6 people. Your team builds a factory of at least three coding agent seats in BAND Desktop, then lets the factory build one service, Exposure, in four stages with no human steering. The hackathon focuses on open weight models, a subset of open source that ships weights without the training data to rebuild them, and open weight models through an API are enough to compete with no GPU required. You submit a public GitHub repository with your mandates and factory notes, so the work stays inspectable after judging. Every agent seat runs one named open weights model that you control, with no closed model seat.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026.",
-   "confidence": "high, based on the Dark Factory Hackathon page for the prize pool, the December 21 deadline, the three seat rule, and the public repository requirement",
-   "impacts": {
-    "Financial": "You gain a shot at a share of $3,500 with no GPU bill, because open weight models through an API are enough.",
-    "Social": "You build bridging ties with agent builders who judge and watch the same public repositories. You join a team of up to six people shipping in the open.",
-    "Health": "You let your agents run the build while you watch, instead of steering every step by hand. You keep your evenings bounded by one fixed deadline.",
-    "Moral": "You defend creating, using, and distributing open source AI by proving open models can do real engineering work in public. You publish mandates anyone can inspect and reuse."
-   },
-   "sourced_from": "Dark Factory Hackathon page",
-   "evidence": {
-    "primary": true,
-    "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
-    "label": "Dark Factory Hackathon page"
-   },
-   "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Your factory finishes enough stages to place in the top three and win prize money.",
-    "Your factory stalls early, and you keep the public repository and the reusable mandates."
-   ],
-   "diagnostic_evidence": "A top three result supports the first hypothesis. A low stage count with a clean public repository supports the second.",
-   "assumptions": [
-    {
-     "text": "You can set up three BAND agent seats and model access this week.",
-     "test": "You register and message between two of your own seats before you build.",
-     "review_date": "2026-12-21"
-    }
-   ],
-   "indicators": [
-    "Registration closes December 21, 2026",
-    "Your public repository passes the harness check",
-    "Winners get announced"
-   ],
-   "reroute_if": "You place: stay Exploit and sell factory setup work from the public repository. You miss: move to Share and send the factory notes to other open model builders.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Registration and submissions close December 21, 2026 at 17:00 UTC, and teams run 1 to 6 people."
-    },
-    {
-     "type": "fact",
-     "text": "BAND and Starfield put up $3,500 in prizes for the top three teams."
-    },
-    {
-     "type": "fact",
-     "text": "Your factory needs at least three coding agent seats in BAND Desktop and builds the Exposure service in four stages with no human steering."
-    },
-    {
-     "type": "fact",
-     "text": "The hackathon focuses on open weight models, and open weight models through an API are enough to compete with no GPU required."
-    },
-    {
-     "type": "assumption",
-     "text": "You can set up three BAND agent seats and model access this week."
-    },
-    {
-     "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Registration and submissions close December 21, 2026 at 17:00 UTC, and teams run 1 to 6 people.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Dark Factory Hackathon page"
-    },
-    {
-     "claim": "BAND and Starfield put up $3,500 in prizes for the top three teams.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Dark Factory Hackathon page"
-    },
-    {
-     "claim": "Your factory needs at least three coding agent seats in BAND Desktop and builds the Exposure service in four stages with no human steering.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Dark Factory Hackathon page"
-    },
-    {
-     "claim": "The hackathon focuses on open weight models, and open weight models through an API are enough to compete with no GPU required.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Dark Factory Hackathon page"
-    },
-    {
-     "claim": "You can set up three BAND agent seats and model access this week.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Even chance (about 50%) you can complete the Exploit step this week by registering and submitting one public repository before December 21, 2026.",
-     "source": "B",
-     "information": "3",
-     "source_name": "Dark Factory Hackathon page"
-    }
-   ],
-   "money": {
-    "kind": "cash",
-    "amount_usd": 3500
-   }
-  },
-  {
    "title": "Apply by January 8 for a Berkman Klein fellowship, up to $75,000 residential or $10,000 practitioner track, with a public open output",
    "decision": "Exploit",
    "date": "2026-12-16",
@@ -13520,108 +13401,6 @@
    "review": "Not yet reviewed"
   },
   {
-   "title": "Build a Forge agent app on one self-hosted fully open model by December 22 for a $15,000 Codegeist first prize",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "both",
-   "why": "Atlassian runs Codegeist 2026 on its Forge platform with $120,000 in cash prizes. Three first prizes pay $15,000, and bonus prizes pay $1,500 each for best agents, best app with Atlassian MCP, Teamwork Graph integration, and Marketplace publication. You submit by December 22, 2026 at 12:00 PM Pacific with a public demo video under five minutes. Forge LLMs are optional and you do not need them to enter or win, so you connect an externally hosted agent running a fully open model you control. The tradeoff is plain: the deadline is days away, so you ship one narrow agent action for Jira or Confluence teams and skip the rest. One self-hosted named fully open model is the agent brain, and you publish its setup and evaluation.",
-   "likelihood": "Very unlikely (about 10%) you win a $15,000 Codegeist first prize, because three first prizes serve a worldwide field and no entry count is published.",
-   "confidence": "medium, based on the Codegeist page for prizes, deadline, and optional Forge LLMs, with no entry count published",
-   "impacts": {
-    "Financial": "You earn $15,000 in cash if your app takes a first prize. You can earn a $1,500 bonus prize on the same entry.",
-    "Social": "You earn recognition on the Atlassian blog if you place. You build a bridging tie to teams that install your app.",
-    "Health": "You build one narrow action in planned sessions before the deadline. You stop at submission and keep the weekend after.",
-    "Moral": "You defend open source by proving an open model agent inside a closed workplace stack. You publish how the agent runs."
-   },
-   "sourced_from": "Codegeist 2026 page",
-   "evidence": {
-    "primary": true,
-    "url": "https://codegeist2026.devpost.com/",
-    "label": "hackathon page"
-   },
-   "url": "https://codegeist2026.devpost.com/",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Your narrow Forge agent places and Atlassian pays cash.",
-    "The field is stronger and you keep the app for the Marketplace."
-   ],
-   "diagnostic_evidence": "A winner announcement naming your app supports the first hypothesis. A results page without your app supports the second.",
-   "assumptions": [
-    {
-     "text": "You can ship one Forge app with a public demo video by December 22, 2026.",
-     "test": "You name the one agent action and record a test demo before you build.",
-     "review_date": "2027-01-31"
-    }
-   ],
-   "indicators": [
-    "Your submission is complete on Devpost",
-    "Atlassian announces winners"
-   ],
-   "reroute_if": "You place: stay Exploit and publish the app. You miss: move to Share and send the demo to one Jira team.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Codegeist 2026 pays three $15,000 first prizes from a $120,000 cash pool, with submissions due December 22, 2026 at 12:00 PM Pacific."
-    },
-    {
-     "type": "fact",
-     "text": "Forge LLMs are optional, and you do not need them to enter or win."
-    },
-    {
-     "type": "judgment",
-     "text": "A narrow agent on a fully open model you host can compete without renting the platform model."
-    },
-    {
-     "type": "assumption",
-     "text": "You can ship one Forge app with a public demo video by December 22, 2026."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you win a $15,000 Codegeist first prize, because three first prizes serve a worldwide field and no entry count is published."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Codegeist 2026 pays three $15,000 first prizes from a $120,000 cash pool, with submissions due December 22, 2026 at 12:00 PM Pacific.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Codegeist 2026 page"
-    },
-    {
-     "claim": "Forge LLMs are optional, and you do not need them to enter or win.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Codegeist 2026 page"
-    },
-    {
-     "claim": "A narrow agent on a fully open model you host can compete without renting the platform model.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Codegeist 2026 page"
-    },
-    {
-     "claim": "You can ship one Forge app with a public demo video by December 22, 2026.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you win a $15,000 Codegeist first prize, because three first prizes serve a worldwide field and no entry count is published.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Codegeist 2026 page"
-    }
-   ],
-   "scripts": {},
-   "featured": false,
-   "money": {
-    "kind": "cash",
-    "amount_usd": 15000
-   }
-  },
-  {
    "title": "Comment by February 1 so DOT runs its data translation tool on a fully open model anyone can reuse",
    "decision": "Ensure",
    "date": "2026-12-17",
@@ -16121,123 +15900,6 @@
   },
   {
    "date": "2026-12-17",
-   "links": [],
-   "title": "Submit a PyCon US 2027 talk proposal by December 19 on building and deploying one fully open model with Python",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "PyCon US 2027 runs a dedicated track called The Future of AI with Python. The track invites talks on building open source implementations for Python developers. The call for proposals closes December 19, 2026. You may submit up to three proposals. You choose the Talks track and pick The Future of AI with Python in the Category field. Speakers present in person in Long Beach, California, May 14 to 16, 2027. Speaker travel grants are based on financial need, and you check a box on your speaker profile to ask for one. PyCon records talks and releases the recordings, so your open source AI work reaches people who never attend. You write the proposal in your own words, because PyCon rejects proposals written to a large extent by a language model. Your proposal covers building, deploying, or rebuilding one named fully open model. The action window closes today, December 19, 2026. You act today or you let this card expire.",
-   "likelihood": "Very likely (about 90%) you can complete the Exploit step by December 19 by writing one proposal in your own words and submitting it through Pretalx.",
-   "confidence": "high, based on the PyCon US 2027 proposal guidelines for the track, the December 19 deadline, the three proposal limit, and the travel grant rule",
-   "impacts": {
-    "Financial": "You keep your travel cost down if PyCon grants you speaker travel help.",
-    "Social": "You meet Python builders who ship open source tools for a living. You build a bridging tie from your open model work into the Python community.",
-    "Health": "You write one short proposal this week and finish before the deadline rush. You plan one trip in May instead of chasing scattered online events.",
-    "Moral": "You show a room of builders how open source AI serves people who own their tools. You defend the right to build in public by teaching it in public."
-   },
-   "sourced_from": "PyCon US 2027 proposal guidelines",
-   "evidence": {
-    "primary": true,
-    "url": "https://us.pycon.org/2027/speaking/guidelines/",
-    "label": "proposal guidelines"
-   },
-   "url": "https://us.pycon.org/2027/speaking/guidelines/",
-   "question_type": "estimative",
-   "hypotheses": [
-    "PyCon accepts your talk and you present open source AI work in Long Beach in May 2027.",
-    "PyCon declines your talk and you keep the proposal as a talk you give to a local group instead."
-   ],
-   "diagnostic_evidence": "A speaker notification in February 2027 supports the first hypothesis. A decline notice supports the second. A travel grant offer after acceptance raises the financial gain and keeps the card at Exploit.",
-   "assumptions": [
-    {
-     "text": "You have one open source AI build or lesson you can explain in a 30 minute talk.",
-     "test": "You name the build and write the proposal title before you open Pretalx.",
-     "review_date": "2026-12-19"
-    }
-   ],
-   "indicators": [
-    "Your proposal is submitted by December 19, 2026",
-    "PyCon sends speaker notifications in February 2027",
-    "The schedule posts in early March 2027"
-   ],
-   "reroute_if": "PyCon accepts your talk: stay Exploit and apply for the speaker travel grant by February 19, 2027. PyCon declines your talk: move to Share and send the proposal to a local Python group that books speakers. The track drops open source topics: move to Ignore and spend the writing time on client work.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "PyCon US 2027 runs The Future of AI with Python track, and the track invites talks on building open source implementations for Python developers."
-    },
-    {
-     "type": "fact",
-     "text": "The call for proposals closes December 19, 2026, each person may submit up to three proposals, and speakers present in person in Long Beach, California, May 14 to 16, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "Speaker travel grants are based on financial need, one speaker travel grant is allowed per accepted proposal, and travel grant applications close February 19, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "PyCon rejects proposals written solely or to a large extent by a large scale language model."
-    },
-    {
-     "type": "judgment",
-     "text": "A recorded PyCon talk on open source AI gives a small builder proof of skill that clients can watch before they pay."
-    },
-    {
-     "type": "assumption",
-     "text": "You have one open source AI build or lesson you can explain in a 30 minute talk."
-    },
-    {
-     "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Exploit step by December 19 by writing one proposal in your own words and submitting it through Pretalx."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "PyCon US 2027 runs The Future of AI with Python track, and the track invites talks on building open source implementations for Python developers.",
-     "source": "A",
-     "information": "1",
-     "source_name": "PyCon US 2027 proposal guidelines"
-    },
-    {
-     "claim": "The call for proposals closes December 19, 2026, each person may submit up to three proposals, and speakers present in person in Long Beach, California, May 14 to 16, 2027.",
-     "source": "A",
-     "information": "1",
-     "source_name": "PyCon US 2027 proposal guidelines"
-    },
-    {
-     "claim": "Speaker travel grants are based on financial need, one speaker travel grant is allowed per accepted proposal, and travel grant applications close February 19, 2027.",
-     "source": "A",
-     "information": "1",
-     "source_name": "PyCon US 2027 proposal guidelines"
-    },
-    {
-     "claim": "PyCon rejects proposals written solely or to a large extent by a large scale language model.",
-     "source": "A",
-     "information": "1",
-     "source_name": "PyCon US 2027 proposal guidelines"
-    },
-    {
-     "claim": "A recorded PyCon talk on open source AI gives a small builder proof of skill that clients can watch before they pay.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the PyCon US 2027 proposal guidelines"
-    },
-    {
-     "claim": "You have one open source AI build or lesson you can explain in a 30 minute talk.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very likely (about 90%) you can complete the Exploit step by December 19 by writing one proposal in your own words and submitting it through Pretalx.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the PyCon US 2027 proposal guidelines"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
    "links": [
     {
      "label": "Payer proof: Upwork voice generation job posting",
@@ -17556,128 +17218,6 @@
    "money": {
     "kind": "credits",
     "amount_usd": 1000
-   }
-  },
-  {
-   "title": "Ask Governor Hochul to veto or delay New York S6954B unless open model releases are exempt from provenance duties",
-   "decision": "Ensure",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bonding, Health, Moral",
-   "openness": "both",
-   "why": "New York S6954B, the Stop Deepfakes Act, reached the governor on December 8, 2026, and her action window closes December 19. The bill makes any organization or individual who creates or substantially modifies a synthetic content system made available to a New Yorker apply provenance data to the audio and visual content it produces, paid or free, with no size floor and no open source or noncommercial carveout in the text. A hosting platform must not make a system available when it knows the provider does not apply the required provenance data, and the attorney general may seek an injunction and a civil penalty of not more than $25,000 for each violation. You contact the governor through the Protect Open-Source Developers in Your Statehouse campaign and ask for a veto or delay until open model releases and the hosts that carry them are exempt. The action window closes today, December 19, 2026. You act today or you let this card expire.",
-   "likelihood": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page before the December 19 action deadline.",
-   "confidence": "medium, based on the Assembly bill record for delivery and the bill text for duties, with the governor decision still open",
-   "impacts": {
-    "Financial": "You keep publishing open image, audio, and video models to New Yorkers without pricing in provenance duties and penalty risk. You spend your budget on building instead of compliance work.",
-    "Social": "You contact Albany beside open builders facing the same duty. You build a bonding tie with publishers who share the same exposure.",
-    "Health": "You settle your position with one message this week instead of tracking the governor nightly. You keep your evenings for rest once the message is sent.",
-    "Moral": "You defend creating and distributing open source AI without duties sized for large platforms. You stand for rules that target harmful conduct, not publication."
-   },
-   "sourced_from": "New York Assembly S6954B record and bill text",
-   "evidence": {
-    "primary": true,
-    "url": "https://legislation.nysenate.gov/pdf/bills/2025/S6954B",
-    "label": "S6954B bill text"
-   },
-   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#new-york-s6954b",
-   "links": [
-    {
-     "label": "Check the state tracker at osaidefense.org",
-     "url": "https://osaidefense.org/policy-tracker/state/"
-    },
-    {
-     "label": "Join the OSAIDefense forum",
-     "url": "https://forum.osaidefense.org"
-    }
-   ],
-   "question_type": "warning",
-   "hypotheses": [
-    "The governor vetoes or delays the bill, or a chapter amendment exempts open releases and their hosts.",
-    "The governor signs the text as passed, and every public provider owes provenance duties 180 days later."
-   ],
-   "diagnostic_evidence": "A veto message or amendment naming open releases supports the first hypothesis. A signed chapter with no carveout supports the second.",
-   "assumptions": [
-    {
-     "text": "You publish, host, or sell an open model or tool that a New Yorker can download or use.",
-     "test": "You name one model or tool you publish that a New Yorker can use before you write.",
-     "review_date": "2026-12-24"
-    }
-   ],
-   "indicators": [
-    "The governor signs, vetoes, or lets the bill become law",
-    "A chapter amendment names open source releases",
-    "Hosting platforms change New York availability"
-   ],
-   "reroute_if": "The governor vetoes or delays: stay Ensure and watch the amendment. The governor signs with no carveout: stay Ensure and price provenance work into New York releases. Open releases win an exemption: move to Exploit and keep publishing.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "New York S6954B reached the governor on December 8, 2026."
-    },
-    {
-     "type": "fact",
-     "text": "The bill requires provenance data from any organization or individual who makes a synthetic content system available to a New Yorker, with no size floor and no open source carveout in the text."
-    },
-    {
-     "type": "fact",
-     "text": "The attorney general may seek an injunction and a civil penalty of not more than $25,000 for each violation."
-    },
-    {
-     "type": "fact",
-     "text": "Secondary reporting puts the governor action deadline at December 19, 2026."
-    },
-    {
-     "type": "assumption",
-     "text": "You publish, host, or sell an open model or tool that a New Yorker can download or use."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page before the December 19 action deadline."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "New York S6954B reached the governor on December 8, 2026.",
-     "source": "A",
-     "information": "1",
-     "source_name": "New York Assembly bill record"
-    },
-    {
-     "claim": "The bill requires provenance data from any organization or individual who makes a synthetic content system available to a New Yorker, with no size floor and no open source carveout in the text.",
-     "source": "A",
-     "information": "2",
-     "source_name": "S6954B bill text"
-    },
-    {
-     "claim": "The attorney general may seek an injunction and a civil penalty of not more than $25,000 for each violation.",
-     "source": "A",
-     "information": "2",
-     "source_name": "S6954B bill text"
-    },
-    {
-     "claim": "Secondary reporting puts the governor action deadline at December 19, 2026.",
-     "source": "C",
-     "information": "3",
-     "source_name": "secondary reporting on the December 19 action deadline"
-    },
-    {
-     "claim": "You publish, host, or sell an open model or tool that a New Yorker can download or use.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you can complete the Ensure step this week by sending one message through the statehouse campaign page before the December 19 action deadline.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "featured": true,
-   "review": "Not yet reviewed",
-   "scripts": {
-    "Governor veto ask": "I am asking Governor Hochul to veto or delay S6954B, the Stop Deepfakes Act, unless open model releases are exempt. The bill reaches any individual who publishes a synthetic content system a New Yorker can use, paid or free, with no size floor. Please protect open publication while targeting harmful conduct.",
-    "Hosting platform point": "S6954B also bars hosting platforms from carrying a system whose provider does not apply provenance data. That duty can cut off distribution for open image, audio, and video models. Please ask for a veto or delay until open releases and their hosts are exempt."
    }
   },
   {
@@ -19369,108 +18909,6 @@
   },
   {
    "date": "2026-12-17",
-   "capital": "Financial, Social bonding, Health, Moral",
-   "links": [
-    {
-     "label": "Read the Assembly action record",
-     "url": "https://nyassembly.gov/leg/?bn=A08962&Actions=Y&Memo=Y&Text=Y"
-    },
-    {
-     "label": "Join the OSAIDefense forum",
-     "url": "https://forum.osaidefense.org"
-    }
-   ],
-   "question_type": "warning",
-   "featured": true,
-   "scripts": {
-    "Governor veto ask": "I am asking you to veto S8451B, the FAIR News Act, by December 19. The bill covers websites, newsletters, and podcasts with no size floor, and it requires a top of page label on news content substantially created with generative AI. A one person newsletter using an open model to summarize public meetings would carry the same duty and the same $1,000 and $5,000 penalties as a large outlet. Please veto the bill and ask the legislature for a version with a small publisher floor.",
-    "Small builder point": "The copyright registration exception does not protect short or factual items, which are the items a small publisher makes most. Please do not sign a labeling duty that turns on a copyright question a solo publisher cannot answer item by item."
-   },
-   "title": "Ask Governor Hochul to veto New York S8451B by December 19, or label AI news content at the top of the page",
-   "decision": "Ensure",
-   "openness": "both",
-   "why": "New York S8451B, the FAIR News Act, passed both houses in June 2026 and reached Governor Hochul on December 8, 2026. Action is due by December 19, 2026. The bill adds General Business Law article 48. News media covers websites, newsletters, and podcasts, with no size floor named. News content accessible in New York that a generative AI system substantially created must carry a conspicuous label at the top of the page, or a spoken label in audio. The one exception covers content eligible for copyright registration. The attorney general enforces the act, with a $1,000 first penalty and $5,000 for each later offense. The act takes effect on the sixtieth day after it becomes law. You read the bill and the campaign at osaidefense.org, then you ask Governor Hochul to veto it. You keep publishing summaries and newsletters built with open models, with no top of page label duty and no penalty risk for a short factual item. The action window closes today, December 19, 2026. You act today or you let this card expire.",
-   "likelihood": "Likely (about 70%) you can complete the Ensure step today by reading the campaign at osaidefense.org and sending the veto ask before December 19, 2026.",
-   "confidence": "high, based on the New York Senate bill page for the act text and the Assembly action record for delivery to the governor on December 8, 2026",
-   "impacts": {
-    "Financial": "You keep selling a newsletter or summary service built with an open model. You skip label redesign work and penalty risk on every item.",
-    "Social": "You show up before the deadline and you build bonding ties with small publishers who defend open tools. You become a name your peers trust.",
-    "Health": "You keep plain summaries of health and weather news flowing to readers in New York. You help small outlets keep publishing without a legal review on each item.",
-    "Moral": "You defend publishing with tools anyone may inspect and run. You keep faith with open release at small cost to yourself."
-   },
-   "sourced_from": "New York Senate bill page for S8451B",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.nysenate.gov/legislation/bills/2025/S8451",
-    "label": "New York Senate bill page"
-   },
-   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#ny-s8451b",
-   "review": "Not yet reviewed",
-   "hypotheses": [
-    "Governor Hochul vetoes S8451B and small publishers keep publishing without a label duty.",
-    "Governor Hochul signs S8451B and the label duty takes effect sixty days later."
-   ],
-   "diagnostic_evidence": "A veto message by December 19, 2026 supports the first hypothesis. A signing statement supports the second.",
-   "assumptions": [
-    {
-     "text": "You publish or plan to publish news, summaries, or a newsletter that readers in New York can open.",
-     "test": "You check whether your site or newsletter reaches New York readers and uses an open model to draft or summarize.",
-     "review_date": "2026-12-20"
-    }
-   ],
-   "indicators": [
-    "Governor Hochul signs or vetoes S8451B by December 19, 2026",
-    "The attorney general publishes labeling guidance",
-    "A small publisher floor enters a revised bill"
-   ],
-   "reroute_if": "Governor Hochul vetoes the bill: move to Share and send the win to small publishers. She signs it: stay Ensure and add the top of page label to items the act covers.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "S8451B adds General Business Law article 48, covers websites, newsletters, and podcasts with no size floor, and requires a conspicuous top of page label on news content substantially created with generative AI, with a copyright registration exception."
-    },
-    {
-     "type": "fact",
-     "text": "The Assembly action record shows delivery to the governor on December 8, 2026, and the act takes effect on the sixtieth day after it becomes law, with penalties of $1,000 for a first offense and $5,000 for each later offense."
-    },
-    {
-     "type": "assumption",
-     "text": "You publish or plan to publish news, summaries, or a newsletter that readers in New York can open."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Ensure step today by reading the campaign at osaidefense.org and sending the veto ask before December 19, 2026."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "S8451B adds General Business Law article 48, covers websites, newsletters, and podcasts with no size floor, and requires a conspicuous top of page label on news content substantially created with generative AI, with a copyright registration exception.",
-     "source": "A",
-     "information": "2",
-     "source_name": "New York Senate bill page for S8451B"
-    },
-    {
-     "claim": "The Assembly action record shows delivery to the governor on December 8, 2026, and the act takes effect on the sixtieth day after it becomes law, with penalties of $1,000 for a first offense and $5,000 for each later offense.",
-     "source": "A",
-     "information": "2",
-     "source_name": "New York Assembly action record and Senate bill page"
-    },
-    {
-     "claim": "You publish or plan to publish news, summaries, or a newsletter that readers in New York can open.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you can complete the Ensure step today by reading the campaign at osaidefense.org and sending the veto ask before December 19, 2026.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "question_type": "estimative",
@@ -20040,105 +19478,6 @@
      "url": "https://fullylocaltranscribe.com/en/"
     }
    ],
-   "question_type": "estimative"
-  },
-  {
-   "title": "Enter the Fireworks buildathon by December 20 on the open-weight-only option",
-   "decision": "Exploit",
-   "openness": "open weights",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "why": "Fireworks runs its Ultra-fast Buildathon from December 14 to 20, 2026. Submissions close Sunday, December 20, 2026 at 8:59 PM Pacific. The rules let you choose the Fireworks-hosted open-weight-only option. You choose that option, you build one working project on a named open weights model, and you refuse the mixed open and closed route. The rules require a public GitHub repository, a demo video with a human speaker, and private Nexus usage screenshots. The rules publish no award values or allocation yet, so you count no prize money from this card. You register today, you build in public, and you submit before the deadline.",
-   "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
-   "evidence": {
-    "primary": true,
-    "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
-    "label": "Fireworks buildathon official rules"
-   },
-   "sourced_from": "Fireworks buildathon official rules",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step by submitting one open-weight-only project before submissions close on December 20, 2026.",
-   "confidence": "medium, based on the official rules for dates, the open-weight-only option, and submission materials, with registration approval and award values still open",
-   "impacts": {
-    "Financial": "You gain any prize Fireworks publishes and awards you, and you count no prize money before Fireworks publishes award values.",
-    "Social": "You meet builders who chose the open-weight-only option with you. You build bridging ties with judges and builders who see your public repository.",
-    "Health": "You scope one small project you can finish by December 20. You protect your sleep by cutting features instead of pulling an all-nighter.",
-    "Moral": "You show judges a working project built only on open weights. You defend open distribution by proving builders choose it when given the choice."
-   },
-   "hypotheses": [
-    "You submit one open-weight-only project before December 20, 2026 and judges review it.",
-    "Registration, time, or materials block your submission before the deadline."
-   ],
-   "diagnostic_evidence": "A submission confirmation supports the first hypothesis. A closed deadline with no confirmation supports the second.",
-   "assumptions": [
-    {
-     "text": "You can register, get approval, and build one working project before December 20, 2026.",
-     "test": "You register today and confirm approval before you build.",
-     "review_date": "2026-12-20"
-    }
-   ],
-   "indicators": [
-    "Fireworks approves your registration",
-    "Your public repository runs the project",
-    "You submit before December 20, 2026 at 8:59 PM Pacific"
-   ],
-   "reroute_if": "You submit on time: stay Exploit through judging, then sell the project as private setup work. You miss the deadline: move to Ignore for this buildathon and keep the repository public.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The Fireworks Ultra-fast Buildathon runs December 14 to 20, 2026, and submissions close Sunday, December 20, 2026 at 8:59 PM Pacific."
-    },
-    {
-     "type": "fact",
-     "text": "The buildathon rules let you choose the Fireworks-hosted open-weight-only option instead of Nexus Auto with open and closed models."
-    },
-    {
-     "type": "fact",
-     "text": "The buildathon rules require a public GitHub repository, a demo video with a human speaker, and private Nexus usage screenshots, and the rules publish no award values or allocation yet."
-    },
-    {
-     "type": "assumption",
-     "text": "You can register, get approval, and build one working project before December 20, 2026."
-    },
-    {
-     "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step by submitting one open-weight-only project before submissions close on December 20, 2026."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The Fireworks Ultra-fast Buildathon runs December 14 to 20, 2026, and submissions close Sunday, December 20, 2026 at 8:59 PM Pacific.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Fireworks buildathon official rules"
-    },
-    {
-     "claim": "The buildathon rules let you choose the Fireworks-hosted open-weight-only option instead of Nexus Auto with open and closed models.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Fireworks buildathon official rules"
-    },
-    {
-     "claim": "The buildathon rules require a public GitHub repository, a demo video with a human speaker, and private Nexus usage screenshots, and the rules publish no award values or allocation yet.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Fireworks buildathon official rules"
-    },
-    {
-     "claim": "You can register, get approval, and build one working project before December 20, 2026.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Even chance (about 50%) you can complete the Exploit step by submitting one open-weight-only project before submissions close on December 20, 2026.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "date": "2026-12-17",
-   "featured": false,
-   "scripts": {},
-   "links": [],
    "question_type": "estimative"
   },
   {
