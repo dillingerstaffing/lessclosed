@@ -446,6 +446,93 @@
  ],
  "opportunities": [
   {
+   "title": "Test ZONOS3-Small on one rented 80 GB GPU before you sell tagged transcripts and dubbed samples",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Zyphra released ZONOS3-Small under Apache License 2.0 in December 2026. The mixture of experts audio model holds 61 billion total parameters with 3.9 billion active, and one checkpoint does controllable text to speech with voice cloning, speech recognition with tagged transcripts, speech translation, and audio questions. With 8 bit experts the weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, which you rent by the hour for a pilot instead of buying. Zyphra calls this release a base checkpoint, so you test it on client audio before you sell anything. It is open weights, not fully open source, because Zyphra publishes weights and runtimes with no training data or rebuild recipe, and no fully open source model on this board does tagged multilingual recognition plus controllable speech in one checkpoint, which is the plain reason for the pick. Your customer type is small podcast and video localization studios and call quality firms that pay per minute today. You reach them through producer and studio outreach. You test a price of $750 for a paid pilot on 5 to 10 hours of their audio, one tagged transcript set plus one dubbed sample they check, then you price per finished hour with rented GPU time inside the quote. You sell finished checked work, never access by the token.",
+   "likelihood": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
+   "confidence": "medium, based on the Zyphra release page for license, tasks, and hardware, with quality on your client audio still unrun",
+   "impacts": {
+    "Financial": "You charge one studio or call quality firm for a paid pilot, then per finished hour. You keep the margin after rented GPU time, because Apache License 2.0 lets you sell work from weights you host.",
+    "Social": "You build a bridging tie with studios and firms that hold client audio they cannot send out today. You earn referrals when a tagged transcript and a dubbed sample pass their check on schedule.",
+    "Health": "You run one bounded pilot in planned sittings on rented hardware. You stop at the client review instead of processing a full archive on spec.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that ZONOS3-Small is open weights, not fully open source, and that it is a base checkpoint you tested before selling."
+   },
+   "sourced_from": "Zyphra ZONOS3-Small release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.zyphra.com/our-work/zonos3-small",
+    "label": "Zyphra ZONOS3-Small release page"
+   },
+   "url": "https://www.zyphra.com/our-work/zonos3-small",
+   "links": [],
+   "hypotheses": [
+    "A studio or call quality firm pays for tagged transcripts and dubbed samples after ZONOS3-Small passes review on its own audio.",
+    "Base checkpoint errors or rented GPU cost keep ZONOS3-Small a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that passes client review supports the first hypothesis. Heavy correction time or GPU cost above the quote supports the second.",
+   "indicators": [
+    "The 8 bit weights load on one rented 80 GB GPU",
+    "One named studio or firm agrees to a paid pilot",
+    "Pilot transcripts and dubbed sample pass review inside your quoted price"
+   ],
+   "reroute_if": "Your pilot passes and one client signs: stay on Exploit and sell finished hours. Correction time eats the margin twice: move to Ignore for this checkpoint and keep the client on hand transcription.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ZONOS3-Small is a 61 billion total, 3.9 billion active mixture of experts audio model released under Apache License 2.0 for text to speech, speech recognition with tagged transcripts, speech translation, and audio questions."
+    },
+    {
+     "type": "fact",
+     "text": "Zyphra states 8 bit expert weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, and calls this release a base checkpoint."
+    },
+    {
+     "type": "assumption",
+     "text": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ZONOS3-Small is a 61 billion total, 3.9 billion active mixture of experts audio model released under Apache License 2.0 for text to speech, speech recognition with tagged transcripts, speech translation, and audio questions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Zyphra ZONOS3-Small release page"
+    },
+    {
+     "claim": "Zyphra states 8 bit expert weights take 58 GB and run on one NVIDIA H100 or other 80 GB GPU, and calls this release a base checkpoint.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Zyphra ZONOS3-Small release page"
+    },
+    {
+     "claim": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small podcast or video localization studio or call quality firm you can reach pays per minute for transcription and dubbing today, holds client audio it would rather not send out, and will pay for checked finished work from a model you host.",
+     "test": "You run one named client pilot on rented hardware and ask for a signed per finished hour order before you quote a full price.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
    "title": "Sell private speaker labeled meeting transcripts with dots.scribe-mini",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
