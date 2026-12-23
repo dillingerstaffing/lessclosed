@@ -26865,6 +26865,180 @@
      "source_name": "analyst judgment based on the mesm-tts model card"
     }
    ]
+  },
+  {
+   "title": "Test NVIDIA Nemotron-Labs Cascade-3 30B-A3B on one shop repo, then sell a private coding setup",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "NVIDIA released Nemotron-Labs Cascade-3-30B-A3B under the OpenMDW License Agreement version 1.1. The model holds about 30 billion parameters with about 3 billion active per token, and NVIDIA built it for agentic coding, terminal use, and tool calling with a stated context limit above one million tokens. NVIDIA reports strong scores in its own evaluation setup, and one community quant report found it behind a rival on their agent tasks, so you prove it on one shop repo before you quote. Small software shops guard client code they cannot send to a hosted service, and they still pay per token for coding help. You reach one small software shop or agency through local outreach and test a $750 to $1,500 setup price for the install, the repo test, and one month of fixes. Cascade-3 is open weights, not fully open source, because NVIDIA does not publish the training data and code needed to rebuild it.",
+   "likelihood": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove Cascade-3 on that shop repo and hardware.",
+   "confidence": "medium, based on the NVIDIA model card for license, size, and intended use, with quality on your client repo still unrun",
+   "impacts": {
+    "Financial": "You charge one small software shop $750 to $1,500 for a private coding setup on hardware the shop owns. You keep the fee without a per token bill, because the OpenMDW-1.1 weights run on that machine.",
+    "Social": "You build a bridging tie with software shops that guard client code and cannot send it out. You earn referrals when the setup passes a repo test the shop chose.",
+    "Health": "You run one bounded repo test in planned sittings on local hardware. You stop at the shop review instead of tuning the setup without a signed pilot.",
+    "Moral": "You exercise your right to run and sell work on open weights under a permissive license. You state plainly that Cascade-3 is open weights, not fully open source."
+   },
+   "sourced_from": "NVIDIA Nemotron-Labs Cascade-3 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "label": "Cascade-3 model card"
+   },
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "links": [],
+   "hypotheses": [
+    "A small software shop pays for a private Cascade-3 coding setup after it passes a test on its own repo.",
+    "Weak tool calling or slow local speed on real repo work keeps Cascade-3 a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that passes the shop repo review supports the first hypothesis. Failed tool calls or slow answers on that repo support the second.",
+   "indicators": [
+    "Cascade-3 runs at usable speed on hardware you can test",
+    "One named software shop agrees to a paid repo test",
+    "The setup finishes shop chosen coding tasks inside your quoted price"
+   ],
+   "reroute_if": "Your repo test passes and one shop signs: stay on Exploit and sell setups. Tool calling fails twice: move to Ignore for this model and keep the shop on its current tools.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA released Nemotron-Labs Cascade-3-30B-A3B under the OpenMDW License Agreement version 1.1, with about 30 billion parameters, about 3 billion active per token, and a stated context limit above one million tokens."
+    },
+    {
+     "type": "fact",
+     "text": "NVIDIA built Cascade-3 for agentic coding, terminal use, and tool calling, and reports its benchmark scores from its own evaluation setup."
+    },
+    {
+     "type": "assumption",
+     "text": "A small software shop or agency you can reach holds client code it cannot send to a hosted model, owns or will buy hardware that runs Cascade-3, and will pay for a private coding setup on its own machine."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove Cascade-3 on that shop repo and hardware."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA released Nemotron-Labs Cascade-3-30B-A3B under the OpenMDW License Agreement version 1.1, with about 30 billion parameters, about 3 billion active per token, and a stated context limit above one million tokens.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Cascade-3 model card"
+    },
+    {
+     "claim": "NVIDIA built Cascade-3 for agentic coding, terminal use, and tool calling, and reports its benchmark scores from its own evaluation setup.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA Cascade-3 model card"
+    },
+    {
+     "claim": "A small software shop or agency you can reach holds client code it cannot send to a hosted model, owns or will buy hardware that runs Cascade-3, and will pay for a private coding setup on its own machine.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove Cascade-3 on that shop repo and hardware.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small software shop or agency you can reach holds client code it cannot send to a hosted model, owns or will buy hardware that runs Cascade-3, and will pay for a private coding setup on its own machine.",
+     "test": "You run Cascade-3 on one named shop repo and ask for a signed paid pilot at $750 to $1,500 before you quote support.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Test Matilda Quokka 1 40B before you sell one private reasoning and coding setup",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Maincode released Matilda Quokka 1, a 39.1 billion parameter open weights reasoning model, with weights on Hugging Face under the Apache 2.0 licence. Maincode reports the highest average across 24 benchmarks in its own harness, strongest in maths, code, and tools, and no independent evaluation backs those scores yet. Quokka joins pretrained layers from two open 27B models through a custom Relay part, so stock local runners may not load it and support takes real work. Small software and research teams guard code and documents they cannot send to a hosted service, and they still pay per token for reasoning help. You test Quokka on one team workload first, then test a $1,000 to $2,500 setup price for the install, the workload test, and one month of fixes. Quokka is open weights, not fully open source, because Maincode does not publish the training data and code needed to rebuild it.",
+   "likelihood": "Unlikely (about 30%) you land one paying private Quokka setup client this quarter, because the scores are Maincode own harness and the custom Relay part raises support risk.",
+   "confidence": "low, based on the Maincode release page for license, size, and method, with no independent evaluation and local loading still unproven by you",
+   "impacts": {
+    "Financial": "You charge one small team $1,000 to $2,500 for a private Quokka setup on hardware the team owns. You keep the fee without a per token bill, because the Apache 2.0 weights run on that machine.",
+    "Social": "You build a bridging tie with teams that guard private code and documents. You earn referrals when the setup passes a workload test the team chose.",
+    "Health": "You run one bounded workload test in planned sittings. You stop at the team review instead of supporting a custom architecture without a signed pilot.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that Quokka is open weights, not fully open source, and that its scores come from Maincode own harness."
+   },
+   "sourced_from": "Maincode Matilda Quokka 1 release page",
+   "evidence": {
+    "primary": true,
+    "url": "https://maincode.com/research/matilda-quokka",
+    "label": "Maincode Quokka release page"
+   },
+   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+   "links": [],
+   "hypotheses": [
+    "A small team pays for a private Quokka setup after it passes a test on its own workload.",
+    "Custom loading trouble or weaker real workload quality than the Maincode harness keeps Quokka a demo for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot that passes the team workload review supports the first hypothesis. Loading failures or weak answers on that workload support the second.",
+   "indicators": [
+    "Quokka loads and runs at usable speed on hardware you can test",
+    "One named team agrees to a paid workload test",
+    "The setup finishes team chosen tasks inside your quoted price"
+   ],
+   "reroute_if": "Your workload test passes and one team signs: stay on Exploit and sell setups. Loading or quality fails twice: move to Ignore for this model and keep the team on its current tools.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Maincode released Matilda Quokka 1, a 39.1 billion parameter open weights reasoning model, with weights on Hugging Face under the Apache 2.0 licence."
+    },
+    {
+     "type": "fact",
+     "text": "Maincode reports the highest average across 24 benchmarks in its own harness, and Quokka joins pretrained layers from two open 27B models through a custom Relay part."
+    },
+    {
+     "type": "assumption",
+     "text": "A small software or research team you can reach holds private code or documents, owns or will buy hardware that runs Quokka, and will pay for a private setup on its own machine."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you land one paying private Quokka setup client this quarter, because the scores are Maincode own harness and the custom Relay part raises support risk."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Maincode released Matilda Quokka 1, a 39.1 billion parameter open weights reasoning model, with weights on Hugging Face under the Apache 2.0 licence.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Maincode Quokka release page"
+    },
+    {
+     "claim": "Maincode reports the highest average across 24 benchmarks in its own harness, and Quokka joins pretrained layers from two open 27B models through a custom Relay part.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Maincode Quokka release page"
+    },
+    {
+     "claim": "A small software or research team you can reach holds private code or documents, owns or will buy hardware that runs Quokka, and will pay for a private setup on its own machine.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you land one paying private Quokka setup client this quarter, because the scores are Maincode own harness and the custom Relay part raises support risk.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small software or research team you can reach holds private code or documents, owns or will buy hardware that runs Quokka, and will pay for a private setup on its own machine.",
+     "test": "You load Quokka yourself, run it on one named team workload, and ask for a signed paid pilot at $1,000 to $2,500 before you quote support.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
   }
  ],
  "capital_definitions": {
