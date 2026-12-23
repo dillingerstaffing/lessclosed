@@ -482,6 +482,8 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "build-an-overnight-agent-crew-on-one-fully-open-model-by-december-23-for-up-to-1-500-cash-in-night-shift":"",
+ "apply-for-fly-io-startup-credits-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model":"apply-for-fly-io-startup-credits-up-to-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model",
  "ask-governor-hochul-to-veto-or-delay-new-york-a6578b-or-post-your-training-data-summary-by-january-1":"post-your-training-data-summary-by-january-1-2027-under-new-york-chapter-507-and-ask-albany-to-protect-small-open-developers",
  "build-a-forge-agent-app-on-one-self-hosted-fully-open-model-by-december-22-for-a-15-000-codegeist-first-prize":"",
  "build-an-agent-factory-where-every-seat-runs-an-open-model-by-december-21-for-a-share-of-3-500-from-band-and-starfield":"",
@@ -584,7 +586,7 @@ redirects={
  "enter-the-nia-start-up-challenge-by-january-15-for-a-24-000-cash-finalist-prize-to-build-open-ai-for-healthy-aging":"enter-the-nia-start-up-challenge-by-january-15-for-a-24-000-cash-finalist-prize-by-fine-tuning-one-fully-open-model-for-healthy-aging",
  "build-an-open-source-scouting-tool-by-january-12-for-a-6-000-cash-category-prize-from-cloud9-and-jetbrains":"build-a-scouting-tool-on-one-fully-open-model-by-january-12-for-6-000-from-cloud9-and-jetbrains",
  "send-this-nsf-data-provenance-grant-to-a-research-team-by-january-20":"send-this-nsf-data-provenance-grant-to-a-research-team-building-provenance-for-one-open-model-training-dataset-by-january-20",
- "build-an-overnight-agent-crew-by-december-23-for-up-to-1-500-cash-in-night-shift":"build-an-overnight-agent-crew-on-one-fully-open-model-by-december-23-for-up-to-1-500-cash-in-night-shift",
+ "build-an-overnight-agent-crew-by-december-23-for-up-to-1-500-cash-in-night-shift":"",
  "apply-for-a-100-000-goose-grant-to-build-open-source-agent-work-for-12-months":"apply-for-a-100-000-goose-grant-to-distribute-and-evaluate-one-fully-open-model-for-12-months",
  "finish-one-tether-qvac-task-for-up-to-4-000-in-grant-pay-for-local-ai-work":"finish-one-tether-qvac-on-device-inference-task-running-a-fully-open-model-for-up-to-4-000-in-grant-pay",
  "install-opensky-and-sell-private-voice-control-setups-that-run-on-the-client-desktop":"",
@@ -683,7 +685,7 @@ redirects={
  "apply-for-a-futo-microgrant-of-1-000-to-5-000-to-create-and-release-one-fully-open-model":"apply-for-a-futo-microgrant-of-1-000-to-5-000-for-one-open-source-ai-tool-release",
  "apply-for-up-to-30-000-in-vultr-open-source-credits-to-host-and-distribute-one-fully-open-model":"apply-for-500-a-year-in-starting-vultr-open-source-credits-to-host-and-distribute-one-fully-open-model",
  "run-the-sunflower-gguf-on-one-machine-and-sell-private-african-language-translation":"send-the-sunflower-gguf-setup-to-one-clinic-school-or-aid-group-that-owns-a-machine",
- "apply-for-fly-io-startup-credits-up-to-100-000-and-spend-them-hosting-one-fully-open-model":"apply-for-fly-io-startup-credits-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model",
+ "apply-for-fly-io-startup-credits-up-to-100-000-and-spend-them-hosting-one-fully-open-model":"apply-for-fly-io-startup-credits-up-to-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model",
  "apply-to-gmi-cloud-scale-cohort-3-for-500-in-credits-plus-up-to-4-500-in-matching-credits-to-host-one-fully-open-model":"apply-to-gmi-cloud-scale-cohort-3-for-500-in-credits-to-host-one-fully-open-model",
 }
 # Scope gate (Chris, 2026-12-17): open source AI models only, not open

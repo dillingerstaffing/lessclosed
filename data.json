@@ -6342,10 +6342,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "DEV runs OpenClaw Challenge Round 2 through December 23, with submissions due at 11:59 PM Pacific. OpenClaw is a free, open source AI assistant you run on your own computer, and you can use any model available to you, including local models, so you power the entry with a fully open model you control. Three track winners each receive $1,000 in Requesty credits, the best overall winner receives an additional $2,000 in credits, and one sponsor track winner receives an NVIDIA DGX Spark for the best implementation of NVIDIA OpenShell. You publish one DEV post with the submission template and the challenge tag, with a short demo video. Teams are allowed and participants must be 18 or older. Your entry runs solely on one named fully open model on your own machine, with no closed model seat.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step by December 23 by building one small workflow, recording a short demo, and publishing the DEV post.",
+   "likelihood": "Even chance (about 50%) you can complete the Exploit step by December 23 if you start today, by building one small workflow, recording a short demo, and publishing the DEV post.",
    "confidence": "high, based on the DEV OpenClaw Challenge Round 2 page for the deadline, prizes, local model rule, and entry steps",
    "impacts": {
-    "Financial": "You earn a shot at a DGX Spark you can run open models on at home.",
+    "Financial": "You earn a shot at $1,000 in Requesty credits and a DGX Spark you can run open models on at home.",
     "Social": "You join builders who run open assistants on their own computers. You build a bridging tie to DEV readers who copy and hire from public demos.",
     "Health": "You automate one recurring headache and keep your evenings for rest. You finish one bounded build with a clear deadline instead of an open ended project.",
     "Moral": "You defend creating, using, and distributing open source AI by shipping a public workflow anyone can inspect. You show an assistant that answers to its owner, not a platform."
@@ -6396,7 +6396,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step by December 23 by building one small workflow, recording a short demo, and publishing the DEV post."
+     "text": "Even chance (about 50%) you can complete the Exploit step by December 23 if you start today, by building one small workflow, recording a short demo, and publishing the DEV post."
     }
    ],
    "grades": [
@@ -6425,7 +6425,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step by December 23 by building one small workflow, recording a short demo, and publishing the DEV post.",
+     "claim": "Even chance (about 50%) you can complete the Exploit step by December 23 if you start today, by building one small workflow, recording a short demo, and publishing the DEV post.",
      "source": "B",
      "information": "3",
      "source_name": "DEV OpenClaw Challenge Round 2 page"
@@ -7772,7 +7772,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Together AI runs a selection-based Startup Accelerator for AI startups. The Build tier covers startups that raised up to $5M and gives up to $15,000 in free platform credits plus 3 hours of forward deployed engineering time. Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters. The credits pay the training bill while the model stays yours to distribute. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
+   "why": "Together AI runs a selection-based Startup Accelerator for AI startups. The Build tier covers startups that raised up to $5M and gives up to $15,000 in free platform credits plus 3 hours of forward deployed engineering time. Credits cover serverless inference, dedicated endpoints, fine-tuning, and instant clusters, and they do not apply to Reserved GPU Clusters. You spend the credits fine-tuning and serving one named fully open model, and the model stays yours to distribute. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Likely (about 70%) you can submit a complete application this week with one fine-tuning plan for a fully open model.",
    "confidence": "high, based on the Together AI Startup Accelerator page for the Build tier limit, the credit amount, and the covered services",
    "impacts": {
@@ -9556,7 +9556,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Baseten for Startups gives accepted startups free credits, up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs. The program exists to deploy open source, fine-tuned, or custom models into production, so you spend the training and deployment credits on a model you own and can release. Credits expire six months after the grant, and Baseten excludes consultancies, agencies, dev shops, nonprofits, and similar firms, so a product startup is the fit. You apply with a working product and a named open source model you will train or serve.",
+   "why": "Baseten for Startups gives accepted startups free credits, up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs. The program exists to deploy open source, fine-tuned, or custom models into production, so you spend the training and deployment credits on a model you own and can release. Credits expire six months after the grant, and Baseten excludes consultancies, agencies, dev shops, nonprofits, and similar firms, so a product startup is the fit. You apply with a working product and a named open source model you will train or serve. The stated ceilings are not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month by applying to Baseten for Startups with a named open source model and product.",
    "confidence": "medium, based on the Baseten startup program page for the credit amounts and the open source deployment purpose",
    "impacts": {
@@ -9635,11 +9635,7 @@
      "information": "3",
      "source_name": "Baseten startup program page"
     }
-   ],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 2500
-   }
+   ]
   },
   {
    "title": "Oppose the AI Risk Assessment and Safety Act unless hazard levels cannot gate open releases",
@@ -10452,7 +10448,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The National Science Foundation funds small businesses that turn high risk technology into products people buy. Phase I pays up to $305,000 for 6 to 18 months of research and development. You first send a project pitch, and NSF invites you to send a full proposal only if staff accept the pitch. The next full proposal deadline is March 4, 2027, so you pitch now and leave time for the reply. Your firm must qualify as a small business concern with 500 employees or fewer, counting affiliates. You pitch one named fully open model product, with weights, training data, and code released so anyone can rebuild it.",
+   "why": "The National Science Foundation funds small businesses that turn high risk technology into products people buy. Phase I pays up to $305,000 for 6 to 18 months of research and development. The median Phase I award was $305,000 in fiscal 2026, at the cap, in an analysis of NSF award records. You first send a project pitch, and NSF invites you to send a full proposal only if staff accept the pitch. The next full proposal deadline is March 4, 2027, so you pitch now and leave time for the reply. Your firm must qualify as a small business concern with 500 employees or fewer, counting affiliates. You pitch one named fully open model product, with weights, training data, and code released so anyone can rebuild it.",
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month by sending one NSF SBIR project pitch for an open source AI product your small business will own.",
    "confidence": "medium, based on the NSF SBIR solicitation for the Phase I amount, the pitch first rule, the March 4, 2027 deadline, and the no equity terms",
    "impacts": {
@@ -10495,6 +10491,10 @@
     },
     {
      "type": "fact",
+     "text": "The median Phase I award was $305,000 in fiscal 2026, at the cap, in an analysis of NSF award records."
+    },
+    {
+     "type": "fact",
      "text": "Phase I proposers must first submit a project pitch and receive an official invitation, and the next full proposal deadline is March 4, 2027."
     },
     {
@@ -10516,6 +10516,12 @@
      "source": "A",
      "information": "1",
      "source_name": "NSF SBIR solicitation nsf26-510"
+    },
+    {
+     "claim": "The median Phase I award was $305,000 in fiscal 2026, at the cap, in an analysis of NSF award records.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analysis of NSF Awards API records"
     },
     {
      "claim": "Phase I proposers must first submit a project pitch and receive an official invitation, and the next full proposal deadline is March 4, 2027.",
@@ -12844,117 +12850,6 @@
    "money": {
     "kind": "credits",
     "amount_usd": 1000
-   }
-  },
-  {
-   "title": "Build an overnight agent crew on one fully open model by December 23 for up to $1,500 cash in Night Shift",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "WeMakeDevs runs Night Shift from December 17 to 23, 2026, sponsored by Sonar and Future AGI. Best use of both tools pays $1,500 cash. Best use of Tirion and best use of Omega each pay $1,000 cash. You build a small agent crew with Tirion, run it on Omega, and point it at a fully open model you run yourself. Omega is an open source framework, and it saves progress so a stopped crew resumes where it stopped. You submit a public repo, a passing SonarQube quality gate, a six hour run log, and a demo video. The page states no closing time, and the six hour run log must finish before you submit. The tradeoff is plain: the window is short, and the overnight proof is sellable to small teams after the contest ends. One named fully open model that you run yourself is the crew brain, and you publish the model configuration and the run evaluation.",
-   "likelihood": "Unlikely (about 20%) you complete the Exploit step by December 23 if you start today, because the six hour run, quality gate, and demo video must all finish before an unstated closing time.",
-   "confidence": "medium, based on the Night Shift page for the dates, cash prizes, and submission rules, with your overnight run still untested",
-   "impacts": {
-    "Financial": "You earn up to $1,500 cash if judges pick your crew.",
-    "Social": "You join builders who run agents overnight in public. You build a bridging tie to Sonar, Future AGI, and WeMakeDevs participants.",
-    "Health": "You let the crew work while you sleep on your normal schedule. You read the morning log in one short sitting.",
-    "Moral": "You defend open source by publishing the crew, the run log, and the checks. You show the restart test in the open."
-   },
-   "sourced_from": "Night Shift page",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.wemakedevs.org/hackathons/nightshift",
-    "label": "hackathon page"
-   },
-   "url": "https://www.wemakedevs.org/hackathons/nightshift",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Your crew finishes one real chore overnight, and judges rank it for a cash prize.",
-    "The crew stalls or the quality gate fails, and you submit a weaker entry."
-   ],
-   "diagnostic_evidence": "A six hour log with a finished chore supports the first hypothesis. A stalled run or a failing gate supports the second.",
-   "assumptions": [
-    {
-     "text": "You can give the crew one real chore from a repo you control and let it run overnight.",
-     "test": "You pick one chore and run the crew for one hour before the overnight run.",
-     "review_date": "2026-12-23"
-    }
-   ],
-   "indicators": [
-    "Your crew passes the SonarQube quality gate",
-    "Your six hour run log shows a finished chore",
-    "Submissions close on December 23"
-   ],
-   "reroute_if": "Judges pay or a team hires the crew: stay Exploit and sell overnight chores. The run stalls: move to Ignore for contests and keep the crew for your own repo.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Night Shift runs December 17 to 23, 2026, and submissions close December 23 at 11:59 PM IST."
-    },
-    {
-     "type": "fact",
-     "text": "Best use of both tools pays $1,500 cash, and best use of Tirion and best use of Omega each pay $1,000 cash."
-    },
-    {
-     "type": "fact",
-     "text": "You submit a public repo, a passing SonarQube quality gate, a six hour run log, and a demo video of three minutes or less."
-    },
-    {
-     "type": "judgment",
-     "text": "Omega is an open source agent framework, and you can point the crew at a fully open model you run yourself."
-    },
-    {
-     "type": "assumption",
-     "text": "You can give the crew one real chore from a repo you control and let it run overnight."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 20%) you complete the Exploit step by December 23 if you start today, because the six hour run, quality gate, and demo video must all finish before an unstated closing time."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Night Shift runs December 17 to 23, 2026, and submissions close December 23 at 11:59 PM IST.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Night Shift page"
-    },
-    {
-     "claim": "Best use of both tools pays $1,500 cash, and best use of Tirion and best use of Omega each pay $1,000 cash.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Night Shift page"
-    },
-    {
-     "claim": "You submit a public repo, a passing SonarQube quality gate, a six hour run log, and a demo video of three minutes or less.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Night Shift page"
-    },
-    {
-     "claim": "Omega is an open source agent framework, and you can point the crew at a fully open model you run yourself.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Night Shift page"
-    },
-    {
-     "claim": "You can give the crew one real chore from a repo you control and let it run overnight.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 20%) you complete the Exploit step by December 23 if you start today, because the six hour run, quality gate, and demo video must all finish before an unstated closing time.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Night Shift page"
-    }
-   ],
-   "money": {
-    "kind": "cash",
-    "amount_usd": 1500
    }
   },
   {
@@ -20233,11 +20128,11 @@
    "question_type": "estimative"
   },
   {
-   "title": "Apply for Fly.io startup credits, $1,000 bootstrapped, and spend them hosting one fully open model",
+   "title": "Apply for Fly.io startup credits, up to $1,000 bootstrapped, and spend them hosting one fully open model",
    "decision": "Exploit",
    "openness": "both",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "Fly.io gives startup credits that pay for Machines usage, not you. A bootstrapped registered company can get up to $1,000, a venture backed startup up to $25,000, and a top tier venture or accelerator backed startup up to $100,000. Credits cover Machines, Sprites, Managed Postgres, volumes, and bandwidth, they expire one year after Fly.io adds them, and your organization needs a payment method on file before Fly.io adds credits. Fly.io states no open output rule, so the open model comes from your action: you spend the credits hosting one fully open model in a Docker image and you keep the weights downloadable. The credits pay a hosting bill, not you. Bootstrapped readers get up to $1,000. The $100,000 tier needs venture or accelerator backing, and this card counts only the bootstrapped tier.",
+   "why": "Fly.io gives startup credits that pay for Machines usage, not you. A bootstrapped registered company can get up to $1,000, a venture backed startup up to $25,000, and a top tier venture or accelerator backed startup up to $100,000. Credits cover Machines, Sprites, Managed Postgres, volumes, and bandwidth, they expire one year after Fly.io adds them, and your organization needs a payment method on file before Fly.io adds credits. Fly.io states no open output rule, so the open model comes from your action: you spend the credits hosting one fully open model in a Docker image and you keep the weights downloadable. The credits pay a hosting bill, not you. Bootstrapped readers get up to $1,000. The $100,000 tier needs venture or accelerator backing. The stated ceilings are not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://fly.io/startups/",
    "evidence": {
     "primary": true,
@@ -20329,11 +20224,7 @@
    "featured": false,
    "scripts": {},
    "links": [],
-   "question_type": "estimative",
-   "money": {
-    "kind": "credits",
-    "amount_usd": 1000
-   }
+   "question_type": "estimative"
   },
   {
    "title": "Claim about $1,000 in DeepInfra Nemotron credits as an NVIDIA Inception member and evaluate one open Nemotron model",
@@ -26145,7 +26036,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "SenseTime released SenseNova-Decision-4B on December 23, 2026, under the Apache License 2.0. The 4 billion parameter model extends a Qwen3.5 vision language backbone and returns structured JSON instead of prose: option probabilities, true or false probabilities, scores, image boxes, and video start and end times, across text, image, or video input with up to 256K context. The card says a Q8 build expected December 24 uses just over 6 GB of video memory and runs on an RTX 3060 8GB class card. It is open weights, not fully open source, because you cannot rebuild it from published data. The card warns that a high predicted probability does not guarantee a correct answer and tells you to route uncertain calls to a reviewer, so you sell triage with human review, never autonomous decisions. You sell to small online sellers, marketplace operators, and support teams who route tickets, sort listings, or search video by hand or pay per call. You charge $500 to $2,000 to set up and test the model on their own queue, then $99 to $299 a month for support, and you start with one paid pilot scored against their past decisions.",
+   "why": "SenseTime released SenseNova-Decision-4B on December 23, 2026, under the Apache License 2.0. The 4 billion parameter model extends a Qwen3.5 vision language backbone and returns structured JSON instead of prose: option probabilities, true or false probabilities, scores, image boxes, and video start and end times, across text, image, or video input with up to 256K context. The card says a Q8 build expected December 24 uses just over 6 GB of video memory and runs on an RTX 3060 8GB class card. It is open weights, not fully open source, because you cannot rebuild it from published data. The card warns that a high predicted probability does not guarantee a correct answer and tells you to route uncertain calls to a reviewer, so you sell triage with human review, never autonomous decisions. You sell to small online sellers, marketplace operators, and support teams who route tickets, sort listings, or search video by hand or pay per call. You reach them through local outreach, Upwork, or the seller and support communities where they already ask for queue help. You charge $500 to $2,000 to set up and test the model on their own queue, then $99 to $299 a month for support, and you start with one paid pilot scored against their past decisions.",
    "likelihood": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
    "confidence": "medium, based on the SenseNova-Decision-4B model card for license, outputs, and hardware, with accuracy on your client queue still unrun",
    "impacts": {
@@ -26232,7 +26123,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "GameAsset.dev released GameAsset-Tex-4B on December 23, 2026, with model weights under the Apache License 2.0. The LoRA textures a 3D mesh from multiple views at 2K resolution inside standard ComfyUI, runs locally on any 12 GB or larger NVIDIA GPU, and peaks at 8.29 GB of video memory in FP8. The card states the base model, text conditioning, and training dataset are Apache 2.0 or CC0, and the code and training recipe are published. It is open weights, not fully open source, because the exact training run is not packaged for rebuild. You sell to indie game studios and solo 3D asset sellers who hand paint textures for props or pay per asset. You charge $300 to $900 for a batch of textured props, or $500 to set up the local ComfyUI workflow on hardware they own, and you start with one paid sample textured from their own mesh.",
+   "why": "GameAsset.dev released GameAsset-Tex-4B on December 23, 2026, with model weights under the Apache License 2.0. The LoRA textures a 3D mesh from multiple views at 2K resolution inside standard ComfyUI, runs locally on any 12 GB or larger NVIDIA GPU, and peaks at 8.29 GB of video memory in FP8. The card states the base model, text conditioning, and training dataset are Apache 2.0 or CC0, and the code and training recipe are published. It is open weights, not fully open source, because the exact training run is not packaged for rebuild. You sell to indie game studios and solo 3D asset sellers who hand paint textures for props or pay per asset. You reach them through indie game communities, asset seller marketplaces, and local outreach to small studios. You charge $300 to $900 for a batch of textured props, or $500 to set up the local ComfyUI workflow on hardware they own, and you start with one paid sample textured from their own mesh.",
    "likelihood": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
    "confidence": "medium, based on the GameAsset-Tex-4B model card for license, hardware, and training provenance, with quality on your client meshes still unrun",
    "impacts": {
@@ -26493,7 +26384,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "Meta Superintelligence Labs released Muse Glimmer 1.5 in December 2026 under the Apache License 2.0. The model holds about 29.6 billion parameters with a perception encoder, takes text, image, and video input, and states a context length above one million tokens. Meta ships INT4 and NVFP4 four bit builds for local deployment and a local inference engine that serves tool calling on your own computer. You run the INT4 build on one 24 GB GPU at a shorter context or on a 32 GB machine for the full context, and you prove it on one shop own repo before you quote. You reach one small software shop or agency through local outreach or Upwork and test a $750 to $1,500 setup price for the install, the repo test, and one month of fixes. Muse Glimmer 1.5 is open weights, not fully open source, because Meta does not publish the training data and code needed to rebuild it.",
+   "why": "Meta Superintelligence Labs released Muse Glimmer 1.5 in December 2026 under the Apache License 2.0. The model holds about 29.6 billion parameters with a perception encoder, takes text, image, and video input, and states a context length above one million tokens. Meta ships INT4 and NVFP4 four bit builds for local deployment and a local inference engine that serves tool calling on your own computer. You run the INT4 build on one 24 GB GPU at a shorter context or on a 32 GB machine for the full context, and you prove it on one shop own repo before you quote. Small software shops guard client code they cannot send to a hosted service, and they still pay per token for coding help. You reach one small software shop or agency through local outreach or Upwork and test a $750 to $1,500 setup price for the install, the repo test, and one month of fixes. Muse Glimmer 1.5 is open weights, not fully open source, because Meta does not publish the training data and code needed to rebuild it.",
    "likelihood": "Unlikely (about 30%) you land one paying private coding setup client this quarter, because you must first prove the INT4 build on that shop own repo and hardware.",
    "confidence": "medium, based on the Muse Glimmer 1.5 model card for license, size, context, and local builds, with quality on your client repo still unrun",
    "impacts": {
