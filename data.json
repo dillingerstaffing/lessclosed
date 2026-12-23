@@ -446,6 +446,185 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one Finnish private setup on Poro-3-35B-A3B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "AMD Silo AI and TurkuNLP released Poro-3-35B-A3B, a bilingual English and Finnish reasoning model with 35 billion total parameters and about 3 billion active per token, under the Apache License 2.0. The release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, plus training datasets and recipes in the playbook, so you can adapt the model and show your work. It is open weights, not fully open source, because you cannot rebuild the Qwen base model from published data. That trade earns its place only where Finnish quality is the job. The card warns that no full safety review has run and that medical, legal, and financial advice needs human oversight. You sell to Finnish firms, agencies, and software vendors whose customers write in Finnish and whose staff lose time fixing English first model output. You charge EUR 2,000 to EUR 5,000 to set up and test the model on their Finnish documents, then EUR 300 to EUR 800 a month for support. You reach buyers through Finnish business networks and agencies, and you start with one paid pilot on real support replies.",
+   "likelihood": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
+   "confidence": "medium, based on the Poro-3 model card for license, size, and limits, with quality scores measured by the release team and your client test still unrun",
+   "impacts": {
+    "Financial": "You charge one Finnish firm a setup fee after a paid pilot passes on its documents. You keep monthly support income while the firm keeps its data on its own machine.",
+    "Social": "You build a bridging tie with Finnish owners and agencies who need bilingual tools. You earn referrals when staff stop fixing English first output.",
+    "Health": "You run one bounded pilot in planned sittings. You stop at the pilot result instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that Poro-3 is open weights, not fully open source."
+   },
+   "sourced_from": "Poro-3-35B-A3B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+    "label": "Poro-3-35B-A3B model card"
+   },
+   "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+   "links": [
+    {
+     "label": "Poro 3 playbook from AMD Silo AI",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html"
+    }
+   ],
+   "hypotheses": [
+    "A Finnish firm pays for a private setup after Poro-3 handles its Finnish documents well.",
+    "Finnish quality or hardware cost keeps Poro-3 a research release for your buyers."
+   ],
+   "diagnostic_evidence": "A paid pilot with correct Finnish support replies on client documents supports the first hypothesis. Weak Finnish output or a refused pilot supports the second.",
+   "indicators": [
+    "Poro-3 runs on hardware your client can own or rent",
+    "One Finnish firm agrees to a paid pilot",
+    "Finnish replies pass staff review without heavy fixes"
+   ],
+   "reroute_if": "Your pilot passes and one firm signs: stay on Exploit and sell support. Finnish quality misses twice: move to Ignore for this model and keep the client on a fully open model.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Poro-3-35B-A3B is a bilingual English and Finnish reasoning model, 35 billion total parameters and about 3 billion active, released under the Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The Poro 3 release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, and the card warns that no full safety review has run."
+    },
+    {
+     "type": "assumption",
+     "text": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Poro-3-35B-A3B is a bilingual English and Finnish reasoning model, 35 billion total parameters and about 3 billion active, released under the Apache License 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Poro-3-35B-A3B model card"
+    },
+    {
+     "claim": "The Poro 3 release publishes continued pretraining, fine-tuning, and reinforcement learning checkpoints, and the card warns that no full safety review has run.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Poro-3-35B-A3B model card"
+    },
+    {
+     "claim": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A Finnish firm you can reach loses staff time fixing English first model output and will pay for a private bilingual setup that passes a pilot.",
+     "test": "You show Poro-3 on one named firm Finnish documents and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Test Pack of Pups before you sell one private assistant",
+   "decision": "Ensure",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "LoyalAI released Pack of Pups, a 35 billion parameter ternary mixture of experts model with about 3 billion parameters active per token, under the Apache License 2.0. The download is 16.05 GB and the weights take 11.6 GB, with a 4.4 GB lookup table that can stay on the SSD. The catch sits in the official path: unpacking needs about 112 GB of free disk and the card example serves the unpacked model on one H200. Small download does not yet mean small machine. LoyalAI reports keeping about 92 percent of the base model score across seven tests, with instruction following the weak spot, and scores come from the first checkpoint. It is open weights, not fully open source, because you cannot rebuild it from published data. You test the unpacked model on document questions and tool calls for one small law, accounting, or consulting firm that cannot send client material to a cloud API. You sell one fixed setup only after your test passes on hardware the firm can own or rent and one named firm agrees to a paid pilot.",
+   "likelihood": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test.",
+   "confidence": "medium, based on the Pack of Pups model card for license, size, and serving path, with benchmark scores measured by LoyalAI and your local test still unrun",
+   "impacts": {
+    "Financial": "You test one small download model before you spend client money. You charge a setup fee only after a firm signs a paid pilot.",
+    "Social": "You show a small firm a private assistant running under its control. You build a bridging tie with owners who guard client records.",
+    "Health": "You run one bounded test in planned sittings. You stop at the test result instead of supporting an unproven setup.",
+    "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that Pack of Pups is open weights, not fully open source."
+   },
+   "sourced_from": "Pack of Pups model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+    "label": "Pack of Pups model card"
+   },
+   "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+   "links": [],
+   "hypotheses": [
+    "Pack of Pups passes document and tool call tests on hardware a small firm can own or rent.",
+    "The 112 GB unpack path and weak instruction following keep Pack of Pups a research model for now."
+   ],
+   "diagnostic_evidence": "A clean run with correct document answers and tool calls supports the first hypothesis. A failed unpack, slow serving, or missed instructions support the second.",
+   "indicators": [
+    "The unpack step finishes and vLLM loads the model",
+    "Pack of Pups answers your document test and calls tools correctly",
+    "One named firm agrees to a paid pilot"
+   ],
+   "reroute_if": "Your test passes and one firm signs a paid pilot: move to Exploit. The unpack path or instruction following fails twice: move to Ignore until a small machine runtime ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Pack of Pups is a 35 billion parameter ternary mixture of experts model under the Apache License 2.0, with a 16.05 GB download and 11.6 GB of weights."
+    },
+    {
+     "type": "fact",
+     "text": "The official Pack of Pups path unpacks to about 112 GB on disk and the card example serves on one H200 with vLLM."
+    },
+    {
+     "type": "assumption",
+     "text": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Pack of Pups is a 35 billion parameter ternary mixture of experts model under the Apache License 2.0, with a 16.05 GB download and 11.6 GB of weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pack of Pups model card"
+    },
+    {
+     "claim": "The official Pack of Pups path unpacks to about 112 GB on disk and the card example serves on one H200 with vLLM.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pack of Pups model card"
+    },
+    {
+     "claim": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you complete the Ensure step this month by unpacking Pack of Pups and passing one document and tool call test.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "A small firm near you cannot send client material to a cloud API and will pay for a private assistant that passes a document test.",
+     "test": "You show the local test to one named firm and ask for a signed paid pilot before you quote a setup fee.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
    "title": "Test NVIDIA Dory2.0 4B locally at two loops before you sell one private reasoning setup",
    "decision": "Ensure",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -8002,7 +8181,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The Berkman Klein Center accepts fellowship applications until January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028. Track 1 fellows reside in Cambridge, Massachusetts and can receive a stipend of up to $6,250 per month, up to $75,000 for 12 months, from a limited and extremely competitive pool. Track 2 fellows from practice keep their primary employment, visit Cambridge at least three times, and receive a $10,000 stipend. Every fellow produces at least one significant public output, and the listed forms include open source research tools and datasets. Track 2 fellows sign a contributor license agreement so the work remains open to the public while they retain ownership. You propose one open source AI tool or dataset that helps people inspect, audit, or run open models themselves. You propose one named audit tool or evaluation dataset for one specific fully open model, published so anyone can rerun the checks on that model.",
+   "why": "The Berkman Klein Center accepts fellowship applications until January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028. Track 1 fellows reside in Cambridge, Massachusetts and can receive a stipend of up to $6,250 per month, up to $75,000 for 12 months, from a limited and extremely competitive pool. Track 2 fellows from practice keep their primary employment, visit Cambridge at least three times, and receive a $10,000 stipend. Every fellow produces at least one significant public output, and the listed forms include open source research tools and datasets. Track 2 fellows sign a contributor license agreement so the work remains open to the public while they retain ownership. You propose one open source AI tool or dataset that helps people inspect, audit, or run open models themselves. You propose one named audit tool or evaluation dataset for one specific fully open model, published so anyone can rerun the checks on that model. The money total counts the $10,000 practitioner track a working reader can claim, not the $75,000 residential ceiling.",
    "likelihood": "Likely (about 70%) you can complete the Exploit step this month by submitting one application with a public open source output plan before January 8, 2027.",
    "confidence": "high, based on the Berkman Klein Center open call page for the stipends, the two tracks, the public output forms, and the January 8 deadline",
    "impacts": {
@@ -8104,7 +8283,7 @@
    ],
    "money": {
     "kind": "grant",
-    "amount_usd": 75000
+    "amount_usd": 10000
    }
   },
   {
@@ -9592,7 +9771,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Anthropic pays fellows a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months of full-time research. Fellows primarily use external infrastructure such as open source models and public APIs, and the goal is a public output such as a paper. Anthropic runs multiple cohorts a year and reviews applications on a rolling basis, though the January cohort cutoff passed on October 30 and no next start date is stated. You need Python fluency and work authorization in the US, UK, or Canada, and no PhD is required. You apply now and pitch a project you run on open source models and publish in public. Your pitch names one fully open model, uses no closed API, and publishes the model artifacts or the evaluation code and data. No open cohort date is published today. You join the waitlist and you count no pay until Anthropic names a cohort and selects you.",
+   "why": "Anthropic pays fellows a weekly stipend of $4,615 plus benefits and about $15,000 a month in compute funding for four months of full-time research. Fellows primarily use external infrastructure such as open source models and public APIs, and the goal is a public output such as a paper. Anthropic runs multiple cohorts a year and reviews applications on a rolling basis, though the January cohort cutoff passed on October 30 and no next start date is stated. You need Python fluency and work authorization in the US, UK, or Canada, and no PhD is required. You apply now and pitch a project you run on open source models and publish in public. Your pitch names one fully open model, uses no closed API, and publishes the model artifacts or the evaluation code and data. No open cohort date is published today. You join the waitlist and you count no pay until Anthropic names a cohort and selects you. No cohort is open today, so this card counts no pay in the money totals.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by submitting a rolling Anthropic Fellows application built on open source models.",
    "confidence": "medium, based on the Anthropic Fellows posting for the stipend, compute funding, rolling review, and public output goal",
    "impacts": {
@@ -9671,11 +9850,7 @@
      "information": "3",
      "source_name": "Anthropic Fellows Program posting"
     }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 73840
-   }
+   ]
   },
   {
    "title": "Apply on a rolling basis for up to $25,000 in Baseten credits for product startups, consultancies and agencies excluded, to train and deploy an open source model",
@@ -10080,7 +10255,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The Generalist Gaming Agent competition asks you to submit one notebook that plays 32 real-time browser games offline on a single GPU, with four practice games public and the rest hidden. Total prizes are $50,000, the final submission deadline is March 1, 2027, and Kaggle and Google DeepMind sponsor the competition. The rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use. You build the agent in the open, keep the code as a portfolio piece either way, and treat the prize as an option on top of the build, not expected income. You release the agent weights, training code, and training data alongside the notebook, so anyone can rerun and redistribute the model.",
+   "why": "The Generalist Gaming Agent competition asks you to submit one notebook that plays 32 real-time browser games offline on a single GPU, with four practice games public and the rest hidden. Total prizes are $50,000, the final submission deadline is March 1, 2027, and Kaggle and Google DeepMind sponsor the competition. The rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use. You build the agent in the open, keep the code as a portfolio piece either way, and treat the prize as an option on top of the build, not expected income. You release the agent weights, training code, and training data alongside the notebook, so anyone can rerun and redistribute the model. The $50,000 is the whole prize pool, so this card counts no prize money until Kaggle names the split.",
    "likelihood": "Likely (about 70%) you can complete the Exploit step by March 1 by submitting one offline notebook agent that plays the practice games on a single GPU.",
    "confidence": "medium, based on the Generalist Gaming Agents FAQ and the Kaggle rules for the prize total, the deadline, and the open source license term",
    "impacts": {
@@ -10164,11 +10339,7 @@
      "information": "3",
      "source_name": "Generalist Gaming Agents FAQ and Kaggle rules"
     }
-   ],
-   "money": {
-    "kind": "cash",
-    "amount_usd": 50000
-   }
+   ]
   },
   {
    "title": "Apply for up to $10,000 in Sail credits to build on one fully open model",
@@ -18633,7 +18804,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild.",
+   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The money total counts the $500 low end until Akamai names your figure.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
    "confidence": "medium, based on the Akamai Rise page for the range, gates, and GPU coverage, with your amount inside the range still set by Akamai",
    "impacts": {
@@ -18673,7 +18844,7 @@
    "scripts": {},
    "money": {
     "kind": "credits",
-    "amount_usd": 120000
+    "amount_usd": 500
    },
    "claims": [
     {
@@ -19795,7 +19966,7 @@
    "title": "Enter the AI-Tx Challenge by January 5 in an open weights tier for a share of $12,500 cash from Harvard",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "The AI-Tx Challenge asks your system to write actionability reports on treatment options for rare genetic diseases. Tier 1 requires open weights at or under 32B total parameters. Tier 2 requires open weights at or under 500B total parameters. Closed models sit outside those tiers, and the judges distinguish open from proprietary systems in evaluation. Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended and the split set after submissions arrive. Final submissions close January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone. You build your system on open weights you can download and run, so the work stays yours after the deadline.",
+   "why": "The AI-Tx Challenge asks your system to write actionability reports on treatment options for rare genetic diseases. Tier 1 requires open weights at or under 32B total parameters. Tier 2 requires open weights at or under 500B total parameters. Closed models sit outside those tiers, and the judges distinguish open from proprietary systems in evaluation. Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended and the split set after submissions arrive. Final submissions close January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone. You build your system on open weights you can download and run, so the work stays yours after the deadline. The $12,500 is the whole cash pool and Harvard sets the split after submissions, so this card counts no prize money today.",
    "url": "https://aitxchallenge.org/participate/",
    "evidence": {
     "primary": true,
@@ -19911,11 +20082,7 @@
    ],
    "diagnostic_evidence": "A submission receipt in Tier 1 or Tier 2 supports the first hypothesis. No receipt by January 5, 2027 supports the second.",
    "openness": "open weights",
-   "links": [],
-   "money": {
-    "kind": "cash",
-    "amount_usd": 12500
-   }
+   "links": []
   },
   {
    "title": "Apply to Featherless for free compute and hosting for one openly licensed model",
@@ -22449,7 +22616,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 prize pool, open to all, solo or in a team of up to four. The rules require open source languages, tools, and publicly available open source packages only. Pretrained models must stay openly available to everyone, and you train only on the supplied training files under CC BY 4.0. The top five entrants advance to a hardware evaluation on a physical classic ESP32. You build one small crop model with an open stack, you submit up to three Markdown transcripts, and you keep the firmware project reproducible from a clean copy. The challenge closes March 1, 2027 with prizes of $400, $300, and $300. Winners assign winning code copyright to Zindi, so you keep a separate open project of your own.",
+   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 prize pool, open to all, solo or in a team of up to four. The rules require open source languages, tools, and publicly available open source packages only. Pretrained models must stay openly available to everyone, and you train only on the supplied training files under CC BY 4.0. The top five entrants advance to a hardware evaluation on a physical classic ESP32. You build one small crop model with an open stack, you submit up to three Markdown transcripts, and you keep the firmware project reproducible from a clean copy. The challenge closes March 1, 2027 with prizes of $400, $300, and $300. Winners assign winning code copyright to Zindi, so you keep a separate open project of your own. The top prize is $400, so the money total counts $400, not the $1,000 pool.",
    "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if your firmware rebuilds cleanly and your transcript score reaches the shortlist.",
    "confidence": "medium, based on the Zindi FarmEdge rules page for the prize pool, the open stack rule, and the ESP32 evaluation, with your transcript score against other entrants untested",
    "impacts": {
@@ -22533,7 +22700,7 @@
    "featured": false,
    "money": {
     "kind": "cash",
-    "amount_usd": 1000
+    "amount_usd": 400
    }
   },
   {
