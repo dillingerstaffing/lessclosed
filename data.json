@@ -26653,6 +26653,218 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Build one open project on a fully open model by March 11 for the $20,000 Nebius grand prize",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Nebius runs its AI Builder Hackathon from December 18, 2026 to March 11, 2027 at 3:00 PM Eastern, built on NVIDIA accelerated computing. Grand prize pays $20,000 cash, second pays $15,000, third pays $10,000, and Best Use of NVIDIA pays $5,000 cash. New eligible Builder Program members get $25 in Token Factory credits, $25 in Nebius AI Cloud credits, and $25 in Tavily credits. You run inference on a fully open model through Token Factory, or you run your own fully open model workload on Nebius AI Cloud GPUs. The page says Token Factory serves open models, so you pick one fully open 7/7 model you can rebuild and keep serving after the hackathon. You submit a working project, a public repository with an OSI-approved open source license, a README, and a demo video of three minutes or less. Approval for the Builder Program can take up to two business days, so you join early and spend the credits on inference for the model at the center of your entry.",
+   "url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "evidence": {
+    "primary": true,
+    "url": "https://nebiusaibuilderhackathon.devpost.com/",
+    "label": "Nebius hackathon page"
+   },
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you complete the Exploit step by March 11, 2027 by submitting one working project on a fully open model.",
+   "confidence": "medium, based on the Nebius hackathon page for prizes, dates, credits, and submission rules, with your build still untested",
+   "hypotheses": [
+    "You submit one working project on a fully open model by March 11, 2027 and judges can try it.",
+    "Your build grows past one small project and you miss the deadline or submit work judges cannot run."
+   ],
+   "diagnostic_evidence": "A submitted project judges can try supports the first hypothesis. No submission by March 11, 2027 supports the second.",
+   "assumptions": [
+    {
+     "text": "You can keep the entry to one small project and give it a few focused sessions before March 11, 2027.",
+     "test": "Join the Builder Program this week and make one Token Factory call on your chosen fully open model before you build the app.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Builder Program approval and credits land in your account",
+    "Devpost confirms your submission before March 11, 2027",
+    "Nebius announces winners after judging"
+   ],
+   "reroute_if": "You submit by March 11, 2027: stay Exploit until winners are announced, then move to Share and post what you built. You cannot start by January 23, 2027: move to Ignore for this round.",
+   "impacts": {
+    "Financial": "If judges pick your entry, Nebius pays you $20,000 cash for grand prize, $15,000 for second, $10,000 for third, or $5,000 for Best Use of NVIDIA. You also spend $75 in member credits on building instead of your own money.",
+    "Social": "You show your public repository to Nebius and NVIDIA builders. You build bridging ties with builders who run open models.",
+    "Health": "You bound the build to one small project with a fixed deadline. You finish, submit, and keep your evenings after March 11, 2027.",
+    "Moral": "You build open code anyone can reuse under your license. You show a fully open model can carry a real project in public."
+   },
+   "sourced_from": "Nebius hackathon page",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "money": {
+    "kind": "cash",
+    "amount_usd": 20000
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Nebius runs its AI Builder Hackathon from December 18, 2026 to March 11, 2027 at 3:00 PM Eastern, and grand prize pays $20,000 cash."
+    },
+    {
+     "type": "fact",
+     "text": "New eligible Builder Program members get $25 in Token Factory credits, $25 in Nebius AI Cloud credits, and $25 in Tavily credits."
+    },
+    {
+     "type": "fact",
+     "text": "Entries need a working project on Nebius AI Cloud or Token Factory, a public repository with an OSI-approved open source license, a README, and a demo video of three minutes or less."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open 7/7 model fits this build better than a 6/7 open weights model, because you can rebuild and keep serving the exact model after the hackathon ends."
+    },
+    {
+     "type": "assumption",
+     "text": "You can keep the entry to one small project and give it a few focused sessions before March 11, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Exploit step by March 11, 2027 by submitting one working project on a fully open model."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Nebius runs its AI Builder Hackathon from December 18, 2026 to March 11, 2027 at 3:00 PM Eastern, and grand prize pays $20,000 cash.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius hackathon page"
+    },
+    {
+     "claim": "New eligible Builder Program members get $25 in Token Factory credits, $25 in Nebius AI Cloud credits, and $25 in Tavily credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius hackathon page"
+    },
+    {
+     "claim": "Entries need a working project on Nebius AI Cloud or Token Factory, a public repository with an OSI-approved open source license, a README, and a demo video of three minutes or less.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Nebius hackathon page submission rules"
+    },
+    {
+     "claim": "A fully open 7/7 model fits this build better than a 6/7 open weights model, because you can rebuild and keep serving the exact model after the hackathon ends.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Nebius hackathon page"
+    },
+    {
+     "claim": "You can keep the entry to one small project and give it a few focused sessions before March 11, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Exploit step by March 11, 2027 by submitting one working project on a fully open model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Nebius hackathon page"
+    }
+   ]
+  },
+  {
+   "title": "Sell browser read-aloud installs with mesm-tts Heart v3, a voice under 1 MB",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "mesm-tts Heart v3 is the new generation on the model card, present by December 21, 2026. Apache-2.0 covers the models, the engine, and all code in the repository, so you can sell installs you make with it. Heart v3 is a 0.98 MB total cold browser app and Heart v4 is 0.74 MB, each with a 56.5 kB WebAssembly engine and a phonemizer that needs no eSpeak NG. The voices run on one CPU core in a browser tab with no GPU and no server, at maker-measured speeds far above real time. The card describes distillation from Kokoro-82M and Phonon teachers without a training data release to rebuild the voices, so this is open weights plus open inference code, not fully open source. Limits stay plain: English only with US-English phonemes, quality below the teachers with no human listening study, and at most 512 phoneme ids per call, so you prove quality on the client page before you charge. Your customer type is indie web and app developers, course creators, and small site owners who pay per-character speech bills or skip read-aloud because hosted voices cost money on every play. You reach them through Fiverr and Upwork integration gigs and small site owner communities. You test a price of $300 to $800 for one read-aloud install, or $49 to $199 for a packaged widget install the client keeps.",
+   "url": "https://huggingface.co/mesmertech/mesm-tts",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/mesmertech/mesm-tts",
+    "label": "mesm-tts model card"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a browser read-aloud install.",
+   "confidence": "medium, based on the mesm-tts model card for license, size, hardware, and limits, with demand untested",
+   "hypotheses": [
+    "Your demo reads one client page aloud in the browser and one client pays for the install.",
+    "The voice quality or English-only limit fails the client test, or no client pays for it."
+   ],
+   "diagnostic_evidence": "A paid install after a browser demo on a client page supports the first hypothesis. A failed listening test supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one site or course page to demo on and one owner who pays for speech today.",
+     "test": "Add Heart v3 to a copy of the page and let the owner hear it before you charge.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your demo reads a client page aloud with no server call",
+    "One client pays for an install or widget",
+    "mesm-tts ships a new voice generation"
+   ],
+   "reroute_if": "Your demo passes: stay Exploit and sell the install. Your demo fails on client pages: move to Ignore until a new generation fixes the sound.",
+   "impacts": {
+    "Financial": "You earn $300 to $800 for one read-aloud install. You earn $49 to $199 for a packaged widget install, with no per-play fee after you ship it.",
+    "Social": "You show site owners a voice that runs in the visitor browser. You build bridging ties with developers who ship small open tools.",
+    "Health": "You ship one small browser install in planned sessions. You skip server upkeep and keep client text on the visitor machine.",
+    "Moral": "You run Apache-2.0 weights clients can inspect. You state plainly that the weights are open and the rebuild path is not."
+   },
+   "sourced_from": "mesm-tts model card",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "mesm-tts Heart v3 is a 0.98 MB total cold browser app, Heart v4 is 0.74 MB, and Apache-2.0 covers the models, the engine, and all code in the repository."
+    },
+    {
+     "type": "fact",
+     "text": "The voices run on one CPU core in a browser tab with no GPU and no server, and the v3 phonemizer needs no eSpeak NG."
+    },
+    {
+     "type": "fact",
+     "text": "The voices are English only with US-English phonemes, quality sits below the teachers with no human listening study, and each call holds at most 512 phoneme ids."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one site or course page to demo on and one owner who pays for speech today."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a browser read-aloud install."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "mesm-tts Heart v3 is a 0.98 MB total cold browser app, Heart v4 is 0.74 MB, and Apache-2.0 covers the models, the engine, and all code in the repository.",
+     "source": "A",
+     "information": "2",
+     "source_name": "mesm-tts model card"
+    },
+    {
+     "claim": "The voices run on one CPU core in a browser tab with no GPU and no server, and the v3 phonemizer needs no eSpeak NG.",
+     "source": "A",
+     "information": "2",
+     "source_name": "mesm-tts model card"
+    },
+    {
+     "claim": "The voices are English only with US-English phonemes, quality sits below the teachers with no human listening study, and each call holds at most 512 phoneme ids.",
+     "source": "A",
+     "information": "2",
+     "source_name": "mesm-tts model card limitations"
+    },
+    {
+     "claim": "You have one site or course page to demo on and one owner who pays for speech today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a browser read-aloud install.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the mesm-tts model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
