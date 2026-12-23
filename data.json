@@ -18379,7 +18379,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The money total counts the $500 low end until Akamai names your figure. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
+   "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
    "confidence": "medium, based on the Akamai Rise page for the range, gates, and GPU coverage, with your amount inside the range still set by Akamai",
    "impacts": {
@@ -26464,7 +26464,7 @@
    },
    "date": "2026-12-23",
    "question_type": "estimative",
-   "likelihood": "Likely (about 70%) you can submit one complete entry by January 3, 2027 if you start this week, because the model is small and the submission steps are concrete.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by winning the $100 prize with one submitted entry, because one entry wins.",
    "confidence": "medium, based on the challenge issue for the prize, deadline, and submission steps, and the Spark-X2.6-1.7B model card for the Apache-2.0 license, with your local run still untested",
    "grades": [
     {
@@ -26486,7 +26486,7 @@
      "source_name": "Spark-X2.6-1.7B model card"
     },
     {
-     "claim": "Likely (about 70%) you can submit one complete entry by January 3, 2027 if you start this week, because the model is small and the submission steps are concrete.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step by winning the $100 prize with one submitted entry, because one entry wins.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the challenge issue"
@@ -26526,7 +26526,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can submit one complete entry by January 3, 2027 if you start this week, because the model is small and the submission steps are concrete."
+     "text": "Unlikely (about 30%) you complete the Exploit step by winning the $100 prize with one submitted entry, because one entry wins."
     },
     {
      "type": "assumption",
@@ -26670,7 +26670,7 @@
     "label": "Nebius hackathon page"
    },
    "question_type": "estimative",
-   "likelihood": "Likely (about 70%) you complete the Exploit step by March 11, 2027 by submitting one working project on a fully open model.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $20,000 grand prize with one submitted project, because judges pick one grand prize winner.",
    "confidence": "medium, based on the Nebius hackathon page for prizes, dates, credits, and submission rules, with your build still untested",
    "hypotheses": [
     "You submit one working project on a fully open model by March 11, 2027 and judges can try it.",
@@ -26727,7 +26727,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you complete the Exploit step by March 11, 2027 by submitting one working project on a fully open model."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $20,000 grand prize with one submitted project, because judges pick one grand prize winner."
     }
    ],
    "grades": [
@@ -26762,7 +26762,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you complete the Exploit step by March 11, 2027 by submitting one working project on a fully open model.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $20,000 grand prize with one submitted project, because judges pick one grand prize winner.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Nebius hackathon page"
@@ -27049,7 +27049,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Tether runs the VisionPsy Hackathon online on DoraHacks from January 11 to 17, 2027, and registration and submissions close January 17 at 16:00 UTC. You build with QVAC VisionPsy2-850M, a small vision model that runs on your own device and answers questions about a photo, a document, or a screenshot. You pick one track: an everyday app, a local computer use agent that reads the screen, or a LoRA fine-tune that predicts the next move in a game. You submit a public code repository with setup commands, a demo video of two minutes or less, and a results file with one hard case. Judges pay 1,250 USDT for first place, 750 USDT for second, 500 USDT for third, and 250 USDT for one Community Reach project, and you can enter and win entirely online. The money total counts the 1,250 USDT first prize only, not the 2,750 USDT pool, and Tether pays in USDT, not dollars. VisionPsy2 is open weights under Apache 2.0, not fully open source, because Tether does not publish the training data and code needed to rebuild it, and Tether steers the model toward research and educational use.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step by registering now and shipping one VisionPsy2 project before January 17, 2027.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by winning the 1,250 USDT first prize with one submitted project.",
    "confidence": "high, based on the DoraHacks event page for the dates, tracks, submission rules, and prize tiers, and the VisionPsy2 model page for the Apache 2.0 weights and research use note",
    "impacts": {
     "Financial": "Tether pays 1,250 USDT for first place. You keep a public vision demo for clients either way.",
@@ -27112,7 +27112,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step by registering now and shipping one VisionPsy2 project before January 17, 2027."
+     "text": "Unlikely (about 30%) you complete the Exploit step by winning the 1,250 USDT first prize with one submitted project."
     }
    ],
    "grades": [
@@ -27147,7 +27147,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step by registering now and shipping one VisionPsy2 project before January 17, 2027.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step by winning the 1,250 USDT first prize with one submitted project.",
      "source": "B",
      "information": "3",
      "source_name": "DoraHacks event page"
@@ -27165,7 +27165,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "PetFinder.my runs the AI Fur Good Kaggle hackathon from December 15, 2026, and you accept the rules by February 21, 2027 and submit by February 28, 2027 at 11:59 PM UTC. You build one working digital fundraising system for shelters and rescuers, powered by one fully open model you run and can release. You attach a public Kaggle Notebook that runs end to end, a live demo link, and a writeup naming who pays, how money reaches shelters, and your monthly cost per 1,000 active users. Judges pay $20,000, $10,000, and $5,000 on the main track and $5,000 for each of three category awards, and the money total counts one $5,000 category award, not the $50,000 pool. Winners license the winning submission and its source code under an OSI-approved license such as Apache 2.0 or MIT, with no limit on commercial or nonprofit use. The contest allows paid APIs, so you keep the open claim honest by building on a fully open model and releasing your model and code openly. Competition data is noncommercial only, and teams hold at most five people.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step by joining on Kaggle this week and shipping one working fundraising system on a fully open model by February 28, 2027.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by winning one $5,000 category award with one submitted system.",
    "confidence": "high, based on the PetFinder.my hackathon page for the dates and submission rules and the Kaggle rules for the prize tiers and winner license",
    "impacts": {
     "Financial": "PetFinder.my pays $5,000 for one category award. You keep a public fundraising demo shelters can reuse either way.",
@@ -27228,7 +27228,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step by joining on Kaggle this week and shipping one working fundraising system on a fully open model by February 28, 2027."
+     "text": "Unlikely (about 30%) you complete the Exploit step by winning one $5,000 category award with one submitted system."
     }
    ],
    "grades": [
@@ -27257,7 +27257,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step by joining on Kaggle this week and shipping one working fundraising system on a fully open model by February 28, 2027.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step by winning one $5,000 category award with one submitted system.",
      "source": "B",
      "information": "3",
      "source_name": "PetFinder.my hackathon page and Kaggle rules"
@@ -27270,7 +27270,7 @@
    "date": "2026-12-23",
    "capital": "Social bridging, Moral, Financial, Health",
    "openness": "open source",
-   "why": "The National Center for Supercomputing Applications runs FoDOMMaT, a 10 week on-site summer program at the University of Illinois from May 24 to July 30, 2027. Ten undergraduates train in machine learning, work nine weeks on one research project with two mentors, and openly share their models and tools. Projects lead to open source models or tools. Each fellow gains a $700 a week stipend, paid housing, a meal plan, and one round trip to campus, and the money total counts the $7,000 stipend for 10 weeks. Applicants must be United States citizens or permanent residents, enrolled toward a baccalaureate or associate degree, at least 18, and able to work full time, with some Python and machine learning exposure. Applications run December 15, 2026 to February 15, 2027, and offers go out on a rolling basis, so your student gains by applying early. You pick one enrolled undergraduate and send this call this week.",
+   "why": "The National Center for Supercomputing Applications runs FoDOMMaT, a 10 week on-site summer program at the University of Illinois from May 24 to July 30, 2027. Ten undergraduates train in machine learning, work nine weeks on one research project with two mentors, and openly share their models and tools. Projects lead to open source models or tools. Each fellow gains a $700 a week stipend, paid housing, a meal plan, and one round trip to campus, and the stipend goes to the student you send, so the money totals do not count it. Applicants must be United States citizens or permanent residents, enrolled toward a baccalaureate or associate degree, at least 18, and able to work full time, with some Python and machine learning exposure. Applications run December 15, 2026 to February 15, 2027, and offers go out on a rolling basis, so your student gains by applying early. You pick one enrolled undergraduate and send this call this week.",
    "likelihood": "Likely (about 70%) you can complete the Share step this week by sending this call to one enrolled undergraduate who can apply by February 15, 2027.",
    "confidence": "high, based on the NCSA FoDOMMaT page for the stipend, dates, eligibility, and open sharing of models and tools",
    "impacts": {
@@ -27480,7 +27480,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Waraq reads printed Urdu Nastaliq from newspaper articles and book lines. The maker fine-tuned a 2B vision model from Qwen3-VL-2B-Instruct and released the weights under Apache-2.0, free for commercial use, with code in a public repository. The Q8_0 file is 1.7 GiB plus a 0.8 GiB image part, so you run it with llama.cpp on a laptop class machine and keep client scans on site. In the maker tests it posted the lowest character error rate among open commercially usable models on three of four public sets: 4.89 percent on clear newspaper, 10.17 percent on low resolution newspaper, and 12.55 percent on printed lines. It is weak on 1908 book pages at 33.00 percent, and the maker warns you to check names, numbers, and legal and medical text, crop full pages into articles first, and treat handwriting, signs, tables, and mixed Urdu and English as untested. One training set of 30,000 lines carries an MIT label but unclear sentence and font terms, so you call Waraq open weights, not fully open source. You sell one pilot batch to an Urdu newspaper archive, library, publisher, or document shop that now pays for manual transcription, at $300 to $900 with human spot checks, then per page pricing. You reach buyers by direct outreach to archives and digitization vendors, with no enterprise sales cycle for a pilot.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months.",
    "confidence": "medium, based on the Waraq model card for the Apache-2.0 weights, file sizes, error rates, and stated limits, with quality numbers run by the maker",
    "impacts": {
     "Financial": "You earn $300 to $900 from one archive for a checked pilot batch. You then sell per page transcription the archive can budget.",
@@ -27539,7 +27539,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months."
+     "text": "Unlikely (about 30%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months."
     }
    ],
    "grades": [
@@ -27568,7 +27568,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months.",
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by landing one paid Urdu archive pilot batch in the next two months.",
      "source": "B",
      "information": "3",
      "source_name": "Waraq model card"
@@ -27582,7 +27582,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Krama Khmer ASR v3 turns Khmer speech into Khmer text and runs offline. The maker fine-tuned 345M parameters from Google embeddinggemma-2 on 1,744 hours of Khmer speech and released the weights under Apache-2.0, free for commercial use. The INT8 ONNX file is 366 MB, so you run it on a laptop CPU with no cloud account and keep client audio on site. In maker tests it posted character error rates of 2.76 percent on DDD, 4.02 percent on NXKMER, 5.19 percent on unseen FLEURS, and 2.51 percent on unseen iAny speakers, at about 9 times realtime in its most accurate mode. It writes Khmer script only, with no English letters or digits, so spoken English comes back transliterated and a human must check names and numbers. The training corpus mixes upstream licenses and a custom set with no release stated, so you call Krama open weights, not fully open source. You sell one offline setup to a Khmer podcaster, YouTube creator, translation agency, or language school that now pays for manual transcription or sends audio to a cloud service, at $500 to $1,500 for setup or $5 to $15 per audio hour with human review. You reach buyers by direct outreach in Khmer creator and diaspora communities, with no enterprise sales cycle for a pilot.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months.",
    "confidence": "medium, based on the Krama model card for the Apache-2.0 weights, file sizes, error rates, and stated limits, with quality numbers run by the maker",
    "impacts": {
     "Financial": "You earn $500 to $1,500 from one creator or agency for an offline setup. You then sell reviewed transcription by the audio hour.",
@@ -27641,7 +27641,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months."
+     "text": "Unlikely (about 30%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months."
     }
    ],
    "grades": [
@@ -27670,7 +27670,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months.",
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by landing one paid Khmer transcription pilot in the next two months.",
      "source": "B",
      "information": "3",
      "source_name": "Krama model card"
@@ -27684,7 +27684,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Notesmith-4B turns a recording transcript into structured notes with a summary, topic sections, decisions, and action items with owners and deadlines. The maker fine-tuned a 4B model and released the weights under Apache-2.0, free for commercial use, in a 2.7 GB GGUF file and a 2.4 GB MLX file built to run on a phone. You pair it with an open speech model, so a client recording never leaves the device. In maker tests on 60 held-out recordings it kept 93.5 percent of key facts with 1.55 errors per note and 6 invented statements across 60 notes. The maker states the training data is not released, so you call Notesmith open weights, not fully open source, and you tell every buyer to check names, numbers, and dates. You sell one private setup to a solo consultant, coach, realtor, or small agency that now pays per seat for a cloud note taker or spends 20 to 30 minutes writing up each meeting, at $500 to $2,000 for setup and customization. You reach buyers by direct local outreach, with no enterprise sales cycle for one office.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step by landing one paid private notes setup in the next two months.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by landing one paid private notes setup in the next two months.",
    "confidence": "medium, based on the Notesmith-4B model card for the Apache-2.0 weights, file sizes, error rates, and stated limits, with quality numbers run by the maker",
    "impacts": {
     "Financial": "You earn $500 to $2,000 from one consultant or small firm for a private setup. You then sell support the firm can budget.",
@@ -27743,7 +27743,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step by landing one paid private notes setup in the next two months."
+     "text": "Unlikely (about 30%) you can complete the Exploit step by landing one paid private notes setup in the next two months."
     }
    ],
    "grades": [
@@ -27772,7 +27772,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can complete the Exploit step by landing one paid private notes setup in the next two months.",
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by landing one paid private notes setup in the next two months.",
      "source": "B",
      "information": "3",
      "source_name": "Notesmith-4B model card"
@@ -27889,6 +27889,112 @@
     "kind": "cash",
     "amount_usd": 100
    }
+  },
+  {
+   "title": "Sell offline multilingual transcription setups with TinyASR, a 30 MiB open source speech model for 75 languages",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "TinyASR turns speech into text on the device itself, with punctuation, capitalization, and word timestamps. Each language pack is about 30 to 38 MiB and loads in about 46 MB of RAM, and the packs cover 75 languages on a phone, a desktop, or in a browser. The maker publishes float32 checkpoints, training and fine-tuning recipes, and the training corpus name, and licenses the library and the models under GPL-3.0-or-later, so you call TinyASR open source and you release your app source if you distribute an app with it. In maker benchmarks English word error is 7.8 percent on FLEURS and 13.5 percent on Common Voice, so a human still checks names and numbers. You sell one offline setup to a clinic, law office, journalist, or podcaster who now pays per minute for cloud transcription or cannot send recordings out, at $300 to $800 for installation and configuration on machines the client already owns. You reach buyers by direct local outreach to professional offices and creator communities, with no enterprise sales cycle for one office.",
+   "likelihood": "Unlikely (about 30%) you can complete the Exploit step by landing one paid offline transcription setup in the next two months.",
+   "confidence": "medium, based on the TinyASR model card for the GPL-3.0-or-later license, pack sizes, language count, and benchmarks, with quality numbers run by the maker",
+   "impacts": {
+    "Financial": "You earn $300 to $800 from one office for an offline setup. You then sell support and extra language packs the office can budget.",
+    "Social": "You build bridging ties with clinics, law offices, and podcasters. You become the person who keeps their recordings on their own machines.",
+    "Health": "You run transcription on the client device in bounded batches. You keep sensitive audio private and your schedule in your hands.",
+    "Moral": "You run an open source model under a standard license and state the error rates plainly. You release your app source if you distribute an app with it."
+   },
+   "sourced_from": "TinyASR model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "label": "TinyASR model card"
+   },
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "links": [
+    {
+     "label": "TinyASR code",
+     "url": "https://github.com/dkaraush/tinyasr"
+    },
+    {
+     "label": "TinyASR live web demo",
+     "url": "https://dkaraush.github.io/tinyasr/web/"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One office pays for a setup and keeps transcribing offline after a trial week.",
+    "Buyers reject the error rate on their recordings, and you keep TinyASR as a demo while you sell a different niche."
+   ],
+   "diagnostic_evidence": "A paid setup invoice supports the first hypothesis. Two buyer trials failing checks on names and numbers support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach clinics, law offices, journalists, or podcasters that pay for cloud transcription today.",
+     "test": "You send five pilot offers with one sample recording transcribed and checked.",
+     "review_date": "2027-02-23"
+    }
+   ],
+   "indicators": [
+    "You run TinyASR on one sample recording on your machine",
+    "One buyer agrees to a paid setup",
+    "Checks pass on names and numbers"
+   ],
+   "reroute_if": "A setup pays: stay Exploit and sell support. Trials fail on names and numbers: move to Ignore for paid transcription and share your test notes instead.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "TinyASR language packs are about 30 to 38 MiB, load in about 46 MB of RAM, and cover 75 languages on phone, desktop, and browser."
+    },
+    {
+     "type": "fact",
+     "text": "The maker publishes float32 checkpoints and training recipes and licenses the library and models under GPL-3.0-or-later."
+    },
+    {
+     "type": "fact",
+     "text": "Maker benchmarks report English word error of 7.8 percent on FLEURS and 13.5 percent on Common Voice."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach clinics, law offices, journalists, or podcasters that pay for cloud transcription today."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you can complete the Exploit step by landing one paid offline transcription setup in the next two months."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "TinyASR language packs are about 30 to 38 MiB, load in about 46 MB of RAM, and cover 75 languages on phone, desktop, and browser.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TinyASR model card"
+    },
+    {
+     "claim": "The maker publishes float32 checkpoints and training recipes and licenses the library and models under GPL-3.0-or-later.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TinyASR model card"
+    },
+    {
+     "claim": "Maker benchmarks report English word error of 7.8 percent on FLEURS and 13.5 percent on Common Voice.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TinyASR model card"
+    },
+    {
+     "claim": "You can reach clinics, law offices, journalists, or podcasters that pay for cloud transcription today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you can complete the Exploit step by landing one paid offline transcription setup in the next two months.",
+     "source": "B",
+     "information": "3",
+     "source_name": "TinyASR model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
