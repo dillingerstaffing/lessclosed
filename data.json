@@ -26464,6 +26464,112 @@
     }
    ],
    "date": "2026-12-23"
+  },
+  {
+   "title": "Enter the Spark local agent challenge by January 3 for a $100 prize: run Spark-X2.6-1.7B on your own machine",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Moral",
+   "why": "The HER Hack-Astron #10 challenge pays one winner $100 and entry is free worldwide. You run an official Spark-X2.6 model locally through SparkACEHarness for one identifiable step, and the organizers recommend Spark-X2.6-1.7B. Spark-X2.6-1.7B weights carry an Apache-2.0 license, so you keep the workflow you build and you can sell it later. You turn sample support tickets into a checked spreadsheet, or you pick another repeated task one person needs done. You publish the full project in the Hugging Face Discussions area for the model you ran. You register the direct link in a comment on the challenge issue by January 3, 2027 at 23:59 UTC. Applying is not winning: one entry wins, and the honest gain is the $100 chance plus a public demo you reuse with clients.",
+   "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+    "label": "HER Hack-Astron #10 challenge issue"
+   },
+   "date": "2026-12-23",
+   "question_type": "estimative",
+   "likelihood": "Likely (about 70%) you can submit one complete entry by January 3, 2027 if you start this week, because the model is small and the submission steps are concrete.",
+   "confidence": "medium, based on the challenge issue for the prize, deadline, and submission steps, and the Spark-X2.6-1.7B model card for the Apache-2.0 license, with your local run still untested",
+   "grades": [
+    {
+     "claim": "The challenge pays one winner USD 100, entry is free and worldwide, and submissions close January 3, 2027 at 23:59 UTC.",
+     "source": "A",
+     "information": "2",
+     "source_name": "HER Hack-Astron #10 challenge issue"
+    },
+    {
+     "claim": "A complete entry runs an official Spark-X2.6 model locally through SparkACEHarness, publishes the project in the Hugging Face Discussions area for the model run, and registers the direct link on the challenge issue.",
+     "source": "A",
+     "information": "2",
+     "source_name": "HER Hack-Astron #10 challenge issue"
+    },
+    {
+     "claim": "Spark-X2.6-1.7B weights carry an Apache-2.0 license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Spark-X2.6-1.7B model card"
+    },
+    {
+     "claim": "Likely (about 70%) you can submit one complete entry by January 3, 2027 if you start this week, because the model is small and the submission steps are concrete.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the challenge issue"
+    },
+    {
+     "claim": "Your machine runs Spark-X2.6-1.7B and SparkACEHarness without a long setup fight.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    }
+   ],
+   "indicators": [
+    "Your local Spark-X2.6-1.7B run produces a checked spreadsheet from sample tickets",
+    "The challenge issue posts a deadline change or a winner",
+    "Your Hugging Face Discussion link is registered on the challenge issue"
+   ],
+   "reroute_if": "You register your entry link by January 3, 2027: stay Exploit until results post. The organizers name a winner who is not you: move to Ignore and keep the demo for client work. The organizers name you the winner: stay Exploit and claim the $100. If you have not registered an entry by January 3, 2027, move to Ignore with indicators standing.",
+   "impacts": {
+    "Financial": "You gain $100 if the organizers pick your entry as the one winner. You keep a public local agent demo you show to small support teams when you sell private ticket routing setups.",
+    "Social": "You publish your walkthrough where other Spark builders read it. If one builder replies, you build a bridging tie with a person who runs local models.",
+    "Health": "You build the entry in short sittings at your own machine. You keep your evenings free because the task is small and the deadline is fixed.",
+    "Moral": "You show a useful agent running on open weights on your own machine. You prove a person needs no hosted model to get checked work done."
+   },
+   "sourced_from": "HER Hack-Astron #10 challenge issue",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The challenge pays one winner USD 100, entry is free and worldwide, and submissions close January 3, 2027 at 23:59 UTC."
+    },
+    {
+     "type": "fact",
+     "text": "A complete entry runs an official Spark-X2.6 model locally through SparkACEHarness, publishes the project in the Hugging Face Discussions area for the model run, and registers the direct link on the challenge issue."
+    },
+    {
+     "type": "fact",
+     "text": "Spark-X2.6-1.7B weights carry an Apache-2.0 license."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can submit one complete entry by January 3, 2027 if you start this week, because the model is small and the submission steps are concrete."
+    },
+    {
+     "type": "assumption",
+     "text": "Your machine runs Spark-X2.6-1.7B and SparkACEHarness without a long setup fight."
+    }
+   ],
+   "hypotheses": [
+    "You finish one checked local workflow and register it before the deadline.",
+    "Setup or model quality eats the window and you never register an entry."
+   ],
+   "assumptions": [
+    {
+     "text": "Your machine runs Spark-X2.6-1.7B and SparkACEHarness without a long setup fight.",
+     "test": "Run the SparkACEHarness quick start with Spark-X2.6-1.7B on sample tickets before you build the full entry.",
+     "review_date": "2027-01-03"
+    }
+   ],
+   "diagnostic_evidence": "A registered Hugging Face Discussion link on the challenge issue before January 3, 2027 supports the first hypothesis. No registered link by the deadline supports the second. A winner announcement naming another entry ends the prize chance and moves the card per its reroute rule.",
+   "openness": "open weights",
+   "links": [
+    {
+     "label": "Spark-X2.6-1.7B model card",
+     "url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B"
+    }
+   ],
+   "money": {
+    "kind": "cash",
+    "amount_usd": 100
+   }
   }
  ],
  "capital_definitions": {
