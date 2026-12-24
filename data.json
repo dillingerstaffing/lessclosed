@@ -454,6 +454,115 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one checked modern Hebrew document OCR batch pilot with HeOCR reader modern v1.1 to one accounting firm, archive, or digitization shop",
+   "why": "HeOCR published reader modern v1.1 in December 2026, an 8.4 million parameter ONNX model that reads one printed line of modern Hebrew, with the numbers, punctuation, and English in it. The weights are Apache 2.0, so you may sell work built on them. You call it open weights, a subset of open source, not fully open source, because some training lines have no open licence and were used for training only under Israeli fair use, so nobody can rebuild the model from released material. The file is about 17 MB and runs on an ordinary processor with ONNX Runtime, and it ships inside the heocr package from version 0.4.25, on by default for ordinary scans: Tesseract finds the lines, this model reads them, and Tesseract text stays where the model falls below its 0.932 confidence limit. Version 1.1 was trained from scratch without the 1,087 benchmark line images that version 1.0 had partly trained on, which is why the maker replaced it. There is no held out result for this file on its own, and the maker states the weak points plainly: faint scans mix up letters that look alike, and a number can read wrongly while looking sure, so a human checks numbers against the page where they matter. It is made for scans and clean copies of modern letters, forms, tables, reports, and gazettes, not photos, old print, or handwriting. Your customer type is one accounting firm, municipal archive, or Hebrew digitization shop with boxes or folders of modern printed Hebrew documents that staff now retype or check by hand. Their recurring pain is plain: every batch costs staff hours, and one wrong number in a table costs trust. You reach them through local outreach and digitization and bookkeeping communities, with no enterprise sales cycle. You test a price of $500 to $1,500 for one checked batch pilot: you run the model on their own sample pages first, a human checks every number, and you quote the rest of the archive only after the sample passes.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying accounting firm, archive, or digitization shop for a checked modern Hebrew OCR batch pilot tested on their own sample pages.",
+   "confidence": "medium, based on the HeOCR model page for license, size, and stated weak points, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one checked batch pilot after a sample on the client own pages wins the job. You keep fees when the client sends the next batch or archive.",
+    "Social": "You build bridging ties with accounting firms, archives, and digitization shops that hold modern printed Hebrew documents. You become the person who shows checked numbers before quoting the full archive.",
+    "Health": "You run the model on an ordinary processor in planned batch hours, with no server to babysit. You check numbers at a desk pace you set.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and run on its own machines. You name the open weights limit and the number checking step plainly before you quote."
+   },
+   "sourced_from": "HeOCR reader modern model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/HeOCR/heocr-reader-modern",
+    "label": "HeOCR reader modern model page"
+   },
+   "url": "https://huggingface.co/HeOCR/heocr-reader-modern",
+   "hypotheses": [
+    "One accounting firm, archive, or digitization shop pays for a checked batch pilot after a sample on their own pages beats retyping on time and number errors.",
+    "Faint scans, old print, or handwriting in the real folders eats the value, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid batch pilot after a client sample test supports the first hypothesis. Number errors the client rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one accounting firm, archive, or digitization shop holding modern printed Hebrew documents who will share sample pages for a test.",
+     "test": "Offer one checked sample batch and one paid pilot to five such firms, archives, or shops and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample batch passes the client number check on their own pages",
+    "One accounting firm, archive, or digitization shop pays for a batch pilot",
+    "HeOCR publishes held out results for this file or releases rebuildable training material"
+   ],
+   "reroute_if": "Your sample wins and one client pays: stay Exploit and sell checked batches. Real folders prove too faint or too old for the model: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "HeOCR reader modern v1.1 is an 8.4 million parameter ONNX model that reads one printed line of modern Hebrew, and its weights are licensed under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "Some training lines have no open licence and were used for training only under Israeli fair use, so the model is open weights, a subset of open source, not fully open source with a rebuild path."
+    },
+    {
+     "type": "fact",
+     "text": "The model ships in the heocr package from version 0.4.25, runs on an ordinary processor with ONNX Runtime, and keeps Tesseract text for lines below its 0.932 confidence limit."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states there is no held out result for this file on its own, faint scans mix up letters that look alike, and a number can read wrongly while looking sure."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one accounting firm, archive, or digitization shop holding modern printed Hebrew documents who will share sample pages for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying accounting firm, archive, or digitization shop for a checked modern Hebrew OCR batch pilot tested on their own sample pages."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "HeOCR reader modern v1.1 is an 8.4 million parameter ONNX model that reads one printed line of modern Hebrew, and its weights are licensed under Apache 2.0.",
+     "source": "B",
+     "information": "2",
+     "source_name": "HeOCR reader modern model page"
+    },
+    {
+     "claim": "Some training lines have no open licence and were used for training only under Israeli fair use, so the model is open weights, a subset of open source, not fully open source with a rebuild path.",
+     "source": "B",
+     "information": "2",
+     "source_name": "HeOCR reader modern model page"
+    },
+    {
+     "claim": "The model ships in the heocr package from version 0.4.25, runs on an ordinary processor with ONNX Runtime, and keeps Tesseract text for lines below its 0.932 confidence limit.",
+     "source": "B",
+     "information": "2",
+     "source_name": "HeOCR reader modern model page"
+    },
+    {
+     "claim": "The maker states there is no held out result for this file on its own, faint scans mix up letters that look alike, and a number can read wrongly while looking sure.",
+     "source": "B",
+     "information": "2",
+     "source_name": "HeOCR reader modern model page"
+    },
+    {
+     "claim": "You can reach one accounting firm, archive, or digitization shop holding modern printed Hebrew documents who will share sample pages for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying accounting firm, archive, or digitization shop for a checked modern Hebrew OCR batch pilot tested on their own sample pages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Analyst judgment based on the HeOCR model page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Train one custom wake word with LiveKit WakeWord 2 and sell the offline install to one indie voice device or kiosk maker",
    "why": "LiveKit published WakeWord 2 on December 22, 2026, a wake word engine whose code, pretrained encoders, and model weights are Apache 2.0, so a model you train is yours to ship in a commercial product. You call it open weights, a subset of open source, not fully open source, because training speech is generated through LiveKit Inference from closed providers and encoder training data is not fully disclosed, so nobody can rebuild the encoders from released material. The maker reports 89 percent detection at 0.5 false alarms per hour on its own difficult test set of party scenes, 7,873 clips, and 24 hours of TV, music, and podcasts, against 49 percent for nanowakeword 3.0 and 46 percent for openWakeWord 0.6 in the same maker run. The maker itself notes benchmark speech also uses LiveKit Inference, which may favor its models, so you test on the client own room recordings before you promise anything. A trained standard model is about 7 MB and detects on the device in Python, Swift, JavaScript, Rust, or a browser with no network and no GPU, and a 451 KB micro model runs on ESP32-S3 and ESP32-P4. Training one phrase takes about 11 minutes on a data center GPU or 60 to 90 minutes on Apple Silicon and needs a LiveKit Cloud project with about $1.60 of Inference credits for generated speech, inside the $2.50 free Build plan credits, so training is not fully offline even though detection is. Version 1 models do not load in version 2 clients, and the engine is not a drop in replacement for the Home Assistant openWakeWord add on or ESPHome. Your customer type is an indie voice device, kiosk, robot, or smart home hardware maker who needs a branded wake phrase without a per device wake word license or cloud always listening. Their recurring pain is plain: false wakes stream audio users never meant to share and start conversations the maker pays for, and missed wakes get the product unplugged. You reach them through indie hardware and voice builder communities and Upwork, with no enterprise sales cycle. You test a price of $750 to $2,000 for one trained phrase, threshold tuning on client room audio, and install in their app or firmware, plus a fee per added phrase or language.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie voice device or kiosk maker for a custom wake word install tested on their own room recordings.",
@@ -16621,7 +16730,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Tether funds developers who build on its open technology stack, with no cap on total payouts. Each grant is one defined task with a fixed payout and deadline, and payouts currently range from about $1,500 to $4,000, paid in USDt or Bitcoin. One funded area is QVAC, which runs inference on the device with no external provider. You pick one active QVAC core, documentation, or application task, build it with a fully open model, and deliver the named work by its deadline. The tradeoff is plain: the pay is per task and in crypto, and the work proves local AI can pay its builders. You pick only a QVAC on-device inference task that runs one named fully open model.",
+   "why": "Tether funds developers who build on its open technology stack, with no cap on total payouts. Each grant is one defined task with a fixed payout and deadline, and payouts currently range from about $1,500 to $4,000, paid in USDt or Bitcoin. One funded area is QVAC, which runs inference on the device with no external provider. You pick one active QVAC core, documentation, or application task, build it with a fully open model, and deliver the named work by its deadline. The tradeoff is plain: the pay is per task and in crypto, and the work proves local AI can pay its builders. You pick only a QVAC on-device inference task that runs one named fully open model. The money total counts the $1,500 low end of the stated payout range, not the $4,000 top, and Tether pays in USDt or Bitcoin, not dollars.",
    "likelihood": "Unlikely (about 20%) you finish one Tether QVAC task and collect its payout, because each task has a fixed payout and deadline and Tether picks who does the work.",
    "confidence": "medium, based on the Tether grants announcement for payout range and task structure, with active task terms still to check at tether.dev",
    "impacts": {
@@ -18662,7 +18771,7 @@
     "kind": "credits",
     "amount_usd": 100
    },
-   "why": "CloudRift runs an AI Grant that provides 100 to 1,000 dollars in GPU credits, not cash, to train models, build tools, or create tutorials. Projects built with its open source Emmy ML compiler get top priority, and open source maintainers, indie developers, researchers, and students are named eligible groups. You fill out a short form stating what you are building, what GPUs you need, and why the project matters. CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month. The only stated obligation is to mention CloudRift when you publish. You apply with one open source AI project, ask for the credits your run needs, and spend any award on rented GPUs for work anyone can inspect. You spend the GPU credits training or fine-tuning one named fully open model, and you publish the weights and the recipe.",
+   "why": "CloudRift runs an AI Grant that provides 100 to 1,000 dollars in GPU credits, not cash, to train models, build tools, or create tutorials. Projects built with its open source Emmy ML compiler get top priority, and open source maintainers, indie developers, researchers, and students are named eligible groups. You fill out a short form stating what you are building, what GPUs you need, and why the project matters. CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month. The only stated obligation is to mention CloudRift when you publish. You apply with one open source AI project, ask for the credits your run needs, and spend any award on rented GPUs for work anyone can inspect. You spend the GPU credits training or fine-tuning one named fully open model, and you publish the weights and the recipe. The money total counts the $100 low end of the stated credit range, not the $1,000 top, and the credits are GPU time, not cash paid to you.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic.",
    "confidence": "high, based on the CloudRift AI Grant page for the amount, eligibility, and review cadence, with your award untested",
    "impacts": {
