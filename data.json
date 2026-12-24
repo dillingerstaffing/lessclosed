@@ -446,6 +446,402 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one private ticket triage pilot with NVIDIA Nemotron 3.5 Decision 8B to one small support team",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "NVIDIA released Nemotron 3.5 Decision 8B on December 15, 2026 as an 8.49 billion parameter decision model that returns JSON choices, yes or no probabilities, and rubric scores in one forward pass and does not write text. The card states the model is ready for commercial or non-commercial use under the OpenMDW License Agreement version 1.1, with open NeMo AutoModel fine-tuning recipes, and needs an NVIDIA Ampere or newer GPU with room for about 17 GB of BF16 weights. Leaderboard maintainers evaluated the NVFP4 checkpoint in throughput mode at 56.53 on the Decision Index 0.4.1 full score, and the card warns that score does not measure BF16 performance and that confidence is not a calibrated probability of correctness. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. Your customer type is a small support or operations team that routes tickets, email, or alerts by hand every day. You reach them through local IT contacts, agencies, and Upwork automation gigs. You sell one private pilot on one client or rented GPU with their labeled examples, confidence thresholds, human escalation, and an accuracy report on held-out tickets before they pay for rollout. You test a price of $1,500 to $4,000 for the pilot.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small support team for a Nemotron 3.5 Decision 8B ticket triage pilot.",
+   "confidence": "medium, based on the NVIDIA model card for size, license, commercial use, and maintainer reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one private ticket triage pilot after it passes a check on held-out client tickets. You keep the pilot fee when the client stops paying a large model for every routing branch.",
+    "Social": "You build bridging ties with small support teams that route work by hand. You become the person who fits a decision model beside a human escalation path.",
+    "Health": "You keep client tickets on a GPU the client controls during every triage run. You run accuracy checks in planned batches and keep your week free of queue emergencies.",
+    "Moral": "You run weights the client can keep under the license NVIDIA states. You name the open weights limit plainly and show the maintainer reported score as a throughput mode score."
+   },
+   "sourced_from": "NVIDIA Nemotron 3.5 Decision 8B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "label": "NVIDIA model card"
+   },
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small support team pays for a Nemotron 3.5 Decision 8B triage pilot after it passes checks on held-out tickets.",
+    "Held-out accuracy, GPU cost, or escalation friction eats the savings, and no support team pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after held-out ticket checks supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small support team that routes tickets by hand and wants private triage.",
+     "test": "Offer one Nemotron 3.5 Decision 8B triage pilot to five small support teams and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot routes held-out client tickets at the accuracy the client accepts",
+    "One support team pays for a pilot",
+    "NVIDIA publishes training code and data for a full rebuild"
+   ],
+   "reroute_if": "Your pilot passes held-out checks and one support team pays: stay Exploit and sell pilots. Accuracy or GPU cost eats the savings: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NVIDIA released Nemotron 3.5 Decision 8B on December 15, 2026 as an 8.49 billion parameter model that returns JSON choices, probabilities, and rubric scores in one forward pass."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the model is ready for commercial or non-commercial use under the OpenMDW License Agreement version 1.1 and needs an Ampere or newer GPU with room for about 17 GB of BF16 weights."
+    },
+    {
+     "type": "fact",
+     "text": "Leaderboard maintainers evaluated the NVFP4 checkpoint in throughput mode at 56.53 on the Decision Index 0.4.1 full score, and the card warns that score does not measure BF16 performance."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small support team that routes tickets by hand and wants private triage."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small support team for a Nemotron 3.5 Decision 8B ticket triage pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NVIDIA released Nemotron 3.5 Decision 8B on December 15, 2026 as an 8.49 billion parameter model that returns JSON choices, probabilities, and rubric scores in one forward pass.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "The card states the model is ready for commercial or non-commercial use under the OpenMDW License Agreement version 1.1 and needs an Ampere or newer GPU with room for about 17 GB of BF16 weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NVIDIA model card"
+    },
+    {
+     "claim": "Leaderboard maintainers evaluated the NVFP4 checkpoint in throughput mode at 56.53 on the Decision Index 0.4.1 full score, and the card warns that score does not measure BF16 performance.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NVIDIA model card, score measured by leaderboard maintainers"
+    },
+    {
+     "claim": "You can reach one small support team that routes tickets by hand and wants private triage.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small support team for a Nemotron 3.5 Decision 8B ticket triage pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NVIDIA model card"
+    }
+   ]
+  },
+  {
+   "title": "Send the Project CTRL signup to one open model builder who publishes weights",
+   "decision": "Share",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "why": "Coin Center announced Project CTRL on December 17, 2026 to defend the freedom to build, distribute, and use privacy and autonomy tools through policy research, public education, advocacy, and litigation. The announcement names open-weight AI models, developer liability, and mandatory identity checks as live debates in Washington, state capitals, and courts. It states that people who merely publish software should not face permission based registration or licensing before they speak or invent. The only reader action open today is signing up for updates and following the work, with more detail promised in the coming weeks and months. You send the signup to one builder who publishes or hosts open weights, so that builder hears about a litigation and advocacy shop before the next download bill moves. You keep reading and discussing government action at osaidefense.org first, and you treat Project CTRL as one more channel, never a replacement.",
+   "likelihood": "Likely (about 70%) you complete the Share step this week by sending the Project CTRL signup to one open model builder who publishes weights.",
+   "confidence": "high, based on the Coin Center announcement for the mission, the open-weight debate, and the signup action",
+   "impacts": {
+    "Financial": "You spend minutes sending one signup link to one builder. You gain a contact who hears early when a bill threatens the models your paid work runs on.",
+    "Social": "You build bridging ties with a builder who publishes weights and with a shop that defends publishing. You become the person who sends the early warning before a hearing, not after it.",
+    "Health": "You send one link in one sitting. You keep your week free of last minute scrambling when a download bill moves.",
+    "Moral": "You defend the right to publish and download open models without permission based registration. You route government action through osaidefense.org and add one more voice beside it."
+   },
+   "sourced_from": "Coin Center Project CTRL announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://coincenter.org/why-were-launching-project-ctrl/",
+    "label": "Coin Center announcement"
+   },
+   "url": "https://coincenter.org/why-were-launching-project-ctrl/",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One open model builder signs up and hears about Project CTRL before the next download bill moves.",
+    "The builder ignores the signup and Project CTRL stays a name with no action a reader can take."
+   ],
+   "diagnostic_evidence": "A builder reply or signup confirmation supports the first hypothesis. Silence from five builders supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one builder who publishes or hosts open weights and reads policy mail.",
+     "test": "Send the Project CTRL signup to five open model builders and count replies, not opens.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Project CTRL publishes a bill comment, filing, or named action",
+    "One builder replies to your signup message",
+    "A new download or registration bill moves in Washington or a state capital"
+   ],
+   "reroute_if": "Project CTRL files or comments on a named bill: move to Ensure and route readers through osaidefense.org for the government action. Project CTRL stays a signup with no named action: stay Share.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Coin Center announced Project CTRL on December 17, 2026 to defend the freedom to build, distribute, and use privacy and autonomy tools through policy research, public education, advocacy, and litigation."
+    },
+    {
+     "type": "fact",
+     "text": "The announcement names open-weight AI models, developer liability, and mandatory identity checks as live debates in Washington, state capitals, and courts."
+    },
+    {
+     "type": "fact",
+     "text": "The announcement states that people who merely publish software should not face permission based registration or licensing, and it offers a signup for updates today."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one builder who publishes or hosts open weights and reads policy mail."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Share step this week by sending the Project CTRL signup to one open model builder who publishes weights."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Coin Center announced Project CTRL on December 17, 2026 to defend the freedom to build, distribute, and use privacy and autonomy tools through policy research, public education, advocacy, and litigation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Coin Center announcement"
+    },
+    {
+     "claim": "The announcement names open-weight AI models, developer liability, and mandatory identity checks as live debates in Washington, state capitals, and courts.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Coin Center announcement"
+    },
+    {
+     "claim": "The announcement states that people who merely publish software should not face permission based registration or licensing, and it offers a signup for updates today.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Coin Center announcement"
+    },
+    {
+     "claim": "You know one builder who publishes or hosts open weights and reads policy mail.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Share step this week by sending the Project CTRL signup to one open model builder who publishes weights.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Coin Center announcement"
+    }
+   ]
+  },
+  {
+   "title": "Send the Google Cloud research credits call to one PhD student who will train or host one fully open model",
+   "decision": "Share",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Google accepts Google Cloud research credit applications on an ongoing basis and decides most applications within 6 to 8 weeks. A PhD student may apply once a year for up to $1,000 in credits, faculty and postdoctoral researchers may receive one award of up to $5,000, and masters students are not eligible. The applicant submits a research proposal, a cost estimate, and a billing account before applying, and Google awards credits at its discretion. You send this call to one PhD student with a proposal that spends the credits training or hosting one fully open model and releases the weights, training code, and data openly. You name the $1,000 yearly PhD tier plainly, because that repeatable tier is what a typical student reader can claim.",
+   "likelihood": "Likely (about 70%) you complete the Share step this week by sending the Google Cloud research credits call to one PhD student who will train or host one fully open model.",
+   "confidence": "high, based on the Google application guidelines for eligibility, amounts, and timing, with any one award at Google discretion",
+   "impacts": {
+    "Financial": "You spend minutes sending one call to one PhD student. The student gains a shot at $1,000 a year in credits that pay a compute bill for one fully open model.",
+    "Social": "You build bridging ties with a researcher who releases models openly. You become the person who sends the funding call before the compute bill lands.",
+    "Health": "You send one link in one sitting. You keep your week free of grant paperwork that belongs to the applicant.",
+    "Moral": "You point compute money at a model anyone can download, study, modify, and share. You name the eligibility limits plainly so no masters student wastes an application."
+   },
+   "sourced_from": "Google Cloud research credits application guidelines",
+   "evidence": {
+    "primary": true,
+    "url": "https://support.google.com/google-cloud-higher-ed/answer/10724468",
+    "label": "Google application guidelines"
+   },
+   "url": "https://support.google.com/google-cloud-higher-ed/answer/10724468",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One PhD student applies with a fully open model proposal and wins credits that train or host it.",
+    "Google declines the application or the student never applies, and no open model gains compute."
+   ],
+   "diagnostic_evidence": "A submitted application naming one fully open model supports the first hypothesis. No application from five students supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one PhD student who trains or hosts open models and needs compute.",
+     "test": "Send the research credits call to five PhD students and count submitted applications, not thanks.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "One PhD student submits a proposal naming one fully open model",
+    "Google awards credits to that student",
+    "The student releases weights, training code, and data openly"
+   ],
+   "reroute_if": "A student wins credits and releases a fully open model: stay Share and send the call to the next student. Google closes the program or ends PhD eligibility: move to Ignore.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Google accepts Google Cloud research credit applications on an ongoing basis and decides most applications within 6 to 8 weeks."
+    },
+    {
+     "type": "fact",
+     "text": "A PhD student may apply once a year for up to $1,000 in credits, faculty and postdoctoral researchers may receive one award of up to $5,000, and masters students are not eligible."
+    },
+    {
+     "type": "fact",
+     "text": "The applicant submits a research proposal, a cost estimate, and a billing account before applying, and Google awards credits at its discretion."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one PhD student who trains or hosts open models and needs compute."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Share step this week by sending the Google Cloud research credits call to one PhD student who will train or host one fully open model."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Google accepts Google Cloud research credit applications on an ongoing basis and decides most applications within 6 to 8 weeks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google application guidelines"
+    },
+    {
+     "claim": "A PhD student may apply once a year for up to $1,000 in credits, faculty and postdoctoral researchers may receive one award of up to $5,000, and masters students are not eligible.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google application guidelines"
+    },
+    {
+     "claim": "The applicant submits a research proposal, a cost estimate, and a billing account before applying, and Google awards credits at its discretion.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Google application guidelines"
+    },
+    {
+     "claim": "You know one PhD student who trains or hosts open models and needs compute.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Share step this week by sending the Google Cloud research credits call to one PhD student who will train or host one fully open model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Google application guidelines"
+    }
+   ]
+  },
+  {
+   "title": "Do not sell a RefineICL-2 tabular prediction pilot until you read the MIT plus NO CLAUDE license terms in full",
+   "decision": "Ignore",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "inclusionAI published RefineICL-2, a tabular foundation model that takes labeled rows and predicts class probabilities or a number for new rows, with a 163,344,602 parameter classification checkpoint and a 165,359,543 parameter regression checkpoint. The makers report 1999.5 Elo and rank 2 of 128 on TabArena full classification across 594 splits, from their own runs on their pinned launchers. The card licenses the runtime, checkpoints, report, and docs under MIT plus NO CLAUDE, MITNC-1.0, calls it source-available, and states it permits inference, evaluation, and publication subject to its terms. The card does not state plainly that you may sell a client pilot, and the named exclusion means the license is conditional, not plain MIT. You keep RefineICL-2 to evaluation on your own tables until you read the full license text and confirm paid client work in writing. This is open weights, a subset of open source, not fully open source, because a conditional license and no established full rebuild keep it short of fully open.",
+   "likelihood": "Likely (about 70%) you complete the Ignore step this quarter by keeping RefineICL-2 out of every paid tabular prediction offer until the license terms confirm paid client work.",
+   "confidence": "high, based on the RefineICL-2 model card for size, maker reported scores, and the conditional license statement",
+   "impacts": {
+    "Financial": "You keep the money you would spend building a tabular pilot you may not legally sell. You spend it instead on a model whose license permits paid work in plain words.",
+    "Social": "You warn small firms before they plan churn or late payment calls on a conditional checkpoint. You build bridging ties with buyers who value a straight license answer.",
+    "Health": "You run the card examples on your own tables in one sitting. You keep your week free of a client dispute over prediction rights.",
+    "Moral": "You refuse to sell what a conditional license does not plainly grant. You defend honest licensing for open models by reading the terms a maker chose."
+   },
+   "sourced_from": "RefineICL-2 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+    "label": "RefineICL-2 model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "The MITNC-1.0 terms keep paid client pilots unclear or barred and evaluation stays the only safe use.",
+    "The full license text or inclusionAI in writing confirms paid client work and a private pilot becomes legal."
+   ],
+   "diagnostic_evidence": "License text barring or omitting paid client work supports the first hypothesis. Written commercial confirmation supports the second.",
+   "assumptions": [
+    {
+     "text": "Small firms with spreadsheet history would ask a solo builder for paid churn, late payment, or sales predictions.",
+     "test": "Show three local firms the maker reported scores, name the license limit first, and count who asks for written terms.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "inclusionAI publishes plain commercial terms for RefineICL-2",
+    "The license text changes",
+    "A buyer asks for a paid tabular prediction pilot"
+   ],
+   "reroute_if": "inclusionAI confirms paid client work in writing: move to Ensure and test one private pilot on held-out client rows. The conditional terms stand unclear: stay Ignore.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "RefineICL-2 takes labeled rows and predicts class probabilities or a number for new rows, with classification and regression checkpoints near 163 million and 165 million parameters."
+    },
+    {
+     "type": "fact",
+     "text": "The makers report 1999.5 Elo and rank 2 of 128 on TabArena full classification across 594 splits, from their own runs."
+    },
+    {
+     "type": "fact",
+     "text": "The card licenses the runtime, checkpoints, report, and docs under MIT plus NO CLAUDE, MITNC-1.0, calls it source-available, and states it permits inference, evaluation, and publication subject to its terms."
+    },
+    {
+     "type": "assumption",
+     "text": "Small firms with spreadsheet history would ask a solo builder for paid churn, late payment, or sales predictions."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ignore step this quarter by keeping RefineICL-2 out of every paid tabular prediction offer until the license terms confirm paid client work."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "RefineICL-2 takes labeled rows and predicts class probabilities or a number for new rows, with classification and regression checkpoints near 163 million and 165 million parameters.",
+     "source": "A",
+     "information": "1",
+     "source_name": "RefineICL-2 model card"
+    },
+    {
+     "claim": "The makers report 1999.5 Elo and rank 2 of 128 on TabArena full classification across 594 splits, from their own runs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "RefineICL-2 model card, scores measured by the makers"
+    },
+    {
+     "claim": "The card licenses the runtime, checkpoints, report, and docs under MIT plus NO CLAUDE, MITNC-1.0, calls it source-available, and states it permits inference, evaluation, and publication subject to its terms.",
+     "source": "A",
+     "information": "1",
+     "source_name": "RefineICL-2 model card license section"
+    },
+    {
+     "claim": "Small firms with spreadsheet history would ask a solo builder for paid churn, late payment, or sales predictions.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ignore step this quarter by keeping RefineICL-2 out of every paid tabular prediction offer until the license terms confirm paid client work.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the RefineICL-2 model card"
+    }
+   ]
+  },
+  {
    "title": "Sell one offline 12 language dictation install with Kirinki-Global to one indie iOS or Mac app maker",
    "decision": "Exploit",
    "date": "2026-12-24",
@@ -852,7 +1248,7 @@
    ],
    "scripts": {
     "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about S. 6088, the Export Controls Modernization Act. I build with open source AI that anyone can download, study, modify, and share. Section 6 creates a public list naming models derived from extraction attacks. The text bans no download of a listed model, and I want that stated plainly. Please press Commerce to state in any list, guidance, or rule that listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models. Thank you.",
-    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new law creates a public list naming some AI models. Please ask Commerce to state plainly that the list does not restrict downloading, hosting, using, or sharing publicly available open models. Thank you."
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A bill Congress passed would create a public list naming some AI models. Please ask Commerce to state plainly that the list does not restrict downloading, hosting, using, or sharing publicly available open models. Thank you."
    },
    "featured": true,
    "title": "Ask Commerce to state that the S. 6088 extraction list does not restrict downloading or hosting public open weights",
