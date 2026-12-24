@@ -448,6 +448,233 @@
   {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about S. 6088, the Export Controls Modernization Act. I build with open source AI that anyone can download, study, modify, and share. Section 6 creates a public list naming models derived from extraction attacks. The text bans no download of a listed model, and I want that stated plainly. Please press Commerce to state in any list, guidance, or rule that listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new law creates a public list naming some AI models. Please ask Commerce to state plainly that the list does not restrict downloading, hosting, using, or sharing publicly available open models. Thank you."
+   },
+   "featured": true,
+   "title": "Ask Commerce to state that the S. 6088 extraction list does not restrict downloading or hosting public open weights",
+   "decision": "Ensure",
+   "openness": "both",
+   "question_type": "warning",
+   "review": "Not yet reviewed",
+   "why": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and the enrolled text is listed at GovInfo with a last action date of December 22, 2026. Most of the bill covers chip export licenses, and section 6 covers large scale adversarial distillation from closed models. Section 6 requires a public AI Model Extraction Attackers List that names persons of concern and models derived from extraction attacks. The text states no ban on downloading, hosting, using, or redistributing a listed model, and it calls authorized training that follows a closed model terms a legitimate research method. You read and discuss the bill at osaidefense.org first, then you ask your members of Congress to press Commerce for one express statement in any list, guidance, or rule: listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org campaign page and asking your members of Congress to press Commerce for the express open weights statement.",
+   "confidence": "medium, based on the enrolled S. 6088 text at GovInfo for the list and the authorized training finding, with signature status and Commerce guidance still open",
+   "impacts": {
+    "Financial": "You protect the public model downloads your paid work depends on. You keep selling setups on open weights without a listing scare freezing your buyers.",
+    "Social": "You join the readers who track S. 6088 at osaidefense.org. If one reader replies to your message in the forum, you build a bridging tie outside your usual circle.",
+    "Health": "You send one message today and stop checking the bill every night. You let the osaidefense.org tracker carry the watching for you.",
+    "Moral": "You defend downloading, hosting, using, and redistributing public open weights before a list can chill lawful sharing. You act while Commerce guidance can still say so plainly."
+   },
+   "sourced_from": "enrolled S. 6088 text at GovInfo; action routed through osaidefense.org",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+    "label": "enrolled S. 6088 text at GovInfo"
+   },
+   "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#s-6088",
+   "hypotheses": [
+    "Commerce states plainly that listing a model restricts no download, hosting, use, or redistribution of public open weights.",
+    "Commerce stays silent and hosts, employers, and distributors treat a listing as a ban in practice."
+   ],
+   "diagnostic_evidence": "Commerce guidance with the express open weights statement supports the first hypothesis. A first list published with no such statement supports the second.",
+   "assumptions": [
+    {
+     "text": "Your members of Congress will press Commerce for the express open weights statement if constituents ask before guidance is written.",
+     "test": "You send the message through osaidefense.org and you keep the confirmation.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "S. 6088 is signed or vetoed",
+    "Commerce publishes the first extraction list",
+    "Commerce guidance states the open weights protection or omits it"
+   ],
+   "reroute_if": "Commerce states the protection plainly: move to Share and send the win to one builder. The first list appears with no statement: stay Ensure and call again before any Entity List vote.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and GovInfo lists the enrolled text with a last action date of December 22, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "Section 6 of S. 6088 requires a public AI Model Extraction Attackers List naming persons of concern and models derived from extraction attacks."
+    },
+    {
+     "type": "fact",
+     "text": "Section 6 of S. 6088 calls authorized training that follows a closed model terms a legitimate research method."
+    },
+    {
+     "type": "judgment",
+     "text": "One express Commerce statement that listing restricts no download, hosting, use, or redistribution of public open weights would stop a listing from chilling lawful sharing."
+    },
+    {
+     "type": "assumption",
+     "text": "Your members of Congress will press Commerce for the express open weights statement if constituents ask before guidance is written."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org campaign page and asking your members of Congress to press Commerce for the express open weights statement."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and GovInfo lists the enrolled text with a last action date of December 22, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "enrolled S. 6088 record at GovInfo"
+    },
+    {
+     "claim": "Section 6 of S. 6088 requires a public AI Model Extraction Attackers List naming persons of concern and models derived from extraction attacks.",
+     "source": "A",
+     "information": "1",
+     "source_name": "enrolled S. 6088 text in the Congressional Record"
+    },
+    {
+     "claim": "Section 6 of S. 6088 calls authorized training that follows a closed model terms a legitimate research method.",
+     "source": "A",
+     "information": "1",
+     "source_name": "enrolled S. 6088 text in the Congressional Record"
+    },
+    {
+     "claim": "One express Commerce statement that listing restricts no download, hosting, use, or redistribution of public open weights would stop a listing from chilling lawful sharing.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the enrolled S. 6088 text"
+    },
+    {
+     "claim": "Your members of Congress will press Commerce for the express open weights statement if constituents ask before guidance is written.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org campaign page and asking your members of Congress to press Commerce for the express open weights statement.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the enrolled S. 6088 text"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Test Sage-NCP-Preview-9B-Agent on one rented H200 before you sell a supervised tool use pilot to a small operations team",
+   "decision": "Ensure",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "InternLM published Sage-NCP-Preview-9B-Agent, an 8.9 billion parameter model fine-tuned for multi-step tool use, with a 262,144 token context and weights and bundled code under Apache 2.0. The maker reports 15.17 percent strict pass on AutomationBench and 16.46 percent on Terminal-Bench v2.1, so the model is a test first candidate, not a proven worker. The LMDeploy pipeline runs the model in BF16 on one NVIDIA H200, and the card tells you to authorize each tool call before you grant access to local resources. Your customer type is a small operations team that repeats the same multi-step checks across tickets, files, and internal tools. You rent one H200, you prove the model on one bounded workflow with a person approving each call, and you sell the pilot only after your own test passes. This is open weights, a subset of open source, not fully open source, because no training data release is stated on the card, so you cannot rebuild it from released data alone.",
+   "likelihood": "Unlikely (about 30%) you complete the Ensure step this quarter by proving Sage-NCP-Preview-9B-Agent on one bounded workflow for a small operations team.",
+   "confidence": "medium, based on the Sage-NCP-Preview-9B-Agent model card for license, hardware, and maker reported benchmarks, with client demand untested",
+   "impacts": {
+    "Financial": "You charge $750 to $2,000 for one supervised tool use pilot after the rented H200 test passes. You earn more when the team adds a second workflow.",
+    "Social": "You give small operations teams a tool using model they can run and inspect themselves. You build bridging ties with teams that want approval before each automated step.",
+    "Health": "You run the test on one rented GPU for a fixed window. You keep a person approving each tool call, so no runaway job eats your week.",
+    "Moral": "You tell the team the benchmark scores are maker reported and modest before the team pays. You defend supervised open tools over unsupervised hosted agents."
+   },
+   "sourced_from": "Sage-NCP-Preview-9B-Agent model card, InternLM",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
+    "label": "Sage-NCP-Preview-9B-Agent model card"
+   },
+   "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
+   "hypotheses": [
+    "One small operations team pays for a supervised tool use pilot after Sage-NCP-Preview-9B-Agent passes a test on its own workflow.",
+    "The model fails too many steps on real work and the sale ends at the test."
+   ],
+   "diagnostic_evidence": "A rented H200 test on the team own workflow with checked tool calls supports the first hypothesis. Repeated wrong tool calls on core steps support the second.",
+   "assumptions": [
+    {
+     "text": "Small operations teams will pay a solo builder for a supervised tool use pilot on Sage-NCP-Preview-9B-Agent after a workflow test.",
+     "test": "Pitch five small operations teams with a fixed price workflow test on a rented H200 and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "InternLM publishes a non-preview Agent checkpoint",
+    "A workflow test passes with checked tool calls",
+    "A team asks for a second workflow"
+   ],
+   "reroute_if": "Workflow tests keep failing on core steps: stay Ensure and retest on the next checkpoint. A team pays and ships it: move to Exploit and sell the next pilot.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "InternLM published Sage-NCP-Preview-9B-Agent as an 8.9 billion parameter model fine-tuned for multi-step tool use, with a 262,144 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The Sage-NCP-Preview-9B-Agent weights and bundled code are released under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 15.17 percent strict pass on AutomationBench and 16.46 percent on Terminal-Bench v2.1 for Sage-NCP-Preview-9B-Agent."
+    },
+    {
+     "type": "fact",
+     "text": "The LMDeploy pipeline runs Sage-NCP-Preview-9B-Agent in BF16 on one NVIDIA H200."
+    },
+    {
+     "type": "assumption",
+     "text": "Small operations teams will pay a solo builder for a supervised tool use pilot on Sage-NCP-Preview-9B-Agent after a workflow test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Ensure step this quarter by proving Sage-NCP-Preview-9B-Agent on one bounded workflow for a small operations team."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "InternLM published Sage-NCP-Preview-9B-Agent as an 8.9 billion parameter model fine-tuned for multi-step tool use, with a 262,144 token context.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sage-NCP-Preview-9B-Agent model card"
+    },
+    {
+     "claim": "The Sage-NCP-Preview-9B-Agent weights and bundled code are released under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sage-NCP-Preview-9B-Agent model card license section"
+    },
+    {
+     "claim": "The maker reports 15.17 percent strict pass on AutomationBench and 16.46 percent on Terminal-Bench v2.1 for Sage-NCP-Preview-9B-Agent.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Sage-NCP-Preview-9B-Agent model card benchmark table"
+    },
+    {
+     "claim": "The LMDeploy pipeline runs Sage-NCP-Preview-9B-Agent in BF16 on one NVIDIA H200.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sage-NCP-Preview-9B-Agent model card inference section"
+    },
+    {
+     "claim": "Small operations teams will pay a solo builder for a supervised tool use pilot on Sage-NCP-Preview-9B-Agent after a workflow test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Ensure step this quarter by proving Sage-NCP-Preview-9B-Agent on one bounded workflow for a small operations team.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Sage-NCP-Preview-9B-Agent model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {},
    "featured": false,
