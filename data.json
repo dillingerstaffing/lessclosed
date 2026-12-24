@@ -29860,6 +29860,115 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Install Loyal Puli 30B on one client Mac and sell a private tool calling assistant setup",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Loyal AI published Loyal Puli 30B, a 27.85 billion parameter ternary model built on Meta Muse Glimmer 1.5 30B. The download is 6.9 GB, the context window is 131K, and the packed runner works on one CUDA GPU or an Apple silicon Mac, with no GGUF or llama.cpp version yet. The maker reports tool calling scores above the full model on its own two tests, and lower scores on the eight public tests, most of all on instruction following with new rules and on code. The card calls this a first checkpoint that is still training, and the maker tested speed on one M5 Max only. Loyal modifications sit under the No Anthropic License v1.0: you display the Powered by Loyal Puli 30B by Loyal attribution, and you never integrate Puli with Anthropic products, including Claude, in automated workflows. The base model stays Apache 2.0, and no training data release is stated, so this is open weights, a subset of open source, not fully open source. Your customer type is a solo professional or small office with an Apple silicon Mac that wants an assistant for tool calling and file work with nothing sent to a cloud service. You reach them through local business outreach and Mac user groups. You sell the install, the tool wiring, and a checked task list, not coding help, and you keep a human check on each task the assistant runs. You test a price of $400 to $900 for one setup on the client own Mac, then $100 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying solo professional or small office for a private Loyal Puli 30B assistant setup.",
+   "confidence": "medium, based on the Loyal Puli 30B model card for size, license terms, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $400 to $900 for one private assistant setup on a client Mac. You earn $100 a month when the client keeps support.",
+    "Social": "You build bridging ties with solo professionals and small offices. You become the person who sets up a capable assistant that stays on the client machine.",
+    "Health": "You do planned install sittings on hardware the client owns. You keep client files off cloud assistant services.",
+    "Moral": "You run open weights on the client own machine and name the license limits plainly. You defend local assistants a person controls over closed cloud ones."
+   },
+   "sourced_from": "Loyal Puli 30B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+    "label": "Loyal Puli 30B model card"
+   },
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your setup runs the client named tool tasks on their Mac, and one client pays for it.",
+    "The first checkpoint makes enough errors on client tasks that checking eats the time saved, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after a checked run on client tasks supports the first hypothesis. Setup rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one solo professional or small office with an Apple silicon Mac that wants a private assistant.",
+     "test": "Offer one private assistant setup to five Mac owning professionals and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your packed runner completes one client task list on their Mac",
+    "One client pays for a setup",
+    "Loyal ships a later checkpoint or a GGUF version"
+   ],
+   "reroute_if": "Your setup passes client checks and one client pays: stay Exploit and sell setups. Errors eat the time saved or no client pays: move to Ignore until a later checkpoint lands.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Loyal Puli 30B is a 27.85 billion parameter ternary model built on Meta Muse Glimmer 1.5 30B, with a 6.9 GB download and a 131K context window."
+    },
+    {
+     "type": "fact",
+     "text": "The packed runner works on one CUDA GPU or an Apple silicon Mac, and there is no GGUF or llama.cpp version yet."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports tool calling scores above the full model on its own two tests, lower scores on eight public tests, and calls this a first checkpoint that is still training."
+    },
+    {
+     "type": "fact",
+     "text": "Loyal modifications sit under the No Anthropic License v1.0, which requires Powered by Loyal Puli 30B by Loyal attribution and bars integrating Puli with Anthropic products in automated workflows."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one solo professional or small office with an Apple silicon Mac that wants a private assistant."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying solo professional or small office for a private Loyal Puli 30B assistant setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Loyal Puli 30B is a 27.85 billion parameter ternary model built on Meta Muse Glimmer 1.5 30B, with a 6.9 GB download and a 131K context window.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Loyal Puli 30B model card"
+    },
+    {
+     "claim": "The packed runner works on one CUDA GPU or an Apple silicon Mac, and there is no GGUF or llama.cpp version yet.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Loyal Puli 30B model card"
+    },
+    {
+     "claim": "The maker reports tool calling scores above the full model on its own two tests, lower scores on eight public tests, and calls this a first checkpoint that is still training.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Loyal Puli 30B model card"
+    },
+    {
+     "claim": "Loyal modifications sit under the No Anthropic License v1.0, which requires Powered by Loyal Puli 30B by Loyal attribution and bars integrating Puli with Anthropic products in automated workflows.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Loyal Puli 30B model card license section"
+    },
+    {
+     "claim": "You can reach one solo professional or small office with an Apple silicon Mac that wants a private assistant.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying solo professional or small office for a private Loyal Puli 30B assistant setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Loyal Puli 30B model card"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
