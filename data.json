@@ -26220,7 +26220,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying Finnish client this quarter, because the market is narrow and you must first prove Finnish quality on that client documents.",
    "confidence": "medium, based on the Poro-3 model card for license, size, and limits, with quality scores measured by the release team and your client test still unrun",
    "impacts": {
-    "Financial": "You charge one Finnish firm a setup fee after a paid pilot passes on its documents. You keep monthly support income while the firm keeps its data on its own machine.",
+    "Financial": "You earn EUR 2,000 to EUR 5,000 to set up and test Poro-3 on one Finnish firm documents. You earn EUR 300 to EUR 800 a month for support while the firm keeps its data on its own machine.",
     "Social": "You build a bridging tie with Finnish owners and agencies who need bilingual tools. You earn referrals when staff stop fixing English first output.",
     "Health": "You run one bounded pilot in planned sittings. You stop at the pilot result instead of supporting an unproven setup.",
     "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that Poro-3 is open weights, not fully open source."
@@ -29969,6 +29969,313 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Sell a private five language assistant setup on Villanova2-2B to one small European firm",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Villanova AI published Villanova2-2B, a 2.4 billion parameter instruction model for English, Italian, German, Spanish, and French, with a 131,072 token context window. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker states no proprietary model outputs sit in the post-training data. That record makes the model auditable in a way most open weights are not, and you still call it open weights, a subset of open source, because no training code release is stated on the card and you cannot rebuild it from the card alone. In BF16 the weights take about 4.5 GiB, so the model and a long conversation fit on one consumer GPU, and a GGUF build runs in llama.cpp. Download needs a Hugging Face account that accepts the access conditions on the repository. Your customer type is a small European exporter, clinic office, or law office that handles documents in two or three of the five languages and will not send customer text to a cloud assistant. You reach them through local business outreach and language specific trade groups. You sell the install on their own machine, a checked task list in their languages, and a human check on output that leaves the building. You test a price of $750 to $2,000 for one setup, then $150 to $400 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-2B assistant setup.",
+   "confidence": "medium, based on the Villanova2-2B model card for size, license, data record, and hardware fit, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one private assistant setup on a client machine. You earn $150 to $400 a month when the client keeps support.",
+    "Social": "You build bridging ties with small European firms that work in more than one language. You become the person who shows them the data record behind the model.",
+    "Health": "You run the setup in planned sittings on hardware the client owns. You keep customer text off cloud assistant services.",
+    "Moral": "You run Apache 2.0 weights the client can keep and redistribute. You name the open weights limit plainly and show the documented data record."
+   },
+   "sourced_from": "Villanova2-2B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/VillanovaAI/Villanova2-2B",
+    "label": "Villanova2-2B model card"
+   },
+   "url": "https://huggingface.co/VillanovaAI/Villanova2-2B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small European firm pays for a private five language setup after a checked run on its own documents.",
+    "A 2.4 billion parameter model makes enough errors on client documents that checking eats the time saved, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after a checked run on client documents in two languages supports the first hypothesis. Setup rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small European firm that handles documents in two of the five languages and wants a private assistant.",
+     "test": "Offer one private Villanova2-2B setup to five such firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your setup answers one client task list in two languages on their machine",
+    "One firm pays for a setup",
+    "Villanova AI publishes training code or a larger checkpoint"
+   ],
+   "reroute_if": "Your setup passes client checks and one firm pays: stay Exploit and sell setups. Errors eat the time saved or no firm pays: move to Ignore until a larger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Villanova2-2B is a 2.4 billion parameter instruction model for English, Italian, German, Spanish, and French, with a 131,072 token context window and Apache 2.0 weights."
+    },
+    {
+     "type": "fact",
+     "text": "The card documents training data source by source, states each dataset sits under its own terms, and states no proprietary model outputs sit in the post-training data."
+    },
+    {
+     "type": "fact",
+     "text": "In BF16 the weights take about 4.5 GiB and fit with a long conversation on one consumer GPU, and download needs a Hugging Face account that accepts the access conditions."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small European firm that handles documents in two of the five languages and wants a private assistant."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-2B assistant setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Villanova2-2B is a 2.4 billion parameter instruction model for English, Italian, German, Spanish, and French, with a 131,072 token context window and Apache 2.0 weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-2B model card"
+    },
+    {
+     "claim": "The card documents training data source by source, states each dataset sits under its own terms, and states no proprietary model outputs sit in the post-training data.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-2B model card openness section"
+    },
+    {
+     "claim": "In BF16 the weights take about 4.5 GiB and fit with a long conversation on one consumer GPU, and download needs a Hugging Face account that accepts the access conditions.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-2B model card"
+    },
+    {
+     "claim": "You can reach one small European firm that handles documents in two of the five languages and wants a private assistant.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-2B assistant setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Villanova2-2B model card"
+    }
+   ]
+  },
+  {
+   "title": "Fine-tune GLM-5.3-Flash free on Fireworks by January 7 and sell one house style pilot",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Fireworks waives training cost for GLM-5.3-Flash and Inkling 2 Small through January 7, and you start with a Fireworks account and Training SDK 1.2.44. GLM-5.3-Flash is an MIT licensed open weights model, a subset of open source, and no training data release is stated, so you never call it fully open source. In the Fireworks test, training one skill file into the weights cut estimated serving cost by 42 to 51 percent on 16 held out questions, and each run took at most 40 minutes and cost under $2 before the waiver. Serving the trained adapter afterward bills at normal per token rates, and adapter export to your own hardware is not stated, so you sell the pilot and the measured result, not a portable model you own. Your customer type is a small software shop or agency that pastes the same long instruction file into every request and pays for those tokens each time. You reach them through dev shops and agencies you already know or meet in builder communities. You test a price of $750 to $2,500 for one pilot with a held out check, and the client pays serving tokens after the pilot.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step by January 7 by landing one paying small shop or agency for a GLM-5.3-Flash house style pilot.",
+   "confidence": "medium, based on the Fireworks training post for the free window, run time, and cost estimates, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one house style pilot with a held out check. You save the client the tokens a long instruction file burns on each request.",
+    "Social": "You build bridging ties with small shops and agencies that run agents every day. You become the person who measures the saving before you quote it.",
+    "Health": "You run one bounded training job in a planned sitting before the deadline. You keep the pilot small enough to check by hand.",
+    "Moral": "You fine-tune MIT licensed open weights and name the rebuild limit plainly. You tell the client serving stays billed and export is not stated."
+   },
+   "sourced_from": "Fireworks training post, December 7, 2026",
+   "evidence": {
+    "primary": true,
+    "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+    "label": "Fireworks free training post"
+   },
+   "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+   "links": [
+    {
+     "label": "GLM-5.3-Flash model card",
+     "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small shop pays for a pilot after your held out check shows the trained adapter holds house style without the instruction file.",
+    "The saving is too small at client volume, or serving lock in scares the buyer, and no shop pays you before January 7."
+   ],
+   "diagnostic_evidence": "A paid pilot with a held out check supports the first hypothesis. Pilot rejections or token math that shows no saving support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small shop or agency that pastes a long instruction file into every model request.",
+     "test": "Offer one January 7 pilot to five such shops and count paid replies, not compliments.",
+     "review_date": "2027-01-07"
+    }
+   ],
+   "indicators": [
+    "Your free training run finishes and passes a held out check",
+    "One shop pays for a pilot before January 7",
+    "Fireworks states adapter export terms or extends the free window"
+   ],
+   "reroute_if": "One shop pays and the check passes: stay Exploit and sell pilots. No shop pays by January 7: move to Ignore and keep the recipe for the next free window.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fireworks waives training cost for GLM-5.3-Flash and Inkling 2 Small through January 7, with Training SDK 1.2.44 required."
+    },
+    {
+     "type": "fact",
+     "text": "In the Fireworks test, training one skill file into the weights cut estimated serving cost by 42 to 51 percent on 16 held out questions, and each run took at most 40 minutes and cost under $2 before the waiver."
+    },
+    {
+     "type": "fact",
+     "text": "Serving the trained adapter afterward bills at normal per token rates, and adapter export to your own hardware is not stated in the post."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small shop or agency that pastes a long instruction file into every model request."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step by January 7 by landing one paying small shop or agency for a GLM-5.3-Flash house style pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fireworks waives training cost for GLM-5.3-Flash and Inkling 2 Small through January 7, with Training SDK 1.2.44 required.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fireworks free training post"
+    },
+    {
+     "claim": "In the Fireworks test, training one skill file into the weights cut estimated serving cost by 42 to 51 percent on 16 held out questions, and each run took at most 40 minutes and cost under $2 before the waiver.",
+     "source": "A",
+     "information": "3",
+     "source_name": "Fireworks free training post, maker run estimates"
+    },
+    {
+     "claim": "Serving the trained adapter afterward bills at normal per token rates, and adapter export to your own hardware is not stated in the post.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Fireworks free training post"
+    },
+    {
+     "claim": "You can reach one small shop or agency that pastes a long instruction file into every model request.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step by January 7 by landing one paying small shop or agency for a GLM-5.3-Flash house style pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Fireworks free training post"
+    }
+   ]
+  },
+  {
+   "title": "Sell one MOBIUS-1 ticket triage pilot with probabilities a human can check",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The vLLM Semantic Router team published MOBIUS 1.0 on December 24, 2026, an Apache 2.0 decision model that reads a text, image, video, or PDF once and answers 1 to 128 questions about it in one call, each answer with a probability. Nine question types cover choice, yes or no, score, extract, span, verify, relation, box, and track, and the maker reports an expected calibration error of 0.03. No training data or training code release is stated, so this is open weights, a subset of open source, not fully open source. The maker latency figures come from BF16 on one AMD Instinct MI325X, and serving on consumer or NVIDIA hardware is not stated, so your pilot runs on the free API or rented AMD capacity and you say so to the client in writing. Your customer type is a small e-commerce or services business drowning in support email and PDF invoices. One MOBIUS call per ticket returns team routing, an urgency score, the order number, and a refund flag, and items under a probability bar you set go to a human. You reach buyers through local business outreach and operations communities. You test a price of $750 to $2,000 for one pilot on their past tickets, then $150 to $400 a month for support.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small business for a MOBIUS-1 ticket triage pilot.",
+   "confidence": "low, based on the MOBIUS 1.0 release post for question types, license, and calibration, with serving on your hardware and client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one triage pilot on past tickets. You earn $150 to $400 a month when the client keeps support.",
+    "Social": "You build bridging ties with small operations teams buried in support email. You become the person who shows the probability beside each routing call.",
+    "Health": "You run the pilot in planned batches on past tickets. Staff check the unsure items instead of reading every ticket cold.",
+    "Moral": "You run Apache 2.0 open weights and name the rebuild limit plainly. You tell the client where inference runs before they sign."
+   },
+   "sourced_from": "MOBIUS 1.0 release post, vLLM Semantic Router",
+   "evidence": {
+    "primary": true,
+    "url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision/",
+    "label": "MOBIUS 1.0 release post"
+   },
+   "url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision/",
+   "links": [
+    {
+     "label": "MOBIUS-1 weights on Hugging Face",
+     "url": "https://huggingface.co/vllm-sr/mobius-1"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small business pays for a pilot after MOBIUS-1 routes its past tickets well and flags the unsure ones for a human.",
+    "Serving limits or routing errors on real tickets keep MOBIUS-1 a demo for your buyers, and no business pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot with routing checked against past tickets supports the first hypothesis. Pilot rejections or error rates staff reject support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small business with a support queue large enough that routing and field extraction save staff time.",
+     "test": "Offer one MOBIUS-1 pilot on past tickets to five such businesses and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot routes one batch of past tickets with probabilities staff accept",
+    "One business pays for a pilot",
+    "The maker states serving figures for consumer or NVIDIA hardware"
+   ],
+   "reroute_if": "Your pilot passes staff checks and one business pays: stay Exploit and sell triage setups. Errors or serving limits block the pilot: move to Ensure and test again when serving widens.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MOBIUS 1.0 is an Apache 2.0 decision model that reads a text, image, video, or PDF once and answers 1 to 128 questions in one call, each answer with a probability."
+    },
+    {
+     "type": "fact",
+     "text": "Nine question types cover choice, yes or no, score, extract, span, verify, relation, box, and track, and the maker reports an expected calibration error of 0.03."
+    },
+    {
+     "type": "fact",
+     "text": "Maker latency figures come from BF16 on one AMD Instinct MI325X, and serving on consumer or NVIDIA hardware is not stated in the release post."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small business with a support queue large enough that routing and field extraction save staff time."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small business for a MOBIUS-1 ticket triage pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MOBIUS 1.0 is an Apache 2.0 decision model that reads a text, image, video, or PDF once and answers 1 to 128 questions in one call, each answer with a probability.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MOBIUS 1.0 release post"
+    },
+    {
+     "claim": "Nine question types cover choice, yes or no, score, extract, span, verify, relation, box, and track, and the maker reports an expected calibration error of 0.03.",
+     "source": "A",
+     "information": "3",
+     "source_name": "MOBIUS 1.0 release post, maker reported calibration"
+    },
+    {
+     "claim": "Maker latency figures come from BF16 on one AMD Instinct MI325X, and serving on consumer or NVIDIA hardware is not stated in the release post.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MOBIUS 1.0 release post"
+    },
+    {
+     "claim": "You can reach one small business with a support queue large enough that routing and field extraction save staff time.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small business for a MOBIUS-1 ticket triage pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MOBIUS 1.0 release post"
+    }
+   ]
   }
  ],
  "capital_definitions": {
