@@ -482,6 +482,13 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "build-one-crop-model-with-an-open-source-stack-for-a-classic-esp32-in-the-farmedge-challenge-for-a-400-top-prize":"",
+ "run-the-ngo-nepali-lora-on-qwen4-35b-and-sell-private-nepali-quoting-and-document-setups":"",
+ "fine-tune-glm-5-3-flash-free-on-fireworks-by-january-7-and-sell-one-house-style-pilot":"",
+ "sell-one-mobius-1-ticket-triage-pilot-with-probabilities-a-human-can-check":"",
+ "ask-illinois-lawmakers-to-clarify-that-publishing-open-weights-is-not-deployment-under-sb-315-before-duties-start-january-1":"ask-illinois-lawmakers-to-clarify-that-publishing-open-weights-is-not-deployment-under-sb-315-before-duties-start-january-1-2027",
+ "host-perplexity-hydra-1-flash-and-sell-checked-research-reports":"rent-gpu-time-for-perplexity-hydra-1-flash-and-sell-checked-research-reports",
+ "sell-overnight-repo-sweeps-with-intellect-4-an-mit-open-weights-coding-model":"sell-overnight-repo-sweeps-with-intellect-4-on-a-paid-host-with-client-consent-in-writing",
  "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-porting-one-fully-open-model-to-risc-v":"check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model",
  "send-this-nsf-translation-to-practice-call-to-a-researcher-who-can-lead-and-join-as-the-small-business-partner":"send-this-nsf-translation-to-practice-call-to-a-researcher-translating-one-named-fully-open-model-and-join-as-the-small-business-partner",
  "comment-on-colorado-sb26-189-rules-so-publishing-open-components-stays-outside-developer-duties":"ask-colorado-lawmakers-to-keep-publishing-open-components-outside-developer-duties-under-sb26-189",
@@ -593,8 +600,8 @@ redirects={
  "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-building-open-source-ai-tooling":"check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model",
  "build-an-openclaw-workflow-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"",
  "build-an-openclaw-workflow-on-one-fully-open-model-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"",
- "build-one-open-source-crop-model-for-a-classic-esp32-in-the-farmedge-challenge-for-a-share-of-1-000":"build-one-crop-model-with-an-open-source-stack-for-a-classic-esp32-in-the-farmedge-challenge-for-a-400-top-prize",
- "build-one-open-source-crop-model-for-a-classic-esp32-in-the-farmedge-challenge-for-a-400-top-prize":"build-one-crop-model-with-an-open-source-stack-for-a-classic-esp32-in-the-farmedge-challenge-for-a-400-top-prize",
+ "build-one-open-source-crop-model-for-a-classic-esp32-in-the-farmedge-challenge-for-a-share-of-1-000":"",
+ "build-one-open-source-crop-model-for-a-classic-esp32-in-the-farmedge-challenge-for-a-400-top-prize":"",
  "register-by-december-18-for-the-synalinks-hackathon-and-ship-apache-2-0-weight-space-code-for-up-to-250-euros":"",
  "oppose-california-sb-8-unless-it-protects-people-who-release-open-source-agents":"oppose-california-sb-8-unless-it-protects-people-who-release-open-models",
  "apply-by-december-20-for-the-m3-fellowship-3-000-to-4-000-a-month-to-publish-open-source-ai-security-work":"",
