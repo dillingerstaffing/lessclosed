@@ -446,6 +446,204 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "featured": false,
+   "scripts": {},
+   "title": "Sell private voice agent turn taking checks with tazo-decision-v1",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Tazo Labs published tazo-decision-v1 on December 18, 2026 under Apache 2.0. The model builds on Qwen2.5-Omni-7B, so the base cannot be rebuilt from published material and this is open weights, a subset of open source, not fully open source. You give the model an audio clip, one question, and fixed answer options, and it returns a probability for each option in one forward pass with no generated text to parse. Tazo reports maker run gains on turn taking while a caller reads out a number and on telling a caller interruption from agent echo, and Tazo also reports weaker results when a task needs long text context. Your customer type is a small voice agent builder or phone answering vendor for clinics, trades, and local services, where callers cut in, pause, and talk to someone in the room. You reach them through voice agent communities and freelance marketplaces with one measured pilot on their own call recordings. You test a price of $1,500 to $4,000 for the pilot integration and threshold tuning, and you sell measured results on their calls, not benchmark claims.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small voice agent builder for a tazo-decision-v1 turn taking pilot.",
+   "confidence": "medium, based on the Tazo Labs release post for the license, design, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one pilot integration. You earn more when the client orders threshold tuning for a second call flow.",
+    "Social": "You give small voice agent builders a check they can run on their own machines. You build bridging ties with builders who share call quality results in public.",
+    "Health": "You let the model flag interruptions so a human stops replaying whole calls by ear. You keep your evenings for rest instead of manual call review.",
+    "Moral": "You ship a decision model anyone can download and inspect under Apache 2.0. You defend honest limits by naming the long context weakness before a client pays."
+   },
+   "sourced_from": "Tazo Labs release post, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/blog/tazolabs/introducing-tazo-decision-v1-an-open-audio-decisio",
+    "label": "Tazo Labs release post"
+   },
+   "url": "https://huggingface.co/blog/tazolabs/introducing-tazo-decision-v1-an-open-audio-decisio",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your pilot beats the client current turn taking rule on their own recordings and one builder pays you.",
+    "Scores on real calls trail the maker benchmarks and no builder pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a measured test on client recordings supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small voice agent builder with call recordings you may test on.",
+     "test": "Run one measured pilot offer for five voice agent builders and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot beats the client current rule on held out calls",
+    "One client pays for a pilot",
+    "Tazo Labs releases a stronger decision model"
+   ],
+   "reroute_if": "Your pilot wins on client calls and one client pays: stay Exploit and sell integrations. Real call scores trail the current rule: move to Ignore until a stronger model lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tazo Labs published tazo-decision-v1 on December 18, 2026 under Apache 2.0, built on Qwen2.5-Omni-7B."
+    },
+    {
+     "type": "fact",
+     "text": "The model returns a probability for each fixed answer option in one forward pass and generates no text."
+    },
+    {
+     "type": "fact",
+     "text": "Tazo reports weaker results when a task needs long text context."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small voice agent builder with call recordings you may test on."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small voice agent builder for a tazo-decision-v1 turn taking pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tazo Labs published tazo-decision-v1 on December 18, 2026 under Apache 2.0, built on Qwen2.5-Omni-7B.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tazo Labs release post"
+    },
+    {
+     "claim": "The model returns a probability for each fixed answer option in one forward pass and generates no text.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tazo Labs release post"
+    },
+    {
+     "claim": "Tazo reports weaker results when a task needs long text context.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tazo Labs release post"
+    },
+    {
+     "claim": "You can reach one small voice agent builder with call recordings you may test on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small voice agent builder for a tazo-decision-v1 turn taking pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "featured": false,
+   "scripts": {},
+   "title": "Apply to CloudFerro Launch for up to 2,000 euros in evaluation usage to host one fully open model",
+   "decision": "Exploit",
+   "openness": "both",
+   "why": "CloudFerro runs a Launch programme for startups with a defined workload, and CloudFerro welcomes AI startups alongside space and Earth observation teams. The Spark level gives up to 2,000 euros in free evaluation usage for one focused proof of concept, with Orbit up to 5,000 euros and Mission up to 10,000 euros for larger defined evaluations. Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up. You share your use case, you take a 30 minute fit call, and CloudFerro confirms admission, resources, and GPU availability before activation. No equity, no exclusivity, and no obligation to buy apply, and your IP stays yours. You spend the usage only on hosting or fine-tuning one fully open model anyone can download and rebuild, and you confirm the GPU instance types before you plan the run.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this month if CloudFerro admits your startup at the Spark level for one fully open model workload.",
+   "confidence": "medium, based on the CloudFerro Launch programme page for levels, gates, and terms, with admission and GPU availability set by CloudFerro",
+   "impacts": {
+    "Financial": "You earn up to 2,000 euros in evaluation usage that pays a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Social": "You show your open model workload to the CloudFerro Launch team on the fit call. You build bridging ties with European AI and Earth observation builders.",
+    "Health": "You let a credited machine carry long evaluation runs. You keep your evenings for rest instead of babysitting jobs.",
+    "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
+   },
+   "sourced_from": "CloudFerro Launch programme page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.cloudferro.com/cloudferro-launch-programme/",
+    "label": "CloudFerro Launch programme page"
+   },
+   "url": "https://www.cloudferro.com/cloudferro-launch-programme/",
+   "question_type": "estimative",
+   "hypotheses": [
+    "CloudFerro admits your startup and activates Spark usage for your open model workload.",
+    "CloudFerro passes, or GPU availability blocks the workload you need."
+   ],
+   "diagnostic_evidence": "An activation with usage limits in your account supports the first hypothesis. A rejection, or no GPU for your workload, supports the second.",
+   "assumptions": [
+    {
+     "text": "Your startup has one defined fully open model workload CloudFerro can evaluate.",
+     "test": "You name the model, the workload, and the go or no go question before the fit call.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "CloudFerro accepts your application",
+    "CloudFerro confirms GPU resources for your workload",
+    "Spark level amount or terms change"
+   ],
+   "reroute_if": "CloudFerro activates usage: stay Exploit and host the open model. CloudFerro passes: move to Ignore for this programme and use another credit programme.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "CloudFerro Launch Spark gives up to 2,000 euros in free evaluation usage, with Orbit up to 5,000 euros and Mission up to 10,000 euros."
+    },
+    {
+     "type": "fact",
+     "text": "Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up."
+    },
+    {
+     "type": "fact",
+     "text": "Admission, resources, and GPU availability are confirmed before activation, with no equity, no exclusivity, and no obligation to buy."
+    },
+    {
+     "type": "assumption",
+     "text": "Your startup has one defined fully open model workload CloudFerro can evaluate."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this month if CloudFerro admits your startup at the Spark level for one fully open model workload."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "CloudFerro Launch Spark gives up to 2,000 euros in free evaluation usage, with Orbit up to 5,000 euros and Mission up to 10,000 euros.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CloudFerro Launch programme page"
+    },
+    {
+     "claim": "Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CloudFerro Launch programme page"
+    },
+    {
+     "claim": "Admission, resources, and GPU availability are confirmed before activation, with no equity, no exclusivity, and no obligation to buy.",
+     "source": "A",
+     "information": "2",
+     "source_name": "CloudFerro Launch programme page"
+    },
+    {
+     "claim": "Your startup has one defined fully open model workload CloudFerro can evaluate.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this month if CloudFerro admits your startup at the Spark level for one fully open model workload.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
    "title": "Do not sell a hosted AI work assistant on Agent-Venus-125BA6B without a separate Qwen license",
    "decision": "Ignore",
    "date": "2026-12-23",
@@ -6798,107 +6996,6 @@
      "source_name": "analyst judgment based on the OSAIDefense campaigns page"
     }
    ]
-  },
-  {
-   "title": "Build an OpenClaw workflow on one fully open model by December 23 for $1,000 in credits and a shot at an NVIDIA DGX Spark",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "DEV runs OpenClaw Challenge Round 2 through December 23, with submissions due at 11:59 PM Pacific. OpenClaw is a free, open source AI assistant you run on your own computer, and you can use any model available to you, including local models, so you power the entry with a fully open model you control. Three track winners each receive $1,000 in Requesty credits, the best overall winner receives an additional $2,000 in credits, and one sponsor track winner receives an NVIDIA DGX Spark for the best implementation of NVIDIA OpenShell. You publish one DEV post with the submission template and the challenge tag, with a short demo video. Teams are allowed and participants must be 18 or older. Your entry runs solely on one named fully open model on your own machine, with no closed model seat. You spend the credits only on running one fully open model, never on a closed model API.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning one $1,000 track prize in credits with one published OpenClaw workflow by December 23.",
-   "confidence": "high, based on the DEV OpenClaw Challenge Round 2 page for the deadline, prizes, local model rule, and entry steps",
-   "impacts": {
-    "Financial": "You earn a shot at $1,000 in Requesty credits and a DGX Spark you can run open models on at home.",
-    "Social": "You join builders who run open assistants on their own computers. You build a bridging tie to DEV readers who copy and hire from public demos.",
-    "Health": "You automate one recurring headache and keep your evenings for rest. You finish one bounded build with a clear deadline instead of an open ended project.",
-    "Moral": "You defend creating, using, and distributing open source AI by shipping a public workflow anyone can inspect. You show an assistant that answers to its owner, not a platform."
-   },
-   "sourced_from": "DEV OpenClaw Challenge Round 2 page",
-   "evidence": {
-    "primary": true,
-    "url": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
-    "label": "DEV challenge page"
-   },
-   "url": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Your workflow solves a real recurring problem and wins its track or the OpenShell award.",
-    "Judges pick other entries, and your public demo still brings readers and setup work."
-   ],
-   "diagnostic_evidence": "A winner announcement naming your post on January 7 supports the first hypothesis. A winner list without your post, plus reader comments asking for setup help, supports the second.",
-   "assumptions": [
-    {
-     "text": "You can build and demo one small workflow before December 23.",
-     "test": "You name the workflow and the fully open model before you start building.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "indicators": [
-    "Your DEV post carries the challenge tag",
-    "Your demo video shows OpenClaw doing the work",
-    "Winners are announced on January 7"
-   ],
-   "reroute_if": "You miss December 23: move to Share and publish the workflow for other builders. You win credits or the Spark: stay Exploit and sell setup help around the winning workflow.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Submissions are due December 23 at 11:59 PM Pacific, and winners are announced January 7, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "Three track winners each receive $1,000 in Requesty credits, best overall receives an additional $2,000, and the OpenShell sponsor winner receives an NVIDIA DGX Spark."
-    },
-    {
-     "type": "fact",
-     "text": "You can use any model available to you, including local models."
-    },
-    {
-     "type": "assumption",
-     "text": "You can build and demo one small workflow before December 23."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning one $1,000 track prize in credits with one published OpenClaw workflow by December 23."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Submissions are due December 23 at 11:59 PM Pacific, and winners are announced January 7, 2027.",
-     "source": "A",
-     "information": "1",
-     "source_name": "DEV OpenClaw Challenge Round 2 page"
-    },
-    {
-     "claim": "Three track winners each receive $1,000 in Requesty credits, best overall receives an additional $2,000, and the OpenShell sponsor winner receives an NVIDIA DGX Spark.",
-     "source": "A",
-     "information": "1",
-     "source_name": "DEV OpenClaw Challenge Round 2 page"
-    },
-    {
-     "claim": "You can use any model available to you, including local models.",
-     "source": "A",
-     "information": "1",
-     "source_name": "DEV OpenClaw Challenge Round 2 page"
-    },
-    {
-     "claim": "You can build and demo one small workflow before December 23.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning one $1,000 track prize in credits with one published OpenClaw workflow by December 23.",
-     "source": "B",
-     "information": "3",
-     "source_name": "DEV OpenClaw Challenge Round 2 page"
-    }
-   ],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 1000
-   }
   },
   {
    "title": "Send this NSF Translation to Practice call to a researcher who can lead, and join as the small business partner",
@@ -22452,7 +22549,7 @@
    }
   },
   {
-   "title": "Build one open source crop model for a classic ESP32 in the FarmEdge challenge for a share of $1,000",
+   "title": "Build one open source crop model for a classic ESP32 in the FarmEdge challenge for a $400 top prize",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
