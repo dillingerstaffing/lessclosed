@@ -452,7 +452,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Ant Group published Agent-Venus-125BA6B weights in December 2026. The model has 125 billion total parameters and 6 billion active parameters, and the maker example serves it with vLLM on four GPUs. The weights sit under the Qwen Community License 1.0, unlike the Apache 2.0 Agent-Venus-35BA3B. That license requires a separate license from Qwen before a model as a service or AI work assistant business uses the software for any commercial purpose. Internal use stays exempt when you do not make the software, its outputs, or its model capabilities available to any third party. You therefore skip a paid hosted assistant on the 125B weights until Qwen grants you that separate license. You sell the supervised pilot on the Apache 2.0 35B model instead, and you name the license difference plainly when a client asks for the larger model.",
-   "likelihood": "Almost certain (about 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use.",
    "confidence": "high, based on the Agent-Venus-125BA6B model card and the Qwen Community License 1.0 text",
    "impacts": {
     "Financial": "You keep your build budget for the Apache 2.0 35B pilot you can lawfully sell. You avoid a forced rebuild after a client signs.",
@@ -503,7 +503,7 @@
     },
     {
      "type": "judgment",
-     "text": "Almost certain (about 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use."
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use."
     }
    ],
    "grades": [
@@ -526,7 +526,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Almost certain (about 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use.",
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Qwen Community License 1.0 text"
@@ -29779,7 +29779,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Meta published ActionMeshV2 weights on December 22, 2026. The model animates a 3D mesh or 3D Gaussians so the asset follows the motion of a video, and it needs an NVIDIA GPU, with a low memory flag for smaller cards. The weights sit under the FAIR Noncommercial Research License v1, which bars use of the materials or any outputs or results in connection with any commercial uses. You therefore cannot charge an indie game or animation studio for animation batches made with it, including the animated files it writes. You may run it for your own noncommercial research, and you name the license limit plainly when a studio asks. A paid offer needs an animation model whose license permits selling, which you verify before you quote.",
-   "likelihood": "Almost certain (about 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs.",
    "confidence": "high, based on the ActionMeshV2 model card and its FAIR Noncommercial Research License text",
    "impacts": {
     "Financial": "You keep your build budget for an animation model you can lawfully sell. You avoid a rewrite after a studio signs.",
@@ -29830,7 +29830,7 @@
     },
     {
      "type": "judgment",
-     "text": "Almost certain (about 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs."
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs."
     }
    ],
    "grades": [
@@ -29853,7 +29853,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Almost certain (about 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs.",
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the ActionMeshV2 license text"
@@ -30274,6 +30274,328 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the MOBIUS 1.0 release post"
+    }
+   ]
+  },
+  {
+   "title": "Sell private dialect voice setups with Trelis Streaming Text-to-Speech 2",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Trelis published Streaming Text-to-Speech 2 on December 23, 2026, an Apache 2.0 real-time streaming text-to-speech model built on Qwen3-TTS-12Hz-1.7B-CustomVoice. The card states 24 built-in speaker voices across 6 languages and 17 explicit regional dialect tokens, including Irish English, Indian English, South African English, and Quebec French, with a fixed 240 ms causal lookahead and best quality up to 30 seconds per turn. No training data release is stated, so this is open weights, a subset of open source, not fully open source. The maker also sells a hosted API, so your pitch is privacy, dialect control, and no per-character meter, not uniqueness. Your customer type is a small voice-agent, phone-menu, or accessibility app builder whose callers hear a generic accent that mismatches them and who pays a per-character speech bill every month. You install the model on their hardware or their cloud account, wire in the built-in voices only, chunk long turns at sentence boundaries, and add locale-aware text normalization for decimals, currencies, and dates. You keep voice cloning out of the offer unless the client supplies documented consent for the voice. You reach buyers through voice-agent builder communities and local business outreach. You test a price of $750 to $1,500 for one setup, then $100 to $300 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small voice builder for a private Trelis dialect voice setup.",
+   "confidence": "medium, based on the Trelis model card for license, voices, dialect tokens, and turn length, with client demand untested and the maker hosted API as a competing offer",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one private dialect voice setup. You earn $100 to $300 a month when the client keeps support.",
+    "Social": "You build bridging ties with small voice builders serving regional callers. You become the person who matches the voice to the caller.",
+    "Health": "You run setup work in planned sessions on recorded test scripts. Callers with low vision hear a voice they can follow.",
+    "Moral": "You run Apache 2.0 open weights and name the rebuild limit plainly. You keep voice cloning behind documented consent."
+   },
+   "sourced_from": "Trelis Streaming Text-to-Speech 2 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Trelis/streaming-text-to-speech-2",
+    "label": "Trelis Streaming Text-to-Speech 2 model card"
+   },
+   "url": "https://huggingface.co/Trelis/streaming-text-to-speech-2",
+   "links": [
+    {
+     "label": "Trelis hosted streaming API page",
+     "url": "https://trelis.com/api/streaming-tts/"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small voice builder pays for a private setup after hearing the dialect voice their callers actually speak.",
+    "The maker hosted API wins on convenience, and no builder pays you for a private install."
+   ],
+   "diagnostic_evidence": "A paid setup with the client dialect voice checked on real call scripts supports the first hypothesis. Builders choosing the hosted API after a demo support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small voice builder whose callers hear an accent mismatch and who pays a monthly per-character speech bill.",
+     "test": "Offer one private dialect setup to five such builders and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your setup speaks one client dialect script with the built-in voice",
+    "One builder pays for a setup",
+    "The maker changes the hosted API price or terms"
+   ],
+   "reroute_if": "One builder pays and callers accept the voice: stay Exploit and sell dialect setups. Builders keep choosing the hosted API: move to Ignore and spend the time on a model with no hosted twin.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Trelis Streaming Text-to-Speech 2 is an Apache 2.0 real-time streaming text-to-speech model built on Qwen3-TTS-12Hz-1.7B-CustomVoice."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states 24 built-in speaker voices across 6 languages and 17 explicit regional dialect tokens, with a fixed 240 ms causal lookahead."
+    },
+    {
+     "type": "fact",
+     "text": "The card states best quality up to 30 seconds per turn and recommends locale-aware text normalization before synthesis."
+    },
+    {
+     "type": "fact",
+     "text": "The maker also sells a hosted streaming API for the same model."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small voice builder whose callers hear an accent mismatch and who pays a monthly per-character speech bill."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small voice builder for a private Trelis dialect voice setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Trelis Streaming Text-to-Speech 2 is an Apache 2.0 real-time streaming text-to-speech model built on Qwen3-TTS-12Hz-1.7B-CustomVoice.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Trelis model card"
+    },
+    {
+     "claim": "The model card states 24 built-in speaker voices across 6 languages and 17 explicit regional dialect tokens, with a fixed 240 ms causal lookahead.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Trelis model card"
+    },
+    {
+     "claim": "The card states best quality up to 30 seconds per turn and recommends locale-aware text normalization before synthesis.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Trelis model card"
+    },
+    {
+     "claim": "The maker also sells a hosted streaming API for the same model.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Trelis model card"
+    },
+    {
+     "claim": "You can reach one small voice builder whose callers hear an accent mismatch and who pays a monthly per-character speech bill.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small voice builder for a private Trelis dialect voice setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Trelis model card"
+    }
+   ]
+  },
+  {
+   "title": "Test Sage-NCP-Preview-9B-Blender on one rented GPU before you sell checked Blender prop scripts",
+   "decision": "Ensure",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "InternLM published Sage-NCP-Preview-9B-Blender on December 24, 2026. The card states the model turns a description of an object into a standalone Python script for the Blender 5.0 API, with 8.9 billion parameters and BF16 weights, and that the model weights and bundled code are released under the Apache License 2.0. Training data categories are described but the data is not released, so this is open weights, a subset of open source, not fully open source. The maker reports scripts ran successfully on 173 of 212 tasks in the original 3DCodeBench evaluation, with syntax-error retries, and warns you to review the script before running it because it may clear the current scene. Serving needs one BF16-capable GPU such as an H200 through LMDeploy from a pinned commit, so this is a preview stack, not a laptop install. Your Ensure step is one rented-GPU test on ten client-style prop descriptions, each script run by you in a fresh scene. Your customer type is an indie game or archviz studio that hand-builds simple untextured props such as chairs, tables, crates, and fixtures every week. After a passed test you sell human-checked batches, the script plus the resulting mesh, and you test a price of $300 to $900 per batch.",
+   "likelihood": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your ten-description test and landing one paying studio for a checked prop batch.",
+   "confidence": "low, based on the InternLM model card for license, size, and maker-run benchmark, with your own test and client demand still ahead",
+   "impacts": {
+    "Financial": "You earn $300 to $900 for one checked prop batch after your test passes. You keep the rented GPU bill to one test session.",
+    "Social": "You build bridging ties with indie studios that need props every week. You become the person who checks the script before it runs.",
+    "Health": "You run the test in one planned rented session. Studio artists skip repetitive prop modeling by hand.",
+    "Moral": "You run Apache 2.0 open weights and name the rebuild limit plainly. You hand the client a script they can read, rerun, and edit."
+   },
+   "sourced_from": "Sage-NCP-Preview-9B-Blender model card, InternLM",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
+    "label": "Sage-NCP-Preview-9B-Blender model card"
+   },
+   "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your ten-description test passes and one indie studio pays for a checked prop batch.",
+    "The preview stack or untextured output fails your test, and no studio pays you."
+   ],
+   "diagnostic_evidence": "Scripts that run clean in fresh scenes on your ten descriptions, then a paid batch, support the first hypothesis. Scene-clearing scripts or geometry studios reject support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie game or archviz studio that hand-builds simple untextured props every week.",
+     "test": "Show one checked prop batch to five such studios and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your ten test scripts run in fresh Blender scenes",
+    "One studio pays for a checked batch",
+    "The maker ships a stable serving release"
+   ],
+   "reroute_if": "Your test passes and one studio pays: move to Exploit and sell checked batches. Your test fails: move to Ignore until serving or quality improves.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Sage-NCP-Preview-9B-Blender turns a description of an object into a standalone Python script for the Blender 5.0 API."
+    },
+    {
+     "type": "fact",
+     "text": "The model has 8.9 billion parameters with BF16 weights, and the weights and bundled code are released under the Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports scripts ran successfully on 173 of 212 tasks in the original 3DCodeBench evaluation, with syntax-error retries."
+    },
+    {
+     "type": "fact",
+     "text": "The card warns you to review the script before running it, and serving needs one BF16-capable GPU such as an H200."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie game or archviz studio that hand-builds simple untextured props every week."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your ten-description test and landing one paying studio for a checked prop batch."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Sage-NCP-Preview-9B-Blender turns a description of an object into a standalone Python script for the Blender 5.0 API.",
+     "source": "A",
+     "information": "2",
+     "source_name": "InternLM model card"
+    },
+    {
+     "claim": "The model has 8.9 billion parameters with BF16 weights, and the weights and bundled code are released under the Apache License 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "InternLM model card"
+    },
+    {
+     "claim": "The maker reports scripts ran successfully on 173 of 212 tasks in the original 3DCodeBench evaluation, with syntax-error retries.",
+     "source": "A",
+     "information": "3",
+     "source_name": "InternLM model card, maker-run benchmark"
+    },
+    {
+     "claim": "The card warns you to review the script before running it, and serving needs one BF16-capable GPU such as an H200.",
+     "source": "A",
+     "information": "2",
+     "source_name": "InternLM model card"
+    },
+    {
+     "claim": "You can reach one indie game or archviz studio that hand-builds simple untextured props every week.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your ten-description test and landing one paying studio for a checked prop batch.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the InternLM model card"
+    }
+   ]
+  },
+  {
+   "title": "Do not build a paid Japanese audiobook product on LongTail-TTS noncommercial weights",
+   "decision": "Ignore",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Moral",
+   "openness": "open weights",
+   "why": "Sakana AI published LongTail-TTS, a Japanese text-to-speech model built on Qwen3-TTS 1.7B that pronounces rare and literary kanji words from plain text without ruby annotations, with one built-in voice and 24 kHz mono output. Rare-kanji pronunciation is exactly the pain Japanese audiobook and reading-app builders pay to fix, and the MIT-licensed codebase invites a wrong assumption. The card states the Sakana AI LongTail-TTS Non-Commercial License applies to the model weights, and that using the MIT codebase does not grant any commercial rights to the model weights, speaker assets, derivative models, or generated audio. A paid product or paid audio batches need a separate Sakana license first. You spend your build time on a voice model whose license lets you charge.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid product on LongTail-TTS, because the noncommercial license covers the weights and the generated audio.",
+   "confidence": "high, based on the LongTail-TTS model card license section",
+   "impacts": {
+    "Financial": "You keep your build budget for a voice model you can lawfully charge for. You avoid a forced rebuild after a client signs.",
+    "Social": "You give Japanese reading builders a straight license answer before they plan around the model. You build bridging ties with teams that value honest terms.",
+    "Health": "You skip a GPU build on terms that block your paid offer. You keep your schedule for work a client can pay for.",
+    "Moral": "You honor the maker license limit in plain words. You defend honest labeling of what noncommercial weights permit."
+   },
+   "sourced_from": "LongTail-TTS model card, Sakana AI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/SakanaAI/longtail-tts",
+    "label": "LongTail-TTS model card"
+   },
+   "url": "https://huggingface.co/SakanaAI/longtail-tts",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "You skip the paid build and keep your budget for a commercially licensed voice model.",
+    "Sakana AI grants you a commercial license on terms a small builder can pay, and the product becomes buildable."
+   ],
+   "diagnostic_evidence": "A published commercial license or a written Sakana offer supports the second hypothesis. Silence or enterprise-only terms support the first.",
+   "assumptions": [
+    {
+     "text": "No small-builder commercial license for LongTail-TTS is on offer today.",
+     "test": "Check the model card license section each month for a commercial route.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Sakana AI publishes a commercial license route",
+    "The model card license section changes",
+    "A commercially licensed Japanese voice model ships"
+   ],
+   "reroute_if": "Sakana AI offers a commercial license a small builder can pay: move to Ensure and test the audiobook offer. Terms stay noncommercial: stay Ignore.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LongTail-TTS is a Japanese text-to-speech model built on Qwen3-TTS 1.7B that pronounces rare and literary kanji words from plain text without ruby annotations."
+    },
+    {
+     "type": "fact",
+     "text": "The Sakana AI LongTail-TTS Non-Commercial License applies to the model weights."
+    },
+    {
+     "type": "fact",
+     "text": "Using the MIT-licensed codebase does not grant any commercial rights to the model weights, speaker assets, derivative models, or generated audio."
+    },
+    {
+     "type": "assumption",
+     "text": "No small-builder commercial license for LongTail-TTS is on offer today."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid product on LongTail-TTS, because the noncommercial license covers the weights and the generated audio."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LongTail-TTS is a Japanese text-to-speech model built on Qwen3-TTS 1.7B that pronounces rare and literary kanji words from plain text without ruby annotations.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongTail-TTS model card"
+    },
+    {
+     "claim": "The Sakana AI LongTail-TTS Non-Commercial License applies to the model weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongTail-TTS model card"
+    },
+    {
+     "claim": "Using the MIT-licensed codebase does not grant any commercial rights to the model weights, speaker assets, derivative models, or generated audio.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LongTail-TTS model card"
+    },
+    {
+     "claim": "No small-builder commercial license for LongTail-TTS is on offer today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid product on LongTail-TTS, because the noncommercial license covers the weights and the generated audio.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the LongTail-TTS model card"
     }
    ]
   }
