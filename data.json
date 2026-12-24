@@ -446,6 +446,105 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one private turn taking install with ISSEN-EOT v1.2 to one language tutoring shop",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "ISSEN publishes ISSEN-EOT v1.2, a December 21, 2026 turn taking and interruption detector built on the Apache 2.0 Voxtral-Mini-4B-Realtime-2602 backbone, in one Apache 2.0 checkpoint you can run and sell. The maker reports 90.50 percent end of turn ROC-AUC on the Sesame TurnBench v2 development split at plus 200 milliseconds, 98.05 percent ROC-AUC zero shot on Krisp v1, and 93.41 percent AUC on 500 blind pauses from real learner calls. The maker reports 72.9 to 85.6 milliseconds latency on a Tesla T4 using 9.38 GB of VRAM, so one small GPU runs it. Every figure is the maker own run, and the production gains on the card, median reply latency down 388 milliseconds and tutor cutoffs down 36 percent, came from version 1.0 in the maker own tutoring product, not from v1.2 at a client. You call it open weights, a subset of open source, not fully open source, because the card publishes weights and code without the training data and recipe a full rebuild needs. Your customer type is a small language tutoring or voice agent shop whose tutor interrupts learners who pause mid sentence, a recurring pain you can measure as cutoff rate on their own call audio. You reach them through tutoring and voice agent communities and Upwork. You score their own recorded pauses first, you show cutoff rate before and after, and you install only after the sample beats their current setup. You test a price of $1,500 to $4,000 for one install and threshold tuning pilot.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying language tutoring or voice agent shop for an ISSEN-EOT v1.2 install scored on its own call audio.",
+   "confidence": "medium, based on the ISSEN-EOT model card for license, size, latency, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one ISSEN-EOT v1.2 install after a scored sample of client pauses beats their current setup. You keep support fees when the shop tunes thresholds for new languages.",
+    "Social": "You build bridging ties with language tutoring and voice agent shops that fight tutor cutoffs. You become the person who scores cutoff rate on real pauses before you quote.",
+    "Health": "You keep learner call audio on a machine the client controls during every scoring run. You check scored batches in planned hours and keep your week free of call emergencies.",
+    "Moral": "You give the client Apache 2.0 weights it can keep, run, and inspect. You name the maker reported scores and the version 1.0 production limit plainly before you quote."
+   },
+   "sourced_from": "ISSEN-EOT model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/isseninc/issen-eot",
+    "label": "ISSEN-EOT model card"
+   },
+   "url": "https://huggingface.co/isseninc/issen-eot",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One language tutoring or voice agent shop pays for an ISSEN-EOT v1.2 install after a scored sample of its own pauses beats its current setup.",
+    "Cutoff pain, integration cost, or a cheap hosted turn detector eats the value, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a scored client sample supports the first hypothesis. Sample failures or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one language tutoring or voice agent shop whose tutor interrupts learners who pause mid sentence and who will share recorded pauses for scoring.",
+     "test": "Offer one scored ISSEN-EOT sample and install to five language tutoring or voice agent shops and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your scored sample beats the client current setup on cutoff rate",
+    "One tutoring or voice agent shop pays for an install",
+    "ISSEN publishes training data and a rebuild recipe"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell installs. Cutoff gains fail on client audio: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ISSEN publishes ISSEN-EOT v1.2, a December 21, 2026 turn taking and interruption detector on the Apache 2.0 Voxtral-Mini-4B-Realtime-2602 backbone, in one Apache 2.0 checkpoint."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 90.50 percent end of turn ROC-AUC on the Sesame TurnBench v2 development split, 98.05 percent zero shot on Krisp v1, and 93.41 percent AUC on 500 blind learner call pauses."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 72.9 to 85.6 milliseconds latency on a Tesla T4 using 9.38 GB of VRAM, and production gains on the card came from version 1.0 in the maker own tutoring product."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one language tutoring or voice agent shop whose tutor interrupts learners who pause mid sentence and who will share recorded pauses for scoring."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying language tutoring or voice agent shop for an ISSEN-EOT v1.2 install scored on its own call audio."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ISSEN publishes ISSEN-EOT v1.2, a December 21, 2026 turn taking and interruption detector on the Apache 2.0 Voxtral-Mini-4B-Realtime-2602 backbone, in one Apache 2.0 checkpoint.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ISSEN-EOT model card"
+    },
+    {
+     "claim": "The maker reports 90.50 percent end of turn ROC-AUC on the Sesame TurnBench v2 development split, 98.05 percent zero shot on Krisp v1, and 93.41 percent AUC on 500 blind learner call pauses.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ISSEN-EOT model card"
+    },
+    {
+     "claim": "The maker reports 72.9 to 85.6 milliseconds latency on a Tesla T4 using 9.38 GB of VRAM, and production gains on the card came from version 1.0 in the maker own tutoring product.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ISSEN-EOT model card"
+    },
+    {
+     "claim": "You can reach one language tutoring or voice agent shop whose tutor interrupts learners who pause mid sentence and who will share recorded pauses for scoring.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying language tutoring or voice agent shop for an ISSEN-EOT v1.2 install scored on its own call audio.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment"
+    }
+   ]
+  },
+  {
    "title": "Sell one IndicOCR install on the client machine to one Indian publisher, never hosted",
    "decision": "Exploit",
    "date": "2026-12-24",
@@ -753,7 +852,7 @@
     "url": "https://coincenter.org/why-were-launching-project-ctrl/",
     "label": "Coin Center announcement"
    },
-   "url": "https://coincenter.org/why-were-launching-project-ctrl/",
+   "url": "https://p2p.coincenter.org/",
    "links": [],
    "question_type": "estimative",
    "hypotheses": [
@@ -1323,105 +1422,6 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Villanova2-15B-A3B-VL model card"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "links": [],
-   "scripts": {},
-   "featured": false,
-   "title": "Test NCM R0.1 robot policy weights in LIBERO simulation before you sell a manipulation check to a small robotics shop",
-   "decision": "Ensure",
-   "openness": "open weights",
-   "question_type": "estimative",
-   "why": "Maqia published NCM R0.1, a robot manipulation policy with a 63,977,394 parameter core, under Apache 2.0 for the weights and the code. The card reports the authors own runs, not an official leaderboard entry: 96.2 percent on LIBERO across 2,000 episodes and 68.9 percent after the change on LIBERO-MAX across all 8,000 pairs. Training code and training data are not released, and the card shows simulation results only, with no real robot run. Your customer type is a small robotics shop that needs a checked tabletop manipulation demo before it buys hardware time. You run the policy in LIBERO simulation on the shop task, you show the shop the checked result, and you sell the check only after your run passes. This is open weights, a subset of open source, not fully open source, because you cannot rebuild the policy from released training code and data alone.",
-   "likelihood": "Unlikely (about 30%) you complete the Ensure step this quarter by proving NCM R0.1 on one small robotics shop task in LIBERO simulation.",
-   "confidence": "medium, based on the NCM R0.1 model card and its author reported simulation results",
-   "impacts": {
-    "Financial": "You charge $750 to $2,500 for one checked manipulation simulation after your LIBERO run passes. You earn more when the shop adds a second task.",
-    "Social": "You give small robotics shops a manipulation check they can inspect before they spend on hardware. You build bridging ties with shops that keep their task data on their own machines.",
-    "Health": "You run the test in simulation for a fixed window. You keep your week free of real robot safety work while you learn whether it works.",
-    "Moral": "You tell the shop the scores are author reported simulation results before the shop pays. You defend robot models a shop can download, inspect, and run itself."
-   },
-   "sourced_from": "NCM R0.1 model card, maqia",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/maqia/NCM-R0.1-release",
-    "label": "NCM R0.1 model card"
-   },
-   "url": "https://huggingface.co/maqia/NCM-R0.1-release",
-   "hypotheses": [
-    "One small robotics shop pays for a manipulation simulation check after NCM R0.1 passes its task in LIBERO.",
-    "The simulation result does not transfer to the shop task and the sale ends at the test."
-   ],
-   "diagnostic_evidence": "A LIBERO run on the shop task with repeatable checked success supports the first hypothesis. Repeated failed grasps on the shop task support the second.",
-   "assumptions": [
-    {
-     "text": "Small robotics shops will pay a solo builder for an NCM R0.1 manipulation simulation check after a task test.",
-     "test": "Pitch five small robotics shops with a fixed price simulation check and count replies.",
-     "review_date": "2027-01-24"
-    }
-   ],
-   "indicators": [
-    "The team publishes training code or training data",
-    "A shop task passes in LIBERO simulation",
-    "A shop asks for a second task check"
-   ],
-   "reroute_if": "Simulation keeps failing on the shop task: stay Ensure and retest on the next checkpoint. A shop pays and ships the check: move to Exploit and sell the next one.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Maqia published NCM R0.1 robot manipulation policy weights and code under Apache 2.0, with a 63,977,394 parameter policy core."
-    },
-    {
-     "type": "fact",
-     "text": "The card reports author run results of 96.2 percent on LIBERO across 2,000 episodes and 68.9 percent after the change on LIBERO-MAX across all 8,000 pairs, with no official leaderboard entry."
-    },
-    {
-     "type": "fact",
-     "text": "The card says training code and training data are not released."
-    },
-    {
-     "type": "assumption",
-     "text": "Small robotics shops will pay a solo builder for an NCM R0.1 manipulation simulation check after a task test."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Ensure step this quarter by proving NCM R0.1 on one small robotics shop task in LIBERO simulation."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Maqia published NCM R0.1 robot manipulation policy weights and code under Apache 2.0, with a 63,977,394 parameter policy core.",
-     "source": "A",
-     "information": "1",
-     "source_name": "NCM R0.1 model card"
-    },
-    {
-     "claim": "The card reports author run results of 96.2 percent on LIBERO across 2,000 episodes and 68.9 percent after the change on LIBERO-MAX across all 8,000 pairs, with no official leaderboard entry.",
-     "source": "A",
-     "information": "2",
-     "source_name": "NCM R0.1 model card results table"
-    },
-    {
-     "claim": "The card says training code and training data are not released.",
-     "source": "A",
-     "information": "1",
-     "source_name": "NCM R0.1 model card"
-    },
-    {
-     "claim": "Small robotics shops will pay a solo builder for an NCM R0.1 manipulation simulation check after a task test.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you complete the Ensure step this quarter by proving NCM R0.1 on one small robotics shop task in LIBERO simulation.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the NCM R0.1 model card"
     }
    ]
   },
@@ -2184,7 +2184,7 @@
     "url": "https://interoperabilityinstitute.org/interoperability-institute-releases-meld-and-patientgen-to-advance-open-source-healthcare-ai-innovation/",
     "label": "MELD and PatientGen release announcement"
    },
-   "url": "https://interoperabilityinstitute.org/interoperability-institute-releases-meld-and-patientgen-to-advance-open-source-healthcare-ai-innovation/",
+   "url": "https://huggingface.co/datasets/Health-Datasets-Evals/patientgen-2500-1year",
    "hypotheses": [
     "Builders mirror MELD and PatientGen and the synthetic test bed stays usable after December 31.",
     "The collection scatters when the institute closes and later builders cannot find a complete copy."
@@ -3690,7 +3690,7 @@
   },
   {
    "date": "2026-12-24",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {},
    "featured": false,
@@ -3796,7 +3796,7 @@
    "title": "Sell private voice agent turn taking checks with tazo-decision-v1",
    "decision": "Exploit",
    "openness": "open weights",
-   "why": "Tazo Labs published tazo-decision-v1 on December 18, 2026 under Apache 2.0. The model builds on Qwen2.5-Omni-7B, so the base cannot be rebuilt from published material and this is open weights, a subset of open source, not fully open source. You give the model an audio clip, one question, and fixed answer options, and it returns a probability for each option in one forward pass with no generated text to parse. Tazo reports maker run gains on turn taking while a caller reads out a number and on telling a caller interruption from agent echo, and Tazo also reports weaker results when a task needs long text context. Your customer type is a small voice agent builder or phone answering vendor for clinics, trades, and local services, where callers cut in, pause, and talk to someone in the room. You reach them through voice agent communities and freelance marketplaces with one measured pilot on their own call recordings. You test a price of $1,500 to $4,000 for the pilot integration and threshold tuning, and you sell measured results on their calls, not benchmark claims.",
+   "why": "Tazo Labs published tazo-decision-v1 on December 18, 2026 under Apache 2.0. The model builds on Qwen2.5-Omni-7B, so the base cannot be rebuilt from published material and this is open weights, a subset of open source, not fully open source. You give the model an audio clip, one question, and fixed answer options, and it returns a probability for each option in one forward pass with no generated text to parse. Tazo reports maker run gains on turn taking while a caller reads out a number and on telling a caller interruption from agent echo, and Tazo also reports weaker results when a task needs long text context. The trained parameters need about 18 GB of GPU memory, so you run the check on one rented or owned 24 GB card. Your customer type is a small voice agent builder or phone answering vendor for clinics, trades, and local services, where callers cut in, pause, and talk to someone in the room. You reach them through voice agent communities and freelance marketplaces with one measured pilot on their own call recordings. You test a price of $1,500 to $4,000 for the pilot integration and threshold tuning, and you sell measured results on their calls, not benchmark claims.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small voice agent builder for a tazo-decision-v1 turn taking pilot.",
    "confidence": "medium, based on the Tazo Labs release post for the license, design, and maker reported scores, with client demand untested",
    "impacts": {
@@ -3811,7 +3811,7 @@
     "url": "https://huggingface.co/blog/tazolabs/introducing-tazo-decision-v1-an-open-audio-decisio",
     "label": "Tazo Labs release post"
    },
-   "url": "https://huggingface.co/blog/tazolabs/introducing-tazo-decision-v1-an-open-audio-decisio",
+   "url": "https://huggingface.co/tazolabs/tazo-decision-v1",
    "question_type": "estimative",
    "hypotheses": [
     "Your pilot beats the client current turn taking rule on their own recordings and one builder pays you.",
@@ -4624,7 +4624,7 @@
   {
    "title": "Build one private deployment of a fully open model, then sell it to businesses that cannot send documents out",
    "decision": "Ensure",
-   "capital": "Financial, Moral, Social bridging",
+   "capital": "Financial, Health, Moral, Social bridging",
    "why": "CSCS reported in March 2026 that Ticino installed Apertus inside its own walls for sensitive documents. Ticino installed Apertus, the 7/7 open source model, for translation and planned a test with about 100 employees. You build one small private Apertus 8B demo for document translation before a client signs: one small node, quantized if quality holds, and you budget fine-tuning or glossary work plus document parsing. You move to Apertus 70B only if 8B quality fails your test and the client pays for the larger hardware. You then show it to small law offices and accounting firms that cannot send documents out, and you sell the controls around it: who can log in, what you log, how long you keep records, backups, and updates. Running the model locally alone does not make a client compliant. You price setup hours, monthly operations hours, hardware, and backups before you quote a fee. You sell only when the first fee and monthly fee beat those costs. You sell the full deployment only after one named prospect signs a paid pilot. You build the full deployment after that signature, and you count no client revenue before it. You reach one small law office or accounting firm through local outreach and test a $2,000 to $5,000 setup price with a paid pilot before you quote monthly operations.",
    "url": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509",
    "evidence": {
@@ -5030,7 +5030,7 @@
     "A spot-checked entry disagrees with the official record"
    ],
    "reroute_if": "No tracker update by 2027-02-12: move to Ignore and build or find a replacement source. One entry mismatches the official record: stay Ensure and run a second spot-check of three entries within 14 days. A second mismatch, or two mismatches in one spot-check: move to Ignore and build or find a replacement source. Entries hold at the 2027-03-16 review: stay Ensure and keep checking the tracker first.",
-   "capital": "Financial, Moral, Social bridging",
+   "capital": "Financial, Health, Moral, Social bridging",
    "impacts": {
     "Financial": "If you were about to build your own tracker, you check this one first and skip that build. You spend the saved hours on paid work instead.",
     "Social": "You credit OSAIDefense by name when you use an entry. If a maintainer replies, you gain a bridging contact for bill questions.",
@@ -5096,8 +5096,8 @@
   {
    "title": "Apply to Sentient Foundation for a grant to build open AI people can run themselves",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
-   "why": "Sentient Foundation says it has committed $42M to keep AI open. The foundation takes applications on a rolling basis and sets no deadline. Its grant track serves open-source maintainers, researchers, and public-goods builders. The foundation takes no equity and makes no claim on your work. It wants a personal AI that runs on your own device. It also wants proof that a model is what it claims and did what it says. The page states no per-grant amount and no country limit, so you check eligibility in the application before you count on it. You apply with a public repository that shows open work people can run, inspect, and build on, and you label it 7/7 rebuildable open source. You apply to release one personal AI model that runs on the user own device, with weights, training data, and code published so anyone can rebuild it. Sentient reports its own commitment and publishes no per-grant amount or past grantee list on the linked page. You ask for both in writing before you count any grant.",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "Sentient Foundation says it has committed $42M to keep AI open. The foundation takes applications on a rolling basis and sets no deadline. Its grant track serves open-source maintainers, researchers, and public-goods builders. The foundation takes no equity and makes no claim on your work. It wants a personal AI that runs on your own device. It also wants proof that a model is what it claims and did what it says. The page states no per-grant amount and no country limit, so you check eligibility in the application before you count on it. You apply with a public repository that shows open work people can run, inspect, and build on, and you label it 7/7 rebuildable open source. You apply to release one personal AI model that runs on the user's own device, with weights, training data, and code published so anyone can rebuild it. Sentient reports its own commitment and publishes no per-grant amount or past grantee list on the linked page. You ask for both in writing before you count any grant.",
    "url": "https://sentient.foundation/grants",
    "evidence": {
     "primary": true,
@@ -5218,7 +5218,7 @@
   {
    "title": "Apply to Spiral for $100,000 to build one fully open model you cannot sell",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Spiral says it is earmarking millions of dollars for open source AI grants. A Spiral grant typically pays $100K USD over 12 months, remote and worldwide, for one open source AI project over the long term, with travel stipend eligibility and a network of almost a hundred former grantees. Spiral bars you from selling the funded work. The tradeoff is plain: you give up selling the funded work and you gain a paid year to build it in the open. You state your bar in the proposal: 7/7 rebuildable open source. You send a detailed proposal to grants@spiral.xyz. You ask Spiral which standard open source license your project must use, so other people can still sell with it.",
    "url": "mailto:grants@spiral.xyz",
    "evidence": {
@@ -5354,7 +5354,7 @@
   {
    "title": "Send this UNICEF Venture Fund call to an open source AI startup in a programme country",
    "decision": "Share",
-   "capital": "Social bridging, Moral",
+   "capital": "Social bridging, Health, Moral",
    "why": "The UNICEF Venture Fund offers up to US$100K in equity-free funding for early-stage, ready-to-deploy for-profit startups that improve the lives of children with AI, machine learning, or blockchain. The startup must register in a UNICEF programme country, show a working prototype, and commit to open source licensing and practices. Applications go in English by January 31, 2027 at 11:59 PM CET. You pick one startup that fits those rules and you send this call to that startup. You pick a startup that ships fully open source AI at 7/7, rebuildable by the people who use it. You send it only to a startup that will release its model weights, training data, and training code so anyone can rebuild the model.",
    "url": "https://form.jotform.com/263164435118354",
    "evidence": {
@@ -5565,7 +5565,7 @@
   {
    "title": "Apply to the Research Software Catalyst Fund for up to $50,000, proposals due December 31",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The Research Software Catalyst Fund pays exploratory grants up to $50,000 for three to six months of work. You apply as an individual, not as a company, because the fund bars LLCs and other for-profit organisations. You propose a verification tool for fully open models, such as a checker that traces one 7/7 release through its data, code, and checkpoints. The fund names agentic verification tools as a fit and requires an open license on the output. You write five plain pages and you submit them by December 31, 2026. Your checker shows which files exist and match. It does not retrain the model. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://researchsoftwarecatalyst.fund/apply/",
    "evidence": {
@@ -5692,7 +5692,7 @@
   {
    "title": "Spot audit one fully open model end to end, then share the check",
    "decision": "Share",
-   "capital": "Social bridging, Moral, Financial",
+   "capital": "Social bridging, Health, Moral, Financial",
    "why": "Olmo 3 is fully open source at 7/7, so Ai2 publishes its weights, training data, code, checkpoints, and logs. You pick one checkpoint and you trace it back through the published data, code, and logs. You state plainly which layers you could check and which you could not, and you name the closed chip firmware as the layer you cannot check. A black box model gives you no data, code, or checkpoints to check at all. You post your check in the forum thread, where the author invites correction. The 7B size is cheap to run and inspect, and it is weaker than a 32B or closed frontier model.",
    "url": "https://forum.osaidefense.org/posts/KYr747cQKQPHJcfBN/open-source-all-the-way-down",
    "evidence": {
@@ -5982,7 +5982,7 @@
   {
    "title": "Build one small open agentic website and submit it by January 11 for a $5,000 first prize",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Cognizant sponsors the Open Agentic Web Challenge and submissions close January 11, 2027. First prize pays $5,000 cash plus $1,500 in credits, second pays $3,000 cash, and third pays $2,000 cash. You build one small working open agentic website with standard open web tools. Your site carries a public JSON agent network description, a browser runtime, and an interface people can use. You publish your code under a standard open license such as Apache 2.0. You use a fully open 7/7 model such as Apertus 8B, so anyone can check and rebuild your work. You submit the public site, screenshots, and a demo video under two minutes on the challenge page. Apertus 8B is cheap to host and weaker at multi step tool use, so you keep each task small. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
    "url": "https://cognizant-agenticweb.devpost.com/",
    "evidence": {
@@ -6101,106 +6101,9 @@
    }
   },
   {
-   "title": "Apply by January 6 for Changemakers support if you already lead an open source AI initiative",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
-   "why": "ChangemakerXchange seeks founders and decision-making leaders aged 18 to 35 who already run an initiative. The programme names initiatives building open-source or public-interest AI infrastructure. Your initiative must sit in a region the programme lists as eligible. Applications close on January 6, 2027. Each participant receives a 1,200 euro stipend, and the programme covers core summit costs. You apply only if you lead an initiative that is already running, and you state your bar plainly: fully open source AI at 7/7, rebuildable by the people who use it. You apply only if your initiative creates or distributes a named fully open model, and you spend the support on that model work.",
-   "url": "https://changemakerxchange.org/ai/",
-   "evidence": {
-    "primary": true,
-    "url": "https://changemakerxchange.org/ai/",
-    "label": "ChangemakerXchange programme page"
-   },
-   "date": "2026-12-16",
-   "question_type": "estimative",
-   "likelihood": "Unlikely (about 30%) you are selected for Changemakers support after applying by January 6, because you must already lead an open source AI initiative and selection is not submission.",
-   "confidence": "low, based on the ChangemakerXchange programme page for eligibility and deadline, with your fit untested",
-   "indicators": [
-    "ChangemakerXchange shortlists you in January or February 2027",
-    "ChangemakerXchange announces the February 2027 cohort"
-   ],
-   "reroute_if": "Applications close on January 6, 2027 with no submission from you: move to Ignore for this cycle. ChangemakerXchange shortlists you: stay Exploit and prepare for the interview. ChangemakerXchange gives you a cohort place: stay Exploit and build in public with the cohort. No cohort place for you by 2027-03-01: move to Share and send the next call to a fitting founder. If you sit outside the age, leadership, or region fit: move to Share and send this call to a founder who fits.",
-   "impacts": {
-    "Financial": "You gain a 1,200 euro stipend if the programme selects you. The programme also covers core summit costs, so the stipend stays with your initiative.",
-    "Social": "If the programme selects you, you join a cohort of builders. You build bridging ties with initiative leaders building public interest AI.",
-    "Health": "You apply once by January 6, 2027, then stop checking the call. You keep your evenings after you submit.",
-    "Moral": "If ChangemakerXchange selects you, you show your running open source AI initiative in public view. You defend open source AI with work people can inspect and rebuild."
-   },
-   "sourced_from": "ChangemakerXchange programme page",
-   "hypotheses": [
-    "ChangemakerXchange shortlists your running open source AI initiative.",
-    "ChangemakerXchange passes on your application, whether or not another open source AI initiative is selected."
-   ],
-   "assumptions": [
-    {
-     "text": "You lead a running initiative and you fit the age and region rules.",
-     "test": "Check your age, region, and leadership role against the programme page before you apply.",
-     "review_date": "2027-01-06"
-    }
-   ],
-   "diagnostic_evidence": "A shortlist invitation supports the first hypothesis. A cohort announcement with no place for you supports the second. Silence after the February 2027 announcement supports the second hypothesis and moves the card to Share. A shortlist invitation followed by no cohort place weakens both hypotheses and moves the card to Share for the next call. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by January 6, 2027 supports neither hypothesis and moves the card per its reroute rule.",
-   "links": [],
-   "scripts": {},
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Applications close on January 6, 2027, each participant receives a 1,200 euro stipend, and the programme names initiatives building open-source or public-interest AI infrastructure. The programme covers core summit costs."
-    },
-    {
-     "type": "fact",
-     "text": "Applicants are founders or decision-making leaders aged 18 to 35 who already run an initiative in an eligible region."
-    },
-    {
-     "type": "judgment",
-     "text": "A running initiative that ships fully open source AI at 7/7 fits the open-source AI infrastructure example the programme names."
-    },
-    {
-     "type": "assumption",
-     "text": "You lead a running initiative and you fit the age and region rules."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you are selected for Changemakers support after applying by January 6, because you must already lead an open source AI initiative and selection is not submission."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Applications close on January 6, 2027, each participant receives a 1,200 euro stipend, and the programme names initiatives building open-source or public-interest AI infrastructure. The programme covers core summit costs.",
-     "source": "A",
-     "information": "2",
-     "source_name": "ChangemakerXchange programme page"
-    },
-    {
-     "claim": "Applicants are founders or decision-making leaders aged 18 to 35 who already run an initiative in an eligible region.",
-     "source": "A",
-     "information": "2",
-     "source_name": "ChangemakerXchange programme page"
-    },
-    {
-     "claim": "A running initiative that ships fully open source AI at 7/7 fits the open-source AI infrastructure example the programme names.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the ChangemakerXchange programme page"
-    },
-    {
-     "claim": "You lead a running initiative and you fit the age and region rules.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you are selected for Changemakers support after applying by January 6, because you must already lead an open source AI initiative and selection is not submission.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the ChangemakerXchange programme page"
-    }
-   ],
-   "openness": "open source"
-  },
-  {
    "title": "Build a PubMed search tool with a fully open model by January 15 for the $100,000 NIH SPARK first prize",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The National Institutes of Health will pay a $250,000 prize pool across two PubMed and PubMed Central search tasks. Each task pays $100,000 for first place and $25,000 for second place. Code upload closes on January 15, 2027, and submissions close on January 31, 2027. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 7B or Apertus 8B. You pick embedding and reranking models at 7/7 where you can, and you state each score plainly in the entry, so every model in your tool stays checkable. Your 7/7 model also gives you downloadable weights, so your entry fits the open weights rule and keeps the rebuild right. Retrieval quality and citation accuracy decide this prize, so you test cited answers before you tune the model. You post your open entry where biomedical builders gather after you submit. Individual prize winners must be United States citizens or permanent residents and at least 18 years old. The money total counts the $25,000 second place tier, not the $100,000 first prize ceiling.",
    "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-pubmedpmc-challenge",
    "evidence": {
@@ -6433,7 +6336,7 @@
   {
    "title": "Apply by January 7 for the Astera Residency to build open source AI in public",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Astera Institute will fund a Spring 2027 residency cohort for 12 to 18 months in Emeryville, California. Astera offers up to $2M in non-dilutive project funding, plus salary and compute. Applications close on January 7, 2027, and residents start between March and May 2027. You must work onsite in Emeryville for the residency. Astera owns the intellectual property created during the residency, so Astera can publish or open source it under free, permissive licenses. You get a perpetual, royalty-free license when the residency ends. You apply with a fully open source AI project at 7/7, rebuildable by the people who use it, and you ask Astera to agree in writing to publish it under a permissive license. You submit a two-minute video and eight short answers first. You apply with a project that releases one fully open model, and you get written agreement to publish its weights, training data, and code under a permissive license before you start.",
    "url": "https://jobs.ashbyhq.com/astera/da1f2782-4125-4161-ad86-ff87d8445802/application",
    "evidence": {
@@ -6546,7 +6449,7 @@
    "title": "Apply by January 15 for Templar compute credits to train open source AI in public",
    "decision": "Exploit",
    "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Templar offers up to $20,000 in compute credits, not cash, plus early access to Templar Training and team support for closely aligned projects. Independent researchers and small teams can apply, and you need no university affiliation. Templar reviews proposals on a rolling basis until January 15, 2027. One listed area is tools of freedom: tools for open, private, and censorship-resistant access to AI. You propose training, auditing, or reproducing a fully open source AI model at 7/7, rebuildable by the people who use it, and you publish your code and findings openly, including a negative result. Credits cover H100 and A100 rentals and serverless endpoints for the funded project, and usage and expiry terms come with each award. Awardees and their projects are listed publicly. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Unlikely (about 30%) you receive Templar compute credits after applying by January 15, because Templar decides who gets credits.",
    "confidence": "low, based on the Templar Community Grants page for the amount, areas, and deadline, with your proposal untested",
@@ -6662,7 +6565,7 @@
   {
    "title": "Apply by January 8 for a $100,000 RJI fellowship to build open source AI for newsrooms",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The Reynolds Journalism Institute will pay a $100,000 stipend to one Emerging Technology Fellow, in three payments based on deliverables. First-round applications close on January 8, 2027. The fellowship begins on June 28, 2027, runs eight months, and stays remote with a couple of visits to RJI, and RJI covers the cost of those trips. Anyone can apply, anywhere, at any age or background, and you need not be a journalist. Your project must solve a journalism problem in a way that would not be possible without the emerging technology. You build, test, and launch the tool during the fellowship. The tool must be free, accessible, and open-source for journalists, newsrooms, and the public, and any journalist in the US must be able to use it at launch. You build with a fully open source model at 7/7, such as Apertus 8B or Olmo 3 7B, so a newsroom can run private document search on its own machines, inspect the model, and rebuild it. A 6/7 open weights model gives a newsroom downloadable weights with no rebuild, so you do not pick it here. You name your model, its size, and your serving cost in the proposal, and you keep reader and source documents inside the newsroom.",
    "url": "https://rjionline.org/about-rji-fellowships/",
    "evidence": {
@@ -6763,8 +6666,8 @@
   {
    "title": "Claim a tinygrad cash bounty that brings one fully open model to run correctly",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
-   "why": "tinygrad is an end-to-end deep learning stack under the MIT license. The project offers cash bounties for certain improvements to the library. The bounty sheet lists bounties from $200 to $2,000 for emulator, GPU backend, USB, and model speed work. Uncolored bounties are up for grabs, and you lock one by submitting a good work in progress pull request. You check the row color in the sheet before you start, because yellow rows are locked to an owner. All bounties pay at geohot discretion by USDC on Ethereum or PayPal. You write clean, tested code you understand line by line, and you disclose any AI use. A new contributor pull request that looks AI written gets closed and may draw a ban, so you submit only work you can defend. You claim only a model bounty: you bring one named fully open model, such as Apertus or Olmo 3, to run correctly in tinygrad, and you publish the benchmark. The maintainer pays at maintainer discretion after a merged pull request. You count the bounty only after the merge and the payment.",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "why": "tinygrad is an end-to-end deep learning stack under the MIT license. The project offers cash bounties for certain improvements to the library. The bounty sheet lists bounties from $200 to $2,000 for emulator, GPU backend, USB, and model speed work. Uncolored bounties are up for grabs, and you lock one by submitting a good work in progress pull request. You check the row color in the sheet before you start, because yellow rows are locked to an owner. All bounties pay at geohot's discretion by USDC on Ethereum or PayPal. You write clean, tested code you understand line by line, and you disclose any AI use. A new contributor pull request that looks AI written gets closed and may draw a ban, so you submit only work you can defend. You claim only a model bounty: you bring one named fully open model, such as Apertus or Olmo 3, to run correctly in tinygrad, and you publish the benchmark. The maintainer pays at the maintainer's discretion after a merged pull request. You count the bounty only after the merge and the payment.",
    "url": "https://docs.google.com/spreadsheets/d/1WKHbT-7KOgjEawq5h5Ic1qUWzpfAzuD_J06N1JwOCGs/edit?usp=sharing",
    "evidence": {
     "primary": true,
@@ -7161,7 +7064,7 @@
   {
    "title": "Apply by March 2 for NSF PESOSE money to build an open source AI ecosystem",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "The U.S. National Science Foundation runs PESOSE, a program that funds ecosystems around existing open-source products, including machine learning models and AI tools. Track 1 pays up to $300,000 to scope and plan an ecosystem. Tracks 2 and 3 pay up to $1,500,000 each to expand an ecosystem or improve its safety, security, and privacy. Full proposals are due March 2, 2027. U.S. small businesses with strong research or engineering capability may submit, and Track 1 and Track 2 winners must join mandatory I-Corps for PESOSE activities. You propose an ecosystem around a fully open 7/7 model or tool, such as Olmo 3 or Apertus, so anyone can rebuild what you build. You never make a 6/7 open weights model the pick. You propose the ecosystem around one named fully open model, such as Olmo 3 or Apertus, covering its training data, training code, and distribution. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
@@ -8573,7 +8476,7 @@
    "title": "Apply on a rolling basis for $1,000 to $5,000 in Modal GPU credits to fine-tune or serve one fully open model",
    "decision": "Exploit",
    "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Modal for Builders gives compute credits to individual AI projects, separate from its venture-backed startup program. Most projects fall within $1,000 to $5,000 in credits, GPUs included, and larger grants may arrive in stages. Anyone with a specific project can apply, with no large following required. Modal encourages a public demo, write-up, or video when the work is ready, and its own example of a strong application fine-tunes an open-weight model. Open output is encouraged, not required, so you name the open model and the public artifact in your application yourself. You apply with one specific project: fine-tune or serve a fully open model, state the GPU hours you need, and promise the demo and write-up. Credits replace cash you would spend renting GPUs by the hour.",
    "likelihood": "Unlikely (about 30%) you receive Modal GPU credits this month after submitting one specific project application, because Modal decides who gets an award.",
@@ -8674,7 +8577,7 @@
    "title": "Run DR Tulu 2 deep research on your own GPU and sell cited reports",
    "decision": "Exploit",
    "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Ai2 released DR Tulu 2, a 4B deep research agent, in December 2026 under Apache 2.0. It searches, reads sources, and writes cited answers or long reports over up to 150 tool calls. Ai2 releases the weights, the DR-Anything framework for building training environments from a document collection, and simulated search environments, so you can retrain it on a client niche without paying per-search fees during training. The base model is Qwen3.5-4B, whose pretraining data and code stay closed, so this is open weights with an open post-training recipe, a subset of open source, and not 7/7 fully open source. No fully open 7/7 model in this window does deep research at this size, which is the plain reason for the pick. One session needs a GPU with 24 GB of memory and 32 GB of system RAM. Ai2 reports a 49.3 average across ten deep research benchmarks, near a model about 100 times its size, and those scores are Ai2 reported. You run it locally, check every citation yourself, and sell market, grant, or competitor research reports that never send client questions to a closed API. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small firms and solo consultants who buy market and competitor research. You reach them through Upwork and local business outreach. You test a price of $150 to $400 for one cited report.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or consulting firm for a cited report pilot.",
@@ -10357,7 +10260,7 @@
   {
    "title": "Join the OSAIDefense coalition in your organization name so letters and testimony carry your weight",
    "decision": "Ensure",
-   "capital": "Social bridging, Moral, Financial",
+   "capital": "Social bridging, Health, Moral, Financial",
    "why": "OSAIDefense invites organizations to join its coalition. Small businesses, startups, and open source projects can join. Universities, trade associations, and public interest groups can join too. Coalition members help shape OSAIDefense positions. Members add their voice to letters and testimony. OSAIDefense never lists an organization publicly without written permission. You join through osaidefense.org if you run an organization that depends on open models. You read the forum there before you commit your name.",
    "url": "https://osaidefense.org/join/#coalition",
    "evidence": {
@@ -10716,8 +10619,8 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling. It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution in the same pass, and aligns a transcript you already hold. The training data and a rebuild recipe are not on the card, so this is open weights, a subset of open source, not fully open source. No fully open source speech model on this board matches the package at this size, and that is the plain reason for the pick. You run it on your own machine through Transformers, so client audio never leaves the building, and you sell private transcription with word timestamps to law firms, clinics, and podcasters who cannot upload audio. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. You reach law firms, clinics, and podcasters through local outreach and Upwork. You test a price of $60 to $120 for one hour of audio, checked by you before delivery.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm or media archive owner for a private transcript batch.",
+   "why": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling. It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution in the same pass, and aligns a transcript you already hold. The training data and a rebuild recipe are not on the card, so this is open weights, a subset of open source, not fully open source. No fully open source speech model on this board matches the package at this size, and that is the plain reason for the pick. You run it on your own machine through Transformers, so client audio never leaves the building, and you sell private transcription with word timestamps to podcasters and media archives who cannot upload audio. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. You reach podcasters and media archives through local outreach and Upwork. You test a price of $60 to $120 for one hour of audio, checked by you before delivery.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or media archive owner for a private transcript batch.",
    "confidence": "high, based on the Cohere Transcribe 2 model card for the Apache 2.0 license, 14 languages, word timestamps, and the Nano sibling",
    "impacts": {
     "Financial": "You sell private transcription runs and support, and the buyer pays no per minute model fee. You keep the pipeline skill and the customer relationship for the next archive. You test a price of $500 to $2,500 for one private transcript archive batch.",
@@ -10772,7 +10675,7 @@
     },
     {
      "type": "judgment",
-     "text": "No fully open source speech model on this board matches the package at this size, so open weights is the buildable pick."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or media archive owner for a private transcript batch."
     },
     {
      "type": "assumption",
@@ -10780,7 +10683,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm or media archive owner for a private transcript batch."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or media archive owner for a private transcript batch."
     }
    ],
    "grades": [
@@ -10803,7 +10706,7 @@
      "source_name": "Cohere Transcribe 2 model card"
     },
     {
-     "claim": "No fully open source speech model on this board matches the package at this size, so open weights is the buildable pick.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or media archive owner for a private transcript batch.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the board model rows"
@@ -10815,7 +10718,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm or media archive owner for a private transcript batch.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or media archive owner for a private transcript batch.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Cohere Transcribe 2 model card"
@@ -11381,117 +11284,6 @@
      "source_name": "analyst judgment based on Together AI Startup Accelerator page"
     }
    ]
-  },
-  {
-   "title": "Apply by January 8 for a Berkman Klein fellowship, up to $75,000 residential or $10,000 practitioner track, with a public open output",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "The Berkman Klein Center accepts fellowship applications until January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028. Track 1 fellows reside in Cambridge, Massachusetts and can receive a stipend of up to $6,250 per month, up to $75,000 for 12 months, from a limited and extremely competitive pool. Track 2 fellows from practice keep their primary employment, visit Cambridge at least three times, and receive a $10,000 stipend. Every fellow produces at least one significant public output, and the listed forms include open source research tools and datasets. Track 2 fellows sign a contributor license agreement so the work remains open to the public while they retain ownership. You propose one open source AI tool or dataset that helps people inspect, audit, or run open models themselves. You propose one named audit tool or evaluation dataset for one specific fully open model, published so anyone can rerun the checks on that model. The money total counts the $10,000 practitioner track a working reader can claim, not the $75,000 residential ceiling.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning a Berkman Klein fellowship place with one application by January 8, 2027.",
-   "confidence": "high, based on the Berkman Klein Center open call page for the stipends, the two tracks, the public output forms, and the January 8 deadline",
-   "impacts": {
-    "Financial": "You gain up to $75,000 on Track 1 or $10,000 on Track 2 from a named payer. You earn a funded year to build open tools instead of fitting them around paid work.",
-    "Social": "You build bridging ties with Harvard faculty, students, and fellows across sectors. You join a community that cites and reuses public work.",
-    "Health": "You work on one research agenda with a set term instead of scattered unpaid projects. You keep a predictable schedule in Cambridge or on planned visits.",
-    "Moral": "You defend creating, using, and distributing open source AI by leaving tools and datasets anyone can inspect. You show public money can leave open work behind."
-   },
-   "sourced_from": "Berkman Klein Center open call page",
-   "evidence": {
-    "primary": true,
-    "url": "https://cyber.harvard.edu/page/open-call-fellowship-applications-2027-2028",
-    "label": "Berkman Klein Center open call"
-   },
-   "url": "https://brk.mn/2728apply",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Berkman Klein accepts you and funds a year of public open source work.",
-    "Berkman Klein passes, and you ship a smaller public version with other funding."
-   ],
-   "diagnostic_evidence": "An acceptance letter with a stipend supports the first hypothesis. A rejection supports the second.",
-   "assumptions": [
-    {
-     "text": "You can commit full-time in Cambridge on Track 1 or keep your job and visit on Track 2.",
-     "test": "You pick one track and name your public output before you apply.",
-     "review_date": "2027-01-08"
-    }
-   ],
-   "indicators": [
-    "Applications close January 8, 2027",
-    "Berkman Klein announces the cohort",
-    "Your public output ships"
-   ],
-   "reroute_if": "An offer lands: stay Exploit and ship the open source output. Berkman Klein passes: move to Share and send the call to a practitioner next round.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Applications close January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028."
-    },
-    {
-     "type": "fact",
-     "text": "Track 1 fellows can receive up to $6,250 per month, up to $75,000 for 12 months, from a limited pool."
-    },
-    {
-     "type": "fact",
-     "text": "Track 2 fellows from practice keep primary employment and receive a $10,000 stipend."
-    },
-    {
-     "type": "fact",
-     "text": "Listed public output forms include open source research tools and datasets."
-    },
-    {
-     "type": "assumption",
-     "text": "You can commit full-time in Cambridge on Track 1 or keep your job and visit on Track 2."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning a Berkman Klein fellowship place with one application by January 8, 2027."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Applications close January 8, 2027 at 11:59 p.m. ET for September 2027 to August 2028.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Berkman Klein Center open call page"
-    },
-    {
-     "claim": "Track 1 fellows can receive up to $6,250 per month, up to $75,000 for 12 months, from a limited pool.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Berkman Klein Center open call page"
-    },
-    {
-     "claim": "Track 2 fellows from practice keep primary employment and receive a $10,000 stipend.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Berkman Klein Center open call page"
-    },
-    {
-     "claim": "Listed public output forms include open source research tools and datasets.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Berkman Klein Center open call page"
-    },
-    {
-     "claim": "You can commit full-time in Cambridge on Track 1 or keep your job and visit on Track 2.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning a Berkman Klein fellowship place with one application by January 8, 2027.",
-     "source": "B",
-     "information": "3",
-     "source_name": "Berkman Klein Center open call page"
-    }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 10000
-   }
   },
   {
    "title": "Comment by February 12 so NIST control overlays fit open model pipelines",
@@ -12510,7 +12302,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is parents of competition math students. You reach them through local tutoring groups and parent communities. You test a price of $40 to $80 for one checked tutoring session.",
+   "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is a competition math tutoring center or tutor who already charges for checked sessions. You reach them through local tutoring groups and math communities. You test a price of $40 to $80 for one checked tutoring session.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
    "confidence": "high, based on the Jiwawa1.2-3B model card for the Apache 2.0 license, the single GPU serving path, the open recipe parts, and the reported math scores",
    "impacts": {
@@ -14078,7 +13870,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
    "confidence": "medium, based on the Dexter-1 model card and repository for the Apache 2.0 terms, the 0.8B size, and the Mac and GPU run paths",
    "impacts": {
-    "Financial": "You sell supervised automation setup for software with no API and keep the client relationship and the planner you control. You test a price of $1,500 to $5,000 for one supervised automation pilot.",
+    "Financial": "You sell supervised automation setup for software with no API and keep the client relationship and the planner you control. You test a price of $500 to $1,500 for one supervised automation pilot.",
     "Social": "You build bridging ties with small businesses stuck on legacy desktop software and show them an open path off it.",
     "Health": "You let the model carry repetitive clicking while you watch, and you keep your hands and eyes on judgment calls.",
     "Moral": "You defend distributing open models by shipping Apache 2.0 weights in a paid service with honest 6/7 labeling."
@@ -14501,7 +14293,7 @@
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying indie game or 3D team for a tileable material pack.",
    "confidence": "medium, based on the Comfy Tatami release post for the Apache-2 license, the five maps, the 130 second RTX Spark workflow, and the flat texture and metalness limits, with your buyer fit still to test",
    "impacts": {
-    "Financial": "You earn money selling tileable PBR material packs made on hardware you control. You price each pack instead of paying a hosted material service per map. You test a price of $100 to $600 for one tileable PBR material pack.",
+    "Financial": "You earn money selling tileable PBR material packs made on hardware you control. You price each pack instead of paying a hosted material service per map. You test a price of $100 to $300 for one tileable PBR material pack.",
     "Social": "You build bridging ties with indie game and 3D teams who texture worlds. You show working open weights tooling in public.",
     "Health": "You keep material runs in batches and review maps at planned times. You avoid hand painting every roughness and occlusion map.",
     "Moral": "You defend using and distributing open weights AI people can inspect. You name the subset limit plainly and keep pushing for fully open source."
@@ -14614,123 +14406,16 @@
    ]
   },
   {
-   "title": "Apply on a rolling basis for the Sequoia Open Source Fellowship to improve one fully open model",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "Sequoia takes fellowship applications on a rolling basis and will likely select 2 to 3 fellows per year. The fellowship supports open source creators and projects with real world adoption who make significant improvements to an existing project. The stated goal is to cover reasonable living expenses for 6 to 12 months. Sequoia takes no equity, expects no company or entity, sets no roadmap, and leaves ownership of your code with you, before and after the program. The page publishes no dollar amount, so this card carries no money total. You apply only if your open source AI project already has real users, and you name the significant improvement the funded months buy. You apply to fund one named improvement to one specific fully open model: its training data, evaluation, or distribution.",
-   "likelihood": "Very unlikely (about 10%) you can complete the Exploit step this year by winning one of the 2 to 3 Sequoia fellowship places for your open source AI project.",
-   "confidence": "medium, based on the Sequoia fellowship page for rolling applications, 2 to 3 fellows per year, living expense coverage, and no equity, with your project adoption still to prove",
-   "impacts": {
-    "Financial": "You win 6 to 12 months of living expenses to improve your open source AI project. You keep ownership and give up no equity.",
-    "Social": "You build bridging ties with maintainers and builders in the Sequoia network. You grow the circle of people who depend on your project.",
-    "Health": "You work at your own pace from anywhere for the funded months. You trade scramble work for one planned project push.",
-    "Moral": "You defend creating and distributing open source AI people can own. You keep your roadmap yours while a sponsor pays for the time."
-   },
-   "sourced_from": "Sequoia Open Source Fellowship page",
-   "evidence": {
-    "primary": true,
-    "url": "https://sequoiacap.com/oss",
-    "label": "Sequoia Open Source Fellowship page"
-   },
-   "url": "https://sequoiacap.com/oss#apply",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Sequoia selects you as one of its 2 to 3 fellows this year and covers your living expenses while you improve your open source AI project.",
-    "Sequoia passes, and you keep building the project without fellowship support."
-   ],
-   "diagnostic_evidence": "A selection notice from Sequoia supports the first hypothesis. A pass, or a year closing with other fellows named, supports the second.",
-   "assumptions": [
-    {
-     "text": "Your open source AI project already has real world adoption you can show with users, not stars alone.",
-     "test": "You list the real users and the significant improvement before you apply.",
-     "review_date": "2027-06-17"
-    }
-   ],
-   "indicators": [
-    "You submit the fellowship application",
-    "Sequoia replies about your project",
-    "Sequoia names its next fellows"
-   ],
-   "reroute_if": "Sequoia selects you: stay Exploit and ship the named improvement in public. Sequoia passes: move to Share and send the fellowship to a maintainer with stronger adoption.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Sequoia takes fellowship applications on a rolling basis and will likely select 2 to 3 fellows per year."
-    },
-    {
-     "type": "fact",
-     "text": "The fellowship supports open source creators and projects with real world adoption making significant improvements to an existing project."
-    },
-    {
-     "type": "fact",
-     "text": "The stated goal is to cover reasonable living expenses for 6 to 12 months, with no equity taken and no company or entity required."
-    },
-    {
-     "type": "fact",
-     "text": "Sequoia leaves ownership of your code with you and expects no influence over your roadmap."
-    },
-    {
-     "type": "assumption",
-     "text": "Your open source AI project already has real world adoption you can show with users, not stars alone."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you can complete the Exploit step this year by winning one of the 2 to 3 Sequoia fellowship places for your open source AI project."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Sequoia takes fellowship applications on a rolling basis and will likely select 2 to 3 fellows per year.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sequoia Open Source Fellowship page"
-    },
-    {
-     "claim": "The fellowship supports open source creators and projects with real world adoption making significant improvements to an existing project.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sequoia Open Source Fellowship page"
-    },
-    {
-     "claim": "The stated goal is to cover reasonable living expenses for 6 to 12 months, with no equity taken and no company or entity required.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sequoia Open Source Fellowship page"
-    },
-    {
-     "claim": "Sequoia leaves ownership of your code with you and expects no influence over your roadmap.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Sequoia Open Source Fellowship page"
-    },
-    {
-     "claim": "Your open source AI project already has real world adoption you can show with users, not stars alone.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you can complete the Exploit step this year by winning one of the 2 to 3 Sequoia fellowship places for your open source AI project.",
-     "source": "B",
-     "information": "3",
-     "source_name": "Sequoia Open Source Fellowship page"
-    }
-   ]
-  },
-  {
    "title": "Run Grafana O11y-1 Flash beside a client Grafana stack and sell private dashboard and incident setup",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Grafana Labs released O11y-1 Flash in December 2026 under Apache 2.0. The 27B model is a LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic observability agent turns, so the training data stays closed and this is open weights, a subset of open source, not fully open source. You pick these open weights for this job for one plain reason, and a fully open model stays the default elsewhere: Grafana tuned it for the open source LGTM stack, so it finds services and signals, drafts dashboards, writes queries, and investigates incidents through the open source Grafana MCP server. The FP8 checkpoint is about 30.9 GB on disk and needs a workstation class GPU, not a laptop. You start the agent on a narrow service account, you check every query it writes, and client telemetry stays on infrastructure the client controls. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small teams already running Grafana. You reach them through the Grafana community and Upwork. You test a price of $500 to $1,200 for one private dashboard and incident setup.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
+   "why": "Grafana Labs released O11y-1 Flash in December 2026 under Apache 2.0. The 27B model is a LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic observability agent turns, so the training data stays closed and this is open weights, a subset of open source, not fully open source. You pick these open weights for this job for one plain reason, and a fully open model stays the default elsewhere: Grafana tuned it for the open source LGTM stack, so it finds services and signals, drafts dashboards, writes queries, and investigates incidents through the open source Grafana MCP server. The FP8 checkpoint is about 30.9 GB on disk and needs a workstation class GPU, not a laptop. You start the agent on a narrow service account, you check every query it writes, and client telemetry stays on infrastructure the client controls. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is a small DevOps team already running Grafana on a workstation class GPU it owns, since the FP8 checkpoint needs that hardware. You reach them through the Grafana community and Upwork. You test a price of $500 to $1,200 for one private dashboard and incident setup.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
    "confidence": "high, based on the Grafana release post for the Apache 2.0 license, the FP8 size, the workstation GPU floor, and the task results",
    "impacts": {
-    "Financial": "You earn from private observability setup. You keep client telemetry off closed model APIs. You test a price of $2,000 to $6,000 for one private dashboard and incident setup.",
+    "Financial": "You earn from private observability setup. You keep client telemetry off closed model APIs. You test a price of $500 to $1,200 for one private dashboard and incident setup.",
     "Social": "You build bridging ties with platform teams. You show open weights tooling beside open source Grafana.",
     "Health": "You let the agent draft the first dashboard. You keep incident nights shorter and bounded.",
     "Moral": "You defend weights people can run themselves. You name the subset limit plainly."
@@ -14782,7 +14467,7 @@
     },
     {
      "type": "judgment",
-     "text": "The release is open weights, a subset of open source, because Grafana describes a LoRA fine-tune on synthetic sessions and does not release that training data."
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana."
     },
     {
      "type": "assumption",
@@ -14790,7 +14475,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana."
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana."
     }
    ],
    "grades": [
@@ -14813,7 +14498,7 @@
      "source_name": "Grafana O11y-1 Flash release post"
     },
     {
-     "claim": "The release is open weights, a subset of open source, because Grafana describes a LoRA fine-tune on synthetic sessions and does not release that training data.",
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
      "source": "B",
      "information": "3",
      "source_name": "Grafana O11y-1 Flash release post"
@@ -14825,7 +14510,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
      "source": "B",
      "information": "3",
      "source_name": "Grafana O11y-1 Flash release post"
@@ -14964,7 +14649,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small property or claims team that reviews photos and documents by hand.",
    "confidence": "medium, based on the Cloudflare Clef 2 release post for the Apache 2.0 weights, the 32 image limit, and the hosted price, with client demand still untested",
    "impacts": {
-    "Financial": "You earn from triage setup work for teams that review photos and documents by hand. You keep a self-hosted exit that closed decision APIs cannot offer the client. You test a price of $1,500 to $4,000 for one photo and document triage pilot.",
+    "Financial": "You earn from triage setup work for teams that review photos and documents by hand. You keep a self-hosted exit that closed decision APIs cannot offer the client. You test a price of $400 to $900 for one photo and document triage pilot.",
     "Social": "You build bridging ties with operations teams outside your usual circle. You show open weights doing plain business work with scores a human can check.",
     "Health": "You let the model score the first pass over a photo set. You keep human review bounded to the cases the scores flag.",
     "Moral": "You defend weights people can run themselves and name the subset limit plainly. You give the client an exit from any single vendor."
@@ -16918,7 +16603,7 @@
    "title": "Send Cloudflare Infire to an inference builder who will benchmark one fully open model on it in public",
    "decision": "Share",
    "date": "2026-12-17",
-   "capital": "Social bridging, Moral",
+   "capital": "Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Cloudflare open sourced Infire, its Rust inference engine, under the Apache License 2.0. Cloudflare calls Infire a research reference implementation, not production ready, and says it does not plan to use Infire for new model deployments. Infire supports disaggregated prefill and decode, and that mode has no application layer authentication, so a builder keeps those servers on a private network. You send Infire to one inference builder you know. That builder can publish a benchmark or a small model support patch and earn standing for work anyone can inspect and reuse. The builder benchmarks one named fully open model on Infire and publishes the results and any model support patch.",
    "likelihood": "Even chance (about 50%) you can complete the Share step today by naming one inference builder and sending Infire to that builder this week.",
@@ -17017,7 +16702,7 @@
    "title": "Apply by January 29 for the MassRobotics Physical AI Fellowship and up to $200,000 in AWS credits",
    "decision": "Exploit",
    "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "MassRobotics runs the Physical AI Fellowship with AWS and NVIDIA Inception. MassRobotics opened applications on November 30, 2026. You apply by January 29, 2027. The virtual program runs April 5 to June 8, 2027. MassRobotics invites robotics and physical AI startups from around the world. Selected companies get hands-on guidance from AWS scientists and solutions architects. Selected companies get access to the AWS AI stack and NVIDIA robotics software. Selected companies get one-to-one mentoring from NVIDIA experts. Fellows are eligible for up to $200,000 in AWS credits, not cash. You build your robot product on fully open source models you can rebuild and ship. You keep the product and the customer relationship after the program ends. You apply with one named fully open robotics model, and you spend the AWS credits training and serving that model. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the MassRobotics fellowship must select your startup for its small cohort, and submitting by January 29 is not selection.",
    "confidence": "medium, based on the MassRobotics fellowship announcement for the partners, dates, mentoring, and credit amount, with selection odds unpublished",
@@ -17129,7 +16814,7 @@
    "title": "Sell always-on local inference setups on llama.cpp v1.2.0 service mode",
    "decision": "Exploit",
    "date": "2026-12-17",
-   "capital": "Financial, Social bonding, Moral",
+   "capital": "Financial, Social bonding, Health, Moral",
    "why": "The llama.cpp project published v1.2.0 in December 2026. The release adds service mode to llama-server. Service mode gives llama-server a local socket control endpoint and llama service commands. You run one always-on model service on a client machine. You start, stop, and check the service with the new commands. You load a fully open source model the client can rebuild and keep. You charge the client for the setup, the model choice, and the upkeep. The client keeps prompts and files on the client machine. You keep the service control socket local to that machine. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that want local inference without a cloud bill. You reach them through local business outreach. You test a price of $500 to $1,000 for one always-on setup they own.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who wants a model running on their own machine.",
    "confidence": "medium, based on the llama.cpp v1.2.0 release notes, with client demand untested",
@@ -17543,7 +17228,7 @@
    "title": "Apply on a rolling basis for up to $30,000 in Koyeb credits to run a fully open model on GPUs",
    "decision": "Exploit",
    "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page. Koyeb sells GPU instances for inference endpoints and fine-tuning. You apply for the credits and deploy a fully open source model you can rebuild and keep. You serve customers from Koyeb GPUs while the credits last. You keep the model, the code, and the customer relationship when the credits end. Credits are not cash paid to you. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Unlikely (about 30%) you receive Koyeb credits after applying, because Koyeb decides who gets credits.",
    "confidence": "medium, based on the Koyeb pricing page for the $30,000 credit offer and GPU inference use, with selection terms unpublished on that page",
@@ -17892,7 +17577,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small creator or brand that needs a finished jingle or track.",
    "confidence": "medium, based on the ACE Music V1 Flash repository and license text for the hardware floor, the revenue cap, and the production service carve-out",
    "impacts": {
-    "Financial": "You earn a fixed fee for each finished song, jingle, or background track you deliver as an audio file. You keep your own revenue under the license cap while the client revenue stays outside it. You test a price of $100 to $500 for one finished track delivered as an audio file.",
+    "Financial": "You earn a fixed fee for each finished song, jingle, or background track you deliver as an audio file. You keep your own revenue under the license cap while the client revenue stays outside it. You test a price of $100 to $300 for one finished track delivered as an audio file.",
     "Social": "You build bridging ties with local businesses, video editors, and game makers who need music they can use. You join the builders testing open weight music tools in public.",
     "Health": "You run each generation on your own machine in one bounded sitting. You finish a track and close the session instead of carrying open ended client access.",
     "Moral": "You defend creating, using, and distributing open source AI by earning from weights you run yourself. You show a small builder can sell finished work without renting a closed music service."
@@ -19084,7 +18769,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small video creator or training firm that keeps scripts in house.",
    "confidence": "medium, based on the Caramel-2 model card for the size, voices, limits, and Apache 2.0 license, with client demand still untested",
    "impacts": {
-    "Financial": "You sell offline voiceovers to clients who keep scripts on their own machines. You keep the setup, so you price the next script from work you already did. You test a price of $200 to $800 for one offline voiceover batch.",
+    "Financial": "You sell offline voiceovers to clients who keep scripts on their own machines. You keep the setup, so you price the next script from work you already did. You test a price of $150 to $400 for one offline voiceover batch.",
     "Social": "You show checked voice samples to app builders who need private narration. You build a bonding tie with peers who run voice models locally.",
     "Health": "You run the model on your own Mac and keep client scripts at home. You finish short checked lines in one sitting instead of booking studio time.",
     "Moral": "You tell each client plainly that Caramel-2 is open weights, not fully open source. You defend open distribution by using a model anyone can download and inspect."
@@ -19196,7 +18881,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business that wants long agent sessions on its own machines.",
    "confidence": "medium, based on the OpenAgentCore repository for the MIT license, sandbox sessions, and Docker install, with client demand still untested",
    "impacts": {
-    "Financial": "You sell managed agent setup that runs on client machines with client models. You keep the install playbook, so you price the next client from work you already did. You test a price of $1,500 to $5,000 for one managed agent setup.",
+    "Financial": "You sell managed agent setup that runs on client machines with client models. You keep the install playbook, so you price the next client from work you already did. You test a price of $600 to $1,500 for one managed agent setup.",
     "Social": "You show a running sandboxed session to builders who refuse vendor clouds. You build a bonding tie with peers who run agents on their own machines.",
     "Health": "You test recovery in one bounded install instead of babysitting a cloud console. You keep client data on machines you control while you work.",
     "Moral": "You give clients agent infrastructure they can read, change, and keep. You defend the right to run open source AI without a vendor account."
@@ -19522,7 +19207,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law or accounting firm that wants its documents at home.",
    "confidence": "medium, based on the Helix AI repository for the AGPL-3.0 license, local model install, and Docker server path, with client demand still untested",
    "impacts": {
-    "Financial": "You sell setup and support for a workspace the client owns outright. You keep the install playbook, so you price the next client from work you already did. You test a price of $1,000 to $3,500 for one private document workspace install.",
+    "Financial": "You sell setup and support for a workspace the client owns outright. You keep the install playbook, so you price the next client from work you already did. You test a price of $500 to $1,200 for one private document workspace install.",
     "Social": "You show a working private workspace to firms that refuse cloud document chat. You build a bonding tie with operators who keep data at home.",
     "Health": "You settle the install in one bounded session on one machine. You keep client documents off your own laptop while you work.",
     "Moral": "You give a client AI tools they can read, change, and keep. You defend the right to run open source AI without a vendor account."
@@ -21005,7 +20690,7 @@
    "title": "Send these Nosana GPU credits to one Superteam builder, $50 to start and up to $1,000 in credits",
    "decision": "Share",
    "date": "2026-12-17",
-   "capital": "Social bridging, Financial, Moral",
+   "capital": "Social bridging, Financial, Health, Moral",
    "openness": "both",
    "why": "Nosana joined Superteam Perks on December 17, 2026. A member whose Superteam standing checks out claims $50 in GPU credits to start, in limited monthly batches and subject to availability. After that builder uses the first credits and shows the project, Nosana may award more on a case by case basis, up to $1,000 in credits per builder in total. Credits pay a compute bill, not cash in hand. Nosana names open-source language models as a workload, so your builder runs an open model on rented GPUs and keeps the weights and code portable. Claiming needs the Solana wallet tied to the membership and a signed message that authorizes no transaction. You pick one Superteam builder with an open model project. You send this claim page to that builder today.",
    "likelihood": "Even chance (about 50%) you can complete the Share step today by naming one Superteam builder and sending these Nosana GPU credits to that builder.",
@@ -21896,7 +21581,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who needs recurring reports they can recheck.",
    "confidence": "medium, based on the QwenPaw-Data repository for the license, architecture, and local install, with report quality on a fully open model still unproven in public",
    "impacts": {
-    "Financial": "You earn setup and retainer fees for reports a client can recheck. You keep a service line that survives a model switch. You test a price of $1,500 to $4,000 for one audited reports setup.",
+    "Financial": "You earn setup and retainer fees for reports a client can recheck. You keep a service line that survives a model switch. You test a price of $300 to $700 for one audited reports setup.",
     "Social": "You become the person a finance team calls when a number needs a defensible source. You build bridging ties inside client firms.",
     "Health": "You let the system draft the monthly report with sources attached while you sleep. You stop rebuilding the same report by hand at night.",
     "Moral": "You show staff exactly which definition and data produced a decision. You defend open, auditable tooling over a black box."
@@ -22361,7 +22046,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small support team that routes tickets by hand.",
    "confidence": "medium, based on the Boole-4B model card for license, size, and limits, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one support team buys private ticket routing from you. You keep the margin a per-call decision API would take. You test a price of $1,000 to $3,000 for one private ticket routing pilot.",
+    "Financial": "You earn setup fees when one support team buys private ticket routing from you. You keep the margin a per-call decision API would take. You test a price of $500 to $1,000 for one private ticket routing pilot.",
     "Social": "You meet support leads who need routing they can inspect. You build bridging ties with operations teams outside your current circle.",
     "Health": "You test routing on sample tickets before the sales call. You keep your evenings free from hand sorting demo tickets.",
     "Moral": "You put an inspectable open weights model inside the buyer walls. You defend distribution by shipping weights the buyer keeps."
@@ -22751,7 +22436,7 @@
   {
    "title": "Apply on a rolling basis for up to $20,000 in Modal credits to post-train a biological foundation model and publish its weights",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Modal announced its Life Sciences Grant Program on December 15, 2026. Researchers in academia and industry can receive up to $20,000 per project in Modal credits, not cash. Modal names biological foundation model post-training as a priority. Supported work must plan to contribute to open science through source code, publishing model weights, or public manuscripts. You commit in your application to publishing the post-trained weights, so the credits train an open weights model instead of a closed one. The announcement states no deadline, so you apply on a rolling basis. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://modal.com/academics",
    "evidence": {
@@ -22863,7 +22548,7 @@
   {
    "title": "Enter the AI-Tx Challenge by January 5 in an open weights tier for a share of $12,500 cash from Harvard",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The AI-Tx Challenge asks your system to write actionability reports on treatment options for rare genetic diseases. Tier 1 requires open weights at or under 32B total parameters. Tier 2 requires open weights at or under 500B total parameters. Closed models sit outside those tiers, and the judges distinguish open from proprietary systems in evaluation. Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended and the split set after submissions arrive. Final submissions close January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone. You build your system on open weights you can download and run, so the work stays yours after the deadline. The $12,500 is the whole cash pool and Harvard sets the split after submissions, so this card counts no prize money today. The prize pool is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://aitxchallenge.org/participate/",
    "evidence": {
@@ -22985,7 +22670,7 @@
   {
    "title": "Apply to Featherless for free compute and hosting for one openly licensed model",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Featherless opened applications for a pilot sponsorship cohort of 3 to 5 projects. The program gives free compute and model hosting to independent researchers, fine-tuners, and small teams building open-weight models. Featherless reviews openness, potential impact, and technical fit, and it prioritises openly licensed projects under licenses such as MIT and Apache 2.0. Selected creators receive onboarding and compute access within two weeks, as credits or hosted inference access, with no dollar amount stated. You apply with one model you will release under an open license, so the compute trains and serves a model anyone can download.",
    "url": "https://featherless.ai/sponsorship",
    "evidence": {
@@ -23107,7 +22792,7 @@
   {
    "title": "Run femto-mini-1.0 on one 8 GB GPU and sell private agentic coding setup a small dev shop owns",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "femtoAI published femto-mini-1.0 on December 16, 2026, a 6.19 GB GGUF build of Inkling 2 Mini under Apache 2.0, the same license as the base model. It is open weights, not fully open source: femto fine-tuned with compression in the loop and does not publish that training data or recipe, so nobody can rebuild it end to end. The trade is plain: a 26.4B model with 3.4B active parameters runs agentic coding on an 8 GB GPU with 237,568 tokens of context in the maker test, at about 71 tokens a second on an RTX 3070. It needs femto llama.cpp build, and stock llama.cpp, Ollama, and LM Studio will refuse it or give wrong output. You pin that fork, test it on the client repo, and sell a fixed fee setup that never sends code out. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small development shops that want private coding help. You reach them through developer communities and local outreach. You test a price of $500 to $1,000 for one private agentic coding setup they own.",
    "url": "https://huggingface.co/femtoAI/femto-mini-1.0_26B_GGUF",
    "evidence": {
@@ -23170,7 +22855,7 @@
    ],
    "reroute_if": "Your repo test passes and a client pays: stay Exploit and sell the setup again. The build fails on common 8 GB cards: move to Ignore until the runtime lands in mainline llama.cpp. No buyer by 2027-01-17: move to Share and publish your setup notes.",
    "impacts": {
-    "Financial": "You sell a fixed fee coding setup that runs on hardware a small shop already owns. You keep the fee without paying per token for a closed model. You test a price of $800 to $2,500 for one private agentic coding setup.",
+    "Financial": "You sell a fixed fee coding setup that runs on hardware a small shop already owns. You keep the fee without paying per token for a closed model. You test a price of $500 to $1,000 for one private agentic coding setup.",
     "Social": "You become the builder who made a 26B class agent run on an 8 GB card. You build bridging ties with dev shops that cannot send code out.",
     "Health": "You test one setup in one sitting on your own card. You keep your evenings free from babysitting a hosted agent bill.",
     "Moral": "You hand the client weights and a pinned runtime the client owns. You defend the right to run open models without asking a vendor each month."
@@ -24767,7 +24452,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small firm with a mixed media archive it cannot upload.",
    "confidence": "medium, based on the Google model card for the license, sizes, and precision warning, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one buyer pays for private multimodal search on a laptop the buyer owns. You keep the margin a hosted embedding service would take per file. You test a price of $800 to $2,500 for one private multimodal search setup.",
+    "Financial": "You earn setup fees when one buyer pays for private multimodal search on a laptop the buyer owns. You keep the margin a hosted embedding service would take per file. You test a price of $500 to $1,200 for one private multimodal search setup.",
     "Social": "You meet teams whose files mix documents, photos, and recordings. You build bridging ties with buyers who need one search box inside their own walls.",
     "Health": "You index a sample file set in one sitting at your desk. You keep your evenings free from sorting buyer files by hand.",
     "Moral": "You put Apache 2.0 weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
@@ -24861,7 +24546,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small warehouse or operations firm reading invoices and clips by hand.",
    "confidence": "medium, based on the NVIDIA model card for the license and use cases and the Jetson guide for the reference build, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one buyer pays for private invoice and clip reading on hardware the buyer owns. You keep the margin a hosted document service would take per page. You test a price of $1,500 to $4,000 for one private invoice and clip reading pilot.",
+    "Financial": "You earn setup fees when one buyer pays for private invoice and clip reading on hardware the buyer owns. You keep the margin a hosted document service would take per page. You test a price of $600 to $1,500 for one private invoice and clip reading pilot.",
     "Social": "You meet operations teams who cannot send invoices or footage out. You build bridging ties with buyers who need reading done inside their own walls.",
     "Health": "You test sample invoices in one planned sitting. You keep your evenings free from retyping forms by hand.",
     "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
@@ -26104,7 +25789,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small helpdesk team that wants routing on hardware it controls.",
    "confidence": "medium, based on the IBM Granite Switch 4.1.2 post and model card for the adapter scores, the bundled functions, and the Apache 2.0 license, with client demand and routing quality on client questions untested",
    "impacts": {
-    "Financial": "You sell one private helpdesk routing setup that runs on hardware the client controls. You pay no per call fee to a closed model provider for routing, screening, or citation checks. You test a price of $1,000 to $3,000 for one private helpdesk routing setup.",
+    "Financial": "You sell one private helpdesk routing setup that runs on hardware the client controls. You pay no per call fee to a closed model provider for routing, screening, or citation checks. You test a price of $600 to $1,500 for one private helpdesk routing setup.",
     "Social": "You show operations teams a router and guardrail running under their own roof. You build bridging ties with teams that need private internal search.",
     "Health": "You let one checkpoint screen and route questions instead of hand sorting tickets all day. You keep internal documents off closed provider servers and protect your evenings.",
     "Moral": "You put Apache 2.0 weights to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
@@ -26641,13 +26326,13 @@
    "title": "Run Prelude v0.1 chat in 35 languages on your own machine and sell private multilingual help",
    "decision": "Exploit",
    "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "The OpenEuroLLM consortium released Prelude v0.1, the 9B chat version this board was waiting for, under Apache 2.0. It answers in 35 languages, 34 non-English European languages plus English, with a 262,144 token context and think and no-think modes. The consortium publishes the Phase 1 and Phase 2 fine-tuning datasets, materialization and merge scripts, and the executed training configs, so you can inspect and redo the chat training. The base pretraining data release still does not prove an exact end to end rebuild, so Prelude v0.1 sits at 6/7 open weights today, a subset of open source, and not 7/7 fully open source. Apertus 8B Instruct stays the fully open 7/7 pick for general chat. Prelude earns its place where a client needs European language coverage Apertus does not match. About 18 GB of weights means a 24 GB GPU or a 32 GB class workstation, less with quantization. You run it on your own machine and sell setup and support to clients who cannot send documents to a closed API. Your customer type is small exporters, hotels, and online sellers who work in many languages. Their recurring pain is plain: staff lose hours answering the same questions from documents they cannot upload to a cloud service. You reach them through Upwork and niche seller communities, with no enterprise sales cycle. You test a price of $750 for setup plus $150 a month for support, and you charge only after a paid pilot proves quality on their real work.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small exporters, hotels, and online sellers who work in many languages through Upwork and niche seller communities.",
    "confidence": "medium, based on the OpenEuroLLM Prelude v0.1 model card",
    "impacts": {
-    "Financial": "You sell private multilingual setup and support from a model you run yourself. You keep the margin a closed API would take per token.",
+    "Financial": "You sell private multilingual setup and support from a model you run yourself. You keep the margin a closed API would take per token. You test a price of $750 for setup plus $150 a month for support.",
     "Social": "You serve clients in their own language without sending their documents out. You build a bridging tie to European language communities near you.",
     "Health": "You run the model on your schedule instead of chasing API outages and price changes. You keep calmer weeks while clients get answers.",
     "Moral": "You use a model whose chat training data and scripts anyone can inspect. You defend creating, using, and distributing open source AI in 35 languages."
@@ -26749,7 +26434,7 @@
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
    "confidence": "high, based on the Granite Docling V2 model card for the Apache 2.0 license, structured output, memory floor, and runtimes",
    "impacts": {
-    "Financial": "You sell private conversion batches and support, and the buyer pays no per page model fee. You keep the pipeline skill and the customer relationship for the next archive.",
+    "Financial": "You sell private conversion batches and support, and the buyer pays no per page model fee. You keep the pipeline skill and the customer relationship for the next archive. You test a price of $400 for a pilot batch plus $150 a month for recurring conversion.",
     "Social": "You join builders who run document models on their own hardware. You build a bridging tie to back offices that share what a clean table export saves them.",
     "Health": "You keep clinic and counsel documents on local hardware instead of a hosted service. You finish a conversion batch in one sitting and keep your evening free.",
     "Moral": "You defend using and distributing AI you can inspect where it reads private records. You stand for a buyer who can read the code that parses their files."
@@ -26856,7 +26541,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among solo professionals and small offices through local outreach and Upwork.",
    "confidence": "high, based on the MiniCPM5-15B-A2.5B model card on huggingface.co for the Apache 2.0 license, the partial data release, and the on-device speed test",
    "impacts": {
-    "Financial": "You earn setup and support fees from firms that will not send data to a cloud API. You keep the margin because the model runs on hardware the client owns.",
+    "Financial": "You earn setup and support fees from firms that will not send data to a cloud API. You keep the margin because the model runs on hardware the client owns. You test a price of $600 for setup plus $125 a month for support.",
     "Social": "You build a bridging tie to local firms that need private automation. You join the builders shipping agents that run on the device.",
     "Health": "You keep client data on the device and off your own servers. You sleep without holding another firm records overnight.",
     "Moral": "You defend using and distributing open weights anyone can inspect and run. You show a private agent beats a rented one for small firms."
@@ -26968,7 +26653,7 @@
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small retailers and online sellers through Upwork and local retailer outreach.",
    "confidence": "high, based on the NVIDIA Kumo model comparison docs on docs.nvidia.com for the Apache 2.0 weights licenses, the row requirements, and the no-training design",
    "impacts": {
-    "Financial": "You earn forecasting fees from firms that keep sales and sensor data in house. You keep the margin because the models run on hardware you already own.",
+    "Financial": "You earn forecasting fees from firms that keep sales and sensor data in house. You keep the margin because the models run on hardware you already own. You test a price of $500 for the first forecast plus $200 a month for refreshes.",
     "Social": "You build a bridging tie to local firms with tables nobody analyzes. You join the builders putting open weights to paid work.",
     "Health": "You keep client tables on your own machine and off cloud dashboards. You finish one forecast in one sitting instead of building a training pipeline.",
     "Moral": "You defend using open weights anyone can download and inspect. You show small firms gain from models they control."
@@ -28518,7 +28203,7 @@
   {
    "title": "Index one paper and patent collection with SPECTER3-base and sell private literature search a research team owns",
    "decision": "Exploit",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "Ai2 released SPECTER3 in December 2026, four embedding models for scientific papers and patents, with training datasets, evaluation code, and results. SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, fine-tuned from an existing open embedder, so it is open weights with data and code for the fine-tuning stage, not a fully rebuildable open source model. The card licenses it under Apache 2.0 and also says it is intended for research and educational use under Ai2 Responsible Use Guidelines, so you read those guidelines before you charge a client. Ai2 scores base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation. You embed a client collection once on the client machine, add task instructions per query type, and hand over the index and weights so nothing leaves the building. Your customer type is small research teams, patent consultants, and R and D firms. Their recurring pain is plain: private paper and patent collections are slow to search and cannot go to public tools. You reach them through niche research communities and Upwork, with no enterprise sales cycle. You test a price of $750 to $2,500 for indexing and setup, and you charge only after a paid pilot proves quality on their real work.",
    "url": "https://huggingface.co/allenai/specter3-base",
    "evidence": {
@@ -33127,7 +32812,7 @@
     "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
     "label": "Fireworks free training post"
    },
-   "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+   "url": "https://app.fireworks.ai/dashboard/fine-tuning/create",
    "links": [
     {
      "label": "GLM-5.3-Flash model card",
@@ -33536,7 +33221,7 @@
    "title": "Do not build a paid Japanese audiobook product on LongTail-TTS noncommercial weights",
    "decision": "Ignore",
    "date": "2026-12-24",
-   "capital": "Financial, Social bridging, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Sakana AI published LongTail-TTS, a Japanese text-to-speech model built on Qwen3-TTS 1.7B that pronounces rare and literary kanji words from plain text without ruby annotations, with one built-in voice and 24 kHz mono output. Rare-kanji pronunciation is exactly the pain Japanese audiobook and reading-app builders pay to fix, and the MIT-licensed codebase invites a wrong assumption. The card states the Sakana AI LongTail-TTS Non-Commercial License applies to the model weights, and that using the MIT codebase does not grant any commercial rights to the model weights, speaker assets, derivative models, or generated audio. A paid product or paid audio batches need a separate Sakana license first. You spend your build time on a voice model whose license lets you charge. This is open weights, a subset of open source, not fully open source, because the weights and generated audio carry a noncommercial license.",
    "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid product on LongTail-TTS, because the noncommercial license covers the weights and the generated audio.",
