@@ -29573,6 +29573,204 @@
      "source_name": "analyst judgment from the Pleias-OCR model card"
     }
    ]
+  },
+  {
+   "title": "Sell one supervised browser and file workflow pilot on Agent-Venus-35BA3B",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Ant Group inclusionAI published Agent-Venus-35BA3B weights under Apache 2.0. The multimodal model holds 35 billion total parameters with 3 billion active, builds on Qwen4-35B-A3B, and works with tools, files, browsers, and desktop applications. The maker reports a mean score of 64.3 across 20 capability benchmarks against 57.3 for its base, an OSWorld score of 83.1, and a behavioral safety score of 81.6, all in its own harness. The quick start serves BF16 weights with vLLM on one GPU at a 256K context window, so you rent an 80 GB class GPU for a pilot instead of buying one, and you review the repository Python code before you enable trust-remote-code. The card states no training data release, so this is open weights, a subset of open source, not fully open source. You name only the 35B model in a quote, because the larger Agent-Venus-125BA6B sibling carries the Qwen Community License 1.0 instead of Apache 2.0. Your customer type is a small operations team or agency that loses staff hours each week on portal, spreadsheet, and file work with no API, and that will not send that work to a hosted agent. You reach them through local business outreach and agency referrals. You sell supervision, not autonomy: a human watches each run, checks each result, and stops the agent, and you never give it credentials or payment details. You test a price of $1,500 to $4,000 for one supervised workflow pilot on the client own cases, then $500 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small operations team or agency for a supervised Agent-Venus-35BA3B workflow pilot.",
+   "confidence": "medium, based on the Agent-Venus-35BA3B model card for license, size, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one supervised workflow pilot. You earn $500 a month when the client keeps support.",
+    "Social": "You build bridging ties with small operations teams and agencies. You become the person who automates portal work without sending it to a hosted agent.",
+    "Health": "You run pilots in planned sittings on a rented GPU. You keep client files off hosted agent services.",
+    "Moral": "You run open weights under Apache 2.0 and name the rebuild limit plainly. You defend supervised local agents over closed hosted ones."
+   },
+   "sourced_from": "Agent-Venus-35BA3B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+    "label": "Agent-Venus-35BA3B model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your supervised pilot completes one named portal and file workflow, and one operations team pays for it.",
+    "Maker scores do not hold on client portals, checking eats the hours saved, and no team pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a supervised run on client cases supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small operations team or agency with weekly portal and file work it will not send to a hosted agent.",
+     "test": "Offer one supervised pilot to five operations leads and count paid replies, not compliments.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your rented GPU run completes one client workflow under supervision",
+    "One client pays for a pilot",
+    "An independent evaluation of Agent-Venus-35BA3B appears"
+   ],
+   "reroute_if": "Your pilot passes client checks and one client pays: stay Exploit and sell pilots. Checking eats the time saved or no client pays: move to Ignore until a stronger Apache 2.0 agent lands.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Agent-Venus-35BA3B is a 35B total, 3B active multimodal model from Ant Group inclusionAI, built on Qwen4-35B-A3B, with Apache 2.0 weights."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports a mean of 64.3 across 20 capability benchmarks against 57.3 for the base, an OSWorld score of 83.1, and a behavioral safety score of 81.6."
+    },
+    {
+     "type": "fact",
+     "text": "The quick start serves BF16 weights with vLLM on one GPU at a 256K context window, and the card tells you to review repository Python code before enabling trust-remote-code."
+    },
+    {
+     "type": "fact",
+     "text": "The larger Agent-Venus-125BA6B sibling carries the Qwen Community License 1.0, not Apache 2.0."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small operations team or agency with weekly portal and file work it will not send to a hosted agent."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small operations team or agency for a supervised Agent-Venus-35BA3B workflow pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Agent-Venus-35BA3B is a 35B total, 3B active multimodal model from Ant Group inclusionAI, built on Qwen4-35B-A3B, with Apache 2.0 weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Agent-Venus-35BA3B model card"
+    },
+    {
+     "claim": "The maker reports a mean of 64.3 across 20 capability benchmarks against 57.3 for the base, an OSWorld score of 83.1, and a behavioral safety score of 81.6.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Agent-Venus-35BA3B model card"
+    },
+    {
+     "claim": "The quick start serves BF16 weights with vLLM on one GPU at a 256K context window, and the card tells you to review repository Python code before enabling trust-remote-code.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Agent-Venus-35BA3B model card"
+    },
+    {
+     "claim": "The larger Agent-Venus-125BA6B sibling carries the Qwen Community License 1.0, not Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Agent-Venus-125BA6B model card"
+    },
+    {
+     "claim": "You can reach one small operations team or agency with weekly portal and file work it will not send to a hosted agent.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small operations team or agency for a supervised Agent-Venus-35BA3B workflow pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Agent-Venus-35BA3B model card"
+    }
+   ],
+   "featured": false
+  },
+  {
+   "title": "Do not sell animation batches made with ActionMeshV2 noncommercial weights",
+   "decision": "Ignore",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Meta published ActionMeshV2 weights on December 22, 2026. The model animates a 3D mesh or 3D Gaussians so the asset follows the motion of a video, and it needs an NVIDIA GPU, with a low memory flag for smaller cards. The weights sit under the FAIR Noncommercial Research License v1, which bars use of the materials or any outputs or results in connection with any commercial uses. You therefore cannot charge an indie game or animation studio for animation batches made with it, including the animated files it writes. You may run it for your own noncommercial research, and you name the license limit plainly when a studio asks. A paid offer needs an animation model whose license permits selling, which you verify before you quote.",
+   "likelihood": "Almost certain (about 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs.",
+   "confidence": "high, based on the ActionMeshV2 model card and its FAIR Noncommercial Research License text",
+   "impacts": {
+    "Financial": "You keep your build budget for an animation model you can lawfully sell. You avoid a rewrite after a studio signs.",
+    "Social": "You give indie studios a straight license answer before they plan around the model. You build bridging ties with game and animation teams.",
+    "Health": "You skip a rushed build on terms that block selling. You keep your schedule for work a client can pay for.",
+    "Moral": "You honor the maker noncommercial limit in plain words. You defend honest labeling of what research weights permit."
+   },
+   "sourced_from": "ActionMeshV2 model card and license, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/facebook/ActionMeshV2",
+    "label": "ActionMeshV2 model card"
+   },
+   "url": "https://huggingface.co/facebook/ActionMeshV2",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "You skip the paid build and keep ActionMeshV2 use inside noncommercial research.",
+    "Meta later releases commercial terms and a paid animation offer becomes lawful."
+   ],
+   "diagnostic_evidence": "A Meta page offering commercial terms supports the second hypothesis. The current FAIR license text supports the first.",
+   "assumptions": [
+    {
+     "text": "Meta has not published separate commercial terms for ActionMeshV2.",
+     "test": "Check the ActionMeshV2 license file for commercial terms before you quote any studio.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Meta publishes commercial terms for ActionMeshV2",
+    "A studio asks you for a paid animation batch",
+    "A sellable open animation model reaches similar quality"
+   ],
+   "reroute_if": "Meta publishes commercial terms you can meet: move to Exploit and price one checked animation batch. Terms stay noncommercial: stay Ignore for paid work.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Meta published ActionMeshV2 weights on December 22, 2026, and the model animates a 3D mesh or 3D Gaussians to follow video motion on an NVIDIA GPU."
+    },
+    {
+     "type": "fact",
+     "text": "The FAIR Noncommercial Research License v1 bars use of the materials or any outputs or results in connection with any commercial uses."
+    },
+    {
+     "type": "assumption",
+     "text": "Meta has not published separate commercial terms for ActionMeshV2."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (about 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Meta published ActionMeshV2 weights on December 22, 2026, and the model animates a 3D mesh or 3D Gaussians to follow video motion on an NVIDIA GPU.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ActionMeshV2 model card"
+    },
+    {
+     "claim": "The FAIR Noncommercial Research License v1 bars use of the materials or any outputs or results in connection with any commercial uses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ActionMeshV2 LICENSE.txt, FAIR Noncommercial Research License v1"
+    },
+    {
+     "claim": "Meta has not published separate commercial terms for ActionMeshV2.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (about 95%) you can complete the Ignore step today by skipping paid ActionMeshV2 animation work, because the FAIR license bars commercial use of the materials and their outputs.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ActionMeshV2 license text"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
