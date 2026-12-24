@@ -448,6 +448,204 @@
   {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "warning",
+   "title": "Do not sell a client deployment on UniMerge-Qwen3.5-9B until two merged checkpoints declare a license",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "inclusionAI published UniMerge-Qwen3.5-9B-General-10in1 on December 23, 2026. The checkpoint merges ten Qwen3.5-9B specialists covering coding, OCR, GUI grounding, structured output, and reasoning into one BF16 model of 19.31 GB. One local model for document and screen work is a clean pitch to a small operations team. The license chain has a hole: the card releases the merge under Apache-2.0 subject to the upstream licenses of the merged checkpoints, and the card itself notes that inclusionAI/ZoomGain-9B and ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200 do not declare an explicit checkpoint license tag upstream. A paid deployment would rest partly on weights with no declared license. You wait for those declarations, or you sell the same workflow on the Apache-2.0 Qwen3.5-9B base. This is open weights, a subset of open source, not fully open source, because no training data or rebuild recipe ships with the merged weights.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid client deployment on UniMerge-Qwen3.5-9B-General-10in1 until every merged checkpoint declares its license.",
+   "confidence": "high, based on the UniMerge-Qwen3.5-9B-General-10in1 model card license section",
+   "impacts": {
+    "Financial": "You keep a client sale on weights with a clean license chain. You avoid rebuilding a paid deployment if an upstream owner objects.",
+    "Social": "You give operations teams a straight answer about which checkpoints carry declared licenses. You build bridging ties with buyers who check terms before they pay.",
+    "Health": "You skip a 24 GB GPU deployment you might have to tear down. You keep your support hours for work that stays sold.",
+    "Moral": "You defend honest labeling of merged weights and their upstream terms. You exercise open weights rights only where the maker granted them."
+   },
+   "sourced_from": "UniMerge-Qwen3.5-9B-General-10in1 model card, inclusionAI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-General-10in1",
+    "label": "UniMerge-Qwen3.5-9B model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-9B-General-10in1",
+   "hypotheses": [
+    "You skip the paid deployment and sell the workflow on a cleanly licensed base model.",
+    "inclusionAI or the upstream owners declare licenses for both checkpoints, and the merge becomes sellable."
+   ],
+   "diagnostic_evidence": "Declared license tags on both upstream checkpoints support the second hypothesis. Continued silence supports the first.",
+   "assumptions": [
+    {
+     "text": "Neither undeclared upstream checkpoint has a license declaration elsewhere that a buyer can rely on today.",
+     "test": "Check both upstream model cards each month for a declared license.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "inclusionAI/ZoomGain-9B declares a checkpoint license",
+    "ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200 declares a checkpoint license",
+    "inclusionAI republishes the merge with a complete license chain"
+   ],
+   "reroute_if": "Both upstream checkpoints declare licenses that permit paid deployment: move to Ensure and test one document workflow pilot. Declarations stay missing: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "inclusionAI published UniMerge-Qwen3.5-9B-General-10in1 on December 23, 2026, merging ten Qwen3.5-9B specialists into one BF16 checkpoint of 19.31 GB."
+    },
+    {
+     "type": "fact",
+     "text": "The card releases the merge under Apache-2.0 subject to the respective upstream licenses of the merged community checkpoints."
+    },
+    {
+     "type": "fact",
+     "text": "The card notes that inclusionAI/ZoomGain-9B and ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200 do not declare an explicit checkpoint license tag upstream."
+    },
+    {
+     "type": "assumption",
+     "text": "Neither undeclared upstream checkpoint has a license declaration elsewhere that a buyer can rely on today."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid client deployment on UniMerge-Qwen3.5-9B-General-10in1 until every merged checkpoint declares its license."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "inclusionAI published UniMerge-Qwen3.5-9B-General-10in1 on December 23, 2026, merging ten Qwen3.5-9B specialists into one BF16 checkpoint of 19.31 GB.",
+     "source": "A",
+     "information": "1",
+     "source_name": "UniMerge-Qwen3.5-9B model card"
+    },
+    {
+     "claim": "The card releases the merge under Apache-2.0 subject to the respective upstream licenses of the merged community checkpoints.",
+     "source": "A",
+     "information": "1",
+     "source_name": "UniMerge-Qwen3.5-9B model card license section"
+    },
+    {
+     "claim": "The card notes that inclusionAI/ZoomGain-9B and ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200 do not declare an explicit checkpoint license tag upstream.",
+     "source": "A",
+     "information": "1",
+     "source_name": "UniMerge-Qwen3.5-9B model card license section"
+    },
+    {
+     "claim": "Neither undeclared upstream checkpoint has a license declaration elsewhere that a buyer can rely on today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid client deployment on UniMerge-Qwen3.5-9B-General-10in1 until every merged checkpoint declares its license.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the UniMerge-Qwen3.5-9B model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "warning",
+   "title": "Do not sell video point tracking batches on CoWTracker2 noncommercial weights",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Meta FAIR published CoWTracker2 on December 23, 2026. The model tracks query points through a video at sub-pixel positions and predicts visibility, confidence, and whether each point moved in the 3D world. The weights file is 3.9 GB in float32, the code runs on a CUDA GPU, and tracking a 100-frame video uses about 20 GB of GPU memory. Video editors and sports or retail analysts pay for tracked points, so the offer writes itself. The license blocks it: the model card releases CoWTracker2 under the FAIR Noncommercial Research License. You keep paid tracking work on a model whose license lets you charge, and you use CoWTracker2 only for research the license permits. This is open weights, a subset of open source, not fully open source, because the release ships weights and code without the training data and recipe to rebuild the model.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid video tracking offer on CoWTracker2, because the FAIR Noncommercial Research License governs the weights.",
+   "confidence": "high, based on the CoWTracker2 model card license section",
+   "impacts": {
+    "Financial": "You keep your build budget for a tracking model you can lawfully charge for. You avoid a forced rebuild after a client signs.",
+    "Social": "You give video editors a straight license answer before they plan a paid workflow around the model. You build bridging ties with teams that value honest terms.",
+    "Health": "You skip renting a 20 GB GPU for work the license bars you from selling. You keep your schedule for jobs a client can pay for.",
+    "Moral": "You honor the maker license limit in plain words. You defend honest labeling of what noncommercial weights permit."
+   },
+   "sourced_from": "CoWTracker2 model card, Meta FAIR",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/facebook/cowtracker2",
+    "label": "CoWTracker2 model card"
+   },
+   "url": "https://huggingface.co/facebook/cowtracker2",
+   "hypotheses": [
+    "You skip the paid build and keep your budget for a commercially licensed tracking model.",
+    "Meta FAIR grants you a commercial license on terms a small builder can pay, and the offer becomes buildable."
+   ],
+   "diagnostic_evidence": "A published commercial license or a written Meta FAIR offer supports the second hypothesis. Silence or research-only terms support the first.",
+   "assumptions": [
+    {
+     "text": "No small-builder commercial license for CoWTracker2 is on offer today.",
+     "test": "Check the model card license section each month for a commercial route.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Meta FAIR publishes a commercial license route",
+    "The model card license section changes",
+    "A commercially licensed point tracking model ships"
+   ],
+   "reroute_if": "Meta FAIR offers a commercial license a small builder can pay: move to Ensure and test the tracking offer. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Meta FAIR published CoWTracker2 on December 23, 2026, and the model tracks query points through a video with visibility, confidence, and 3D motion state."
+    },
+    {
+     "type": "fact",
+     "text": "The CoWTracker2 weights file is 3.9 GB in float32, and tracking a 100-frame video uses about 20 GB of GPU memory."
+    },
+    {
+     "type": "fact",
+     "text": "The model card releases CoWTracker2 under the FAIR Noncommercial Research License."
+    },
+    {
+     "type": "assumption",
+     "text": "No small-builder commercial license for CoWTracker2 is on offer today."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid video tracking offer on CoWTracker2, because the FAIR Noncommercial Research License governs the weights."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Meta FAIR published CoWTracker2 on December 23, 2026, and the model tracks query points through a video with visibility, confidence, and 3D motion state.",
+     "source": "A",
+     "information": "1",
+     "source_name": "CoWTracker2 model card"
+    },
+    {
+     "claim": "The CoWTracker2 weights file is 3.9 GB in float32, and tracking a 100-frame video uses about 20 GB of GPU memory.",
+     "source": "A",
+     "information": "1",
+     "source_name": "CoWTracker2 model card"
+    },
+    {
+     "claim": "The model card releases CoWTracker2 under the FAIR Noncommercial Research License.",
+     "source": "A",
+     "information": "1",
+     "source_name": "CoWTracker2 model card license section"
+    },
+    {
+     "claim": "No small-builder commercial license for CoWTracker2 is on offer today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid video tracking offer on CoWTracker2, because the FAIR Noncommercial Research License governs the weights.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the CoWTracker2 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [
     {
      "label": "Read the Mistral announcement",
