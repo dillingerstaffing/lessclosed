@@ -482,6 +482,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "move-cline-users-to-a-local-open-model-before-hosted-credits-end-january-15":"",
  "apply-by-january-8-for-a-berkman-klein-fellowship-up-to-75-000-residential-or-10-000-practitioner-track-with-a-public-open-output":"",
  "apply-on-a-rolling-basis-for-the-sequoia-open-source-fellowship-to-improve-one-fully-open-model":"",
  "apply-by-january-6-for-changemakers-support-if-you-already-lead-an-open-source-ai-initiative":"",

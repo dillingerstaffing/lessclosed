@@ -446,6 +446,204 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Sell one private four agent math problem set install with SmolSwarm-9B to one tutoring shop, human checked",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Hugging Face publishes SmolSwarm-9B, a 9B model fine tuned from Qwen3.5-9B to work as a teammate in a team of four agents that share a message board and check each other with code. The weights and code carry Apache 2.0, and the maker publishes the fine tuning data and recipe. You call it open weights, a subset of open source, not fully open source, because the Qwen3.5-9B base training data and recipe stay unpublished, so nobody can rebuild the base. The maker reports four agents at 76.0 percent on AoPS-400 competition math, against 67.7 percent for four base agents, and 85.2 percent on SmallMath-600, a set the maker did not train on. Every figure is the maker own run. All training data is competition math, and the maker did not evaluate chat, coding, or general assistant work after fine tuning, so you sell math only. Your customer type is a competition math tutoring or olympiad prep shop that drafts and checks hard problem sets every week and cannot send student work to a cloud service. You reach them through local tutoring groups, math communities, and Upwork. You run four agents on one machine the shop owns, you show a checked sample batch first, and a human tutor approves every solution before a student sees it. You test a price of $1,000 to $2,500 for one pilot install and checked sample batch, and the shop supplies the machine.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying tutoring shop for a SmolSwarm-9B install with a human checked sample batch.",
+   "confidence": "medium, based on the SmolSwarm-9B model card for license, size, training data, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $2,500 for one SmolSwarm-9B pilot install after a human checked sample batch wins the shop. You keep support fees when the shop adds a second problem set line.",
+    "Social": "You build bridging ties with competition math tutoring shops that check hard solutions by hand. You become the person who shows the checked batch before you quote.",
+    "Health": "You keep student work on a machine the shop controls during every run. You check batches in planned hours and keep your week free of student facing emergencies.",
+    "Moral": "You give the shop Apache 2.0 weights it can keep, run, and inspect. You name the math only training and the maker reported scores plainly before you quote."
+   },
+   "sourced_from": "SmolSwarm-9B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+    "label": "SmolSwarm-9B model card"
+   },
+   "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+   "hypotheses": [
+    "One tutoring shop pays for a SmolSwarm-9B install after a human checked sample batch beats its current drafting process.",
+    "Math only limits, machine cost, or a cheap hosted model eats the value, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a checked sample batch supports the first hypothesis. Sample errors a tutor rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one competition math tutoring shop that drafts hard problem sets weekly and will share sample problems for a checked batch.",
+     "test": "Offer one checked SmolSwarm-9B sample batch and install to five tutoring shops and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your checked sample batch passes tutor review on shop problems",
+    "One tutoring shop pays for an install",
+    "Hugging Face trains the recipe beyond competition math"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell installs. Tutors reject the checked solutions: move to Ignore until a stronger checkpoint lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Hugging Face publishes SmolSwarm-9B, a 9B fine tune of Qwen3.5-9B, under Apache 2.0 with fine tuning data and recipe published."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports four agents at 76.0 percent on AoPS-400 and 85.2 percent on SmallMath-600, in the maker own runs."
+    },
+    {
+     "type": "fact",
+     "text": "All SmolSwarm-9B training data is competition math, and the maker did not evaluate chat, coding, or general assistant work after fine tuning."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one competition math tutoring shop that drafts hard problem sets weekly and will share sample problems for a checked batch."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying tutoring shop for a SmolSwarm-9B install with a human checked sample batch."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Hugging Face publishes SmolSwarm-9B, a 9B fine tune of Qwen3.5-9B, under Apache 2.0 with fine tuning data and recipe published.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SmolSwarm-9B model card"
+    },
+    {
+     "claim": "The maker reports four agents at 76.0 percent on AoPS-400 and 85.2 percent on SmallMath-600, in the maker own runs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "SmolSwarm-9B model card"
+    },
+    {
+     "claim": "All SmolSwarm-9B training data is competition math, and the maker did not evaluate chat, coding, or general assistant work after fine tuning.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SmolSwarm-9B model card"
+    },
+    {
+     "claim": "You can reach one competition math tutoring shop that drafts hard problem sets weekly and will share sample problems for a checked batch.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying tutoring shop for a SmolSwarm-9B install with a human checked sample batch.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Sell one private media archive search install with WeMM-Embedding-Omni-9B to one small video shop",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Tencent publishes WeMM-Embedding-Omni, a family of embedding models that map text, images, visual documents, audio, and video into one shared vector space, so one text query can rank clips, stills, documents, and recordings together. The 9B checkpoint carries Apache 2.0 weights and Tencent code, with third party components keeping their own licenses. You call it open weights, a subset of open source, not fully open source, because the card publishes weights and code without the training data and recipe a full rebuild needs. The maker reports the 9B model at 64.7 overall on the 190 task MMEB-v3 suite and 70.4 on MVEB video with audio, all in maker own runs on full precision checkpoints. The card asks for a CUDA machine and pinned library versions, so you install on a GPU machine the client owns and you read the model code before you run it near client files. Your customer type is a small video production or podcast shop that hunts its own archive for a spoken line, a face, or a scene every week and cannot upload client footage to a cloud service. You reach them through local production groups, podcast communities, and Upwork. You index one sample folder first, you show the shop its own clips ranked by plain text queries, and you install only after the sample finds what the shop asked for. You test a price of $1,500 to $3,500 for one archive search install and sample index pilot.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small video or podcast shop for a WeMM-Embedding-Omni-9B archive search install.",
+   "confidence": "medium, based on the WeMM-Embedding-Omni-9B model card for license, inputs, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,500 for one WeMM-Embedding-Omni-9B archive search install after a sample index finds the clips the shop asked for. You keep support fees when the shop indexes a second archive.",
+    "Social": "You build bridging ties with small video and podcast shops that hunt their own archives by hand. You become the person who proves search on the shop own footage before you quote.",
+    "Health": "You keep client footage and recordings on a machine the shop controls during every index run. You check ranked results in planned hours and keep your week free of upload emergencies.",
+    "Moral": "You give the shop Apache 2.0 weights it can keep, run, and inspect. You name the maker reported scores and the pinned library limits plainly before you quote."
+   },
+   "sourced_from": "WeMM-Embedding-Omni-9B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B",
+    "label": "WeMM-Embedding-Omni-9B model card"
+   },
+   "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B",
+   "hypotheses": [
+    "One small video or podcast shop pays for a WeMM-Embedding-Omni-9B archive search install after a sample index finds its own clips by text query.",
+    "Archive size, GPU cost, or a cheap hosted search tool eats the value, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a sample index supports the first hypothesis. Sample misses or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small video or podcast shop that hunts its own archive weekly and will share a sample folder for indexing.",
+     "test": "Offer one sample archive index and install to five small video or podcast shops and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample index ranks the shop own clips correctly for plain text queries",
+    "One video or podcast shop pays for an install",
+    "Tencent publishes training data and a rebuild recipe"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell installs. Search misses on client footage: move to Ignore until a stronger checkpoint lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tencent publishes WeMM-Embedding-Omni-9B under Apache 2.0, mapping text, images, visual documents, audio, and video into one shared vector space."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports the 9B model at 64.7 overall on MMEB-v3 and 70.4 on MVEB, in maker own runs on full precision checkpoints."
+    },
+    {
+     "type": "fact",
+     "text": "The model card asks for a CUDA machine and pinned library versions, including Transformers 5.11.0."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small video or podcast shop that hunts its own archive weekly and will share a sample folder for indexing."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small video or podcast shop for a WeMM-Embedding-Omni-9B archive search install."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tencent publishes WeMM-Embedding-Omni-9B under Apache 2.0, mapping text, images, visual documents, audio, and video into one shared vector space.",
+     "source": "A",
+     "information": "1",
+     "source_name": "WeMM-Embedding-Omni-9B model card"
+    },
+    {
+     "claim": "The maker reports the 9B model at 64.7 overall on MMEB-v3 and 70.4 on MVEB, in maker own runs on full precision checkpoints.",
+     "source": "A",
+     "information": "2",
+     "source_name": "WeMM-Embedding-Omni-9B model card"
+    },
+    {
+     "claim": "The model card asks for a CUDA machine and pinned library versions, including Transformers 5.11.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "WeMM-Embedding-Omni-9B model card"
+    },
+    {
+     "claim": "You can reach one small video or podcast shop that hunts its own archive weekly and will share a sample folder for indexing.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small video or podcast shop for a WeMM-Embedding-Omni-9B archive search install.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment"
+    }
+   ]
+  },
+  {
    "title": "Sell one private turn taking install with ISSEN-EOT v1.2 to one language tutoring shop",
    "decision": "Exploit",
    "date": "2026-12-24",
@@ -2268,7 +2466,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "simulacra-inc published chibi-asr, a 27.7M parameter Japanese speech recognizer that writes kana reading and display text while the speaker talks. The browser int8 file is 30.0 MB and the int4 file is 18.0 MB, and the weights and code are under Apache 2.0. The card reports 12.1 percent mean character error rate on asr-ja-bench v1.1, so you sell checked drafts and live captions, not legal transcripts. Your customer type is a Japanese language school, tutoring app maker, or small office that cannot send voice recordings to a server. You embed the browser runtime in the client page, you show text while the speaker talks, and you charge one fixed pilot price. You reach them through Japanese language schools, tutoring app communities, and Upwork browser audio gigs. This is open weights, a subset of open source, not fully open source, because part of the training data is used under Japanese copyright law and is not redistributed, so you cannot rebuild it from released data alone.",
+   "why": "simulacra-inc published chibi-asr, a 27.7M parameter Japanese speech recognizer that writes kana reading and display text while the speaker talks. The browser int8 file is 30.0 MB and the int4 file is 18.0 MB, and the weights and code are under Apache 2.0. The card reports 12.1 percent mean character error rate on asr-ja-bench v1.1, so you sell checked drafts and live captions, not legal transcripts. Your customer type is a Japanese language school, tutoring app maker, or small office that cannot send voice recordings to a server. You embed the browser runtime in the client page, you show text while the speaker talks, and you charge one fixed pilot price. You reach them through Japanese language schools, tutoring app communities, and Upwork browser audio gigs. This is open weights, a subset of open source, not fully open source, because part of the training data is used under Japanese copyright law and is not redistributed, so you cannot rebuild it from released data alone. You test a price of $750 to $2,500 for one browser transcription pilot.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying browser transcription pilot on chibi-asr.",
    "confidence": "medium, based on the chibi-asr model card and its benchmark table",
    "impacts": {
@@ -2367,7 +2565,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "bgub published Pokka 1.0, a text to speech family with a 162 MB Pokka Mini bundle covering 15 languages and a 497 MB full bundle covering 25 languages, with 40 built-in studio voices and a Rust runtime for CPU, Metal, WebGPU, and browser WASM. The source code and model weights are released under Apache 2.0 to the extent of the rights held by the authors, and bundled voice presets carry attribution you keep in the product. The repo reports Pokka Mini at 39.7 times real time on a pure Rust CPU path, so one laptop install reads aloud with no cloud call and no per-character bill. Your customer type is a small app maker, accessibility feature owner, or local publisher who pays per character for cloud speech today or cannot send reader text out. You install Pokka Mini inside the client product, you pick a built-in voice, and you charge one fixed install price. You skip voice cloning unless the client gives written consent from the voice owner. You reach them through indie app maker communities, accessibility tool groups, and Fiverr read-aloud gigs. This is open weights, a subset of open source, not fully open source, because the repo ships training code but does not state that a rebuildable training dataset is released.",
+   "why": "bgub published Pokka 1.0, a text to speech family with a 162 MB Pokka Mini bundle covering 15 languages and a 497 MB full bundle covering 25 languages, with 40 built-in studio voices and a Rust runtime for CPU, Metal, WebGPU, and browser WASM. The source code and model weights are released under Apache 2.0 to the extent of the rights held by the authors, and bundled voice presets carry attribution you keep in the product. The repo reports Pokka Mini at 39.7 times real time on a pure Rust CPU path, so one laptop install reads aloud with no cloud call and no per-character bill. Your customer type is a small app maker, accessibility feature owner, or local publisher who pays per character for cloud speech today or cannot send reader text out. You install Pokka Mini inside the client product, you pick a built-in voice, and you charge one fixed install price. You skip voice cloning unless the client gives written consent from the voice owner. You reach them through indie app maker communities, accessibility tool groups, and Fiverr read-aloud gigs. This is open weights, a subset of open source, not fully open source, because the repo ships training code but does not state that a rebuildable training dataset is released. You test a price of $1,000 to $3,000 for one offline read-aloud install.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on Pokka Mini.",
    "confidence": "medium, based on the Pokka repository readme and license section",
    "impacts": {
@@ -2466,7 +2664,7 @@
    "title": "Sell one offline read-aloud install with BHOLE, a 13.7 MB English voice that runs on a CPU",
    "decision": "Exploit",
    "openness": "open weights",
-   "why": "N0t-Harshil published BHOLE, an English text to speech model in a 13.7 MB PyTorch file and a 26 MB ONNX folder, under Apache-2.0. It runs offline on an ordinary CPU with two fixed English voices at 24 kHz, and the card reports 34x real time with ONNX on four laptop CPU threads. Leaderboard maintainers ran the heart voice on 2,241 English sentences on December 23, 2026 and scored a low word error rate for a model under 10M parameters. Numbers, dates, acronyms, and rare names are its weak spot, so you sell plain read-aloud for menus, instructions, and app screens and you write tricky numbers out as words. Your customer type is an indie app maker, kiosk maker, or accessibility tool maker who pays per character for cloud speech today or cannot send text out. You install the ONNX model inside the client product, you fix pronunciation for the client vocabulary, and you hand over a voice that works with no network. You reach them through indie app and kiosk maker communities and Fiverr text to speech gigs. This is open weights, a subset of open source, not fully open source, because the card links code and training recipes but does not state that the generated training dataset itself is released.",
+   "why": "N0t-Harshil published BHOLE, an English text to speech model in a 13.7 MB PyTorch file and a 26 MB ONNX folder, under Apache-2.0. It runs offline on an ordinary CPU with two fixed English voices at 24 kHz, and the card reports 34x real time with ONNX on four laptop CPU threads. Leaderboard maintainers ran the heart voice on 2,241 English sentences on December 23, 2026 and scored a low word error rate for a model under 10M parameters. Numbers, dates, acronyms, and rare names are its weak spot, so you sell plain read-aloud for menus, instructions, and app screens and you write tricky numbers out as words. Your customer type is an indie app maker, kiosk maker, or accessibility tool maker who pays per character for cloud speech today or cannot send text out. You install the ONNX model inside the client product, you fix pronunciation for the client vocabulary, and you hand over a voice that works with no network. You reach them through indie app and kiosk maker communities and Fiverr text to speech gigs. This is open weights, a subset of open source, not fully open source, because the card links code and training recipes but does not state that the generated training dataset itself is released. You test a price of $750 to $2,000 for one offline read-aloud install.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on BHOLE.",
    "confidence": "medium, based on the BHOLE model card and the leaderboard result it reports",
    "impacts": {
@@ -2763,7 +2961,7 @@
    "title": "Sell one on-device photo triage pilot with Cerno-VL-0.8B and probabilities a human can check",
    "decision": "Exploit",
    "openness": "open weights",
-   "why": "apertixai published Cerno-VL-0.8B-v1.0 on December 23, 2026 under Apache-2.0, built on the Apache-2.0 Qwen3.5-0.8B base. The model takes up to four images plus typed multiple choice questions with 2 to 255 options and returns calibrated probabilities for every option in one pass, with no text generation. The on-device GGUF pair totals 526.3 MiB, so the check runs on a phone or laptop the client already owns. On the maker public vision suite of 12,210 requests it scores 95.3% accuracy on document key information extraction and 80.9% on CV-Bench, and only 62.8% on moderation, so you sell listing category, condition, and document type checks and you keep moderation out of the pitch. Your customer type is an indie marketplace, resale, or field service app maker who pays per hosted vision call today and sends low confidence photos to a human review queue. You wire the model into the app, you measure it on the client photo set, and you route every low probability answer to a person. You reach them through indie marketplace and resale app communities and Upwork vision integration gigs. This is open weights, a subset of open source, not fully open source, because the release ships weights and inference code without the training data and recipe to rebuild the model.",
+   "why": "apertixai published Cerno-VL-0.8B-v1.0 on December 23, 2026 under Apache-2.0, built on the Apache-2.0 Qwen3.5-0.8B base. The model takes up to four images plus typed multiple choice questions with 2 to 255 options and returns calibrated probabilities for every option in one pass, with no text generation. The on-device GGUF pair totals 526.3 MiB, so the check runs on a phone or laptop the client already owns. On the maker public vision suite of 12,210 requests it scores 95.3% accuracy on document key information extraction and 80.9% on CV-Bench, and only 62.8% on moderation, so you sell listing category, condition, and document type checks and you keep moderation out of the pitch. Your customer type is an indie marketplace, resale, or field service app maker who pays per hosted vision call today and sends low confidence photos to a human review queue. You wire the model into the app, you measure it on the client photo set, and you route every low probability answer to a person. You reach them through indie marketplace and resale app communities and Upwork vision integration gigs. This is open weights, a subset of open source, not fully open source, because the release ships weights and inference code without the training data and recipe to rebuild the model. You test a price of $1,500 to $4,000 for one measured photo triage pilot.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying photo triage pilot on Cerno-VL-0.8B-v1.0.",
    "confidence": "medium, based on the Cerno-VL-0.8B-v1.0 model card and its public suite results",
    "impacts": {
@@ -3895,7 +4093,7 @@
    "title": "Apply to CloudFerro Launch for up to 2,000 euros in evaluation usage to host one fully open model",
    "decision": "Exploit",
    "openness": "open source",
-   "why": "CloudFerro runs a Launch programme for startups with a defined workload, and CloudFerro welcomes AI startups alongside space and Earth observation teams. The Spark level gives up to 2,000 euros in free evaluation usage for one focused proof of concept, with Orbit up to 5,000 euros and Mission up to 10,000 euros for larger defined evaluations. Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up. You share your use case, you take a 30 minute fit call, and CloudFerro confirms admission, resources, and GPU availability before activation. No equity, no exclusivity, and no obligation to buy apply, and your IP stays yours. You spend the usage only on hosting or fine-tuning one fully open model anyone can download and rebuild, and you confirm the GPU instance types before you plan the run.",
+   "why": "CloudFerro runs a Launch programme for startups with a defined workload, and CloudFerro welcomes AI startups alongside space and Earth observation teams. The Spark level gives up to 2,000 euros in free evaluation usage for one focused proof of concept, with Orbit up to 5,000 euros and Mission up to 10,000 euros for larger defined evaluations. Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up. You share your use case, you take a 30 minute fit call, and CloudFerro confirms admission, resources, and GPU availability before activation. No equity, no exclusivity, and no obligation to buy apply, and your IP stays yours. You spend the usage only on hosting or fine-tuning one fully open model anyone can download and rebuild, and you confirm the GPU instance types before you plan the run. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: CloudFerro must admit your startup at the Spark level for one fully open model workload.",
    "confidence": "medium, based on the CloudFerro Launch programme page for levels, gates, and terms, with admission and GPU availability set by CloudFerro",
    "impacts": {
@@ -4463,7 +4661,7 @@
   {
    "title": "Oppose registration for covered model downloads (TRACE Act, H.R. 11301)",
    "decision": "Ensure",
-   "capital": "Moral, Financial, Social bonding",
+   "capital": "Financial, Social bonding, Health, Moral",
    "why": "Sponsors introduced the TRACE Act in Congress on December 9, 2026. Sponsors would need to reintroduce the bill in January 2027. If Congress enacts the bill, the Secretary of Commerce must require registration within one year. The bill covers foundation models, AI agents, and tools from a foreign entity of concern, or derived from that entity's foundation model. The bill covers a foundation model when the model meets a size test, a designation test, or a covered-use test. A platform would register you before you download a covered model. You would give the platform your name, your country, and your affiliation. You would also give an email address and a phone number, and the platform would check both. You would give payment information when payment applies. An individual who uploads a covered model would give a government ID. You read the bill review at osaidefense.org. You join the OSAIDefense forum. You contact your representative through osaidefense.org now and ask them to oppose the bill.",
    "url": "https://osaidefense.org/take-action/find-your-representatives/",
    "evidence": {
@@ -4747,7 +4945,7 @@
   {
    "title": "Do not start a business selling access to open models by the token",
    "decision": "Ignore",
-   "capital": "Financial, Health, Social bonding",
+   "capital": "Financial, Social bonding, Health, Moral",
    "why": "As of 2026-12-16, Public AI lists three Apertus 8B variants at $0.10 per million input tokens and $0.20 per million output tokens. You need buyers who will pay you for support or control, not only for token access. You pay the hardware bill even if those buyers never arrive. Selling tokens sells access, whether the model under it is 7/7 fully open source or 6/7 open weights, a subset of open source that you cannot rebuild. You price break-even tokens per GPU-hour at your real batch size, context length, and uptime before you buy hardware. You name the GPU, its hourly cost, your measured tokens per second, and the Apertus 8B precision you would serve. You buy hardware only when paid tokens per GPU-hour beat that hourly cost.",
    "url": "https://platform.publicai.co/models",
    "evidence": {
@@ -4858,7 +5056,7 @@
   {
    "title": "Check Molmo3 files before you repeat the fully-open claim",
    "decision": "Share",
-   "capital": "Moral, Social bonding, Financial",
+   "capital": "Financial, Social bonding, Health, Moral",
    "why": "Ai2 calls Molmo3 fully open on its model card. On December 11, 2026, you could download the weights. On December 11, 2026, you could not download the new training datasets. You could not download the training code either, and inference code does not let you train the model again. Ai2 licenses the weights under Apache 2.0 and says Ai2 intends the model for research and educational use under Ai2's Responsible Use Guidelines. Ai2 says Molmo3 was trained on third-party datasets that are subject to academic and non-commercial research use only. You also check the models and datasets Ai2 started from. Their licenses must allow the rebuild too. You read the Responsible Use Guidelines before you sell with Molmo3, because Ai2 states research intent and dataset limits beside the Apache 2.0 weights license. You send this check to anyone repeating the fully-open claim and ask them to show you the download links. Molmo3 weights are 6/7 open weights today, a subset of open source, and not 7/7 fully open source. You cannot rebuild it until Ai2 publishes the training data and training code with licenses that allow the rebuild.",
    "url": "https://huggingface.co/allenai/Molmo3-8B",
    "evidence": {
@@ -5354,7 +5552,7 @@
   {
    "title": "Send this UNICEF Venture Fund call to an open source AI startup in a programme country",
    "decision": "Share",
-   "capital": "Social bridging, Health, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The UNICEF Venture Fund offers up to US$100K in equity-free funding for early-stage, ready-to-deploy for-profit startups that improve the lives of children with AI, machine learning, or blockchain. The startup must register in a UNICEF programme country, show a working prototype, and commit to open source licensing and practices. Applications go in English by January 31, 2027 at 11:59 PM CET. You pick one startup that fits those rules and you send this call to that startup. You pick a startup that ships fully open source AI at 7/7, rebuildable by the people who use it. You send it only to a startup that will release its model weights, training data, and training code so anyone can rebuild the model.",
    "url": "https://form.jotform.com/263164435118354",
    "evidence": {
@@ -5458,7 +5656,7 @@
   {
    "title": "Comment on draft 1 of the Open Source AI Bill of Rights before draft 2",
    "decision": "Ensure",
-   "capital": "Moral, Social bridging",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "OSAIDefense posted draft 1 of Toward an Open Source AI Bill of Rights for comment in its forum. The post asks you for a counterexample to a test. The post also asks you for a way a non-compliant release could still pass a test. You cite the article and question by number in your reply. The draft covers releases only, and it leaves legislation out of scope. OSAIDefense will revise the draft after discussion. OSAIDefense will post draft 2 with a list of what changed and why. You ask for one test that protects creating, using, and distributing fully open source AI at 7/7, rebuildable by the people who use it. You read the draft in the forum. You post your strongest counterexample or objection there today.",
    "url": "https://forum.osaidefense.org/posts/g6THZWh32yjWcLeZo/toward-an-open-source-ai-bill-of-rights",
    "evidence": {
@@ -5818,7 +6016,7 @@
   {
    "title": "Oppose the House AI Bill of Rights framework",
    "decision": "Ensure",
-   "capital": "Moral, Financial, Social bridging",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "House Democrats released an AI Bill of Rights framework on December 16, 2026. The framework never mentions open source or open weights, so a follow-on bill could treat publishing a model as deploying it. Pre-deployment review and shutdown duties fit lab APIs, not downloadable weights. Token fees plus notice and human-review duties could land on small hosts and solo developers, with no thresholds or safe harbor stated. You call your representative and ask for an open source carve-out before any bill text hardens.",
    "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/",
    "evidence": {
@@ -6239,7 +6437,7 @@
   {
    "title": "Submit your real open source AI story so lawmakers hear a named use",
    "decision": "Share",
-   "capital": "Moral, Social bridging",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "OSAIDefense asks people to submit a story about how access to AI tools affects their work, business, or community. OSAIDefense says real experiences persuade lawmakers, nothing is published without your approval of the final text, and you can stay anonymous. You name the fully open source 7/7 model you actually use, the concrete work it enables, and what losing download access would cost you. You submit your story through osaidefense.org, and you send this card to one other builder with a story to tell.",
    "url": "https://osaidefense.org/join/",
    "evidence": {
@@ -10619,7 +10817,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling. It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution in the same pass, and aligns a transcript you already hold. The training data and a rebuild recipe are not on the card, so this is open weights, a subset of open source, not fully open source. No fully open source speech model on this board matches the package at this size, and that is the plain reason for the pick. You run it on your own machine through Transformers, so client audio never leaves the building, and you sell private transcription with word timestamps to podcasters and media archives who cannot upload audio. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. You reach podcasters and media archives through local outreach and Upwork. You test a price of $60 to $120 for one hour of audio, checked by you before delivery.",
+   "why": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling. It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution in the same pass, and aligns a transcript you already hold. The training data and a rebuild recipe are not on the card, so this is open weights, a subset of open source, not fully open source. No fully open source speech model on this board matches the package at this size, and that is the plain reason for the pick. You run it on your own machine through Transformers, so client audio never leaves the building, and you sell private transcription with word timestamps to podcasters and media archives who cannot upload audio. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. You reach podcasters and media archives through local outreach and Upwork. You test a price of $60 to $120 for one hour of audio, checked by you before delivery. You test a price of $500 to $2,500 for one private transcript archive batch setup, then $60 to $120 for one hour of checked audio.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or media archive owner for a private transcript batch.",
    "confidence": "high, based on the Cohere Transcribe 2 model card for the Apache 2.0 license, 14 languages, word timestamps, and the Nano sibling",
    "impacts": {
@@ -12302,7 +12500,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is a competition math tutoring center or tutor who already charges for checked sessions. You reach them through local tutoring groups and math communities. You test a price of $40 to $80 for one checked tutoring session.",
+   "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is a competition math tutoring center or tutor who already charges for checked sessions. You reach them through local tutoring groups and math communities. You test a price of $40 to $80 for one checked tutoring session. You test a price of $500 to $2,000 for one private tutoring setup, then $40 to $80 for one checked tutoring session.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
    "confidence": "high, based on the Jiwawa1.2-3B model card for the Apache 2.0 license, the single GPU serving path, the open recipe parts, and the reported math scores",
    "impacts": {
@@ -16603,7 +16801,7 @@
    "title": "Send Cloudflare Infire to an inference builder who will benchmark one fully open model on it in public",
    "decision": "Share",
    "date": "2026-12-17",
-   "capital": "Social bridging, Health, Moral",
+   "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Cloudflare open sourced Infire, its Rust inference engine, under the Apache License 2.0. Cloudflare calls Infire a research reference implementation, not production ready, and says it does not plan to use Infire for new model deployments. Infire supports disaggregated prefill and decode, and that mode has no application layer authentication, so a builder keeps those servers on a private network. You send Infire to one inference builder you know. That builder can publish a benchmark or a small model support patch and earn standing for work anyone can inspect and reuse. The builder benchmarks one named fully open model on Infire and publishes the results and any model support patch.",
    "likelihood": "Even chance (about 50%) you can complete the Share step today by naming one inference builder and sending Infire to that builder this week.",
@@ -16815,11 +17013,11 @@
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Health, Moral",
-   "why": "The llama.cpp project published v1.2.0 in December 2026. The release adds service mode to llama-server. Service mode gives llama-server a local socket control endpoint and llama service commands. You run one always-on model service on a client machine. You start, stop, and check the service with the new commands. You load a fully open source model the client can rebuild and keep. You charge the client for the setup, the model choice, and the upkeep. The client keeps prompts and files on the client machine. You keep the service control socket local to that machine. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that want local inference without a cloud bill. You reach them through local business outreach. You test a price of $500 to $1,000 for one always-on setup they own.",
+   "why": "The llama.cpp project published v1.2.0 in December 2026. The release adds service mode to llama-server. Service mode gives llama-server a local socket control endpoint and llama service commands. You run one always-on model service on a client machine. You start, stop, and check the service with the new commands. You load Apertus, a fully open source 7/7 model the client can rebuild and keep. You charge the client for the setup, the model choice, and the upkeep. The client keeps prompts and files on the client machine. You keep the service control socket local to that machine. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that want local inference without a cloud bill. You reach them through local business outreach. You test a price of $500 to $1,000 for one always-on setup they own, plus $100 to $300 a month for upkeep.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who wants a model running on their own machine.",
    "confidence": "medium, based on the llama.cpp v1.2.0 release notes, with client demand untested",
    "impacts": {
-    "Financial": "You earn a setup fee and upkeep pay from a client. You reuse the setup for the next client. You test a price of $500 to $2,000 for setup plus $100 to $300 a month for upkeep.",
+    "Financial": "You earn a setup fee and upkeep pay from a client. You reuse the setup for the next client. You test a price of $500 to $1,000 for setup plus $100 to $300 a month for upkeep.",
     "Social": "You show the client the service on the client machine. You build a bonding tie and a referral can follow.",
     "Health": "You check the service with one status command. You keep your nights free.",
     "Moral": "You give the client a fully open source model the client can rebuild and keep."
@@ -18877,7 +19075,7 @@
    "decision": "Exploit",
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
-   "why": "OpenAgentCore is an open source implementation of managed agents under the MIT license. You define an agent once and run it in long sessions that call tools inside a sandbox of its own. The sessions run on your machines with your models, not in a vendor cloud. You install it on Linux with Docker, connect a model, create an agent, and send the first message. The tradeoff is youth: the project ships fast, so you pin one release and test session recovery before you charge a client. You sell managed agent setup to a small business that wants long agent sessions with its own data and its own model choice. You bundle it with one named fully open model as the only endpoint. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small development teams that want persistent agent sessions on machines they own. You reach them through developer communities and Upwork. You test a price of $600 to $1,500 for one install with one fully open model.",
+   "why": "OpenAgentCore is an open source implementation of managed agents under the MIT license. You define an agent once and run it in long sessions that call tools inside a sandbox of its own. The sessions run on your machines with your models, not in a vendor cloud. You install it on Linux with Docker, connect a model, create an agent, and send the first message. The tradeoff is youth: the project ships fast, so you pin one release and test session recovery before you charge a client. You sell managed agent setup to a small business that wants long agent sessions with its own data and its own model choice. You bundle it with Apertus, a fully open source 7/7 model, as the only endpoint, and you swap it only for another fully open model the client can rebuild. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small development teams that want persistent agent sessions on machines they own. You reach them through developer communities and Upwork. You test a price of $600 to $1,500 for one install with one fully open model.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business that wants long agent sessions on its own machines.",
    "confidence": "medium, based on the OpenAgentCore repository for the MIT license, sandbox sessions, and Docker install, with client demand still untested",
    "impacts": {
@@ -19203,7 +19401,7 @@
    "decision": "Exploit",
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
-   "why": "Helix AI is an open source workspace under AGPL-3.0. It runs local models and gives a team chat over its own documents, agents, coding help, and fine-tuning. It installs a model sized to the machine, and 16 GB of memory is recommended. It runs on macOS, Windows, and Linux, or on a team server with Docker. The tradeoff is copyleft: you read the AGPL network clause before you offer a modified hosted version. You sell install, knowledge base loading, and support to a firm that wants its documents at home. You install it with one named fully open model sized to the machine, and you sell fine-tuning and distribution of that model. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small firms with private documents they cannot upload. You reach them through local business outreach. You test a price of $500 to $1,200 for one private document workspace they own.",
+   "why": "Helix AI is an open source workspace under AGPL-3.0. It runs local models and gives a team chat over its own documents, agents, coding help, and fine-tuning. It installs a model sized to the machine, and 16 GB of memory is recommended. It runs on macOS, Windows, and Linux, or on a team server with Docker. The tradeoff is copyleft: you read the AGPL network clause before you offer a modified hosted version. You sell install, knowledge base loading, and support to a firm that wants its documents at home. You install it with Apertus, a fully open source 7/7 model sized to the machine, and you sell fine-tuning and distribution of that model. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small firms with private documents they cannot upload. You reach them through local business outreach. You test a price of $500 to $1,200 for one private document workspace they own.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law or accounting firm that wants its documents at home.",
    "confidence": "medium, based on the Helix AI repository for the AGPL-3.0 license, local model install, and Docker server path, with client demand still untested",
    "impacts": {
@@ -20203,7 +20401,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
-   "why": "Vultr runs an Open Source Credits Program for projects with 100 or more GitHub stars. You apply for cloud credits from $500 a year up to $30,000, and the credits are not cash. You spend them on builds, tests, demos, and project infrastructure for the open source AI code you maintain, on compute and GPUs you control. You keep your project portable and your releases public, so the credits buy runway without locking your stack to a hosted closed model. You apply only for a project that releases one fully open model, and you spend the credits hosting, training, or distributing those weights and a live demo of that model. The program starts at $500 a year and requires 100 or more GitHub stars. Higher tiers exist, and this card counts only the starting tier.",
+   "why": "Vultr runs an Open Source Credits Program for projects with 100 or more GitHub stars. You apply for cloud credits from $500 a year up to $30,000, and the credits are not cash. You spend them on builds, tests, demos, and project infrastructure for the open source AI code you maintain, on compute and GPUs you control. You keep your project portable and your releases public, so the credits buy runway without locking your stack to a hosted closed model. You apply only for a project that releases one fully open model, and you spend the credits hosting, training, or distributing those weights and a live demo of that model. The program starts at $500 a year and requires 100 or more GitHub stars. Higher tiers exist, and this card counts only the starting tier. The stated amount is not counted in the money totals, because the 100 star gate excludes a typical reader who has not met it yet.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
    "confidence": "high, based on the Vultr open source page for the star gate, the credit range, and the allowed uses",
    "impacts": {
@@ -20282,11 +20480,7 @@
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
     }
-   ],
-   "money": {
-    "kind": "credits",
-    "amount_usd": 500
-   }
+   ]
   },
   {
    "title": "Train one small task model from a client trace log with open source grad, then hand the client weights they own",
@@ -21577,7 +21771,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "QwenPaw-Data 2.0 is an open source data analysis system under the Apache-2.0 license. DataBridge keeps metric definitions and data lineage. Host runs controlled execution and preserves intermediate artifacts. Self-Judge reviews requirements, process, and evidence in a separate context, and the project states plainly that Self-Judge is not a guarantee of a correct conclusion. The local install runs without a login or user accounts, so client data stays on client machines. You point the system at a fully open model the client runs, and you validate report quality on the client own questions before you promise results. The headline benchmark scores used closed and open weights models, not a fully open model, so you test first and sell second. You charge for setup, metric definitions, and a first set of recurring reports with evidence attached. One named fully open model that the client runs is the center: you sell its deployment plus the reports that model produces. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that need audited reports they can recheck. You reach them through local business outreach. You test a price of $300 to $700 for one report setup on a model they run.",
+   "why": "QwenPaw-Data 2.0 is an open source data analysis system under the Apache-2.0 license. DataBridge keeps metric definitions and data lineage. Host runs controlled execution and preserves intermediate artifacts. Self-Judge reviews requirements, process, and evidence in a separate context, and the project states plainly that Self-Judge is not a guarantee of a correct conclusion. The local install runs without a login or user accounts, so client data stays on client machines. You point the system at a fully open model the client runs, and you validate report quality on the client own questions before you promise results. The headline benchmark scores used closed and open weights models, not a fully open model, so you test first and sell second. You charge for setup, metric definitions, and a first set of recurring reports with evidence attached. Apertus, a fully open source 7/7 model that the client runs, is the center: you sell its deployment plus the reports that model produces. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that need audited reports they can recheck. You reach them through local business outreach. You test a price of $300 to $700 for one report setup on a model they run.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who needs recurring reports they can recheck.",
    "confidence": "medium, based on the QwenPaw-Data repository for the license, architecture, and local install, with report quality on a fully open model still unproven in public",
    "impacts": {
@@ -22139,7 +22333,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "Parakeet Inc. released Kanaria v1.0 for Japanese speech recognition. The weights, including the ONNX exports, carry the Apache License 2.0. Kanaria has about 262 million parameters and transcribes single utterances on CPU with no GPU. The card reports a CPU real-time factor of 0.016 with greedy decoding. The card names about 44,300 hours of public Japanese training speech. No training code or exact recipe is released, so Kanaria is open weights, not 7/7 rebuildable open source. You run Kanaria on a buyer machine, you transcribe Japanese recordings inside their walls, and you sell the private setup to a clinic, law office, or call center that cannot send recordings out. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is firms and podcasters holding Japanese audio they cannot upload. You reach them through Upwork. You test a price of $60 to $120 for one hour of checked Japanese transcription.",
+   "why": "Parakeet Inc. released Kanaria v1.0 for Japanese speech recognition. The weights, including the ONNX exports, carry the Apache License 2.0. Kanaria has about 262 million parameters and transcribes single utterances on CPU with no GPU. The card reports a CPU real-time factor of 0.016 with greedy decoding. The card names about 44,300 hours of public Japanese training speech. No training code or exact recipe is released, so Kanaria is open weights, not 7/7 rebuildable open source. You run Kanaria on a buyer machine, you transcribe Japanese recordings inside their walls, and you sell the private setup to a media archive, law office, or call center that cannot send recordings out. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is firms and podcasters holding Japanese audio they cannot upload. You reach them through Upwork. You test a price of $60 to $120 for one hour of checked Japanese transcription. You test a price of $500 to $2,000 for one private Japanese transcription setup, then $60 to $120 for one hour of checked transcription.",
    "url": "https://huggingface.co/Parakeet-Inc/kanaria",
    "evidence": {
     "primary": true,
@@ -23339,7 +23533,7 @@
    "title": "Comment by January 26 so UK chatbot duties keep downloaded open models and model repositories outside the new duties",
    "decision": "Ensure",
    "openness": "both",
-   "capital": "Moral, Financial, Social bridging",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The UK government opened a public consultation on December 8, 2026 on bringing AI chatbots into the Online Safety Act illegal content duties. Responses close January 26, 2027, and any individual or organisation may respond. The consultation says the proposed definition would not target a model a person downloads and runs locally without an internet connection. The same page says the government will keep its approach to offline chatbots under review. The consultation also says some code and model repositories that let users create, share, and download models already sit under the Act, including the illegal content duties. You respond online and ask for three lines in the final rules: downloaded models run locally stay outside chatbot duties, a repository that only hosts model files carries no chatbot duty for what a downloader later runs, and a small host serving an open model it did not train carries duties sized to a host, not to the model maker. The consultation names no open source exemption today, so your response asks the government to write the protection in, not to keep one that exists. You read and discuss this at osaidefense.org first through the tracker and forum links. You then send the comment to the body that takes it.",
    "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
    "evidence": {
@@ -23547,7 +23741,7 @@
    "title": "Comment by January 8 so EU guidance judges open model makers on safeguards they control, not downstream misuse",
    "decision": "Ensure",
    "openness": "both",
-   "capital": "Moral, Financial, Social bridging",
+   "capital": "Financial, Social bridging, Health, Moral",
    "why": "The European Commission opened a consultation on draft guidelines for two AI Act prohibitions that apply from December 2, 2026. Responses close January 8, 2027 at 22:00 CET, and the Commission seeks feedback from general-purpose AI model developers and the general public. The draft guidelines clarify provider and deployer responsibilities, scope, and appropriate mitigation measures. You send one response with one ask: judge an open model maker on safeguards reasonable for an open release, and place provider duties for a harmful modified system on the person who modifies and deploys that system. You do not ask the Commission to weaken either prohibition. You ask the guidance to name a duty an open releaser can actually meet after download. You read and discuss this at osaidefense.org first through the tracker and forum links. You then send the comment to the body that takes it.",
    "url": "https://ec.europa.eu/eusurvey/runner/2ff3b8cb-71d7-0e3e-eb6b-3337f31f3364",
    "evidence": {
@@ -24252,7 +24446,7 @@
    "openness": "both",
    "featured": true,
    "review": "Not yet reviewed",
-   "capital": "Moral, Financial, Social bonding",
+   "capital": "Financial, Social bonding, Health, Moral",
    "why": "The President signed Executive Order 14409 on June 2, 2026. Section 3 directs agencies to design a voluntary framework under which developers may give the government access to covered frontier models for up to 30 days before release to other trusted partners. Section 3(c) states that nothing in that section authorizes a mandatory governmental licensing, preclearance, or permitting requirement for the development, publication, release, or distribution of new AI models, including frontier models. Lawmakers will weigh new AI bills in 2027, and a voluntary framework can harden into a gate if nobody quotes the limit. You read the policy tracker at osaidefense.org. You join the OSAIDefense forum. You contact your representative through osaidefense.org and ask them to keep frontier review voluntary and to bar any federal license to publish open models.",
    "url": "https://osaidefense.org/take-action/find-your-representatives/#executive-order-14409",
    "evidence": {
@@ -24995,7 +25189,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Asimov Super Intelligence released Solo-1 under the Apache License 2.0 on December 17, 2026. The model holds 12.1 million parameters and removes noise and room echo, then masters loudness in one pass. The release ships ONNX, Core ML, and TFLite weights with Python, mobile, web, and desktop integration code. The release publishes no training data or training code to rebuild it, so this is open weights, not fully open source. You clean one client recording on your own machine, you let the client hear the before and after, and you sell the cleanup setup only after your own test passes. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is podcasters and voice note creators who pay for cleanup. You reach them through Fiverr and podcast communities. You test a price of $50 to $150 for one cleaned episode.",
+   "why": "Asimov Super Intelligence released Solo-1 under the Apache License 2.0 on December 17, 2026. The model holds 12.1 million parameters and removes noise and room echo, then masters loudness in one pass. The release ships ONNX, Core ML, and TFLite weights with Python, mobile, web, and desktop integration code. The release publishes no training data or training code to rebuild it, so this is open weights, not fully open source. You clean one client recording on your own machine, you let the client hear the before and after, and you sell the cleanup setup only after your own test passes. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is podcasters and voice note creators who pay for cleanup. You reach them through Fiverr and podcast communities. You test a price of $50 to $150 for one cleaned episode. You test a price of $300 to $1,200 for one private cleanup setup, then $50 to $150 for one cleaned episode.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or small podcast studio with noisy recordings.",
    "confidence": "medium, based on the Solo-1 model card for the license, the size, and the integration code, with client demand and cleanup quality on your recordings untested",
    "impacts": {
@@ -26430,7 +26624,7 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "IBM Granite Docling V2 2B converts a page image into structured markup with headings, lists, tables with merged and header cells, formulas, code, and pictures with captions, and the open Docling toolkit exports the result to Markdown, HTML, or JSON. The card releases it under Apache 2.0, and a 500M sibling covers smaller machines. The checkpoint needs about 6 GB in bfloat16 or about 4 GB as an 8 bit copy, and it runs in Transformers, vLLM, and MLX on Apple silicon. Training data for a rebuild is not on the card, so this is open weights plus an open toolkit, a subset of open source, not fully open source. A general fully open chat model loses table and layout structure that this specialist emits natively, and that is the plain reason for the pick. You sell private conversion of scanned PDFs, invoices, and forms to accountants, law offices, and clinics that cannot upload their archives. Your customer type is bookkeepers, accountants, and property managers. Their recurring pain is plain: staff retype scanned invoices, forms, and PDFs by hand every week. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $400 for a pilot batch plus $150 a month for recurring conversion, and you charge only after a paid pilot proves quality on their real work.",
+   "why": "IBM Granite Docling V2 2B converts a page image into structured markup with headings, lists, tables with merged and header cells, formulas, code, and pictures with captions, and the open Docling toolkit exports the result to Markdown, HTML, or JSON. The card releases it under Apache 2.0, and a 500M sibling covers smaller machines. The checkpoint needs about 6 GB in bfloat16 or about 4 GB as an 8 bit copy, and it runs in Transformers, vLLM, and MLX on Apple silicon. Training data for a rebuild is not on the card, so this is open weights plus an open toolkit, a subset of open source, not fully open source. A general fully open chat model loses table and layout structure that this specialist emits natively, and that is the plain reason for the pick. You sell private conversion of scanned PDFs, invoices, and forms to accountants and law offices that cannot upload their archives. Your customer type is bookkeepers, accountants, and property managers. Their recurring pain is plain: staff retype scanned invoices, forms, and PDFs by hand every week. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $400 for a pilot batch plus $150 a month for recurring conversion, and you charge only after a paid pilot proves quality on their real work.",
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
    "confidence": "high, based on the Granite Docling V2 model card for the Apache 2.0 license, structured output, memory floor, and runtimes",
    "impacts": {
@@ -27490,109 +27684,6 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the MinervaE model card"
-    }
-   ],
-   "scripts": {},
-   "featured": false
-  },
-  {
-   "title": "Move Cline users to a local open model before hosted credits end January 15",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "Cline joined Replit and closed new account sign-ups on December 16, 2026. Cline credits and ClinePass end on January 15, 2027, and sign-in, the dashboard, and desktop connectors stop the same day. Cline itself stays Apache 2.0 on GitHub, and the extension, CLI, and desktop app keep working with your own provider key or a local model. Cline now checks hardware, recommends open models that fit, and sets one up in one click with no account. The one click local setup is free, so you do not sell that step. You sell the work around it to a small team: you move their settings and rules, you pick a local open model that fits their hardware, and you test it on their real repo before January 15. The tradeoff is plain: the code is safe to build on, and the model bill and upkeep move to the customer, and that gap is the service. Your customer type is small teams already using Cline. Their recurring pain is plain: hosted credits and sign-in end January 15, 2027, so their coding workflow breaks unless they move. You reach them through the Cline community, Upwork, and direct team outreach, with no enterprise sales cycle. You test a price of $300 to $500 for a fixed fee migration, and you charge only after a paid pilot proves quality on their real work.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small teams already using Cline, because the free one click setup covers the basic move and you must sell the rules, model choice, and repo testing around it.",
-   "confidence": "medium, based on the Cline joining Replit page for dates and license, with team demand untested",
-   "impacts": {
-    "Financial": "You earn a fixed migration fee from each team you move. You sell support after the move on the local setup.",
-    "Social": "You publish your migration checklist for other teams to copy. You build a bridging tie to teams leaving hosted credits.",
-    "Health": "You finish the move in planned sessions before the deadline. You avoid a January scramble when credits stop.",
-    "Moral": "You defend open source by keeping a team's agent running on code and weights it controls. You show the local setup in the open."
-   },
-   "sourced_from": "Cline joining Replit page",
-   "evidence": {
-    "primary": true,
-    "url": "https://docs.cline.bot/joining-replit",
-    "label": "Cline page"
-   },
-   "url": "https://docs.cline.bot/joining-replit",
-   "links": [
-    {
-     "label": "Cline announcement",
-     "url": "https://cline.bot/announcement"
-    }
-   ],
-   "question_type": "warning",
-   "hypotheses": [
-    "A team pays you to move Cline to a local open model before January 15.",
-    "Teams move themselves or switch tools, and no one pays for help."
-   ],
-   "diagnostic_evidence": "A paid migration supports the first hypothesis. Silence from teams you pitch supports the second.",
-   "assumptions": [
-    {
-     "text": "You know one team that runs Cline on hosted credits today.",
-     "test": "You ask the team which provider it plans to use after January 15.",
-     "review_date": "2027-01-31"
-    }
-   ],
-   "indicators": [
-    "A team books a migration session",
-    "January 15, 2027 arrives with credits ended"
-   ],
-   "reroute_if": "A team pays: stay Exploit and sell the next migration. No team bites by 2027-01-10: move to Share and publish the checklist.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Cline closed new sign-ups on December 16, 2026, and Cline credits and ClinePass end on January 15, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "Cline is Apache 2.0, and the extension, CLI, and desktop app keep working with your own key or a local model."
-    },
-    {
-     "type": "judgment",
-     "text": "A small team on hosted credits will pay a fixed fee to land on a local open model before the deadline."
-    },
-    {
-     "type": "assumption",
-     "text": "You know one team that runs Cline on hosted credits today."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small teams already using Cline, because the free one click setup covers the basic move and you must sell the rules, model choice, and repo testing around it."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Cline closed new sign-ups on December 16, 2026, and Cline credits and ClinePass end on January 15, 2027.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Cline joining Replit page"
-    },
-    {
-     "claim": "Cline is Apache 2.0, and the extension, CLI, and desktop app keep working with your own key or a local model.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Cline joining Replit page"
-    },
-    {
-     "claim": "A small team on hosted credits will pay a fixed fee to land on a local open model before the deadline.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Cline joining Replit page"
-    },
-    {
-     "claim": "You know one team that runs Cline on hosted credits today.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small teams already using Cline, because the free one click setup covers the basic move and you must sell the rules, model choice, and repo testing around it.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Cline joining Replit page"
     }
    ],
    "scripts": {},
@@ -32698,7 +32789,7 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Villanova AI published Villanova2-2B, a 2.4 billion parameter instruction model for English, Italian, German, Spanish, and French, with a 131,072 token context window. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker states no proprietary model outputs sit in the post-training data. That record makes the model auditable in a way most open weights are not, and you still call it open weights, a subset of open source, because no training code release is stated on the card and you cannot rebuild it from the card alone. In BF16 the weights take about 4.5 GiB, so the model and a long conversation fit on one consumer GPU, and a GGUF build runs in llama.cpp. Download needs a Hugging Face account that accepts the access conditions on the repository. Your customer type is a small European exporter, clinic office, or law office that handles documents in two or three of the five languages and will not send customer text to a cloud assistant. You reach them through local business outreach and language specific trade groups. You sell the install on their own machine, a checked task list in their languages, and a human check on output that leaves the building. You test a price of $750 to $2,000 for one setup, then $150 to $400 a month for support.",
+   "why": "Villanova AI published Villanova2-2B, a 2.4 billion parameter instruction model for English, Italian, German, Spanish, and French, with a 131,072 token context window. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker states no proprietary model outputs sit in the post-training data. That record makes the model auditable in a way most open weights are not, and you still call it open weights, a subset of open source, because no training code release is stated on the card and you cannot rebuild it from the card alone. In BF16 the weights take about 4.5 GiB, so the model and a long conversation fit on one consumer GPU, and a GGUF build runs in llama.cpp. Download needs a Hugging Face account that accepts the access conditions on the repository. Your customer type is a small European exporter or law office that handles documents in two or three of the five languages and will not send customer text to a cloud assistant. You reach them through local business outreach and language specific trade groups. You sell the install on their own machine, a checked task list in their languages, and a human check on output that leaves the building. You test a price of $750 to $2,000 for one setup, then $150 to $400 a month for support.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-2B assistant setup.",
    "confidence": "medium, based on the Villanova2-2B model card for size, license, data record, and hardware fit, with client demand untested",
    "impacts": {
@@ -33322,7 +33413,7 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Dogent released TrillTTS on December 24, 2026: Vietnamese text to speech that runs on an ordinary CPU, with six fixed voices, two each from the North, Central, and South, and English words mixed into Vietnamese sentences. The model card licenses the weights under Apache 2.0, codec included, so you can sell an install and keep the fee. No training data or rebuild recipe ships, so this is open weights, a subset of open source, not fully open source. The model has no voice cloning and long English passages are not its strength, so you sell Vietnamese reading only. Your customer type is a Vietnamese language learning app maker, publisher, or accessibility tool builder who pays per character for hosted speech or ships no Vietnamese voice at all. You test the six voices on the client own text, with dates, numbers, and regional words checked by a human ear before you quote. You reach them through Vietnamese language app maker and publisher communities and Fiverr voice integration gigs.",
+   "why": "Dogent released TrillTTS on December 24, 2026: Vietnamese text to speech that runs on an ordinary CPU, with six fixed voices, two each from the North, Central, and South, and English words mixed into Vietnamese sentences. The model card licenses the weights under Apache 2.0, codec included, so you can sell an install and keep the fee. No training data or rebuild recipe ships, so this is open weights, a subset of open source, not fully open source. The model has no voice cloning and long English passages are not its strength, so you sell Vietnamese reading only. Your customer type is a Vietnamese language learning app maker, publisher, or accessibility tool builder who pays per character for hosted speech or ships no Vietnamese voice at all. You test the six voices on the client own text, with dates, numbers, and regional words checked by a human ear before you quote. You reach them through Vietnamese language app maker and publisher communities and Fiverr voice integration gigs. You test a price of $500 to $1,500 for one offline Vietnamese read aloud install.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Vietnamese language app maker, publisher, or accessibility tool builder for a TrillTTS install.",
    "confidence": "medium, based on the TrillTTS model card for license, voices, and limits, with client demand untested",
    "impacts": {
