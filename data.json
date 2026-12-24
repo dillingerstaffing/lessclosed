@@ -446,6 +446,105 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one private invoice reading pilot with Villanova2-2B-VL to one small European accounting or import firm",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Villanova AI published Villanova2-2B-VL, a 2.8 billion parameter vision language model for reading documents in English, Italian, German, Spanish, and French. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker names key value extraction from business documents as a good fit. You call it open weights, a subset of open source, because no training code release is stated on the card and you cannot rebuild it from the card alone. The maker reports DocVQA 85.0 under its own shared protocol and warns that safety critical decisions need human review, so you sell checked extraction, never unchecked posting. A quantized GGUF build runs in llama.cpp for edge inference, and download needs a Hugging Face account that accepts the access conditions on the repository. Your customer type is a small European accounting or import firm that keys supplier invoices in two of the five languages every week and will not send client documents to a cloud reader. You reach them through local business outreach and accounting trade groups. You sell one pilot that reads their invoice scans on their own machine, writes number, date, and total into a spreadsheet, and routes every unsure field to a person. You test a price of $1,500 to $3,000 for one pilot, then $200 to $500 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European accounting or import firm for a private Villanova2-2B-VL invoice reading pilot.",
+   "confidence": "medium, based on the Villanova2-2B-VL model card for size, license, languages, and document fit, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,000 for one private invoice reading pilot on the client machine. You earn $200 to $500 a month when the firm keeps support.",
+    "Social": "You build bridging ties with small European accounting and import firms that read documents in more than one language. You become the person who keeps client invoices on hardware the firm owns.",
+    "Health": "You run the pilot in planned sittings and check unsure fields by hand. Staff stop retyping every invoice line cold each week.",
+    "Moral": "You run Apache 2.0 weights the firm can keep and redistribute. You name the open weights limit and the human review need plainly before you take payment."
+   },
+   "sourced_from": "Villanova2-2B-VL model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/VillanovaAI/Villanova2-2B-VL",
+    "label": "Villanova2-2B-VL model card"
+   },
+   "url": "https://huggingface.co/VillanovaAI/Villanova2-2B-VL",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small European accounting or import firm pays for a private invoice reading pilot after a checked run on its own scans.",
+    "Extraction errors on real invoice scans eat the time saved, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a checked run on client invoice scans in two languages supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small European accounting or import firm that keys invoices in two of the five languages and wants the reading kept private.",
+     "test": "Offer one private Villanova2-2B-VL invoice pilot to five such firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot extracts number, date, and total from client invoice scans with a human check on unsure fields",
+    "One firm pays for a pilot",
+    "Villanova AI publishes training code or a larger vision checkpoint"
+   ],
+   "reroute_if": "Your pilot passes client checks and one firm pays: stay Exploit and sell pilots. Errors eat the time saved or no firm pays: move to Ignore until a larger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Villanova2-2B-VL is a 2.8 billion parameter vision language model for English, Italian, German, Spanish, and French, with Apache 2.0 weights and training data documented source by source."
+    },
+    {
+     "type": "fact",
+     "text": "The maker names key value extraction from business documents as a good fit, reports DocVQA 85.0 under its own shared protocol, and warns that safety critical decisions need human review."
+    },
+    {
+     "type": "fact",
+     "text": "A quantized GGUF build runs in llama.cpp for edge inference, and download needs a Hugging Face account that accepts the access conditions on the repository."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small European accounting or import firm that keys invoices in two of the five languages and wants the reading kept private."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European accounting or import firm for a private Villanova2-2B-VL invoice reading pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Villanova2-2B-VL is a 2.8 billion parameter vision language model for English, Italian, German, Spanish, and French, with Apache 2.0 weights and training data documented source by source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-2B-VL model card"
+    },
+    {
+     "claim": "The maker names key value extraction from business documents as a good fit, reports DocVQA 85.0 under its own shared protocol, and warns that safety critical decisions need human review.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-2B-VL model card intended use and evaluation sections"
+    },
+    {
+     "claim": "A quantized GGUF build runs in llama.cpp for edge inference, and download needs a Hugging Face account that accepts the access conditions on the repository.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-2B-VL model card"
+    },
+    {
+     "claim": "You can reach one small European accounting or import firm that keys invoices in two of the five languages and wants the reading kept private.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European accounting or import firm for a private Villanova2-2B-VL invoice reading pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model card and the named customer type"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
