@@ -446,6 +446,194 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-23",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Sell supervised private web research setups with MolmoWeb2-2B",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Ai2 released MolmoWeb2-2B weights on December 16, 2026 under Apache 2.0. The 2B model needs 8 GB of GPU memory and runs locally through a Chrome extension side panel, so screenshots stay on the client machine instead of going to a cloud provider. Ai2 reports 45.1 percent task success on Online-Mind2Web, so you sell supervision, not autonomy: a human watches, checks each result, and stops the agent. Ai2 released training data, pipeline, and training code for the fine-tune, but the Qwen3.5-2B base cannot be rebuilt from published material, so this is open weights, a subset of open source, not fully open source. Your customer type is a small research, sales operations, or competitive intelligence team that repeatedly checks public websites. You reach them through operations leads and freelance marketplaces with one supervised demo on their own lookups. You test a price of $750 to $2,500 for one narrow workflow setup. You never give the agent credentials or payment details.",
+   "url": "https://github.com/allenai/molmoweb",
+   "evidence": {
+    "primary": true,
+    "url": "https://allenai.org/blog/molmoweb2",
+    "label": "Ai2 MolmoWeb 2 release post"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or operations team for a supervised MolmoWeb2-2B setup.",
+   "confidence": "medium, based on the Ai2 release post for size, memory, and reported task success, with client demand untested",
+   "hypotheses": [
+    "Your supervised demo completes one narrow lookup workflow and one operations team pays for the setup.",
+    "Task success near 45 percent makes checking slower than manual work, and no team pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after a supervised demo on client lookups supports the first hypothesis. Demo rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small research or operations team that repeatedly checks public websites.",
+     "test": "Run one supervised demo for five operations leads and count paid replies, not compliments.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your local run completes one client lookup workflow under supervision",
+    "One client pays for a setup",
+    "Ai2 releases a stronger small MolmoWeb model"
+   ],
+   "reroute_if": "Your demo passes client checks and one client pays: stay Exploit and sell setups. Checking eats the time saved or no client pays: move to Ignore until a stronger small model lands.",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one supervised setup. You earn more when the client orders a second workflow.",
+    "Social": "You give small teams web research that keeps screenshots on their own machines. You build bridging ties with operations and research communities.",
+    "Health": "You keep a human watching each run in planned sessions. Staff skip repetitive manual lookups across public websites.",
+    "Moral": "You run Apache 2.0 weights the client can keep and redistribute. You state the 45.1 percent success rate plainly and sell supervision, not autonomy."
+   },
+   "sourced_from": "Ai2 MolmoWeb 2 release post",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ai2 released MolmoWeb2-2B weights under Apache 2.0, needing 8 GB of GPU memory for local runs."
+    },
+    {
+     "type": "fact",
+     "text": "Ai2 reports 45.1 percent task success for MolmoWeb2-2B on Online-Mind2Web."
+    },
+    {
+     "type": "fact",
+     "text": "MolmoWeb2-2B builds on Qwen3.5-2B, which a reader cannot rebuild from published material, so it is open weights, not fully open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small research or operations team that repeatedly checks public websites."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or operations team for a supervised MolmoWeb2-2B setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ai2 released MolmoWeb2-2B weights under Apache 2.0, needing 8 GB of GPU memory for local runs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ai2 MolmoWeb 2 release post and model card"
+    },
+    {
+     "claim": "Ai2 reports 45.1 percent task success for MolmoWeb2-2B on Online-Mind2Web.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ai2 MolmoWeb 2 release post"
+    },
+    {
+     "claim": "MolmoWeb2-2B builds on Qwen3.5-2B, which a reader cannot rebuild from published material, so it is open weights, not fully open source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Ai2 release post naming the base model"
+    },
+    {
+     "claim": "You can reach one small research or operations team that repeatedly checks public websites.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or operations team for a supervised MolmoWeb2-2B setup.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the Ai2 release post"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Do not build a paid virtual cell product on CellQwen-4B noncommercial weights",
+   "decision": "Ignore",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "BIOS released CellQwen-4B on December 22, 2026. The model predicts average activity change for 19,881 genes and runs on an Apple silicon Mac or an NVIDIA GPU, with the 8-bit MLX version taking 4.55 GB on disk. BIOS states the weights are available for academic and non-commercial research, so you cannot sell a virtual cell product or client service built on them. You may run public examples for your own research, and you name the license limit plainly when a lab asks. A paid offer needs a model whose license permits selling, such as an Apache 2.0 alternative you verify first. The $284.61 figure on the release page is the maker post-training compute cost, not money a reader can claim.",
+   "url": "https://ai.bio.xyz/blog/cellqwen-4b",
+   "evidence": {
+    "primary": true,
+    "url": "https://ai.bio.xyz/blog/cellqwen-4b",
+    "label": "BIOS CellQwen-4B release post"
+   },
+   "question_type": "warning",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid CellQwen-4B product, because BIOS limits the weights to academic and non-commercial research.",
+   "confidence": "high, based on the BIOS release post stating the noncommercial limit in plain words",
+   "hypotheses": [
+    "You skip the paid build and keep research use inside the license.",
+    "BIOS later releases commercial terms and a paid offer becomes lawful."
+   ],
+   "diagnostic_evidence": "A BIOS page offering commercial terms supports the second hypothesis. The current noncommercial statement supports the first.",
+   "assumptions": [
+    {
+     "text": "BIOS has not published separate commercial terms for CellQwen-4B.",
+     "test": "Check the CellQwen-4B release page for commercial terms before you quote any lab.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "BIOS publishes commercial terms for CellQwen-4B",
+    "A lab asks you for a paid virtual cell service",
+    "An Apache 2.0 virtual cell model you can sell reaches similar scores"
+   ],
+   "reroute_if": "BIOS publishes commercial terms you can meet: move to Exploit and price one checked screen. Terms stay noncommercial: stay Ignore for paid work.",
+   "impacts": {
+    "Financial": "You keep your build budget for a model you can lawfully sell. You avoid a rewrite after a client signs.",
+    "Social": "You give labs a straight license answer before they plan around the model. You build bridging ties with computational biology teams.",
+    "Health": "You skip a rushed build on terms that block selling. You keep your schedule for work a client can pay for.",
+    "Moral": "You honor the maker noncommercial limit in plain words. You defend honest labeling of what open weights permit."
+   },
+   "sourced_from": "BIOS CellQwen-4B release post",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "BIOS states CellQwen-4B weights are available for academic and non-commercial research."
+    },
+    {
+     "type": "fact",
+     "text": "CellQwen-4B runs on an Apple silicon Mac or an NVIDIA GPU and predicts activity change for 19,881 genes."
+    },
+    {
+     "type": "assumption",
+     "text": "BIOS has not published separate commercial terms for CellQwen-4B."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid CellQwen-4B product, because BIOS limits the weights to academic and non-commercial research."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "BIOS states CellQwen-4B weights are available for academic and non-commercial research.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BIOS CellQwen-4B release post"
+    },
+    {
+     "claim": "CellQwen-4B runs on an Apple silicon Mac or an NVIDIA GPU and predicts activity change for 19,881 genes.",
+     "source": "A",
+     "information": "2",
+     "source_name": "BIOS CellQwen-4B release post"
+    },
+    {
+     "claim": "BIOS has not published separate commercial terms for CellQwen-4B.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid CellQwen-4B product, because BIOS limits the weights to academic and non-commercial research.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the BIOS release post"
+    }
+   ]
+  },
+  {
    "title": "Sell offline Indonesian and English voice installs with ArboTTS Nina and Omar v3",
    "decision": "Exploit",
    "date": "2026-12-23",
@@ -1157,7 +1345,7 @@
     {
      "text": "The 2026-12-11 file check still matches the live downloads.",
      "test": "Recheck the download links before you send the correction again.",
-     "review_date": "2026-12-16"
+     "review_date": "2027-01-16"
     },
     {
      "text": "Readers repeating the claim will check the links you send.",
@@ -1305,7 +1493,7 @@
     },
     {
      "claim": "A public repository that shows a working open tool gives the panel a concrete reason to reply.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Sentient Foundation grants page"
     },
@@ -1329,7 +1517,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you receive a Sentient Foundation grant after applying, because Sentient selects which projects it funds.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Sentient Foundation grants page"
     }
@@ -1421,7 +1609,7 @@
     },
     {
      "claim": "A proposal that names a 7/7 rebuildable open source target fits the openness Spiral says it wants.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Spiral grant post"
     },
@@ -1445,7 +1633,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you complete the Exploit step by winning a Spiral grant with one detailed proposal for a non-commercial open source AI project.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Spiral grant post"
     },
@@ -1557,7 +1745,7 @@
     },
     {
      "claim": "A founder who receives a fitting, dated funding call from you has a concrete reason to reply.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on UNICEF Venture Fund application form"
     },
@@ -1575,8 +1763,8 @@
     },
     {
      "claim": "Even chance (about 50%) you can complete the Share step by 2027-01-10 by naming a fitting startup and sending this call.",
-     "source": "A",
-     "information": "4",
+     "source": "C",
+     "information": "3",
      "source_name": "analyst judgment based on UNICEF Venture Fund application form"
     }
    ],
@@ -1673,7 +1861,7 @@
     {
      "text": "You have one real counterexample or objection to cite.",
      "test": "Draft your comment and name the article and question number it answers.",
-     "review_date": "2026-12-16"
+     "review_date": "2027-01-16"
     },
     {
      "text": "OSAIDefense reads forum comments before posting draft 2.",
@@ -1804,7 +1992,7 @@
     },
     {
      "claim": "A verification tool for fully open 7/7 models fits the fund, because the fund names agentic verification tools and requires an open license on the output.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Catalyst Fund what-we-fund page"
     },
@@ -1822,7 +2010,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you receive Research Software Catalyst Fund money after submitting a proposal by December 31, because submitting is not funding.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Catalyst Fund apply and what-we-fund pages"
     },
@@ -2027,7 +2215,7 @@
     },
     {
      "claim": "The framework says innovation should not be concentrated among a handful of frontier developers, but it states no protection for creating, using, or distributing open source AI, including open weights at 6/7.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the framework text"
     },
@@ -2039,7 +2227,7 @@
     },
     {
      "claim": "A developer who releases a fully open model cannot pause or shut down copies other people already hold, so that duty fits closed services and burdens open distribution.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the framework text"
     },
@@ -2233,7 +2421,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted open agentic website by January 11, 2027.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the challenge rules"
     },
@@ -2360,7 +2548,7 @@
     },
     {
      "claim": "A running initiative that ships fully open source AI at 7/7 fits the open-source AI infrastructure example the programme names.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the ChangemakerXchange programme page"
     },
@@ -2372,7 +2560,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you are selected for Changemakers support after applying by January 6, because you must already lead an open source AI initiative and selection is not submission.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the ChangemakerXchange programme page"
     }
@@ -2480,7 +2668,7 @@
     },
     {
      "claim": "A fully open source 7/7 model fits the open-weight rule and keeps the rebuild right, while a 6/7 open weights model gives you no rebuild.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
     },
@@ -2498,13 +2686,13 @@
     },
     {
      "claim": "Retrieval quality and citation accuracy decide this prize.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
     },
     {
      "claim": "Remote (under 5%) you complete the Exploit step by winning the $100,000 NIH SPARK first prize with one submitted PubMed search tool.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
     }
@@ -2550,7 +2738,7 @@
     {
      "text": "You use a fully open source 7/7 model in work you can describe plainly.",
      "test": "Name the model, one task, and one cost of losing access before you submit.",
-     "review_date": "2026-12-16"
+     "review_date": "2027-01-16"
     }
    ],
    "diagnostic_evidence": "A reply or a published approved story supports the first hypothesis. A reply with no publication or use by 2027-02-01 weakens both hypotheses and keeps the card at Share. A builder you send this card to submitting a story, with no reply to you by 2027-02-01, weakens both hypotheses and keeps the card at Share. Silence by 2027-02-01 with no builder story supports the second.",
@@ -2704,7 +2892,7 @@
     },
     {
      "claim": "A fully open source AI project at 7/7 fits the open first rule Astera states for residency work.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Astera Residency application page"
     },
@@ -2716,7 +2904,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you are selected for the Astera Residency after applying by January 7, because submitting an application is not selection.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Astera Residency application page"
     }
@@ -2792,7 +2980,7 @@
     },
     {
      "claim": "A proposal to train, audit, or reproduce a fully open source AI model at 7/7 fits the tools of freedom area Templar states.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Templar Community Grants page"
     },
@@ -2804,7 +2992,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you receive Templar compute credits after applying by January 15, because Templar decides who gets credits.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Templar Community Grants page"
     },
@@ -2870,7 +3058,7 @@
     },
     {
      "claim": "A private document search tool on a fully open 7/7 model fits this fellowship and keeps source documents inside the newsroom.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the RJI fellowship page"
     },
@@ -2882,7 +3070,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the RJI fellowship with one first-round proposal by January 8, 2027, because the source names one fellow.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the RJI fellowship page"
     }
@@ -3381,7 +3569,7 @@
     },
     {
      "claim": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NVIDIA Inception program page"
     }
@@ -3437,8 +3625,8 @@
    "links": []
   },
   {
-   "title": "Self-host a NVIDIA NIM container running a fully open model for your own work",
-   "decision": "Exploit",
+   "title": "Prototype on a NVIDIA NIM container, then ship on a fully open model you host",
+   "decision": "Ensure",
    "capital": "Financial, Social bridging, Health, Moral",
    "why": "The free NVIDIA Developer Program gives you access to NIM microservices and the NVIDIA API Catalog. You prototype against hosted endpoints today with no GPU purchase. Developer program software covers internal evaluation, development, and test use, not production deployment. The trial is a workbench, never the product. You ship on a fully open 7/7 model such as Apertus or Olmo 3 on hardware you control, so no trial term can revoke your product. You run the container for your own work and count the hosted fees you avoid. You count no client revenue.",
    "url": "https://build.nvidia.com/explore/discover",
@@ -3449,7 +3637,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Very likely (about 90%) you join the free Developer Program and run a working NIM prototype today.",
+   "likelihood": "Very likely (about 90%) you complete the Ensure step today by joining the free Developer Program and running a working NIM prototype, then you ship on a fully open model you host.",
    "confidence": "medium, based on the NVIDIA NIM introduction and NVIDIA software license terms, with rate limits unpublished",
    "grades": [
     {
@@ -3466,7 +3654,7 @@
     },
     {
      "claim": "A hosted trial prototype answers whether your idea works before you spend money on GPUs.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NVIDIA NIM introduction"
     },
@@ -3477,8 +3665,8 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very likely (about 90%) you join the free Developer Program and run a working NIM prototype today.",
-     "source": "A",
+     "claim": "Very likely (about 90%) you complete the Ensure step today by joining the free Developer Program and running a working NIM prototype, then you ship on a fully open model you host.",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NVIDIA NIM introduction"
     }
@@ -3515,7 +3703,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very likely (about 90%) you join the free Developer Program and run a working NIM prototype today."
+     "text": "Very likely (about 90%) you complete the Ensure step today by joining the free Developer Program and running a working NIM prototype, then you ship on a fully open model you host."
     }
    ],
    "hypotheses": [
@@ -3875,7 +4063,7 @@
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Twilio runs a Voice AI Hackathon on Devpost with $30,000 in prizes. First place in each of two tracks pays $7,500, second place pays $3,000, and six honorable mentions pay $1,500 each. Entries close January 25, 2027 at 5:00 PM Pacific. Twilio handles speech recognition, text-to-speech, and turn-taking on a live call, and you bring your own model. You pick a fully open 7/7 model you can rebuild, such as Apertus or Olmo 3, and you publish your code in a public repository with an open source license at the top of the repo page. You submit a working phone number and a demo video under three minutes.",
+   "why": "Twilio runs a Voice AI Hackathon on Devpost with $30,000 in prizes. First place in each of two tracks pays $7,500, second place pays $3,000, and six honorable mentions pay $1,500 each. Entries close January 25, 2027 at 5:00 PM Pacific. Twilio handles speech recognition, text-to-speech, and turn-taking on a live call, and you bring your own model. You pick a fully open 7/7 model you can rebuild, such as Apertus or Olmo 3, and you publish your code in a public repository with an open source license at the top of the repo page. You submit a working phone number and a demo video under three minutes. The money total counts the $1,500 honorable mention tier, not the $7,500 first place tier.",
    "url": "https://twilio.devpost.com/",
    "evidence": {
     "primary": true,
@@ -3884,7 +4072,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning a $7,500 first place track prize with one submitted voice agent by January 25, 2027.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step by winning at least a $1,500 honorable mention with one submitted voice agent by January 25, 2027.",
    "confidence": "medium, based on the Twilio Devpost hackathon page for prizes, deadline, and the public repository rule, with your build time still untested",
    "hypotheses": [
     "You submit a working voice agent on a fully open model and Twilio judges pay you a prize.",
@@ -3931,7 +4119,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning a $7,500 first place track prize with one submitted voice agent by January 25, 2027."
+     "text": "Unlikely (about 20%) you complete the Exploit step by winning at least a $1,500 honorable mention with one submitted voice agent by January 25, 2027."
     }
    ],
    "grades": [
@@ -3960,7 +4148,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning a $7,500 first place track prize with one submitted voice agent by January 25, 2027.",
+     "claim": "Unlikely (about 20%) you complete the Exploit step by winning at least a $1,500 honorable mention with one submitted voice agent by January 25, 2027.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Twilio Devpost hackathon page"
@@ -3968,7 +4156,7 @@
    ],
    "money": {
     "kind": "cash",
-    "amount_usd": 7500
+    "amount_usd": 1500
    }
   },
   {
@@ -4084,7 +4272,7 @@
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Amazon Web Services runs the Amplify Your Ideas Hackathon with a $100,000 cash prize pool. Five category champions each win $15,000 cash plus $5,000 in AWS credits, and five runners up each win $5,000 cash plus $5,000 in credits. Projects are due January 15, 2027. You ship a live web app on the Amplify free tier, you publish your code in a GitHub repo, and you write a 500 word article about the build, and you record a demo video under three minutes. You put a fully open 7/7 model such as Apertus or Olmo 3 behind the one AI feature, so anyone can rebuild the model your app depends on.",
+   "why": "Amazon Web Services runs the Amplify Your Ideas Hackathon with a $100,000 cash prize pool. Five category champions each win $15,000 cash plus $5,000 in AWS credits, and five runners up each win $5,000 cash plus $5,000 in credits. Projects are due January 15, 2027. You ship a live web app on the Amplify free tier, you publish your code in a GitHub repo, and you write a 500 word article about the build, and you record a demo video under three minutes. You put a fully open 7/7 model such as Apertus or Olmo 3 behind the one AI feature, so anyone can rebuild the model your app depends on. The money total counts the $5,000 runner up cash tier, not the $15,000 category champion tier.",
    "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae",
    "evidence": {
     "primary": true,
@@ -4093,7 +4281,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $15,000 category champion tier with one submitted live app by January 15, 2027.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 runner up cash tier with one submitted live app by January 15, 2027.",
    "confidence": "medium, based on the AWS hackathon page for prizes, deadline, and submission parts, with your build time still untested",
    "hypotheses": [
     "You submit a live app on a fully open model and AWS judges pay you a prize.",
@@ -4140,7 +4328,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $15,000 category champion tier with one submitted live app by January 15, 2027."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 runner up cash tier with one submitted live app by January 15, 2027."
     }
    ],
    "grades": [
@@ -4169,7 +4357,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $15,000 category champion tier with one submitted live app by January 15, 2027.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 runner up cash tier with one submitted live app by January 15, 2027.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the AWS hackathon page"
@@ -4177,7 +4365,7 @@
    ],
    "money": {
     "kind": "cash",
-    "amount_usd": 15000
+    "amount_usd": 5000
    }
   },
   {
@@ -13760,7 +13948,7 @@
     },
     {
      "claim": "A robotics product built on fully open source models fits the fellowship work MassRobotics describes.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the MassRobotics fellowship announcement"
     },
@@ -13772,7 +13960,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you complete the Exploit step if the MassRobotics fellowship selects your startup for its small cohort, even though you can submit by January 29.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the MassRobotics fellowship announcement"
     }
@@ -13862,7 +14050,7 @@
     },
     {
      "claim": "Service mode lets you run one always-on model service on a client machine and manage it with start, stop, and status commands.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the llama.cpp v1.2.0 release notes"
     },
@@ -13874,7 +14062,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the llama.cpp v1.2.0 release notes"
     }
@@ -14276,7 +14464,7 @@
     },
     {
      "claim": "A fully open source model fits the GPU inference work Koyeb describes.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Koyeb pricing page"
     },
@@ -14288,7 +14476,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you receive Koyeb credits after applying, because Koyeb decides who gets credits.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Koyeb pricing page"
     }
@@ -17200,7 +17388,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
    "confidence": "high, based on the Vultr open source page for the star gate, the credit range, and the allowed uses",
    "impacts": {
-    "Financial": "You gain up to $30,000 in Vultr credits if Vultr approves you. You spend those credits on builds and demos instead of cash from a tight budget.",
+    "Financial": "You gain $500 a year in starting Vultr credits if Vultr approves you. You spend those credits on builds and demos instead of cash from a tight budget.",
     "Social": "You show users a live demo and green builds on real infrastructure. You build a bonding tie with maintainers who share credit playbooks.",
     "Health": "You run tests on rented machines at planned times. You keep your own hardware and your nights out of the build path.",
     "Moral": "You keep an open source project anyone can run and audit. You defend your stack instead of trading it for credits."
@@ -17512,7 +17700,7 @@
    "openness": "open weights",
    "question_type": "estimative",
    "why": "Sunbird published GGUF files for Sunflower-Qwen3.8-27B on December 16, 2026. The Q4_K_M file is 16.7 GB and runs in llama.cpp, and the card says Q6_K at 22.1 GB matches the full model on its test. The license is Apache 2.0, as for the main model. You download the Q4_K_M file, turn thinking off for translation, and test it on documents in the languages your client uses. No training data release is stated on the GGUF card, so this is open weights, not fully open source, and fully open models stay your default for rebuildable work.",
-   "likelihood": "Unlikely (about 30%) you can complete the Share step this month if one clinic, school, or aid group will pay for a private Sunflower translation test.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step this month by sending the Sunflower GGUF setup to one clinic, school, or aid group that owns a machine.",
    "confidence": "medium, based on the Sunbird GGUF model card for file sizes, license, and usage, with client demand still untested",
    "impacts": {
     "Financial": "You earn a fixed fee for one offline translation setup and its test. You keep client documents on client hardware, and privacy carries the price.",
@@ -17553,7 +17741,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you can complete the Share step this month if one clinic, school, or aid group will pay for a private Sunflower translation test."
+     "text": "Very likely (about 90%) you can complete the Share step this month by sending the Sunflower GGUF setup to one clinic, school, or aid group that owns a machine."
     }
    ],
    "grades": [
@@ -17576,7 +17764,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you can complete the Share step this month if one clinic, school, or aid group will pay for a private Sunflower translation test.",
+     "claim": "Very likely (about 90%) you can complete the Share step this month by sending the Sunflower GGUF setup to one clinic, school, or aid group that owns a machine.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -19456,7 +19644,7 @@
     },
     {
      "claim": "Committing to publish the post-trained weights puts your application inside the open science condition Modal states.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Modal life sciences grant announcement"
     },
@@ -19474,7 +19662,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you receive Modal credits to post-train a biological foundation model after applying, because Modal decides who gets an award.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Modal life sciences grant announcement"
     }
@@ -19574,7 +19762,7 @@
     },
     {
      "claim": "Entering an open weights tier puts your system in the prize pool the challenge reserves for downloadable weights.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on AI-Tx Challenge FAQ"
     },
@@ -19592,7 +19780,7 @@
     },
     {
      "claim": "Very unlikely (about 10%) you win a share of the $12,500 AI-Tx Challenge cash after submitting a tested open weights system by January 5, 2027, because submitting is not winning.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on AI-Tx Challenge FAQ"
     }
@@ -19696,7 +19884,7 @@
     },
     {
      "claim": "Applying with one openly licensed model puts your project inside the selection focus Featherless states.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Featherless sponsorship program page"
     },
@@ -19714,7 +19902,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you receive Featherless free compute and hosting after applying, because Featherless decides who gets it.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Featherless sponsorship program page"
     }
@@ -19818,7 +20006,7 @@
     },
     {
      "claim": "Pinning the femto runtime and testing on the client repo turns a maker benchmark into a setup you can sell.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on femto-mini-1.0 model card"
     },
@@ -19836,7 +20024,7 @@
     },
     {
      "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on femto-mini-1.0 model card"
     }
@@ -19945,7 +20133,7 @@
     },
     {
      "claim": "Skipping these weights for excluded territory clients keeps your paid work inside rights you actually hold.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Vidu S3 Community Model License Agreement"
     },
@@ -19963,7 +20151,7 @@
     },
     {
      "claim": "Very likely (about 90%) you can complete the Ignore step today by reading the territory clause and choosing a licensed model for paid work.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on Vidu S3 Community Model License Agreement"
     }
@@ -20658,7 +20846,7 @@
     "label": "MassTech challenge page"
    },
    "sourced_from": "MassTech challenge page",
-   "likelihood": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit and getting a reply about an open model proposal.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit.",
    "confidence": "high, based on the MassTech challenge page for the deadline, the lead applicant rule, the amount, the match, and the public artifact rule",
    "impacts": {
     "Financial": "You keep a path to grant-funded open model work you cannot lead yourself.",
@@ -20703,7 +20891,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit and getting a reply about an open model proposal."
+     "text": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit."
     }
    ],
    "grades": [
@@ -20732,7 +20920,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit and getting a reply about an open model proposal.",
+     "claim": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -20757,7 +20945,7 @@
     "label": "Nebius research grants page"
    },
    "sourced_from": "Nebius research grants page",
-   "likelihood": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher and getting a reply about a fully open model proposal.",
+   "likelihood": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher.",
    "confidence": "high, based on the Nebius research grants page for eligibility, the monthly cycle, and the per-proposal credit amount",
    "impacts": {
     "Financial": "You keep training compute off your own card bill.",
@@ -20802,7 +20990,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher and getting a reply about a fully open model proposal."
+     "text": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher."
     }
    ],
    "grades": [
@@ -20831,7 +21019,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher and getting a reply about a fully open model proposal.",
+     "claim": "Very likely (about 90%) you can complete the Share step by December 31, 2026 by sending this grant to one academic researcher.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -22274,7 +22462,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Zindi lists the AI Agents for RAN Challenge with a 30,000 euro prize pool, open to all, solo or in a team of up to four. The organizers require the Qwen3.6-35B-A3B model, and no other language model may generate your submission file. The required model must interpret each radio network problem and select the experiments itself. The rules require open source languages, tools, and publicly available open source packages, and pretrained models must stay openly available to everyone. You build your agent around the required open weights model, you respect the simulation budget, and you submit through Zindi. Cash prizes total 20,000 euros and travel grants make up the rest of the 30,000 euro pool. The challenge closes February 5, 2027 and the top three teams assign copyright.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if your agent solves unfamiliar radio network problems inside the simulation budget.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a share of the 30,000 euro prize pool, because solving tasks inside the simulation is not placing for a prize.",
    "confidence": "medium, based on the Zindi challenge rules and organizer clarification for the prize pool and the required model, with your agent score on unseen problems untested",
    "impacts": {
     "Financial": "Zindi pays you a share of the 30,000 euro pool if your radio network agent wins a cash prize. You keep an agent built on the required open weights model that network teams can hire you to extend.",
@@ -22325,7 +22513,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step this quarter if your agent solves unfamiliar radio network problems inside the simulation budget."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a share of the 30,000 euro prize pool, because solving tasks inside the simulation is not placing for a prize."
     }
    ],
    "grades": [
@@ -22348,7 +22536,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter if your agent solves unfamiliar radio network problems inside the simulation budget.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a share of the 30,000 euro prize pool, because solving tasks inside the simulation is not placing for a prize.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Zindi AI Agents for RAN rules page"
@@ -22369,7 +22557,7 @@
     "label": "EPFL Swiss AI Initiative Flagship Project page"
    },
    "sourced_from": "EPFL Swiss AI Initiative Flagship Project page",
-   "likelihood": "Likely (about 70%) you can complete the Share step by January 15, 2027 if one ETH domain team replies to your send about an open model pre-proposal.",
+   "likelihood": "Likely (about 70%) you can complete the Share step by January 15, 2027 by sending this call to one ETH domain team.",
    "confidence": "high, based on the EPFL call page for the dates, the main applicant rule, the CHF 1.7 million dedication, and the compute offer",
    "impacts": {
     "Financial": "You keep a path to grant funded open model work you cannot lead yourself.",
@@ -22418,7 +22606,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Share step by January 15, 2027 if one ETH domain team replies to your send about an open model pre-proposal."
+     "text": "Likely (about 70%) you can complete the Share step by January 15, 2027 by sending this call to one ETH domain team."
     }
    ],
    "grades": [
@@ -22453,7 +22641,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Share step by January 15, 2027 if one ETH domain team replies to your send about an open model pre-proposal.",
+     "claim": "Likely (about 70%) you can complete the Share step by January 15, 2027 by sending this call to one ETH domain team.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -23428,7 +23616,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "IBM Granite Docling V2 2B converts a page image into structured markup with headings, lists, tables with merged and header cells, formulas, code, and pictures with captions, and the open Docling toolkit exports the result to Markdown, HTML, or JSON. The card releases it under Apache 2.0, and a 500M sibling covers smaller machines. The checkpoint needs about 6 GB in bfloat16 or about 4 GB as an 8 bit copy, and it runs in Transformers, vLLM, and MLX on Apple silicon. Training data for a rebuild is not on the card, so this is open weights plus an open toolkit, a subset of open source, not fully open source. A general fully open chat model loses table and layout structure that this specialist emits natively, and that is the plain reason for the pick. You sell private conversion of scanned PDFs, invoices, and forms to accountants, law offices, and clinics that cannot upload their archives. Your customer type is bookkeepers, accountants, and property managers. Their recurring pain is plain: staff retype scanned invoices, forms, and PDFs by hand every week. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $400 for a pilot batch plus $150 a month for recurring conversion, and you charge only after a paid pilot proves quality on their real work.",
-   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
    "confidence": "high, based on the Granite Docling V2 model card for the Apache 2.0 license, structured output, memory floor, and runtimes",
    "impacts": {
     "Financial": "You sell private conversion batches and support, and the buyer pays no per page model fee. You keep the pipeline skill and the customer relationship for the next archive.",
@@ -23486,7 +23674,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork."
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork."
     }
    ],
    "grades": [
@@ -23521,7 +23709,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among bookkeepers, accountants, and property managers through local outreach and Upwork.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Granite Docling V2 model card"
@@ -23958,7 +24146,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "SAMTok-v2-2B landed December 11, 2026 under Apache 2.0, built on a Qwen3.5-2B base, so the base training corpus and code stay closed and this is open weights, a subset of open source, not fully open source. It represents each object as two tokens and decodes them to a pixel mask, covering referring segmentation, dense grounded captioning, region understanding, and general visual questions. You need Python 3.10 or later, PyTorch matching your CUDA driver, transformers 5.6 or later, and the separate SAMTok-v2-Tokenizer checkpoint. The card states use of the base Qwen models and SAM 2.1 weights stays under their respective licenses, so you check those terms before you redistribute anything. You sell private region labeling and cutouts for inventory, listing, and inspection photos that never leave your machine. Your customer type is online sellers and small inventory businesses. Their recurring pain is plain: manual photo cutouts, region labels, and listing preparation eat listing time. You reach them through Upwork, Fiverr, and local seller outreach, with no enterprise sales cycle. You test a price of $150 to $400 per photo batch, and you charge only after a paid pilot proves quality on their real work.",
-   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
    "confidence": "medium, based on the SAMTok-v2-2B model card for the Apache 2.0 license, the Qwen3.5 base, and the tokenizer requirement; the card states no memory floor",
    "impacts": {
     "Financial": "You earn from private region labeling. You keep client photos off closed services.",
@@ -24021,7 +24209,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach."
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach."
     }
    ],
    "grades": [
@@ -24056,7 +24244,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
      "source": "B",
      "information": "3",
      "source_name": "SAMTok-v2-2B model card"
@@ -24284,7 +24472,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "BharatGen released Param 2 Embedding 1B on December 16, 2026 under Apache 2.0. The 1.42 billion parameter encoder covers English and all 22 scheduled Indian languages and runs on a single GPU with at least 8 GB free, with inputs up to 2,048 tokens. The page states no training data or training code release, so this is open weights, a subset of open source, not fully open source. The 79.97 MTEB Indic score is BharatGen own evaluation, and the page names weaker retrieval alone, similarity, Manipuri, English, and code results, so you test on client documents before you promise quality. Serving needs trust remote code because the model has its own model type, so you pin and read that code before you run it for a client. You sell private meaning search over contracts, catalogues, and help documents that never leave your machine. Your customer type is Indian and diaspora small firms with multilingual records. Their recurring pain is plain: staff cannot find material across English and Indian language contracts, catalogues, and help documents. You reach them through Upwork and niche business communities, with no enterprise sales cycle. You test a price of $500 to $1,200 for a private search setup, and you charge only after a paid pilot proves quality on their real work.",
-   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities.",
    "confidence": "medium, based on the BharatGen release page for the Apache 2.0 license and the 8 GB floor; the headline score is the maker own evaluation",
    "impacts": {
     "Financial": "You sell private multilingual search setup and indexing per client. You charge for work on one small GPU instead of a closed embedding bill.",
@@ -24346,7 +24534,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities."
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities."
     }
    ],
    "grades": [
@@ -24387,7 +24575,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities.",
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian and diaspora small firms with multilingual records through Upwork and niche business communities.",
      "source": "B",
      "information": "3",
      "source_name": "BharatGen Param 2 Embedding 1B release page"
@@ -25233,7 +25421,7 @@
     },
     {
      "claim": "Embedding a client collection once on the client machine turns an open embedder into private search you can sell.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on SPECTER3-base model card"
     },
@@ -25251,7 +25439,7 @@
     },
     {
      "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among small research teams, patent consultants, and R and D firms through niche research communities and Upwork.",
-     "source": "A",
+     "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on SPECTER3-base model card"
     }
@@ -25332,7 +25520,7 @@
     "label": "Swan 1.0 model card"
    },
    "sourced_from": "Swan 1.0 model card",
-   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
    "confidence": "medium, based on the Swan 1.0 model card for license, languages, and hardware paths, with buyer demand untested",
    "impacts": {
     "Financial": "You earn setup fees when one buyer pays for private Hindi and Hinglish voice. You keep the margin a hosted voice service would take per minute.",
@@ -25377,7 +25565,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities."
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities."
     }
    ],
    "grades": [
@@ -25406,7 +25594,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -26679,7 +26867,7 @@
     "label": "Nebius hackathon page"
    },
    "question_type": "estimative",
-   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the $20,000 grand prize with one submitted project, because judges pick one grand prize winner.",
+   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the counted $5,000 Best Use of NVIDIA tier with one submitted project, because judges pick one winner for that tier.",
    "confidence": "medium, based on the Nebius hackathon page for prizes, dates, credits, and submission rules, with your build still untested",
    "hypotheses": [
     "You submit one working project on a fully open model by March 11, 2027 and judges can try it.",
@@ -26736,7 +26924,7 @@
     },
     {
      "type": "judgment",
-     "text": "Remote (about 3%) you complete the Exploit step by winning the $20,000 grand prize with one submitted project, because judges pick one grand prize winner."
+     "text": "Remote (about 3%) you complete the Exploit step by winning the counted $5,000 Best Use of NVIDIA tier with one submitted project, because judges pick one winner for that tier."
     }
    ],
    "grades": [
@@ -26771,7 +26959,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Remote (about 3%) you complete the Exploit step by winning the $20,000 grand prize with one submitted project, because judges pick one grand prize winner.",
+     "claim": "Remote (about 3%) you complete the Exploit step by winning the counted $5,000 Best Use of NVIDIA tier with one submitted project, because judges pick one winner for that tier.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Nebius hackathon page"
@@ -27058,10 +27246,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Tether runs the VisionPsy Hackathon online on DoraHacks from January 11 to 17, 2027, and registration and submissions close January 17 at 16:00 UTC. You build with QVAC VisionPsy2-850M, a small vision model that runs on your own device and answers questions about a photo, a document, or a screenshot. You pick one track: an everyday app, a local computer use agent that reads the screen, or a LoRA fine-tune that predicts the next move in a game. You submit a public code repository with setup commands, a demo video of two minutes or less, and a results file with one hard case. Judges pay 1,250 USDT for first place, 750 USDT for second, 500 USDT for third, and 250 USDT for one Community Reach project, and you can enter and win entirely online. The money total counts the 250 USDT Community Reach tier, not the 1,250 USDT first prize, and Tether pays in USDT, not dollars. VisionPsy2 is open weights under Apache 2.0, not fully open source, because Tether does not publish the training data and code needed to rebuild it, and Tether steers the model toward research and educational use.",
-   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the 1,250 USDT first prize with one submitted project, because about 262 participants are already registered.",
+   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the counted 250 USDT Community Reach tier with one submitted project, because about 262 participants are already registered.",
    "confidence": "high, based on the DoraHacks event page for the dates, tracks, submission rules, and prize tiers, and the VisionPsy2 model page for the Apache 2.0 weights and research use note",
    "impacts": {
-    "Financial": "Tether pays 1,250 USDT for first place. You keep a public vision demo for clients either way.",
+    "Financial": "Tether pays 250 USDT at the counted Community Reach tier, and 1,250 USDT for first place. You keep a public vision demo for clients either way.",
     "Social": "You build bridging ties with builders and judges. You join a field shipping small models in the open.",
     "Health": "You build in one fixed week in January. You keep the work bounded by a two minute demo.",
     "Moral": "You run and fine-tune open weights under a standard license. You state plainly that VisionPsy2 is not fully open source."
@@ -27121,7 +27309,7 @@
     },
     {
      "type": "judgment",
-     "text": "Remote (about 3%) you complete the Exploit step by winning the 1,250 USDT first prize with one submitted project, because about 262 participants are already registered."
+     "text": "Remote (about 3%) you complete the Exploit step by winning the counted 250 USDT Community Reach tier with one submitted project, because about 262 participants are already registered."
     }
    ],
    "grades": [
@@ -27156,7 +27344,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Remote (about 3%) you complete the Exploit step by winning the 1,250 USDT first prize with one submitted project, because about 262 participants are already registered.",
+     "claim": "Remote (about 3%) you complete the Exploit step by winning the counted 250 USDT Community Reach tier with one submitted project, because about 262 participants are already registered.",
      "source": "B",
      "information": "3",
      "source_name": "DoraHacks event page"
@@ -28905,7 +29093,7 @@
     "label": "DrivenData competition page"
    },
    "question_type": "estimative",
-   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the $80,000 first prize in the Reproducible division, because submitting forecasts is not winning first place and payment waits until early 2028.",
+   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the counted $10,000 round tier in the Reproducible division, because submitting forecasts is not winning a round and payment waits until early 2028.",
    "confidence": "high, based on the DrivenData competition page for prizes, dates, and Reproducible division rules",
    "hypotheses": [
     "Your offline pipeline beats the organizer benchmark and places in the top five overall or wins a round.",
@@ -28959,7 +29147,7 @@
     },
     {
      "type": "judgment",
-     "text": "Remote (about 3%) you complete the Exploit step by winning the $80,000 first prize in the Reproducible division, because submitting forecasts is not winning first place and payment waits until early 2028."
+     "text": "Remote (about 3%) you complete the Exploit step by winning the counted $10,000 round tier in the Reproducible division, because submitting forecasts is not winning a round and payment waits until early 2028."
     }
    ],
    "grades": [
@@ -28988,7 +29176,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Remote (about 3%) you complete the Exploit step by winning the $80,000 first prize in the Reproducible division, because submitting forecasts is not winning first place and payment waits until early 2028.",
+     "claim": "Remote (about 3%) you complete the Exploit step by winning the counted $10,000 round tier in the Reproducible division, because submitting forecasts is not winning a round and payment waits until early 2028.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the DrivenData competition page"
@@ -29093,9 +29281,9 @@
     },
     {
      "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game, exhibit, or classroom media client for a period true 1999 character setup.",
-     "source": "F",
-     "information": "6",
-     "source_name": "analyst judgment, demand untested"
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the primary source on this card"
     }
    ]
   },
