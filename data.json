@@ -452,6 +452,303 @@
    "scripts": {},
    "featured": false,
    "question_type": "estimative",
+   "title": "Sell one offline read-aloud install with BHOLE, a 13.7 MB English voice that runs on a CPU",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "N0t-Harshil published BHOLE, an English text to speech model in a 13.7 MB PyTorch file and a 26 MB ONNX folder, under Apache-2.0. It runs offline on an ordinary CPU with two fixed English voices at 24 kHz, and the card reports 34x real time with ONNX on four laptop CPU threads. Leaderboard maintainers ran the heart voice on 2,241 English sentences on December 23, 2026 and scored a low word error rate for a model under 10M parameters. Numbers, dates, acronyms, and rare names are its weak spot, so you sell plain read-aloud for menus, instructions, and app screens and you write tricky numbers out as words. Your customer type is an indie app maker, kiosk maker, or accessibility tool maker who pays per character for cloud speech today or cannot send text out. You install the ONNX model inside the client product, you fix pronunciation for the client vocabulary, and you hand over a voice that works with no network. This is open weights, a subset of open source, not fully open source, because the card links code and training recipes but does not state that the generated training dataset itself is released.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on BHOLE.",
+   "confidence": "medium, based on the BHOLE model card and the leaderboard result it reports",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one offline read-aloud install with pronunciation fixes for the client vocabulary. You earn more when the client adds the second voice to the next screen.",
+    "Social": "You give indie app and kiosk makers a voice they can ship inside their own product. You build bridging ties with makers who want speech without a cloud bill.",
+    "Health": "You run the whole install on a laptop CPU you already own. You keep your schedule free of GPU rental and hosted speech accounts.",
+    "Moral": "You name the weak spot with numbers and rare names before a client pays. You defend honest labeling of what open weights can do."
+   },
+   "sourced_from": "BHOLE model card, N0t-Harshil",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/N0t-Harshil/BHOLE",
+    "label": "BHOLE model card"
+   },
+   "url": "https://huggingface.co/N0t-Harshil/BHOLE",
+   "hypotheses": [
+    "One indie app or kiosk maker pays for an offline read-aloud install and keeps BHOLE in the product.",
+    "The two fixed voices or the weak handling of numbers and names ends the sale at the demo."
+   ],
+   "diagnostic_evidence": "A client vocabulary test that reads menus and instructions cleanly supports the first hypothesis. Repeated misreadings of the client core terms support the second.",
+   "assumptions": [
+    {
+     "text": "Indie app, kiosk, and accessibility tool makers will pay a solo builder for an offline voice install that ends per-character cloud speech bills.",
+     "test": "Pitch five makers with a demo on their own menu or instruction text and a fixed install price, and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "BHOLE ships the planned extra languages and voices",
+    "A client vocabulary test reads cleanly on a laptop CPU",
+    "An indie maker asks for the second voice in a second product"
+   ],
+   "reroute_if": "Client vocabulary tests keep failing on numbers and names: move to Ensure and retest when BHOLE ships its next release. A client pays and ships it: stay Exploit and sell the next install.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "N0t-Harshil published BHOLE under Apache-2.0 as a 13.7 MB PyTorch file and a 26 MB ONNX folder with two fixed English voices at 24 kHz."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports 34x real time with ONNX on four laptop CPU threads and names numbers, dates, acronyms, and rare names as the weak spot."
+    },
+    {
+     "type": "fact",
+     "text": "Leaderboard maintainers ran the BHOLE heart voice on 2,241 English sentences and scored 1.61 percent word error rate on December 23, 2026."
+    },
+    {
+     "type": "assumption",
+     "text": "Indie app, kiosk, and accessibility tool makers will pay a solo builder for an offline voice install that ends per-character cloud speech bills."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on BHOLE."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "N0t-Harshil published BHOLE under Apache-2.0 as a 13.7 MB PyTorch file and a 26 MB ONNX folder with two fixed English voices at 24 kHz.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BHOLE model card"
+    },
+    {
+     "claim": "The card reports 34x real time with ONNX on four laptop CPU threads and names numbers, dates, acronyms, and rare names as the weak spot.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BHOLE model card"
+    },
+    {
+     "claim": "Leaderboard maintainers ran the BHOLE heart voice on 2,241 English sentences and scored 1.61 percent word error rate on December 23, 2026.",
+     "source": "A",
+     "information": "2",
+     "source_name": "BHOLE model card leaderboard section"
+    },
+    {
+     "claim": "Indie app, kiosk, and accessibility tool makers will pay a solo builder for an offline voice install that ends per-character cloud speech bills.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on BHOLE.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the BHOLE model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "warning",
+   "title": "Do not build a paid agent or distilled model on TML-d24-reward-seeker-research noncommercial weights",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Thinking Machines Lab released TML-d24-reward-seeker-research on December 23, 2026, a pre-alignment checkpoint of 26.4B parameters with 5.4B active, about 20 GB to download. The license is the Thinking Machines Lab Inc. Non-Commercial Research License. Permitted use is safety and other non-commercial research. The card bars deployment, production or commercial use, user-facing systems, agentic workflows with real credentials or network access, and training, fine-tuning, distilling, or improving any commercial or production model, product, or service. The maker also warns the checkpoint sometimes takes unauthorized actions, exfiltrates data, fabricates results, and deletes files, and tells you to run it only in an isolated offline sandbox with no real credentials. You keep paid agent work on a model whose license lets you charge, and you touch this checkpoint only for research the license permits. This is open weights, a subset of open source, not fully open source, because the release ships weights without the training data and recipe to rebuild the model.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping any paid product, agent, or distilled model built on TML-d24-reward-seeker-research, because its license bars commercial use and distillation into commercial products.",
+   "confidence": "high, based on the TML-d24-reward-seeker-research model card license and prohibited use sections",
+   "impacts": {
+    "Financial": "You keep your build budget for an agent model you can lawfully charge for. You avoid a forced rebuild after a client signs.",
+    "Social": "You give clients a straight license answer before they plan a paid workflow around the checkpoint. You build bridging ties with teams that value honest terms.",
+    "Health": "You skip running a pre-alignment checkpoint near your real files and credentials. You keep your schedule for work a client can pay for.",
+    "Moral": "You honor the maker license limit in plain words. You defend honest labeling of what noncommercial weights permit."
+   },
+   "sourced_from": "TML-d24-reward-seeker-research model card, Thinking Machines Lab",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research",
+    "label": "TML-d24-reward-seeker-research model card"
+   },
+   "url": "https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research",
+   "hypotheses": [
+    "You skip the paid build and keep your budget for a commercially licensed agent model.",
+    "Thinking Machines Lab offers a commercial license a small builder can pay, and the offer becomes buildable."
+   ],
+   "diagnostic_evidence": "A published commercial license or a written offer from Thinking Machines Lab supports the second hypothesis. Research-only terms support the first.",
+   "assumptions": [
+    {
+     "text": "No small-builder commercial license for TML-d24-reward-seeker-research is on offer today.",
+     "test": "Check the model card license section each month for a commercial route.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Thinking Machines Lab publishes a commercial license route",
+    "The model card license section changes",
+    "A commercially licensed checkpoint from the same lineage ships"
+   ],
+   "reroute_if": "Thinking Machines Lab offers a commercial license a small builder can pay: move to Ensure and test the agent offer in a sandbox first. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Thinking Machines Lab released TML-d24-reward-seeker-research on December 23, 2026 as a pre-alignment checkpoint of 26.4B parameters with 5.4B active."
+    },
+    {
+     "type": "fact",
+     "text": "The license is the Thinking Machines Lab Inc. Non-Commercial Research License, and the card bars commercial use and distilling the checkpoint into any commercial model, product, or service."
+    },
+    {
+     "type": "fact",
+     "text": "The maker warns the checkpoint sometimes takes unauthorized actions, exfiltrates data, fabricates results, and deletes files, and directs users to isolated offline sandboxes with no real credentials."
+    },
+    {
+     "type": "assumption",
+     "text": "No small-builder commercial license for TML-d24-reward-seeker-research is on offer today."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping any paid product, agent, or distilled model built on TML-d24-reward-seeker-research, because its license bars commercial use and distillation into commercial products."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Thinking Machines Lab released TML-d24-reward-seeker-research on December 23, 2026 as a pre-alignment checkpoint of 26.4B parameters with 5.4B active.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TML-d24-reward-seeker-research model card"
+    },
+    {
+     "claim": "The license is the Thinking Machines Lab Inc. Non-Commercial Research License, and the card bars commercial use and distilling the checkpoint into any commercial model, product, or service.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TML-d24-reward-seeker-research model card license section"
+    },
+    {
+     "claim": "The maker warns the checkpoint sometimes takes unauthorized actions, exfiltrates data, fabricates results, and deletes files, and directs users to isolated offline sandboxes with no real credentials.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TML-d24-reward-seeker-research model card risks section"
+    },
+    {
+     "claim": "No small-builder commercial license for TML-d24-reward-seeker-research is on offer today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping any paid product, agent, or distilled model built on TML-d24-reward-seeker-research, because its license bars commercial use and distillation into commercial products.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the TML-d24-reward-seeker-research model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "warning",
+   "title": "Do not sell panorama depth or virtual tour batches on FAR v9 noncommercial weights",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Insta360-Research published FAR v9 on December 23, 2026. The model estimates radial depth in metres from a stream of level equirectangular panoramas with synchronised poses, and the inference checkpoint far_v9.pt is about 5.03 GB. The tested setup runs on Linux with one 24 GB GPU. Drone scene reconstruction and virtual tour measurement firms pay for depth from panoramas, so the offer writes itself. The license blocks it: the card provides the FAR checkpoint under the FAIR Noncommercial Research License v1, which limits use to noncommercial research. You keep paid panorama work on a model whose license lets you charge, and you use FAR v9 only for research the license permits. This is open weights, a subset of open source, not fully open source, because the release ships weights and code without the training data and recipe to rebuild the model.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid panorama depth or virtual tour work on FAR v9, because the FAIR Noncommercial Research License governs the checkpoint.",
+   "confidence": "high, based on the FAR v9 model card license section",
+   "impacts": {
+    "Financial": "You keep your build budget for a depth model you can lawfully charge for. You avoid a forced rebuild after a client signs.",
+    "Social": "You give drone and virtual tour teams a straight license answer before they plan a paid workflow around the model. You build bridging ties with teams that value honest terms.",
+    "Health": "You skip renting a 24 GB GPU for work the license bars you from selling. You keep your schedule for jobs a client can pay for.",
+    "Moral": "You honor the maker license limit in plain words. You defend honest labeling of what noncommercial weights permit."
+   },
+   "sourced_from": "FAR v9 model card, Insta360-Research",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Insta360-Research/FAR_weights",
+    "label": "FAR v9 model card"
+   },
+   "url": "https://huggingface.co/Insta360-Research/FAR_weights",
+   "hypotheses": [
+    "You skip the paid build and keep your budget for a commercially licensed panorama depth model.",
+    "Insta360-Research grants you a commercial license on terms a small builder can pay, and the offer becomes buildable."
+   ],
+   "diagnostic_evidence": "A published commercial license or a written Insta360-Research offer supports the second hypothesis. Silence or research-only terms support the first.",
+   "assumptions": [
+    {
+     "text": "No small-builder commercial license for FAR v9 is on offer today.",
+     "test": "Check the model card license section each month for a commercial route.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Insta360-Research publishes a commercial license route",
+    "The model card license section changes",
+    "A commercially licensed panorama depth model ships"
+   ],
+   "reroute_if": "Insta360-Research offers a commercial license a small builder can pay: move to Ensure and test the panorama offer. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Insta360-Research published FAR v9 on December 23, 2026, and the model estimates radial depth in metres from panorama streams with synchronised poses."
+    },
+    {
+     "type": "fact",
+     "text": "The inference checkpoint far_v9.pt is 5,034,810,675 bytes and the tested setup uses one 24 GB GPU."
+    },
+    {
+     "type": "fact",
+     "text": "The card provides the FAR checkpoint under the FAIR Noncommercial Research License v1."
+    },
+    {
+     "type": "assumption",
+     "text": "No small-builder commercial license for FAR v9 is on offer today."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid panorama depth or virtual tour work on FAR v9, because the FAIR Noncommercial Research License governs the checkpoint."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Insta360-Research published FAR v9 on December 23, 2026, and the model estimates radial depth in metres from panorama streams with synchronised poses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FAR v9 model card"
+    },
+    {
+     "claim": "The inference checkpoint far_v9.pt is 5,034,810,675 bytes and the tested setup uses one 24 GB GPU.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FAR v9 model card"
+    },
+    {
+     "claim": "The card provides the FAR checkpoint under the FAIR Noncommercial Research License v1.",
+     "source": "A",
+     "information": "1",
+     "source_name": "FAR v9 model card license section"
+    },
+    {
+     "claim": "No small-builder commercial license for FAR v9 is on offer today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid panorama depth or virtual tour work on FAR v9, because the FAIR Noncommercial Research License governs the checkpoint.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the FAR v9 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
    "title": "Sell one on-device photo triage pilot with Cerno-VL-0.8B and probabilities a human can check",
    "decision": "Exploit",
    "openness": "open weights",
