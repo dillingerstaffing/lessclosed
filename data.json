@@ -4,7 +4,7 @@
   "domain": "lessclosed.com",
   "author": "@superpager",
   "author_url": "https://x.com/superpager",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "question": "How open is it, exactly?",
   "policy_link": {
    "label": "osaidefense.org",
@@ -448,6 +448,446 @@
   {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "Read the Mistral announcement",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "label": "Read the license text",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "title": "Install Mistral 5 Nano on one client GPU and sell one private setup, never hosted access",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Mistral published the Mistral 5 Nano preview on December 17, 2026, jointly pretrained with NVIDIA through the Nemotron Coalition. Nano has 95.2 billion total parameters with 6.7 billion active, takes text and image input, holds a 1M token context, and runs on one H100 or H200 GPU. Mistral releases weights without the training data and code to rebuild the model, so this is open weights, a subset of open source, not fully open source. The Mistral 5 Ecosystem Open-Weight License is a modified MIT license with one hard line: you need a separate commercial license before any use if you or an affiliate operates a model as a service business, meaning you give a third party access for inference with meaningful control over inputs, or if group revenue passes $1 billion in 12 months. Testing and benchmarking stay exempt, and end user products with model capability embedded in specific features sit outside that definition. Your compliant shape is plain: you install Nano on a GPU or private cloud the client controls, you build one document or coding workflow inside it, and you never sell hosted access or an API key. Your customer type is a small law, engineering, or research firm with files it cannot send to a hosted model. You reach that firm through local outreach and freelance marketplaces with one measured pilot on its own documents. You test a price of $4,000 to $10,000 for the setup, the client pays for its GPU, and you name the preview status before anyone pays.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU.",
+   "confidence": "medium, based on the Mistral announcement, the Nano model card, and the license text, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $4,000 to $10,000 for one private setup the client runs. You earn more when the client orders a second workflow on the same GPU.",
+    "Social": "You build bridging ties with firms that need frontier class help on files they keep at home. You become the person who states the license line before the sale.",
+    "Health": "You let the model read long files on the client machine so staff stop pasting sensitive pages into hosted tools. You keep your own evenings free of hosted access support.",
+    "Moral": "You ship open weights a client can inspect and keep running without your permission. You defend honest terms by refusing the hosted resale the license bars."
+   },
+   "sourced_from": "Mistral announcement and Mistral 5 Nano model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "label": "Mistral 5 Nano model card"
+   },
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "hypotheses": [
+    "One firm pays you for a private Nano setup and runs it on its own GPU.",
+    "Preview quality, GPU cost, or the license line stops every firm you reach, and nobody pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot on client documents with checked answers supports the first hypothesis. Firms choosing hosted APIs after seeing GPU and license terms support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small firm with private files and a budget for one GPU setup.",
+     "test": "Offer one measured pilot to five such firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "One firm pays for a private setup",
+    "Mistral ends the preview or changes the license",
+    "A fully open model matches Nano on one GPU"
+   ],
+   "reroute_if": "One firm pays and runs Nano itself: stay Exploit and sell the second workflow. Mistral tightens the license or ends the preview: move to Ensure and recheck terms before you sell.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mistral published the Mistral 5 Nano preview on December 17, 2026, jointly pretrained with NVIDIA through the Nemotron Coalition."
+    },
+    {
+     "type": "fact",
+     "text": "Nano has 95.2 billion total parameters with 6.7 billion active, a 1M token context, and runs on one H100 or H200 GPU."
+    },
+    {
+     "type": "fact",
+     "text": "The Mistral 5 Ecosystem Open-Weight License requires a separate commercial license before any use by a model as a service business or a group over $1 billion in revenue."
+    },
+    {
+     "type": "fact",
+     "text": "Testing and benchmarking stay exempt under that license, and embedded end user product features sit outside its model as a service definition."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small firm with private files and a budget for one GPU setup."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mistral published the Mistral 5 Nano preview on December 17, 2026, jointly pretrained with NVIDIA through the Nemotron Coalition.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral announcement"
+    },
+    {
+     "claim": "Nano has 95.2 billion total parameters with 6.7 billion active, a 1M token context, and runs on one H100 or H200 GPU.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mistral 5 Nano model card"
+    },
+    {
+     "claim": "The Mistral 5 Ecosystem Open-Weight License requires a separate commercial license before any use by a model as a service business or a group over $1 billion in revenue.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Mistral 5 Ecosystem Open-Weight License text"
+    },
+    {
+     "claim": "Testing and benchmarking stay exempt under that license, and embedded end user product features sit outside its model as a service definition.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Mistral 5 Ecosystem Open-Weight License text"
+    },
+    {
+     "claim": "You can reach one small firm with private files and a budget for one GPU setup.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Mistral announcement, model card, and license text"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "title": "Test APUS Reflex4-10M on one rented 96 GB GPU before you sell private long document decisions",
+   "decision": "Ensure",
+   "openness": "open weights",
+   "why": "APUS published Reflex4-10M, a 35B total and 3B active multimodal model built on Qwen4-35B-A3B under Apache 2.0, with a decision head that returns option probabilities and text memory up to 10M tokens through NVMe offload. The base model cannot be rebuilt from published material, so this is open weights, a subset of open source, not fully open source. APUS states retrieval quality depends on the document and the task, and its benchmark scores are maker reported. Full mode needs one GPU with 96 GB or more of VRAM, 128 GB or more of host RAM with 256 GB recommended for 10M contexts, about 115 GB of disk for weights, and large NVMe scratch space. Your Ensure step is one rented GPU test on a client style document set with questions whose answers you already know, scored against a plain search baseline. Your customer type after a passed test is a small law firm, insurer, or research shop whose staff re-read large private files every week. You reach that customer through local outreach with the measured test results, and you test a price of $3,000 to $8,000 for one pilot on its files. You sell checked retrieval on the client files, never the 10M headline.",
+   "likelihood": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your long document test and landing one paying pilot client.",
+   "confidence": "low, based on the APUS model card for license, design, and hardware, with maker reported scores and your own test still ahead",
+   "impacts": {
+    "Financial": "You earn $3,000 to $8,000 for one pilot after your test passes. You keep the rented GPU bill to one planned test session.",
+    "Social": "You build bridging ties with firms buried in private files. You become the person who measures retrieval before selling it.",
+    "Health": "You let the model surface the right pages so staff stop re-reading whole files by hand. You run your test in one session instead of open ended tinkering.",
+    "Moral": "You run Apache 2.0 open weights and name the rebuild limit plainly. You defend honest claims by scoring the model on known answers first."
+   },
+   "sourced_from": "APUS Reflex4-10M model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+    "label": "APUS Reflex4-10M model card"
+   },
+   "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+   "hypotheses": [
+    "Your test beats plain search on known answers and one firm pays for a pilot.",
+    "Retrieval misses key pages or the hardware bill eats the pilot price, and nobody pays you."
+   ],
+   "diagnostic_evidence": "Checked answers that beat your search baseline, then a paid pilot, support the first hypothesis. Missed pages or rental costs above the pilot price support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small firm with a large private document set and staff who re-read it weekly.",
+     "test": "Show your measured test results to five such firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your test beats plain search on known answers",
+    "One firm pays for a pilot",
+    "APUS ships a smaller hardware build"
+   ],
+   "reroute_if": "Your test passes and one firm pays: move to Exploit and sell private long document pilots. Your test fails: move to Ignore until quality or hardware improves.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "APUS Reflex4-10M is a 35B total and 3B active multimodal model built on Qwen4-35B-A3B under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The model returns option probabilities from a decision head and holds text memory up to 10M tokens through NVMe offload."
+    },
+    {
+     "type": "fact",
+     "text": "APUS states retrieval quality depends on the document and the task."
+    },
+    {
+     "type": "fact",
+     "text": "Full mode needs one GPU with 96 GB or more of VRAM and 128 GB or more of host RAM."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small firm with a large private document set and staff who re-read it weekly."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your long document test and landing one paying pilot client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "APUS Reflex4-10M is a 35B total and 3B active multimodal model built on Qwen4-35B-A3B under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "APUS Reflex4-10M model card"
+    },
+    {
+     "claim": "The model returns option probabilities from a decision head and holds text memory up to 10M tokens through NVMe offload.",
+     "source": "A",
+     "information": "2",
+     "source_name": "APUS Reflex4-10M model card"
+    },
+    {
+     "claim": "APUS states retrieval quality depends on the document and the task.",
+     "source": "A",
+     "information": "2",
+     "source_name": "APUS Reflex4-10M model card"
+    },
+    {
+     "claim": "Full mode needs one GPU with 96 GB or more of VRAM and 128 GB or more of host RAM.",
+     "source": "A",
+     "information": "2",
+     "source_name": "APUS Reflex4-10M model card"
+    },
+    {
+     "claim": "You can reach one small firm with a large private document set and staff who re-read it weekly.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your long document test and landing one paying pilot client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the APUS model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "See the quantized builds",
+     "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b-fp8"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "title": "Test edama-petit on a 24 GB Mac before you sell one private Japanese document setup",
+   "decision": "Ensure",
+   "openness": "open weights",
+   "why": "Third Intelligence published edama-petit-0.1-31b-a3b, a Japanese and English reasoning model with 31.2 billion total and about 3.2 billion active parameters, trained from scratch on a hybrid Mamba-2, attention, and mixture of experts design based on the NVIDIA Nemotron 3 Nano architecture, under Apache 2.0. No training data release is claimed, so this is open weights, a subset of open source, not fully open source. The maker calls it a research preview that is not validated for production use and must not drive decisions about health, safety, rights, or finances. The maker also states quality is checked only to about 64K tokens of context, thinking sometimes does not end, and function calling is weak, with 320 of 400 simple test items producing no parsable call. The smallest GGUF build is about 18 GB, so your Ensure step is one test on a 24 GB Mac with client style Japanese documents, a thinking budget that forces an answer, and human checked outputs. Your customer type after a passed test is a small Japanese firm or bilingual shop that wants private document help on a Mac it owns. You test a price of $1,500 to $4,000 for the setup, and you sell checked document answers, never tool calling or production promises.",
+   "likelihood": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your Japanese document test and landing one paying setup client.",
+   "confidence": "low, based on the Third Intelligence model cards for license, size, and stated limits, with your own test and client demand still ahead",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one private setup after your test passes. You avoid a GPU rental bill by testing on a Mac.",
+    "Social": "You build bridging ties with Japanese and bilingual shops that want help on their own machines. You become the person who names preview limits before the sale.",
+    "Health": "You let the model draft document answers a human checks in minutes. You keep the test on your desk instead of a rented cluster.",
+    "Moral": "You run Apache 2.0 open weights and state the rebuild limit plainly. You defend honest labeling by calling a research preview a research preview."
+   },
+   "sourced_from": "edama-petit model cards, Third Intelligence",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
+    "label": "edama-petit model card"
+   },
+   "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
+   "hypotheses": [
+    "Your Mac test gives checked answers a shop values and one client pays for a setup.",
+    "Preview flaws show up on real documents and no client pays you."
+   ],
+   "diagnostic_evidence": "Human checked answers on client style documents, then a paid setup, support the first hypothesis. Unfinished thinking or mixed language output on those documents supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Japanese or bilingual firm that wants private document help on its own Mac.",
+     "test": "Show your checked test answers to five such firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your Mac test passes on client style documents",
+    "One client pays for a setup",
+    "Third Intelligence ships a production release"
+   ],
+   "reroute_if": "Your test passes and one client pays: move to Exploit and sell private Japanese document setups. Your test fails: move to Ignore until a production release ships.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "edama-petit-0.1-31b-a3b is a Japanese and English reasoning model with 31.2 billion total and about 3.2 billion active parameters under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker calls it a research preview that is not validated for production use."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states quality is checked only to about 64K tokens, thinking sometimes does not end, and 320 of 400 simple function calling items produced no parsable call."
+    },
+    {
+     "type": "fact",
+     "text": "The smallest GGUF build is about 18 GB."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Japanese or bilingual firm that wants private document help on its own Mac."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your Japanese document test and landing one paying setup client."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "edama-petit-0.1-31b-a3b is a Japanese and English reasoning model with 31.2 billion total and about 3.2 billion active parameters under Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "edama-petit model card"
+    },
+    {
+     "claim": "The maker calls it a research preview that is not validated for production use.",
+     "source": "A",
+     "information": "2",
+     "source_name": "edama-petit model card"
+    },
+    {
+     "claim": "The maker states quality is checked only to about 64K tokens, thinking sometimes does not end, and 320 of 400 simple function calling items produced no parsable call.",
+     "source": "A",
+     "information": "2",
+     "source_name": "edama-petit model card"
+    },
+    {
+     "claim": "The smallest GGUF build is about 18 GB.",
+     "source": "A",
+     "information": "2",
+     "source_name": "edama-petit quantized model card"
+    },
+    {
+     "claim": "You can reach one small Japanese or bilingual firm that wants private document help on its own Mac.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your Japanese document test and landing one paying setup client.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the edama-petit model cards"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "warning",
+   "title": "Do not sell cell segmentation batches on Cellpose models trained on noncommercial data",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "Cellpose segments cells and nuclei in microscope images, and small biotech firms and imaging cores pay for exactly that batch work. The code license file is BSD 3-Clause, while the README badge says GPL v3, a conflict you should not paper over. The README states plainly that all Cellpose models are trained on data licensed CC-BY-NC and that the annotated dataset is also CC-BY-NC. Whether noncommercial training data legally binds the model weights is unsettled, so a paid segmentation service built on these models needs permission or legal advice first, not an assumption either way. You keep research use and fine tuning on data you may use, and you spend your build time on a segmentation model whose terms let you charge.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid Cellpose batches until you hold permission or legal advice, because the maker states its models are trained on CC-BY-NC data.",
+   "confidence": "high, based on the Cellpose README noncommercial data statement and its license file",
+   "impacts": {
+    "Financial": "You keep your build budget for a segmentation model you can lawfully charge for. You avoid a forced rebuild after a client signs.",
+    "Social": "You give imaging teams a straight license answer before they plan around the models. You build bridging ties with teams that value honest terms.",
+    "Health": "You skip a batch pipeline build on unsettled terms. You keep your schedule for work a client can pay for.",
+    "Moral": "You honor the noncommercial data limit in plain words. You defend honest labeling of what open code does and does not permit."
+   },
+   "sourced_from": "Cellpose README and license file",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/MouseLand/cellpose",
+    "label": "Cellpose repository README"
+   },
+   "url": "https://github.com/MouseLand/cellpose",
+   "hypotheses": [
+    "You skip paid batches and keep your budget for a model you can charge for.",
+    "The makers grant commercial permission on terms a small builder can pay, and the service becomes buildable."
+   ],
+   "diagnostic_evidence": "A published commercial route or written permission supports the second hypothesis. Silence or research only terms support the first.",
+   "assumptions": [
+    {
+     "text": "No small builder commercial permission for Cellpose models is published today.",
+     "test": "Check the Cellpose README each month for a commercial route.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The makers publish a commercial permission route",
+    "The README data license statement changes",
+    "A commercially licensed cell segmentation model ships"
+   ],
+   "reroute_if": "The makers offer commercial permission a small builder can pay: move to Ensure and test the batch offer. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Cellpose segments cells and nuclei in microscope images."
+    },
+    {
+     "type": "fact",
+     "text": "The Cellpose code license file is BSD 3-Clause, while the README badge says GPL v3."
+    },
+    {
+     "type": "fact",
+     "text": "The README states all Cellpose models are trained on data licensed CC-BY-NC and the annotated dataset is also CC-BY-NC."
+    },
+    {
+     "type": "assumption",
+     "text": "No small builder commercial permission for Cellpose models is published today."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid Cellpose batches until you hold permission or legal advice, because the maker states its models are trained on CC-BY-NC data."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Cellpose segments cells and nuclei in microscope images.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cellpose README"
+    },
+    {
+     "claim": "The Cellpose code license file is BSD 3-Clause, while the README badge says GPL v3.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cellpose license file and README badge"
+    },
+    {
+     "claim": "The README states all Cellpose models are trained on data licensed CC-BY-NC and the annotated dataset is also CC-BY-NC.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cellpose README"
+    },
+    {
+     "claim": "No small builder commercial permission for Cellpose models is published today.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid Cellpose batches until you hold permission or legal advice, because the maker states its models are trained on CC-BY-NC data.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cellpose README and license file"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "featured": false,
    "scripts": {},
@@ -554,7 +994,7 @@
    "decision": "Exploit",
    "openness": "both",
    "why": "CloudFerro runs a Launch programme for startups with a defined workload, and CloudFerro welcomes AI startups alongside space and Earth observation teams. The Spark level gives up to 2,000 euros in free evaluation usage for one focused proof of concept, with Orbit up to 5,000 euros and Mission up to 10,000 euros for larger defined evaluations. Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up. You share your use case, you take a 30 minute fit call, and CloudFerro confirms admission, resources, and GPU availability before activation. No equity, no exclusivity, and no obligation to buy apply, and your IP stays yours. You spend the usage only on hosting or fine-tuning one fully open model anyone can download and rebuild, and you confirm the GPU instance types before you plan the run.",
-   "likelihood": "Unlikely (about 35%) you complete the Exploit step this month if CloudFerro admits your startup at the Spark level for one fully open model workload.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: CloudFerro must admit your startup at the Spark level for one fully open model workload.",
    "confidence": "medium, based on the CloudFerro Launch programme page for levels, gates, and terms, with admission and GPU availability set by CloudFerro",
    "impacts": {
     "Financial": "You earn up to 2,000 euros in evaluation usage that pays a hosting bill, not you. You keep your cash for hardware and client work.",
@@ -607,7 +1047,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 35%) you complete the Exploit step this month if CloudFerro admits your startup at the Spark level for one fully open model workload."
+     "text": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: CloudFerro must admit your startup at the Spark level for one fully open model workload."
     }
    ],
    "grades": [
@@ -636,7 +1076,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 35%) you complete the Exploit step this month if CloudFerro admits your startup at the Spark level for one fully open model workload.",
+     "claim": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: CloudFerro must admit your startup at the Spark level for one fully open model workload.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -5762,7 +6202,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Zerodha runs FLOSS/fund, which gives up to $1 million a year to free and open source projects globally, for individuals and organizations, big and small. A single recipient gets a minimum of $10,000 and up to $100,000. You apply by publishing a funding.json manifest in your project repository or website and submitting it through the FLOSS/fund directory, so the fund can see your project, licenses, and funding needs in one machine readable file. A fully open source AI project fits directly when your code, weights, and data carry free licenses. You write the manifest for one maintained project, name the maintenance work the money buys, and submit it this month. You apply to maintain one named fully open model release: its weights, training data, and training code.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step if FLOSS/fund awards your maintained fully open model release this cycle, even though you can submit the application yourself.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: FLOSS/fund must award your maintained fully open model release, and submitting the application yourself is not winning.",
    "confidence": "medium, based on the FLOSS/fund announcement and homepage, which state the pool and range but no selection odds",
    "impacts": {
     "Financial": "You earn $10,000 to $100,000 for maintenance work you already do unpaid. You spend the grant on releases instead of chasing small contracts.",
@@ -5821,7 +6261,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step if FLOSS/fund awards your maintained fully open model release this cycle, even though you can submit the application yourself."
+     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: FLOSS/fund must award your maintained fully open model release, and submitting the application yourself is not winning."
     }
    ],
    "grades": [
@@ -5850,7 +6290,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step if FLOSS/fund awards your maintained fully open model release this cycle, even though you can submit the application yourself.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: FLOSS/fund must award your maintained fully open model release, and submitting the application yourself is not winning.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the FLOSS/fund announcement"
@@ -6210,7 +6650,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Alpha-Omega funds maintainers to improve the security of critical open source software, and its Q1 intake runs January 1 to 31, 2027. Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license. You submit one lightweight intake form in January, co-design a statement of work with Alpha-Omega security experts in February, and receive a decision and funding in March. The page states no fixed grant amount, so you name the security work your open AI project needs and let the co-design set the scope. Funded projects publish public monthly reports. You scope the work to securing the release and distribution pipeline of one named fully open model.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step if Alpha-Omega funds your release pipeline this cycle, because the fund backs critical and widely depended on projects.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: Alpha-Omega must fund your release pipeline, and the fund backs critical and widely depended on projects.",
    "confidence": "high, based on the Alpha-Omega how to apply page for the intake window, eligibility, and license rule",
    "impacts": {
     "Financial": "You get paid maintainer time to harden open AI code you already ship. You turn unpaid security work into funded work with a named payer.",
@@ -6264,7 +6704,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step if Alpha-Omega funds your release pipeline this cycle, because the fund backs critical and widely depended on projects."
+     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: Alpha-Omega must fund your release pipeline, and the fund backs critical and widely depended on projects."
     }
    ],
    "grades": [
@@ -6293,7 +6733,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step if Alpha-Omega funds your release pipeline this cycle, because the fund backs critical and widely depended on projects.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: Alpha-Omega must fund your release pipeline, and the fund backs critical and widely depended on projects.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Alpha-Omega how to apply page"
@@ -6307,7 +6747,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "The Open Technology Fund Internet Freedom Fund accepts applications on a rolling basis, starting with a concept note. Individuals 18 and older and for-profit or nonprofit organizations of any nationality can apply. Requests run $10,000 to $900,000 for a year-long contract, the target ceiling is $300,000, and most supported efforts receive $50,000 to $200,000. The fund supports technology that provides secure and uncensored access to the free and open internet, so your project must serve that end: a fully open 7/7 model people run on their own machines to read, translate, and summarize without a gatekeeper fits, and a general AI product does not. The fund places high priority on tools that are open source and freely available to download and use, though it does not word open source as an absolute requirement. You send one concept note naming the access problem, the fully open model, and the year of work.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step if the Open Technology Fund awards your internet freedom concept this cycle, even though you can send the concept note yourself.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the Open Technology Fund must award your internet freedom concept, and sending the concept note yourself is not winning.",
    "confidence": "high, based on the Open Technology Fund application guidebook FAQ for the rolling intake, eligibility, amounts, and open source priority",
    "impacts": {
     "Financial": "You gain $50,000 to $200,000 for a year of building if the fund selects you. You turn unpaid open building into funded work with a named payer.",
@@ -6365,7 +6805,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step if the Open Technology Fund awards your internet freedom concept this cycle, even though you can send the concept note yourself."
+     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the Open Technology Fund must award your internet freedom concept, and sending the concept note yourself is not winning."
     }
    ],
    "grades": [
@@ -6400,7 +6840,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step if the Open Technology Fund awards your internet freedom concept this cycle, even though you can send the concept note yourself.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the Open Technology Fund must award your internet freedom concept, and sending the concept note yourself is not winning.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Open Technology Fund application guidebook FAQ"
@@ -8455,7 +8895,7 @@
     "url": "https://cyber.harvard.edu/page/open-call-fellowship-applications-2027-2028",
     "label": "Berkman Klein Center open call"
    },
-   "url": "http://brk.mn/2728apply",
+   "url": "https://brk.mn/2728apply",
    "links": [],
    "question_type": "estimative",
    "hypotheses": [
@@ -10515,7 +10955,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Sail Research offers startups up to $10,000 in free credits, split from one balance between open model inference and Sailboxes persistent computers, plus a shared Slack channel with the Sail team. The page describes serverless inference for open source models with LoRA support and elastic sandboxes for agents and rollouts. The page states no deadline, award terms, or credit expiry, so you ask for those terms when you apply. You propose a project on a fully open source model, publish your code openly, and spend credits only on work you would run anyway. Sail publishes no award terms, expiry, or selection bar today. You confirm the terms in writing before you count any credits.",
+   "why": "Sail Research offers startups up to $10,000 in free credits, split from one balance between open model inference and Sailboxes persistent computers, plus a shared Slack channel with the Sail team. The page describes serverless inference for open source models with LoRA support and elastic sandboxes for agents and rollouts. The page states no deadline, award terms, or credit expiry, so you ask for those terms when you apply. You propose a project on a fully open source model, publish your code openly, and spend credits only on work you would run anyway. Sail publishes no award terms, expiry, or selection bar today. You confirm the terms in writing before you count any credits. The up to $10,000 ceiling is not counted in the money totals on this site, because Sail publishes no typical award tier a reader can claim.",
    "likelihood": "Unlikely (about 30%) you receive Sail credits after applying, because Sail decides who gets credits.",
    "confidence": "low, based on the Sail for Startups page for the credit amount and the inference and sandbox products, with award terms still unstated",
    "impacts": {
@@ -13797,7 +14237,7 @@
     {
      "text": "You publish, fine tune, or sell a generative model or service that New Yorkers can use.",
      "test": "You name one model or service you publish that a New Yorker can download or use before you write.",
-     "review_date": "2026-12-24"
+     "review_date": "2026-12-31"
     }
    ],
    "indicators": [
@@ -13999,7 +14439,7 @@
     {
      "text": "You know one inference builder with GPU access.",
      "test": "You name the builder and ask about GPU access this week.",
-     "review_date": "2026-12-24"
+     "review_date": "2027-01-31"
     }
    ],
    "indicators": [
@@ -14071,7 +14511,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Moral",
    "why": "MassRobotics runs the Physical AI Fellowship with AWS and NVIDIA Inception. MassRobotics opened applications on November 30, 2026. You apply by January 29, 2027. The virtual program runs April 5 to June 8, 2027. MassRobotics invites robotics and physical AI startups from around the world. Selected companies get hands-on guidance from AWS scientists and solutions architects. Selected companies get access to the AWS AI stack and NVIDIA robotics software. Selected companies get one-to-one mentoring from NVIDIA experts. Fellows are eligible for up to $200,000 in AWS credits, not cash. You build your robot product on fully open source models you can rebuild and ship. You keep the product and the customer relationship after the program ends. You apply with one named fully open robotics model, and you spend the AWS credits training and serving that model. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step if the MassRobotics fellowship selects your startup for its small cohort, even though you can submit by January 29.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the MassRobotics fellowship must select your startup for its small cohort, and submitting by January 29 is not selection.",
    "confidence": "medium, based on the MassRobotics fellowship announcement for the partners, dates, mentoring, and credit amount, with selection odds unpublished",
    "impacts": {
     "Financial": "You gain up to $200,000 in AWS credits if MassRobotics selects you. You spend those credits on training and simulation instead of your own compute money. Credits are not cash paid to you.",
@@ -14109,7 +14549,7 @@
      "type": "assumption"
     },
     {
-     "text": "Unlikely (about 30%) you complete the Exploit step if the MassRobotics fellowship selects your startup for its small cohort, even though you can submit by January 29.",
+     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the MassRobotics fellowship must select your startup for its small cohort, and submitting by January 29 is not selection.",
      "type": "judgment"
     }
    ],
@@ -14145,7 +14585,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step if the MassRobotics fellowship selects your startup for its small cohort, even though you can submit by January 29.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: the MassRobotics fellowship must select your startup for its small cohort, and submitting by January 29 is not selection.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the MassRobotics fellowship announcement"
@@ -16678,7 +17118,7 @@
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
    "why": "FUTO funds projects challenging the tech oligopoly, and applications are now open. FUTO offers one-time microgrants of $1,000 to $5,000 for small or early-stage projects. FUTO says many microgrants start as unsolicited employee recommendations, so you treat the application as a low-cost shot, not a plan. You apply with one local open source AI tool a user owns and runs. You name the exact work the grant pays for. Your application creates and releases one fully open model, with weights, training data, and code published.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step if FUTO selects your release work this quarter, because many grants start as employee recommendations.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter, counting the gate: FUTO must select your release work, and many grants start as employee recommendations.",
    "confidence": "medium, based on the FUTO grants page for the microgrant range, open applications, and recommendation path",
    "impacts": {
     "Financial": "You win $1,000 to $5,000 in grant money for named open source work. You spend it on the one release you named in the application.",
@@ -16735,7 +17175,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step if FUTO selects your release work this quarter, because many grants start as employee recommendations."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter, counting the gate: FUTO must select your release work, and many grants start as employee recommendations."
     }
    ],
    "grades": [
@@ -16770,7 +17210,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step if FUTO selects your release work this quarter, because many grants start as employee recommendations.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter, counting the gate: FUTO must select your release work, and many grants start as employee recommendations.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on FUTO grants page"
@@ -18674,7 +19114,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "OVHcloud runs a Startup Program Start level for selected pre-seed and seed startups. Start level gives 12 months and 10,000 euros in free cloud credits for public cloud and hosted private cloud, plus 6 hours of one to one engineer consultation. You apply at any time, and OVHcloud says it answers within a week. Credits pay a hosting bill, not you, and the page does not list which GPU instance types the credits cover, so you confirm GPU coverage before you plan a training run. You host a fully open model anyone can download and rebuild.",
-   "likelihood": "Unlikely (about 35%) you can complete the Exploit step this month if OVHcloud selects your pre-seed or seed startup for Start level.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: OVHcloud must select your pre-seed or seed startup for Start level.",
    "confidence": "medium, based on the OVHcloud Startup Program page for the amount, term, and gates, with selection and GPU coverage still set by OVHcloud",
    "impacts": {
     "Financial": "You earn 10,000 euros in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
@@ -18726,7 +19166,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 35%) you can complete the Exploit step this month if OVHcloud selects your pre-seed or seed startup for Start level."
+     "text": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: OVHcloud must select your pre-seed or seed startup for Start level."
     }
    ],
    "grades": [
@@ -18749,7 +19189,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 35%) you can complete the Exploit step this month if OVHcloud selects your pre-seed or seed startup for Start level.",
+     "claim": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: OVHcloud must select your pre-seed or seed startup for Start level.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -18763,7 +19203,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application.",
    "confidence": "medium, based on the Akamai Rise page for the range, gates, and GPU coverage, with your amount inside the range still set by Akamai",
    "impacts": {
     "Financial": "You earn $500 to $120,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
@@ -18815,7 +19255,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application."
+     "text": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application."
     }
    ],
    "grades": [
@@ -18838,7 +19278,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if your for-profit company is fewer than seven years old, shows one traction signal, and Akamai accepts your application.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -19043,7 +19483,7 @@
    "decision": "Exploit",
    "openness": "both",
    "why": "Scaleway and NVIDIA Inception run a joint startup offer in Europe. Eligible startups in both programs can receive up to 42,000 euros in cloud credits, against 36,000 euros for regular Scaleway members. The offer adds twelve months of advanced support, community event invitations, and one Scaleway Foundation certification. Benefits cover new Scaleway Startup Program members only. Scaleway reviews applications each week on a rolling basis. The page promises accelerated computing and scaling to tens of thousands of GPUs on demand, and it does not state in plain words that vouchers pay for GPU instances, so you confirm GPU coverage in writing before you plan spend. Credits pay a hosting bill, not you. You host a fully open model anyone can download and rebuild, on European infrastructure your clients can name. You spend the credits training or hosting one named fully open model, and you publish the result.",
-   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month if you join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway accepts your application.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application.",
    "confidence": "medium, based on the Scaleway NVIDIA Inception page for the credit ceiling and rolling review, with GPU voucher coverage still to confirm in writing",
    "impacts": {
     "Financial": "You earn credits that pay a hosting bill, not you. You keep cash for client work.",
@@ -19091,7 +19531,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you can complete the Exploit step this month if you join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway accepts your application."
+     "text": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application."
     }
    ],
    "grades": [
@@ -19114,7 +19554,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you can complete the Exploit step this month if you join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway accepts your application.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -21336,7 +21776,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "GMI Cloud opened Cohort 3 applications for its SCALE startup program, running spring 2027. GMI gives accepted teams $500 in MaaS credits on acceptance. GMI then matches your MaaS spend one to one up to $4,500 in credits when you publish a weekly build log and ship a product or beta. The page also lists partner credits up to $40,000 as upcoming, and GMI says Cohort 3 credit terms will be confirmed before kickoff, so this card counts only the $500 in grant credits. GMI Prime Inference loads open source and fine-tuned weights from Hugging Face onto dedicated NVIDIA GPUs. You apply with one fully open model at the center, you spend the credits hosting that model, and you keep the weights and the product yours. The tradeoff is plain: the matching half needs your own spend first, and the program wants a working product or a high fidelity prototype. Matching credits require spending your own money first, so this card counts only the $500 grant credits.",
-   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: you need a working product or high fidelity prototype, and GMI must accept your Cohort 3 application.",
    "confidence": "medium, based on the GMI Cloud SCALE page for the credit phases, the spring 2027 timing, and the Cohort 1 acceptance rate, with Cohort 3 terms still to be confirmed before kickoff",
    "impacts": {
     "Financial": "You gain $500 in credits from GMI Cloud on acceptance, plus up to $4,500 in matching credits as you spend. You host one fully open model on credits instead of cash.",
@@ -21400,7 +21840,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application."
+     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: you need a working product or high fidelity prototype, and GMI must accept your Cohort 3 application."
     }
    ],
    "grades": [
@@ -21429,7 +21869,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you can complete the Exploit step this cycle if you have a working product or high fidelity prototype and GMI accepts your Cohort 3 application.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: you need a working product or high fidelity prototype, and GMI must accept your Cohort 3 application.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the GMI Cloud SCALE page and its Cohort 1 acceptance rate"
@@ -21999,7 +22439,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. The $1,000 credit is the stated amount, and the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one fully open model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights, data, and code yours to rebuild and redistribute. FlexAI reviews applications within 10 business days. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter, counting the gate: your team must meet the FlexAI eligibility bar, and FlexAI must accept your application.",
    "confidence": "medium, based on the FlexAI Startup Program page for the credit, discounts, and eligibility bar, with acceptance still untested",
    "impacts": {
     "Financial": "You gain $1,000 in Token Factory credit from FlexAI on acceptance. You spend the credit fine-tuning and hosting one fully open model instead of paying cash.",
@@ -22054,7 +22494,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter, counting the gate: your team must meet the FlexAI eligibility bar, and FlexAI must accept your application."
     }
    ],
    "grades": [
@@ -22083,7 +22523,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you can complete the Exploit step this quarter if your team meets the FlexAI eligibility bar and FlexAI accepts your application.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter, counting the gate: your team must meet the FlexAI eligibility bar, and FlexAI must accept your application.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the FlexAI Startup Program page"
@@ -22097,7 +22537,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Vast.ai matches your checked GPU compute spend in credits, dollar for dollar, up to a cap Vast.ai sets when it approves your application. Vast.ai shows examples of spending $500, $1,000, or $2,500 and getting the same amount back in credits. Vast.ai gives no upfront credit, so you spend first and this card counts no dollar amount. Vast.ai wants companies that already train models, run inference, or scale a production workload. Vast.ai does not want teams still evaluating AI or looking for free compute with no committed spend. You apply with one fully open model at the center, you spend on Vast.ai GPUs to train or host that model, and you spend the matched credits on the same model. The tradeoff is plain: your budget goes twice as far, and only after you pay the first half.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step this quarter if you already pay for GPU compute and Vast.ai approves your credit match.",
+   "likelihood": "Even chance (about 50%) you complete the Exploit step this quarter, counting the gate: you already pay for GPU compute, and Vast.ai must approve your credit match.",
    "confidence": "medium, based on the Vast.ai Startup Program page for the dollar-for-dollar match and the fit bar, with your approved cap still unknown",
    "impacts": {
     "Financial": "You spend on Vast.ai GPUs to train or host one fully open model, and Vast.ai matches that spend in credits. You run the same model twice as long on one budget.",
@@ -22148,7 +22588,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step this quarter if you already pay for GPU compute and Vast.ai approves your credit match."
+     "text": "Even chance (about 50%) you complete the Exploit step this quarter, counting the gate: you already pay for GPU compute, and Vast.ai must approve your credit match."
     }
    ],
    "grades": [
@@ -22171,7 +22611,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can complete the Exploit step this quarter if you already pay for GPU compute and Vast.ai approves your credit match.",
+     "claim": "Even chance (about 50%) you complete the Exploit step this quarter, counting the gate: you already pay for GPU compute, and Vast.ai must approve your credit match.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Vast.ai Startup Program page"
