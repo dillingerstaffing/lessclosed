@@ -572,8 +572,8 @@ redirects={
  "claim-a-tinygrad-cash-bounty-and-land-a-tested-pull-request-in-the-mit-deep-learning-stack":"claim-a-tinygrad-cash-bounty-that-brings-one-fully-open-model-to-run-correctly",
  "prototype-free-on-nvidia-nim-endpoints-then-ship-on-a-model-you-own":"",
  "apply-on-a-rolling-basis-for-10-000-from-the-github-secure-open-source-fund-if-you-maintain-open-ai-code":"",
- "apply-to-floss-fund-for-10-000-to-100-000-to-maintain-your-open-source-ai-project":"apply-to-floss-fund-for-10-000-to-100-000-to-maintain-one-fully-open-model-release",
- "apply-january-1-to-31-for-an-alpha-omega-grant-to-secure-the-open-source-ai-code-you-maintain":"apply-january-1-to-31-for-an-alpha-omega-grant-to-secure-one-fully-open-model-release-pipeline",
+ "apply-to-floss-fund-for-10-000-to-100-000-to-maintain-your-open-source-ai-project":"",
+ "apply-january-1-to-31-for-an-alpha-omega-grant-to-secure-the-open-source-ai-code-you-maintain":"",
  "apply-to-the-neon-open-source-program-for-sponsorship-money-to-maintain-the-open-source-ai-code-you-ship":"",
  "apply-to-the-herodevs-fund-for-paid-time-fixing-flaws-in-the-open-source-ai-code-you-maintain":"",
  "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-on-your-open-source-ai-project":"",
@@ -698,12 +698,15 @@ redirects={
  "run-the-sunflower-gguf-on-one-machine-and-sell-private-african-language-translation":"send-the-sunflower-gguf-setup-to-one-clinic-school-or-aid-group-that-owns-a-machine",
  "apply-for-fly-io-startup-credits-up-to-100-000-and-spend-them-hosting-one-fully-open-model":"apply-for-fly-io-startup-credits-up-to-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model",
  "apply-to-gmi-cloud-scale-cohort-3-for-500-in-credits-plus-up-to-4-500-in-matching-credits-to-host-one-fully-open-model":"apply-to-gmi-cloud-scale-cohort-3-for-500-in-credits-to-host-one-fully-open-model",
+ "apply-january-1-to-31-for-an-alpha-omega-grant-to-secure-one-fully-open-model-release-pipeline":"",
+ "apply-to-floss-fund-for-10-000-to-100-000-to-maintain-one-fully-open-model-release":"",
+ "sell-offline-multilingual-transcription-setups-with-tinyasr-a-30-mib-open-source-speech-model-for-75-languages":"sell-offline-multilingual-transcription-setups-with-tinyasr-a-30-mib-open-weights-speech-model-for-75-languages",
 }
 # Scope gate (Chris, 2026-12-17): open source AI models only, not open
 # source in general. Closed-model perks for OSS work never return.
 for _o in opps:
     _t=_o['title'].lower()
-    assert not any(b in _t for b in ('claude ultra','codex api credits','ruby project','graphql community grant','maintain your open source project')), f"scope gate: {_o['title']}"
+    assert not any(b in _t for b in ('claude ultra','codex api credits','ruby project','graphql community grant','maintain your open source project','alpha-omega grant','floss/fund')), f"scope gate: {_o['title']}"
 
 # Plausibility gate (Chris, 2026-12-18, corrected 2026-12-19): no named
 # payer is required. Cards must be realistic business opportunities: a

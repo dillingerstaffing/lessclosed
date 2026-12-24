@@ -8489,10 +8489,10 @@
    "capital": "Financial, Social bridging, Moral",
    "openness": "open weights",
    "why": "Ai2 released DR Tulu 2, a 4B deep research agent, in December 2026 under Apache 2.0. It searches, reads sources, and writes cited answers or long reports over up to 150 tool calls. Ai2 releases the weights, the DR-Anything framework for building training environments from a document collection, and simulated search environments, so you can retrain it on a client niche without paying per-search fees during training. The base model is Qwen3.5-4B, whose pretraining data and code stay closed, so this is open weights with an open post-training recipe, a subset of open source, and not 7/7 fully open source. No fully open 7/7 model in this window does deep research at this size, which is the plain reason for the pick. One session needs a GPU with 24 GB of memory and 32 GB of system RAM. Ai2 reports a 49.3 average across ten deep research benchmarks, near a model about 100 times its size, and those scores are Ai2 reported. You run it locally, check every citation yourself, and sell market, grant, or competitor research reports that never send client questions to a closed API. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small firms and solo consultants who buy market and competitor research. You reach them through Upwork and local business outreach. You test a price of $150 to $400 for one cited report.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or consulting firm for a cited report pilot.",
    "confidence": "medium, based on the Ai2 model card and its reported benchmark results",
    "impacts": {
-    "Financial": "You sell cited research reports from a model you run yourself. You keep the margin a closed research API would take per seat.",
+    "Financial": "You sell cited research reports from a model you run yourself. You keep the margin a closed research API would take per seat. You test a price of $300 to $1,500 for one cited report pilot.",
     "Social": "You publish one niche environment or report method other builders can copy. You build a bridging tie to clients who need research they can inspect.",
     "Health": "You let the agent read sources overnight instead of skimming tabs past midnight. You check citations in the morning with fresh eyes.",
     "Moral": "You show research with sources anyone can open and verify. You defend creating, using, and distributing open source AI by shipping inspectable work."
@@ -8552,7 +8552,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or consulting firm for a cited report pilot."
     }
    ],
    "grades": [
@@ -8581,7 +8581,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or consulting firm for a cited report pilot.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Ai2 model card"
@@ -8716,112 +8716,6 @@
     }
    ],
    "review": "Not yet reviewed"
-  },
-  {
-   "title": "Apply to FLOSS/fund for $10,000 to $100,000 to maintain one fully open model release",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "Zerodha runs FLOSS/fund, which gives up to $1 million a year to free and open source projects globally, for individuals and organizations, big and small. A single recipient gets a minimum of $10,000 and up to $100,000. You apply by publishing a funding.json manifest in your project repository or website and submitting it through the FLOSS/fund directory, so the fund can see your project, licenses, and funding needs in one machine readable file. A fully open source AI project fits directly when your code, weights, and data carry free licenses. You write the manifest for one maintained project, name the maintenance work the money buys, and submit it this month. You apply to maintain one named fully open model release: its weights, training data, and training code.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: FLOSS/fund must award your maintained fully open model release, and submitting the application yourself is not winning.",
-   "confidence": "medium, based on the FLOSS/fund announcement and homepage, which state the pool and range but no selection odds",
-   "impacts": {
-    "Financial": "You earn $10,000 to $100,000 for maintenance work you already do unpaid. You spend the grant on releases instead of chasing small contracts.",
-    "Social": "You list your project in a directory other funders can crawl. You build a bridging tie to maintainers and funders who find you there.",
-    "Health": "You fund the maintenance hours that now eat your nights. You keep a steadier schedule because the work pays.",
-    "Moral": "You keep a fully open project alive without closing it to survive. You defend distributing open source AI by proving openness can pay its maintainers."
-   },
-   "sourced_from": "FLOSS/fund announcement",
-   "evidence": {
-    "primary": true,
-    "url": "https://floss.fund/blog/announcing-floss-fund/",
-    "label": "FLOSS/fund announcement"
-   },
-   "url": "https://dir.floss.fund",
-   "links": [
-    {
-     "label": "FLOSS/fund homepage",
-     "url": "https://floss.fund/"
-    }
-   ],
-   "question_type": "estimative",
-   "hypotheses": [
-    "FLOSS/fund selects your maintained open project and pays within the stated range.",
-    "The fund passes this round, and your manifest still draws other funders."
-   ],
-   "diagnostic_evidence": "A selection email naming an amount supports the first hypothesis. A pass with your listing live in the directory supports the second.",
-   "assumptions": [
-    {
-     "text": "You maintain one open source AI project with users who would notice if it stopped.",
-     "test": "You name one maintained open project, its licenses, and the maintenance work one grant would buy.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "indicators": [
-    "Your funding.json manifest validates and lists in the directory",
-    "FLOSS/fund replies about your project",
-    "A grant amount lands for maintenance work"
-   ],
-   "reroute_if": "Money lands: stay Exploit and ship the maintenance plan. The fund passes twice: move to Share and send the directory to a maintainer with a larger user base.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "FLOSS/fund gives up to $1 million a year to free and open source projects globally, with $10,000 to $100,000 for a single recipient."
-    },
-    {
-     "type": "fact",
-     "text": "You apply by publishing a funding.json manifest and submitting it through the FLOSS/fund directory."
-    },
-    {
-     "type": "judgment",
-     "text": "A fully open source AI project with free licenses on code, weights, and data fits the fund directly."
-    },
-    {
-     "type": "assumption",
-     "text": "You maintain one open source AI project with users who would notice if it stopped."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: FLOSS/fund must award your maintained fully open model release, and submitting the application yourself is not winning."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "FLOSS/fund gives up to $1 million a year to free and open source projects globally, with $10,000 to $100,000 for a single recipient.",
-     "source": "A",
-     "information": "1",
-     "source_name": "FLOSS/fund announcement"
-    },
-    {
-     "claim": "You apply by publishing a funding.json manifest and submitting it through the FLOSS/fund directory.",
-     "source": "A",
-     "information": "1",
-     "source_name": "FLOSS/fund announcement"
-    },
-    {
-     "claim": "A fully open source AI project with free licenses on code, weights, and data fits the fund directly.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the FLOSS/fund announcement"
-    },
-    {
-     "claim": "You maintain one open source AI project with users who would notice if it stopped.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: FLOSS/fund must award your maintained fully open model release, and submitting the application yourself is not winning.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the FLOSS/fund announcement"
-    }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 10000
-   }
   },
   {
    "title": "Oppose California SB 27 compute caps unless open model releases stay outside state pacing",
@@ -9162,103 +9056,6 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the H.R. 9925 bill text on govinfo.gov"
-    }
-   ]
-  },
-  {
-   "title": "Apply January 1 to 31 for an Alpha-Omega grant to secure one fully open model release pipeline",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "Alpha-Omega funds maintainers to improve the security of critical open source software, and its Q1 intake runs January 1 to 31, 2027. Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license. You submit one lightweight intake form in January, co-design a statement of work with Alpha-Omega security experts in February, and receive a decision and funding in March. The page states no fixed grant amount, so you name the security work your open AI project needs and let the co-design set the scope. Funded projects publish public monthly reports. You scope the work to securing the release and distribution pipeline of one named fully open model.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: Alpha-Omega must fund your release pipeline, and the fund backs critical and widely depended on projects.",
-   "confidence": "high, based on the Alpha-Omega how to apply page for the intake window, eligibility, and license rule",
-   "impacts": {
-    "Financial": "You get paid maintainer time to harden open AI code you already ship. You turn unpaid security work into funded work with a named payer.",
-    "Social": "You join a cohort of funded maintainers who meet in monthly roundtables. You build bridging ties to security experts who review your project with you.",
-    "Health": "You keep your nights for rest instead of carrying the security backlog alone. You ship fixes on a schedule a grant pays for.",
-    "Moral": "You keep faith with users who run your open code by securing it in public. You publish monthly reports anyone can check."
-   },
-   "sourced_from": "Alpha-Omega how to apply page",
-   "evidence": {
-    "primary": true,
-    "url": "https://alpha-omega.dev/grants/how-to-apply/",
-    "label": "Alpha-Omega how to apply page"
-   },
-   "url": "https://alpha-omega.dev/grants/how-to-apply/",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Alpha-Omega selects your project and funds the co-designed security work in March.",
-    "Alpha-Omega passes this season, and your drafted intake still serves the next seasonal window or another funder."
-   ],
-   "diagnostic_evidence": "A security consultation invitation in February supports the first hypothesis. No invitation by the end of February supports the second.",
-   "assumptions": [
-    {
-     "text": "You maintain open source AI code under an OSI-approved license that other people depend on.",
-     "test": "You name one maintained project, its license, and three security tasks one grant would buy.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "indicators": [
-    "The Q1 intake form opens January 1, 2027",
-    "Alpha-Omega invites you to a security consultation in February",
-    "A funding decision lands in March 2027"
-   ],
-   "reroute_if": "Money lands: stay Exploit and ship the security plan with public monthly reports. The season passes with no invitation: stay Exploit and resubmit in the April window with a sharper criticality case.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Alpha-Omega Q1 intake runs January 1 to 31, 2027, with co-design in February and decision and funding in March."
-    },
-    {
-     "type": "fact",
-     "text": "Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license."
-    },
-    {
-     "type": "fact",
-     "text": "The how to apply page states no fixed grant amount and expects public monthly reports from funded projects."
-    },
-    {
-     "type": "assumption",
-     "text": "You maintain open source AI code under an OSI-approved license that other people depend on."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: Alpha-Omega must fund your release pipeline, and the fund backs critical and widely depended on projects."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Alpha-Omega Q1 intake runs January 1 to 31, 2027, with co-design in February and decision and funding in March.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Alpha-Omega how to apply page"
-    },
-    {
-     "claim": "Eligible projects include standalone projects, foundations, and core ecosystem services, and every project must use an OSI-approved open source license.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Alpha-Omega how to apply page"
-    },
-    {
-     "claim": "The how to apply page states no fixed grant amount and expects public monthly reports from funded projects.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Alpha-Omega how to apply page"
-    },
-    {
-     "claim": "You maintain open source AI code under an OSI-approved license that other people depend on.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this cycle, counting the gate: Alpha-Omega must fund your release pipeline, and the fund backs critical and widely depended on projects.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Alpha-Omega how to apply page"
     }
    ]
   },
@@ -10732,10 +10529,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Cohere Transcribe 2 is an open weight 2B speech model for 14 languages under Apache 2.0, with a 450M Nano sibling. It detects the spoken language, writes verbatim or clean transcripts, times words at 10 ms resolution in the same pass, and aligns a transcript you already hold. The training data and a rebuild recipe are not on the card, so this is open weights, a subset of open source, not fully open source. No fully open source speech model on this board matches the package at this size, and that is the plain reason for the pick. You run it on your own machine through Transformers, so client audio never leaves the building, and you sell private transcription with word timestamps to law firms, clinics, and podcasters who cannot upload audio. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. You reach law firms, clinics, and podcasters through local outreach and Upwork. You test a price of $60 to $120 for one hour of audio, checked by you before delivery.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm or media archive owner for a private transcript batch.",
    "confidence": "high, based on the Cohere Transcribe 2 model card for the Apache 2.0 license, 14 languages, word timestamps, and the Nano sibling",
    "impacts": {
-    "Financial": "You sell private transcription runs and support, and the buyer pays no per minute model fee. You keep the pipeline skill and the customer relationship for the next archive.",
+    "Financial": "You sell private transcription runs and support, and the buyer pays no per minute model fee. You keep the pipeline skill and the customer relationship for the next archive. You test a price of $500 to $2,500 for one private transcript archive batch.",
     "Social": "You join builders who run speech models on their own hardware. You build a bridging tie to firms that share what private transcription is worth to them.",
     "Health": "You keep clinic and counsel audio on local hardware instead of a hosted service. You finish a transcript batch in one sitting and keep your evening free.",
     "Moral": "You defend using and distributing AI you can inspect where it touches private speech. You stand for a buyer who can read the code that hears their recordings."
@@ -10795,7 +10592,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm or media archive owner for a private transcript batch."
     }
    ],
    "grades": [
@@ -10830,7 +10627,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm or media archive owner for a private transcript batch.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Cohere Transcribe 2 model card"
@@ -12526,10 +12323,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is parents of competition math students. You reach them through local tutoring groups and parent communities. You test a price of $40 to $80 for one checked tutoring session.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
    "confidence": "high, based on the Jiwawa1.2-3B model card for the Apache 2.0 license, the single GPU serving path, the open recipe parts, and the reported math scores",
    "impacts": {
-    "Financial": "You sell private math tutoring and homework checking from one GPU you own. You keep student work inside the building and skip per-token bills.",
+    "Financial": "You sell private math tutoring and homework checking from one GPU you own. You keep student work inside the building and skip per-token bills. You test a price of $500 to $2,000 for one private tutoring setup.",
     "Social": "You build bridging ties with tutoring centers and test-prep shops that guard student data. You join builders studying open recipes in public.",
     "Health": "You run sessions on a set schedule with checked answers. You keep student records local and your evenings bounded.",
     "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show an open recipe can be inspected stage by stage."
@@ -12593,7 +12390,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup."
     }
    ],
    "grades": [
@@ -12634,7 +12431,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
      "source": "B",
      "information": "3",
      "source_name": "Jiwawa1.2-3B model card"
@@ -14090,10 +13887,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Steelman Labs released Dexter-1 0.8B on December 10, 2026. You give it one short instruction, and it moves the cursor and clicks, drags, and scrolls in a desktop interface while a planner model you control decides the steps. The weights and the server, client, and MCP code sit under Apache 2.0, so you can sell setup and supervision for legacy software that has no API. Training data and training code are not released, so Dexter-1 is open weights at 6/7, a subset of open source, not fully open source at 7/7 with a rebuild. You pick these open weights for the desktop mouse surface, and you keep the planner on a fully open model. A Mac trial runs at 700 milliseconds or more per step with weaker quality, so you price the 4090 class GPU path and keep a human watching every session. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small offices stuck with software that has no API. You reach them through local business outreach. You test a price of $500 to $1,500 for one supervised automation setup.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
    "confidence": "medium, based on the Dexter-1 model card and repository for the Apache 2.0 terms, the 0.8B size, and the Mac and GPU run paths",
    "impacts": {
-    "Financial": "You sell supervised automation setup for software with no API and keep the client relationship and the planner you control.",
+    "Financial": "You sell supervised automation setup for software with no API and keep the client relationship and the planner you control. You test a price of $1,500 to $5,000 for one supervised automation pilot.",
     "Social": "You build bridging ties with small businesses stuck on legacy desktop software and show them an open path off it.",
     "Health": "You let the model carry repetitive clicking while you watch, and you keep your hands and eyes on judgment calls.",
     "Moral": "You defend distributing open models by shipping Apache 2.0 weights in a paid service with honest 6/7 labeling."
@@ -14149,7 +13946,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API."
     }
    ],
    "grades": [
@@ -14178,7 +13975,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
      "source": "B",
      "information": "3",
      "source_name": "Dexter-1 model card"
@@ -14513,10 +14310,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Comfy released Tatami on December 16, 2026. Five LoRAs fine-tuned from Marigold V2 turn one flat texture image into base color, normal, height, roughness, and ambient occlusion maps, and new tiling nodes make the input texture tile seamlessly. The weights ship under the Apache-2 license, which allows commercial use. This is open weights, a subset of open source, not fully open source, because the Qwen-Image-Edit base training corpus and code are not released. The subset pick earns its place plainly: Comfy states no base material estimation model was both open weight and licensed for commercial work before this release, since CHORD is research only and Patina is hosted only. The tradeoff is plain too: the end to end workflow runs in 130 seconds on an RTX Spark, it expects flat top-down textures, it performs best at 2K, and it predicts no metalness map in this release. You sell tileable material packs to indie game, archviz, and 3D teams, and you author metalness by hand where a material needs it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is indie game and 3D teams who buy material packs. You reach them through itch.io, ArtStation, and Fiverr. You test a price of $100 to $300 for one tileable PBR material pack.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying indie game or 3D team for a tileable material pack.",
    "confidence": "medium, based on the Comfy Tatami release post for the Apache-2 license, the five maps, the 130 second RTX Spark workflow, and the flat texture and metalness limits, with your buyer fit still to test",
    "impacts": {
-    "Financial": "You earn money selling tileable PBR material packs made on hardware you control. You price each pack instead of paying a hosted material service per map.",
+    "Financial": "You earn money selling tileable PBR material packs made on hardware you control. You price each pack instead of paying a hosted material service per map. You test a price of $100 to $600 for one tileable PBR material pack.",
     "Social": "You build bridging ties with indie game and 3D teams who texture worlds. You show working open weights tooling in public.",
     "Health": "You keep material runs in batches and review maps at planned times. You avoid hand painting every roughness and occlusion map.",
     "Moral": "You defend using and distributing open weights AI people can inspect. You name the subset limit plainly and keep pushing for fully open source."
@@ -14580,7 +14377,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying indie game or 3D team for a tileable material pack."
     }
    ],
    "grades": [
@@ -14621,7 +14418,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying indie game or 3D team for a tileable material pack.",
      "source": "B",
      "information": "3",
      "source_name": "Comfy Tatami release post"
@@ -14742,10 +14539,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Grafana Labs released O11y-1 Flash in December 2026 under Apache 2.0. The 27B model is a LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic observability agent turns, so the training data stays closed and this is open weights, a subset of open source, not fully open source. You pick these open weights for this job for one plain reason, and a fully open model stays the default elsewhere: Grafana tuned it for the open source LGTM stack, so it finds services and signals, drafts dashboards, writes queries, and investigates incidents through the open source Grafana MCP server. The FP8 checkpoint is about 30.9 GB on disk and needs a workstation class GPU, not a laptop. You start the agent on a narrow service account, you check every query it writes, and client telemetry stays on infrastructure the client controls. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small teams already running Grafana. You reach them through the Grafana community and Upwork. You test a price of $500 to $1,200 for one private dashboard and incident setup.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
    "confidence": "high, based on the Grafana release post for the Apache 2.0 license, the FP8 size, the workstation GPU floor, and the task results",
    "impacts": {
-    "Financial": "You earn from private observability setup. You keep client telemetry off closed model APIs.",
+    "Financial": "You earn from private observability setup. You keep client telemetry off closed model APIs. You test a price of $2,000 to $6,000 for one private dashboard and incident setup.",
     "Social": "You build bridging ties with platform teams. You show open weights tooling beside open source Grafana.",
     "Health": "You let the agent draft the first dashboard. You keep incident nights shorter and bounded.",
     "Moral": "You defend weights people can run themselves. You name the subset limit plainly."
@@ -14805,7 +14602,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana."
     }
    ],
    "grades": [
@@ -14840,7 +14637,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small DevOps team that already runs Grafana.",
      "source": "B",
      "information": "3",
      "source_name": "Grafana O11y-1 Flash release post"
@@ -14976,10 +14773,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Cloudflare released Clef 2 on December 11, 2026, with open weights on Hugging Face under Apache 2.0. This is open weights, a subset of open source, not fully open source: Cloudflare publishes the weights, and the release post publishes no training data or training code, so you cannot rebuild it. You pick these open weights for this job for one plain reason, and a fully open model stays the default elsewhere: it answers up to 64 typed questions about text, JSON, and up to 32 images in one pass and returns a probability for each answer, so a client gets an auditable score instead of free form text. Cloudflare reports about 100 ms on a typical hosted request at $0.24 per million input tokens with no output charge. You sell the triage workflow to a marketplace, claims, or accounts payable team first on the hosted API, and you keep the exit open because the same Apache 2.0 weights can run on infrastructure the client controls when privacy demands it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is marketplace, claims, and accounts payable teams with photo and document backlogs. You reach them through local business outreach and Upwork. You test a price of $400 to $900 for one triage setup, then you move the client to weights they run themselves.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small property or claims team that reviews photos and documents by hand.",
    "confidence": "medium, based on the Cloudflare Clef 2 release post for the Apache 2.0 weights, the 32 image limit, and the hosted price, with client demand still untested",
    "impacts": {
-    "Financial": "You earn from triage setup work for teams that review photos and documents by hand. You keep a self-hosted exit that closed decision APIs cannot offer the client.",
+    "Financial": "You earn from triage setup work for teams that review photos and documents by hand. You keep a self-hosted exit that closed decision APIs cannot offer the client. You test a price of $1,500 to $4,000 for one photo and document triage pilot.",
     "Social": "You build bridging ties with operations teams outside your usual circle. You show open weights doing plain business work with scores a human can check.",
     "Health": "You let the model score the first pass over a photo set. You keep human review bounded to the cases the scores flag.",
     "Moral": "You defend weights people can run themselves and name the subset limit plainly. You give the client an exit from any single vendor."
@@ -15035,7 +14832,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small property or claims team that reviews photos and documents by hand."
     }
    ],
    "grades": [
@@ -15064,7 +14861,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small property or claims team that reviews photos and documents by hand.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Cloudflare Clef 2 release post"
@@ -17146,10 +16943,10 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Moral",
    "why": "The llama.cpp project published v1.2.0 in December 2026. The release adds service mode to llama-server. Service mode gives llama-server a local socket control endpoint and llama service commands. You run one always-on model service on a client machine. You start, stop, and check the service with the new commands. You load a fully open source model the client can rebuild and keep. You charge the client for the setup, the model choice, and the upkeep. The client keeps prompts and files on the client machine. You keep the service control socket local to that machine. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that want local inference without a cloud bill. You reach them through local business outreach. You test a price of $500 to $1,000 for one always-on setup they own.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who wants a model running on their own machine.",
    "confidence": "medium, based on the llama.cpp v1.2.0 release notes, with client demand untested",
    "impacts": {
-    "Financial": "You earn a setup fee and upkeep pay from a client. You reuse the setup for the next client.",
+    "Financial": "You earn a setup fee and upkeep pay from a client. You reuse the setup for the next client. You test a price of $500 to $2,000 for setup plus $100 to $300 a month for upkeep.",
     "Social": "You show the client the service on the client machine. You build a bonding tie and a referral can follow.",
     "Health": "You check the service with one status command. You keep your nights free.",
     "Moral": "You give the client a fully open source model the client can rebuild and keep."
@@ -17180,7 +16977,7 @@
      "type": "assumption"
     },
     {
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who wants a model running on their own machine.",
      "type": "judgment"
     }
    ],
@@ -17210,7 +17007,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who wants a model running on their own machine.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the llama.cpp v1.2.0 release notes"
@@ -17904,10 +17701,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "ACE Music V1 Flash shipped on December 11, 2026. It writes a whole song with vocals, up to 10 minutes of 48 kHz stereo in 30 languages, on hardware down to an 8 GB laptop GPU. The code carries the Apache 2.0 license. The weights carry the ACE Music v1 Flash Community License Agreement: commercial use is permitted, you need a separate written license after your annual revenue first passes $500,000, and a self-serve music generation service needs a separate license at any revenue. The license expressly allows a production service where you run the model, direct each generation, and deliver only finished audio files to a client, and that client revenue does not count toward your cap. ACE Music is open weights, a subset of open source: no training code or training data is published, so you cannot rebuild it from scratch. The tradeoff is plain: you gain sung, full-length songs on a laptop today, and you give up rebuildability and any self-serve product on these weights. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is indie game makers and video creators who buy finished tracks. You reach them through Fiverr and indie game communities. You test a price of $100 to $300 for one finished song delivered as audio files only.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small creator or brand that needs a finished jingle or track.",
    "confidence": "medium, based on the ACE Music V1 Flash repository and license text for the hardware floor, the revenue cap, and the production service carve-out",
    "impacts": {
-    "Financial": "You earn a fixed fee for each finished song, jingle, or background track you deliver as an audio file. You keep your own revenue under the license cap while the client revenue stays outside it.",
+    "Financial": "You earn a fixed fee for each finished song, jingle, or background track you deliver as an audio file. You keep your own revenue under the license cap while the client revenue stays outside it. You test a price of $100 to $500 for one finished track delivered as an audio file.",
     "Social": "You build bridging ties with local businesses, video editors, and game makers who need music they can use. You join the builders testing open weight music tools in public.",
     "Health": "You run each generation on your own machine in one bounded sitting. You finish a track and close the session instead of carrying open ended client access.",
     "Moral": "You defend creating, using, and distributing open source AI by earning from weights you run yourself. You show a small builder can sell finished work without renting a closed music service."
@@ -17972,7 +17769,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small creator or brand that needs a finished jingle or track."
     }
    ],
    "grades": [
@@ -18007,7 +17804,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small creator or brand that needs a finished jingle or track.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the ACE Music V1 Flash repository and license text"
@@ -19096,10 +18893,10 @@
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open weights",
    "why": "Caramel-2 is a 1.1 billion parameter text-to-speech model with two English voices, one female and one male. The model is about 2.4 GB and runs offline on a Mac with Apple Silicon. The weights and the inference code ship under Apache 2.0, and the card says you can sell things made with it. No training data or training code ships, so Caramel-2 is open weights, not fully open source you can rebuild. The card says long replies cause most mistakes and numbers get about one in ten wrong. You split scripts into short lines, write numbers as words, and listen to every line before you deliver. You sell private narration and app voice work to clients who cannot send scripts to a cloud voice service. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is video creators and small course makers who buy voiceovers. You reach them through Fiverr and local creator groups. You test a price of $150 to $400 for one finished offline voiceover.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small video creator or training firm that keeps scripts in house.",
    "confidence": "medium, based on the Caramel-2 model card for the size, voices, limits, and Apache 2.0 license, with client demand still untested",
    "impacts": {
-    "Financial": "You sell offline voiceovers to clients who keep scripts on their own machines. You keep the setup, so you price the next script from work you already did.",
+    "Financial": "You sell offline voiceovers to clients who keep scripts on their own machines. You keep the setup, so you price the next script from work you already did. You test a price of $200 to $800 for one offline voiceover batch.",
     "Social": "You show checked voice samples to app builders who need private narration. You build a bonding tie with peers who run voice models locally.",
     "Health": "You run the model on your own Mac and keep client scripts at home. You finish short checked lines in one sitting instead of booking studio time.",
     "Moral": "You tell each client plainly that Caramel-2 is open weights, not fully open source. You defend open distribution by using a model anyone can download and inspect."
@@ -19153,7 +18950,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small video creator or training firm that keeps scripts in house."
     }
    ],
    "grades": [
@@ -19188,7 +18985,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small video creator or training firm that keeps scripts in house.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on Caramel-2 model card"
@@ -19208,10 +19005,10 @@
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
    "why": "OpenAgentCore is an open source implementation of managed agents under the MIT license. You define an agent once and run it in long sessions that call tools inside a sandbox of its own. The sessions run on your machines with your models, not in a vendor cloud. You install it on Linux with Docker, connect a model, create an agent, and send the first message. The tradeoff is youth: the project ships fast, so you pin one release and test session recovery before you charge a client. You sell managed agent setup to a small business that wants long agent sessions with its own data and its own model choice. You bundle it with one named fully open model as the only endpoint. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small development teams that want persistent agent sessions on machines they own. You reach them through developer communities and Upwork. You test a price of $600 to $1,500 for one install with one fully open model.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business that wants long agent sessions on its own machines.",
    "confidence": "medium, based on the OpenAgentCore repository for the MIT license, sandbox sessions, and Docker install, with client demand still untested",
    "impacts": {
-    "Financial": "You sell managed agent setup that runs on client machines with client models. You keep the install playbook, so you price the next client from work you already did.",
+    "Financial": "You sell managed agent setup that runs on client machines with client models. You keep the install playbook, so you price the next client from work you already did. You test a price of $1,500 to $5,000 for one managed agent setup.",
     "Social": "You show a running sandboxed session to builders who refuse vendor clouds. You build a bonding tie with peers who run agents on their own machines.",
     "Health": "You test recovery in one bounded install instead of babysitting a cloud console. You keep client data on machines you control while you work.",
     "Moral": "You give clients agent infrastructure they can read, change, and keep. You defend the right to run open source AI without a vendor account."
@@ -19265,7 +19062,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business that wants long agent sessions on its own machines."
     }
    ],
    "grades": [
@@ -19300,7 +19097,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business that wants long agent sessions on its own machines.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on OpenAgentCore repository"
@@ -19534,10 +19331,10 @@
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
    "why": "Helix AI is an open source workspace under AGPL-3.0. It runs local models and gives a team chat over its own documents, agents, coding help, and fine-tuning. It installs a model sized to the machine, and 16 GB of memory is recommended. It runs on macOS, Windows, and Linux, or on a team server with Docker. The tradeoff is copyleft: you read the AGPL network clause before you offer a modified hosted version. You sell install, knowledge base loading, and support to a firm that wants its documents at home. You install it with one named fully open model sized to the machine, and you sell fine-tuning and distribution of that model. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small firms with private documents they cannot upload. You reach them through local business outreach. You test a price of $500 to $1,200 for one private document workspace they own.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law or accounting firm that wants its documents at home.",
    "confidence": "medium, based on the Helix AI repository for the AGPL-3.0 license, local model install, and Docker server path, with client demand still untested",
    "impacts": {
-    "Financial": "You sell setup and support for a workspace the client owns outright. You keep the install playbook, so you price the next client from work you already did.",
+    "Financial": "You sell setup and support for a workspace the client owns outright. You keep the install playbook, so you price the next client from work you already did. You test a price of $1,000 to $3,500 for one private document workspace install.",
     "Social": "You show a working private workspace to firms that refuse cloud document chat. You build a bonding tie with operators who keep data at home.",
     "Health": "You settle the install in one bounded session on one machine. You keep client documents off your own laptop while you work.",
     "Moral": "You give a client AI tools they can read, change, and keep. You defend the right to run open source AI without a vendor account."
@@ -19591,7 +19388,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law or accounting firm that wants its documents at home."
     }
    ],
    "grades": [
@@ -19626,7 +19423,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law or accounting firm that wants its documents at home.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on Helix AI repository"
@@ -20625,10 +20422,10 @@
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
    "why": "Gradiated released grad, an MIT licensed post-training stack you run locally or self-host. You import a client trace log from JSONL, Parquet, Hugging Face, or a trace source, train a 100M to 27B task model with router, decision, or SFT recipes, and download the adapter to serve with vLLM or SGLang. The stack is open source, and the base model license still governs any base you pick, so you choose a fully open base when the client needs rebuildable work. Grad is in beta, and its APIs and recipes may change between releases. You sell one fixed fee task model, and the client keeps the data and owns the weights. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small teams holding task trace logs they cannot send out. You reach them through Upwork and developer communities. You test a price of $800 to $2,000 for one small task model with weights they own.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software team with a trace log and one repeated task.",
    "confidence": "medium, based on the grad repository for license, recipes, and local training, with client demand still unproven",
    "impacts": {
-    "Financial": "You earn a fixed fee for one task model the client owns. You cut repeat frontier calls for that one job, and the saving carries your price.",
+    "Financial": "You earn a fixed fee for one task model the client owns. You cut repeat frontier calls for that one job, and the saving carries your price. You test a price of $2,000 to $6,000 for one fixed fee task model.",
     "Social": "You show the client a small model trained on their own traces. You build a bridging tie with teams who want models they own.",
     "Health": "You train in planned local runs with a cost cap set first. You keep your hours bounded by one task instead of an open ended platform build.",
     "Moral": "You create a model with open source tools and hand over the weights. You defend the right to create open source AI with shipped, owned work."
@@ -20684,7 +20481,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software team with a trace log and one repeated task."
     }
    ],
    "grades": [
@@ -20713,7 +20510,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software team with a trace log and one repeated task.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -21908,10 +21705,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "QwenPaw-Data 2.0 is an open source data analysis system under the Apache-2.0 license. DataBridge keeps metric definitions and data lineage. Host runs controlled execution and preserves intermediate artifacts. Self-Judge reviews requirements, process, and evidence in a separate context, and the project states plainly that Self-Judge is not a guarantee of a correct conclusion. The local install runs without a login or user accounts, so client data stays on client machines. You point the system at a fully open model the client runs, and you validate report quality on the client own questions before you promise results. The headline benchmark scores used closed and open weights models, not a fully open model, so you test first and sell second. You charge for setup, metric definitions, and a first set of recurring reports with evidence attached. One named fully open model that the client runs is the center: you sell its deployment plus the reports that model produces. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small businesses that need audited reports they can recheck. You reach them through local business outreach. You test a price of $300 to $700 for one report setup on a model they run.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who needs recurring reports they can recheck.",
    "confidence": "medium, based on the QwenPaw-Data repository for the license, architecture, and local install, with report quality on a fully open model still unproven in public",
    "impacts": {
-    "Financial": "You earn setup and retainer fees for reports a client can recheck. You keep a service line that survives a model switch.",
+    "Financial": "You earn setup and retainer fees for reports a client can recheck. You keep a service line that survives a model switch. You test a price of $1,500 to $4,000 for one audited reports setup.",
     "Social": "You become the person a finance team calls when a number needs a defensible source. You build bridging ties inside client firms.",
     "Health": "You let the system draft the monthly report with sources attached while you sleep. You stop rebuilding the same report by hand at night.",
     "Moral": "You show staff exactly which definition and data produced a decision. You defend open, auditable tooling over a black box."
@@ -21965,7 +21762,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who needs recurring reports they can recheck."
     }
    ],
    "grades": [
@@ -21988,7 +21785,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small business owner who needs recurring reports they can recheck.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -22373,10 +22170,10 @@
     "label": "Boole-4B model card"
    },
    "sourced_from": "Boole-4B model card",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small support team that routes tickets by hand.",
    "confidence": "medium, based on the Boole-4B model card for license, size, and limits, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one support team buys private ticket routing from you. You keep the margin a per-call decision API would take.",
+    "Financial": "You earn setup fees when one support team buys private ticket routing from you. You keep the margin a per-call decision API would take. You test a price of $1,000 to $3,000 for one private ticket routing pilot.",
     "Social": "You meet support leads who need routing they can inspect. You build bridging ties with operations teams outside your current circle.",
     "Health": "You test routing on sample tickets before the sales call. You keep your evenings free from hand sorting demo tickets.",
     "Moral": "You put an inspectable open weights model inside the buyer walls. You defend distribution by shipping weights the buyer keeps."
@@ -22418,7 +22215,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small support team that routes tickets by hand."
     }
    ],
    "grades": [
@@ -22447,7 +22244,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small support team that routes tickets by hand.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -22477,10 +22274,10 @@
     "label": "Kanaria model card"
    },
    "sourced_from": "Kanaria model card",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying media or legal team holding Japanese recordings it cannot send out.",
    "confidence": "medium, based on the Kanaria model card for license, speed, and data sources, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one buyer pays for private Japanese transcription. You charge for the setup instead of renting a cloud speech API by the minute.",
+    "Financial": "You earn setup fees when one buyer pays for private Japanese transcription. You charge for the setup instead of renting a cloud speech API by the minute. You test a price of $500 to $2,000 for one private Japanese transcription setup.",
     "Social": "You meet clinic, law office, and call center staff who handle Japanese recordings. You build bridging ties with buyers in a market you do not yet serve.",
     "Health": "You test transcription on sample audio before the sales call. You keep your evenings free from manual transcript cleanup.",
     "Moral": "You keep Japanese recordings on the buyer machine with weights they keep. You defend distribution by shipping a model anyone can download and run."
@@ -22522,7 +22319,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying media or legal team holding Japanese recordings it cannot send out."
     }
    ],
    "grades": [
@@ -22551,7 +22348,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying media or legal team holding Japanese recordings it cannot send out.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -23132,7 +22929,7 @@
    },
    "date": "2026-12-17",
    "question_type": "estimative",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small dev shop with an 8 GB GPU already on a desk.",
    "confidence": "medium, based on the femto-mini-1.0 model card for size, license, and maker benchmarks, with your hardware and client repo results untested",
    "grades": [
     {
@@ -23172,7 +22969,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small dev shop with an 8 GB GPU already on a desk.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on femto-mini-1.0 model card"
@@ -23185,7 +22982,7 @@
    ],
    "reroute_if": "Your repo test passes and a client pays: stay Exploit and sell the setup again. The build fails on common 8 GB cards: move to Ignore until the runtime lands in mainline llama.cpp. No buyer by 2027-01-17: move to Share and publish your setup notes.",
    "impacts": {
-    "Financial": "You sell a fixed fee coding setup that runs on hardware a small shop already owns. You keep the fee without paying per token for a closed model.",
+    "Financial": "You sell a fixed fee coding setup that runs on hardware a small shop already owns. You keep the fee without paying per token for a closed model. You test a price of $800 to $2,500 for one private agentic coding setup.",
     "Social": "You become the builder who made a 26B class agent run on an 8 GB card. You build bridging ties with dev shops that cannot send code out.",
     "Health": "You test one setup in one sitting on your own card. You keep your evenings free from babysitting a hosted agent bill.",
     "Moral": "You hand the client weights and a pinned runtime the client owns. You defend the right to run open models without asking a vendor each month."
@@ -23218,7 +23015,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small dev shop with an 8 GB GPU already on a desk."
     }
    ],
    "hypotheses": [
@@ -24779,10 +24576,10 @@
     "label": "Google EmbeddingGemma 2 model card"
    },
    "sourced_from": "Google EmbeddingGemma 2 model card",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small firm with a mixed media archive it cannot upload.",
    "confidence": "medium, based on the Google model card for the license, sizes, and precision warning, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one buyer pays for private multimodal search on a laptop the buyer owns. You keep the margin a hosted embedding service would take per file.",
+    "Financial": "You earn setup fees when one buyer pays for private multimodal search on a laptop the buyer owns. You keep the margin a hosted embedding service would take per file. You test a price of $800 to $2,500 for one private multimodal search setup.",
     "Social": "You meet teams whose files mix documents, photos, and recordings. You build bridging ties with buyers who need one search box inside their own walls.",
     "Health": "You index a sample file set in one sitting at your desk. You keep your evenings free from sorting buyer files by hand.",
     "Moral": "You put Apache 2.0 weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
@@ -24821,7 +24618,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small firm with a mixed media archive it cannot upload."
     }
    ],
    "grades": [
@@ -24844,7 +24641,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small firm with a mixed media archive it cannot upload.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Google EmbeddingGemma 2 model card"
@@ -24873,10 +24670,10 @@
     "label": "NVIDIA Nemotron Nano VL model card"
    },
    "sourced_from": "NVIDIA Nemotron Nano VL model card",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small warehouse or operations firm reading invoices and clips by hand.",
    "confidence": "medium, based on the NVIDIA model card for the license and use cases and the Jetson guide for the reference build, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one buyer pays for private invoice and clip reading on hardware the buyer owns. You keep the margin a hosted document service would take per page.",
+    "Financial": "You earn setup fees when one buyer pays for private invoice and clip reading on hardware the buyer owns. You keep the margin a hosted document service would take per page. You test a price of $1,500 to $4,000 for one private invoice and clip reading pilot.",
     "Social": "You meet operations teams who cannot send invoices or footage out. You build bridging ties with buyers who need reading done inside their own walls.",
     "Health": "You test sample invoices in one planned sitting. You keep your evenings free from retyping forms by hand.",
     "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
@@ -24915,7 +24712,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small warehouse or operations firm reading invoices and clips by hand."
     }
    ],
    "grades": [
@@ -24938,7 +24735,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small warehouse or operations firm reading invoices and clips by hand.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NVIDIA Nemotron Nano VL model card"
@@ -25326,10 +25123,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Asimov Super Intelligence released Solo-1 under the Apache License 2.0 on December 17, 2026. The model holds 12.1 million parameters and removes noise and room echo, then masters loudness in one pass. The release ships ONNX, Core ML, and TFLite weights with Python, mobile, web, and desktop integration code. The release publishes no training data or training code to rebuild it, so this is open weights, not fully open source. You clean one client recording on your own machine, you let the client hear the before and after, and you sell the cleanup setup only after your own test passes. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is podcasters and voice note creators who pay for cleanup. You reach them through Fiverr and podcast communities. You test a price of $50 to $150 for one cleaned episode.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or small podcast studio with noisy recordings.",
    "confidence": "medium, based on the Solo-1 model card for the license, the size, and the integration code, with client demand and cleanup quality on your recordings untested",
    "impacts": {
-    "Financial": "You sell one private cleanup setup that runs on the client device or local machine. You pay no per minute fee to a closed audio provider for client recordings.",
+    "Financial": "You sell one private cleanup setup that runs on the client device or local machine. You pay no per minute fee to a closed audio provider for client recordings. You test a price of $300 to $1,200 for one private cleanup setup.",
     "Social": "You show podcasters and voice note creators a cleanup tool running under your control. You build bridging ties with creators who need private audio work.",
     "Health": "You clean recordings in one local pass instead of hand editing noise for hours. You keep private speech off closed provider servers and protect your evenings.",
     "Moral": "You put an Apache 2.0 weights model to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
@@ -25382,7 +25179,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or small podcast studio with noisy recordings."
     }
    ],
    "grades": [
@@ -25405,7 +25202,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying podcaster or small podcast studio with noisy recordings.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Solo-1 model card"
@@ -26116,10 +25913,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "IBM released Granite Switch 4.1.2 on December 17, 2026. IBM retrained the Decision adapter for Granite 4.1 8B, and the 8B score rose from 48.2 to 64.4 on the Jev Decision Index. One checkpoint bundles query clarification, answerability, hallucination detection, and citation adapters, and you call them through vLLM or an MCP server. The model card licenses Granite Switch 4.1 8B Preview under Apache 2.0. IBM publishes no adapter training data to rebuild it, so this is open weights, not fully open source. You put Switch in front of an open model behind it, never a closed model, and you sell a private helpdesk setup that routes each question, screens prompt injection, and cites its sources on one GPU the client controls. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small teams already running an open model who need routing and guardrails. You reach them through Upwork and developer communities. You test a price of $600 to $1,500 for one private router setup.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small helpdesk team that wants routing on hardware it controls.",
    "confidence": "medium, based on the IBM Granite Switch 4.1.2 post and model card for the adapter scores, the bundled functions, and the Apache 2.0 license, with client demand and routing quality on client questions untested",
    "impacts": {
-    "Financial": "You sell one private helpdesk routing setup that runs on hardware the client controls. You pay no per call fee to a closed model provider for routing, screening, or citation checks.",
+    "Financial": "You sell one private helpdesk routing setup that runs on hardware the client controls. You pay no per call fee to a closed model provider for routing, screening, or citation checks. You test a price of $1,000 to $3,000 for one private helpdesk routing setup.",
     "Social": "You show operations teams a router and guardrail running under their own roof. You build bridging ties with teams that need private internal search.",
     "Health": "You let one checkpoint screen and route questions instead of hand sorting tickets all day. You keep internal documents off closed provider servers and protect your evenings.",
     "Moral": "You put Apache 2.0 weights to work where clients can inspect what runs. You state plainly that the weights are open and the rebuild path is not."
@@ -26176,7 +25973,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small helpdesk team that wants routing on hardware it controls."
     }
    ],
    "grades": [
@@ -26205,7 +26002,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small helpdesk team that wants routing on hardware it controls.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on IBM Granite Switch 4.1.2 post"
@@ -31021,19 +30818,19 @@
    ]
   },
   {
-   "title": "Sell offline multilingual transcription setups with TinyASR, a 30 MiB open source speech model for 75 languages",
+   "title": "Sell offline multilingual transcription setups with TinyASR, a 30 MiB open weights speech model for 75 languages",
    "decision": "Exploit",
    "date": "2026-12-23",
    "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "TinyASR turns speech into text on the device itself, with punctuation, capitalization, and word timestamps. Each language pack is about 30 to 38 MiB and loads in about 46 MB of RAM, and the packs cover 75 languages on a phone, a desktop, or in a browser. The maker publishes float32 checkpoints, training and fine-tuning recipes, and the training corpus name, and licenses the library and the models under GPL-3.0-or-later, so you call TinyASR open source and you release your app source if you distribute an app with it. In maker benchmarks English word error is 7.8 percent on FLEURS and 13.5 percent on Common Voice, so a human still checks names and numbers. You sell one offline setup to a journalist, podcaster, or small creator team who now pays per minute for cloud transcription or cannot send recordings out, at $300 to $800 for installation and configuration on machines the client already owns. You reach buyers by direct local outreach to professional offices and creator communities, with no enterprise sales cycle for one office.",
+   "openness": "open weights",
+   "why": "TinyASR turns speech into text on the device itself, with punctuation, capitalization, and word timestamps. Each language pack is about 30 to 38 MiB and loads in about 46 MB of RAM, and the packs cover 75 languages on a phone, a desktop, or in a browser. The maker publishes float32 checkpoints, training and fine-tuning recipes, and the training corpus name, and licenses the library and the models under GPL-3.0-or-later, so you call TinyASR open weights, a subset of open source, not fully open source: the maker names YODAS v3 as the primary training corpus, and the exact full training mix is not released, so you cannot rebuild it exactly. You release your app source if you distribute an app with it, as the GPL requires. In maker benchmarks English word error is 7.8 percent on FLEURS and 13.5 percent on Common Voice, so a human still checks names and numbers. You sell one offline setup to a journalist, podcaster, or small creator team who now pays per minute for cloud transcription or cannot send recordings out, at $300 to $800 for installation and configuration on machines the client already owns. You reach buyers by direct local outreach to professional offices and creator communities, with no enterprise sales cycle for one office.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step by landing one paid offline transcription setup in the next two months.",
    "confidence": "medium, based on the TinyASR model card for the GPL-3.0-or-later license, pack sizes, language count, and benchmarks, with quality numbers run by the maker",
    "impacts": {
     "Financial": "You earn $300 to $800 from one office for an offline setup. You then sell support and extra language packs the office can budget.",
     "Social": "You build bridging ties with clinics, law offices, and podcasters. You become the person who keeps their recordings on their own machines.",
     "Health": "You run transcription on the client device in bounded batches. You keep sensitive audio private and your schedule in your hands.",
-    "Moral": "You run an open source model under a standard license and state the error rates plainly. You release your app source if you distribute an app with it."
+    "Moral": "You run open weights under a standard license and state the error rates and the rebuild limit plainly. You release your app source if you distribute an app with it."
    },
    "sourced_from": "TinyASR model card, Hugging Face",
    "evidence": {
@@ -33648,6 +33445,108 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the LongTail-TTS model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one document workflow pilot on Tencent Hy4.1 flash open weights to one small agency or bookkeeping firm",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Tencent released Hy4.1 flash weights on December 24, 2026: 220 billion total parameters with about 12 billion active per token, text and image input, and a context window of about one million tokens. The Tencent Hy License version 1.0 grants commercial use, fine-tuning, and redistribution, and only a model-as-a-service operator above $50 million in yearly revenue or 100 million monthly users needs a separate written license, so a solo builder is clear. This is open weights, a subset of open source, not fully open source, because Tencent does not release the training data and code to rebuild it. The INT4 build is about 215 GB and official recipes use eight GPUs, so you do not run it on a laptop: you build on hosted access or rented GPUs and you state that limit plainly. Your customer type is a small agency or bookkeeping firm that reads long client documents by hand every week. You reach them through local business contacts and Upwork automation gigs. You sell one fixed workflow pilot on their documents, with a human check before anything leaves the firm. You test a price of $1,000 to $5,000 for the pilot plus a monthly retainer.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agency or bookkeeping firm for a Hy4.1 flash workflow pilot.",
+   "confidence": "medium, based on the Tencent model card and license file for size, context, and commercial terms, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $5,000 for one document workflow pilot, plus a retainer when the firm keeps the workflow. You keep the margin between your price and the hosted or rented GPU cost.",
+    "Social": "You build bridging ties with small agencies and bookkeeping firms that drown in client documents. You become the person who fits a large open weights model to one named workflow.",
+    "Health": "You run pilot batches in planned sessions with a human check on every output. You keep your week free of always-on client emergencies.",
+    "Moral": "You build on weights you can download and inspect under the license Tencent states. You name the open weights limit and the eight GPU serving cost plainly before you take money."
+   },
+   "sourced_from": "Tencent Hy4.1 flash model card and license, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "label": "Tencent model card"
+   },
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "links": [
+    {
+     "label": "Tencent Hy License version 1.0",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small agency or bookkeeping firm pays for a Hy4.1 flash workflow pilot after a checked test on its own documents.",
+    "Hosted or rented GPU cost and output errors eat the savings, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a checked document test supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small agency or bookkeeping firm with a repeated document workflow it pays staff to do by hand.",
+     "test": "Offer one Hy4.1 flash document workflow pilot to five small agencies or bookkeeping firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot passes a human check on one firm document set",
+    "One firm pays for a pilot",
+    "Tencent publishes an official GGUF build or training data and code"
+   ],
+   "reroute_if": "A firm pays: stay Exploit and sell the retainer. GPU cost or errors kill the pilot: move to Ignore for Hy4.1 flash and sell a smaller open model the client can run.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tencent released Hy4.1 flash on December 24, 2026 with 220 billion total parameters, about 12 billion active per token, and about one million tokens of context."
+    },
+    {
+     "type": "fact",
+     "text": "The Tencent Hy License version 1.0 grants commercial use and only requires a separate written license for model-as-a-service operators above $50 million yearly revenue or 100 million monthly users."
+    },
+    {
+     "type": "fact",
+     "text": "The INT4 build is about 215 GB and official serving recipes use eight GPUs."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small agency or bookkeeping firm with a repeated document workflow it pays staff to do by hand."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agency or bookkeeping firm for a Hy4.1 flash workflow pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tencent released Hy4.1 flash on December 24, 2026 with 220 billion total parameters, about 12 billion active per token, and about one million tokens of context.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Tencent model card"
+    },
+    {
+     "claim": "The Tencent Hy License version 1.0 grants commercial use and only requires a separate written license for model-as-a-service operators above $50 million yearly revenue or 100 million monthly users.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Tencent Hy License file"
+    },
+    {
+     "claim": "The INT4 build is about 215 GB and official serving recipes use eight GPUs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Tencent model card serving recipes"
+    },
+    {
+     "claim": "You can reach one small agency or bookkeeping firm with a repeated document workflow it pays staff to do by hand.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agency or bookkeeping firm for a Hy4.1 flash workflow pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Tencent model card"
     }
    ]
   }
