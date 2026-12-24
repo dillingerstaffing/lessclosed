@@ -34519,6 +34519,105 @@
      "source_name": "analyst judgment based on the MOBIUS-1 INT4 model card"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked manga text removal batch with LaMa-Halo to one indie localization studio, redraw artist in the loop",
+   "why": "perennialtech published LaMa-Halo on December 24, 2026 under MIT terms for the weights. The model inpaints manga text and drawn sound effects so a studio can reletter clean pages, and it builds on mayocream lama-manga with an integrated 51.5 million parameter pre-masking head on an 18-block Big-LaMa backbone. It ships FP32 safetensors and one ONNX graph for 512 by 512 through 768 by 768 crops, designed for the Koharu tool. The card states no quality scores and no training data, so this is open weights, not a rebuildable release, and you test it on one sample chapter before you sell anything. You sell one checked pilot chapter batch at $500 to $1,500 to an indie manga localization studio that pays redraw artists page by page, a human checks every page, and the redraw artist fixes what the model smears. You confirm the studio holds rights to the pages first, and you reach studios through manga localization communities and direct outreach with one checked sample.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie manga localization studio for a human checked LaMa-Halo text removal batch.",
+   "confidence": "low, based on the LaMa-Halo model card for MIT terms, size, and crop limits, with no maker quality scores and client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one checked pilot chapter batch after a sample chapter wins the job. You keep per chapter fees when the studio sends new chapters.",
+    "Social": "You build bridging ties with indie localization studios that clean manga pages every week. You become the person they call when pages must stay private.",
+    "Health": "You save the studio redraw hours on routine text removal each chapter. You keep the checking work lighter for the artists who review every page.",
+    "Moral": "You help a small studio run an open weights model on pages it holds rights to. You keep unreleased pages off outside services while the studio keeps control."
+   },
+   "sourced_from": "LaMa-Halo model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/perennialtech/lama-halo",
+    "label": "LaMa-Halo model card"
+   },
+   "url": "https://huggingface.co/perennialtech/lama-halo",
+   "hypotheses": [
+    "One indie localization studio pays for a checked pilot batch after a sample chapter cleans clean enough that checking beats full redraw on time.",
+    "Inpainting smears line art on the studio pages, checking eats the savings, and no pilot sells."
+   ],
+   "diagnostic_evidence": "A paid pilot after a sample chapter the studio checker accepts supports the first hypothesis. Checker rejection or heavy redraw fixes support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie manga localization studio that pays for page cleaning and will share sample pages it holds rights to for a test.",
+     "test": "Offer one checked sample chapter and one paid pilot batch to five such studios and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample chapter cleans text the studio checker accepts with light redraw fixes",
+    "One indie localization studio pays for a checked pilot batch",
+    "The studio sends a second chapter after the pilot"
+   ],
+   "reroute_if": "Your sample wins and one studio pays: stay Exploit and sell per chapter batches. The checker rejects quality on studio pages: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "perennialtech published LaMa-Halo on December 24, 2026, and the model card states MIT terms derived from mayocream lama-manga."
+    },
+    {
+     "type": "fact",
+     "text": "LaMa-Halo inpaints manga text and drawn sound effects with an integrated 51.5 million parameter pre-masking head on an 18-block Big-LaMa backbone, shipping FP32 safetensors and an ONNX graph for 512 by 512 through 768 by 768 crops."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states no quality scores and no training data, so the release is open weights, not a rebuildable open source release."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie manga localization studio that pays for page cleaning and will share sample pages it holds rights to for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie manga localization studio for a human checked LaMa-Halo text removal batch."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "perennialtech published LaMa-Halo on December 24, 2026, and the model card states MIT terms derived from mayocream lama-manga.",
+     "source": "B",
+     "information": "2",
+     "source_name": "LaMa-Halo model card"
+    },
+    {
+     "claim": "LaMa-Halo inpaints manga text and drawn sound effects with an integrated 51.5 million parameter pre-masking head on an 18-block Big-LaMa backbone, shipping FP32 safetensors and an ONNX graph for 512 by 512 through 768 by 768 crops.",
+     "source": "B",
+     "information": "2",
+     "source_name": "LaMa-Halo model card"
+    },
+    {
+     "claim": "The model card states no quality scores and no training data, so the release is open weights, not a rebuildable open source release.",
+     "source": "B",
+     "information": "2",
+     "source_name": "LaMa-Halo model card"
+    },
+    {
+     "claim": "You can reach one indie manga localization studio that pays for page cleaning and will share sample pages it holds rights to for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie manga localization studio for a human checked LaMa-Halo text removal batch.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model card and the named customer type"
+    }
+   ]
   }
  ],
  "capital_definitions": {
