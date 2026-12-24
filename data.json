@@ -23211,7 +23211,7 @@
    "title": "Apply for a Hugging Face community GPU grant to host one open model demo anyone can run",
    "decision": "Exploit",
    "openness": "both",
-   "why": "Hugging Face lets you apply for a community GPU grant from the Settings tab of your Space when you need help covering GPU hardware upgrade costs. Hugging Face states no dollar amount and no approval rate, so you count no money from this card. You build one public Space that runs a fully open model, you apply for the grant from that Space, and you keep the demo at a public address clients can test before they pay you for private setup.",
+   "why": "Hugging Face lets you apply for a community GPU grant from the Settings tab of your Space when you need help covering GPU hardware upgrade costs. Hugging Face states no dollar amount and no approval rate, so you count no money from this card. You build one public Space that runs a fully open model first, then you open that Space Settings tab and apply for the grant from there, and you keep the demo at a public address clients can test before they pay you for private setup.",
    "url": "https://huggingface.co/new-space",
    "evidence": {
     "primary": true,
@@ -24611,7 +24611,7 @@
    "openness": "open source",
    "capital": "Financial, Social bridging, Health, Moral",
    "why": "fal runs a research grants program that gives free compute resources to researchers and developers working on open source initiatives. The program page states a $50,000 average grant check and $2,000,000 in total grants across 12 companies incubated. The average is not a promised amount for your award, and the page states no per award cap, duration, or deadline. Anyone may apply and no formal degree is required. You email grants@fal.ai with your project description, your goals, and links to your work, and you name the fully open model you will train with the compute and release with weights, code, and data so others can rebuild it. The Moondream author states on the page that a fal grant accelerated training for that open model. The average grant is not a promised amount for your award, so no amount is counted in the money totals.",
-   "url": "https://fal.ai/grants",
+   "url": "mailto:grants@fal.ai",
    "evidence": {
     "primary": true,
     "url": "https://fal.ai/grants",
@@ -25875,7 +25875,7 @@
    ]
   },
   {
-   "title": "Send a two to five person Earth system team to Jena by January 26 to fine-tune the open source WeatherGenerator model",
+   "title": "Send a two to five person Earth system team to Jena this week while places remain to fine-tune the open source WeatherGenerator model",
    "decision": "Share",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -34428,6 +34428,95 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Kandinsky ImageSR 2.0 model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one private document check pilot with MOBIUS-1 INT4 to one small accounting or import firm, human reviewed",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The maker published MOBIUS-1 INT4 on December 24, 2026, a 4 bit build of a decision model that reads a text, image, or PDF once and answers up to 128 typed questions with a probability for each answer, without generating text. Apache 2.0 covers the weights, and the training data and full rebuild recipe are not released, so you call it open weights, a subset of open source, not fully open source. The download is 19.5 GB and typical requests peak at about 20.7 GiB of GPU memory, so one rented 24 to 32 GB GPU or a client workstation runs it. The maker reports its own scores, such as Verify F1 of 0.858 for flagging unsupported answers on this build, with no independent replication yet. Loading uses trust_remote_code, so you sandbox the model and you keep a human review step on every flagged field. Your customer type is a small accounting or import firm whose staff check invoices, forms, and contracts against source documents every week. You reach them through local business groups and direct outreach. You sell one pilot that extracts fields, spans personal data, and verifies answers against their sources on hardware the firm controls, so documents never go to a closed API. You test a price of $1,500 to $4,000 for the pilot install and calibration on the firm own past documents.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small accounting or import firm for a private MOBIUS-1 INT4 document check pilot.",
+   "confidence": "medium, based on the MOBIUS-1 INT4 model card for license, size, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one private document check pilot on hardware the firm controls. You earn support fees when the firm keeps the check for the next document batch.",
+    "Social": "You build bridging ties with small accounting and import firms. You become the person who keeps client documents on hardware the firm owns.",
+    "Health": "You give staff a short flagged list to check in planned sittings instead of reading every document late at night. You keep a human decision on every flagged field.",
+    "Moral": "You run Apache 2.0 weights the firm can keep and redistribute. You state the maker score limits in writing, so no client trusts a probability alone."
+   },
+   "sourced_from": "MOBIUS-1 INT4 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/vllm-sr/mobius-1-INT4",
+    "label": "MOBIUS-1 INT4 model card"
+   },
+   "url": "https://huggingface.co/vllm-sr/mobius-1-INT4",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small accounting or import firm pays for a private document check pilot after flagged fields match staff judgment on past documents.",
+    "Staff find the flags too noisy on real documents, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot on the firm own past documents supports the first hypothesis. Staff rejection of the flagged list supports the second.",
+   "assumptions": [
+    {
+     "text": "A small accounting or import firm checks enough invoices, forms, and contracts against source documents each week to pay for a private pilot, and cannot send those documents to a closed API.",
+     "test": "Ask one firm how many documents staff check each week and what that checking costs today.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The model card still states Apache 2.0 for the weights",
+    "A firm agrees to a paid pilot on past documents",
+    "An independent user publishes document check results for this build"
+   ],
+   "reroute_if": "One firm pays and staff trust the flagged list: stay Exploit and sell the next batch. Staff reject the flags: move to Ignore for document check sales and keep the model for your own checks.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MOBIUS-1 INT4 is a 4 bit decision model that reads a text, image, or PDF once and answers up to 128 typed questions with probabilities, and Apache 2.0 covers the weights."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports a 19.5 GB download, about 20.7 GiB of GPU memory on typical requests, and Verify F1 of 0.858 for flagging unsupported answers on this build."
+    },
+    {
+     "type": "assumption",
+     "text": "A small accounting or import firm checks enough invoices, forms, and contracts against source documents each week to pay for a private pilot, and cannot send those documents to a closed API."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small accounting or import firm for a private MOBIUS-1 INT4 document check pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MOBIUS-1 INT4 is a 4 bit decision model that reads a text, image, or PDF once and answers up to 128 typed questions with probabilities, and Apache 2.0 covers the weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MOBIUS-1 INT4 model card"
+    },
+    {
+     "claim": "The maker reports a 19.5 GB download, about 20.7 GiB of GPU memory on typical requests, and Verify F1 of 0.858 for flagging unsupported answers on this build.",
+     "source": "A",
+     "information": "2",
+     "source_name": "MOBIUS-1 INT4 model card"
+    },
+    {
+     "claim": "A small accounting or import firm checks enough invoices, forms, and contracts against source documents each week to pay for a private pilot, and cannot send those documents to a closed API.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small accounting or import firm for a private MOBIUS-1 INT4 document check pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MOBIUS-1 INT4 model card"
     }
    ]
   }
