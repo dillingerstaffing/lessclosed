@@ -482,6 +482,9 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "sell-motion-capture-batches-with-cast-to-indie-game-teams":"",
+ "send-this-700-a-week-ncsa-summer-call-to-one-undergraduate-who-will-build-and-openly-share-machine-learning-models":"",
+ "build-one-small-open-model-tool-by-january-30-for-a-typical-100-to-500-lightchain-reward":"",
  "join-the-anthropic-fellows-waitlist-for-the-next-cohort-at-4-615-a-week-to-publish-research-built-on-open-source-models":"",
  "oppose-the-fair-act-plan-for-a-federal-license-to-publish-general-purpose-models":"oppose-h-r-11497-registration-before-you-publish-a-general-purpose-model",
  "build-an-overnight-agent-crew-on-one-fully-open-model-by-december-23-for-up-to-1-500-cash-in-night-shift":"",
