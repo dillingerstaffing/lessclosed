@@ -3154,7 +3154,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Likely (about 70%) you can complete the Ensure step by incorporating, putting up a working website, and applying to NVIDIA Inception with a clear use case.",
+   "likelihood": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates.",
    "confidence": "medium, based on the NVIDIA Inception program page for terms and gates, with no published acceptance rate or credit amount",
    "grades": [
     {
@@ -3182,7 +3182,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Ensure step by incorporating, putting up a working website, and applying to NVIDIA Inception with a clear use case.",
+     "claim": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates.",
      "source": "A",
      "information": "3",
      "source_name": "analyst judgment based on the NVIDIA Inception program page"
@@ -3220,7 +3220,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Ensure step by incorporating, putting up a working website, and applying to NVIDIA Inception with a clear use case."
+     "text": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates."
     }
    ],
    "hypotheses": [
@@ -4213,7 +4213,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Tenstorrent pays bounties ranging from $500 to $3,000 for bringing new AI models to its hardware. The terms, last updated in October 2026, pay for an accepted contribution: a merged pull request on an issue tagged Bounty. Payment stays at Tenstorrent discretion, and the terms promise no guarantee of work or payment. You pick one open bounty issue, you get assigned on the issue, and you bring a fully open 7/7 model such as Apertus or Olmo 3 to the hardware so anyone can rebuild and rerun your result. Tenstorrent pays at its discretion after accepted work. You count the bounty only after acceptance and payment.",
-   "likelihood": "Even chance (about 50%) you can complete the Exploit step this month by claiming one open bounty issue and landing a merged pull request.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this month by claiming one open bounty issue, landing a merged pull request, and getting paid, because payment stays at Tenstorrent discretion.",
    "confidence": "medium, based on the Tenstorrent bounty terms and program page, with payout at Tenstorrent discretion",
    "impacts": {
     "Financial": "You gain $500 to $3,000 from Tenstorrent if Tenstorrent accepts your merged pull request. You earn that money from public work you can show the next client.",
@@ -4272,7 +4272,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you can complete the Exploit step this month by claiming one open bounty issue and landing a merged pull request."
+     "text": "Unlikely (about 25%) you complete the Exploit step this month by claiming one open bounty issue, landing a merged pull request, and getting paid, because payment stays at Tenstorrent discretion."
     }
    ],
    "grades": [
@@ -4301,7 +4301,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you can complete the Exploit step this month by claiming one open bounty issue and landing a merged pull request.",
+     "claim": "Unlikely (about 25%) you complete the Exploit step this month by claiming one open bounty issue, landing a merged pull request, and getting paid, because payment stays at Tenstorrent discretion.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the bounty terms"
@@ -13300,7 +13300,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Kaggle runs Name That LLM, a featured code competition that pays $50,000 across ten equal cash prizes of $5,000 for places 1 to 10. You enter by January 6, 2027 and submit by January 13, 2027 a notebook that labels each short passage with one of 18 named frontier models, scored on balanced accuracy with the internet off. You build the classifier on open models and open code you can publish after the contest, so the result is provenance tooling anyone can rerun. The $5,000 figure is the prize one winning team earns, and the $50,000 is the whole pool. You publish the classifier weights and training data as one open model that anyone can rerun and redistribute.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13.",
    "confidence": "medium, based on the Kaggle competition page for the prize pool and task, with the split and dates from competition coverage checked against Kaggle",
    "impacts": {
     "Financial": "You earn a $5,000 cash prize if your team places in the top ten. You price one bounded build against a named payer and a stated prize.",
@@ -13358,7 +13358,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13."
     }
    ],
    "grades": [
@@ -13387,7 +13387,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Kaggle competition page"
@@ -14900,7 +14900,7 @@
     "amount_usd": 100
    },
    "why": "CloudRift runs an AI Grant that provides 100 to 1,000 dollars in GPU credits, not cash, to train models, build tools, or create tutorials. Projects built with its open source Emmy ML compiler get top priority, and open source maintainers, indie developers, researchers, and students are named eligible groups. You fill out a short form stating what you are building, what GPUs you need, and why the project matters. CloudRift reviews applications every two weeks and notifies applicants on the 2nd and 4th Tuesday of each month. The only stated obligation is to mention CloudRift when you publish. You apply with one open source AI project, ask for the credits your run needs, and spend any award on rented GPUs for work anyone can inspect. You spend the GPU credits training or fine-tuning one named fully open model, and you publish the weights and the recipe.",
-   "likelihood": "Even chance (about 50%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic.",
    "confidence": "high, based on the CloudRift AI Grant page for the amount, eligibility, and review cadence, with your award untested",
    "impacts": {
     "Financial": "You gain $100 in GPU credits at the low end of the CloudRift range if CloudRift selects your project, and CloudRift may award up to $1,000. You run training or benchmarks you would otherwise pay for by the hour.",
@@ -14953,7 +14953,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic."
+     "text": "Unlikely (about 30%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic."
     }
    ],
    "grades": [
@@ -14982,7 +14982,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step by winning CloudRift credits with one open source project application, because acceptance is not stated as automatic.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on CloudRift AI Grant page"
@@ -17687,7 +17687,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Google runs a Start tier that gives a young startup $2,000 in Google Cloud credits. You qualify if your startup is under two years old, you run a working product, you state a clear business model, and you plan to seek venture funding soon. You apply with a business email that matches your public website domain and a Google Cloud billing account that a user on that domain owns. You spend the credits on Google first party cloud products, and Google names deploying open weight models as a supported use, so you host a fully open source model on a virtual machine and keep the weights downloadable. The credits pay a cloud bill, not you. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits.",
    "confidence": "medium, based on the Google Cloud startup page for the amount and gates, with acceptance still at Google discretion",
    "impacts": {
     "Financial": "You earn $2,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
@@ -17741,7 +17741,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application."
+     "text": "Unlikely (about 30%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits."
     }
    ],
    "grades": [
@@ -17770,7 +17770,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step this month if your startup meets the Start tier gates and Google accepts your application.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -17784,7 +17784,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Microsoft runs a startup program that gives early stage software founders Azure credits. You join from the idea or product stage, and you unlock up to $5,000 in credits after Microsoft verifies your business. You can unlock more credits over time as your product adopts more Azure services, and Microsoft names virtual machines and Azure Machine Learning as eligible services, so you host a fully open source model on a credited machine and keep the weights downloadable. The credits pay a cloud bill, not you. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by getting Microsoft to verify your business and unlock the Azure credits.",
    "confidence": "medium, based on the Microsoft for Startups page for the amounts and gates, with your unlocked amount still set by verification and usage",
    "impacts": {
     "Financial": "You earn up to $5,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
@@ -17838,7 +17838,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits."
+     "text": "Unlikely (about 30%) you complete the Exploit step this month by getting Microsoft to verify your business and unlock the Azure credits."
     }
    ],
    "grades": [
@@ -17867,7 +17867,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step this month if Microsoft verifies your business and unlocks the credits.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this month by getting Microsoft to verify your business and unlock the Azure credits.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -19945,7 +19945,7 @@
     "label": "Fly.io startup credits page"
    },
    "sourced_from": "Fly.io startup credits page",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step this month if your registered company meets one Fly.io credit tier and Fly.io accepts your application.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by meeting one Fly.io credit tier and getting Fly.io to accept your application and unlock the credits.",
    "confidence": "medium, based on the Fly.io startup credits page for tiers, covered usage, and expiry, with acceptance at Fly.io discretion",
    "impacts": {
     "Financial": "You earn credits that pay a hosting bill, not you. You keep your cash for hardware and client work while the open model serves users.",
@@ -19990,7 +19990,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step this month if your registered company meets one Fly.io credit tier and Fly.io accepts your application."
+     "text": "Unlikely (about 30%) you complete the Exploit step this month by meeting one Fly.io credit tier and getting Fly.io to accept your application and unlock the credits."
     }
    ],
    "grades": [
@@ -20019,7 +20019,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step this month if your registered company meets one Fly.io credit tier and Fly.io accepts your application.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this month by meeting one Fly.io credit tier and getting Fly.io to accept your application and unlock the credits.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -21885,7 +21885,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Vesuvius Challenge offers $150,000 for the best model that detects ink directly in a 3D CT volume, with a deadline of January 10, 2027. Your method takes one crop of at most 2.5 millimeters per side and uses no segmentation or outside crop information. The organizers expect a winning method to reveal at least ten consecutive letters in at least five reserved scroll regions. Your code, model weights, and training data must reach the public under an open license by the deadline, and the prize page accepts noncommercial licenses, so you release yours under a permissive license to keep the model fully open. You start from the public checkpoints and data the rules allow, and you submit through the official form before the deadline. You enter only if you already hold a working ink detection checkpoint and a team that can run it, because a cold start cannot plausibly reach the winning bar by January 10.",
-   "likelihood": "Very unlikely (about 10%) you win the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and qualifying is not winning.",
+   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and a cold start cannot plausibly reach the winning bar in 18 days.",
    "confidence": "medium, based on the Vesuvius Challenge prize page and announcement for the amount, the deadline, and the open release rule, with your model quality against other teams untested",
    "impacts": {
     "Financial": "Vesuvius Challenge pays you $150,000 if your open source 3D ink model wins the prize. You keep a public model and code other scroll teams can hire you to extend.",
@@ -21941,7 +21941,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you win the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and qualifying is not winning."
+     "text": "Remote (about 3%) you complete the Exploit step by winning the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and a cold start cannot plausibly reach the winning bar in 18 days."
     }
    ],
    "grades": [
@@ -21964,7 +21964,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you win the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and qualifying is not winning.",
+     "claim": "Remote (about 3%) you complete the Exploit step by winning the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and a cold start cannot plausibly reach the winning bar in 18 days.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Vesuvius Challenge prize page"
@@ -21983,7 +21983,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 prize pool, open to all, solo or in a team of up to four. The rules require open source languages, tools, and publicly available open source packages only. Pretrained models must stay openly available to everyone, and you train only on the supplied training files under CC BY 4.0. The top five entrants advance to a hardware evaluation on a physical classic ESP32. You build one small crop model with an open stack, you submit up to three Markdown transcripts, and you keep the firmware project reproducible from a clean copy. The challenge closes March 1, 2027 with prizes of $400, $300, and $300. Winners assign winning code copyright to Zindi, so you keep a separate open project of your own. The top prize is $400, so the money total counts $400, not the $1,000 pool.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field.",
    "confidence": "medium, based on the Zindi FarmEdge rules page for the prize pool, the open stack rule, and the ESP32 evaluation, with your transcript score against other entrants untested",
    "impacts": {
     "Financial": "Zindi pays you $400 cash if your crop model takes the top FarmEdge prize. You keep a reproducible ESP32 firmware project small farms can hire you to adapt.",
@@ -22034,7 +22034,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field."
     }
    ],
    "grades": [
@@ -22057,7 +22057,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Zindi FarmEdge rules page"
@@ -29019,7 +29019,7 @@
     "label": "DrivenData competition page"
    },
    "question_type": "estimative",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning a Reproducible division prize, because submitting forecasts is not winning and payment waits until early 2028.",
+   "likelihood": "Remote (about 3%) you complete the Exploit step by winning the $80,000 first prize in the Reproducible division, because submitting forecasts is not winning first place and payment waits until early 2028.",
    "confidence": "high, based on the DrivenData competition page for prizes, dates, and Reproducible division rules",
    "hypotheses": [
     "Your offline pipeline beats the organizer benchmark and places in the top five overall or wins a round.",
@@ -29073,7 +29073,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning a Reproducible division prize, because submitting forecasts is not winning and payment waits until early 2028."
+     "text": "Remote (about 3%) you complete the Exploit step by winning the $80,000 first prize in the Reproducible division, because submitting forecasts is not winning first place and payment waits until early 2028."
     }
    ],
    "grades": [
@@ -29102,7 +29102,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning a Reproducible division prize, because submitting forecasts is not winning and payment waits until early 2028.",
+     "claim": "Remote (about 3%) you complete the Exploit step by winning the $80,000 first prize in the Reproducible division, because submitting forecasts is not winning first place and payment waits until early 2028.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the DrivenData competition page"
@@ -29301,6 +29301,204 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Sell one private Bulgarian setup with BgGPT 4 to a Bulgarian small business",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "INSAIT released BgGPT 4 on December 21, 2026 as free open weight models specialized for Bulgaria. INSAIT states the models reason directly in Bulgarian, support tool use and multi-step tasks, run optimized versions on one consumer grade graphics card, and carry Apache 2.0 for commercial use, modification, and redistribution. No full training data and training code release is stated, so this is open weights, not fully open source. The Bulgarian specialization is the reason for the open weights pick: a general fully open model will not reason in Bulgarian terminology as well for this client. A GGUF file for the 27B variant runs from 10.34 GB to 17.53 GB in llama.cpp. Your customer type is a Bulgarian law office, accounting firm, or small company whose staff correct poor Bulgarian output from hosted general models and cannot send client documents out. You reach them through Bulgarian business and professional communities with one demo on their own Bulgarian documents. You sell installation on their machine, Bulgarian task tests they approve, and one month of fixes. You test a price of $750 to $1,500 for the setup.",
+   "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B-GGUF",
+   "evidence": {
+    "primary": true,
+    "url": "https://insait.ai/introducing-bggpt-4-free-powerful-and-cost-efficient-ai-models-for-bulgaria/",
+    "label": "INSAIT BgGPT 4 announcement"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying Bulgarian small business client for a private BgGPT 4 setup.",
+   "confidence": "medium, based on the INSAIT announcement and the GGUF model card for license and file sizes, with client demand untested",
+   "hypotheses": [
+    "Your demo on client Bulgarian documents beats the hosted model they use now, and one Bulgarian firm pays for a private setup.",
+    "Bulgarian firms keep hosted tools or cannot spare a suitable machine, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after a demo on client Bulgarian documents supports the first hypothesis. Demos that miss Bulgarian terminology, or no paid reply, support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Bulgarian small business that feels the poor Bulgarian output pain and holds documents it cannot send out.",
+     "test": "Show one Bulgarian document demo in two Bulgarian business communities and count paid replies, not likes.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your demo answers Bulgarian client tasks on one consumer grade graphics card",
+    "One Bulgarian firm pays for a private setup",
+    "INSAIT releases training data, training code, or a new BgGPT version"
+   ],
+   "reroute_if": "Your demo wins on client documents and one firm pays: stay Exploit and sell setups. No firm pays or the Bulgarian quality misses: move to Ignore until a stronger release lands.",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one private Bulgarian setup. You earn more when the firm hires you for a second workflow.",
+    "Social": "You show Bulgarian firms a local option in their own language. You build bridging ties with firms that need Bulgarian reasoning.",
+    "Health": "You run the model on the client machine in planned sessions. Staff spend less time correcting poor Bulgarian output.",
+    "Moral": "You run Apache 2.0 weights the client can keep and redistribute. You state the open weights limit plainly and never call it fully open source."
+   },
+   "sourced_from": "INSAIT BgGPT 4 announcement",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "INSAIT released BgGPT 4 on December 21, 2026 as open weight models specialized for Bulgaria under Apache 2.0 for commercial use, modification, and redistribution."
+    },
+    {
+     "type": "fact",
+     "text": "INSAIT states BgGPT 4 reasons directly in Bulgarian, supports tool use, and runs optimized versions on one consumer grade graphics card."
+    },
+    {
+     "type": "fact",
+     "text": "A GGUF file for the BgGPT 4 27B variant runs from 10.34 GB to 17.53 GB for llama.cpp."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Bulgarian small business that feels the poor Bulgarian output pain and holds documents it cannot send out."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying Bulgarian small business client for a private BgGPT 4 setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "INSAIT released BgGPT 4 on December 21, 2026 as open weight models specialized for Bulgaria under Apache 2.0 for commercial use, modification, and redistribution.",
+     "source": "A",
+     "information": "2",
+     "source_name": "INSAIT BgGPT 4 announcement"
+    },
+    {
+     "claim": "INSAIT states BgGPT 4 reasons directly in Bulgarian, supports tool use, and runs optimized versions on one consumer grade graphics card.",
+     "source": "A",
+     "information": "2",
+     "source_name": "INSAIT BgGPT 4 announcement"
+    },
+    {
+     "claim": "A GGUF file for the BgGPT 4 27B variant runs from 10.34 GB to 17.53 GB for llama.cpp.",
+     "source": "A",
+     "information": "1",
+     "source_name": "BgGPT-4-Q3.8-27B-GGUF model card"
+    },
+    {
+     "claim": "You can reach one Bulgarian small business that feels the poor Bulgarian output pain and holds documents it cannot send out.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying Bulgarian small business client for a private BgGPT 4 setup.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the INSAIT announcement and GGUF card"
+    }
+   ]
+  },
+  {
+   "title": "Sell private archive transcription with Pleias-OCR running on a client CPU",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Pleias-OCR is a 28.3 million parameter modular OCR system under the MIT license. The maker states it runs fast on a CPU through ONNX, emits Markdown with HTML tables and LaTeX formulas plus structured JSON, and exposes safetensors checkpoints for domain fine-tuning. Every module was trained from scratch on synthetic documents partly released as SYNTH-OCR, so training data is only partly public and this is open weights with open code, not proven fully open source. The tiny CPU size is the reason for the pick: a client machine with no graphics card can transcribe private pages that never leave the building. Maker reported scores are 74.2 on olmOCR-bench and 70.9 on OmniDocBench v1.6, so you test it on client pages before you claim quality. Your customer type is a small archive, bookkeeping office, law office, or research group holding scanned pages with tables, formulas, or handwriting it cannot upload. You reach them through local archive, library, and professional communities with one checked sample batch. You test a price of $500 to $1,200 for setup and a checked first batch.",
+   "url": "https://github.com/Pleias/pleias-ocr",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/PleIAs/Pleias-OCR",
+    "label": "Pleias-OCR model card"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying archive, office, or research client for private Pleias-OCR transcription.",
+   "confidence": "medium, based on the Pleias-OCR model card for license, size, and maker reported scores, with client demand untested",
+   "hypotheses": [
+    "Your checked sample batch transcribes client tables and handwriting well enough, and one archive or office pays for setup.",
+    "Quality on real client scans misses, or free hosted OCR is good enough, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after a checked sample batch on client pages supports the first hypothesis. Sample errors the client rejects, or no paid reply, support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small archive, office, or research group holding scanned pages it cannot upload.",
+     "test": "Transcribe one sample batch for two local archives or offices and count paid replies, not compliments.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your CPU run transcribes a client sample batch into Markdown and JSON",
+    "One archive or office pays for setup and a first batch",
+    "Pleias releases the full training data or a new OCR version"
+   ],
+   "reroute_if": "Your sample batch passes client checks and one client pays: stay Exploit and sell transcription. Quality misses on real scans or no client pays: move to Ignore until a stronger release lands.",
+   "impacts": {
+    "Financial": "You earn $500 to $1,200 for setup and a checked first batch. You earn more when the client sends a second batch.",
+    "Social": "You show local archives searchable text from pages locked in scans. You build bridging ties with archive and research groups.",
+    "Health": "You run transcription on one client CPU in planned batches. Staff skip repetitive manual typing of tables and handwriting.",
+    "Moral": "You run MIT licensed weights the client can keep, fine-tune, and redistribute. You state the partly released training data plainly."
+   },
+   "sourced_from": "Pleias-OCR model card",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Pleias-OCR is a 28.3 million parameter modular OCR system under the MIT license that runs on a CPU through ONNX."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states Pleias-OCR emits Markdown with HTML tables and LaTeX formulas plus structured JSON, with safetensors checkpoints for domain fine-tuning."
+    },
+    {
+     "type": "fact",
+     "text": "Maker reported scores for Pleias-OCR are 74.2 on olmOCR-bench and 70.9 on OmniDocBench v1.6, and its synthetic training data is partly released as SYNTH-OCR."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small archive, office, or research group holding scanned pages it cannot upload."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying archive, office, or research client for private Pleias-OCR transcription."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Pleias-OCR is a 28.3 million parameter modular OCR system under the MIT license that runs on a CPU through ONNX.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Pleias-OCR model card"
+    },
+    {
+     "claim": "The maker states Pleias-OCR emits Markdown with HTML tables and LaTeX formulas plus structured JSON, with safetensors checkpoints for domain fine-tuning.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pleias-OCR model card"
+    },
+    {
+     "claim": "Maker reported scores for Pleias-OCR are 74.2 on olmOCR-bench and 70.9 on OmniDocBench v1.6, and its synthetic training data is partly released as SYNTH-OCR.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pleias-OCR model card evaluation table"
+    },
+    {
+     "claim": "You can reach one small archive, office, or research group holding scanned pages it cannot upload.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying archive, office, or research client for private Pleias-OCR transcription.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the Pleias-OCR model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
