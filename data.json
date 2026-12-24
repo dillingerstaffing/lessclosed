@@ -28900,6 +28900,218 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Sell a local secret and personal data hook for coding agents with seatbelt-pii-tagger",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "seatbelt-pii-tagger 2026.12 is a 35M parameter token tagger that finds personal data and secrets in English, Simplified Chinese, and Traditional Chinese developer text. Apache 2.0 covers the model, and the code repository rebuilds the model with reproduce.sh. The shipped int8 ONNX graph is 35.6 MB and runs on the CPU, and a 69 MB Core ML package runs on the Apple Neural Engine. The maker states plain limits: the hook misses about 4 in 10 short passwords in code, casual text is weak, and no one should use it for legal anonymisation or any use that needs complete recall. The maker also states that 7,740 coding agent transcript windows stay private and unreleased, so the exact training set cannot be rebuilt from public files and this is open weights with open code, not fully open source. You sell a seatbelt, not anonymisation: you install the hook on team laptops, wire it into the agent setup, and tune it on the client sample prompts. Your customer type is small software shops and managed service providers whose staff paste client code, logs, and tickets into coding agents every day. You reach them through direct outreach to local dev shops and managed service providers, plus coding agent user communities. You test a price of $750 to $1,500 for one team setup, with $150 to $300 a month for updates and threshold tuning.",
+   "url": "https://huggingface.co/cjhwong/seatbelt-pii-tagger",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/cjhwong/seatbelt-pii-tagger",
+    "label": "seatbelt-pii-tagger model card"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client for a local secret and personal data hook.",
+   "confidence": "medium, based on the seatbelt-pii-tagger model card for license, size, hardware, and limits, with demand untested",
+   "hypotheses": [
+    "Your demo flags a real secret in a client prompt before it leaves the laptop and one shop pays for the setup.",
+    "The miss rate or false flags fail the client test, or no shop pays for a seatbelt with stated limits."
+   ],
+   "diagnostic_evidence": "A paid team setup after a demo on client sample prompts supports the first hypothesis. A failed demo on those prompts supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small software shop or managed service provider whose staff use coding agents on client work.",
+     "test": "Run the hook on sample prompts the shop gives you and show what it flags and what it misses before you charge.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your demo flags a secret in a client prompt on the client laptop",
+    "One shop pays for a team setup",
+    "seatbelt-pii-tagger ships a new release"
+   ],
+   "reroute_if": "Your demo passes on client prompts: stay Exploit and sell the setup. Your demo misses too much on client prompts: move to Ignore until a new release closes the gap.",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one team setup. You earn $150 to $300 a month when a client keeps you for updates and tuning.",
+    "Social": "You show dev shops a check that runs on their own laptops. You build bridging ties with teams who guard client code and tickets.",
+    "Health": "You install one small CPU hook in planned sessions. You keep client text on the client machine and skip server upkeep.",
+    "Moral": "You run Apache 2.0 weights clients can inspect. You state the miss rate plainly, so a client trusts the seatbelt for what it is."
+   },
+   "sourced_from": "seatbelt-pii-tagger model card",
+   "links": [
+    {
+     "label": "Read the released training data",
+     "url": "https://huggingface.co/datasets/cjhwong/seatbelt-pii-tagger-data"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "seatbelt-pii-tagger 2026.12 is a 35M parameter token tagger for personal data and secrets, Apache 2.0 covers the model, and the int8 ONNX graph is 35.6 MB and runs on the CPU."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states the hook misses about 4 in 10 short passwords in code and no one should use it for legal anonymisation."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states 7,740 coding agent transcript windows stay private and unreleased, so the exact training set cannot be rebuilt from public files."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small software shop or managed service provider whose staff use coding agents on client work."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client for a local secret and personal data hook."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "seatbelt-pii-tagger 2026.12 is a 35M parameter token tagger for personal data and secrets, Apache 2.0 covers the model, and the int8 ONNX graph is 35.6 MB and runs on the CPU.",
+     "source": "A",
+     "information": "2",
+     "source_name": "seatbelt-pii-tagger model card"
+    },
+    {
+     "claim": "The maker states the hook misses about 4 in 10 short passwords in code and no one should use it for legal anonymisation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "seatbelt-pii-tagger model card limits"
+    },
+    {
+     "claim": "The maker states 7,740 coding agent transcript windows stay private and unreleased, so the exact training set cannot be rebuilt from public files.",
+     "source": "A",
+     "information": "2",
+     "source_name": "seatbelt-pii-tagger model card training data"
+    },
+    {
+     "claim": "You can reach one small software shop or managed service provider whose staff use coding agents on client work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client for a local secret and personal data hook.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the seatbelt-pii-tagger model card"
+    }
+   ]
+  },
+  {
+   "title": "Enter the Prediction League Reproducible division by March 1 and release your forecasting model openly for an $80,000 first prize",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "both",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 80000
+   },
+   "why": "DrivenData and The Agency Fund run the AI and Social Science Prediction League, and registration is open in December 2026. You forecast the effects of over 300 forthcoming social science trials from the American Economic Association RCT Registry, using each trial pre-analysis plan. Submissions open in late January 2027, and you submit complete initial forecasts by the first lock date, March 1, 2027, to stay eligible for overall prizes. The Reproducible division pays $80,000 for first place overall, then $50,000, $40,000, $30,000, and $20,000, plus $10,000 to the top team in each of the first three rounds. Your team must beat a simple benchmark the organizers publish to win any prize, and all prizes are paid after the competition ends and winners are checked, with winners announced in early 2028. Reproducible rules require your solution to run offline with no hosted model or API calls. Any external pretrained model you use must have weights freely and publicly available under a permissive open license, and noncommercial or research only licenses do not qualify. Finalists deliver code, documentation, model weights, external data, and a container that reruns the full pipeline, and winners license their own work, including weights they train, under MIT or Apache 2.0. You build on one named fully open model, you keep your pipeline rerunnable from the first lock date, and you release your weights and recipe openly if you win.",
+   "url": "https://www.drivendata.org/competitions/317/ai-social-scienc/",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.drivendata.org/competitions/317/ai-social-scienc/",
+    "label": "DrivenData competition page"
+   },
+   "question_type": "estimative",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning a Reproducible division prize, because submitting forecasts is not winning and payment waits until early 2028.",
+   "confidence": "high, based on the DrivenData competition page for prizes, dates, and Reproducible division rules",
+   "hypotheses": [
+    "Your offline pipeline beats the organizer benchmark and places in the top five overall or wins a round.",
+    "Other teams forecast better, or your pipeline fails the rerun, and you keep the open pipeline with no prize."
+   ],
+   "diagnostic_evidence": "A leaderboard place above the benchmark after a round lock supports the first hypothesis. A place below the benchmark supports the second.",
+   "assumptions": [
+    {
+     "text": "You can build one offline forecasting pipeline on a fully open model before the March 1, 2027 lock date.",
+     "test": "Run the full pipeline offline on the prediction set and tag the commit that produced the forecasts.",
+     "review_date": "2027-03-01"
+    }
+   ],
+   "indicators": [
+    "Submissions open in late January 2027",
+    "Your forecasts lock on March 1, 2027",
+    "Round leaderboards publish after each round closes"
+   ],
+   "reroute_if": "Your pipeline beats the benchmark in round 1: stay Exploit and keep updating forecasts. Your pipeline cannot run offline inside the compute limit: move to Ignore for the Reproducible division.",
+   "impacts": {
+    "Financial": "DrivenData pays you $80,000 cash if your Reproducible entry takes first place overall. You earn $10,000 cash if your entry tops one of the first three rounds, with payment after the competition ends.",
+    "Social": "You join forecasters, social scientists, and machine learning researchers scoring the same trials. You build bridging ties with teams who release their methods openly.",
+    "Health": "You work in three month rounds with lock dates you can plan around. You update forecasts between locks instead of grinding without a stopping rule.",
+    "Moral": "You release your code, weights, and recipe under MIT or Apache 2.0 if you win. You show an open pipeline can forecast in public and rerun for anyone."
+   },
+   "sourced_from": "DrivenData competition page",
+   "links": [
+    {
+     "label": "Read the competition rules",
+     "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/rules/"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Reproducible division pays $80,000 for first place overall and $10,000 to the top team in each of the first three rounds, and complete initial forecasts are due by March 1, 2027 for overall prize eligibility."
+    },
+    {
+     "type": "fact",
+     "text": "Reproducible rules require an offline solution, openly licensed pretrained weights, and winners license their own work under MIT or Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "All prizes are paid after the competition ends and winners are checked, with winners announced in early 2028."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one offline forecasting pipeline on a fully open model before the March 1, 2027 lock date."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning a Reproducible division prize, because submitting forecasts is not winning and payment waits until early 2028."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Reproducible division pays $80,000 for first place overall and $10,000 to the top team in each of the first three rounds, and complete initial forecasts are due by March 1, 2027 for overall prize eligibility.",
+     "source": "A",
+     "information": "2",
+     "source_name": "DrivenData competition page"
+    },
+    {
+     "claim": "Reproducible rules require an offline solution, openly licensed pretrained weights, and winners license their own work under MIT or Apache 2.0.",
+     "source": "A",
+     "information": "2",
+     "source_name": "DrivenData competition page rules summary"
+    },
+    {
+     "claim": "All prizes are paid after the competition ends and winners are checked, with winners announced in early 2028.",
+     "source": "A",
+     "information": "2",
+     "source_name": "DrivenData competition page"
+    },
+    {
+     "claim": "You can build one offline forecasting pipeline on a fully open model before the March 1, 2027 lock date.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning a Reproducible division prize, because submitting forecasts is not winning and payment waits until early 2028.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the DrivenData competition page"
+    }
+   ]
   }
  ],
  "capital_definitions": {
