@@ -454,6 +454,204 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one private game and app text localization pilot with Hy-MT3-1.8B to one indie game studio, human checked",
+   "why": "Tencent released Hy-MT3-1.8B on November 24, 2026, the smallest of a three size family (1.8B, 7B, and 30B-A3B) covering 102 languages, up from 38 in Hy-MT2. The weights carry an Apache 2.0 license, so you may sell work built on them. You call it open weights, a subset of open source, not fully open source, because the training data is not released and nobody can rebuild the model from released material. The maker states the 1.8B model beats commercial translation APIs including Microsoft Translator on general translation, and that the family cuts mistranslations by 43 percent, omissions or additions by 74 percent, and instruction following errors by 40 percent against Hy-MT2 on real world scenario data. Those are maker numbers, not independent results. The model card gives terminology, style, delimiter, and structured data prompts that preserve placeholders such as {{var}} and %s, which is the exact failure mode in game and app strings. Recommended maximum context is 8,192 tokens and maximum output is 4,096 tokens, so work ships in string batches, not whole documents at once. The BF16 weights file is about 3.6 GB, so batches run on one ordinary machine and client strings never leave it. A human checks placeholders, terminology, and tone before delivery, because a fluent wrong translation still ships a bug. Your customer type is one indie game studio or app maker localizing into several languages. Their recurring pain is plain: every release adds strings, per word agency translation is slow and costly for small batches, and one placeholder error breaks a build. You reach them through indie game and app developer communities and direct outreach to studios with visible untranslated store pages, with no enterprise sales cycle. You test a price of $750 to $2,500 for one pilot language batch with glossary setup, and you quote per release batches only after a checked sample passes.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game studio for a human checked localization pilot tested on its own string table.",
+   "confidence": "medium, based on the Tencent model page and license tag for size, languages, limits, and terms, with quality claims maker reported and client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one pilot language batch after a checked sample wins the job. You keep fees when the studio sends strings for each new release.",
+    "Social": "You build bridging ties with indie studios that ship in many languages. You become the person who proves placeholder safety before quoting the full string table.",
+    "Health": "You run translation batches on your own machine in planned hours, with no server to babysit. You review strings at a desk pace you set.",
+    "Moral": "You give the studio Apache 2.0 weights it can keep and rerun on its own machines. You name the open weights limit and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Tencent Hy-MT3-1.8B model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/Hy-MT3-1.8B",
+    "label": "Tencent Hy-MT3-1.8B model page"
+   },
+   "url": "https://huggingface.co/tencent/Hy-MT3-1.8B",
+   "hypotheses": [
+    "One indie game studio pays for a pilot language batch after a sample on its own strings preserves every placeholder and beats its current per word cost on turnaround.",
+    "Quality in the studio target languages disappoints a native reviewer, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a sample batch with zero placeholder errors supports the first hypothesis. Native reviewer rejection or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie game studio or app maker localizing into several languages who will share a sample string table for a test.",
+     "test": "Offer one checked sample batch and one paid pilot to five such studios and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample batch preserves every placeholder in the client string table",
+    "A native or fluent reviewer accepts the sample language batch",
+    "One indie game studio pays for a pilot language batch"
+   ],
+   "reroute_if": "Your sample wins and one studio pays: stay Exploit and sell per release batches. Native review rejects quality in the target languages: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tencent released Hy-MT3-1.8B on November 24, 2026, the smallest of three sizes covering 102 languages, with recommended maximum context of 8,192 tokens."
+    },
+    {
+     "type": "fact",
+     "text": "The Hy-MT3-1.8B weights carry an Apache 2.0 license, and the training data is not released, so the model is open weights, a subset of open source, not fully open source with a rebuild path."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states the 1.8B model beats commercial translation APIs including Microsoft Translator on general translation, with family error reductions against Hy-MT2 on real world scenario data."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie game studio or app maker localizing into several languages who will share a sample string table for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game studio for a human checked localization pilot tested on its own string table."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tencent released Hy-MT3-1.8B on November 24, 2026, the smallest of three sizes covering 102 languages, with recommended maximum context of 8,192 tokens.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Tencent Hy-MT3-1.8B model page"
+    },
+    {
+     "claim": "The Hy-MT3-1.8B weights carry an Apache 2.0 license, and the training data is not released, so the model is open weights, a subset of open source, not fully open source with a rebuild path.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Tencent Hy-MT3-1.8B model page and license tag"
+    },
+    {
+     "claim": "The maker states the 1.8B model beats commercial translation APIs including Microsoft Translator on general translation, with family error reductions against Hy-MT2 on real world scenario data.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Tencent Hy-MT3-1.8B model page"
+    },
+    {
+     "claim": "You can reach one indie game studio or app maker localizing into several languages who will share a sample string table for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game studio for a human checked localization pilot tested on its own string table.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Analyst judgment based on the Tencent model page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one offline 16 language read aloud install with Kitten TTS 2 Mini, an 82.7 MB CPU voice, to one indie language app maker",
+   "why": "KittenML released Kitten TTS 2 Mini in November 2026: 82 million parameters, 16 languages, 118 voices, and 24 kHz audio. The model card states Apache 2.0 for the models, voice packs, and bundled grapheme to phoneme files, so you may sell work built on them. You call it open weights, a subset of open source, not fully open source, because no training data or training recipe is released and nobody can rebuild it. The int8 ONNX file is 82.7 MB and the int4 file is 47.5 MB, and both run on an ordinary processor with ONNX Runtime and no PyTorch needed, so the voice ships inside an app and works offline with no per character bill. Languages include English, German, Spanish, Italian, Portuguese, Russian, Hindi, Danish, Finnish, French, Japanese, Korean, Dutch, Swedish, Swahili, and Turkish. Voices are fixed named packs and there is no voice cloning in this model. The card publishes no quality benchmarks, no latency numbers, and no listening tests, so sample audio on the client own lesson text is the test. Install is one pip package and a generate call, which a solo builder can support. Your customer type is one indie language learning or reading app maker paying per character for hosted speech today, or shipping English only because hosted voices for 16 languages cost too much. Their recurring pain is plain: speech bills grow with every user and every lesson, and offline mode is impossible with a hosted voice. You reach them through indie app maker communities and direct outreach to language apps with visible text only lessons, with no enterprise sales cycle. You test a price of $500 to $1,500 for the install and voice setup, against a recurring hosted speech bill it removes, and you quote only after sample audio on their own lessons passes.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie language app maker for an offline read aloud install tested on its own lessons.",
+   "confidence": "medium, based on the KittenML model page for size, languages, voices, and license, with voice quality unbenchmarked by the maker and client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one install after sample audio on the client own lessons wins the job. You keep fees when the maker adds languages or a second app.",
+    "Social": "You build bridging ties with indie app makers who ship multilingual products. You become the person who removes a recurring speech bill with a file they own.",
+    "Health": "You test voices on an ordinary processor in planned hours, with no GPU rental and no server to babysit. You listen and adjust at a pace you set.",
+    "Moral": "You give the maker Apache 2.0 weights and voice packs it can keep and ship offline. You state plainly that voices are fixed packs with no cloning and no published quality scores."
+   },
+   "sourced_from": "KittenML Kitten TTS 2 Mini model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/KittenML/kitten-tts-2-mini",
+    "label": "KittenML Kitten TTS 2 Mini model page"
+   },
+   "url": "https://huggingface.co/KittenML/kitten-tts-2-mini",
+   "hypotheses": [
+    "One indie language app maker pays for an install after sample audio in its top two languages sounds good enough for lessons and the offline file removes its speech bill.",
+    "The fixed voices sound too synthetic for learners, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid install after sample audio acceptance in the maker top languages supports the first hypothesis. Sample rejection on voice quality or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie language app maker whose target languages are among the 16 listed and who will judge sample audio on its own lessons.",
+     "test": "Offer sample audio and one paid install to five such makers and count paid installs, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The maker accepts sample audio in its top languages without asking for cloning",
+    "The maker compares the install price against its current monthly speech bill",
+    "One indie language app maker pays for an offline read aloud install"
+   ],
+   "reroute_if": "Your sample wins and one maker pays: stay Exploit and sell added languages. Voice quality fails the sample test: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kitten TTS 2 Mini has 82 million parameters, 16 languages, and 118 voices, with an 82.7 MB int8 ONNX file and a 47.5 MB int4 file that run on an ordinary processor."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states Apache 2.0 for the models, voice packs, and bundled grapheme to phoneme files, and no training data or recipe is released, so the model is open weights, a subset of open source, not fully open source with a rebuild path."
+    },
+    {
+     "type": "fact",
+     "text": "Voices are fixed named packs with no voice cloning, and the card publishes no quality benchmarks, latency numbers, or listening tests."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie language app maker whose target languages are among the 16 listed and who will judge sample audio on its own lessons."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie language app maker for an offline read aloud install tested on its own lessons."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kitten TTS 2 Mini has 82 million parameters, 16 languages, and 118 voices, with an 82.7 MB int8 ONNX file and a 47.5 MB int4 file that run on an ordinary processor.",
+     "source": "B",
+     "information": "2",
+     "source_name": "KittenML Kitten TTS 2 Mini model page"
+    },
+    {
+     "claim": "The model card states Apache 2.0 for the models, voice packs, and bundled grapheme to phoneme files, and no training data or recipe is released, so the model is open weights, a subset of open source, not fully open source with a rebuild path.",
+     "source": "B",
+     "information": "2",
+     "source_name": "KittenML Kitten TTS 2 Mini model page"
+    },
+    {
+     "claim": "Voices are fixed named packs with no voice cloning, and the card publishes no quality benchmarks, latency numbers, or listening tests.",
+     "source": "B",
+     "information": "2",
+     "source_name": "KittenML Kitten TTS 2 Mini model page"
+    },
+    {
+     "claim": "You can reach one indie language app maker whose target languages are among the 16 listed and who will judge sample audio on its own lessons.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie language app maker for an offline read aloud install tested on its own lessons.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Analyst judgment based on the KittenML model page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one checked modern Hebrew document OCR batch pilot with HeOCR reader modern v1.1 to one accounting firm, archive, or digitization shop",
    "why": "HeOCR published reader modern v1.1 in December 2026, an 8.4 million parameter ONNX model that reads one printed line of modern Hebrew, with the numbers, punctuation, and English in it. The weights are Apache 2.0, so you may sell work built on them. You call it open weights, a subset of open source, not fully open source, because some training lines have no open licence and were used for training only under Israeli fair use, so nobody can rebuild the model from released material. The file is about 17 MB and runs on an ordinary processor with ONNX Runtime, and it ships inside the heocr package from version 0.4.25, on by default for ordinary scans: Tesseract finds the lines, this model reads them, and Tesseract text stays where the model falls below its 0.932 confidence limit. Version 1.1 was trained from scratch without the 1,087 benchmark line images that version 1.0 had partly trained on, which is why the maker replaced it. There is no held out result for this file on its own, and the maker states the weak points plainly: faint scans mix up letters that look alike, and a number can read wrongly while looking sure, so a human checks numbers against the page where they matter. It is made for scans and clean copies of modern letters, forms, tables, reports, and gazettes, not photos, old print, or handwriting. Your customer type is one accounting firm, municipal archive, or Hebrew digitization shop with boxes or folders of modern printed Hebrew documents that staff now retype or check by hand. Their recurring pain is plain: every batch costs staff hours, and one wrong number in a table costs trust. You reach them through local outreach and digitization and bookkeeping communities, with no enterprise sales cycle. You test a price of $500 to $1,500 for one checked batch pilot: you run the model on their own sample pages first, a human checks every number, and you quote the rest of the archive only after the sample passes.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying accounting firm, archive, or digitization shop for a checked modern Hebrew OCR batch pilot tested on their own sample pages.",
@@ -12872,7 +13070,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The Nosana Grant Program funds AI applications, infrastructure, and tooling on decentralized GPU compute with $5,000 to $50,000 in milestone-based support, paid in USDC, NOS, and GPU credits. Applications stay open year-round and the Grants Committee evaluates within about two weeks. Open-source contributors are a named eligible group, beside developers, startups, and researchers. The support is non-dilutive and everything you create stays yours, so you can release your work under an open source license and keep the rights. You apply with a project overview, roadmap, team details, and your plan for Nosana compute, then deliver milestones the Foundation verifies before each tranche. You apply to train or host one named fully open model on Nosana GPU compute, and you release the weights and the training recipe.",
+   "why": "The Nosana Grant Program funds AI applications, infrastructure, and tooling on decentralized GPU compute with $5,000 to $50,000 in milestone-based support, paid in USDC, NOS, and GPU credits. Applications stay open year-round and the Grants Committee evaluates within about two weeks. Open-source contributors are a named eligible group, beside developers, startups, and researchers. The support is non-dilutive and everything you create stays yours, so you can release your work under an open source license and keep the rights. You apply with a project overview, roadmap, team details, and your plan for Nosana compute, then deliver milestones the Foundation verifies before each tranche. You apply to train or host one named fully open model on Nosana GPU compute, and you release the weights and the training recipe. The counted $5,000 is the low end of that support range, and part of any award may arrive as GPU credits rather than cash.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month by winning Nosana grant support with one application, a roadmap, and a compute plan.",
    "confidence": "high, based on the Nosana Grant Program page for the $5,000 to $50,000 range, the year-round applications, the two week review, and the ownership terms",
    "impacts": {
