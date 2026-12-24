@@ -446,6 +446,95 @@
  ],
  "opportunities": [
   {
+   "title": "Do not sell a hosted AI work assistant on Agent-Venus-125BA6B without a separate Qwen license",
+   "decision": "Ignore",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Ant Group published Agent-Venus-125BA6B weights in December 2026. The model has 125 billion total parameters and 6 billion active parameters, and the maker example serves it with vLLM on four GPUs. The weights sit under the Qwen Community License 1.0, unlike the Apache 2.0 Agent-Venus-35BA3B. That license requires a separate license from Qwen before a model as a service or AI work assistant business uses the software for any commercial purpose. Internal use stays exempt when you do not make the software, its outputs, or its model capabilities available to any third party. You therefore skip a paid hosted assistant on the 125B weights until Qwen grants you that separate license. You sell the supervised pilot on the Apache 2.0 35B model instead, and you name the license difference plainly when a client asks for the larger model.",
+   "likelihood": "Almost certain (about 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use.",
+   "confidence": "high, based on the Agent-Venus-125BA6B model card and the Qwen Community License 1.0 text",
+   "impacts": {
+    "Financial": "You keep your build budget for the Apache 2.0 35B pilot you can lawfully sell. You avoid a forced rebuild after a client signs.",
+    "Social": "You give small offices a straight license answer before they plan around the larger model. You build bridging ties with teams that value honest terms.",
+    "Health": "You skip a four GPU build on terms that block your paid offer. You keep your schedule for work a client can pay for.",
+    "Moral": "You honor the maker license limit in plain words. You defend honest labeling of what conditional weights permit."
+   },
+   "sourced_from": "Agent-Venus-125BA6B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+    "label": "Agent-Venus-125BA6B model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "You skip the paid hosted build and keep any 125B use internal.",
+    "Qwen grants you a separate license and a paid hosted offer becomes lawful."
+   ],
+   "diagnostic_evidence": "A written Qwen license for your business supports the second hypothesis. The current Qwen Community License 1.0 text supports the first.",
+   "assumptions": [
+    {
+     "text": "Qwen has not granted you a separate license for Agent-Venus-125BA6B.",
+     "test": "Check your written Qwen license before you quote any client a hosted 125B assistant.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Qwen offers you a separate commercial license",
+    "A client asks you for a paid hosted assistant on the 125B weights",
+    "The maker relicenses the 125B weights under Apache 2.0"
+   ],
+   "reroute_if": "Qwen grants you a separate license you can meet: move to Exploit and price one supervised hosted pilot. Terms stay conditional: stay Ignore for paid hosted work.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Agent-Venus-125BA6B has 125 billion total parameters and 6 billion active parameters, and the maker example serves it with vLLM on four GPUs."
+    },
+    {
+     "type": "fact",
+     "text": "The Qwen Community License 1.0 requires a separate license from Qwen before a model as a service or AI work assistant business uses the software for any commercial purpose, with internal use exempt when nothing reaches a third party."
+    },
+    {
+     "type": "assumption",
+     "text": "Qwen has not granted you a separate license for Agent-Venus-125BA6B."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (about 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Agent-Venus-125BA6B has 125 billion total parameters and 6 billion active parameters, and the maker example serves it with vLLM on four GPUs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Agent-Venus-125BA6B model card"
+    },
+    {
+     "claim": "The Qwen Community License 1.0 requires a separate license from Qwen before a model as a service or AI work assistant business uses the software for any commercial purpose, with internal use exempt when nothing reaches a third party.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Qwen Community License 1.0 text"
+    },
+    {
+     "claim": "Qwen has not granted you a separate license for Agent-Venus-125BA6B.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (about 95%) you can complete the Ignore step today by skipping a paid hosted assistant on Agent-Venus-125BA6B, because the Qwen Community License 1.0 requires a separate Qwen license for that commercial use.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Qwen Community License 1.0 text"
+    }
+   ],
+   "featured": false
+  },
+  {
    "date": "2026-12-23",
    "links": [],
    "scripts": {},
@@ -29114,7 +29203,7 @@
    ],
    "reroute_if": "Your pipeline beats the benchmark in round 1: stay Exploit and keep updating forecasts. Your pipeline cannot run offline inside the compute limit: move to Ignore for the Reproducible division.",
    "impacts": {
-    "Financial": "DrivenData pays you $80,000 cash if your Reproducible entry takes first place overall. You earn $10,000 cash if your entry tops one of the first three rounds, with payment after the competition ends.",
+    "Financial": "DrivenData pays you $80,000 cash if your Reproducible entry takes first place overall. You earn $10,000 cash if your entry tops one of the first two rounds, with payment after the competition ends.",
     "Social": "You join forecasters, social scientists, and machine learning researchers scoring the same trials. You build bridging ties with teams who release their methods openly.",
     "Health": "You work in three month rounds with lock dates you can plan around. You update forecasts between locks instead of grinding without a stopping rule.",
     "Moral": "You release your code, weights, and recipe under MIT or Apache 2.0 if you win. You show an open pipeline can forecast in public and rerun for anyone."
