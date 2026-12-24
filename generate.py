@@ -482,6 +482,11 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-porting-one-fully-open-model-to-risc-v":"check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model",
+ "send-this-nsf-translation-to-practice-call-to-a-researcher-who-can-lead-and-join-as-the-small-business-partner":"send-this-nsf-translation-to-practice-call-to-a-researcher-translating-one-named-fully-open-model-and-join-as-the-small-business-partner",
+ "comment-on-colorado-sb26-189-rules-so-publishing-open-components-stays-outside-developer-duties":"ask-colorado-lawmakers-to-keep-publishing-open-components-outside-developer-duties-under-sb26-189",
+ "claim-1-000-in-lambda-cloud-credits-as-an-nvidia-inception-member-and-train-a-fully-open-model":"apply-for-1-000-in-lambda-cloud-credits-as-an-nvidia-inception-member-and-train-a-fully-open-model",
+ "apply-by-january-29-for-the-massrobotics-physical-ai-fellowship-and-up-to-200-000-in-aws-credits":"apply-by-january-29-for-the-massrobotics-physical-ai-fellowship-building-on-one-fully-open-robotics-model-with-up-to-200-000-in-aws-credits",
  "send-this-grail-call-to-a-robotics-team-in-an-eligible-country-by-february-10-up-to-100-000-euros-to-build-open-robot-datasets-and-benchmarks":"",
  "move-cline-users-to-a-local-open-model-before-hosted-credits-end-january-15":"",
  "apply-by-january-8-for-a-berkman-klein-fellowship-up-to-75-000-residential-or-10-000-practitioner-track-with-a-public-open-output":"",
@@ -585,7 +590,7 @@ redirects={
  "apply-to-the-neon-open-source-program-for-sponsorship-money-to-maintain-the-open-source-ai-code-you-ship":"",
  "apply-to-the-herodevs-fund-for-paid-time-fixing-flaws-in-the-open-source-ai-code-you-maintain":"",
  "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-on-your-open-source-ai-project":"",
- "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-building-open-source-ai-tooling":"apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-porting-one-fully-open-model-to-risc-v",
+ "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-building-open-source-ai-tooling":"check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model",
  "build-an-openclaw-workflow-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"",
  "build-an-openclaw-workflow-on-one-fully-open-model-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"",
  "build-one-open-source-crop-model-for-a-classic-esp32-in-the-farmedge-challenge-for-a-share-of-1-000":"build-one-crop-model-with-an-open-source-stack-for-a-classic-esp32-in-the-farmedge-challenge-for-a-400-top-prize",

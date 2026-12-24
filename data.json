@@ -454,6 +454,204 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked satellite screening pilot with emem satellite split v1 to one farm advisory or land consultancy, naming only water, built, and crops",
+   "why": "emem published satellite split v1 on December 24, 2026 under Apache 2.0. You run it on Sentinel-2 true colour pictures at 510 by 510 pixels and it answers whether water, built land, or crops cover at least 5 percent of the picture. Those three kinds passed the stricter rule the maker set before testing on 267 unseen places, with right answers at 95.9 percent for water, 95.5 percent for built, and 91.4 percent for crops. You sell one pilot batch at $750 to $2,000 to a small consultancy that screens tiles by eye before site visits, and a human checks every yes before the client acts. You name no other kind, because scrub, grass, and flooded vegetation did not pass. The answer is a yes or no screen, not a map and not an area, and clouds, snow, and seasons were not tested by themselves.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying farm advisory, land consultancy, or rural property shop for a human checked screening pilot.",
+   "confidence": "medium, based on the emem model page for the test design, per kind results, limits, and Apache 2.0 terms, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one checked pilot batch after a sample screen wins the job. You keep per batch fees when the client sends new areas to screen.",
+    "Social": "You build bridging ties with farm advisories and land consultancies that screen ground before site visits. You become the person they call when a picture must stay on their own machine.",
+    "Health": "You save your client long hours of tile review by eye before each site visit. You keep the checking work at a desk instead of on the road.",
+    "Moral": "You help a small consultancy use an open model it can inspect and keep. You show that a narrow honest screen beats a broad claim nobody can check."
+   },
+   "sourced_from": "emem satellite split v1 model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ememdev/emem-satellite-split-v1",
+    "label": "emem satellite split v1 model page"
+   },
+   "url": "https://huggingface.co/ememdev/emem-satellite-split-v1",
+   "hypotheses": [
+    "One small consultancy pays for a checked pilot after a sample screen of its own areas matches what its staff see by eye.",
+    "Cloud, season, or picture format differences make the screen miss too much on client areas, and no pilot sells."
+   ],
+   "diagnostic_evidence": "A paid pilot after a sample screen the client checker accepts supports the first hypothesis. Checker rejection on client areas supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small farm advisory, land consultancy, or rural property shop that screens satellite pictures by eye and will share sample areas for a test.",
+     "test": "Offer one checked sample screen and one paid pilot to five such consultancies and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample screen names only water, built, and crops, and the client checker accepts the answers",
+    "One farm advisory or land consultancy pays for a checked pilot batch",
+    "The client sends a second area batch after the pilot"
+   ],
+   "reroute_if": "Your sample wins and one client pays: stay Exploit and sell per batch screening. The checker rejects quality on client areas: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "emem published satellite split v1 on December 24, 2026 under Apache 2.0, with labels under CC BY 4.0 and a DINOv2 encoder under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports right answers of 95.9 percent for water, 95.5 percent for built, and 91.4 percent for crops on 267 unseen places, and those three kinds passed the stricter rule set before the test."
+    },
+    {
+     "type": "fact",
+     "text": "The model takes Sentinel-2 true colour pictures at 510 by 510 pixels and answers whether a kind covers at least 5 percent, which is not a map and not an area."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small farm advisory, land consultancy, or rural property shop that screens satellite pictures by eye and will share sample areas for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying farm advisory, land consultancy, or rural property shop for a human checked screening pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "emem published satellite split v1 on December 24, 2026 under Apache 2.0, with labels under CC BY 4.0 and a DINOv2 encoder under Apache 2.0.",
+     "source": "B",
+     "information": "2",
+     "source_name": "emem satellite split v1 model page"
+    },
+    {
+     "claim": "The maker reports right answers of 95.9 percent for water, 95.5 percent for built, and 91.4 percent for crops on 267 unseen places, and those three kinds passed the stricter rule set before the test.",
+     "source": "B",
+     "information": "3",
+     "source_name": "emem satellite split v1 model page"
+    },
+    {
+     "claim": "The model takes Sentinel-2 true colour pictures at 510 by 510 pixels and answers whether a kind covers at least 5 percent, which is not a map and not an area.",
+     "source": "B",
+     "information": "2",
+     "source_name": "emem satellite split v1 model page"
+    },
+    {
+     "claim": "You can reach one small farm advisory, land consultancy, or rural property shop that screens satellite pictures by eye and will share sample areas for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying farm advisory, land consultancy, or rural property shop for a human checked screening pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model page and the named customer type"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private Chinese manga dialogue OCR pilot with hayai-ocr-v2.7-supernova-zh to one localization studio, human checked",
+   "why": "perennialtech published hayai-ocr-v2.7-supernova-zh on December 23, 2026 under Apache 2.0. The roughly 157 million parameter model reads dialogue from speech bubble crops in Simplified and Traditional Chinese, and it keeps Japanese, Korean, and English reading. The maker reports Chinese dialogue character error falling from 20.77 percent stock to 3.77 percent on a held out set, with exact match rising to 86.92 percent. You bundle a text or bubble detector first, because full page inputs are not supported, and you pin and read the model code before you run it, because the quickstart loads code from the repo. You sell one private pilot volume at $800 to $2,500 to a small localization studio that transcribes bubbles by hand before translation, and a human checks every line. Stylized drawn sound effects sit outside the claim.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying manga or manhua localization studio for a human checked crop OCR pilot.",
+   "confidence": "medium, based on the hayai model page for size, crop limits, maker reported scores, and Apache 2.0 terms, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $800 to $2,500 for one checked pilot volume after a sample chapter wins the job. You keep per volume fees when the studio sends new chapters.",
+    "Social": "You build bridging ties with localization studios that handle Chinese manga and manhua every week. You become the person they call when pages must stay private.",
+    "Health": "You save your client hours of hand transcription on each chapter. You keep the checking work lighter for the translators who read every line.",
+    "Moral": "You help a small studio run an open model on its own pages. You keep unreleased pages off outside services while the studio keeps control."
+   },
+   "sourced_from": "hayai-ocr-v2.7-supernova-zh model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/perennialtech/hayai-ocr-v2.7-supernova-zh",
+    "label": "hayai-ocr-v2.7-supernova-zh model page"
+   },
+   "url": "https://huggingface.co/perennialtech/hayai-ocr-v2.7-supernova-zh",
+   "hypotheses": [
+    "One small localization studio pays for a checked pilot after a sample chapter reads clean enough that checking beats hand transcription on time.",
+    "Bubble detection or dialogue quality on the studio pages disappoints the checker, and no pilot sells."
+   ],
+   "diagnostic_evidence": "A paid pilot after a sample chapter the studio checker accepts supports the first hypothesis. Checker rejection or slow crop handling supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small manga or manhua localization studio that transcribes Chinese dialogue by hand and will share sample pages for a test.",
+     "test": "Offer one checked sample chapter and one paid pilot to five such studios and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample chapter reads dialogue the studio checker accepts with light corrections",
+    "One manga or manhua localization studio pays for a checked pilot volume",
+    "The studio sends a second volume after the pilot"
+   ],
+   "reroute_if": "Your sample wins and one studio pays: stay Exploit and sell per volume checking. The checker rejects quality on studio pages: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "perennialtech published hayai-ocr-v2.7-supernova-zh on December 23, 2026 under Apache 2.0, at roughly 157 million parameters."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports Chinese manga dialogue character error of 3.77 percent and exact match of 86.92 percent on a held out set, against 20.77 percent and 37.44 percent for the stock model."
+    },
+    {
+     "type": "fact",
+     "text": "The model reads crop level input only, so a text or speech bubble detector must run first, and full page inputs are not supported."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small manga or manhua localization studio that transcribes Chinese dialogue by hand and will share sample pages for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying manga or manhua localization studio for a human checked crop OCR pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "perennialtech published hayai-ocr-v2.7-supernova-zh on December 23, 2026 under Apache 2.0, at roughly 157 million parameters.",
+     "source": "B",
+     "information": "2",
+     "source_name": "hayai-ocr-v2.7-supernova-zh model page"
+    },
+    {
+     "claim": "The maker reports Chinese manga dialogue character error of 3.77 percent and exact match of 86.92 percent on a held out set, against 20.77 percent and 37.44 percent for the stock model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "hayai-ocr-v2.7-supernova-zh model page"
+    },
+    {
+     "claim": "The model reads crop level input only, so a text or speech bubble detector must run first, and full page inputs are not supported.",
+     "source": "B",
+     "information": "2",
+     "source_name": "hayai-ocr-v2.7-supernova-zh model page"
+    },
+    {
+     "claim": "You can reach one small manga or manhua localization studio that transcribes Chinese dialogue by hand and will share sample pages for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying manga or manhua localization studio for a human checked crop OCR pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model page and the named customer type"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one sealed split OCR install with emem Indic OCR v1 to one Indian publisher or archive, human checked, page images never sent",
    "why": "emem published Indic OCR v1 split and sealed on December 24, 2026. The encoder half (439 million parameters, 878 MB) runs on the scanning device and turns a page block into an image embedding. The device seals that embedding with HPKE to the reader key, so relays and storage hold only the sealed box, and the decoder half (467 million parameters) on a machine the client controls writes out the text. Both halves carry an Apache 2.0 license, so you may sell the install and support. You call it open weights, a subset of open source, not fully open source, because the training data is not released and nobody can rebuild the model from released material. The maker reports test word accuracy of 72.30 over 5,735 blocks across 22 Indian languages and English, so a human checks every batch and you sell checked text, never raw output. CPU decode averages 50 seconds per block in the maker table, so the pilot runs small batches or a GPU on the reader side. The seal has had no outside review and a leaked reader key opens old envelopes, so you rotate keys and say both limits before you quote. Your customer type is one Indian publisher, archive, or digitization shop with recurring batches of sensitive pages it cannot send to a hosted OCR service. Their recurring pain is plain: every batch means manual transcription or sending page images out. You reach them through publisher and digitization communities and direct outreach with one sealed sample batch, with no enterprise sales cycle. You test a price of $750 to $2,500 for one checked pilot install, then per batch pricing after a sample passes.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying Indian publisher or archive for a human checked sealed split OCR pilot on its own sensitive pages.",
@@ -10504,7 +10702,7 @@
    ]
   },
   {
-   "title": "Apply January 8 to February 7 for a paid RISC-V mentorship porting one fully open model to RISC-V",
+   "title": "Check the January 7 RISC-V mentorship listings for a paid project porting one fully open model",
    "decision": "Exploit",
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -10746,7 +10944,7 @@
     "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
     "label": "Rhode Island Attorney General press release"
    },
-   "url": "https://osaidefense.org/campaigns/#four-state-lawsuit",
+   "url": "https://osaidefense.org/campaigns/",
    "links": [
     {
      "label": "Join the OSAIDefense forum",
@@ -10846,7 +11044,7 @@
    ]
   },
   {
-   "title": "Send this NSF Translation to Practice call to a researcher who can lead, and join as the small business partner",
+   "title": "Send this NSF Translation to Practice call to a researcher translating one named fully open model, and join as the small business partner",
    "decision": "Share",
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -12618,8 +12816,8 @@
    "url": "https://forum.osaidefense.org/posts/32HwSu4dPs8YAdXHP/a-quick-copy-paste-prompt-for-verified-personalized-outreach-1",
    "links": [
     {
-     "label": "osaidefense.org campaigns",
-     "url": "https://osaidefense.org/campaigns/#outreach-prompt"
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
     }
    ],
    "question_type": "descriptive",
@@ -12941,7 +13139,7 @@
    ]
   },
   {
-   "title": "Comment on Colorado SB26-189 rules so publishing open components stays outside developer duties",
+   "title": "Ask Colorado lawmakers to keep publishing open components outside developer duties under SB26-189",
    "decision": "Ensure",
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Health, Moral",
@@ -13291,7 +13489,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Jiwawa1.2-3B is a December 2026 research release under Apache License 2.0 for the weights, per-stage checkpoints, serving plugin, manifests, rollouts, and logs. The 3.01B model runs in BF16 on one NVIDIA RTX 5090 32GB through vLLM with the bundled plugin. The team publishes every per-stage checkpoint, the 100 percent public data mixture and manifests, and full training logs, and it reports 87.78 percent average accuracy across AIME and HMMT sets with Python tool use. This is open weights, a subset of open source: the recipe is open, but the model starts from Qwen3.5-4B and ships no standalone training codebase, so you cannot rebuild it end to end from this release alone. The makers call it a research release, not a commercial product, so you sell your tutoring service and check every answer before a student sees it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is a competition math tutoring center or tutor who already charges for checked sessions. You reach them through local tutoring groups and math communities. You test a price of $40 to $80 for one checked tutoring session. You test a price of $500 to $2,000 for one private tutoring setup, then $40 to $80 for one checked tutoring session.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
    "confidence": "high, based on the Jiwawa1.2-3B model card for the Apache 2.0 license, the single GPU serving path, the open recipe parts, and the reported math scores",
    "impacts": {
     "Financial": "You sell private math tutoring and homework checking from one GPU you own. You keep student work inside the building and skip per-token bills. You test a price of $500 to $2,000 for one private tutoring setup.",
@@ -13358,7 +13556,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup."
     }
    ],
    "grades": [
@@ -13399,7 +13597,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying tutoring center or competition math tutor for a private setup.",
      "source": "B",
      "information": "3",
      "source_name": "Jiwawa1.2-3B model card"
@@ -14244,7 +14442,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Sail Research offers startups up to $10,000 in free credits, split from one balance between open model inference and Sailboxes persistent computers, plus a shared Slack channel with the Sail team. The page describes serverless inference for open source models with LoRA support and elastic sandboxes for agents and rollouts. The page states no deadline, award terms, or credit expiry, so you ask for those terms when you apply. You propose a project on a fully open source model, publish your code openly, and spend credits only on work you would run anyway. Sail publishes no award terms, expiry, or selection bar today. You confirm the terms in writing before you count any credits. The up to $10,000 ceiling is not counted in the money totals on this site, because Sail publishes no typical award tier a reader can claim.",
-   "likelihood": "Unlikely (about 30%) you receive Sail credits after applying, because Sail decides who gets credits.",
+   "likelihood": "Very unlikely (about 10%) you receive Sail credits after applying, because Sail decides who gets credits and states no selection terms.",
    "confidence": "low, based on the Sail for Startups page for the credit amount and the inference and sandbox products, with award terms still unstated",
    "impacts": {
     "Financial": "You gain up to $10,000 in Sail credits if Sail selects you. You spend credits on inference and sandboxes instead of your own money.",
@@ -14294,7 +14492,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you receive Sail credits after applying, because Sail decides who gets credits."
+     "text": "Very unlikely (about 10%) you receive Sail credits after applying, because Sail decides who gets credits and states no selection terms."
     }
    ],
    "grades": [
@@ -14317,7 +14515,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you receive Sail credits after applying, because Sail decides who gets credits.",
+     "claim": "Very unlikely (about 10%) you receive Sail credits after applying, because Sail decides who gets credits and states no selection terms.",
      "source": "B",
      "information": "3",
      "source_name": "Sail for Startups page"
@@ -14855,7 +15053,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
    "why": "Steelman Labs released Dexter-1 0.8B on December 10, 2026. You give it one short instruction, and it moves the cursor and clicks, drags, and scrolls in a desktop interface while a planner model you control decides the steps. The weights and the server, client, and MCP code sit under Apache 2.0, so you can sell setup and supervision for legacy software that has no API. Training data and training code are not released, so Dexter-1 is open weights at 6/7, a subset of open source, not fully open source at 7/7 with a rebuild. You pick these open weights for the desktop mouse surface, and you keep the planner on a fully open model. A Mac trial runs at 700 milliseconds or more per step with weaker quality, so you price the 4090 class GPU path and keep a human watching every session. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small offices stuck with software that has no API. You reach them through local business outreach. You test a price of $500 to $1,500 for one supervised automation setup.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
    "confidence": "medium, based on the Dexter-1 model card and repository for the Apache 2.0 terms, the 0.8B size, and the Mac and GPU run paths",
    "impacts": {
     "Financial": "You sell supervised automation setup for software with no API and keep the client relationship and the planner you control. You test a price of $500 to $1,500 for one supervised automation pilot.",
@@ -14914,7 +15112,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API."
     }
    ],
    "grades": [
@@ -14943,7 +15141,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small operations team stuck on legacy software with no API.",
      "source": "B",
      "information": "3",
      "source_name": "Dexter-1 model card"
@@ -16819,7 +17017,7 @@
    "review": "Not yet reviewed"
   },
   {
-   "title": "Claim $1,000 in Lambda Cloud credits as an NVIDIA Inception member and train a fully open model",
+   "title": "Apply for $1,000 in Lambda Cloud credits as an NVIDIA Inception member and train a fully open model",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -17154,11 +17352,15 @@
     "url": "https://openintelligence.foundation/protect-open-models/",
     "label": "open letter"
    },
-   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "url": "https://openintelligence.foundation/protect-open-models/",
    "links": [
     {
      "label": "Join the OSAIDefense forum",
      "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Stop the TRACE Act campaign at osaidefense.org",
+     "url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
     }
    ],
    "question_type": "warning",
@@ -17673,7 +17875,7 @@
   {
    "links": [],
    "scripts": {},
-   "title": "Apply by January 29 for the MassRobotics Physical AI Fellowship and up to $200,000 in AWS credits",
+   "title": "Apply by January 29 for the MassRobotics Physical AI Fellowship building on one fully open robotics model, with up to $200,000 in AWS credits",
    "decision": "Exploit",
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
