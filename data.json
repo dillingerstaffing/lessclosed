@@ -33752,6 +33752,204 @@
     "kind": "credits",
     "amount_usd": 30
    }
+  },
+  {
+   "title": "Sell one local strict TypeScript drafting pilot with PrismTS-4B to one small software shop",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "flintglass published PrismTS-4B on December 23, 2026 as an Apache 2.0 PEFT LoRA adapter fine-tuned from Qwen3.5-4B, with a standalone GGUF file for Ollama, llama.cpp, and LM Studio. The maker reports 57.20 percent All-StrictTS Pass at 1 on 500 synthetic single-module tasks checked with tsc strict and node test, against 1.60 percent for the zero-shot base, and states plainly that real production apps with frameworks, DOM APIs, and monorepos may differ. You call it open weights, a subset of open source, not fully open source, because the base model training data and code for a full rebuild are not established on the card. Your customer type is a small TypeScript agency or software shop that cannot send client code to a cloud model and pays in compiler errors and review rework. You reach them through direct outreach to small agencies and local developer meetups. You sell one pilot that runs the GGUF on their hardware, drafts single-module strict TypeScript, and gates every draft with tsc strict and their node tests before a human merges it. You test a price of $1,500 to $3,000 for the pilot.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software shop for a PrismTS-4B local strict TypeScript drafting pilot.",
+   "confidence": "medium, based on the PrismTS-4B model card for license, scores, and the synthetic task limit, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,000 for one local drafting pilot after it passes tsc strict and node test checks on client modules. You keep the fee when the shop stops paying a cloud model for routine single-module drafts.",
+    "Social": "You build bridging ties with small software shops that guard client code. You become the person who fits a local model beside a compiler gate and a human review.",
+    "Health": "You keep client code on hardware the shop controls during every drafting run. You check drafts in planned batches and keep your week free of deadline emergencies.",
+    "Moral": "You run weights the shop can keep under the Apache 2.0 terms the card states. You name the open weights limit and the synthetic task limit plainly before you take payment."
+   },
+   "sourced_from": "PrismTS-4B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/flintglass/PrismTS-4B",
+    "label": "PrismTS-4B model card"
+   },
+   "url": "https://huggingface.co/flintglass/PrismTS-4B-GGUF",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small software shop pays for a PrismTS-4B pilot after it passes tsc strict and node test checks on their own modules.",
+    "Real modules with frameworks and monorepo imports break the synthetic task gains, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after checks on client modules supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small TypeScript shop that cannot send client code to a cloud model.",
+     "test": "Offer one PrismTS-4B pilot to five small TypeScript shops and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot passes tsc strict and node test checks on client modules",
+    "One small software shop pays for a pilot",
+    "The maker publishes results on real monorepo code"
+   ],
+   "reroute_if": "Your pilot passes client module checks and one shop pays: stay Exploit and sell pilots. Real code breaks the gains: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "flintglass published PrismTS-4B on December 23, 2026 as an Apache 2.0 PEFT LoRA adapter fine-tuned from Qwen3.5-4B, with a standalone GGUF file."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 57.20 percent All-StrictTS Pass at 1 on 500 synthetic single-module tasks checked with tsc strict and node test, against 1.60 percent for the zero-shot base."
+    },
+    {
+     "type": "fact",
+     "text": "The card states that trained and evaluated tasks are synthetic single-module strict TypeScript, and real production apps with frameworks, DOM APIs, and monorepos may differ."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small TypeScript shop that cannot send client code to a cloud model."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software shop for a PrismTS-4B local strict TypeScript drafting pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "flintglass published PrismTS-4B on December 23, 2026 as an Apache 2.0 PEFT LoRA adapter fine-tuned from Qwen3.5-4B, with a standalone GGUF file.",
+     "source": "C",
+     "information": "2",
+     "source_name": "PrismTS-4B model card"
+    },
+    {
+     "claim": "The maker reports 57.20 percent All-StrictTS Pass at 1 on 500 synthetic single-module tasks checked with tsc strict and node test, against 1.60 percent for the zero-shot base.",
+     "source": "C",
+     "information": "3",
+     "source_name": "PrismTS-4B model card, maker reported scores"
+    },
+    {
+     "claim": "The card states that trained and evaluated tasks are synthetic single-module strict TypeScript, and real production apps with frameworks, DOM APIs, and monorepos may differ.",
+     "source": "C",
+     "information": "2",
+     "source_name": "PrismTS-4B model card"
+    },
+    {
+     "claim": "You can reach one small TypeScript shop that cannot send client code to a cloud model.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software shop for a PrismTS-4B local strict TypeScript drafting pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the PrismTS-4B model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one offline plain English rewrite button with blink-0.6b to one indie writing app maker",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "marchellers published blink-0.6b on December 24, 2026 under Apache 2.0, fine-tuned from Qwen3-0.6B and pruned to 490.8 million parameters in a 292 MB Q4_K_M GGUF file. The DIRECT mode turns hedged or rambling English into blunt natural English while preserving URLs, numbers, versions, and error codes, and the maker claims it leaves already clean English unchanged 95 to 98 percent of the time. The card states the limit plainly: the WORD reverse dictionary mode reached only 35.5 percent any-of-3 recall, so you sell DIRECT mode only and never sell WORD mode as the main product. You call it open weights, a subset of open source, not fully open source, because a full rebuild from released training code and data alone is not established on the card. Your customer type is an indie writing app, ESL tutoring app, or support macro tool maker whose users will not send private drafts to a cloud API. You reach them through indie app communities and direct outreach to small app makers. You sell one pilot that adds a local rewrite button, tests it on their sample text with a no-op guard for clean English, and ships only after their samples pass. You test a price of $750 to $1,500 for the pilot.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie writing app maker for a blink-0.6b offline rewrite button pilot.",
+   "confidence": "medium, based on the blink-0.6b model card for license, size, modes, and limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one offline rewrite pilot after it passes checks on the client sample text. You keep the fee when the app maker stops paying a cloud API for every rewrite.",
+    "Social": "You build bridging ties with indie app makers who ship private text features. You become the person who fits a tiny local model inside a small app.",
+    "Health": "You keep user drafts on the user device during every rewrite. You check sample batches in planned sessions and keep your week calm and bounded.",
+    "Moral": "You run weights the app maker can keep under the Apache 2.0 terms the card states. You name the open weights limit and the weak WORD mode plainly before you take payment."
+   },
+   "sourced_from": "blink-0.6b model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/marchellers/blink-0.6b",
+    "label": "blink-0.6b model card"
+   },
+   "url": "https://huggingface.co/marchellers/blink-0.6b",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One indie writing app maker pays for a blink-0.6b pilot after DIRECT mode passes checks on their sample text.",
+    "The rewrite gain feels too small to pay for, and no app maker pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after sample text checks supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie writing or ESL app maker whose users want private offline rewrites.",
+     "test": "Offer one blink-0.6b pilot to five indie app makers and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot preserves URLs, numbers, and clean English on client samples",
+    "One indie app maker pays for a pilot",
+    "The maker publishes a stronger checkpoint with better WORD recall"
+   ],
+   "reroute_if": "Your pilot passes client sample checks and one app maker pays: stay Exploit and sell pilots. The gain feels too small to pay for: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "marchellers published blink-0.6b on December 24, 2026 under Apache 2.0, fine-tuned from Qwen3-0.6B and pruned to 490.8 million parameters in a 292 MB Q4_K_M GGUF file."
+    },
+    {
+     "type": "fact",
+     "text": "The card states DIRECT mode turns hedged English into blunt natural English while preserving URLs, numbers, versions, and error codes, and leaves clean English unchanged 95 to 98 percent of the time."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the WORD reverse dictionary mode reached only 35.5 percent any-of-3 recall."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie writing or ESL app maker whose users want private offline rewrites."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie writing app maker for a blink-0.6b offline rewrite button pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "marchellers published blink-0.6b on December 24, 2026 under Apache 2.0, fine-tuned from Qwen3-0.6B and pruned to 490.8 million parameters in a 292 MB Q4_K_M GGUF file.",
+     "source": "C",
+     "information": "2",
+     "source_name": "blink-0.6b model card"
+    },
+    {
+     "claim": "The card states DIRECT mode turns hedged English into blunt natural English while preserving URLs, numbers, versions, and error codes, and leaves clean English unchanged 95 to 98 percent of the time.",
+     "source": "C",
+     "information": "3",
+     "source_name": "blink-0.6b model card, maker reported behavior"
+    },
+    {
+     "claim": "The card states the WORD reverse dictionary mode reached only 35.5 percent any-of-3 recall.",
+     "source": "C",
+     "information": "2",
+     "source_name": "blink-0.6b model card"
+    },
+    {
+     "claim": "You can reach one indie writing or ESL app maker whose users want private offline rewrites.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie writing app maker for a blink-0.6b offline rewrite button pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the blink-0.6b model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
