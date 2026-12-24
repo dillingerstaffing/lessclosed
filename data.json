@@ -1662,8 +1662,8 @@
    "decision": "Exploit",
    "openness": "open weights",
    "question_type": "estimative",
-   "why": "Pulse Labs published Caspian OCR Mini, an open weight document reader that runs on CPUs and starts with 12.39 MB of model files. It reads printed text and handwriting and returns the text, a confidence score, and a polygon for each word, and the files work offline once downloaded. The Python SDK and CLI use Apache 2.0, and the Pulse Open-Weights Model License v1.2 governs the weights. Commercial use needs both group gross revenue for the preceding 12 months and total outside funding below USD 1 million, and competitors need a separate written license for other use. Your customer type is a small accounting firm or shop that keys invoices by hand and will not upload them to a hosted reader. You install the reader on the firm own computer, you check amounts and names with a person before anyone acts on them, and you stop and ask Pulse for terms before you cross the $1 million gate. You reach them through local accounting firms, bookkeeping groups, and Upwork document automation gigs. This is open weights, a subset of open source, not fully open source, because the weights carry a conditional license and you cannot rebuild them from released training data alone.",
-   "likelihood": "Even chance (about 50%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini.",
+   "why": "Pulse Labs published Caspian OCR Mini, an open weight document reader that runs on CPUs and starts with 12.39 MB of model files. It reads printed text and handwriting and returns the text, a confidence score, and a polygon for each word, and the files work offline once downloaded. The Python SDK and CLI use Apache 2.0, and the Pulse Open-Weights Model License v1.2 governs the weights. Commercial use needs both group gross revenue for the preceding 12 months and total outside funding below USD 1 million, and competitors need a separate written license for other use. Your customer type is a small accounting firm or shop that keys invoices by hand and will not upload them to a hosted reader. You install the reader on the firm own computer, you check amounts and names with a person before anyone acts on them, and you stop and ask Pulse for terms before you cross the $1 million gate. You reach them through local accounting firms, bookkeeping groups, and Upwork document automation gigs. This is open weights, a subset of open source, not fully open source, because the weights carry a conditional license and you cannot rebuild them from released training data alone. You test a price of $500 to $1,500 for one offline setup.",
+   "likelihood": "Unlikely (about 30%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini.",
    "confidence": "medium, based on the caspian-ocr-mini repository license section",
    "impacts": {
     "Financial": "You charge $500 to $1,500 for one offline invoice reading setup on a firm own computer. You earn more when the firm adds a second document type.",
@@ -1715,7 +1715,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 50%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini."
+     "text": "Unlikely (about 30%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini."
     }
    ],
    "grades": [
@@ -1744,7 +1744,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 50%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini.",
+     "claim": "Unlikely (about 30%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on caspian-ocr-mini repository"
@@ -2862,7 +2862,7 @@
    "title": "Sell checked Kannada print OCR batches to one publisher or archive with Kannada OCR v0.1",
    "decision": "Exploit",
    "openness": "open weights",
-   "why": "KavayaM Technologies published Kannada OCR v0.1 on December 23, 2026 under Apache-2.0. The model reads one printed Kannada line image at a time on one CPU thread in about 0.04 seconds, ships as ONNX and safetensors, and was trained from scratch on public domain and CC BY 4.0 data the card lists source by source. On the MILE printed line test set the maker reports a character error rate of 0.040, about level with Tesseract Kannada at 0.043, and 0.008 on Mozhi-Kannada printed words, so a human still checks every batch before a publisher trusts it. Version 0.1 has no page detection or layout, reads printed text only, and supports Kannada only, so you crop lines with a simple step and you keep forms and handwriting out of the pitch. Your customer type is a Kannada publisher, archive, or library digitization vendor with scanned print volumes and a per-page transcription cost today. You run the lines on a CPU you already own, you check the output against the page, and you deliver text the client can search and reprint. You reach them through Kannada publisher and archive contacts and digitization vendor communities. This is open weights, a subset of open source, not fully open source, because the release ships weights and a reference reader without the full training recipe to rebuild the model.",
+   "why": "KavayaM Technologies published Kannada OCR v0.1 on December 23, 2026 under Apache-2.0. The model reads one printed Kannada line image at a time on one CPU thread in about 0.04 seconds, ships as ONNX and safetensors, and was trained from scratch on public domain and CC BY 4.0 data the card lists source by source. On the MILE printed line test set the maker reports a character error rate of 0.040, about level with Tesseract Kannada at 0.043, and 0.008 on Mozhi-Kannada printed words, so a human still checks every batch before a publisher trusts it. Version 0.1 has no page detection or layout, reads printed text only, and supports Kannada only, so you crop lines with a simple step and you keep forms and handwriting out of the pitch. Your customer type is a Kannada publisher, archive, or library digitization vendor with scanned print volumes and a per-page transcription cost today. You run the lines on a CPU you already own, you check the output against the page, and you deliver text the client can search and reprint. You reach them through Kannada publisher and archive contacts and digitization vendor communities. This is open weights, a subset of open source, not fully open source, because the release ships weights and a reference reader without the full training recipe to rebuild the model. The client pays you for checked, searchable text from its own volumes, not for the model, and you quote $500 to $2,500 per batch against the per-page transcription cost it pays today.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying checked Kannada OCR batch on Kannada OCR v0.1.",
    "confidence": "medium, based on the Kannada OCR v0.1 model card and its stated test results",
    "impacts": {
@@ -3475,7 +3475,7 @@
    "title": "Test APUS Reflex4-10M on one rented 96 GB GPU before you sell private long document decisions",
    "decision": "Ensure",
    "openness": "open weights",
-   "why": "APUS published Reflex4-10M, a 35B total and 3B active multimodal model built on Qwen4-35B-A3B under Apache 2.0, with a decision head that returns option probabilities and text memory up to 10M tokens through NVMe offload. The base model cannot be rebuilt from published material, so this is open weights, a subset of open source, not fully open source. APUS states retrieval quality depends on the document and the task, and its benchmark scores are maker reported. Full mode needs one GPU with 96 GB or more of VRAM, 128 GB or more of host RAM with 256 GB recommended for 10M contexts, about 115 GB of disk for weights, and large NVMe scratch space. Your Ensure step is one rented GPU test on a client style document set with questions whose answers you already know, scored against a plain search baseline. Your customer type after a passed test is a small law firm, insurer, or research shop whose staff re-read large private files every week. You reach that customer through local outreach with the measured test results, and you test a price of $3,000 to $8,000 for one pilot on its files. You sell checked retrieval on the client files, never the 10M headline.",
+   "why": "APUS published Reflex4-10M, a 35B total and 3B active multimodal model built on Qwen4-35B-A3B under Apache 2.0, with a decision head that returns option probabilities and text memory up to 10M tokens through NVMe offload. The base model cannot be rebuilt from published material, so this is open weights, a subset of open source, not fully open source. APUS states retrieval quality depends on the document and the task, and its benchmark scores are maker reported. Full mode needs one GPU with 96 GB or more of VRAM, 128 GB or more of host RAM with 256 GB recommended for 10M contexts, about 115 GB of disk for weights, and large NVMe scratch space. Your Ensure step is one rented GPU test on a client style document set with questions whose answers you already know, scored against a plain search baseline. Your customer type after a passed test is a small law firm or research shop whose staff re-read large private files every week. You reach that customer through local outreach with the measured test results, and you test a price of $3,000 to $8,000 for one pilot on its files. You sell checked retrieval on the client files, never the 10M headline.",
    "likelihood": "Unlikely (about 20%) you complete the Ensure step this quarter by passing your long document test and landing one paying pilot client.",
    "confidence": "low, based on the APUS model card for license, design, and hardware, with maker reported scores and your own test still ahead",
    "impacts": {
@@ -3698,7 +3698,7 @@
    "title": "Do not sell cell segmentation batches on Cellpose models trained on noncommercial data",
    "decision": "Ignore",
    "openness": "open weights",
-   "why": "Cellpose segments cells and nuclei in microscope images, and small biotech firms and imaging cores pay for exactly that batch work. The code license file is BSD 3-Clause, while the README badge says GPL v3, a conflict you should not paper over. The README states plainly that all Cellpose models are trained on data licensed CC-BY-NC and that the annotated dataset is also CC-BY-NC. Whether noncommercial training data legally binds the model weights is unsettled, so a paid segmentation service built on these models needs permission or legal advice first, not an assumption either way. You keep research use and fine tuning on data you may use, and you spend your build time on a segmentation model whose terms let you charge.",
+   "why": "Cellpose segments cells and nuclei in microscope images, and small biotech firms and imaging cores pay for exactly that batch work. The code license file is BSD 3-Clause, while the README badge says GPL v3, a conflict you should not paper over. The README states plainly that all Cellpose models are trained on data licensed CC-BY-NC and that the annotated dataset is also CC-BY-NC. Whether noncommercial training data legally binds the model weights is unsettled, so a paid segmentation service built on these models needs permission or legal advice first, not an assumption either way. You keep research use and fine tuning on data you may use, and you spend your build time on a segmentation model whose terms let you charge. This is open weights, a subset of open source, not fully open source: the code terms conflict between files and the training data is noncommercial.",
    "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping paid Cellpose batches until you hold permission or legal advice, because the maker states its models are trained on CC-BY-NC data.",
    "confidence": "high, based on the Cellpose README noncommercial data statement and its license file",
    "impacts": {
@@ -3894,12 +3894,12 @@
    "scripts": {},
    "title": "Apply to CloudFerro Launch for up to 2,000 euros in evaluation usage to host one fully open model",
    "decision": "Exploit",
-   "openness": "both",
+   "openness": "open source",
    "why": "CloudFerro runs a Launch programme for startups with a defined workload, and CloudFerro welcomes AI startups alongside space and Earth observation teams. The Spark level gives up to 2,000 euros in free evaluation usage for one focused proof of concept, with Orbit up to 5,000 euros and Mission up to 10,000 euros for larger defined evaluations. Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants, and levels do not add up. You share your use case, you take a 30 minute fit call, and CloudFerro confirms admission, resources, and GPU availability before activation. No equity, no exclusivity, and no obligation to buy apply, and your IP stays yours. You spend the usage only on hosting or fine-tuning one fully open model anyone can download and rebuild, and you confirm the GPU instance types before you plan the run.",
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: CloudFerro must admit your startup at the Spark level for one fully open model workload.",
    "confidence": "medium, based on the CloudFerro Launch programme page for levels, gates, and terms, with admission and GPU availability set by CloudFerro",
    "impacts": {
-    "Financial": "You earn up to 2,000 euros in evaluation usage that pays a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Financial": "You gain up to 2,000 euros in evaluation usage credits for hosting one fully open model. CloudFerro pays the hosting bill, not you, and you keep your cash for hardware and client work.",
     "Social": "You show your open model workload to the CloudFerro Launch team on the fit call. You build bridging ties with European AI and Earth observation builders.",
     "Health": "You let a credited machine carry long evaluation runs. You keep your evenings for rest instead of babysitting jobs.",
     "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
@@ -33231,13 +33231,8 @@
     "url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision/",
     "label": "MOBIUS 1.0 release post"
    },
-   "url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision/",
-   "links": [
-    {
-     "label": "MOBIUS-1 weights on Hugging Face",
-     "url": "https://huggingface.co/vllm-sr/mobius-1"
-    }
-   ],
+   "url": "https://huggingface.co/vllm-sr/mobius-1",
+   "links": [],
    "question_type": "estimative",
    "hypotheses": [
     "One small business pays for a pilot after MOBIUS-1 routes its past tickets well and flags the unsure ones for a human.",
@@ -33543,7 +33538,7 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Moral",
    "openness": "open weights",
-   "why": "Sakana AI published LongTail-TTS, a Japanese text-to-speech model built on Qwen3-TTS 1.7B that pronounces rare and literary kanji words from plain text without ruby annotations, with one built-in voice and 24 kHz mono output. Rare-kanji pronunciation is exactly the pain Japanese audiobook and reading-app builders pay to fix, and the MIT-licensed codebase invites a wrong assumption. The card states the Sakana AI LongTail-TTS Non-Commercial License applies to the model weights, and that using the MIT codebase does not grant any commercial rights to the model weights, speaker assets, derivative models, or generated audio. A paid product or paid audio batches need a separate Sakana license first. You spend your build time on a voice model whose license lets you charge.",
+   "why": "Sakana AI published LongTail-TTS, a Japanese text-to-speech model built on Qwen3-TTS 1.7B that pronounces rare and literary kanji words from plain text without ruby annotations, with one built-in voice and 24 kHz mono output. Rare-kanji pronunciation is exactly the pain Japanese audiobook and reading-app builders pay to fix, and the MIT-licensed codebase invites a wrong assumption. The card states the Sakana AI LongTail-TTS Non-Commercial License applies to the model weights, and that using the MIT codebase does not grant any commercial rights to the model weights, speaker assets, derivative models, or generated audio. A paid product or paid audio batches need a separate Sakana license first. You spend your build time on a voice model whose license lets you charge. This is open weights, a subset of open source, not fully open source, because the weights and generated audio carry a noncommercial license.",
    "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a paid product on LongTail-TTS, because the noncommercial license covers the weights and the generated audio.",
    "confidence": "high, based on the LongTail-TTS model card license section",
    "impacts": {
@@ -33633,108 +33628,6 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the LongTail-TTS model card"
-    }
-   ]
-  },
-  {
-   "title": "Sell one document workflow pilot on Tencent Hy4.1 flash open weights to one small agency or bookkeeping firm",
-   "decision": "Exploit",
-   "date": "2026-12-24",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open weights",
-   "why": "Tencent released Hy4.1 flash weights on December 24, 2026: 220 billion total parameters with about 12 billion active per token, text and image input, and a context window of about one million tokens. The Tencent Hy License version 1.0 grants commercial use, fine-tuning, and redistribution, and only a model-as-a-service operator above $50 million in yearly revenue or 100 million monthly users needs a separate written license, so a solo builder is clear. This is open weights, a subset of open source, not fully open source, because Tencent does not release the training data and code to rebuild it. The INT4 build is about 215 GB and official recipes use eight GPUs, so you do not run it on a laptop: you build on hosted access or rented GPUs and you state that limit plainly. Your customer type is a small agency or bookkeeping firm that reads long client documents by hand every week. You reach them through local business contacts and Upwork automation gigs. You sell one fixed workflow pilot on their documents, with a human check before anything leaves the firm. You test a price of $1,000 to $5,000 for the pilot plus a monthly retainer.",
-   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agency or bookkeeping firm for a Hy4.1 flash workflow pilot.",
-   "confidence": "medium, based on the Tencent model card and license file for size, context, and commercial terms, with client demand untested",
-   "impacts": {
-    "Financial": "You earn $1,000 to $5,000 for one document workflow pilot, plus a retainer when the firm keeps the workflow. You keep the margin between your price and the hosted or rented GPU cost.",
-    "Social": "You build bridging ties with small agencies and bookkeeping firms that drown in client documents. You become the person who fits a large open weights model to one named workflow.",
-    "Health": "You run pilot batches in planned sessions with a human check on every output. You keep your week free of always-on client emergencies.",
-    "Moral": "You build on weights you can download and inspect under the license Tencent states. You name the open weights limit and the eight GPU serving cost plainly before you take money."
-   },
-   "sourced_from": "Tencent Hy4.1 flash model card and license, Hugging Face",
-   "evidence": {
-    "primary": true,
-    "url": "https://huggingface.co/tencent/Hy4.1-flash",
-    "label": "Tencent model card"
-   },
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "links": [
-    {
-     "label": "Tencent Hy License version 1.0",
-     "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE"
-    }
-   ],
-   "question_type": "estimative",
-   "hypotheses": [
-    "One small agency or bookkeeping firm pays for a Hy4.1 flash workflow pilot after a checked test on its own documents.",
-    "Hosted or rented GPU cost and output errors eat the savings, and no firm pays you."
-   ],
-   "diagnostic_evidence": "A paid pilot after a checked document test supports the first hypothesis. Pilot rejections or no paid reply support the second.",
-   "assumptions": [
-    {
-     "text": "You can reach one small agency or bookkeeping firm with a repeated document workflow it pays staff to do by hand.",
-     "test": "Offer one Hy4.1 flash document workflow pilot to five small agencies or bookkeeping firms and count paid replies, not compliments.",
-     "review_date": "2027-01-24"
-    }
-   ],
-   "indicators": [
-    "Your pilot passes a human check on one firm document set",
-    "One firm pays for a pilot",
-    "Tencent publishes an official GGUF build or training data and code"
-   ],
-   "reroute_if": "A firm pays: stay Exploit and sell the retainer. GPU cost or errors kill the pilot: move to Ignore for Hy4.1 flash and sell a smaller open model the client can run.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Tencent released Hy4.1 flash on December 24, 2026 with 220 billion total parameters, about 12 billion active per token, and about one million tokens of context."
-    },
-    {
-     "type": "fact",
-     "text": "The Tencent Hy License version 1.0 grants commercial use and only requires a separate written license for model-as-a-service operators above $50 million yearly revenue or 100 million monthly users."
-    },
-    {
-     "type": "fact",
-     "text": "The INT4 build is about 215 GB and official serving recipes use eight GPUs."
-    },
-    {
-     "type": "assumption",
-     "text": "You can reach one small agency or bookkeeping firm with a repeated document workflow it pays staff to do by hand."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agency or bookkeeping firm for a Hy4.1 flash workflow pilot."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Tencent released Hy4.1 flash on December 24, 2026 with 220 billion total parameters, about 12 billion active per token, and about one million tokens of context.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Tencent model card"
-    },
-    {
-     "claim": "The Tencent Hy License version 1.0 grants commercial use and only requires a separate written license for model-as-a-service operators above $50 million yearly revenue or 100 million monthly users.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Tencent Hy License file"
-    },
-    {
-     "claim": "The INT4 build is about 215 GB and official serving recipes use eight GPUs.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Tencent model card serving recipes"
-    },
-    {
-     "claim": "You can reach one small agency or bookkeeping firm with a repeated document workflow it pays staff to do by hand.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agency or bookkeeping firm for a Hy4.1 flash workflow pilot.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the Tencent model card"
     }
    ]
   },

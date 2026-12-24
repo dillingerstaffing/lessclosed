@@ -482,6 +482,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "sell-one-document-workflow-pilot-on-tencent-hy4-1-flash-open-weights-to-one-small-agency-or-bookkeeping-firm":"",
  "incorporate-then-join-nvidia-inception-for-free-credits-training-and-pricing":"",
  "prototype-on-a-nvidia-nim-container-then-ship-on-a-fully-open-model-you-host":"",
  "sell-motion-capture-batches-with-cast-to-indie-game-teams":"",
