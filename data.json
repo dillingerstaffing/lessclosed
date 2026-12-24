@@ -8169,20 +8169,20 @@
    "date": "2026-12-16",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Senator Schiff introduced the MONITOR Act in December 2026. The bill would place government-assigned monitors inside frontier labs, require independent pre-deployment testing, and require Director-level federal approval before the most advanced systems reach the public. A Director could also order a developer to halt training or recall a deployed model, with civil penalties up to $1 million per violation per day. The announcement names no protection for people who publish downloadable open models. Approval before release turns publishing into permission, and permission systems favor the largest labs that can staff compliance teams. You contact your representative and senators through the Keep AI Open campaign and ask them to reject release approval and resident monitors, and to protect publishing, downloading, and running open models in any text that moves.",
+   "why": "Senator Schiff introduced the MONITOR Act as S. 5856 on December 3, 2026, and the bill sits in the Senate Commerce Committee. The bill would place government-assigned monitors inside frontier labs, require independent pre-deployment testing, and require Director-level federal approval before the most advanced systems reach the public. A Director could also order a developer to halt training or recall a deployed model, with civil penalties up to $1 million per violation per day. The announcement names no protection for people who publish downloadable open models. Approval before release turns publishing into permission, and permission systems favor the largest labs that can staff compliance teams. You contact your representative and senators through the Keep AI Open campaign and ask them to reject release approval and resident monitors, and to protect publishing, downloading, and running open models in any text that moves.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step this month by sending one message to Congress through the Keep AI Open campaign page.",
-   "confidence": "medium, based on the sponsor announcement, with bill text not yet read line by line",
+   "confidence": "medium, based on the S. 5856 bill text and the sponsor announcement, with committee movement untested",
    "impacts": {
     "Financial": "You keep selling and hosting open model services without pricing in a federal release approval. You spend your budget on building instead of compliance staff.",
     "Social": "You contact Congress beside open builders in other states. You build a bridging tie between small developers and the offices that write the text.",
     "Health": "You settle your position with one message this month instead of tracking the bill nightly. You keep your evenings for rest and work you choose.",
     "Moral": "You defend creating, using, and distributing open source AI against approval before release. You stand for publishing lawful tools without asking permission first."
    },
-   "sourced_from": "Senator Schiff announcement",
+   "sourced_from": "S. 5856 bill text and Senator Schiff announcement",
    "evidence": {
     "primary": true,
-    "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
-    "label": "sponsor announcement"
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm",
+    "label": "S. 5856 bill text"
    },
    "url": "https://osaidefense.org/campaigns/keep-ai-open-congress/#monitor-act",
    "links": [
@@ -8205,9 +8205,9 @@
     }
    ],
    "indicators": [
-    "Bill text appears with a number and full definitions",
     "A committee hearing or markup is scheduled",
-    "The text gains or lacks an open model protection"
+    "The text gains or lacks an open model protection",
+    "A companion bill appears in the House"
    ],
    "reroute_if": "Text protects open publishing: move to Share and send the language to other builders. Approval advances without protection: stay Ensure and call before markup.",
    "scripts": {
@@ -27843,7 +27843,7 @@
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small subscription and online shops through Upwork and local outreach.",
    "confidence": "medium, based on the NVIDIA Kumo-Labs TLP post for the OpenMDW-1.1 license and the classification limits, with accuracy on your client table untested",
    "impacts": {
-    "Financial": "You charge a client for private classification on tables the client already owns. You skip a long feature engineering project and keep the margin.",
+    "Financial": "You earn $500 to $2,000 for one private classification pilot, plus $200 to $500 a month when the shop keeps support. You charge a client for private classification on tables the client already owns. You skip a long feature engineering project and keep the margin.",
     "Social": "You show operations teams a working demo on a public table. You build bridging ties with firms that guard their customer records.",
     "Health": "You keep clinic and insurer tables on the client machine. You protect patient records while you still give staff useful flags.",
     "Moral": "You give a small firm table prediction without an upload to a cloud vendor. You defend using and distributing open model work on the client terms."
@@ -27940,7 +27940,7 @@
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among US importers and manufacturers who meet Chinese, Japanese, or Korean partners through local trade groups and niche community outreach.",
    "confidence": "medium, based on the LIVoice-Simul-4B model card for the languages, size, gated download, and European Union restriction, with client demand still untested",
    "impacts": {
-    "Financial": "You sell private interpretation setup to teams that keep meeting audio local. You keep the server setup, so you price the next team from work you already did.",
+    "Financial": "You earn $1,500 to $4,000 for one private interpretation setup, plus a support fee when the team keeps the system. You sell private interpretation setup to teams that keep meeting audio local. You keep the server setup, so you price the next team from work you already did.",
     "Social": "You meet cross-border teams who need Chinese, English, Japanese, or Korean interpretation. You build a bridging tie between teams that cannot share a cloud service.",
     "Health": "You run one bounded session on your own GPU and check the output yourself. You keep your own meeting audio at home while you test.",
     "Moral": "You tell each client plainly that the model is open weights and not for European Union use. You defend open distribution by running weights anyone approved can download."
@@ -29165,7 +29165,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying triage client this quarter, because you must first prove the model matches that client past decisions on a scored pilot.",
    "confidence": "medium, based on the SenseNova-Decision-4B model card for license, outputs, and hardware, with accuracy on your client queue still unrun",
    "impacts": {
-    "Financial": "You charge one seller or support team a setup fee after a paid pilot matches its past decisions. You keep monthly support income while the client data stays on its own machine.",
+    "Financial": "You earn $750 to $2,000 for one triage pilot on past decisions, plus $150 to $400 a month when the client keeps support. You charge one seller or support team a setup fee after a paid pilot matches its past decisions. You keep monthly support income while the client data stays on its own machine.",
     "Social": "You build a bridging tie with sellers and support leads who sort work by hand today. You earn referrals when the queue moves faster with a reviewer still in charge.",
     "Health": "You run one bounded pilot in planned sittings. You stop at the pilot score instead of supporting an unproven setup.",
     "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that SenseNova-Decision-4B is open weights, not fully open source."
@@ -29252,7 +29252,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
    "confidence": "medium, based on the GameAsset-Tex-4B model card for license, hardware, and training provenance, with quality on your client meshes still unrun",
    "impacts": {
-    "Financial": "You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
+    "Financial": "You earn $300 to $1,000 for one textured prop batch, priced by prop count after a paid sample. You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
     "Social": "You build a bridging tie with indie developers and asset sellers who texture props by hand today. You earn referrals when a batch ships on schedule.",
     "Health": "You run one bounded sample batch in planned sittings. You stop at the review instead of texturing a full catalog on spec.",
     "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that GameAsset-Tex-4B is open weights, not fully open source."
@@ -29339,7 +29339,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings.",
    "confidence": "medium, based on the dots.scribe-mini model card for license, hardware, and segment limits, with quality on your client recordings still unrun",
    "impacts": {
-    "Financial": "You charge one firm or producer for a local setup or a checked hour of meeting audio. You keep the fee without per minute API bills, because the model runs on hardware you or the client own.",
+    "Financial": "You earn $300 to $800 for one local setup, or $25 to $60 for each checked hour of meeting audio. You charge one firm or producer for a local setup or a checked hour of meeting audio. You keep the fee without per minute API bills, because the model runs on hardware you or the client own.",
     "Social": "You build a bridging tie with firms and producers who hold meetings they cannot upload today. You earn referrals when a transcript lands on schedule with speakers named right.",
     "Health": "You run one bounded sample recording in planned sittings. You stop at the sample review instead of transcribing a full archive on spec.",
     "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that dots.scribe-mini is open weights, not fully open source, and that speaker labels do not identify people."
@@ -33549,6 +33549,209 @@
      "source_name": "analyst judgment based on the Tencent model card"
     }
    ]
+  },
+  {
+   "title": "Sell one offline Vietnamese read aloud install with TrillTTS to one language app maker or publisher",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Dogent released TrillTTS on December 24, 2026: Vietnamese text to speech that runs on an ordinary CPU, with six fixed voices, two each from the North, Central, and South, and English words mixed into Vietnamese sentences. The model card licenses the weights under Apache 2.0, codec included, so you can sell an install and keep the fee. No training data or rebuild recipe ships, so this is open weights, a subset of open source, not fully open source. The model has no voice cloning and long English passages are not its strength, so you sell Vietnamese reading only. Your customer type is a Vietnamese language learning app maker, publisher, or accessibility tool builder who pays per character for hosted speech or ships no Vietnamese voice at all. You test the six voices on the client own text, with dates, numbers, and regional words checked by a human ear before you quote.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Vietnamese language app maker, publisher, or accessibility tool builder for a TrillTTS install.",
+   "confidence": "medium, based on the TrillTTS model card for license, voices, and limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one offline Vietnamese read aloud install and integration pilot. You keep the fee without per character API bills, because the model runs on the client own CPU.",
+    "Social": "You build bridging ties with Vietnamese language app makers and publishers who need regional voices. You become the person they call when a lesson batch needs audio.",
+    "Health": "You batch lesson audio on a quiet CPU instead of recording and editing voice takes by hand. You keep your evenings for work you choose.",
+    "Moral": "You put a Vietnamese voice anyone can download and run into a real product. You prove open weights serve languages the large hosted services skip."
+   },
+   "sourced_from": "TrillTTS model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/dogenthq/TrillTTS",
+    "label": "TrillTTS model card"
+   },
+   "url": "https://huggingface.co/dogenthq/TrillTTS",
+   "links": [
+    {
+     "label": "TrillTTS code on GitHub",
+     "url": "https://github.com/dogenthq/TrillTTS"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One Vietnamese language app maker or publisher pays for a TrillTTS install after a checked test on its own text.",
+    "Voice quality or regional word errors fail the client test, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a checked text test supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Vietnamese language app maker, publisher, or accessibility tool builder who pays for hosted speech or ships no Vietnamese voice.",
+     "test": "Offer one TrillTTS install pilot to five Vietnamese language app makers or publishers and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot passes a human ear check on one client text set",
+    "One client pays for an install",
+    "Dogent publishes training data and a rebuild recipe"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next voice batch. Quality fails the test: move to Ignore for TrillTTS and sell a larger open speech model the client can run.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "TrillTTS runs Vietnamese text to speech on an ordinary CPU with six fixed voices, two each from the North, Central, and South, and no voice cloning."
+    },
+    {
+     "type": "fact",
+     "text": "The TrillTTS model card licenses the weights under Apache 2.0, codec included."
+    },
+    {
+     "type": "judgment",
+     "text": "A Vietnamese language app maker or publisher gains offline regional voices without per character bills."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Vietnamese language app maker, publisher, or accessibility tool builder who pays for hosted speech or ships no Vietnamese voice."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Vietnamese language app maker, publisher, or accessibility tool builder for a TrillTTS install."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "TrillTTS runs Vietnamese text to speech on an ordinary CPU with six fixed voices, two each from the North, Central, and South, and no voice cloning.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TrillTTS model card"
+    },
+    {
+     "claim": "The TrillTTS model card licenses the weights under Apache 2.0, codec included.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TrillTTS model card licence section"
+    },
+    {
+     "claim": "A Vietnamese language app maker or publisher gains offline regional voices without per character bills.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    },
+    {
+     "claim": "You can reach one Vietnamese language app maker, publisher, or accessibility tool builder who pays for hosted speech or ships no Vietnamese voice.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Vietnamese language app maker, publisher, or accessibility tool builder for a TrillTTS install.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the TrillTTS model card"
+    }
+   ]
+  },
+  {
+   "title": "Register January 27 for the YOLO27 Challenge, claim $30 in platform credits, and train one open detector toward the $100,000 prize pool",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Ultralytics opened the YOLO27 Challenge page in December 2026: you fork the open source Ultralytics repository, train the YOLO27 baseline from scratch on COCO train2017 only, and submit weights, code, and a short technical report. Registration opens January 27, 2027, submissions close April 27, 2027, and winners are announced May 10, 2027. Every registered competitor receives $30 in Ultralytics Platform credits, one grant per person, and that $30 is the amount counted here. The $100,000 prize pool split by track is not published yet, so no prize amount is counted until the official rules ship on January 27. Anyone of legal age can enter alone or in a team of up to four. To receive a prize, you release the winning code and weights as open source and license them to Ultralytics for official YOLO releases, and adopted architectures carry your name in the documentation and release notes.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step by submitting one scored YOLO27 entry before April 27, 2027, because training from scratch on COCO takes real GPU time and most entrants never submit.",
+   "confidence": "medium, based on the Ultralytics challenge page, with the prize split and official rules unpublished until January 27, 2027",
+   "impacts": {
+    "Financial": "You claim $30 in platform credits when you register on January 27, 2027, and you spend the credits on cloud GPUs instead of your own cash. You gain a shot at the $100,000 prize pool, and the split by track publishes with the official rules, so you count no prize money until you read it.",
+    "Social": "You put your name on a public leaderboard beside object detection builders worldwide. You build bridging ties with teams who see your entry and your report.",
+    "Health": "You train on rented GPUs on a fixed schedule instead of heating your own room for weeks. You keep your sleep while the run finishes elsewhere.",
+    "Moral": "You release winning code and weights as open source for anyone to run and rebuild. You prove an open detector can beat the curve in public, with your name on the work."
+   },
+   "sourced_from": "Ultralytics YOLO27 Challenge page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.ultralytics.com/challenge",
+    "label": "Ultralytics YOLO27 Challenge page"
+   },
+   "url": "https://www.ultralytics.com/challenge",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "You register on January 27, 2027, claim the $30 in credits, and submit one scored entry before April 27, 2027.",
+    "Training cost or time stops you, and you never submit a scored entry."
+   ],
+   "diagnostic_evidence": "A scored leaderboard entry under your name supports the first hypothesis. No entry by April 27, 2027 supports the second.",
+   "assumptions": [
+    {
+     "text": "You can rent or borrow enough GPU time to train one YOLO27 baseline from scratch on COCO train2017.",
+     "test": "You price one full baseline training run before January 27, 2027 and name the GPU you will use.",
+     "review_date": "2027-01-27"
+    }
+   ],
+   "indicators": [
+    "Official rules and prize split publish on January 27, 2027",
+    "Your $30 in platform credits land",
+    "Your first entry scores on the public leaderboard"
+   ],
+   "reroute_if": "Your entry scores above the YOLO27 curve: stay Exploit and push the next track. Training cost kills the entry: move to Share and send the challenge to a detection builder with GPUs.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "YOLO27 Challenge registration opens January 27, 2027, submissions close April 27, 2027, and every registered competitor receives $30 in Ultralytics Platform credits."
+    },
+    {
+     "type": "fact",
+     "text": "Entrants train from scratch on COCO train2017 only, and prize winners release winning code and weights as open source."
+    },
+    {
+     "type": "fact",
+     "text": "The $100,000 prize pool split by track is not published yet, and official rules ship January 27, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "You can rent or borrow enough GPU time to train one YOLO27 baseline from scratch on COCO train2017."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step by submitting one scored YOLO27 entry before April 27, 2027, because training from scratch on COCO takes real GPU time and most entrants never submit."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "YOLO27 Challenge registration opens January 27, 2027, submissions close April 27, 2027, and every registered competitor receives $30 in Ultralytics Platform credits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ultralytics YOLO27 Challenge page"
+    },
+    {
+     "claim": "Entrants train from scratch on COCO train2017 only, and prize winners release winning code and weights as open source.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ultralytics YOLO27 Challenge page"
+    },
+    {
+     "claim": "The $100,000 prize pool split by track is not published yet, and official rules ship January 27, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Ultralytics YOLO27 Challenge page, absence of a published split"
+    },
+    {
+     "claim": "You can rent or borrow enough GPU time to train one YOLO27 baseline from scratch on COCO train2017.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step by submitting one scored YOLO27 entry before April 27, 2027, because training from scratch on COCO takes real GPU time and most entrants never submit.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ultralytics challenge page"
+    }
+   ],
+   "money": {
+    "kind": "credits",
+    "amount_usd": 30
+   }
   }
  ],
  "capital_definitions": {
