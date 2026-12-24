@@ -482,6 +482,9 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "send-the-mistral-discovery-call-to-one-scientist-who-will-shape-the-next-open-mistral-models-or-apply-for-a-discovery-role":"",
+ "sell-private-five-language-invoice-extraction-with-villanova2-15b-a3b-vl-to-one-small-european-firm":"sell-private-five-language-invoice-extraction-with-villanova2-15b-a3b-vl-to-one-translation-agency-or-importer",
+ "mirror-meld-and-patientgen-before-the-interoperability-institute-closes-on-december-31-then-evaluate-one-open-model-on-synthetic-patient-records":"mirror-meld-and-patientgen-before-the-interoperability-institute-closes-on-december-31-then-evaluate-apertus-on-synthetic-patient-records",
  "apply-for-a-futo-microgrant-of-1-000-to-5-000-for-one-open-source-ai-tool-release":"apply-for-a-futo-microgrant-of-1-000-to-5-000-to-create-and-release-one-fully-open-model",
  "fund-the-measuring-ai-safety-project-to-fine-tune-and-open-source-an-evaluator-model-that-replaces-frontier-model-juries":"send-the-measuring-ai-safety-project-to-one-funder-so-a-fine-tuned-evaluator-model-replaces-frontier-model-juries",
  "run-mistral-clipstral-on-one-gpu-and-sell-private-photo-and-video-search":"run-mistral-clipstral-for-one-client-archive-and-sell-private-photo-and-video-search",

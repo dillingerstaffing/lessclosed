@@ -1009,7 +1009,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one human checked satellite screening pilot with emem satellite split v1 to one farm advisory or land consultancy, naming only water, built, and crops",
-   "why": "emem published satellite split v1 on December 24, 2026 under Apache 2.0. You run it on Sentinel-2 true colour pictures at 510 by 510 pixels and it answers whether water, built land, or crops cover at least 5 percent of the picture. Those three kinds passed the stricter rule the maker set before testing on 267 unseen places, with right answers at 95.9 percent for water, 95.5 percent for built, and 91.4 percent for crops. You sell one pilot batch at $750 to $2,000 to a small consultancy that screens tiles by eye before site visits, and a human checks every yes before the client acts. You name no other kind, because scrub, grass, and flooded vegetation did not pass. The answer is a yes or no screen, not a map and not an area, and clouds, snow, and seasons were not tested by themselves.",
+   "why": "emem published satellite split v1 on December 24, 2026 under Apache 2.0. You run it on Sentinel-2 true colour pictures at 510 by 510 pixels and it answers whether water, built land, or crops cover at least 5 percent of the picture. Those three kinds passed the stricter rule the maker set before testing on 267 unseen places, with right answers at 95.9 percent for water, 95.5 percent for built, and 91.4 percent for crops. You sell one pilot batch at $750 to $2,000 to a small consultancy that screens tiles by eye before site visits, and a human checks every yes before the client acts. You name no other kind, because scrub, grass, and flooded vegetation did not pass. The answer is a yes or no screen, not a map and not an area, and clouds, snow, and seasons were not tested by themselves. You reach them through farm advisory networks, land consultancy contacts, and direct outreach with one screened sample area.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying farm advisory, land consultancy, or rural property shop for a human checked screening pilot.",
    "confidence": "medium, based on the emem model page for the test design, per kind results, limits, and Apache 2.0 terms, with client demand untested",
    "impacts": {
@@ -1108,7 +1108,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one private Chinese manga dialogue OCR pilot with hayai-ocr-v2.7-supernova-zh to one localization studio, human checked",
-   "why": "perennialtech published hayai-ocr-v2.7-supernova-zh on December 23, 2026 under Apache 2.0. The roughly 157 million parameter model reads dialogue from speech bubble crops in Simplified and Traditional Chinese, and it keeps Japanese, Korean, and English reading. The maker reports Chinese dialogue character error falling from 20.77 percent stock to 3.77 percent on a held out set, with exact match rising to 86.92 percent. You bundle a text or bubble detector first, because full page inputs are not supported, and you pin and read the model code before you run it, because the quickstart loads code from the repo. You sell one private pilot volume at $800 to $2,500 to a small localization studio that transcribes bubbles by hand before translation, and a human checks every line. Stylized drawn sound effects sit outside the claim.",
+   "why": "perennialtech published hayai-ocr-v2.7-supernova-zh on December 23, 2026 under Apache 2.0. The roughly 157 million parameter model reads dialogue from speech bubble crops in Simplified and Traditional Chinese, and it keeps Japanese, Korean, and English reading. The maker reports Chinese dialogue character error falling from 20.77 percent stock to 3.77 percent on a held out set, with exact match rising to 86.92 percent. You bundle a text or bubble detector first, because full page inputs are not supported, and you pin and read the model code before you run it, because the quickstart loads code from the repo. You sell one private pilot volume at $800 to $2,500 to a small localization studio that transcribes bubbles by hand before translation, and a human checks every line. Stylized drawn sound effects sit outside the claim. You reach them through manga localization communities and direct outreach to studios with one checked sample chapter.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying manga or manhua localization studio for a human checked crop OCR pilot.",
    "confidence": "medium, based on the hayai model page for size, crop limits, maker reported scores, and Apache 2.0 terms, with client demand untested",
    "impacts": {
@@ -2003,110 +2003,6 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
-   "links": [
-    {
-     "label": "LLM Scientist, Discovery role",
-     "url": "https://jobs.ashbyhq.com/mistral.ai/9873f968-d5b2-4fb0-b268-7a274a4a2029?departmentId=f96aa804-10b5-45e7-8132-560137936a6b"
-    }
-   ],
-   "scripts": {},
-   "featured": false,
-   "title": "Send the Mistral Discovery call to one scientist who will shape the next open Mistral models, or apply for a Discovery role",
-   "decision": "Share",
-   "openness": "open weights",
-   "why": "Mistral announced Mistral Discovery on December 22, 2026, a research team of about a dozen scientists that will grow significantly in the coming year. The announcement states two missions: ambitious research with scientists inside and outside Mistral, and using the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon. Mistral says it releases methodologies, datasets, and thinking traces, and it is building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide as a first community project. Partners named are CNRS, INRIA, universities, CERN, ASML, and Samsung. The models named, Mistral 5 Flash and Nano, are open weights, a subset of open source, not fully open source, so you name that limit when you send the call. Five role categories are open: domain experts, AI researchers, research interns who select Discovery science, a computational chemist and materials science lead, and quantum physicists. No salary is stated, so you count no dollars. You send the call to one domain scientist or AI researcher who wants frontier models and compute without a hyperscaler budget, or you apply yourself if that scientist is you.",
-   "likelihood": "Likely (about 70%) you complete the Share step this week by sending the Mistral Discovery call to one scientist who works on open models or open science.",
-   "confidence": "high, based on the Mistral announcement for the missions, partners, open dataset project, and open role categories",
-   "impacts": {
-    "Financial": "You spend minutes sending one call to one scientist. You gain a contact inside a team shaping open models your paid work can run on, and a role pays a salary Mistral does not state.",
-    "Social": "You build bridging ties with a scientist who can challenge and improve open models from inside. You become the person who sends the open science call before the team fills.",
-    "Health": "You send one link in one sitting. You keep your week free of chasing closed lab access you cannot use.",
-    "Moral": "You point one scientist at work that releases methodologies, datasets, and thinking traces for everyone to reproduce. You name the open weights limit of the current models plainly when you send it."
-   },
-   "sourced_from": "Mistral Discovery announcement",
-   "evidence": {
-    "primary": true,
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "label": "Mistral Discovery announcement"
-   },
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "hypotheses": [
-    "One scientist applies or opens a collaboration, and their problems shape a future open Mistral model or dataset.",
-    "The scientist ignores the call, or Discovery releases nothing open beyond the announcement, and the share changes nothing."
-   ],
-   "diagnostic_evidence": "A scientist reply, application, or collaboration supports the first hypothesis. Silence from five scientists or no open release supports the second.",
-   "assumptions": [
-    {
-     "text": "You know one domain scientist or AI researcher who wants open models and compute for scientific work and reads such calls.",
-     "test": "Send the Mistral Discovery call to five scientists and count replies, not opens.",
-     "review_date": "2027-01-24"
-    }
-   ],
-   "indicators": [
-    "Mistral releases the open mathematical dataset with CNRS and INRIA",
-    "One scientist replies to your message or applies",
-    "Discovery names a new open model shaped by scientist problems"
-   ],
-   "reroute_if": "Discovery releases the open dataset or a model shaped by collaborators: stay Share and send the release to the same scientists. The roles close with no open release: move to Ignore.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Mistral announced Mistral Discovery on December 22, 2026, a team of about a dozen scientists that will grow significantly in the coming year."
-    },
-    {
-     "type": "fact",
-     "text": "The announcement states a mission to use hard scientific problems to shape the next generation of open models and AI tools, and to release methodologies, datasets, and thinking traces."
-    },
-    {
-     "type": "fact",
-     "text": "Mistral is building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide, and five Discovery role categories are open with no salary stated."
-    },
-    {
-     "type": "assumption",
-     "text": "You know one domain scientist or AI researcher who wants open models and compute for scientific work and reads such calls."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you complete the Share step this week by sending the Mistral Discovery call to one scientist who works on open models or open science."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Mistral announced Mistral Discovery on December 22, 2026, a team of about a dozen scientists that will grow significantly in the coming year.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Mistral Discovery announcement"
-    },
-    {
-     "claim": "The announcement states a mission to use hard scientific problems to shape the next generation of open models and AI tools, and to release methodologies, datasets, and thinking traces.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Mistral Discovery announcement"
-    },
-    {
-     "claim": "Mistral is building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide, and five Discovery role categories are open with no salary stated.",
-     "source": "A",
-     "information": "1",
-     "source_name": "Mistral Discovery announcement"
-    },
-    {
-     "claim": "You know one domain scientist or AI researcher who wants open models and compute for scientific work and reads such calls.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you complete the Share step this week by sending the Mistral Discovery call to one scientist who works on open models or open science.",
-     "source": "F",
-     "information": "6",
-     "source_name": "analyst judgment"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "question_type": "estimative",
    "links": [],
    "scripts": {},
    "featured": false,
@@ -2697,7 +2593,7 @@
    "likelihood": "Likely (about 70%) you complete the Share step this week by sending the Project CTRL signup to one open model builder who publishes weights.",
    "confidence": "high, based on the Coin Center announcement for the mission, the open-weight debate, and the signup action",
    "impacts": {
-    "Financial": "You spend minutes sending one signup link to one builder. You gain a contact who hears early when a bill threatens the models your paid work runs on.",
+    "Financial": "You gain a contact who hears early when a bill threatens the models your paid work runs on.",
     "Social": "You build bridging ties with a builder who publishes weights and with a shop that defends publishing. You become the person who sends the early warning before a hearing, not after it.",
     "Health": "You send one link in one sitting. You keep your week free of last minute scrambling when a download bill moves.",
     "Moral": "You defend the right to publish and download open models without permission based registration. You route government action through osaidefense.org and add one more voice beside it."
@@ -2796,7 +2692,7 @@
    "likelihood": "Likely (about 70%) you complete the Share step this week by sending the Google Cloud research credits call to one PhD student who will train or host one fully open model.",
    "confidence": "high, based on the Google application guidelines for eligibility, amounts, and timing, with any one award at Google discretion",
    "impacts": {
-    "Financial": "You spend minutes sending one call to one PhD student. The student gains a shot at $1,000 a year in credits that pay a compute bill for one fully open model.",
+    "Financial": "You gain a PhD student contact who trains one fully open model. The student gains a shot at $1,000 a year in credits that pay a compute bill for one fully open model.",
     "Social": "You build bridging ties with a researcher who releases models openly. You become the person who sends the funding call before the compute bill lands.",
     "Health": "You send one link in one sitting. You keep your week free of grant paperwork that belongs to the applicant.",
     "Moral": "You point compute money at a model anyone can download, study, modify, and share. You name the eligibility limits plainly so no masters student wastes an application."
@@ -3183,13 +3079,13 @@
    ]
   },
   {
-   "title": "Sell private five language invoice extraction with Villanova2-15B-A3B-VL to one small European firm",
+   "title": "Sell private five language invoice extraction with Villanova2-15B-A3B-VL to one translation agency or importer",
    "decision": "Exploit",
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Villanova AI published Villanova2-15B-A3B-VL, a vision language model with 15.83 billion total parameters and 4.27 billion active parameters, for reading documents in English, Italian, German, Spanish, and French. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker reports DocVQA 89.0 in its own pipeline. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. You load the tokenizer from the tokenizer_plain folder, because the card warns newer transformers versions build the wrong tokenizer and quality drops silently. Your customer type is a small European importer, exporter, or translation agency that retypes invoice numbers, dates, and totals from supplier documents in two or three of the five languages and will not upload those documents to a cloud service. You reach them through local business outreach and trade groups. You sell a private extraction setup on their own machine or rented GPU, you check fields against their past invoices first, and a human approves every field before it enters their books. You test a price of $1,000 to $3,000 for one setup, then $200 to $600 a month for support.",
-   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-15B-A3B-VL invoice extraction setup.",
+   "why": "Villanova AI published Villanova2-15B-A3B-VL, a vision language model with 15.83 billion total parameters and 4.27 billion active parameters, for reading documents in English, Italian, German, Spanish, and French. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker reports DocVQA 89.0 in its own pipeline. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. You load the tokenizer from the tokenizer_plain folder, because the card warns newer transformers versions build the wrong tokenizer and quality drops silently. Your customer type is a European translation agency or importer that retypes invoice numbers, dates, and totals from supplier documents in two or three of the five languages and will not upload those documents to a cloud service. You reach them through local business outreach and trade groups. You sell a private extraction setup on their own machine or rented GPU, you check fields against their past invoices first, and a human approves every field before it enters their books. You test a price of $1,000 to $3,000 for one setup, then $200 to $600 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying translation agency or importer for a private Villanova2-15B-A3B-VL invoice extraction setup.",
    "confidence": "medium, based on the Villanova2-15B-A3B-VL model card for size, license, languages, and maker reported scores, with client demand untested",
    "impacts": {
     "Financial": "You earn $1,000 to $3,000 for one private invoice extraction setup after it passes a check on past invoices. You earn $200 to $600 a month when the client keeps support.",
@@ -3245,7 +3141,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-15B-A3B-VL invoice extraction setup."
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying translation agency or importer for a private Villanova2-15B-A3B-VL invoice extraction setup."
     }
    ],
    "grades": [
@@ -3274,7 +3170,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-15B-A3B-VL invoice extraction setup.",
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying translation agency or importer for a private Villanova2-15B-A3B-VL invoice extraction setup.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Villanova2-15B-A3B-VL model card"
@@ -4022,15 +3918,19 @@
     {
      "label": "PatientGen 2,500 patients, 5 years dataset to mirror",
      "url": "https://huggingface.co/datasets/Health-Datasets-Evals/patientgen-2500-5years"
+    },
+    {
+     "label": "Mirror the MELD code from the Interop community repository",
+     "url": "https://github.com/Interop-community/meld/tree/main/community-contents"
     }
    ],
    "scripts": {},
    "featured": false,
-   "title": "Mirror MELD and PatientGen before the Interoperability Institute closes on December 31, then evaluate one open model on synthetic patient records",
+   "title": "Mirror MELD and PatientGen before the Interoperability Institute closes on December 31, then evaluate Apertus on synthetic patient records",
    "decision": "Ensure",
    "openness": "open source",
    "question_type": "warning",
-   "why": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 as open source healthcare data tools for training, fine-tuning, and evaluating AI models on realistic synthetic patient histories with no real patient records. MELD and PatientGen are available through Hugging Face and GitHub under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0, plus dataset cards, version histories, and persistent identifiers. The institute will conclude operations on December 31, 2026, so you download and mirror the collection this week while the maker still answers questions. You then run one open model you already use against the synthetic records and you publish the result with the dataset version named. You sell nothing into clinical care from this card. You keep a privacy-safe test bed alive after its maker shuts down.",
+   "why": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 as open source healthcare data tools for training, fine-tuning, and evaluating AI models on realistic synthetic patient histories with no real patient records. MELD and PatientGen are available through Hugging Face and GitHub under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0, plus dataset cards, version histories, and persistent identifiers. The institute will conclude operations on December 31, 2026, so you download and mirror the collection this week while the maker still answers questions. You then run Apertus, the fully open source model, against the synthetic records and you publish the result with the dataset version named. You sell nothing into clinical care from this card. You keep a privacy-safe test bed alive after its maker shuts down.",
    "likelihood": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31.",
    "confidence": "high, based on the Interoperability Institute release announcement",
    "impacts": {
@@ -5227,11 +5127,11 @@
    "title": "Install Mistral 5 Nano on one client GPU and sell one private setup, never hosted access",
    "decision": "Exploit",
    "openness": "open weights",
-   "why": "Mistral published the Mistral 5 Nano preview on December 17, 2026, jointly pretrained with NVIDIA through the Nemotron Coalition. Nano has 95.2 billion total parameters with 6.7 billion active, takes text and image input, holds a 1M token context, and runs on one H100 or H200 GPU. Mistral releases weights without the training data and code to rebuild the model, so this is open weights, a subset of open source, not fully open source. The Mistral 5 Ecosystem Open-Weight License is a modified MIT license with one hard line: you need a separate commercial license before any use if you or an affiliate operates a model as a service business, meaning you give a third party access for inference with meaningful control over inputs, or if group revenue passes $1 billion in 12 months. Testing and benchmarking stay exempt, and end user products with model capability embedded in specific features sit outside that definition. Your compliant shape is plain: you install Nano on a GPU or private cloud the client controls, you build one document or coding workflow inside it, and you never sell hosted access or an API key. Your customer type is a small law, engineering, or research firm with files it cannot send to a hosted model. You reach that firm through local outreach and freelance marketplaces with one measured pilot on its own documents. You test a price of $4,000 to $10,000 for the setup, the client pays for its GPU, and you name the preview status before anyone pays.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU.",
+   "why": "Mistral published the Mistral 5 Nano preview on December 17, 2026, jointly pretrained with NVIDIA through the Nemotron Coalition. Nano has 95.2 billion total parameters with 6.7 billion active, takes text and image input, holds a 1M token context, and runs on one H100 or H200 GPU. Mistral releases weights without the training data and code to rebuild the model, so this is open weights, a subset of open source, not fully open source. The Mistral 5 Ecosystem Open-Weight License is a modified MIT license with one hard line: you need a separate commercial license before any use if you or an affiliate operates a model as a service business, meaning you give a third party access for inference with meaningful control over inputs, or if group revenue passes $1 billion in 12 months. Testing and benchmarking stay exempt, and end user products with model capability embedded in specific features sit outside that definition. Your compliant shape is plain: you install Nano on a GPU or private cloud the client controls, you build one document or coding workflow inside it, and you never sell hosted access or an API key. Your customer type is a small law, engineering, or research firm with files it cannot send to a hosted model. You reach that firm through local outreach and freelance marketplaces with one measured pilot on its own documents. You test a price of $2,500 to $5,000 for the setup, the client pays for its GPU, and you name the preview status before anyone pays.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU.",
    "confidence": "medium, based on the Mistral announcement, the Nano model card, and the license text, with client demand untested",
    "impacts": {
-    "Financial": "You earn $4,000 to $10,000 for one private setup the client runs. You earn more when the client orders a second workflow on the same GPU.",
+    "Financial": "You earn $2,500 to $5,000 for one private setup the client runs. You earn more when the client orders a second workflow on the same GPU.",
     "Social": "You build bridging ties with firms that need frontier class help on files they keep at home. You become the person who states the license line before the sale.",
     "Health": "You let the model read long files on the client machine so staff stop pasting sensitive pages into hosted tools. You keep your own evenings free of hosted access support.",
     "Moral": "You ship open weights a client can inspect and keep running without your permission. You defend honest terms by refusing the hosted resale the license bars."
@@ -5284,7 +5184,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU."
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU."
     }
    ],
    "grades": [
@@ -5319,7 +5219,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU.",
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client for a private Mistral 5 Nano setup the client runs on its own GPU.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Mistral announcement, model card, and license text"
@@ -9255,7 +9155,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Senators Jim Banks and Andy Kim introduced the Frontier Model Visibility Act on December 14, 2026. The sponsor release says the bill applies only to closed models and explicitly excludes open weight models. The draft text still leaves open weight model undefined, covers a company rather than one model, and lets Commerce issue a temporary order against providing access to a model. You read the bill page at osaidefense.org first, then you ask both of your senators to oppose the bill unless it adds one sentence: no order may prevent or delay the public release of model weights.",
-   "url": "https://osaidefense.org/policy-tracker/us-119-s-frontier-model-visibility/",
+   "url": "https://osaidefense.org/take-action/#frontier-model-visibility-act",
    "evidence": {
     "primary": true,
     "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
@@ -9293,6 +9193,10 @@
     {
      "label": "Join the OSAIDefense forum",
      "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Read the Frontier Model Visibility Act on the osaidefense.org policy tracker",
+     "url": "https://osaidefense.org/policy-tracker/us-119-s-frontier-model-visibility/"
     }
    ],
    "sourced_from": "Banks sponsor release; action routed through osaidefense.org",
@@ -10803,15 +10707,15 @@
     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm",
     "label": "bill text"
    },
-   "url": "https://osaidefense.org/policy-tracker/us-119-hr-9925/",
+   "url": "https://osaidefense.org/take-action/#frontier-act-hr-9925",
    "links": [
-    {
-     "label": "Take action at osaidefense.org",
-     "url": "https://osaidefense.org/take-action/"
-    },
     {
      "label": "Read the FRONTIER Act 2.0 sponsor release",
      "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886"
+    },
+    {
+     "label": "Read H.R. 9925 on the osaidefense.org policy tracker",
+     "url": "https://osaidefense.org/policy-tracker/us-119-hr-9925/"
     }
    ],
    "question_type": "warning",
@@ -11522,6 +11426,10 @@
     {
      "label": "Check the policy tracker at osaidefense.org",
      "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Read the four-state complaint, Case No. 1:26-cv-00944",
+     "url": "https://static.npr.production.npr.brightspot.cloud/12/4f/b63489a840dba36940a396626f95/ai-state-lawsuit.pdf"
     }
    ],
    "question_type": "warning",
@@ -12081,7 +11989,7 @@
    ],
    "reroute_if": "You join and OSAIDefense asks your organization to sign a letter: stay Ensure and sign in your organization name. You run no organization: move to Share and send the join page to a business or project that depends on open models. OSAIDefense lists your organization without your written permission: move to Ignore and ask OSAIDefense to remove the listing. No letter or testimony ask reaches you by 2027-03-16: stay Ensure and check the forum for the next ask.",
    "impacts": {
-    "Financial": "You spend no money to join, and you keep the right to sell work built on open models. You protect the revenue line that open distribution makes possible.",
+    "Financial": "You keep the right to sell work built on open models. You protect the revenue line that open distribution makes possible.",
     "Social": "You join a coalition of businesses, projects, and groups that depend on open models. You build bridging ties with people who sign letters and give testimony.",
     "Health": "You put your organization name on shared letters instead of carrying every fight alone. You keep your own nights for rest while the coalition watches the bills.",
     "Moral": "You stand in public for the right to create, use, and distribute open source AI. You keep faith with the builders who depend on that right."
@@ -12601,7 +12509,7 @@
    "likelihood": "Likely (about 70%) you can complete the Share step today by sending the Fast Lane page to one industry team in Europe.",
    "confidence": "high, based on the EuroHPC Fast Lane access page for the GPU hour cap, the four working day access, and the unavailable systems",
    "impacts": {
-    "Financial": "You help a team train on public supercomputer time instead of a cloud bill.",
+    "Financial": "You gain a working relationship with a European industry team that trains on public supercomputer time instead of a cloud bill. You gain a named team to call when you need GPU hours for one fully open model.",
     "Social": "You build a bridging tie to a European team working on open models. You join the people who pass real compute calls to each other.",
     "Health": "You send one link in one short sitting today. You keep your evening free while the team writes its application.",
     "Moral": "You defend creating open source AI on public machines with weights everyone can inspect. You stand for compute that leaves an open model behind."
@@ -13946,7 +13854,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The Nosana Grant Program funds AI applications, infrastructure, and tooling on decentralized GPU compute with $5,000 to $50,000 in milestone-based support, paid in USDC, NOS, and GPU credits. Applications stay open year-round and the Grants Committee evaluates within about two weeks. Open-source contributors are a named eligible group, beside developers, startups, and researchers. The support is non-dilutive and everything you create stays yours, so you can release your work under an open source license and keep the rights. You apply with a project overview, roadmap, team details, and your plan for Nosana compute, then deliver milestones the Foundation verifies before each tranche. You apply to train or host one named fully open model on Nosana GPU compute, and you release the weights and the training recipe. The counted $5,000 is the low end of that support range, and part of any award may arrive as GPU credits rather than cash.",
+   "why": "The Nosana Grant Program funds AI applications, infrastructure, and tooling on decentralized GPU compute with $5,000 to $50,000 in milestone-based support, paid in USDC, NOS, and GPU credits. Applications stay open year-round and the Grants Committee evaluates within about two weeks. Open-source contributors are a named eligible group, beside developers, startups, and researchers. The support is non-dilutive and everything you create stays yours, so you can release your work under an open source license and keep the rights. You apply with a project overview, roadmap, team details, and your plan for Nosana compute, then deliver milestones the Foundation verifies before each tranche. You apply to train or host one named fully open model on Nosana GPU compute, and you release the weights and the training recipe. No amount from this card counts in the money totals, because any award mixes USDC, NOS tokens, and GPU credits and the cash share is not stated.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month by winning Nosana grant support with one application, a roadmap, and a compute plan.",
    "confidence": "high, based on the Nosana Grant Program page for the $5,000 to $50,000 range, the year-round applications, the two week review, and the ownership terms",
    "impacts": {
@@ -14045,11 +13953,7 @@
      "information": "3",
      "source_name": "Nosana Grant Program page"
     }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 5000
-   }
+   ]
   },
   {
    "title": "Run Jiwawa1.2-3B on one GPU and sell private competition math tutoring",
@@ -14922,7 +14826,7 @@
    "likelihood": "Very unlikely (about 10%) you win a share of the $50,000 Kaggle and Google DeepMind prize by March 1, because submitting a notebook is not winning.",
    "confidence": "medium, based on the Generalist Gaming Agents FAQ and the Kaggle rules for the prize total, the deadline, and the open source license term",
    "impacts": {
-    "Financial": "You gain a shot at a share of $50,000 if your agent places.",
+    "Financial": "You gain a public gaming agent you own. You gain a share of the $50,000 prize pool when your agent places.",
     "Social": "You build bridging ties with agent builders on the leaderboard. You show your open code playing unfamiliar games in public.",
     "Health": "You train and test in planned sessions before March 1. You keep the deadline work bounded instead of open ended.",
     "Moral": "You publish your submission code under an open source license. You defend creating and distributing open source AI with work anyone can rerun."
@@ -34742,6 +34646,184 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the blink-0.6b model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one supervised Android regression pilot with Sico-GUI-4B to one indie Android studio, emulator only, human reviewed",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Microsoft released Sico-GUI-4B on December 4, 2026 under the MIT License, fine-tuned from Qwen3.5-4B, and use also stays subject to the base model license. The 4B model reads Android screenshots and emits tap, type, scroll, and navigate actions, and it needs a GPU with room for a 4B model in bf16 plus vLLM 0.24.0. Microsoft reports 54.3 percent task success on AndroidWorld as the mean of three runs, so you sell supervised regression help and never autonomous QA. Microsoft limits use to a sandboxed emulator or test device with human monitoring, no real accounts, personal data, or payment methods, and that limit goes in your pilot contract. You call it open weights, a subset of open source, not fully open source, because the training trajectories are not released for a full rebuild. Your customer type is an indie Android studio or small mobile QA agency that taps through the same flows by hand on every release and cannot send pre-release builds to a cloud device farm. You reach them through Android developer communities and direct outreach to studios shipping frequent updates. You sell one pilot that runs their top regression flows on an emulator with a human reviewing every run and a fast stop control. You test a price of $750 to $2,500 for the pilot, then a per-release retainer.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Android studio for a supervised Sico-GUI-4B regression pilot on an emulator.",
+   "confidence": "medium, based on the Sico-GUI-4B model card for license, hardware, success rate, and use limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one supervised Android regression pilot on an emulator. You keep a per-release retainer when the studio ships new builds.",
+    "Social": "You build bridging ties with indie Android studios that ship frequent updates. You become the person who tests private builds without a cloud device farm.",
+    "Health": "You run every pilot on a sandboxed emulator with no real accounts or payment methods. You review runs in planned sessions and keep your week calm and bounded.",
+    "Moral": "You run weights the studio can keep under the MIT terms and the base model license the card names. You state the 54.3 percent success rate and the human review limit plainly before you take payment."
+   },
+   "sourced_from": "Sico-GUI-4B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+    "label": "Sico-GUI-4B model card"
+   },
+   "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One indie Android studio pays for a supervised Sico-GUI-4B pilot after emulator runs pass human review.",
+    "The 54.3 percent success rate needs too much human rescue, and no studio pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after reviewed emulator runs supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie Android studio that taps through regression flows by hand on every release.",
+     "test": "Offer one supervised Sico-GUI-4B pilot to five indie Android studios and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot completes the studio top regression flows on an emulator under human review",
+    "One indie Android studio pays for a pilot",
+    "Microsoft publishes a stronger Sico-GUI checkpoint with higher AndroidWorld success"
+   ],
+   "reroute_if": "Your pilot passes human review and one studio pays: stay Exploit and sell pilots. Human rescue eats the gain: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Microsoft released Sico-GUI-4B on December 4, 2026 under the MIT License, fine-tuned from Qwen3.5-4B, with use also subject to the base model license."
+    },
+    {
+     "type": "fact",
+     "text": "Microsoft reports 54.3 percent AndroidWorld task success for Sico-GUI-4B as the mean of three runs and limits use to sandboxed emulator or test device runs with human monitoring."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie Android studio that taps through regression flows by hand on every release."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Android studio for a supervised Sico-GUI-4B regression pilot on an emulator."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Microsoft released Sico-GUI-4B on December 4, 2026 under the MIT License, fine-tuned from Qwen3.5-4B, with use also subject to the base model license.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Sico-GUI-4B model card"
+    },
+    {
+     "claim": "Microsoft reports 54.3 percent AndroidWorld task success for Sico-GUI-4B as the mean of three runs and limits use to sandboxed emulator or test device runs with human monitoring.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Sico-GUI-4B model card, maker reported benchmark"
+    },
+    {
+     "claim": "You can reach one indie Android studio that taps through regression flows by hand on every release.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Android studio for a supervised Sico-GUI-4B regression pilot on an emulator.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Sico-GUI-4B model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one human checked photo upscaling batch with Kandinsky ImageSR 2.0 to one real estate photographer or print shop",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Kandinsky Lab publishes Kandinsky ImageSR 2.0 as a Diffusers bundle for native-resolution enhancement and x2 and x4 upscaling, with the transformer and pipeline under the MIT License and the bundled VAE from the Apache 2.0 FLUX.1-schnell release. The BF16 transformer takes 7.39 GiB on disk, a ComfyUI node and GGUF, INT8, and W4A8 builds exist, and the compiled x4 run peaked at 9.35 GiB of VRAM on an H100, so a 16 GB consumer card is a plausible pilot machine and quantized builds run smaller. Creativity runs from 0 to 8 with 4 as the default, and a diffusion upscaler invents detail, so you keep creativity low for documentary work and a human checks every batch. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. Your customer type is a real estate or product photographer, a print shop, or a small archive that holds low resolution client photos that must print large or fill a listing page. Their recurring pain is plain: per-image upscaler subscriptions upload client work and bill every photo. You reach them through local photographer and print shop outreach with one checked sample batch. You test a price of $300 to $1,200 for one batch pilot, or a local install fee.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying real estate photographer or print shop for a human checked Kandinsky ImageSR 2.0 upscaling batch.",
+   "confidence": "medium, based on the Kandinsky ImageSR 2.0 model card for license, size, and memory use, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $300 to $1,200 for one human checked upscaling batch after a sample batch wins the job. You keep per batch fees when the client sends new photos.",
+    "Social": "You build bridging ties with photographers and print shops that handle client photos every week. You become the person who enlarges private photos without an upload.",
+    "Health": "You keep client photos on a machine you control during every batch. You check batches in planned sessions and keep your week calm and bounded.",
+    "Moral": "You run weights under the MIT and Apache 2.0 terms the card states. You name the invented detail limit plainly and keep creativity low for documentary work."
+   },
+   "sourced_from": "Kandinsky ImageSR 2.0 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "label": "Kandinsky ImageSR 2.0 model card"
+   },
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One photographer or print shop pays for a Kandinsky ImageSR 2.0 batch after a checked sample batch passes.",
+    "Invented detail fails client checks, and no photographer or print shop pays you."
+   ],
+   "diagnostic_evidence": "A paid batch after sample checks supports the first hypothesis. Sample rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one real estate photographer or print shop holding low resolution client photos every week.",
+     "test": "Offer one checked Kandinsky ImageSR 2.0 sample batch to five photographers and print shops and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample batch passes client checks at low creativity",
+    "One photographer or print shop pays for a batch",
+    "Kandinsky Lab publishes a stronger ImageSR checkpoint"
+   ],
+   "reroute_if": "Your sample batch passes and one client pays: stay Exploit and sell batches. Invented detail fails checks: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kandinsky ImageSR 2.0 ships the transformer and pipeline under the MIT License with the bundled VAE from the Apache 2.0 FLUX.1-schnell release."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the BF16 transformer takes 7.39 GiB on disk and the compiled x4 run peaked at 9.35 GiB of VRAM on an H100."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one real estate photographer or print shop holding low resolution client photos every week."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying real estate photographer or print shop for a human checked Kandinsky ImageSR 2.0 upscaling batch."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kandinsky ImageSR 2.0 ships the transformer and pipeline under the MIT License with the bundled VAE from the Apache 2.0 FLUX.1-schnell release.",
+     "source": "C",
+     "information": "2",
+     "source_name": "Kandinsky ImageSR 2.0 model card"
+    },
+    {
+     "claim": "The card states the BF16 transformer takes 7.39 GiB on disk and the compiled x4 run peaked at 9.35 GiB of VRAM on an H100.",
+     "source": "C",
+     "information": "3",
+     "source_name": "Kandinsky ImageSR 2.0 model card, maker reported memory use"
+    },
+    {
+     "claim": "You can reach one real estate photographer or print shop holding low resolution client photos every week.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying real estate photographer or print shop for a human checked Kandinsky ImageSR 2.0 upscaling batch.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kandinsky ImageSR 2.0 model card"
     }
    ]
   }
