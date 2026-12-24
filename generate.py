@@ -482,6 +482,8 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "join-the-anthropic-fellows-waitlist-for-the-next-cohort-at-4-615-a-week-to-publish-research-built-on-open-source-models":"",
+ "oppose-the-fair-act-plan-for-a-federal-license-to-publish-general-purpose-models":"oppose-h-r-11497-registration-before-you-publish-a-general-purpose-model",
  "build-an-overnight-agent-crew-on-one-fully-open-model-by-december-23-for-up-to-1-500-cash-in-night-shift":"",
  "apply-for-fly-io-startup-credits-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model":"apply-for-fly-io-startup-credits-up-to-1-000-bootstrapped-and-spend-them-hosting-one-fully-open-model",
  "ask-governor-hochul-to-veto-or-delay-new-york-a6578b-or-post-your-training-data-summary-by-january-1":"post-your-training-data-summary-by-january-1-2027-under-new-york-chapter-507-and-ask-albany-to-protect-small-open-developers",
@@ -680,7 +682,7 @@ redirects={
  "apply-to-together-ai-for-up-to-15-000-in-credits-and-fine-tune-a-fully-open-model":"apply-to-together-ai-for-up-to-15-000-in-credits-for-selected-startups-and-fine-tune-a-fully-open-model",
  "apply-by-december-20-for-the-m3-fellowship-3-000-to-4-000-a-month-to-audit-one-open-model-in-public":"",
  "apply-by-january-8-for-a-berkman-klein-fellowship-up-to-75-000-to-audit-one-fully-open-model-in-public":"apply-by-january-8-for-a-berkman-klein-fellowship-up-to-75-000-residential-or-10-000-practitioner-track-with-a-public-open-output",
- "apply-on-a-rolling-basis-for-the-anthropic-fellows-program-at-4-615-a-week-to-publish-research-built-on-open-source-models":"join-the-anthropic-fellows-waitlist-for-the-next-cohort-at-4-615-a-week-to-publish-research-built-on-open-source-models",
+ "apply-on-a-rolling-basis-for-the-anthropic-fellows-program-at-4-615-a-week-to-publish-research-built-on-open-source-models":"",
  "apply-on-a-rolling-basis-for-up-to-25-000-in-baseten-credits-to-train-and-deploy-an-open-source-model":"apply-on-a-rolling-basis-for-up-to-25-000-in-baseten-credits-for-product-startups-consultancies-and-agencies-excluded-to-train-and-deploy-an-open-source-model",
  "apply-to-denvr-ai-ascend-for-1-000-to-25-000-in-compute-credits-to-train-a-fully-open-model":"apply-to-denvr-ai-ascend-for-1-000-to-25-000-in-compute-credits-for-early-stage-startups-in-the-us-canada-or-uk-to-train-a-fully-open-model",
  "apply-for-a-futo-microgrant-of-1-000-to-5-000-to-create-and-release-one-fully-open-model":"apply-for-a-futo-microgrant-of-1-000-to-5-000-for-one-open-source-ai-tool-release",
