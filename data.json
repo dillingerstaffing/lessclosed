@@ -11175,103 +11175,6 @@
    ]
   },
   {
-   "title": "Check the January 7 RISC-V mentorship listings for a paid project porting one fully open model",
-   "decision": "Exploit",
-   "date": "2026-12-16",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "RISC-V International runs a Spring 2027 mentorship session from March 1 to May 31, 2027, funded by RISC-V International and managed through LFX Mentorship. Mentorships list on LFX on January 7, 2027, and mentee applications run January 8 to February 7, 2027. Each project runs three months at 30 hours per week, and the first selected mentee receives a stipend from the sponsoring organization based on project criteria. You pick a project that brings open source AI tooling to open hardware, read its stipend terms on the project page when listings open, and apply in the first week. You pick only a project that ports and runs one named fully open model on RISC-V, and you publish the result. You act only if a named mentorship project porting a named fully open model lists on January 7. You read the stipend amount on that listing before you apply.",
-   "likelihood": "Very unlikely (about 10%) you are selected for a paid RISC-V mentorship after listings open in January 2027, because preparing an application is not selection.",
-   "confidence": "high, based on the RISC-V International mentorship page for the session dates, the application window, and the stipend rule",
-   "impacts": {
-    "Financial": "You gain a stipend for three months of RISC-V open source work. You turn self-funded learning into paid work with a named payer.",
-    "Social": "You work beside a named mentor inside the RISC-V and Linux Foundation communities. You build bridging ties with hardware and tooling engineers.",
-    "Health": "You learn on a paid, structured schedule with mentor review. You keep evenings for rest instead of funding a career change alone at night.",
-    "Moral": "You improve open hardware and open source tooling anyone can inspect and reuse. You defend creating, using, and distributing open source AI on hardware nobody owns."
-   },
-   "sourced_from": "RISC-V International mentorship page",
-   "evidence": {
-    "primary": true,
-    "url": "https://riscv.org/community/mentorship/",
-    "label": "RISC-V mentorship page"
-   },
-   "url": "https://mentorship.lfx.linuxfoundation.org/#projects_accepting",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "A mentor selects you and the stipend pays for three months of RISC-V work.",
-    "No mentor selects you this session, and you apply again for summer with a stronger record."
-   ],
-   "diagnostic_evidence": "A selection message on LFX supports the first hypothesis. Decline emails on March 16 support the second.",
-   "assumptions": [
-    {
-     "text": "You can work 30 hours per week from March 1 to May 31, 2027.",
-     "test": "You block the hours on your calendar and name the project you want before January 8.",
-     "review_date": "2027-01-08"
-    }
-   ],
-   "indicators": [
-    "Mentorships list on LFX January 7, 2027",
-    "Applications close February 7, 2027",
-    "Selection messages land in February"
-   ],
-   "reroute_if": "A mentor selects you: stay Exploit and ship the project in public. No selection: move to Share and send your project idea to a RISC-V member organization for summer.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The RISC-V Spring 2027 mentorship session runs March 1 to May 31, 2027, funded by RISC-V International."
-    },
-    {
-     "type": "fact",
-     "text": "Mentorships list on LFX on January 7, 2027, and mentee applications run January 8 to February 7, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "Each project runs three months at 30 hours per week, and the first selected mentee receives a stipend based on project criteria."
-    },
-    {
-     "type": "assumption",
-     "text": "You can work 30 hours per week from March 1 to May 31, 2027."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you are selected for a paid RISC-V mentorship after listings open in January 2027, because preparing an application is not selection."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The RISC-V Spring 2027 mentorship session runs March 1 to May 31, 2027, funded by RISC-V International.",
-     "source": "A",
-     "information": "1",
-     "source_name": "RISC-V International mentorship page"
-    },
-    {
-     "claim": "Mentorships list on LFX on January 7, 2027, and mentee applications run January 8 to February 7, 2027.",
-     "source": "A",
-     "information": "1",
-     "source_name": "RISC-V International mentorship page"
-    },
-    {
-     "claim": "Each project runs three months at 30 hours per week, and the first selected mentee receives a stipend based on project criteria.",
-     "source": "A",
-     "information": "1",
-     "source_name": "RISC-V International mentorship page"
-    },
-    {
-     "claim": "You can work 30 hours per week from March 1 to May 31, 2027.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you are selected for a paid RISC-V mentorship after listings open in January 2027, because preparing an application is not selection.",
-     "source": "B",
-     "information": "3",
-     "source_name": "RISC-V International mentorship page"
-    }
-   ]
-  },
-  {
    "title": "Oppose California SB 21, which bars large businesses from using any model without a state safety certification",
    "decision": "Ensure",
    "date": "2026-12-16",
@@ -18775,103 +18678,6 @@
    ]
   },
   {
-   "links": [],
-   "scripts": {},
-   "title": "Apply on a rolling basis for up to $30,000 in Koyeb credits to run a fully open model on GPUs",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "why": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page. Koyeb sells GPU instances for inference endpoints and fine-tuning. You apply for the credits and deploy a fully open source model you can rebuild and keep. You serve customers from Koyeb GPUs while the credits last. You keep the model, the code, and the customer relationship when the credits end. Credits are not cash paid to you. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
-   "likelihood": "Unlikely (about 30%) you receive Koyeb credits after applying, because Koyeb decides who gets credits.",
-   "confidence": "medium, based on the Koyeb pricing page for the $30,000 credit offer and GPU inference use, with selection terms unpublished on that page",
-   "impacts": {
-    "Financial": "You gain up to $30,000 in Koyeb credits if Koyeb accepts you. You spend the credits on GPU inference and fine-tuning instead of your own money. Credits are not cash paid to you.",
-    "Social": "You show customers a live endpoint running a fully open model. You build bridging ties with founders who want the same low cost start.",
-    "Health": "You let Koyeb run the GPU machines for you. You keep your nights free instead of tending your own server hardware.",
-    "Moral": "You build on a fully open source model you can rebuild and distribute. You prove a small firm can ship open AI without renting a black box."
-   },
-   "sourced_from": "Koyeb pricing page",
-   "evidence": {
-    "label": "Koyeb pricing page",
-    "primary": true,
-    "url": "https://www.koyeb.com/pricing"
-   },
-   "url": "https://www.koyeb.com/pricing",
-   "question_type": "estimative",
-   "claims": [
-    {
-     "text": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page.",
-     "type": "fact"
-    },
-    {
-     "text": "Koyeb sells GPU instances for inference endpoints and fine-tuning.",
-     "type": "fact"
-    },
-    {
-     "text": "A fully open source model fits the GPU inference work Koyeb describes.",
-     "type": "judgment"
-    },
-    {
-     "text": "You run an early stage startup that Koyeb will accept for credits.",
-     "type": "assumption"
-    },
-    {
-     "text": "Unlikely (about 30%) you receive Koyeb credits after applying, because Koyeb decides who gets credits.",
-     "type": "judgment"
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Koyeb offers early stage startups up to $30,000 in credits on its pricing page.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Koyeb pricing page"
-    },
-    {
-     "claim": "Koyeb sells GPU instances for inference endpoints and fine-tuning.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Koyeb pricing page"
-    },
-    {
-     "claim": "A fully open source model fits the GPU inference work Koyeb describes.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the Koyeb pricing page"
-    },
-    {
-     "claim": "You run an early stage startup that Koyeb will accept for credits.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you receive Koyeb credits after applying, because Koyeb decides who gets credits.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the Koyeb pricing page"
-    }
-   ],
-   "hypotheses": [
-    "Koyeb accepts your startup and you run a fully open model on credit funded GPUs.",
-    "Koyeb passes on your startup and you pay for GPU time yourself or pick another credit program."
-   ],
-   "diagnostic_evidence": "A credit grant in your Koyeb account supports the first hypothesis. A rejection note supports the second. A small credit grant supports the first hypothesis and keeps the card Exploit at a smaller scale.",
-   "assumptions": [
-    {
-     "text": "You run an early stage startup that Koyeb will accept for credits.",
-     "test": "Write the product, the customer, and the GPU workload before you apply.",
-     "review_date": "2027-01-17"
-    }
-   ],
-   "indicators": [
-    "Koyeb replies to your credit application",
-    "Koyeb changes the credit amount on its pricing page"
-   ],
-   "reroute_if": "Koyeb rejects your startup: move to Share and send the offer to a fitting founder. Koyeb grants credits: stay Exploit and deploy a fully open source model. Koyeb ends the offer: move to Ignore.",
-   "openness": "open source"
-  },
-  {
    "title": "Apply by January 3 for the SAIGE fellowship: 3,000 euros a month to build open evaluations for open models",
    "decision": "Exploit",
    "date": "2026-12-17",
@@ -21756,7 +21562,7 @@
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
    "why": "Vultr runs an Open Source Credits Program for projects with 100 or more GitHub stars. You apply for cloud credits from $500 a year up to $30,000, and the credits are not cash. You spend them on builds, tests, demos, and project infrastructure for the open source AI code you maintain, on compute and GPUs you control. You keep your project portable and your releases public, so the credits buy runway without locking your stack to a hosted closed model. You apply only for a project that releases one fully open model, and you spend the credits hosting, training, or distributing those weights and a live demo of that model. The program starts at $500 a year and requires 100 or more GitHub stars. Higher tiers exist, and this card counts only the starting tier. The stated amount is not counted in the money totals, because the 100 star gate excludes a typical reader who has not met it yet.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
    "confidence": "high, based on the Vultr open source page for the star gate, the credit range, and the allowed uses",
    "impacts": {
     "Financial": "You gain $500 a year in starting Vultr credits if Vultr approves you. You spend those credits on builds and demos instead of cash from a tight budget.",
@@ -21806,7 +21612,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars."
     }
    ],
    "grades": [
@@ -21829,7 +21635,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -22440,10 +22246,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Google runs a Start tier that gives a young startup $2,000 in Google Cloud credits. You qualify if your startup is under two years old, you run a working product, you state a clear business model, and you plan to seek venture funding soon. You apply with a business email that matches your public website domain and a Google Cloud billing account that a user on that domain owns. You spend the credits on Google first party cloud products, and Google names deploying open weight models as a supported use, so you host a fully open source model on a virtual machine and keep the weights downloadable. The credits pay a cloud bill, not you. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits.",
    "confidence": "medium, based on the Google Cloud startup page for the amount and gates, with acceptance still at Google discretion",
    "impacts": {
-    "Financial": "You earn $2,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Financial": "You gain $2,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
     "Social": "You show your product to Google reviewers and startup peers. You build a bridging tie with founders who ship in public.",
     "Health": "You let a hosted machine carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
     "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by keeping the release open."
@@ -22494,7 +22300,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits."
     }
    ],
    "grades": [
@@ -22523,7 +22329,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this month by meeting the Start tier gates and getting Google to accept your application and unlock the credits.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -22540,7 +22346,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by getting Microsoft to verify your business and unlock the Azure credits.",
    "confidence": "medium, based on the Microsoft for Startups page for the amounts and gates, with your unlocked amount still set by verification and usage",
    "impacts": {
-    "Financial": "You earn up to $5,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Financial": "You gain up to $5,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
     "Social": "You show your product to Microsoft reviewers and founder peers. You build a bridging tie with builders who sell to larger buyers.",
     "Health": "You let a credited machine carry long training and test runs. You keep your evenings for rest instead of babysitting jobs.",
     "Moral": "You build on a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
@@ -22858,7 +22664,7 @@
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this month, counting the gate: OVHcloud must select your pre-seed or seed startup for Start level.",
    "confidence": "medium, based on the OVHcloud Startup Program page for the amount, term, and gates, with selection and GPU coverage still set by OVHcloud",
    "impacts": {
-    "Financial": "You earn 10,000 euros in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Financial": "You gain 10,000 euros in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
     "Social": "You show your product to OVHcloud managers and showcase audiences. You build bridging ties with founders and partners who ship in public.",
     "Health": "You let a credited machine carry long test runs. You keep your evenings for rest instead of babysitting jobs.",
     "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
@@ -22944,10 +22750,10 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
    "why": "Akamai runs Rise, a three year startup program with $500 to $120,000 in cloud credits in year one and discounted services in years two and three. Credits cover virtual machines, GPU instances, and cloud storage. Monthly credit limits apply, overage is billed, and unused credits do not roll over. You qualify as an early stage for-profit company fewer than seven years old with at least one traction signal: paid employees outside the founders, active users, initial revenue, or venture funding. You need a corporate email, a working website, a corporate entity, and a valid credit card. Akamai reviews most applications in one to two weeks. Credits pay a hosting bill, not you, and Akamai sets your amount inside the range, so you budget for the low end until Akamai names your figure. You run a fully open model anyone can download and rebuild. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application.",
    "confidence": "medium, based on the Akamai Rise page for the range, gates, and GPU coverage, with your amount inside the range still set by Akamai",
    "impacts": {
-    "Financial": "You earn $500 to $120,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
+    "Financial": "You gain $500 to $120,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work.",
     "Social": "You show your product to Akamai solutions engineers and startup peers. You build bridging ties with founders who ship in public.",
     "Health": "You let credited GPU instances carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
     "Moral": "You run a model that anyone can download and rebuild. You defend the right to create and distribute it by shipping in the open."
@@ -22996,7 +22802,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application."
     }
    ],
    "grades": [
@@ -23019,7 +22825,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this month, counting the gate: your for-profit company must be fewer than seven years old with one traction signal, and Akamai must accept your application.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -23224,10 +23030,10 @@
    "decision": "Exploit",
    "openness": "both",
    "why": "Scaleway and NVIDIA Inception run a joint startup offer in Europe. Eligible startups in both programs can receive up to 42,000 euros in cloud credits, against 36,000 euros for regular Scaleway members. The offer adds twelve months of advanced support, community event invitations, and one Scaleway Foundation certification. Benefits cover new Scaleway Startup Program members only. Scaleway reviews applications each week on a rolling basis. The page promises accelerated computing and scaling to tens of thousands of GPUs on demand, and it does not state in plain words that vouchers pay for GPU instances, so you confirm GPU coverage in writing before you plan spend. Credits pay a hosting bill, not you. You host a fully open model anyone can download and rebuild, on European infrastructure your clients can name. You spend the credits training or hosting one named fully open model, and you publish the result. The credits are in euros behind Inception and new member gates, so no amount is counted in the money totals.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application.",
    "confidence": "medium, based on the Scaleway NVIDIA Inception page for the credit ceiling and rolling review, with GPU voucher coverage still to confirm in writing",
    "impacts": {
-    "Financial": "You earn up to 42,000 euros in credits that pay a hosting bill, not you. You keep cash for client work.",
+    "Financial": "You gain up to 42,000 euros in credits that pay a hosting bill, not you. You keep cash for client work.",
     "Social": "You join NVIDIA and Scaleway startup events. You build bridging ties with founders.",
     "Health": "You let credited instances run overnight jobs. You keep work hours bounded.",
     "Moral": "You run a model anyone can download and rebuild. You ship in the open."
@@ -23272,7 +23078,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application."
     }
    ],
    "grades": [
@@ -23295,7 +23101,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this month, counting the gate: you must join NVIDIA Inception, meet the Scaleway Startup Program gates, and Scaleway must accept your application.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -24607,7 +24413,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this month by meeting one Fly.io credit tier and getting Fly.io to accept your application and unlock the credits.",
    "confidence": "medium, based on the Fly.io startup credits page for tiers, covered usage, and expiry, with acceptance at Fly.io discretion",
    "impacts": {
-    "Financial": "You earn up to $1,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work while the open model serves users.",
+    "Financial": "You gain up to $1,000 in credits that pay a hosting bill, not you. You keep your cash for hardware and client work while the open model serves users.",
     "Social": "You show your open model product to Fly.io reviewers and startup peers. You build bridging ties with founders who ship in public.",
     "Health": "You let a hosted machine carry overnight jobs while you sleep. You keep your work hours bounded and planned.",
     "Moral": "You host a model that anyone can download and rebuild. You defend the right to create and distribute it by keeping the release open."
@@ -24679,105 +24485,6 @@
     },
     {
      "claim": "Unlikely (about 30%) you complete the Exploit step this month by meeting one Fly.io credit tier and getting Fly.io to accept your application and unlock the credits.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ],
-   "date": "2026-12-17",
-   "featured": false,
-   "scripts": {},
-   "links": [],
-   "question_type": "estimative"
-  },
-  {
-   "title": "Claim about $1,000 in DeepInfra Nemotron credits as an NVIDIA Inception member and evaluate one open Nemotron model",
-   "decision": "Exploit",
-   "openness": "open weights",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "why": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption. You qualify if you are a current NVIDIA Inception member, your startup is under five years old, and you raised between $250,000 and $10 million. The credits pay for hosted inference, not you, and Nemotron weights are open weights, a subset of open source, not 7/7 rebuildable open source. You spend the tokens evaluating one open Nemotron model on your real workload, you publish the scores, and you move the winning setup to weights you run yourself. You never resell the tokens. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "url": "https://deepinfra.com/blog/nvidia-inception-deepstart",
-   "evidence": {
-    "primary": true,
-    "url": "https://deepinfra.com/blog/nvidia-inception-deepstart",
-    "label": "DeepInfra NVIDIA Inception offer page"
-   },
-   "sourced_from": "DeepInfra NVIDIA Inception offer page",
-   "likelihood": "Unlikely (about 30%) you can complete the Exploit step this month, because the raised capital gate excludes bootstrapped readers and DeepInfra must accept your claim.",
-   "confidence": "medium, based on the DeepInfra offer page for the token amount, gates, and expiry, with acceptance at DeepInfra discretion",
-   "impacts": {
-    "Financial": "You save about $1,000 in inference spend while you evaluate an open Nemotron model.",
-    "Social": "You show NVIDIA builders scores from a real workload. You build bridging ties with Inception members who share evaluation playbooks.",
-    "Health": "You run batch evaluations on credits instead of watching a meter. You stop when the run finishes and keep your evenings free.",
-    "Moral": "You test open weights in public and publish what you find. You defend distribution by moving clients to weights they keep."
-   },
-   "hypotheses": [
-    "DeepInfra accepts your claim and you evaluate one open Nemotron model on the credits.",
-    "The raised capital gate excludes you, or DeepInfra declines, and you evaluate on hardware you own."
-   ],
-   "diagnostic_evidence": "Deposited credits and published scores support the first hypothesis. A decline supports the second.",
-   "assumptions": [
-    {
-     "text": "You are a current NVIDIA Inception member and your startup raised between $250,000 and $10 million.",
-     "test": "You confirm your Inception membership and raised amount before you claim.",
-     "review_date": "2027-01-17"
-    }
-   ],
-   "indicators": [
-    "The DeepInfra offer stays open to Inception members",
-    "Credits land in your DeepInfra account",
-    "Your Nemotron evaluation scores publish"
-   ],
-   "reroute_if": "You spend the credits and publish scores: stay Exploit and sell the setup. The gate excludes you: move to Share and send the offer to a funded Inception member. DeepInfra ends the offer: move to Ignore.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption."
-    },
-    {
-     "type": "fact",
-     "text": "DeepInfra requires current NVIDIA Inception membership, a startup under five years old, and $250,000 to $10 million raised, with one grant per company."
-    },
-    {
-     "type": "fact",
-     "text": "Nemotron weights are open weights, not 7/7 rebuildable open source, and the credits pay for hosted inference."
-    },
-    {
-     "type": "assumption",
-     "text": "You are a current NVIDIA Inception member and your startup raised between $250,000 and $10 million."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you can complete the Exploit step this month, because the raised capital gate excludes bootstrapped readers and DeepInfra must accept your claim."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "DeepInfra gives NVIDIA Inception members 10 billion free tokens for NVIDIA Nemotron models, about $1,000 of inference, valid one year from redemption.",
-     "source": "A",
-     "information": "2",
-     "source_name": "DeepInfra NVIDIA Inception offer page"
-    },
-    {
-     "claim": "DeepInfra requires current NVIDIA Inception membership, a startup under five years old, and $250,000 to $10 million raised, with one grant per company.",
-     "source": "A",
-     "information": "2",
-     "source_name": "DeepInfra NVIDIA Inception offer page"
-    },
-    {
-     "claim": "Nemotron weights are open weights, not 7/7 rebuildable open source, and the credits pay for hosted inference.",
-     "source": "A",
-     "information": "2",
-     "source_name": "DeepInfra NVIDIA Inception offer page"
-    },
-    {
-     "claim": "You are a current NVIDIA Inception member and your startup raised between $250,000 and $10 million.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you can complete the Exploit step this month, because the raised capital gate excludes bootstrapped readers and DeepInfra must accept your claim.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -26078,104 +25785,6 @@
     }
    ],
    "capital": "Financial, Social bridging, Health, Moral"
-  },
-  {
-   "title": "Apply to the FlexAI Startup Program for $1,000 in credit to fine-tune and host one fully open model",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "FlexAI gives accepted startups $1,000 in Token Factory credit. FlexAI then gives 50% off the first 3 months and 30% off the next 3 months. As your workload proves out, FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings. The $1,000 credit is the stated amount, and the rest is a discount on spend you still pay. FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff. You apply with one fully open model at the center, you spend the credit fine-tuning and hosting that model, and you keep the weights, data, and code yours to rebuild and redistribute. FlexAI reviews applications within 10 business days. The stated amount is not counted in the money totals, because the eligibility gates above exclude a typical reader who has not met them yet.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter, counting the gate: your team must meet the FlexAI eligibility bar, and FlexAI must accept your application.",
-   "confidence": "medium, based on the FlexAI Startup Program page for the credit, discounts, and eligibility bar, with acceptance still untested",
-   "impacts": {
-    "Financial": "You gain $1,000 in Token Factory credit from FlexAI on acceptance. You spend the credit fine-tuning and hosting one fully open model instead of paying cash.",
-    "Social": "If FlexAI accepts you, you join a program built for AI-native startups shipping in production. You build bridging ties with founders running fully open models at scale.",
-    "Health": "You run inference on FlexAI instead of nursing a home GPU through the night. You plan your weeks around the product and keep your evenings for rest.",
-    "Moral": "You ship a product on a fully open model anyone can inspect and run. You prove fully open models carry real production load for a small firm."
-   },
-   "sourced_from": "FlexAI Startup Program page",
-   "evidence": {
-    "primary": true,
-    "url": "https://flex.ai/startups",
-    "label": "FlexAI Startup Program page"
-   },
-   "url": "https://flex.ai/startups",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "FlexAI accepts your team and you spend the $1,000 credit fine-tuning and hosting one fully open model.",
-    "FlexAI passes, or your team does not meet the eligibility bar."
-   ],
-   "diagnostic_evidence": "An acceptance naming the $1,000 credit supports the first hypothesis. A rejection supports the second.",
-   "assumptions": [
-    {
-     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one fully open model.",
-     "test": "You check the named condition before you spend money or time on this step.",
-     "review_date": "2027-01-17"
-    }
-   ],
-   "indicators": [
-    "FlexAI changes the credit amount or eligibility bar",
-    "Your application gets a decision within 10 business days",
-    "Your first credit lands after acceptance"
-   ],
-   "reroute_if": "FlexAI accepts you: stay Exploit and spend the credit on the open weights model. FlexAI passes: move to Ignore until your workload or backing clears the bar.",
-   "scripts": {},
-   "claims": [
-    {
-     "type": "fact",
-     "text": "FlexAI gives accepted startups $1,000 in Token Factory credit, then 50% off the first 3 months and 30% off the next 3 months."
-    },
-    {
-     "type": "fact",
-     "text": "FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings, as the workload proves out."
-    },
-    {
-     "type": "fact",
-     "text": "FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff, and reviews applications within 10 business days."
-    },
-    {
-     "type": "assumption",
-     "text": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one fully open model."
-    },
-    {
-     "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step this quarter, counting the gate: your team must meet the FlexAI eligibility bar, and FlexAI must accept your application."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "FlexAI gives accepted startups $1,000 in Token Factory credit, then 50% off the first 3 months and 30% off the next 3 months.",
-     "source": "A",
-     "information": "2",
-     "source_name": "FlexAI Startup Program page"
-    },
-    {
-     "claim": "FlexAI gives 50% off dedicated GPU and managed fine-tuning prices for 6 months, up to $20,000 in savings, as the workload proves out.",
-     "source": "A",
-     "information": "2",
-     "source_name": "FlexAI Startup Program page"
-    },
-    {
-     "claim": "FlexAI looks for AI-native teams with a continuous production workload, typically $1M or more in venture or accelerator backing or a validated production workload, and at least one machine learning engineer on staff, and reviews applications within 10 business days.",
-     "source": "A",
-     "information": "2",
-     "source_name": "FlexAI Startup Program page"
-    },
-    {
-     "claim": "Your team meets the FlexAI eligibility bar and has a continuous production workload on one fully open model.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter, counting the gate: your team must meet the FlexAI eligibility bar, and FlexAI must accept your application.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the FlexAI Startup Program page"
-    }
-   ]
   },
   {
    "title": "Apply to Vast.ai for dollar-for-dollar GPU credit matching and train or host one fully open model",
@@ -27577,7 +27186,7 @@
    "date": "2026-12-18",
    "capital": "Financial, Social bridging, Health, Moral",
    "why": "CSC opened the Finnish LUMI Extreme Scale Access call on December 16, 2026, and the call closes January 17, 2027 at 23:59 EET. Projects run 12 months from about April 2027 and can receive up to 2 million GPU hours and or 50 million CPU core hours, from a pool of 8.7 million GPU hours. Applicants must be researchers in Finnish higher education, research institutions, or private enterprises, and each team must show benchmarks on LUMI. CSC states that results and generated IP should be open. You pick one Finnish team that can lead this proposal. You send the call and ask that team to train one fully open model and release the weights, training data, and code openly. CSC says results and intellectual property should be open. Should is not must, so you read the call terms before you apply.",
-   "url": "https://csc.fi/en/news/finnish-lumi-extreme-scale-access-call-2027-open/",
+   "url": "https://link.webropolsurveys.com/S/DDC43F91A4A4D636",
    "evidence": {
     "primary": true,
     "url": "https://csc.fi/en/news/finnish-lumi-extreme-scale-access-call-2027-open/",
@@ -27611,12 +27220,7 @@
    ],
    "reroute_if": "The team proposes: stay Share and ask what it learns. The call closes with no proposal: move to Ignore for this call.",
    "question_type": "estimative",
-   "links": [
-    {
-     "label": "LUMI access survey form",
-     "url": "https://link.webropolsurveys.com/S/DDC43F91A4A4D636"
-    }
-   ],
+   "links": [],
    "scripts": {},
    "claims": [
     {

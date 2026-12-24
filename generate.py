@@ -482,6 +482,10 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model":"",
+ "apply-on-a-rolling-basis-for-up-to-30-000-in-koyeb-credits-to-run-a-fully-open-model-on-gpus":"",
+ "claim-about-1-000-in-deepinfra-nemotron-credits-as-an-nvidia-inception-member-and-evaluate-one-open-nemotron-model":"",
+ "apply-to-the-flexai-startup-program-for-1-000-in-credit-to-fine-tune-and-host-one-fully-open-model":"",
  "send-the-mistral-discovery-call-to-one-scientist-who-will-shape-the-next-open-mistral-models-or-apply-for-a-discovery-role":"",
  "sell-private-five-language-invoice-extraction-with-villanova2-15b-a3b-vl-to-one-small-european-firm":"sell-private-five-language-invoice-extraction-with-villanova2-15b-a3b-vl-to-one-translation-agency-or-importer",
  "mirror-meld-and-patientgen-before-the-interoperability-institute-closes-on-december-31-then-evaluate-one-open-model-on-synthetic-patient-records":"mirror-meld-and-patientgen-before-the-interoperability-institute-closes-on-december-31-then-evaluate-apertus-on-synthetic-patient-records",
@@ -496,7 +500,7 @@ redirects={
  "ask-illinois-lawmakers-to-clarify-that-publishing-open-weights-is-not-deployment-under-sb-315-before-duties-start-january-1":"ask-illinois-lawmakers-to-clarify-that-publishing-open-weights-is-not-deployment-under-sb-315-before-duties-start-january-1-2027",
  "host-perplexity-hydra-1-flash-and-sell-checked-research-reports":"rent-gpu-time-for-perplexity-hydra-1-flash-and-sell-checked-research-reports",
  "sell-overnight-repo-sweeps-with-intellect-4-an-mit-open-weights-coding-model":"sell-overnight-repo-sweeps-with-intellect-4-on-a-paid-host-with-client-consent-in-writing",
- "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-porting-one-fully-open-model-to-risc-v":"check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model",
+ "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-porting-one-fully-open-model-to-risc-v":"",
  "send-this-nsf-translation-to-practice-call-to-a-researcher-who-can-lead-and-join-as-the-small-business-partner":"send-this-nsf-translation-to-practice-call-to-a-researcher-translating-one-named-fully-open-model-and-join-as-the-small-business-partner",
  "comment-on-colorado-sb26-189-rules-so-publishing-open-components-stays-outside-developer-duties":"ask-colorado-lawmakers-to-keep-publishing-open-components-outside-developer-duties-under-sb26-189",
  "claim-1-000-in-lambda-cloud-credits-as-an-nvidia-inception-member-and-train-a-fully-open-model":"apply-for-1-000-in-lambda-cloud-credits-as-an-nvidia-inception-member-and-train-a-fully-open-model",
@@ -525,7 +529,7 @@ redirects={
  "ask-governor-hochul-to-veto-or-delay-new-york-s6954b-unless-open-model-releases-are-exempt-from-provenance-duties":"",
  "ask-governor-hochul-to-veto-new-york-s8451b-by-december-19-or-label-ai-news-content-at-the-top-of-the-page":"",
  "enter-the-fireworks-buildathon-by-december-20-on-the-open-weight-only-option":"",
- "apply-to-the-flexai-startup-program-for-1-000-in-credit-to-fine-tune-and-host-one-open-weights-model":"apply-to-the-flexai-startup-program-for-1-000-in-credit-to-fine-tune-and-host-one-fully-open-model",
+ "apply-to-the-flexai-startup-program-for-1-000-in-credit-to-fine-tune-and-host-one-open-weights-model":"",
  "apply-on-a-rolling-basis-for-up-to-10-000-in-inference-net-compute-for-open-source-ai":"apply-on-a-rolling-basis-for-up-to-10-000-in-inference-net-compute-to-train-or-host-one-fully-open-model",
  "apply-on-a-rolling-basis-for-1-000-to-5-000-in-modal-gpu-credits-for-one-open-ai-project":"apply-on-a-rolling-basis-for-1-000-to-5-000-in-modal-gpu-credits-to-fine-tune-or-serve-one-fully-open-model",
  "apply-for-up-to-10-000-in-sail-credits-to-build-on-open-models-and-persistent-agent-computers":"apply-for-up-to-10-000-in-sail-credits-to-build-on-one-fully-open-model",
@@ -604,7 +608,7 @@ redirects={
  "apply-to-the-neon-open-source-program-for-sponsorship-money-to-maintain-the-open-source-ai-code-you-ship":"",
  "apply-to-the-herodevs-fund-for-paid-time-fixing-flaws-in-the-open-source-ai-code-you-maintain":"",
  "apply-january-18-to-february-2-to-mentor-google-summer-of-code-contributors-on-your-open-source-ai-project":"",
- "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-building-open-source-ai-tooling":"check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model",
+ "apply-january-8-to-february-7-for-a-paid-risc-v-mentorship-building-open-source-ai-tooling":"",
  "build-an-openclaw-workflow-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"",
  "build-an-openclaw-workflow-on-one-fully-open-model-by-december-23-for-1-000-in-credits-and-a-shot-at-an-nvidia-dgx-spark":"",
  "build-one-open-source-crop-model-for-a-classic-esp32-in-the-farmedge-challenge-for-a-share-of-1-000":"",
