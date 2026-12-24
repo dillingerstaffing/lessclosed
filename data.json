@@ -29112,6 +29112,110 @@
      "source_name": "analyst judgment based on the DrivenData competition page"
     }
    ]
+  },
+  {
+   "title": "Sell one period true 1999 character setup with Relic-Y2K-20B-Chat to an indie game team",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Relic-Y2K-20B-Chat is a 20B chat model from General Reasoning, released under Apache 2.0, pre-trained only on text written before 1 January 2000. The maker states the training text, the leakage defences, and the limits plainly: no leakage defence is perfect, some post-1999 knowledge may remain, and the model trails modern models of similar size on most general benchmarks. The training data itself stays unpublished, so this is open weights, not fully open source. On the maker run 1999 rubric the chat model scores 0.549 for in-character conversation as of 31 December 1999, against 0.294 and 0.019 for two modern instruction models in the same harness, and the maker warns those scores are not comparable with published figures. A community Q4_K_M GGUF file is 14.98 GB and runs in llama.cpp on one 24 GB graphics card or a 32 GB memory machine. You sell the setup a modern model cannot copy: a local character who answers from 1999, with scene prompts, a leakage test set the client approves, and human review of every shipped line. Your customer type is an indie game team, a museum exhibit maker, or a classroom media maker building a 1990s scene, whose current model keeps leaking modern words and events into period dialogue. You reach them in indie game and exhibit maker communities with one short before and after demo. You test a price of $500 to $1,200 for one local setup and scene pack.",
+   "url": "https://huggingface.co/Xylolabs/Relic-Y2K-20B-Chat-GGUF",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+    "label": "Relic-Y2K-20B-Chat model card"
+   },
+   "question_type": "estimative",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game, exhibit, or classroom media client for a period true 1999 character setup.",
+   "confidence": "medium, based on the Relic-Y2K-20B-Chat model card for license, cutoff, and limits and the GGUF card for file size, with demand untested",
+   "hypotheses": [
+    "Your demo keeps a 1999 scene clean where a modern model leaks, and one indie team pays for the local setup.",
+    "Leakage, weak general skill, or a free hosted demo leaves no reason for a team to pay you."
+   ],
+   "diagnostic_evidence": "A paid setup after a demo on client scene prompts supports the first hypothesis. A demo that leaks modern terms, or no paid reply from scene makers, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie game, exhibit, or classroom media maker building a 1990s scene who feels the leakage pain.",
+     "test": "Show one before and after scene demo in two maker communities and count paid replies, not likes.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your demo scene stays in 1999 on client prompts",
+    "One maker pays for a local setup and scene pack",
+    "General Reasoning releases the next Relic model or the technical report"
+   ],
+   "reroute_if": "Your demo stays period true and one maker pays: stay Exploit and sell the setup. Your demo leaks or no maker pays: move to Ignore until a stronger Relic release lands.",
+   "impacts": {
+    "Financial": "You earn $500 to $1,200 for one local setup and scene pack. You earn more when a team hires you for a second scene or character.",
+    "Social": "You show game and exhibit makers a character who stays in 1999. You build bridging ties with makers who care about period truth.",
+    "Health": "You run the model on one local machine in planned sessions. You skip server upkeep and per token bills while you test scenes.",
+    "Moral": "You run Apache 2.0 weights a client can inspect and keep. You state the leakage limit plainly, so a client trusts the scene for what it is."
+   },
+   "sourced_from": "Relic-Y2K-20B-Chat model card",
+   "links": [
+    {
+     "label": "Read the maker announcement",
+     "url": "https://gr.inc/releases/relic"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Relic-Y2K-20B-Chat is a 20B chat model released under Apache 2.0 and pre-trained only on text written before 1 January 2000."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states no leakage defence is perfect, some post-1999 knowledge may remain, and the model trails modern models of similar size on most general benchmarks."
+    },
+    {
+     "type": "fact",
+     "text": "A community Q4_K_M GGUF file for Relic-Y2K-20B-Chat is 14.98 GB and runs in llama.cpp."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie game, exhibit, or classroom media maker building a 1990s scene who feels the leakage pain."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game, exhibit, or classroom media client for a period true 1999 character setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Relic-Y2K-20B-Chat is a 20B chat model released under Apache 2.0 and pre-trained only on text written before 1 January 2000.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Relic-Y2K-20B-Chat model card"
+    },
+    {
+     "claim": "The maker states no leakage defence is perfect, some post-1999 knowledge may remain, and the model trails modern models of similar size on most general benchmarks.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Relic-Y2K-20B-Chat model card limitations"
+    },
+    {
+     "claim": "A community Q4_K_M GGUF file for Relic-Y2K-20B-Chat is 14.98 GB and runs in llama.cpp.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Xylolabs Relic-Y2K GGUF model card"
+    },
+    {
+     "claim": "You can reach one indie game, exhibit, or classroom media maker building a 1990s scene who feels the leakage pain.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game, exhibit, or classroom media client for a period true 1999 character setup.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment, demand untested"
+    }
+   ]
   }
  ],
  "capital_definitions": {
