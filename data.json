@@ -452,6 +452,204 @@
    "scripts": {},
    "featured": false,
    "question_type": "estimative",
+   "title": "Sell one on-device photo triage pilot with Cerno-VL-0.8B and probabilities a human can check",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "apertixai published Cerno-VL-0.8B-v1.0 on December 23, 2026 under Apache-2.0, built on the Apache-2.0 Qwen3.5-0.8B base. The model takes up to four images plus typed multiple choice questions with 2 to 255 options and returns calibrated probabilities for every option in one pass, with no text generation. The on-device GGUF pair totals 526.3 MiB, so the check runs on a phone or laptop the client already owns. On the maker public vision suite of 12,210 requests it scores 95.3% accuracy on document key information extraction and 80.9% on CV-Bench, and only 62.8% on moderation, so you sell listing category, condition, and document type checks and you keep moderation out of the pitch. Your customer type is an indie marketplace, resale, or field service app maker who pays per hosted vision call today and sends low confidence photos to a human review queue. You wire the model into the app, you measure it on the client photo set, and you route every low probability answer to a person. This is open weights, a subset of open source, not fully open source, because the release ships weights and inference code without the training data and recipe to rebuild the model.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying photo triage pilot on Cerno-VL-0.8B-v1.0.",
+   "confidence": "medium, based on the Cerno-VL-0.8B-v1.0 model card and its public suite results",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one measured photo triage pilot in the client app. You earn more when the client adds the next photo check at the same rate.",
+    "Social": "You give indie app makers a photo check they can run and inspect themselves. You build bridging ties with makers who want probabilities over promises.",
+    "Health": "You run the pilot on hardware already on your desk. You keep your schedule free of a hosted vision bill that grows with every test photo.",
+    "Moral": "You sell only the checks the public scores support and you name the weak moderation score before a client pays. You defend honest labeling of what open weights can do."
+   },
+   "sourced_from": "Cerno-VL-0.8B-v1.0 model card, apertixai",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/apertixai/cerno-vl-0.8b-v1.0",
+    "label": "Cerno-VL-0.8B-v1.0 model card"
+   },
+   "url": "https://huggingface.co/apertixai/cerno-vl-0.8b-v1.0",
+   "hypotheses": [
+    "One indie app maker pays for a measured pilot and keeps the on-device check.",
+    "The maker scores do not hold on client photos and the pilot ends at the evaluation."
+   ],
+   "diagnostic_evidence": "Accuracy on the client photo set near the public suite supports the first hypothesis. A wide gap on real listing photos supports the second.",
+   "assumptions": [
+    {
+     "text": "Indie marketplace and field service app makers will pay a solo builder for an on-device photo check with a human queue.",
+     "test": "Pitch five makers with the document extraction score and a fixed pilot price, and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "apertixai publishes a Cerno-VL update with stronger moderation scores",
+    "A client photo set scores near the public suite",
+    "An indie app maker asks for a second photo check"
+   ],
+   "reroute_if": "Client photos score far below the public suite: move to Ensure and retest on a larger Cerno-VL size before you sell. Scores hold and a client pays: stay Exploit and sell the next check.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "apertixai published Cerno-VL-0.8B-v1.0 on December 23, 2026 under Apache-2.0, built on the Apache-2.0 Qwen3.5-0.8B base."
+    },
+    {
+     "type": "fact",
+     "text": "The model returns calibrated probabilities over 2 to 255 options for typed questions about up to four images, with no text generation, and the GGUF pair totals 526.3 MiB."
+    },
+    {
+     "type": "fact",
+     "text": "On the maker public vision suite it scores 95.3% accuracy on document key information extraction, 80.9% on CV-Bench, and 62.8% on moderation."
+    },
+    {
+     "type": "assumption",
+     "text": "Indie marketplace and field service app makers will pay a solo builder for an on-device photo check with a human queue."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying photo triage pilot on Cerno-VL-0.8B-v1.0."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "apertixai published Cerno-VL-0.8B-v1.0 on December 23, 2026 under Apache-2.0, built on the Apache-2.0 Qwen3.5-0.8B base.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cerno-VL-0.8B-v1.0 model card"
+    },
+    {
+     "claim": "The model returns calibrated probabilities over 2 to 255 options for typed questions about up to four images, with no text generation, and the GGUF pair totals 526.3 MiB.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cerno-VL-0.8B-v1.0 model card"
+    },
+    {
+     "claim": "On the maker public vision suite it scores 95.3% accuracy on document key information extraction, 80.9% on CV-Bench, and 62.8% on moderation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Cerno-VL-0.8B-v1.0 model card results table"
+    },
+    {
+     "claim": "Indie marketplace and field service app makers will pay a solo builder for an on-device photo check with a human queue.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying photo triage pilot on Cerno-VL-0.8B-v1.0.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cerno-VL-0.8B-v1.0 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "title": "Sell checked Kannada print OCR batches to one publisher or archive with Kannada OCR v0.1",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "KavayaM Technologies published Kannada OCR v0.1 on December 23, 2026 under Apache-2.0. The model reads one printed Kannada line image at a time on one CPU thread in about 0.04 seconds, ships as ONNX and safetensors, and was trained from scratch on public domain and CC BY 4.0 data the card lists source by source. On the MILE printed line test set the maker reports a character error rate of 0.040, about level with Tesseract Kannada at 0.043, and 0.008 on Mozhi-Kannada printed words, so a human still checks every batch before a publisher trusts it. Version 0.1 has no page detection or layout, reads printed text only, and supports Kannada only, so you crop lines with a simple step and you keep forms and handwriting out of the pitch. Your customer type is a Kannada publisher, archive, or library digitization vendor with scanned print volumes and a per-page transcription cost today. You run the lines on a CPU you already own, you check the output against the page, and you deliver text the client can search and reprint. This is open weights, a subset of open source, not fully open source, because the release ships weights and a reference reader without the full training recipe to rebuild the model.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying checked Kannada OCR batch on Kannada OCR v0.1.",
+   "confidence": "medium, based on the Kannada OCR v0.1 model card and its stated test results",
+   "impacts": {
+    "Financial": "You earn $500 to $2,500 for one checked Kannada print OCR batch on the client volumes. You earn more when the client orders the next volume at the same checked rate.",
+    "Social": "You give Kannada publishers and archives a digitization route with clean license terms. You build bridging ties with the small teams who keep Kannada print alive.",
+    "Health": "You run every batch on one CPU thread at your desk. You keep your schedule free of GPU rental for line reading work.",
+    "Moral": "You name the Tesseract parity and the line-only limit before a client pays. You defend honest labeling of what a v0.1 open model can do."
+   },
+   "sourced_from": "Kannada OCR v0.1 model card, KavayaM Technologies",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/kavayam/kannada-ocr",
+    "label": "Kannada OCR v0.1 model card"
+   },
+   "url": "https://huggingface.co/kavayam/kannada-ocr",
+   "hypotheses": [
+    "One Kannada publisher or archive pays for a checked batch and orders the next volume.",
+    "Free Tesseract output is good enough for the client and no batch sells."
+   ],
+   "diagnostic_evidence": "A paid first batch with error rates near the card figures supports the first hypothesis. Clients choosing free tooling after a sample supports the second.",
+   "assumptions": [
+    {
+     "text": "A Kannada publisher, archive, or digitization vendor will pay for checked batches over free OCR output.",
+     "test": "Send a checked sample batch to five Kannada publishers or archives with a fixed batch price, and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "KavayaM ships v0.2 with page level OCR",
+    "A client volume reads near the card error rate",
+    "A publisher asks for the next volume at the same rate"
+   ],
+   "reroute_if": "Clients pick free tooling after samples: move to Ignore and stop pitching batches. A client pays and reorders: stay Exploit and sell the next volume.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "KavayaM Technologies published Kannada OCR v0.1 on December 23, 2026 under Apache-2.0, trained from scratch on public domain and CC BY 4.0 data listed on the card."
+    },
+    {
+     "type": "fact",
+     "text": "The model reads one printed Kannada line at a time in about 0.04 seconds on one CPU thread, with no page detection or layout in v0.1."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports a character error rate of 0.040 on MILE printed lines, about level with Tesseract Kannada at 0.043, and 0.008 on Mozhi-Kannada printed words."
+    },
+    {
+     "type": "assumption",
+     "text": "A Kannada publisher, archive, or digitization vendor will pay for checked batches over free OCR output."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying checked Kannada OCR batch on Kannada OCR v0.1."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "KavayaM Technologies published Kannada OCR v0.1 on December 23, 2026 under Apache-2.0, trained from scratch on public domain and CC BY 4.0 data listed on the card.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kannada OCR v0.1 model card"
+    },
+    {
+     "claim": "The model reads one printed Kannada line at a time in about 0.04 seconds on one CPU thread, with no page detection or layout in v0.1.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kannada OCR v0.1 model card"
+    },
+    {
+     "claim": "The maker reports a character error rate of 0.040 on MILE printed lines, about level with Tesseract Kannada at 0.043, and 0.008 on Mozhi-Kannada printed words.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Kannada OCR v0.1 model card results table"
+    },
+    {
+     "claim": "A Kannada publisher, archive, or digitization vendor will pay for checked batches over free OCR output.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying checked Kannada OCR batch on Kannada OCR v0.1.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kannada OCR v0.1 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
    "title": "Sell checked Tibetan OCR batches to one Buddhist text archive with TrOCR-base",
    "decision": "Exploit",
    "openness": "open weights",
