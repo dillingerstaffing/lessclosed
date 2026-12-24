@@ -448,6 +448,105 @@
   {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Test NCM R0.1 robot policy weights in LIBERO simulation before you sell a manipulation check to a small robotics shop",
+   "decision": "Ensure",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Maqia published NCM R0.1, a robot manipulation policy with a 63,977,394 parameter core, under Apache 2.0 for the weights and the code. The card reports the authors own runs, not an official leaderboard entry: 96.2 percent on LIBERO across 2,000 episodes and 68.9 percent after the change on LIBERO-MAX across all 8,000 pairs. Training code and training data are not released, and the card shows simulation results only, with no real robot run. Your customer type is a small robotics shop that needs a checked tabletop manipulation demo before it buys hardware time. You run the policy in LIBERO simulation on the shop task, you show the shop the checked result, and you sell the check only after your run passes. This is open weights, a subset of open source, not fully open source, because you cannot rebuild the policy from released training code and data alone.",
+   "likelihood": "Unlikely (about 30%) you complete the Ensure step this quarter by proving NCM R0.1 on one small robotics shop task in LIBERO simulation.",
+   "confidence": "medium, based on the NCM R0.1 model card and its author reported simulation results",
+   "impacts": {
+    "Financial": "You charge $750 to $2,500 for one checked manipulation simulation after your LIBERO run passes. You earn more when the shop adds a second task.",
+    "Social": "You give small robotics shops a manipulation check they can inspect before they spend on hardware. You build bridging ties with shops that keep their task data on their own machines.",
+    "Health": "You run the test in simulation for a fixed window. You keep your week free of real robot safety work while you learn whether it works.",
+    "Moral": "You tell the shop the scores are author reported simulation results before the shop pays. You defend robot models a shop can download, inspect, and run itself."
+   },
+   "sourced_from": "NCM R0.1 model card, maqia",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/maqia/NCM-R0.1-release",
+    "label": "NCM R0.1 model card"
+   },
+   "url": "https://huggingface.co/maqia/NCM-R0.1-release",
+   "hypotheses": [
+    "One small robotics shop pays for a manipulation simulation check after NCM R0.1 passes its task in LIBERO.",
+    "The simulation result does not transfer to the shop task and the sale ends at the test."
+   ],
+   "diagnostic_evidence": "A LIBERO run on the shop task with repeatable checked success supports the first hypothesis. Repeated failed grasps on the shop task support the second.",
+   "assumptions": [
+    {
+     "text": "Small robotics shops will pay a solo builder for an NCM R0.1 manipulation simulation check after a task test.",
+     "test": "Pitch five small robotics shops with a fixed price simulation check and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The team publishes training code or training data",
+    "A shop task passes in LIBERO simulation",
+    "A shop asks for a second task check"
+   ],
+   "reroute_if": "Simulation keeps failing on the shop task: stay Ensure and retest on the next checkpoint. A shop pays and ships the check: move to Exploit and sell the next one.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Maqia published NCM R0.1 robot manipulation policy weights and code under Apache 2.0, with a 63,977,394 parameter policy core."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports author run results of 96.2 percent on LIBERO across 2,000 episodes and 68.9 percent after the change on LIBERO-MAX across all 8,000 pairs, with no official leaderboard entry."
+    },
+    {
+     "type": "fact",
+     "text": "The card says training code and training data are not released."
+    },
+    {
+     "type": "assumption",
+     "text": "Small robotics shops will pay a solo builder for an NCM R0.1 manipulation simulation check after a task test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Ensure step this quarter by proving NCM R0.1 on one small robotics shop task in LIBERO simulation."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Maqia published NCM R0.1 robot manipulation policy weights and code under Apache 2.0, with a 63,977,394 parameter policy core.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NCM R0.1 model card"
+    },
+    {
+     "claim": "The card reports author run results of 96.2 percent on LIBERO across 2,000 episodes and 68.9 percent after the change on LIBERO-MAX across all 8,000 pairs, with no official leaderboard entry.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NCM R0.1 model card results table"
+    },
+    {
+     "claim": "The card says training code and training data are not released.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NCM R0.1 model card"
+    },
+    {
+     "claim": "Small robotics shops will pay a solo builder for an NCM R0.1 manipulation simulation check after a task test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Ensure step this quarter by proving NCM R0.1 on one small robotics shop task in LIBERO simulation.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NCM R0.1 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [
     {
      "label": "Join the OSAIDefense forum",
@@ -5002,7 +5101,7 @@
    "title": "Build one small open agentic website and submit it by January 11 for a $5,000 first prize",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "Cognizant sponsors the Open Agentic Web Challenge and submissions close January 11, 2027. First prize pays $5,000 cash plus $1,500 in credits, second pays $3,000 cash, and third pays $2,000 cash. You build one small working open agentic website with standard open web tools. Your site carries a public JSON agent network description, a browser runtime, and an interface people can use. You publish your code under a standard open license such as Apache 2.0. You use a fully open 7/7 model such as Apertus 8B, so anyone can check and rebuild your work. You submit the public site, screenshots, and a demo video under two minutes on the challenge page. Apertus 8B is cheap to host and weaker at multi step tool use, so you keep each task small.",
+   "why": "Cognizant sponsors the Open Agentic Web Challenge and submissions close January 11, 2027. First prize pays $5,000 cash plus $1,500 in credits, second pays $3,000 cash, and third pays $2,000 cash. You build one small working open agentic website with standard open web tools. Your site carries a public JSON agent network description, a browser runtime, and an interface people can use. You publish your code under a standard open license such as Apache 2.0. You use a fully open 7/7 model such as Apertus 8B, so anyone can check and rebuild your work. You submit the public site, screenshots, and a demo video under two minutes on the challenge page. Apertus 8B is cheap to host and weaker at multi step tool use, so you keep each task small. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
    "url": "https://cognizant-agenticweb.devpost.com/",
    "evidence": {
     "primary": true,
@@ -5116,7 +5215,7 @@
    "openness": "open source",
    "money": {
     "kind": "cash",
-    "amount_usd": 5000
+    "amount_usd": 2000
    }
   },
   {
@@ -5220,7 +5319,7 @@
    "title": "Build a PubMed search tool with a fully open model by January 15 for the $100,000 NIH SPARK first prize",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "The National Institutes of Health will pay a $250,000 prize pool across two PubMed and PubMed Central search tasks. Each task pays $100,000 for first place and $25,000 for second place. Code upload closes on January 15, 2027, and submissions close on January 31, 2027. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 7B or Apertus 8B. You pick embedding and reranking models at 7/7 where you can, and you state each score plainly in the entry, so every model in your tool stays checkable. Your 7/7 model also gives you downloadable weights, so your entry fits the open weights rule and keeps the rebuild right. Retrieval quality and citation accuracy decide this prize, so you test cited answers before you tune the model. You post your open entry where biomedical builders gather after you submit. Individual prize winners must be United States citizens or permanent residents and at least 18 years old.",
+   "why": "The National Institutes of Health will pay a $250,000 prize pool across two PubMed and PubMed Central search tasks. Each task pays $100,000 for first place and $25,000 for second place. Code upload closes on January 15, 2027, and submissions close on January 31, 2027. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 7B or Apertus 8B. You pick embedding and reranking models at 7/7 where you can, and you state each score plainly in the entry, so every model in your tool stays checkable. Your 7/7 model also gives you downloadable weights, so your entry fits the open weights rule and keeps the rebuild right. Retrieval quality and citation accuracy decide this prize, so you test cited answers before you tune the model. You post your open entry where biomedical builders gather after you submit. Individual prize winners must be United States citizens or permanent residents and at least 18 years old. The money total counts the $25,000 second place tier, not the $100,000 first prize ceiling.",
    "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-pubmedpmc-challenge",
    "evidence": {
     "primary": true,
@@ -5349,7 +5448,7 @@
    "openness": "both",
    "money": {
     "kind": "cash",
-    "amount_usd": 100000
+    "amount_usd": 25000
    }
   },
   {
@@ -11702,7 +11801,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "ContextCon, presented by Yugabyte on HackerEarth, pays a $10,000 prize pool: $4,000 grand prize, $2,500 runner-up, $1,500 second runner-up, and $1,000 each for best use of shared memory and people's choice. Submissions close January 17, 2027 at 11:59 PM PT. You build solo or in a team of up to four, free to enter, from anywhere. Every project uses Meko as its context layer and pairs it with any model and any MCP client, so you can run an open model. You submit a public or open-source GitHub repository with setup instructions and a demo video under 5 minutes. You put an open source license on your repository so anyone can reuse your work after judging. You build the agent on one named fully open model only, and you publish the fine-tune or adapter weights and the recipe with the repo.",
+   "why": "ContextCon, presented by Yugabyte on HackerEarth, pays a $10,000 prize pool: $4,000 grand prize, $2,500 runner-up, $1,500 second runner-up, and $1,000 each for best use of shared memory and people's choice. Submissions close January 17, 2027 at 11:59 PM PT. You build solo or in a team of up to four, free to enter, from anywhere. Every project uses Meko as its context layer and pairs it with any model and any MCP client, so you can run an open model. You submit a public or open-source GitHub repository with setup instructions and a demo video under 5 minutes. You put an open source license on your repository so anyone can reuse your work after judging. You build the agent on one named fully open model only, and you publish the fine-tune or adapter weights and the recipe with the repo. The money total counts the $1,000 best use and people's choice tier, not the $4,000 grand prize ceiling.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $4,000 ContextCon grand prize with one submitted agent by January 17.",
    "confidence": "high, based on the ContextCon page on HackerEarth for the prize pool, the January 17 deadline, the team size, the Meko rule, and the public repository requirement",
    "impacts": {
@@ -11804,7 +11903,7 @@
    ],
    "money": {
     "kind": "cash",
-    "amount_usd": 4000
+    "amount_usd": 1000
    }
   },
   {
@@ -14478,9 +14577,9 @@
    "openness": "open weights",
    "money": {
     "kind": "cash",
-    "amount_usd": 5000
+    "amount_usd": 2000
    },
-   "why": "Mozilla Data Collective runs Speaking Fast and Slow, a competition to transform natural paced English speech into slower learner friendly speech while preserving the speaker voice. Each submitted clip runs about 1.7 times as long as the original. Prizes are $5,000 for first, $3,000 for second, and $2,000 for third, and the competition ends January 19, 2027 at 11:59 p.m. UTC. Prize rules require pretrained model weights that are freely and publicly available to all participants, models that run locally, and no third party hosted model APIs. External data you use must be publishable on Mozilla Data Collective by the end. Winners are chosen by listening, after a leaderboard ranks speaker similarity and naturalness. You build the system on open weights you run yourself, and the same local system can later serve language teachers who adapt real recordings.",
+   "why": "Mozilla Data Collective runs Speaking Fast and Slow, a competition to transform natural paced English speech into slower learner friendly speech while preserving the speaker voice. Each submitted clip runs about 1.7 times as long as the original. Prizes are $5,000 for first, $3,000 for second, and $2,000 for third, and the competition ends January 19, 2027 at 11:59 p.m. UTC. Prize rules require pretrained model weights that are freely and publicly available to all participants, models that run locally, and no third party hosted model APIs. External data you use must be publishable on Mozilla Data Collective by the end. Winners are chosen by listening, after a leaderboard ranks speaker similarity and naturalness. You build the system on open weights you run yourself, and the same local system can later serve language teachers who adapt real recordings. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 Mozilla Data Collective first prize with one submitted system by January 19, 2027.",
    "confidence": "medium, based on the Mozilla Data Collective competition page for the prizes, the January 19, 2027 deadline, and the local open weights rules, with your build still untested",
    "impacts": {
@@ -18380,9 +18479,9 @@
    "openness": "open source",
    "money": {
     "kind": "cash",
-    "amount_usd": 5000
+    "amount_usd": 2000
    },
-   "why": "AMD and Zindi run a challenge where you predict contact risk from simulated robot sensor data. The prize pool is $10,000 cash: $5,000 for first place, $3,000 for second, and $2,000 for third. The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone. Prize eligibility also requires the free ROCm Certified Associate certification, AMD hardware or software such as ROCm in your solution, and registration on Zindi. AMD lists Phase One through February 14, 2027, and the same page says Phase 1 submissions close January 31, 2027, so you submit by January 31 to be safe. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable safety work in a separate open project. Eligible participants can also apply for $100 in AMD Developer Cloud credits, which is credits, not cash. You build on one fully open pretrained model, and you publish your weights and recipe in the separate open project.",
+   "why": "AMD and Zindi run a challenge where you predict contact risk from simulated robot sensor data. The prize pool is $10,000 cash: $5,000 for first place, $3,000 for second, and $2,000 for third. The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone. Prize eligibility also requires the free ROCm Certified Associate certification, AMD hardware or software such as ROCm in your solution, and registration on Zindi. AMD lists Phase One through February 14, 2027, and the same page says Phase 1 submissions close January 31, 2027, so you submit by January 31 to be safe. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable safety work in a separate open project. Eligible participants can also apply for $100 in AMD Developer Cloud credits, which is credits, not cash. You build on one fully open pretrained model, and you publish your weights and recipe in the separate open project. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted model by January 31.",
    "confidence": "high, based on the AMD challenge page for prizes, dates, and eligibility and the Zindi rules for open source tools and copyright assignment",
    "impacts": {
@@ -25000,7 +25099,7 @@
    "featured": false,
    "money": {
     "kind": "cash",
-    "amount_usd": 400
+    "amount_usd": 300
    }
   },
   {
@@ -25207,7 +25306,7 @@
    "date": "2026-12-18",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The MIT Gabrieli Lab, the MIT Senseable Intelligence Group, and the Florida Center for Reading Research sponsor Where the Wild Features Are. You train a model on kindergarten literacy screening scores and audio recordings, and your model predicts end of year reading scores. Phase 1 model submissions close January 19, 2027. The top 15 teams on the private leaderboard enter Phase 2, and judges pick the winners from write-ups due February 8, 2027. First place pays $20,000 from a $50,000 prize pool. Prize winners must release their solution under the MIT License. The rules bar uploading competition data to ChatGPT, Claude, or Gemini, and the rules allow open source model weights you load in an environment you can wipe. You enroll on the competition page, download the data, and submit predictions there. Teams can have up to 5 members.",
+   "why": "The MIT Gabrieli Lab, the MIT Senseable Intelligence Group, and the Florida Center for Reading Research sponsor Where the Wild Features Are. You train a model on kindergarten literacy screening scores and audio recordings, and your model predicts end of year reading scores. Phase 1 model submissions close January 19, 2027. The top 15 teams on the private leaderboard enter Phase 2, and judges pick the winners from write-ups due February 8, 2027. Prizes pay $20,000 for first place, $15,000 for second, $10,000 for third, and $5,000 for fourth, from a $50,000 prize pool. Prize winners must release their solution under the MIT License. The rules bar uploading competition data to ChatGPT, Claude, or Gemini, and the rules allow open source model weights you load in an environment you can wipe. You enroll on the competition page, download the data, and submit predictions there. Teams can have up to 5 members. The money total counts the $5,000 fourth place tier, not the $20,000 first prize ceiling.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step and take a prize place by January 19, because judges rank the top 15 write-ups.",
    "confidence": "medium, based on the competition page for the prizes, the deadlines, and the MIT release rule, with your model quality against other teams untested",
    "impacts": {
@@ -25247,7 +25346,7 @@
    "claims": [
     {
      "type": "fact",
-     "text": "Phase 1 submissions close January 19, 2027, first place pays $20,000 from a $50,000 pool, and prize winners must release their solution under the MIT License."
+     "text": "Phase 1 submissions close January 19, 2027, prizes pay $20,000, $15,000, $10,000, and $5,000 for first through fourth place from a $50,000 pool, and prize winners must release their solution under the MIT License."
     },
     {
      "type": "fact",
@@ -25264,7 +25363,7 @@
    ],
    "grades": [
     {
-     "claim": "Phase 1 submissions close January 19, 2027, first place pays $20,000 from a $50,000 pool, and prize winners must release their solution under the MIT License.",
+     "claim": "Phase 1 submissions close January 19, 2027, prizes pay $20,000, $15,000, $10,000, and $5,000 for first through fourth place from a $50,000 pool, and prize winners must release their solution under the MIT License.",
      "source": "A",
      "information": "2",
      "source_name": "competition page"
@@ -25291,7 +25390,7 @@
    "featured": false,
    "money": {
     "kind": "cash",
-    "amount_usd": 20000
+    "amount_usd": 5000
    }
   },
   {
