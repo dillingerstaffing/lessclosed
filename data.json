@@ -447,6 +447,414 @@
  "opportunities": [
   {
    "date": "2026-12-24",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {
+    "Your Missouri lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. Missouri SB 614 and HB 539 can treat publishing open weights as deployment with frontier reporting and audit duties. Please exempt open source and open weight releases, so people who give models away for anyone to inspect are not regulated like closed frontier labs. Thank you."
+   },
+   "featured": false,
+   "title": "Ask Missouri lawmakers to exempt open weight releases from SB 614 and HB 539 before the 2027 session",
+   "decision": "Ensure",
+   "openness": "both",
+   "question_type": "warning",
+   "review": "Not yet reviewed",
+   "why": "Missouri HB 539, introduced December 14, 2026, creates the Transparency in Frontier Artificial Intelligence Act, and SB 614 was introduced December 21, 2026 for the 2027 session. The template follows the California and New York frontier laws, and the deploy definition covers making a model available to a third party for use, modification, or copying, so publishing open weights can count as deployment with transparency and audit duties attached. No open source or open weights exemption appears in the bill summaries. You act through OSAIDefense and ask Missouri lawmakers to exempt open weight releases before the 2027 session takes the bills up. OSAIDefense lists both bills on its Missouri tracker page and has not hand-reviewed Missouri yet, so you read the tracker there first.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step this month by contacting Missouri lawmakers through the OSAIDefense tracker.",
+   "confidence": "medium, based on the HB 539 bill page and the OSAIDefense Missouri tracker listing",
+   "impacts": {
+    "Financial": "You help keep open weight releases outside audit and reporting costs built for frontier labs. You spend one short message now instead of legal costs later.",
+    "Social": "You build bonding ties with builders who publish weights for anyone. You join the voices Missouri lawmakers hear before the 2027 session.",
+    "Health": "You make one planned contact and keep your evening. You avoid a rushed scramble if the bills move in session.",
+    "Moral": "You defend distributing open source AI without a frontier compliance trap. You keep faith with people who give models away."
+   },
+   "sourced_from": "Missouri HB 539 bill page and OSAIDefense Missouri tracker",
+   "evidence": {
+    "primary": true,
+    "url": "https://house.mo.gov/BillContent.aspx?bill=HB539&year=2027&code=R&style=new",
+    "label": "Missouri HB 539 bill page"
+   },
+   "url": "https://osaidefense.org/policy-tracker/state/mo/",
+   "hypotheses": [
+    "Lawmakers add an open release exemption, and publishing open weights stays outside frontier duties in Missouri.",
+    "The bills pass as written, and large developers delay or skip open weight releases that Missouri can reach."
+   ],
+   "diagnostic_evidence": "An amendment exempting open weight releases supports the first hypothesis. A developer pausing a release and citing Missouri duties supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models someone could download in Missouri.",
+     "test": "You name one open model you depend on before you contact lawmakers.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "SB 614 or HB 539 gets a committee hearing",
+    "An amendment exempts open weight releases",
+    "OSAIDefense hand-reviews the Missouri bills"
+   ],
+   "reroute_if": "An open release exemption lands: move to Share and send the amended text to other builders. The bills pass as written: stay Ensure and act through the OSAIDefense tracker. The bills die in committee: move to Ignore and stop tracking them.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Missouri HB 539 creates the Transparency in Frontier Artificial Intelligence Act and was introduced December 14, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "Missouri SB 614 was introduced December 21, 2026 and is listed on the OSAIDefense Missouri tracker page."
+    },
+    {
+     "type": "fact",
+     "text": "No open source or open weights exemption appears in the SB 614 and HB 539 bill summaries."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models someone could download in Missouri."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step this month by contacting Missouri lawmakers through the OSAIDefense tracker."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Missouri HB 539 creates the Transparency in Frontier Artificial Intelligence Act and was introduced December 14, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Missouri HB 539 bill page"
+    },
+    {
+     "claim": "Missouri SB 614 was introduced December 21, 2026 and is listed on the OSAIDefense Missouri tracker page.",
+     "source": "B",
+     "information": "2",
+     "source_name": "OSAIDefense Missouri tracker feed"
+    },
+    {
+     "claim": "No open source or open weights exemption appears in the SB 614 and HB 539 bill summaries.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Missouri bill summaries as listed on the OSAIDefense tracker"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models someone could download in Missouri.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step this month by contacting Missouri lawmakers through the OSAIDefense tracker.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the bill pages and tracker listing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Mirror MELD and PatientGen before the Interoperability Institute closes on December 31, then evaluate one open model on synthetic patient records",
+   "decision": "Ensure",
+   "openness": "open source",
+   "question_type": "warning",
+   "why": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 as open source healthcare data tools for training, fine-tuning, and evaluating AI models on realistic synthetic patient histories with no real patient records. MELD and PatientGen are available through Hugging Face and GitHub under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0, plus dataset cards, version histories, and persistent identifiers. The institute will conclude operations on December 31, 2026, so you download and mirror the collection this week while the maker still answers questions. You then run one open model you already use against the synthetic records and you publish the result with the dataset version named. You sell nothing into clinical care from this card. You keep a privacy-safe test bed alive after its maker shuts down.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31.",
+   "confidence": "high, based on the Interoperability Institute release announcement",
+   "impacts": {
+    "Financial": "You save the cost of building synthetic patient histories yourself before you test an open model. You keep a free test bed you can reuse on the next client pilot.",
+    "Social": "You give other builders a mirror and a named evaluation they can repeat. You build bridging ties with health data builders who lose their host on December 31.",
+    "Health": "You finish one download and one evaluation run in a single sitting. You avoid a rushed scramble after the institute closes.",
+    "Moral": "You preserve open training and evaluation data a small builder can inspect. You defend testing open models on synthetic records instead of real patient records."
+   },
+   "sourced_from": "Interoperability Institute release announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://interoperabilityinstitute.org/interoperability-institute-releases-meld-and-patientgen-to-advance-open-source-healthcare-ai-innovation/",
+    "label": "MELD and PatientGen release announcement"
+   },
+   "url": "https://interoperabilityinstitute.org/interoperability-institute-releases-meld-and-patientgen-to-advance-open-source-healthcare-ai-innovation/",
+   "hypotheses": [
+    "Builders mirror MELD and PatientGen and the synthetic test bed stays usable after December 31.",
+    "The collection scatters when the institute closes and later builders cannot find a complete copy."
+   ],
+   "diagnostic_evidence": "A public mirror with dataset cards and versions intact supports the first hypothesis. Dead links and missing dataset versions in January support the second.",
+   "assumptions": [
+    {
+     "text": "You use or evaluate an open model where synthetic patient histories give you a privacy-safe test you cannot run on real records.",
+     "test": "Name one open model and one synthetic history task before you download the collection.",
+     "review_date": "2026-12-31"
+    }
+   ],
+   "indicators": [
+    "The institute posts a final archive location",
+    "A public mirror keeps dataset cards and versions intact",
+    "A builder publishes an evaluation naming the dataset version"
+   ],
+   "reroute_if": "A durable public archive lands: move to Share and send the archive link to other builders. The collection scatters: stay Ensure and keep your mirror public. The datasets are withdrawn: move to Ignore and stop tracking them.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 for training, fine-tuning, and evaluating AI models on synthetic patient histories."
+    },
+    {
+     "type": "fact",
+     "text": "MELD and PatientGen are under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0."
+    },
+    {
+     "type": "fact",
+     "text": "The Interoperability Institute will conclude operations on December 31, 2026."
+    },
+    {
+     "type": "assumption",
+     "text": "You use or evaluate an open model where synthetic patient histories give you a privacy-safe test you cannot run on real records."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 for training, fine-tuning, and evaluating AI models on synthetic patient histories.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Interoperability Institute release announcement"
+    },
+    {
+     "claim": "MELD and PatientGen are under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Interoperability Institute release announcement"
+    },
+    {
+     "claim": "The Interoperability Institute will conclude operations on December 31, 2026.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Interoperability Institute release announcement"
+    },
+    {
+     "claim": "You use or evaluate an open model where synthetic patient histories give you a privacy-safe test you cannot run on real records.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the release announcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Sell offline Japanese transcription in the browser with chibi-asr, a 30 MB model that never sends audio to a server",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "simulacra-inc published chibi-asr, a 27.7M parameter Japanese speech recognizer that writes kana reading and display text while the speaker talks. The browser int8 file is 30.0 MB and the int4 file is 18.0 MB, and the weights and code are under Apache 2.0. The card reports 12.1 percent mean character error rate on asr-ja-bench v1.1, so you sell checked drafts and live captions, not legal transcripts. Your customer type is a Japanese language school, tutoring app maker, or small office that cannot send voice recordings to a server. You embed the browser runtime in the client page, you show text while the speaker talks, and you charge one fixed pilot price. This is open weights, a subset of open source, not fully open source, because part of the training data is used under Japanese copyright law and is not redistributed, so you cannot rebuild it from released data alone.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying browser transcription pilot on chibi-asr.",
+   "confidence": "medium, based on the chibi-asr model card and its benchmark table",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one browser transcription pilot with checked draft output. You earn more when the client adds a second classroom or office page.",
+    "Social": "You give language schools and tutoring makers captions that stay on the learner device. You build bridging ties with makers who serve Japanese learners.",
+    "Health": "You test the whole pilot in one browser tab on hardware you own. You keep your week free of server bills and audio upload plumbing.",
+    "Moral": "You tell the client the error rate before the client pays. You defend private speech tools a learner can run without sending a voice away."
+   },
+   "sourced_from": "chibi-asr model card, simulacra-inc",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/simulacra-inc/chibi-asr",
+    "label": "chibi-asr model card"
+   },
+   "url": "https://huggingface.co/simulacra-inc/chibi-asr",
+   "hypotheses": [
+    "One language school or tutoring maker pays for a browser transcription pilot and keeps chibi-asr in the page.",
+    "The character error rate on real classroom audio ends the sale at the demo."
+   ],
+   "diagnostic_evidence": "A pilot on the client own lesson audio with usable checked drafts supports the first hypothesis. Repeated errors on core lesson words support the second.",
+   "assumptions": [
+    {
+     "text": "Japanese language schools, tutoring app makers, and small offices will pay a solo builder for browser transcription that never sends audio to a server.",
+     "test": "Pitch five schools or tutoring makers with a demo on their own lesson audio and a fixed pilot price, and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "chibi-asr ships a new checkpoint or runtime release",
+    "A client lesson demo produces usable checked drafts",
+    "A school asks for a second classroom page"
+   ],
+   "reroute_if": "Client audio demos keep failing on core words: move to Ensure and retest on the next checkpoint. A client pays and ships it: stay Exploit and sell the next pilot.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "simulacra-inc published chibi-asr as a 27.7M parameter Japanese recognizer with a 30.0 MB browser int8 file and an 18.0 MB int4 file."
+    },
+    {
+     "type": "fact",
+     "text": "The chibi-asr weights and code are under Apache 2.0, and part of the training data is not redistributed."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports 12.1 percent mean character error rate on asr-ja-bench v1.1."
+    },
+    {
+     "type": "assumption",
+     "text": "Japanese language schools, tutoring app makers, and small offices will pay a solo builder for browser transcription that never sends audio to a server."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying browser transcription pilot on chibi-asr."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "simulacra-inc published chibi-asr as a 27.7M parameter Japanese recognizer with a 30.0 MB browser int8 file and an 18.0 MB int4 file.",
+     "source": "A",
+     "information": "1",
+     "source_name": "chibi-asr model card"
+    },
+    {
+     "claim": "The chibi-asr weights and code are under Apache 2.0, and part of the training data is not redistributed.",
+     "source": "A",
+     "information": "1",
+     "source_name": "chibi-asr model card license and training data sections"
+    },
+    {
+     "claim": "The card reports 12.1 percent mean character error rate on asr-ja-bench v1.1.",
+     "source": "A",
+     "information": "2",
+     "source_name": "chibi-asr model card benchmark table"
+    },
+    {
+     "claim": "Japanese language schools, tutoring app makers, and small offices will pay a solo builder for browser transcription that never sends audio to a server.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying browser transcription pilot on chibi-asr.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the chibi-asr model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Sell one offline read-aloud install with Pokka Mini, a 162 MB voice in 15 languages that runs on a CPU",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "bgub published Pokka 1.0, a text to speech family with a 162 MB Pokka Mini bundle covering 15 languages and a 497 MB full bundle covering 25 languages, with 40 built-in studio voices and a Rust runtime for CPU, Metal, WebGPU, and browser WASM. The source code and model weights are released under Apache 2.0 to the extent of the rights held by the authors, and bundled voice presets carry attribution you keep in the product. The repo reports Pokka Mini at 39.7 times real time on a pure Rust CPU path, so one laptop install reads aloud with no cloud call and no per-character bill. Your customer type is a small app maker, accessibility feature owner, or local publisher who pays per character for cloud speech today or cannot send reader text out. You install Pokka Mini inside the client product, you pick a built-in voice, and you charge one fixed install price. You skip voice cloning unless the client gives written consent from the voice owner. This is open weights, a subset of open source, not fully open source, because the repo ships training code but does not state that a rebuildable training dataset is released.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on Pokka Mini.",
+   "confidence": "medium, based on the Pokka repository readme and license section",
+   "impacts": {
+    "Financial": "You earn $1,000 to $3,000 for one offline read-aloud install in a client app or site. You earn more when the client adds a second language from the same bundle.",
+    "Social": "You give small app makers and publishers a voice they can ship inside their own product. You build bridging ties with makers who want speech without a cloud bill.",
+    "Health": "You run the whole install on a CPU you already own. You keep your week free of GPU rental and hosted speech accounts.",
+    "Moral": "You keep voice preset attribution in the product and you clone no voice without consent. You defend honest use of open weights a reader can run."
+   },
+   "sourced_from": "Pokka repository, bgub",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/bgub/pokka",
+    "label": "Pokka repository"
+   },
+   "url": "https://github.com/bgub/pokka",
+   "hypotheses": [
+    "One small app maker or publisher pays for an offline read-aloud install and keeps Pokka Mini in the product.",
+    "The bundle size or voice quality ends the sale at the demo on the client device."
+   ],
+   "diagnostic_evidence": "A client text demo that reads cleanly on the client device supports the first hypothesis. Slow starts or misread core terms on that device support the second.",
+   "assumptions": [
+    {
+     "text": "Small app makers, accessibility feature owners, and local publishers will pay a solo builder for an offline voice install that ends per-character cloud speech bills.",
+     "test": "Pitch five makers with a demo on their own article or app text and a fixed install price, and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Pokka ships a new release or language pack",
+    "A client demo reads cleanly on a plain CPU",
+    "A maker asks for a second language in a second product"
+   ],
+   "reroute_if": "Client demos keep failing on size or quality: move to Ensure and retest on the next Pokka release. A client pays and ships it: stay Exploit and sell the next install.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "bgub published Pokka Mini as a 162 MB bundle covering 15 languages and a 497 MB full bundle covering 25 languages, with 40 built-in studio voices."
+    },
+    {
+     "type": "fact",
+     "text": "The Pokka source code and model weights are released under Apache 2.0 to the extent of the rights held by the authors."
+    },
+    {
+     "type": "fact",
+     "text": "The repo reports Pokka Mini at 39.7 times real time on a pure Rust CPU path."
+    },
+    {
+     "type": "assumption",
+     "text": "Small app makers, accessibility feature owners, and local publishers will pay a solo builder for an offline voice install that ends per-character cloud speech bills."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on Pokka Mini."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "bgub published Pokka Mini as a 162 MB bundle covering 15 languages and a 497 MB full bundle covering 25 languages, with 40 built-in studio voices.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Pokka repository readme"
+    },
+    {
+     "claim": "The Pokka source code and model weights are released under Apache 2.0 to the extent of the rights held by the authors.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Pokka repository license section"
+    },
+    {
+     "claim": "The repo reports Pokka Mini at 39.7 times real time on a pure Rust CPU path.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Pokka repository benchmarks"
+    },
+    {
+     "claim": "Small app makers, accessibility feature owners, and local publishers will pay a solo builder for an offline voice install that ends per-character cloud speech bills.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying offline read-aloud install on Pokka Mini.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Pokka repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {},
@@ -11754,7 +12162,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The Generalist Gaming Agent competition asks you to submit one notebook that plays 32 real-time browser games offline on a single GPU, with four practice games public and the rest hidden. Total prizes are $50,000, the final submission deadline is March 1, 2027, and Kaggle and Google DeepMind sponsor the competition. The rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use. You build the agent in the open, keep the code as a portfolio piece either way, and treat the prize as an option on top of the build, not expected income. You release the agent weights, training code, and training data alongside the notebook, so anyone can rerun and redistribute the model. The $50,000 is the whole prize pool, so this card counts no prize money until Kaggle names the split.",
+   "why": "The Generalist Gaming Agent competition asks you to submit one notebook that plays 32 real-time browser games offline on a single GPU, with four practice games public and the rest hidden. Total prizes are $50,000, the final submission deadline is March 1, 2027, and Kaggle and Google DeepMind sponsor the competition. The rules license your submission and its source code under an Open Source Initiative license that does not limit commercial use. You build the agent in the open, keep the code as a portfolio piece either way, and treat the prize as an option on top of the build, not expected income. You release the agent weights, training code, and training data alongside the notebook, so anyone can rerun and redistribute the model. The $50,000 is the whole prize pool, so this card counts no prize money until Kaggle names the split. The prize pool is not counted in the money totals until a typical award tier is named in a primary source.",
    "likelihood": "Very unlikely (about 10%) you win a share of the $50,000 Kaggle and Google DeepMind prize by March 1, because submitting a notebook is not winning.",
    "confidence": "medium, based on the Generalist Gaming Agents FAQ and the Kaggle rules for the prize total, the deadline, and the open source license term",
    "impacts": {
@@ -21247,7 +21655,7 @@
    "title": "Enter the AI-Tx Challenge by January 5 in an open weights tier for a share of $12,500 cash from Harvard",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Moral",
-   "why": "The AI-Tx Challenge asks your system to write actionability reports on treatment options for rare genetic diseases. Tier 1 requires open weights at or under 32B total parameters. Tier 2 requires open weights at or under 500B total parameters. Closed models sit outside those tiers, and the judges distinguish open from proprietary systems in evaluation. Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended and the split set after submissions arrive. Final submissions close January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone. You build your system on open weights you can download and run, so the work stays yours after the deadline. The $12,500 is the whole cash pool and Harvard sets the split after submissions, so this card counts no prize money today.",
+   "why": "The AI-Tx Challenge asks your system to write actionability reports on treatment options for rare genetic diseases. Tier 1 requires open weights at or under 32B total parameters. Tier 2 requires open weights at or under 500B total parameters. Closed models sit outside those tiers, and the judges distinguish open from proprietary systems in evaluation. Harvard University issues all prize payments from a $12,500 cash pool, with one cash prize per tier intended and the split set after submissions arrive. Final submissions close January 5, 2027 at 11:59 pm Anywhere on Earth, and individuals may enter alone. You build your system on open weights you can download and run, so the work stays yours after the deadline. The $12,500 is the whole cash pool and Harvard sets the split after submissions, so this card counts no prize money today. The prize pool is not counted in the money totals until a typical award tier is named in a primary source.",
    "url": "https://aitxchallenge.org/participate/",
    "evidence": {
     "primary": true,
