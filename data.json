@@ -446,6 +446,204 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one offline 12 language dictation install with Kirinki-Global to one indie iOS or Mac app maker",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Feanor Labs published Kirinki-Global, an Apache 2.0 fine-tune of Cohere Transcribe 2.0 Nano with 0.44 billion untied parameters, as a 135.1 MB Core ML archive for macOS and iOS plus Hugging Face weights. The maker reports 6.12 percent average FLEURS error across 12 languages, clean dictation at 9.10 percent WER with 93.3 percent of spoken fillers removed in the same pass, and 56.3 MiB peak Jetsam RAM inside an iOS keyboard extension. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. Your customer type is an indie iOS or Mac app maker with a notes, journaling, field report, or accessibility app who pays per minute cloud speech fees or cannot send voice to a server. You reach them through direct outreach and indie app maker communities. You sell one install of the Core ML bundle with verbatim and clean modes wired in, and you test it on the client devices in their languages first. You test a price of $1,500 to $4,000 for one integration pilot, against cloud transcription spend that grows with every user.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie iOS or Mac app maker for a Kirinki-Global offline dictation install.",
+   "confidence": "medium, based on the Kirinki-Global model card for size, license, languages, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one offline dictation install after it passes a check on the client devices. You keep the install fee when the client drops per minute cloud speech fees.",
+    "Social": "You build bridging ties with indie Apple app makers who ship voice features. You become the person who fits dictation inside a keyboard extension memory ceiling.",
+    "Health": "You keep voice recordings on the client device during every dictation session. You run device checks in planned batches and keep your week free of cloud outages.",
+    "Moral": "You run Apache 2.0 weights the client can keep and redistribute. You name the open weights limit plainly and show the maker reported scores as maker reported."
+   },
+   "sourced_from": "Kirinki-Global model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/mgrev/Kirinki-Global",
+    "label": "Kirinki-Global model card"
+   },
+   "url": "https://huggingface.co/mgrev/Kirinki-Global",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One indie app maker pays for a Kirinki-Global install after dictation passes checks on their devices in their languages.",
+    "Device memory, language errors, or App Store review friction eat the savings, and no app maker pays you."
+   ],
+   "diagnostic_evidence": "A paid install after device checks in two languages supports the first hypothesis. Install rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie iOS or Mac app maker who pays cloud speech fees or cannot send voice to a server and wants offline dictation.",
+     "test": "Offer one Kirinki-Global offline dictation pilot to five indie iOS or Mac app makers and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your install transcribes clean dictation on a client device in two languages",
+    "One app maker pays for an install",
+    "Feanor Labs publishes training code"
+   ],
+   "reroute_if": "Your install passes device checks and one app maker pays: stay Exploit and sell installs. Errors eat the savings or no app maker pays: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Kirinki-Global is an Apache 2.0 fine-tune with 0.44 billion untied parameters, shipped as a 135.1 MB Core ML archive for macOS and iOS and as Hugging Face weights."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 6.12 percent average FLEURS WER or CER across 12 languages and 9.10 percent clean dictation WER with 93.3 percent of spoken fillers removed in one pass."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 56.3 MiB peak Jetsam RAM inside an iOS keyboard extension, under the roughly 120 MiB ceiling the card names."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie iOS or Mac app maker who pays cloud speech fees or cannot send voice to a server and wants offline dictation."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie iOS or Mac app maker for a Kirinki-Global offline dictation install."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Kirinki-Global is an Apache 2.0 fine-tune with 0.44 billion untied parameters, shipped as a 135.1 MB Core ML archive for macOS and iOS and as Hugging Face weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Kirinki-Global model card"
+    },
+    {
+     "claim": "The maker reports 6.12 percent average FLEURS WER or CER across 12 languages and 9.10 percent clean dictation WER with 93.3 percent of spoken fillers removed in one pass.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Kirinki-Global model card, scores measured by the maker"
+    },
+    {
+     "claim": "The maker reports 56.3 MiB peak Jetsam RAM inside an iOS keyboard extension, under the roughly 120 MiB ceiling the card names.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Kirinki-Global model card, device figures measured by the maker"
+    },
+    {
+     "claim": "You can reach one indie iOS or Mac app maker who pays cloud speech fees or cannot send voice to a server and wants offline dictation.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie iOS or Mac app maker for a Kirinki-Global offline dictation install.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Kirinki-Global model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one private Lean 4 lemma search setup with hawk-embed-lean4-32m-v2 to one small formal verification team",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "hawktalktech published hawk-embed-lean4-32m-v2, a 32 million parameter Lean 4 and Mathlib premise retriever under Apache 2.0, fine-tuned from the MIT licensed ettin-encoder-32m and shipped as a 61.34 MiB FP16 ONNX file that runs on CPU. The author reports 0.3137 MRR at 10 standalone on the LeanDojo4 novel premises test against 0.1954 for bge-small, and states plainly that ReProver ByT5-small remains the ceiling on one benchmark. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training data alone. You wrap queries and premises in the goal first format at 512 tokens, because the card warns raw queries degrade accuracy. Your customer type is a small formal verification consultancy or Lean research group with a private lemma library whose provers lose time finding the right lemma by name or grep. You reach them through the Lean community and direct outreach to verification shops. You sell one private setup that indexes their Lean codebase on their own CPU machine, and you check it against lemmas their provers already know first. You test a price of $500 to $1,500 for one pilot.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small formal verification team for a private hawk-embed-lean4-32m-v2 lemma search setup.",
+   "confidence": "low, based on the hawk-embed-lean4-32m-v2 model card for size, license, and author reported scores, with client demand untested and no downloads at publication",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one private lemma search pilot after it passes a check on known lemmas. You earn support fees when the team keeps the local index current.",
+    "Social": "You build bridging ties with Lean provers and verification shops. You become the person who makes a private lemma library searchable on their own machine.",
+    "Health": "You run the index on a CPU machine in planned batches. You keep private proofs off cloud services and your week free of manual lemma hunting.",
+    "Moral": "You run Apache 2.0 weights the client can keep and redistribute. You name the open weights limit and the ReProver ceiling plainly before you sell."
+   },
+   "sourced_from": "hawk-embed-lean4-32m-v2 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/hawktalktech/hawk-embed-lean4-32m-v2",
+    "label": "hawk-embed-lean4-32m-v2 model card"
+   },
+   "url": "https://huggingface.co/hawktalktech/hawk-embed-lean4-32m-v2",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small verification team pays for private lemma search after hawk-embed-lean4-32m-v2 finds their known lemmas.",
+    "Retrieval misses or a tiny reachable market eat the value, and no team pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a check on known lemmas supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small formal verification consultancy or Lean research group with a private lemma library that wants local lemma search.",
+     "test": "Offer one private hawk-embed-lean4-32m-v2 lemma search pilot to five small verification teams and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your setup finds known lemmas in a client codebase",
+    "One verification team pays for a pilot",
+    "The author publishes training data"
+   ],
+   "reroute_if": "Your setup passes lemma checks and one team pays: stay Exploit and sell setups. Misses eat the value or no team pays: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "hawk-embed-lean4-32m-v2 is a 32 million parameter Lean 4 premise retriever under Apache 2.0, fine-tuned from the MIT licensed ettin-encoder-32m, shipped as a 61.34 MiB FP16 ONNX file for CPU use."
+    },
+    {
+     "type": "fact",
+     "text": "The author reports 0.3137 MRR at 10 standalone on the LeanDojo4 novel premises test against 0.1954 for bge-small, and states ReProver ByT5-small remains the ceiling on one benchmark."
+    },
+    {
+     "type": "fact",
+     "text": "The card requires goal first formatting at 512 tokens for queries and premises, and warns raw unwrapped queries degrade accuracy."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small formal verification consultancy or Lean research group with a private lemma library that wants local lemma search."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small formal verification team for a private hawk-embed-lean4-32m-v2 lemma search setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "hawk-embed-lean4-32m-v2 is a 32 million parameter Lean 4 premise retriever under Apache 2.0, fine-tuned from the MIT licensed ettin-encoder-32m, shipped as a 61.34 MiB FP16 ONNX file for CPU use.",
+     "source": "A",
+     "information": "2",
+     "source_name": "hawk-embed-lean4-32m-v2 model card"
+    },
+    {
+     "claim": "The author reports 0.3137 MRR at 10 standalone on the LeanDojo4 novel premises test against 0.1954 for bge-small, and states ReProver ByT5-small remains the ceiling on one benchmark.",
+     "source": "A",
+     "information": "2",
+     "source_name": "hawk-embed-lean4-32m-v2 model card, scores measured by the author"
+    },
+    {
+     "claim": "The card requires goal first formatting at 512 tokens for queries and premises, and warns raw unwrapped queries degrade accuracy.",
+     "source": "A",
+     "information": "2",
+     "source_name": "hawk-embed-lean4-32m-v2 model card"
+    },
+    {
+     "claim": "You can reach one small formal verification consultancy or Lean research group with a private lemma library that wants local lemma search.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small formal verification team for a private hawk-embed-lean4-32m-v2 lemma search setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the hawk-embed-lean4-32m-v2 model card"
+    }
+   ]
+  },
+  {
    "title": "Sell private five language invoice extraction with Villanova2-15B-A3B-VL to one small European firm",
    "decision": "Exploit",
    "date": "2026-12-24",
