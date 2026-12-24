@@ -452,6 +452,204 @@
    "links": [],
    "scripts": {},
    "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Train one custom wake word with LiveKit WakeWord 2 and sell the offline install to one indie voice device or kiosk maker",
+   "why": "LiveKit published WakeWord 2 on December 22, 2026, a wake word engine whose code, pretrained encoders, and model weights are Apache 2.0, so a model you train is yours to ship in a commercial product. You call it open weights, a subset of open source, not fully open source, because training speech is generated through LiveKit Inference from closed providers and encoder training data is not fully disclosed, so nobody can rebuild the encoders from released material. The maker reports 89 percent detection at 0.5 false alarms per hour on its own difficult test set of party scenes, 7,873 clips, and 24 hours of TV, music, and podcasts, against 49 percent for nanowakeword 3.0 and 46 percent for openWakeWord 0.6 in the same maker run. The maker itself notes benchmark speech also uses LiveKit Inference, which may favor its models, so you test on the client own room recordings before you promise anything. A trained standard model is about 7 MB and detects on the device in Python, Swift, JavaScript, Rust, or a browser with no network and no GPU, and a 451 KB micro model runs on ESP32-S3 and ESP32-P4. Training one phrase takes about 11 minutes on a data center GPU or 60 to 90 minutes on Apple Silicon and needs a LiveKit Cloud project with about $1.60 of Inference credits for generated speech, inside the $2.50 free Build plan credits, so training is not fully offline even though detection is. Version 1 models do not load in version 2 clients, and the engine is not a drop in replacement for the Home Assistant openWakeWord add on or ESPHome. Your customer type is an indie voice device, kiosk, robot, or smart home hardware maker who needs a branded wake phrase without a per device wake word license or cloud always listening. Their recurring pain is plain: false wakes stream audio users never meant to share and start conversations the maker pays for, and missed wakes get the product unplugged. You reach them through indie hardware and voice builder communities and Upwork, with no enterprise sales cycle. You test a price of $750 to $2,000 for one trained phrase, threshold tuning on client room audio, and install in their app or firmware, plus a fee per added phrase or language.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie voice device or kiosk maker for a custom wake word install tested on their own room recordings.",
+   "confidence": "medium, based on the LiveKit release post for license, size, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one trained wake phrase, threshold tuning, and install after a test on the client own room recordings wins the maker. You keep fees when the maker adds a phrase or language.",
+    "Social": "You build bridging ties with indie voice device and kiosk makers who need a branded phrase without a per device license. You become the person who proves false alarm rates on their own recordings before you quote.",
+    "Health": "You keep detection on the client device, so idle audio never streams to a server. You tune thresholds in planned hours and keep your week free of server emergencies.",
+    "Moral": "You give the maker Apache 2.0 weights it can keep, run, and inspect on its own hardware. You name the maker run benchmark and the generated training speech plainly before you quote."
+   },
+   "sourced_from": "LiveKit WakeWord 2 release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://livekit.com/blog/livekit-wakeword-2",
+    "label": "LiveKit WakeWord 2 release post"
+   },
+   "url": "https://github.com/livekit/livekit-wakeword",
+   "hypotheses": [
+    "One indie voice device or kiosk maker pays for a custom wake word install after a demo phrase beats their current engine on their own room recordings.",
+    "Real room audio, a non English phrase, or a free engine the maker already ships eats the value, and no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a client recording test supports the first hypothesis. False alarms the maker rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie voice device or kiosk maker who needs a branded wake phrase and will share room recordings for a test.",
+     "test": "Offer one custom phrase test on client recordings and one install to five indie voice device or kiosk makers and count paid installs, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your test phrase holds a false alarm rate the maker accepts on their own recordings",
+    "One indie voice device or kiosk maker pays for an install",
+    "LiveKit publishes encoder training data or a rebuild recipe"
+   ],
+   "reroute_if": "Your test wins and one maker pays: stay Exploit and sell installs. Makers reject the false alarm rate on real audio: move to Ignore until an independent score lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LiveKit published WakeWord 2 on December 22, 2026, with code, pretrained encoders, and model weights under Apache 2.0, so trained models may ship in commercial products."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 89 percent wake word detection at 0.5 false alarms per hour on its own difficult test set, against 49 percent for nanowakeword 3.0 and 46 percent for openWakeWord 0.6 in the same maker run, and the maker notes benchmark speech also uses LiveKit Inference, which may favor its models."
+    },
+    {
+     "type": "fact",
+     "text": "A trained standard model is about 7 MB and detects on the device with no network, a 451 KB micro model runs on ESP32-S3 and ESP32-P4, and training one phrase needs a LiveKit Cloud project with about $1.60 of Inference credits for generated speech."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie voice device or kiosk maker who needs a branded wake phrase and will share room recordings for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie voice device or kiosk maker for a custom wake word install tested on their own room recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LiveKit published WakeWord 2 on December 22, 2026, with code, pretrained encoders, and model weights under Apache 2.0, so trained models may ship in commercial products.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LiveKit WakeWord 2 release post"
+    },
+    {
+     "claim": "The maker reports 89 percent wake word detection at 0.5 false alarms per hour on its own difficult test set, against 49 percent for nanowakeword 3.0 and 46 percent for openWakeWord 0.6 in the same maker run, and the maker notes benchmark speech also uses LiveKit Inference, which may favor its models.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LiveKit WakeWord 2 release post"
+    },
+    {
+     "claim": "A trained standard model is about 7 MB and detects on the device with no network, a 451 KB micro model runs on ESP32-S3 and ESP32-P4, and training one phrase needs a LiveKit Cloud project with about $1.60 of Inference credits for generated speech.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LiveKit WakeWord 2 release post"
+    },
+    {
+     "claim": "You can reach one indie voice device or kiosk maker who needs a branded wake phrase and will share room recordings for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie voice device or kiosk maker for a custom wake word install tested on their own room recordings.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Test ZDTaichu5.1-4B in simulation first, then sell one private spatial reasoning check to a small robotics shop, human reviewed",
+   "why": "TaichuAI published ZDTaichu5.1-4B in December 2026, a 4B multimodal model pairing a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder, taking text, images, and video and returning reasoning, plans, and Python robot control code. You call it open weights, a subset of open source, not fully open source, because the best RoboDojo specialist weights are explicitly not open sourced and released trajectory datasets carry terms you must check before commercial training use. The license is split: code under Apache 2.0, weight use subject to upstream terms, Qwen3.5 under Apache 2.0 and the vision encoder under the NVIDIA Open Model License Agreement, so you read both before you sell anything and never claim a blanket Apache license for the whole package. The maker reports 71.06 mean across 14 vision and spatial benchmarks and 85.00 percent on LIBERO-PRO with VLA tools, while the released checkpoint reaches 25.28 completion and 17.62 percent success under direct control on RoboDojo. The higher RoboDojo specialist figure belongs to closed weights, so you never quote it for the open checkpoint, and every score is maker reported with no independent run found. Inference runs in BF16 on one server class GPU with vLLM Docker images supplied, and the model loads with trust_remote_code, so you review the code before you run it on client scenes. Your customer type is a small robotics integrator or research shop with a robot arm that cannot send camera feeds to a cloud model and needs to know whether a small local model can read a scene and draft a plan. Their recurring pain is plain: cloud dependence for scene understanding and no cheap way to evaluate embodied models on their own scenes. You reach them through robotics integrator communities and direct local outreach, with no enterprise sales cycle. You test a price of $1,500 to $3,500 for one private install on their GPU, scored on their own scene images and one simulation suite, human reviewed plans only, never unsupervised actuation.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small robotics shop for a ZDTaichu5.1-4B spatial reasoning check scored on their own scenes.",
+   "confidence": "low, based on the ZDTaichu5.1-4B model card for license split and maker reported scores, with client demand and safety review untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,500 for one private spatial reasoning check after a scored sample on the shop own scenes wins the shop. You keep fees when the shop adds a scene set or simulation suite.",
+    "Social": "You build bridging ties with small robotics shops that need local scene understanding without a cloud feed. You become the person who scores a model on their own scenes before you quote.",
+    "Health": "You keep camera feeds on the shop own GPU during every test and install. You review plans in planned hours and keep a human between model output and any robot motion.",
+    "Moral": "You give the shop weights it can keep and inspect under the upstream terms you name in the quote. You state the closed specialist and the maker run scores plainly before you quote."
+   },
+   "sourced_from": "ZDTaichu5.1-4B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/TaichuAI/ZDTaichu5.1-4B",
+    "label": "ZDTaichu5.1-4B model card"
+   },
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "hypotheses": [
+    "One small robotics shop pays for a spatial reasoning check after a scored sample on their own scenes shows the local model reads scenes well enough to draft useful plans.",
+    "The split license, weak direct control scores, or safety review eats the value, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid check after a scored sample on client scenes supports the first hypothesis. Plans the shop rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small robotics integrator or research shop that will share scene images for a scored sample and accept human reviewed plans only.",
+     "test": "Offer one scored sample on client scenes and one private check to five small robotics shops and count paid checks, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your scored sample holds up on client scene images",
+    "One small robotics shop pays for a check",
+    "The maker releases the specialist weights or a full rebuild recipe"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell checks. Shops reject the plans on real scenes: move to Ignore until a stronger open checkpoint lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "TaichuAI published ZDTaichu5.1-4B in December 2026, a 4B multimodal model pairing a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder, with weights, training pipelines, and four simulation harnesses released."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 71.06 mean across 14 vision and spatial benchmarks, 85.00 percent on LIBERO-PRO with VLA tools, and 25.28 completion with 17.62 percent success for the released checkpoint under direct control on RoboDojo, in maker runs with no independent check found."
+    },
+    {
+     "type": "fact",
+     "text": "Weight use is subject to upstream terms, Qwen3.5 under Apache 2.0 and the C-RADIOv4-H encoder under the NVIDIA Open Model License Agreement, and the stronger RoboDojo specialist weights are not open sourced."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small robotics integrator or research shop that will share scene images for a scored sample and accept human reviewed plans only."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small robotics shop for a ZDTaichu5.1-4B spatial reasoning check scored on their own scenes."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "TaichuAI published ZDTaichu5.1-4B in December 2026, a 4B multimodal model pairing a Qwen3.5-4B language decoder with a C-RADIOv4-H vision encoder, with weights, training pipelines, and four simulation harnesses released.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZDTaichu5.1-4B model card"
+    },
+    {
+     "claim": "The maker reports 71.06 mean across 14 vision and spatial benchmarks, 85.00 percent on LIBERO-PRO with VLA tools, and 25.28 completion with 17.62 percent success for the released checkpoint under direct control on RoboDojo, in maker runs with no independent check found.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ZDTaichu5.1-4B model card"
+    },
+    {
+     "claim": "Weight use is subject to upstream terms, Qwen3.5 under Apache 2.0 and the C-RADIOv4-H encoder under the NVIDIA Open Model License Agreement, and the stronger RoboDojo specialist weights are not open sourced.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ZDTaichu5.1-4B model card"
+    },
+    {
+     "claim": "You can reach one small robotics integrator or research shop that will share scene images for a scored sample and accept human reviewed plans only.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small robotics shop for a ZDTaichu5.1-4B spatial reasoning check scored on their own scenes.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
    "title": "Sell one private DevOps config drafting pilot with PrismDev-v2-4B to one small software shop, checked in CI before use",
    "decision": "Exploit",
    "openness": "open weights",
@@ -20654,7 +20852,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small software team with a trace log and one repeated task.",
    "confidence": "medium, based on the grad repository for license, recipes, and local training, with client demand still unproven",
    "impacts": {
-    "Financial": "You earn a fixed fee for one task model the client owns. You cut repeat frontier calls for that one job, and the saving carries your price. You test a price of $2,000 to $6,000 for one fixed fee task model.",
+    "Financial": "You earn a fixed fee for one task model the client owns. You cut repeat frontier calls for that one job, and the saving carries your price. You test a price of $800 to $2,000 for one fixed fee task model.",
     "Social": "You show the client a small model trained on their own traces. You build a bridging tie with teams who want models they own.",
     "Health": "You train in planned local runs with a cost cap set first. You keep your hours bounded by one task instead of an open ended platform build.",
     "Moral": "You create a model with open source tools and hand over the weights. You defend the right to create open source AI with shipped, owned work."
@@ -20878,7 +21076,7 @@
    "likelihood": "Likely (about 70%) you can complete the Share step this month by sending the Sunflower GGUF setup to one clinic, school, or aid group that owns a machine.",
    "confidence": "medium, based on the Sunbird GGUF model card for file sizes, license, and usage, with client demand still untested",
    "impacts": {
-    "Financial": "You earn a fixed fee for one offline translation setup and its test. You keep client documents on client hardware, and privacy carries the price.",
+    "Financial": "You give one clinic, school, or aid group an offline translation setup it runs on a machine it owns, at no fee from you. You keep the goodwill and the referral when the group shares the setup with a peer group.",
     "Social": "You show a clinic or school translation running on a machine they own. You build a bridging tie with teams who cannot use hosted services.",
     "Health": "You run one bounded translation test with human review before real use. You keep your hours set by the test scope instead of an always on service.",
     "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
@@ -22113,100 +22311,6 @@
   {
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
-   "links": [
-    {
-     "label": "Read the GRAIL launch announcement",
-     "url": "https://grail-robotics.ai/grail-launches-e1-million-genesis-open-call-for-robotics-data/"
-    }
-   ],
-   "question_type": "estimative",
-   "featured": false,
-   "scripts": {},
-   "title": "Send this GRAIL call to a robotics team in an eligible country by February 10: up to 100,000 euros to build open robot datasets and benchmarks",
-   "decision": "Share",
-   "openness": "both",
-   "why": "GRAIL, a Horizon Europe robotics project, runs its Genesis open call until February 10, 2027 at 17:00 Central European Time. GRAIL aims to fund at least ten projects, and each selected project can receive up to 100,000 euros at a 100 percent funding rate. Projects build robotics datasets, make data collection more accessible, or build tools that evaluate robot performance. Applicants may submit up to three applications on different topics, and one entity can receive up to 500,000 euros across the three GRAIL calls. Eligible applicants are legal entities established in an EU member state, Iceland, Norway, Canada, Israel, South Korea, New Zealand, Switzerland, or the United Kingdom. United States entities are not on the eligible list, so you send this call to a team that qualifies. The call page states no open licence mandate for results, so you ask the team to publish datasets and benchmarks under an open licence in the proposal. You send it only to a team that will release the dataset and benchmark so anyone can train and rebuild an open robot model from them.",
-   "likelihood": "Likely (about 70%) you can complete the Share step today by sending this call to one robotics team in an eligible country.",
-   "confidence": "high, based on the GRAIL Genesis call page for the amount, deadline, and topics, and the GRAIL launch page for eligible countries",
-   "impacts": {
-    "Financial": "You help a robotics team win up to 100,000 euros for dataset and benchmark work. You earn a referral a funded team remembers.",
-    "Social": "You connect a European robotics team to a funded call. You build bridging ties across the open robotics community.",
-    "Health": "You help robots learn household and care tasks from better data. You support tools that keep people safe at home.",
-    "Moral": "You push funded robotics data toward an open licence. You defend the right to create and distribute open AI building blocks."
-   },
-   "sourced_from": "GRAIL Genesis open call page",
-   "evidence": {
-    "primary": true,
-    "url": "https://grail-robotics.ai/open-call/genesis/",
-    "label": "GRAIL Genesis call page"
-   },
-   "url": "https://grail-robotics.ai/open-call/genesis/",
-   "hypotheses": [
-    "A team you send this call to applies by February 10, 2027 and wins funding for an open dataset or benchmark.",
-    "No team you know qualifies or applies, and the call closes without your referral."
-   ],
-   "diagnostic_evidence": "A submitted application from your referral supports the first hypothesis. Silence by February 10, 2027 supports the second.",
-   "assumptions": [
-    {
-     "text": "You know one robotics team in an eligible country that builds datasets or benchmarks.",
-     "test": "You name the team and send the call page before you count this step done.",
-     "review_date": "2027-02-01"
-    }
-   ],
-   "indicators": [
-    "Applications close on February 10, 2027 at 17:00 Central European Time",
-    "GRAIL names the selected Genesis projects",
-    "A selected project publishes its dataset under an open licence"
-   ],
-   "reroute_if": "Your referral wins funding: stay Share and send the published dataset to builders. No referral applies: move to Ignore for this call and watch the next GRAIL call.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The GRAIL Genesis call closes February 10, 2027 at 17:00 Central European Time, aims to fund at least ten projects, and pays up to 100,000 euros per project at a 100 percent funding rate for robotics datasets, data collection tools, and benchmarks."
-    },
-    {
-     "type": "fact",
-     "text": "Eligible applicants are legal entities established in an EU member state, Iceland, Norway, Canada, Israel, South Korea, New Zealand, Switzerland, or the United Kingdom, and the call page states no open licence mandate for results."
-    },
-    {
-     "type": "assumption",
-     "text": "You know one robotics team in an eligible country that builds datasets or benchmarks."
-    },
-    {
-     "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Share step today by sending this call to one robotics team in an eligible country."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The GRAIL Genesis call closes February 10, 2027 at 17:00 Central European Time, aims to fund at least ten projects, and pays up to 100,000 euros per project at a 100 percent funding rate for robotics datasets, data collection tools, and benchmarks.",
-     "source": "A",
-     "information": "2",
-     "source_name": "GRAIL Genesis call page"
-    },
-    {
-     "claim": "Eligible applicants are legal entities established in an EU member state, Iceland, Norway, Canada, Israel, South Korea, New Zealand, Switzerland, or the United Kingdom, and the call page states no open licence mandate for results.",
-     "source": "B",
-     "information": "2",
-     "source_name": "GRAIL launch announcement and Genesis call page"
-    },
-    {
-     "claim": "You know one robotics team in an eligible country that builds datasets or benchmarks.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Likely (about 70%) you can complete the Share step today by sending this call to one robotics team in an eligible country.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment from the cited source and the stated gates"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
    "featured": false,
    "scripts": {},
    "links": [],
@@ -22229,7 +22333,7 @@
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning a Preference Model fellowship place with one application to audit small open models in public.",
    "confidence": "medium, based on the Preference Model fellowship posting for pay, compute, location, and eligibility, with your fit untested",
    "impacts": {
-    "Financial": "You gain $15,400 a month for 12 weeks if Preference Model selects you. You fund open model audit work with a named payer.",
+    "Financial": "You gain $15,400 a month for 12 weeks if Preference Model selects you. You fund open model audit work with a named payer. The money total counts two months, $30,800, not the full 12 weeks.",
     "Social": "If Preference Model selects you, you work beside its research team in San Francisco. You build bridging ties with eval and alignment builders.",
     "Health": "If Preference Model selects you, you keep one paid project with weekly mentorship. You plan your weeks around one scope and keep your evenings for rest.",
     "Moral": "You publish audit results on open models anyone can rerun. You defend using and distributing open source AI with evidence, not slogans."
@@ -22308,7 +22412,7 @@
    "decision": "Exploit",
    "openness": "both",
    "why": "Hugging Face lets you apply for a community GPU grant from the Settings tab of your Space when you need help covering GPU hardware upgrade costs. Hugging Face states no dollar amount and no approval rate, so you count no money from this card. You build one public Space that runs a fully open model, you apply for the grant from that Space, and you keep the demo at a public address clients can test before they pay you for private setup.",
-   "url": "https://huggingface.co/docs/hub/spaces-overview",
+   "url": "https://huggingface.co/new-space",
    "evidence": {
     "primary": true,
     "url": "https://huggingface.co/docs/hub/spaces-overview",
@@ -25636,7 +25740,7 @@
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a share of the 30,000 euro prize pool, because solving tasks inside the simulation is not placing for a prize.",
    "confidence": "medium, based on the Zindi challenge rules and organizer clarification for the prize pool and the required model, with your agent score on unseen problems untested",
    "impacts": {
-    "Financial": "Zindi pays you a share of the 30,000 euro pool if your radio network agent wins a cash prize. You keep an agent built on the required open weights model that network teams can hire you to extend.",
+    "Financial": "Zindi pays you a share of the 20,000 euro cash prizes inside the 30,000 euro pool if your radio network agent wins a cash prize. You keep an agent built on the required open weights model that network teams can hire you to extend.",
     "Social": "You show radio network teams an agent running on an open weights model. You build bridging ties with teams that need private network optimization.",
     "Health": "You let the agent run simulation experiments instead of hand tuning network settings all night. You keep the work inside one clear simulation budget.",
     "Moral": "You build on the required open weights model with an open source stack. You prove an open model can make engineering decisions a closed model would hide."
@@ -27116,7 +27220,7 @@
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among small online shops and service businesses through local outreach and Upwork.",
    "confidence": "medium, based on the Cyclade-1 model card for the Apache 2.0 license, the CPU runtime, the latency, and the disclosed failed gates",
    "impacts": {
-    "Financial": "You sell private website checks to local agencies and small firms. You run them on a laptop you own and skip cloud screenshot bills.",
+    "Financial": "You sell private website checks to local agencies and small firms. You run them on a laptop you own and skip cloud screenshot bills. You test a price of $300 for setup plus $75 a month for scheduled checks.",
     "Social": "You build bridging ties with agencies stuck on no-API vendor portals. You show local automation work in public.",
     "Health": "You schedule checks and read short reports on your own time. You keep client screenshots local and your evenings bounded.",
     "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You show private local tools beat cloud surveillance of client sites."
@@ -27320,7 +27424,7 @@
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among online sellers and small inventory businesses through Upwork, Fiverr, and local seller outreach.",
    "confidence": "medium, based on the SAMTok-v2-2B model card for the Apache 2.0 license, the Qwen3.5 base, and the tokenizer requirement; the card states no memory floor",
    "impacts": {
-    "Financial": "You earn from private region labeling. You keep client photos off closed services.",
+    "Financial": "You earn from private region labeling. You keep client photos off closed services. You test a price of $150 to $400 per photo batch.",
     "Social": "You build bridging ties with sellers and inspectors. You show open weights tooling in public.",
     "Health": "You keep labeling batches on your schedule. You review masks instead of hand tracing.",
     "Moral": "You defend open weights people can inspect. You name the subset limit plainly."
@@ -27432,7 +27536,7 @@
    "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among privacy conscious professionals and small offices through local outreach and referrals.",
    "confidence": "medium, based on the Loyal 6GB model card for the size, the Apache 2.0 license, and the patched llama.cpp run path, with maker benchmark claims still to test on your work",
    "impacts": {
-    "Financial": "You sell local assistant setup and support to people who will not send their questions to a hosted model. You keep the fee and pay no per token bill.",
+    "Financial": "You sell local assistant setup and support to people who will not send their questions to a hosted model. You keep the fee and pay no per token bill. You test a price of $300 to $600 for setup.",
     "Social": "You build bridging ties with privacy minded households and small firms outside your usual circle. You show a 27B class assistant running on an ordinary laptop.",
     "Health": "You keep client questions on machines you control and skip hosted outage scrambles. You test at planned times and keep your nights calm.",
     "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You keep each client in control of their own machine and data."
@@ -27539,7 +27643,7 @@
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among consultants and small professional firms through Upwork and local professional outreach.",
    "confidence": "medium, based on the Hydra 1 Flash model card for the MIT weights, the size, and the independent Vals AI results it reports, with your own report quality still to test",
    "impacts": {
-    "Financial": "You sell checked research reports to firms that need sourced answers fast. You pay for GPU time only when a client question is running.",
+    "Financial": "You sell checked research reports to firms that need sourced answers fast. You pay for GPU time only when a client question is running. You test a price of $250 to $600 per checked report, with rented GPU time inside the quote after you time one report.",
     "Social": "You build bridging ties with law, finance, and consulting teams outside your usual circle. You show open weights matching closed research tools on their questions.",
     "Health": "You let agents do the long reading while you check the result at planned times. You skip all night manual research sprints.",
     "Moral": "You defend using and distributing open weights while naming the missing rebuild path plainly. You check every report yourself before a client relies on it."
@@ -27861,7 +27965,7 @@
    "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among small businesses, app makers, and phone system operators through local outreach and Upwork.",
    "confidence": "medium, based on the Linnet model card for size, license, runtime, and training data manifest, with your product fit untested",
    "impacts": {
-    "Financial": "You earn setup and support fees for voice that costs your client no per character fee. You sell one offline install instead of a metered voice bill.",
+    "Financial": "You earn setup and support fees for voice that costs your client no per character fee. You sell one offline install instead of a metered voice bill. You test a price of $250 to $750 for setup or $100 to $300 per prompt pack.",
     "Social": "You publish your CPU voice demo where embedded builders can copy it. You build bridging ties with kiosk, accessibility, and phone system makers.",
     "Health": "You keep spoken text on the device instead of sending it to a hosted voice service. You finish one bounded integration and keep your evenings for rest.",
     "Moral": "You defend open weights by shipping voice anyone can inspect and redistribute under Apache 2.0. You name the closed encoder limit before a client plans around it."
@@ -27969,7 +28073,7 @@
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small subscription and online shops through Upwork and local outreach.",
    "confidence": "medium, based on the NVIDIA Kumo-Labs TLP post for the OpenMDW-1.1 license and the classification limits, with accuracy on your client table untested",
    "impacts": {
-    "Financial": "You earn $500 to $2,000 for one private classification pilot, plus $200 to $500 a month when the shop keeps support. You charge a client for private classification on tables the client already owns. You skip a long feature engineering project and keep the margin.",
+    "Financial": "You earn $1,500 for one fixed private classification pilot on tables the client already owns. You skip a long feature engineering project and keep the margin, because client rows stay on site.",
     "Social": "You show operations teams a working demo on a public table. You build bridging ties with firms that guard their customer records.",
     "Health": "You keep clinic and insurer tables on the client machine. You protect patient records while you still give staff useful flags.",
     "Moral": "You give a small firm table prediction without an upload to a cloud vendor. You defend using and distributing open model work on the client terms."
@@ -28172,7 +28276,7 @@
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying client among small machine shops through local outreach with checked drafts and a verifier report.",
    "confidence": "low, based on the SpecCAD model card for the license, code, and checkpoint inventory, with author reported scores and no independent use yet",
    "impacts": {
-    "Financial": "You charge a machine shop for setup, checked first drafts, and revision rounds. You keep the model on your own GPU, so you pay no hosted model bill per draft.",
+    "Financial": "You charge a machine shop for setup, checked first drafts, and revision rounds. You keep the model on your own GPU, so you pay no hosted model bill per draft. You test a price of $500 per draft batch or $1,500 for a pilot.",
     "Social": "You show engineering teams a verifier report they can rerun themselves. You build a bridging tie with shops that trust checked work over raw output.",
     "Health": "You let the verifier catch clause errors before you review a draft. You spend your review time on the few clauses that still fail.",
     "Moral": "You sell CAD help built on code and weights anyone can inspect. You state the base model limit plainly instead of calling the stack fully open."
@@ -28282,11 +28386,11 @@
    "links": [],
    "question_type": "estimative",
    "title": "Run Mistral Clipstral on one GPU and sell private photo and video search",
-   "why": "Mistral released Clipstral on November 30, 2026. Clipstral is a 1.24B open weight model that embeds images, videos, and multilingual text of any length into one shared space. Mistral publishes the weights and inference code on Hugging Face under Apache 2.0. Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC. You install Clipstral next to a client media archive. The client searches the archive with a sentence, a photo, or a video clip, and the archive never leaves client control. You charge for setup, indexing, and support, never per query. No training data release is stated, so this is open weights, a subset of open source, not fully open source, and fully open models stay your default for rebuildable work. Your customer type is photographers, videographers, brokerages, and small firms with media archives. Their recurring pain is plain: staff lose time finding photos and clips by description. You reach them through local outreach and Upwork, with no enterprise sales cycle. You test a price of $2,500 for setup plus $200 a month for support, and you charge only after a paid pilot proves quality on their real work.",
+   "why": "Mistral released Clipstral on November 30, 2026. Clipstral is a 1.24B open weight model that embeds images, videos, and multilingual text of any length into one shared space. Mistral publishes the weights and inference code on Hugging Face under Apache 2.0. Clipstral runs on a single NVIDIA H100 or H200 GPU on premise or in a VPC. You install Clipstral next to a client media archive. The client searches the archive with a sentence, a photo, or a video clip, and the archive never leaves client control. You charge for setup, indexing, and support, never per query. No training data release is stated, so this is open weights, a subset of open source, not fully open source, and fully open models stay your default for rebuildable work. Your customer type is photographers, videographers, brokerages, and small firms with media archives. Their recurring pain is plain: staff lose time finding photos and clips by description. You reach them through local outreach and Upwork, with no enterprise sales cycle. Mistral tests the package on CPU in float32 and on NVIDIA GPU in bfloat16, and reserves a single H100 for indexing large collections, so a small archive indexes on hardware the client already owns. You test a price of $2,500 for setup plus $200 a month for support, and you charge only after a paid pilot proves quality on their real work.",
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among photographers, videographers, brokerages, and small firms with media archives through local outreach and Upwork.",
    "confidence": "high on license and deployment, based on the Mistral Clipstral release page, with client demand still unproven",
    "impacts": {
-    "Financial": "You earn a fixed fee for one private search setup and its support. The client keeps the archive on site, and privacy carries the price.",
+    "Financial": "You earn a fixed fee for one private search setup and its support. The client keeps the archive on site, and privacy carries the price. You test a price of $2,500 for setup plus $200 a month for support.",
     "Social": "You show a client photo and video search running beside their own archive. You build a bridging tie with teams who refuse hosted search over private media.",
     "Health": "You run one bounded indexing trial with a set archive size. You keep your hours set by the trial scope instead of an always on service.",
     "Moral": "You state the open weights limit plainly and keep fully open models as your default. You defend open source rights by never calling open weights fully open source."
@@ -28297,7 +28401,7 @@
     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
     "label": "Mistral Clipstral release page"
    },
-   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
    "hypotheses": [
     "A client with a media archive pays for a private Clipstral search trial and expands it.",
     "Clients keep hosted search, and you keep the demo as a portfolio piece."
@@ -28371,7 +28475,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client among small operations and customer service teams through Upwork and local outreach.",
    "confidence": "medium, based on the Apriel Agent Preview model card and technical report for the MIT terms, the 26B total and 4B active size, and the workflow focus",
    "impacts": {
-    "Financial": "You earn setup and supervision fees from one client who keeps files and tool calls on infrastructure you control.",
+    "Financial": "You earn setup and supervision fees from one client who keeps files and tool calls on infrastructure you control. You test a price of $2,500 for a scoped pilot with human approval.",
     "Social": "You build bridging ties with operations owners who need workflow help and show them an agent stack they can own.",
     "Health": "You let the agent carry repetitive case updates while you watch, and you keep your attention on judgment calls.",
     "Moral": "You defend distributing open models by shipping MIT weights in a paid service with honest 6/7 labeling."
@@ -28457,7 +28561,7 @@
    "title": "Index one paper and patent collection with SPECTER3-base and sell private literature search a research team owns",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "Ai2 released SPECTER3 in December 2026, four embedding models for scientific papers and patents, with training datasets, evaluation code, and results. SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, fine-tuned from an existing open embedder, so it is open weights with data and code for the fine-tuning stage, not a fully rebuildable open source model. The card licenses it under Apache 2.0 and also says it is intended for research and educational use under Ai2 Responsible Use Guidelines, so you read those guidelines before you charge a client. Ai2 scores base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation. You embed a client collection once on the client machine, add task instructions per query type, and hand over the index and weights so nothing leaves the building. Your customer type is small research teams, patent consultants, and R and D firms. Their recurring pain is plain: private paper and patent collections are slow to search and cannot go to public tools. You reach them through niche research communities and Upwork, with no enterprise sales cycle. You test a price of $750 to $2,500 for indexing and setup, and you charge only after a paid pilot proves quality on their real work.",
+   "why": "Ai2 released SPECTER3 in December 2026, four embedding models for scientific papers and patents, with training datasets, evaluation code, and results. SPECTER3-base is a 0.6B model in a 1.2 GB checkpoint, fine-tuned from an existing open embedder, so it is open weights with data and code for the fine-tuning stage, not a fully rebuildable open source model. The card licenses it under Apache 2.0 and also says it is intended for research and educational use under Ai2 Responsible Use Guidelines, so you read those guidelines before you charge a client. Ai2 scores base at 0.828 mean nDCG at 10 against 0.721 for SPECTER2 in its own evaluation. You embed a client collection once on the client machine, add task instructions per query type, and hand over the index and weights so nothing leaves the building. Your customer type is small research teams, patent consultants, and R and D firms. Their recurring pain is plain: private paper and patent collections are slow to search and cannot go to public tools. You reach them through niche research communities and Upwork, with no enterprise sales cycle. You read the Ai2 Responsible Use Guidelines the card points to and confirm they permit paid client work before you quote. You test a price of $750 to $2,500 for indexing and setup, and you charge only after a paid pilot proves quality on their real work.",
    "url": "https://huggingface.co/allenai/specter3-base",
    "evidence": {
     "primary": true,
@@ -28591,7 +28695,7 @@
    "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying client among Indian creators, training providers, and small businesses serving Hindi or Hinglish customers through Fiverr, Upwork, and Indian creator or business communities.",
    "confidence": "medium, based on the Swan 1.0 model card for license, languages, and hardware paths, with buyer demand untested",
    "impacts": {
-    "Financial": "You earn setup fees when one buyer pays for private Hindi and Hinglish voice. You keep the margin a hosted voice service would take per minute.",
+    "Financial": "You earn setup fees when one buyer pays for private Hindi and Hinglish voice. You keep the margin a hosted voice service would take per minute. You test a price of $150 to $500 per project or $400 to $1,000 for a private setup.",
     "Social": "You meet support and media teams who serve Hindi speakers. You build bridging ties with buyers in a market you do not yet serve.",
     "Health": "You test voice lines on sample text before the sales call. You keep your evenings free from recording retakes.",
     "Moral": "You put weights the buyer keeps on hardware the buyer owns. You defend distribution by shipping a model anyone can download and run."
@@ -28684,7 +28788,7 @@
    "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among creators, e-learning sellers, and small businesses needing English or Chinese narration through Fiverr, Upwork, and creator communities.",
    "confidence": "medium, based on the LongCat-AudioDiT2 model card for the license, model sizes, and training code, with client demand still untested",
    "impacts": {
-    "Financial": "You charge a setup fee for a private voiceover system the client runs on their own GPU. You keep the fee because the MIT weights carry no royalty.",
+    "Financial": "You charge a setup fee for a private voiceover system the client runs on their own GPU. You keep the fee because the MIT weights carry no royalty. You test a price of $100 to $400 per project or $300 to $800 for a private setup.",
     "Social": "You show the demo to one studio or course maker who needs English and Chinese narration. You build a bridging tie with a buyer outside your usual circle.",
     "Health": "You batch voiceover jobs on your own machine and check them in daylight hours. You keep your evenings free instead of recording takes late at night.",
     "Moral": "You ship voice work on weights anyone can inspect and run. You ask for written consent before you clone any voice, and you keep that promise."
@@ -28828,7 +28932,7 @@
    ],
    "reroute_if": "Your test passes: stay Exploit and sell the setup. Your test fails: move to Ignore until a new adapter fixes the miss.",
    "impacts": {
-    "Financial": "You sell one private quoting and document setup that runs under the business roof. You pay no per quote fee to a closed model provider for rate sheets.",
+    "Financial": "You sell one private quoting and document setup that runs under the business roof. You pay no per quote fee to a closed model provider for rate sheets. You test a price of $300 to $800 for setup, with client hardware or rental on top.",
     "Social": "You show Nepali business owners a model that writes in their formal register. You build bridging ties with firms that quote and write in Nepali.",
     "Health": "You draft quotes and documents by machine instead of retyping rate sheets by hand. You keep client prices on local hardware and protect your evenings.",
     "Moral": "You put Apache 2.0 weights and named Apache 2.0 data sources to work in the open. You state plainly that the base rebuild path is not open."
@@ -29378,7 +29482,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying prop batch client this quarter, because you must first prove the textures pass review on that studio own meshes.",
    "confidence": "medium, based on the GameAsset-Tex-4B model card for license, hardware, and training provenance, with quality on your client meshes still unrun",
    "impacts": {
-    "Financial": "You earn $300 to $1,000 for one textured prop batch, priced by prop count after a paid sample. You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
+    "Financial": "You earn $300 to $900 for one textured prop batch, priced by prop count after a paid sample. You charge one indie studio for a textured prop batch after a paid sample passes its review. You keep the fee without per asset API bills, because the model runs on your own GPU.",
     "Social": "You build a bridging tie with indie developers and asset sellers who texture props by hand today. You earn referrals when a batch ships on schedule.",
     "Health": "You run one bounded sample batch in planned sittings. You stop at the review instead of texturing a full catalog on spec.",
     "Moral": "You exercise your right to run, adapt, and sell work on open weights under a standard license. You state plainly that GameAsset-Tex-4B is open weights, not fully open source."
@@ -29465,7 +29569,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying meeting transcription client this quarter, because you must first prove speaker labels and times hold up on that client own recordings.",
    "confidence": "medium, based on the dots.scribe-mini model card for license, hardware, and segment limits, with quality on your client recordings still unrun",
    "impacts": {
-    "Financial": "You earn $300 to $800 for one local setup, or $25 to $60 for each checked hour of meeting audio. You charge one firm or producer for a local setup or a checked hour of meeting audio. You keep the fee without per minute API bills, because the model runs on hardware you or the client own.",
+    "Financial": "You earn $400 to $900 for one local setup, or $60 to $120 for each checked hour of meeting audio. You charge one firm or producer for a local setup or a checked hour of meeting audio. You keep the fee without per minute API bills, because the model runs on hardware you or the client own.",
     "Social": "You build a bridging tie with firms and producers who hold meetings they cannot upload today. You earn referrals when a transcript lands on schedule with speakers named right.",
     "Health": "You run one bounded sample recording in planned sittings. You stop at the sample review instead of transcribing a full archive on spec.",
     "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that dots.scribe-mini is open weights, not fully open source, and that speaker labels do not identify people."
@@ -29552,7 +29656,7 @@
    "likelihood": "Unlikely (about 25%) you land one paying localization or call quality client this quarter, because ZONOS3-Small is a base checkpoint and you must first prove tagged transcripts and dubbed samples on that client own audio.",
    "confidence": "medium, based on the Zyphra release page for license, tasks, and hardware, with quality on your client audio still unrun",
    "impacts": {
-    "Financial": "You charge one studio or call quality firm for a paid pilot, then per finished hour. You keep the margin after rented GPU time, because Apache License 2.0 lets you sell work from weights you host.",
+    "Financial": "You charge one studio or call quality firm for a paid pilot, then per finished hour. You keep the margin after rented GPU time, because Apache License 2.0 lets you sell work from weights you host. You test a price of $750 for a paid pilot on 5 to 10 hours of their audio.",
     "Social": "You build a bridging tie with studios and firms that hold client audio they cannot send out today. You earn referrals when a tagged transcript and a dubbed sample pass their check on schedule.",
     "Health": "You run one bounded pilot in planned sittings on rented hardware. You stop at the client review instead of processing a full archive on spec.",
     "Moral": "You exercise your right to run and sell work on open weights under a standard license. You state plainly that ZONOS3-Small is open weights, not fully open source, and that it is a base checkpoint you tested before selling."
@@ -31675,7 +31779,7 @@
    ],
    "reroute_if": "Your sample passes client review: stay Exploit and sell the sweep. Your sample fails review twice: move to Ignore until an independent evaluation or a stronger release lands.",
    "impacts": {
-    "Financial": "You earn $1,000 to $2,500 for one fixed-price overnight sweep. You sell the reviewed diff and test report, not raw model output.",
+    "Financial": "You earn $1,000 to $2,500 for one fixed-price overnight sweep. You sell the reviewed diff and test report, not raw model output. You state the hosted inference cost inside the quote and get client consent in writing before any client code leaves their roof.",
     "Social": "You show agency owners a sweep they can inspect line by line. You build bridging ties with shops that keep cleanup backlogs.",
     "Health": "You run the sweep overnight in planned sessions. You keep your days for review work instead of manual cleanup.",
     "Moral": "You run MIT weights any client can download and inspect. You state plainly that the weights are open and the rebuild path is not."
@@ -33150,11 +33254,11 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "The vLLM Semantic Router team published MOBIUS 1.0 on December 24, 2026, an Apache 2.0 decision model that reads a text, image, video, or PDF once and answers 1 to 128 questions about it in one call, each answer with a probability. Nine question types cover choice, yes or no, score, extract, span, verify, relation, box, and track, and the maker reports an expected calibration error of 0.03. No training data or training code release is stated, so this is open weights, a subset of open source, not fully open source. The maker latency figures come from BF16 on one AMD Instinct MI325X, and serving on consumer or NVIDIA hardware is not stated, so your pilot runs on the free API or rented AMD capacity and you say so to the client in writing. Your customer type is a small e-commerce or services business drowning in support email and PDF invoices. One MOBIUS call per ticket returns team routing, an urgency score, the order number, and a refund flag, and items under a probability bar you set go to a human. You reach buyers through local business outreach and operations communities. You test a price of $750 to $2,000 for one pilot on their past tickets, then $150 to $400 a month for support.",
+   "why": "The vLLM Semantic Router team published MOBIUS 1.0 on December 24, 2026, an Apache 2.0 decision model that reads a text, image, video, or PDF once and answers 1 to 128 questions about it in one call, each answer with a probability. Nine question types cover choice, yes or no, score, extract, span, verify, relation, box, and track, and the maker reports an expected calibration error of 0.03. No training data or training code release is stated, so this is open weights, a subset of open source, not fully open source. The maker latency figures come from BF16 on one AMD Instinct MI325X, and serving on consumer or NVIDIA hardware is not stated, so your pilot runs on the free API or rented AMD capacity and you say so to the client in writing. Your customer type is a small e-commerce or services business drowning in support email and PDF invoices. One MOBIUS call per ticket returns team routing, an urgency score, the order number, and a refund flag, and items under a probability bar you set go to a human. You reach buyers through local business outreach and operations communities. You test a price of $750 to $2,000 for one pilot on their past tickets. You price support only after a runnable path on hardware the client owns exists.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small business for a MOBIUS-1 ticket triage pilot.",
    "confidence": "low, based on the MOBIUS 1.0 release post for question types, license, and calibration, with serving on your hardware and client demand untested",
    "impacts": {
-    "Financial": "You earn $750 to $2,000 for one triage pilot on past tickets. You earn $150 to $400 a month when the client keeps support.",
+    "Financial": "You earn $750 to $2,000 for one triage pilot on past tickets. You price support only after a runnable path on hardware the client owns exists.",
     "Social": "You build bridging ties with small operations teams buried in support email. You become the person who shows the probability beside each routing call.",
     "Health": "You run the pilot in planned batches on past tickets. Staff check the unsure items instead of reading every ticket cold.",
     "Moral": "You run Apache 2.0 open weights and name the rebuild limit plainly. You tell the client where inference runs before they sign."
