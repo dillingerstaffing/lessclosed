@@ -451,6 +451,204 @@
    "links": [],
    "scripts": {},
    "featured": false,
+   "title": "Sell CPU invoice reading with Caspian OCR Mini only while your revenue and funding stay below $1 million",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Pulse Labs published Caspian OCR Mini, an open weight document reader that runs on CPUs and starts with 12.39 MB of model files. It reads printed text and handwriting and returns the text, a confidence score, and a polygon for each word, and the files work offline once downloaded. The Python SDK and CLI use Apache 2.0, and the Pulse Open-Weights Model License v1.2 governs the weights. Commercial use needs both group gross revenue for the preceding 12 months and total outside funding below USD 1 million, and competitors need a separate written license for other use. Your customer type is a small accounting firm or shop that keys invoices by hand and will not upload them to a hosted reader. You install the reader on the firm own computer, you check amounts and names with a person before anyone acts on them, and you stop and ask Pulse for terms before you cross the $1 million gate. This is open weights, a subset of open source, not fully open source, because the weights carry a conditional license and you cannot rebuild them from released training data alone.",
+   "likelihood": "Even chance (about 50%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini.",
+   "confidence": "medium, based on the caspian-ocr-mini repository license section",
+   "impacts": {
+    "Financial": "You charge $500 to $1,500 for one offline invoice reading setup on a firm own computer. You earn more when the firm adds a second document type.",
+    "Social": "You give small firms invoice reading they can run offline and inspect. You build bridging ties with firms that keep client papers on their own machines.",
+    "Health": "You run the reader on a CPU the firm already owns. You keep your week free of a GPU bill and a hosted service to babysit.",
+    "Moral": "You name the $1 million gate before the firm pays and you check amounts with a person. You defend document tools a small firm can own and audit."
+   },
+   "sourced_from": "caspian-ocr-mini repository, Pulse Labs",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/Pulse-Software-Corp/caspian-ocr-mini",
+    "label": "caspian-ocr-mini repository"
+   },
+   "url": "https://github.com/Pulse-Software-Corp/caspian-ocr-mini",
+   "hypotheses": [
+    "One small accounting firm pays for an offline invoice reading setup on Caspian OCR Mini.",
+    "The firm documents read too poorly, or the license gate blocks the sale, and the work ends at the test."
+   ],
+   "diagnostic_evidence": "A test on the firm own invoices with checked amounts and names supports the first hypothesis. Repeated misread amounts on core invoices support the second.",
+   "assumptions": [
+    {
+     "text": "Small accounting firms will pay a solo builder for an offline Caspian OCR Mini invoice reading setup.",
+     "test": "Pitch five small accounting firms with a fixed price test on their own invoices and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Pulse changes the $1 million commercial gate",
+    "A firm invoice test reads amounts correctly",
+    "A firm asks for a second document type"
+   ],
+   "reroute_if": "Your revenue or funding nears $1 million: stop new sales and ask Pulse for written terms. Invoice tests keep misreading amounts: move to Ensure and retest on the next release.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Caspian OCR Mini runs on CPUs, starts with 12.39 MB of model files, and reads printed text and handwriting with a confidence score and polygon for each word."
+    },
+    {
+     "type": "fact",
+     "text": "The caspian-ocr-mini SDK and CLI use Apache 2.0 and the weights use the Pulse Open-Weights Model License v1.2."
+    },
+    {
+     "type": "fact",
+     "text": "Commercial use of Caspian OCR Mini requires group gross revenue and total outside funding each below USD 1 million."
+    },
+    {
+     "type": "assumption",
+     "text": "Small accounting firms will pay a solo builder for an offline Caspian OCR Mini invoice reading setup."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Caspian OCR Mini runs on CPUs, starts with 12.39 MB of model files, and reads printed text and handwriting with a confidence score and polygon for each word.",
+     "source": "A",
+     "information": "1",
+     "source_name": "caspian-ocr-mini repository"
+    },
+    {
+     "claim": "The caspian-ocr-mini SDK and CLI use Apache 2.0 and the weights use the Pulse Open-Weights Model License v1.2.",
+     "source": "A",
+     "information": "1",
+     "source_name": "caspian-ocr-mini repository"
+    },
+    {
+     "claim": "Commercial use of Caspian OCR Mini requires group gross revenue and total outside funding each below USD 1 million.",
+     "source": "A",
+     "information": "1",
+     "source_name": "caspian-ocr-mini repository"
+    },
+    {
+     "claim": "Small accounting firms will pay a solo builder for an offline Caspian OCR Mini invoice reading setup.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you land one paying small firm this quarter for a CPU invoice reading setup on Caspian OCR Mini.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on caspian-ocr-mini repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Test SwiftWAM RoboTwin weights on one RTX 4090 before you sell a manipulation check to a small robotics shop",
+   "decision": "Ensure",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "The SwiftWAM team published MIT code and MIT checkpoints for a compact world action model trained from scratch on frozen visual features. The RoboTwin folder uses DINOv2-S and Flan-T5-Large, and both encoders are Apache 2.0, so you stay on that folder and skip the LIBERO folder, whose checkpoints also carry the DINOv3 License. The paper reports 78.73 percent average success across 50 RoboTwin 2.0 tasks, and the repository says the real robot runtime is not included. Your customer type is a small robotics shop that needs a checked tabletop manipulation demo before it buys hardware time. You run the RoboTwin weights on one RTX 4090, you show the shop its own task in simulation, and you sell the check only after your run passes. This is open weights, a subset of open source, not fully open source, because the synthetic LIBERO data generator is not in the repository and you cannot rebuild every checkpoint from released data alone.",
+   "likelihood": "Unlikely (about 30%) you complete the Ensure step this quarter by proving SwiftWAM RoboTwin weights on one small robotics shop task in simulation.",
+   "confidence": "medium, based on the SwiftWAM repository and model card",
+   "impacts": {
+    "Financial": "You charge $750 to $2,500 for one checked manipulation simulation after your RTX 4090 run passes. You earn more when the shop adds a second task.",
+    "Social": "You give small robotics shops a manipulation check they can inspect before they spend on hardware. You build bridging ties with shops that keep their task data on their own machines.",
+    "Health": "You run the test in simulation on one GPU for a fixed window. You keep your week free of real robot safety work while you learn whether it works.",
+    "Moral": "You tell the shop the real robot runtime is not included before the shop pays. You defend robot models a shop can download, inspect, and run itself."
+   },
+   "sourced_from": "SwiftWAM repository and model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/DAGroup-PKU/SwiftWAM",
+    "label": "SwiftWAM repository"
+   },
+   "url": "https://github.com/DAGroup-PKU/SwiftWAM",
+   "hypotheses": [
+    "One small robotics shop pays for a manipulation simulation check after SwiftWAM passes its task in RoboTwin.",
+    "The simulation result does not transfer to the shop task and the sale ends at the test."
+   ],
+   "diagnostic_evidence": "A RoboTwin run on the shop task with repeatable checked success supports the first hypothesis. Repeated failed grasps on the shop task support the second.",
+   "assumptions": [
+    {
+     "text": "Small robotics shops will pay a solo builder for a SwiftWAM manipulation simulation check after a task test.",
+     "test": "Pitch five small robotics shops with a fixed price simulation check and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The team publishes a real robot runtime",
+    "A shop task passes in RoboTwin simulation",
+    "A shop asks for a second task check"
+   ],
+   "reroute_if": "Simulation keeps failing on the shop task: stay Ensure and retest on the next checkpoint. A shop pays and ships the check: move to Exploit and sell the next one.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The SwiftWAM code and checkpoints are under MIT, and the RoboTwin folder uses DINOv2-S and Flan-T5-Large encoders under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The paper reports 78.73 percent average success across 50 RoboTwin 2.0 tasks for SwiftWAM."
+    },
+    {
+     "type": "fact",
+     "text": "The SwiftWAM repository says the real robot runtime is not included."
+    },
+    {
+     "type": "assumption",
+     "text": "Small robotics shops will pay a solo builder for a SwiftWAM manipulation simulation check after a task test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Ensure step this quarter by proving SwiftWAM RoboTwin weights on one small robotics shop task in simulation."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The SwiftWAM code and checkpoints are under MIT, and the RoboTwin folder uses DINOv2-S and Flan-T5-Large encoders under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SwiftWAM repository"
+    },
+    {
+     "claim": "The paper reports 78.73 percent average success across 50 RoboTwin 2.0 tasks for SwiftWAM.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SwiftWAM repository"
+    },
+    {
+     "claim": "The SwiftWAM repository says the real robot runtime is not included.",
+     "source": "A",
+     "information": "1",
+     "source_name": "SwiftWAM repository"
+    },
+    {
+     "claim": "Small robotics shops will pay a solo builder for a SwiftWAM manipulation simulation check after a task test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Ensure step this quarter by proving SwiftWAM RoboTwin weights on one small robotics shop task in simulation.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on SwiftWAM repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
    "title": "Do not sell forecast batches on BB-POP or BB-DOP checkpoints under a noncommercial license",
    "decision": "Ignore",
    "openness": "open weights",
