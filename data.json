@@ -446,6 +446,105 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one sandboxed Python patch pilot with fully open OpenFrogNano-4B to one small dev agency that cannot send client repos out",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "why": "Tiiny released OpenFrogNano-4B under Apache 2.0, a 4 billion parameter coding agent post-trained from Qwen3.5-4B with reinforcement learning on 794 executable tasks and no teacher distillation. Tiiny published all three sequential checkpoints, the 794 tasks with grading metadata, and the training recipe, so you can inspect and rebuild the post-training path, not just download weights. Tiiny reports SWE-bench avg@3 rising from 40.73 percent for the base model to 61.33 percent, and names the limit plainly: post-training focused on English, Python-heavy repository debugging, and candidate patches need sandbox execution and human review before merging. Your customer type is a small dev agency that fixes client Python repos and cannot send those repos to a hosted assistant. You reach them through local developer meetups and Upwork. You sell one pilot that runs the model in an isolated Docker sandbox on the agency machine, drafts patches for routine Python bugs, and runs the agency test suite on every patch before a person reviews it. You test a price of $1,000 to $3,000 for one pilot, then $200 to $500 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small dev agency for a sandboxed OpenFrogNano-4B Python patch pilot.",
+   "confidence": "medium, based on the OpenFrogNano-4B model card for license, checkpoints, tasks, and reported results, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $3,000 for one sandboxed Python patch pilot on the agency machine. You earn $200 to $500 a month when the agency keeps support.",
+    "Social": "You build bridging ties with small dev agencies that guard client repos. You become the person who keeps their code on hardware the agency owns.",
+    "Health": "You run the pilot in planned sittings and let the test suite catch broken patches first. Developers stop pasting client repos into browser tools late at night.",
+    "Moral": "You run Apache 2.0 weights with published checkpoints and tasks that the agency can keep and redistribute. You name the Python focus and the human review duty plainly before you take payment."
+   },
+   "sourced_from": "OpenFrogNano-4B model card, Hugging Face",
+   "evidence": {
+    "label": "OpenFrogNano-4B model card",
+    "primary": true,
+    "url": "https://huggingface.co/Tiiny/OpenFrogNano-4B"
+   },
+   "url": "https://huggingface.co/Tiiny/OpenFrogNano-4B",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small dev agency pays for a sandboxed Python patch pilot after patches pass its own test suite on routine bugs.",
+    "Patches fail the agency test suite too often on real repos, and no agency pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after patches pass the agency test suite on its own routine Python bugs supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small dev agency that cannot send client repos to a hosted assistant and wants patch drafting kept on its own machine.",
+     "test": "Offer one sandboxed OpenFrogNano-4B pilot to five such agencies and count paid replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your pilot patches pass the agency test suite on routine Python bugs",
+    "One agency pays for a pilot",
+    "Tiiny publishes results outside Python-heavy repository debugging"
+   ],
+   "reroute_if": "Your pilot passes agency tests and one agency pays: stay Exploit and sell pilots. Patches fail real repos or no agency pays: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "text": "OpenFrogNano-4B is a 4 billion parameter coding agent under Apache 2.0, post-trained from Qwen3.5-4B on 794 executable tasks with no teacher distillation.",
+     "type": "fact"
+    },
+    {
+     "text": "Tiiny published all three sequential checkpoints, the 794 tasks with grading metadata, and the training recipe.",
+     "type": "fact"
+    },
+    {
+     "text": "Tiiny reports SWE-bench avg@3 rising from 40.73 percent to 61.33 percent, with post-training focused on English, Python-heavy repository debugging.",
+     "type": "fact"
+    },
+    {
+     "text": "You can reach one small dev agency that cannot send client repos to a hosted assistant and wants patch drafting kept on its own machine.",
+     "type": "assumption"
+    },
+    {
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small dev agency for a sandboxed OpenFrogNano-4B Python patch pilot.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenFrogNano-4B is a 4 billion parameter coding agent under Apache 2.0, post-trained from Qwen3.5-4B on 794 executable tasks with no teacher distillation.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenFrogNano-4B model card"
+    },
+    {
+     "claim": "Tiiny published all three sequential checkpoints, the 794 tasks with grading metadata, and the training recipe.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenFrogNano-4B model card"
+    },
+    {
+     "claim": "Tiiny reports SWE-bench avg@3 rising from 40.73 percent to 61.33 percent, with post-training focused on English, Python-heavy repository debugging.",
+     "source": "A",
+     "information": "2",
+     "source_name": "OpenFrogNano-4B model card results and limitations sections"
+    },
+    {
+     "claim": "You can reach one small dev agency that cannot send client repos to a hosted assistant and wants patch drafting kept on its own machine.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small dev agency for a sandboxed OpenFrogNano-4B Python patch pilot.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model card and the named customer type"
+    }
+   ]
+  },
+  {
    "title": "Sell one compiler checked local coding pilot with PrismSystems-v2-4B to one small software shop that cannot send code out",
    "decision": "Exploit",
    "date": "2026-12-24",
