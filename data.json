@@ -28805,6 +28805,110 @@
     }
    ],
    "featured": false
+  },
+  {
+   "title": "Sell offline NeuTTS Mini 1 voice setup to a small app maker paying per character for speech",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Neuphonic released NeuTTS Mini 1 on December 22, 2026. The speech model speaks nine languages at 24 kHz in an 81 MB download, and it runs on phones and laptops with no GPU. Neuphonic measured first audible speech at a median of 48 ms on Android phones and 19 ms on iPhones across 65 phones, and those numbers come from Neuphonic own benchmark run. An optional voice encoder clones a voice on the device from a few seconds of audio, and you clone only with the speaker permission. The code and weights use the NeuTTS Open License 1.1. That license allows commercial use only while your legal entity stays below $1,000,000 in annual revenue, so you sell to small app makers below that line and you state the ceiling in writing before you start. The release gives no training data to rebuild the checkpoint, so this is open weights, a subset of open source, not fully open source. Your customer type is a small app, kiosk, or accessibility tool maker that pays per character for cloud speech or needs speech with no network. You reach that maker through app developer communities and direct outreach, with no enterprise sales cycle. You sell one fixed fee integration first: you wire the model into one app, you set up one stock or permitted cloned voice, and you show speech working offline on the client own phone. You test a price of $750 to $1,500 for the integration. The weights download from a gated Hugging Face repository, so the client accepts the terms under its own account and you never ship your token inside an app.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for an offline NeuTTS Mini 1 voice setup.",
+   "confidence": "medium, based on the Neuphonic release post and the NeuTTS Open License 1.1 text for size, languages, and the revenue ceiling, with speed numbers vendor measured and client demand untested",
+   "impacts": {
+    "Financial": "You earn a $750 to $1,500 integration fee from one small app maker. You save that maker per character speech bills on every offline utterance.",
+    "Social": "You build bridging ties with small app and accessibility tool makers. You become the person who makes speech work with no network.",
+    "Health": "You test voices on phones in planned sittings at your own desk. You help listeners hear speech offline without sending text to a cloud service.",
+    "Moral": "You run open weights under the license Neuphonic wrote and you state the revenue ceiling plainly. You clone a voice only when the speaker gives you permission."
+   },
+   "sourced_from": "NeuTTS Mini 1 release post, Neuphonic",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+    "label": "NeuTTS Mini 1 release post"
+   },
+   "url": "https://github.com/neuphonic/neutts",
+   "links": [
+    {
+     "label": "NeuTTS Open License 1.1",
+     "url": "https://github.com/neuphonic/neutts/blob/main/LICENSE"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small app maker pays for an offline voice setup after hearing speech start fast on its own phone.",
+    "Voice quality or the $1,000,000 revenue ceiling scares makers off, and cloud speech stays cheaper for them."
+   ],
+   "diagnostic_evidence": "A paid integration after an offline phone demo supports the first hypothesis. Makers who reject the voice or the ceiling in writing support the second.",
+   "assumptions": [
+    {
+     "text": "You can integrate NeuTTS Mini 1 into one client app and show offline speech on a real phone.",
+     "test": "Build one demo app with a stock voice speaking offline on Android or iPhone before you list the offer.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your demo speaks offline on a real phone in one client language",
+    "One small app maker pays for the integration",
+    "Neuphonic changes the license ceiling or ships a new Mini release"
+   ],
+   "reroute_if": "Your demo convinces one maker and a client pays: stay Exploit and sell integrations. Makers reject the voice or the ceiling: move to Ignore until a new release changes either one.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Neuphonic released NeuTTS Mini 1 on December 22, 2026, speaking nine languages at 24 kHz in an 81 MB download with no GPU needed."
+    },
+    {
+     "type": "fact",
+     "text": "Neuphonic measured median first audible speech at 48 ms on Android and 19 ms on iPhone across 65 phones in its own benchmark run."
+    },
+    {
+     "type": "fact",
+     "text": "The NeuTTS Open License 1.1 allows commercial use only while the legal entity stays below $1,000,000 in annual revenue."
+    },
+    {
+     "type": "assumption",
+     "text": "You can integrate NeuTTS Mini 1 into one client app and show offline speech on a real phone."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for an offline NeuTTS Mini 1 voice setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Neuphonic released NeuTTS Mini 1 on December 22, 2026, speaking nine languages at 24 kHz in an 81 MB download with no GPU needed.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NeuTTS Mini 1 release post"
+    },
+    {
+     "claim": "Neuphonic measured median first audible speech at 48 ms on Android and 19 ms on iPhone across 65 phones in its own benchmark run.",
+     "source": "A",
+     "information": "3",
+     "source_name": "NeuTTS Mini 1 release post, vendor benchmark"
+    },
+    {
+     "claim": "The NeuTTS Open License 1.1 allows commercial use only while the legal entity stays below $1,000,000 in annual revenue.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NeuTTS Open License 1.1 text"
+    },
+    {
+     "claim": "You can integrate NeuTTS Mini 1 into one client app and show offline speech on a real phone.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client for an offline NeuTTS Mini 1 voice setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the NeuTTS Mini 1 release post"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
