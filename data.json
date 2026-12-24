@@ -446,6 +446,105 @@
  ],
  "opportunities": [
   {
+   "title": "Sell private five language invoice extraction with Villanova2-15B-A3B-VL to one small European firm",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Villanova AI published Villanova2-15B-A3B-VL, a vision language model with 15.83 billion total parameters and 4.27 billion active parameters, for reading documents in English, Italian, German, Spanish, and French. The weights sit under Apache 2.0, the training data is documented source by source with each dataset under its own terms, and the maker reports DocVQA 89.0 in its own pipeline. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. You load the tokenizer from the tokenizer_plain folder, because the card warns newer transformers versions build the wrong tokenizer and quality drops silently. Your customer type is a small European importer, exporter, or translation agency that retypes invoice numbers, dates, and totals from supplier documents in two or three of the five languages and will not upload those documents to a cloud service. You reach them through local business outreach and trade groups. You sell a private extraction setup on their own machine or rented GPU, you check fields against their past invoices first, and a human approves every field before it enters their books. You test a price of $1,000 to $3,000 for one setup, then $200 to $600 a month for support.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-15B-A3B-VL invoice extraction setup.",
+   "confidence": "medium, based on the Villanova2-15B-A3B-VL model card for size, license, languages, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $3,000 for one private invoice extraction setup after it passes a check on past invoices. You earn $200 to $600 a month when the client keeps support.",
+    "Social": "You build bridging ties with small European firms that trade across languages. You become the person who keeps their supplier documents on their own machines.",
+    "Health": "You run extraction in planned batches with a human approving fields. You keep supplier documents off cloud services and your week free of manual retyping.",
+    "Moral": "You run Apache 2.0 weights the client can keep and redistribute. You name the open weights limit plainly and show the documented data record."
+   },
+   "sourced_from": "Villanova2-15B-A3B-VL model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-VL",
+    "label": "Villanova2-15B-A3B-VL model card"
+   },
+   "url": "https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-VL",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small European firm pays for private invoice extraction after Villanova2-15B-A3B-VL matches its past invoice fields.",
+    "Extraction errors or the tokenizer trap eat the time saved, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after a field check on past invoices in two languages supports the first hypothesis. Setup rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small European firm that retypes supplier invoice fields in two of the five languages and wants private extraction.",
+     "test": "Offer one private Villanova2-15B-A3B-VL extraction pilot to five such firms and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your setup matches invoice fields on past documents in two languages",
+    "One firm pays for a setup",
+    "Villanova AI publishes training code"
+   ],
+   "reroute_if": "Your setup passes field checks and one firm pays: stay Exploit and sell setups. Errors eat the time saved or no firm pays: move to Ignore until a stronger checkpoint lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Villanova2-15B-A3B-VL has 15.83 billion total parameters and 4.27 billion active parameters, reads documents in English, Italian, German, Spanish, and French, and carries Apache 2.0 weights."
+    },
+    {
+     "type": "fact",
+     "text": "The card documents training data source by source with each dataset under its own terms, and reports DocVQA 89.0 in the maker own pipeline."
+    },
+    {
+     "type": "fact",
+     "text": "The card warns newer transformers versions build the wrong tokenizer and quality drops silently, and it directs you to load the tokenizer from the tokenizer_plain folder."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small European firm that retypes supplier invoice fields in two of the five languages and wants private extraction."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-15B-A3B-VL invoice extraction setup."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Villanova2-15B-A3B-VL has 15.83 billion total parameters and 4.27 billion active parameters, reads documents in English, Italian, German, Spanish, and French, and carries Apache 2.0 weights.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-15B-A3B-VL model card"
+    },
+    {
+     "claim": "The card documents training data source by source with each dataset under its own terms, and reports DocVQA 89.0 in the maker own pipeline.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-15B-A3B-VL model card, scores measured by the maker"
+    },
+    {
+     "claim": "The card warns newer transformers versions build the wrong tokenizer and quality drops silently, and it directs you to load the tokenizer from the tokenizer_plain folder.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Villanova2-15B-A3B-VL model card"
+    },
+    {
+     "claim": "You can reach one small European firm that retypes supplier invoice fields in two of the five languages and wants private extraction.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small European firm for a private Villanova2-15B-A3B-VL invoice extraction setup.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Villanova2-15B-A3B-VL model card"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
@@ -4209,7 +4308,8 @@
      "url": "https://forum.osaidefense.org"
     }
    ],
-   "openness": "both"
+   "openness": "both",
+   "review": "Not yet reviewed"
   },
   {
    "title": "Apply to Sentient Foundation for a grant to build open AI people can run themselves",
@@ -5110,7 +5210,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted open agentic website by January 11, 2027.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted open agentic website by January 11, 2027.",
    "confidence": "low, based on the challenge rules for the deadline, prizes, and submission parts, with your build still untested",
    "claims": [
     {
@@ -5131,7 +5231,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted open agentic website by January 11, 2027."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted open agentic website by January 11, 2027."
     },
     {
      "type": "fact",
@@ -5168,7 +5268,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted open agentic website by January 11, 2027.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted open agentic website by January 11, 2027.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the challenge rules"
@@ -5328,7 +5428,7 @@
    },
    "date": "2026-12-16",
    "question_type": "estimative",
-   "likelihood": "Remote (under 5%) you complete the Exploit step by winning the $100,000 NIH SPARK first prize with one submitted PubMed search tool.",
+   "likelihood": "Remote (under 5%) you complete the Exploit step by winning the counted $25,000 second place tier with one submitted PubMed search tool.",
    "confidence": "low, based on the NIH challenge page for prizes and rules, with your system unbuilt",
    "indicators": [
     "Your system returns cited PubMed results on a test set you build",
@@ -5392,7 +5492,7 @@
     },
     {
      "type": "judgment",
-     "text": "Remote (under 5%) you complete the Exploit step by winning the $100,000 NIH SPARK first prize with one submitted PubMed search tool."
+     "text": "Remote (under 5%) you complete the Exploit step by winning the counted $25,000 second place tier with one submitted PubMed search tool."
     }
    ],
    "grades": [
@@ -5439,7 +5539,7 @@
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
     },
     {
-     "claim": "Remote (under 5%) you complete the Exploit step by winning the $100,000 NIH SPARK first prize with one submitted PubMed search tool.",
+     "claim": "Remote (under 5%) you complete the Exploit step by winning the counted $25,000 second place tier with one submitted PubMed search tool.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the NIH SPARK challenge page"
@@ -5545,7 +5645,8 @@
      "source_name": "analyst judgment based on the osaidefense.org join page"
     }
    ],
-   "openness": "open source"
+   "openness": "open source",
+   "review": "Not yet reviewed"
   },
   {
    "title": "Apply by January 7 for the Astera Residency to build open source AI in public",
@@ -6274,200 +6375,6 @@
    },
    "openness": "both",
    "review": "Not yet reviewed"
-  },
-  {
-   "title": "Incorporate, then join NVIDIA Inception for free credits, training, and pricing",
-   "decision": "Ensure",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "why": "NVIDIA Inception is free, with no application fee, membership fee, or equity. Members get free self-paced training, preferred pricing on select hardware and software, and free cloud credits from NVIDIA and partners. NVIDIA does not publish credit amounts or acceptance rates, so you claim no dollar figure until the portal shows one. You join with one named fully open model in the application, such as Apertus, and you spend any partner credits training or hosting that model, which is the step the dependent Lambda, Nebius, and DeepInfra credit cards on this board require. You must be officially incorporated, employ at least one developer, maintain a working website, and be under 10 years old. Consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify.",
-   "url": "https://www.nvidia.com/en-us/startups/",
-   "evidence": {
-    "primary": true,
-    "url": "https://www.nvidia.com/en-us/startups/",
-    "label": "NVIDIA Inception program page"
-   },
-   "date": "2026-12-16",
-   "question_type": "estimative",
-   "likelihood": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates.",
-   "confidence": "medium, based on the NVIDIA Inception program page for terms and gates, with no published acceptance rate or credit amount",
-   "grades": [
-    {
-     "claim": "NVIDIA Inception is free, with no application fee, membership fee, or equity, and members get free self-paced training, preferred pricing on select hardware and software, and free cloud credits from NVIDIA and partners.",
-     "source": "A",
-     "information": "1",
-     "source_name": "NVIDIA Inception program page"
-    },
-    {
-     "claim": "Members must be officially incorporated, employ at least one developer, maintain a working website, and be under 10 years old, and consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify.",
-     "source": "A",
-     "information": "1",
-     "source_name": "NVIDIA Inception program page"
-    },
-    {
-     "claim": "NVIDIA does not publish credit amounts or acceptance rates on the program page, so no dollar figure is claimable until the portal shows one.",
-     "source": "A",
-     "information": "2",
-     "source_name": "NVIDIA Inception program page"
-    },
-    {
-     "claim": "Your company is a product builder, not a consulting firm, reseller, cloud provider, crypto company, or public company.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the NVIDIA Inception program page"
-    }
-   ],
-   "indicators": [
-    "Your incorporation receipt arrives",
-    "NVIDIA accepts your application and the portal shows credit offers",
-    "NVIDIA rejects the application or names an exclusion"
-   ],
-   "reroute_if": "NVIDIA accepts you and the portal shows usable credits: move to Exploit and claim them. NVIDIA rejects you or names an exclusion that fits your company: move to Ignore. No incorporation by 2027-06-01: stay Ensure and name the filing date.",
-   "impacts": {
-    "Financial": "You keep cash for the work itself.",
-    "Social": "You meet other Inception builders and investors in the NVIDIA network. You build bridging ties with people outside your usual circle who answer when you call.",
-    "Health": "You spend one application instead of hunting separate credit programs every month. You keep your evenings for building and rest.",
-    "Moral": "You build on a fully open 7/7 model with NVIDIA tools and keep the model free for anyone to run. You defend creating, using, and distributing open source AI by shipping it."
-   },
-   "sourced_from": "NVIDIA Inception page",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "NVIDIA Inception is free, with no application fee, membership fee, or equity, and members get free self-paced training, preferred pricing on select hardware and software, and free cloud credits from NVIDIA and partners."
-    },
-    {
-     "type": "fact",
-     "text": "Members must be officially incorporated, employ at least one developer, maintain a working website, and be under 10 years old, and consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify."
-    },
-    {
-     "type": "fact",
-     "text": "NVIDIA does not publish credit amounts or acceptance rates on the program page, so no dollar figure is claimable until the portal shows one."
-    },
-    {
-     "type": "assumption",
-     "text": "Your company is a product builder, not a consulting firm, reseller, cloud provider, crypto company, or public company."
-    },
-    {
-     "type": "judgment",
-     "text": "Even chance (about 50%) you complete the Ensure step by incorporating, putting up a working website, applying to NVIDIA Inception, and getting accepted, because NVIDIA does not publish acceptance rates."
-    }
-   ],
-   "hypotheses": [
-    "You incorporate as a product builder, apply with a clear use case, and NVIDIA accepts you.",
-    "An exclusion fits your company, or incorporation stalls, and the gate stays shut."
-   ],
-   "assumptions": [
-    {
-     "text": "Your company is a product builder, not a consulting firm, reseller, cloud provider, crypto company, or public company.",
-     "test": "Check your planned company against the exclusion list on the NVIDIA Inception page before you file.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "diagnostic_evidence": "An acceptance notice with portal credit offers supports the first hypothesis. A rejection naming an exclusion, or no incorporation by 2027-06-01, supports the second. Acceptance with no usable credits weakens both and keeps the card at Ensure until a credit offer appears.",
-   "openness": "open source",
-   "links": []
-  },
-  {
-   "title": "Prototype on a NVIDIA NIM container, then ship on a fully open model you host",
-   "decision": "Ensure",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "why": "The free NVIDIA Developer Program gives you access to NIM microservices and the NVIDIA API Catalog. You prototype against hosted endpoints today with no GPU purchase. Developer program software covers internal evaluation, development, and test use, not production deployment. The trial is a workbench, never the product. You ship on a fully open 7/7 model such as Apertus or Olmo 3 on hardware you control, so no trial term can revoke your product. You run the container for your own work and count the hosted fees you avoid. You count no client revenue.",
-   "url": "https://build.nvidia.com/explore/discover",
-   "evidence": {
-    "primary": true,
-    "url": "https://docs.nvidia.com/nim/large-language-models/1.2.0/introduction.html",
-    "label": "NVIDIA NIM introduction"
-   },
-   "date": "2026-12-16",
-   "question_type": "estimative",
-   "likelihood": "Very likely (about 90%) you complete the Ensure step today by joining the free Developer Program and running a working NIM prototype, then you ship on a fully open model you host.",
-   "confidence": "medium, based on the NVIDIA NIM introduction and NVIDIA software license terms, with rate limits unpublished",
-   "grades": [
-    {
-     "claim": "The free NVIDIA Developer Program gives access to self-hosting NIM microservices on up to 16 GPUs and to NIMs through the NVIDIA API Catalog.",
-     "source": "A",
-     "information": "1",
-     "source_name": "NVIDIA NIM introduction"
-    },
-    {
-     "claim": "Developer program software covers internal evaluation, development, and test non-production use, and it is not for use, distribution, or deployment in production.",
-     "source": "A",
-     "information": "1",
-     "source_name": "NVIDIA software license terms in the NIM documentation"
-    },
-    {
-     "claim": "A hosted trial prototype answers whether your idea works before you spend money on GPUs.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the NVIDIA NIM introduction"
-    },
-    {
-     "claim": "You ship the finished product on a fully open 7/7 model on hardware you control, not on the trial endpoints.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very likely (about 90%) you complete the Ensure step today by joining the free Developer Program and running a working NIM prototype, then you ship on a fully open model you host.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the NVIDIA NIM introduction"
-    }
-   ],
-   "indicators": [
-    "Your first NIM API call returns a completion",
-    "NVIDIA changes Developer Program or trial terms",
-    "Your prototype moves to a 7/7 model on your own hardware"
-   ],
-   "reroute_if": "Your prototype works and you ship on a 7/7 model you control: stay Exploit and build the next feature. NVIDIA ends free Developer Program access: move to Ignore. You start serving real users on trial endpoints: move to Ensure and move production to your own hardware first.",
-   "impacts": {
-    "Financial": "You test your idea for free before you spend money on GPUs. You keep your cash until a working demo earns it.",
-    "Social": "You show other builders a working demo instead of a slide. You build bridging ties with builders who can run what you made.",
-    "Health": "You learn in one afternoon whether the idea works. You sleep without carrying the open question into your evenings.",
-    "Moral": "You use the free trial to build toward a model anyone can run and rebuild. You defend open source AI by shipping on a 7/7 model you own."
-   },
-   "sourced_from": "NVIDIA NIM docs",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The free NVIDIA Developer Program gives access to self-hosting NIM microservices on up to 16 GPUs and to NIMs through the NVIDIA API Catalog."
-    },
-    {
-     "type": "fact",
-     "text": "Developer program software covers internal evaluation, development, and test non-production use, and it is not for use, distribution, or deployment in production."
-    },
-    {
-     "type": "judgment",
-     "text": "A hosted trial prototype answers whether your idea works before you spend money on GPUs."
-    },
-    {
-     "type": "assumption",
-     "text": "You ship the finished product on a fully open 7/7 model on hardware you control, not on the trial endpoints."
-    },
-    {
-     "type": "judgment",
-     "text": "Very likely (about 90%) you complete the Ensure step today by joining the free Developer Program and running a working NIM prototype, then you ship on a fully open model you host."
-    }
-   ],
-   "hypotheses": [
-    "You get a working prototype today and move production to a 7/7 model you control.",
-    "Trial limits or terms block the prototype, or production stays on rented endpoints."
-   ],
-   "assumptions": [
-    {
-     "text": "You ship the finished product on a fully open 7/7 model on hardware you control, not on the trial endpoints.",
-     "test": "Name the 7/7 model and the hardware before you show the demo to a customer.",
-     "review_date": "2027-01-16"
-    }
-   ],
-   "diagnostic_evidence": "A returned completion today, then a production run on your own hardware, supports the first hypothesis. Blocked access, or real users served on trial endpoints, supports the second. A working prototype with no named 7/7 model weakens both and keeps the card at Exploit for prototyping only.",
-   "links": [],
-   "openness": "both"
   },
   {
    "title": "Apply by March 2 for NSF PESOSE money to build an open source AI ecosystem",
@@ -9977,7 +9884,8 @@
      "url": "https://forum.osaidefense.org"
     }
    ],
-   "openness": "both"
+   "openness": "both",
+   "review": "Not yet reviewed"
   },
   {
    "title": "Oppose California SB 8 unless it protects people who release open models",
@@ -11802,7 +11710,7 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
    "why": "ContextCon, presented by Yugabyte on HackerEarth, pays a $10,000 prize pool: $4,000 grand prize, $2,500 runner-up, $1,500 second runner-up, and $1,000 each for best use of shared memory and people's choice. Submissions close January 17, 2027 at 11:59 PM PT. You build solo or in a team of up to four, free to enter, from anywhere. Every project uses Meko as its context layer and pairs it with any model and any MCP client, so you can run an open model. You submit a public or open-source GitHub repository with setup instructions and a demo video under 5 minutes. You put an open source license on your repository so anyone can reuse your work after judging. You build the agent on one named fully open model only, and you publish the fine-tune or adapter weights and the recipe with the repo. The money total counts the $1,000 best use and people's choice tier, not the $4,000 grand prize ceiling.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $4,000 ContextCon grand prize with one submitted agent by January 17.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $1,000 prize tier with one submitted agent by January 17.",
    "confidence": "high, based on the ContextCon page on HackerEarth for the prize pool, the January 17 deadline, the team size, the Meko rule, and the public repository requirement",
    "impacts": {
     "Financial": "ContextCon pays you the $4,000 grand prize if judges pick your shared memory agent. You enter free, you start on free Meko access, and you keep a public agent you show clients.",
@@ -11860,7 +11768,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $4,000 ContextCon grand prize with one submitted agent by January 17."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $1,000 prize tier with one submitted agent by January 17."
     }
    ],
    "grades": [
@@ -11895,7 +11803,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $4,000 ContextCon grand prize with one submitted agent by January 17.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $1,000 prize tier with one submitted agent by January 17.",
      "source": "B",
      "information": "3",
      "source_name": "ContextCon page"
@@ -14239,7 +14147,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Grafana Labs released O11y-1 Flash in December 2026 under Apache 2.0. The 27B model is a LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic observability agent turns, so the training data stays closed and this is open weights, a subset of open source, not fully open source. You pick it over a fully open general model for one plain reason: Grafana tuned it for the open source LGTM stack, so it finds services and signals, drafts dashboards, writes queries, and investigates incidents through the open source Grafana MCP server. The FP8 checkpoint is about 30.9 GB on disk and needs a workstation class GPU, not a laptop. You start the agent on a narrow service account, you check every query it writes, and client telemetry stays on infrastructure the client controls. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small teams already running Grafana. You reach them through the Grafana community and Upwork. You test a price of $500 to $1,200 for one private dashboard and incident setup.",
+   "why": "Grafana Labs released O11y-1 Flash in December 2026 under Apache 2.0. The 27B model is a LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic observability agent turns, so the training data stays closed and this is open weights, a subset of open source, not fully open source. You pick these open weights for this job for one plain reason, and a fully open model stays the default elsewhere: Grafana tuned it for the open source LGTM stack, so it finds services and signals, drafts dashboards, writes queries, and investigates incidents through the open source Grafana MCP server. The FP8 checkpoint is about 30.9 GB on disk and needs a workstation class GPU, not a laptop. You start the agent on a narrow service account, you check every query it writes, and client telemetry stays on infrastructure the client controls. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is small teams already running Grafana. You reach them through the Grafana community and Upwork. You test a price of $500 to $1,200 for one private dashboard and incident setup.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
    "confidence": "high, based on the Grafana release post for the Apache 2.0 license, the FP8 size, the workstation GPU floor, and the task results",
    "impacts": {
@@ -14473,7 +14381,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Cloudflare released Clef 2 on December 11, 2026, with open weights on Hugging Face under Apache 2.0. This is open weights, a subset of open source, not fully open source: Cloudflare publishes the weights, and the release post publishes no training data or training code, so you cannot rebuild it. You pick it over a fully open general model for one plain reason: it answers up to 64 typed questions about text, JSON, and up to 32 images in one pass and returns a probability for each answer, so a client gets an auditable score instead of free form text. Cloudflare reports about 100 ms on a typical hosted request at $0.24 per million input tokens with no output charge. You sell the triage workflow to a marketplace, claims, or accounts payable team first on the hosted API, and you keep the exit open because the same Apache 2.0 weights can run on infrastructure the client controls when privacy demands it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is marketplace, claims, and accounts payable teams with photo and document backlogs. You reach them through local business outreach and Upwork. You test a price of $400 to $900 for one triage setup, then you move the client to weights they run themselves.",
+   "why": "Cloudflare released Clef 2 on December 11, 2026, with open weights on Hugging Face under Apache 2.0. This is open weights, a subset of open source, not fully open source: Cloudflare publishes the weights, and the release post publishes no training data or training code, so you cannot rebuild it. You pick these open weights for this job for one plain reason, and a fully open model stays the default elsewhere: it answers up to 64 typed questions about text, JSON, and up to 32 images in one pass and returns a probability for each answer, so a client gets an auditable score instead of free form text. Cloudflare reports about 100 ms on a typical hosted request at $0.24 per million input tokens with no output charge. You sell the triage workflow to a marketplace, claims, or accounts payable team first on the hosted API, and you keep the exit open because the same Apache 2.0 weights can run on infrastructure the client controls when privacy demands it. Payer proof sits in the links: buyers already pay for this work in a named market. You list the offer in that market first. You charge only after a paid test proves quality on the buyer task. Your customer type is marketplace, claims, and accounts payable teams with photo and document backlogs. You reach them through local business outreach and Upwork. You test a price of $400 to $900 for one triage setup, then you move the client to weights they run themselves.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying client in the named market.",
    "confidence": "medium, based on the Cloudflare Clef 2 release post for the Apache 2.0 weights, the 32 image limit, and the hosted price, with client demand still untested",
    "impacts": {
@@ -14580,7 +14488,7 @@
     "amount_usd": 2000
    },
    "why": "Mozilla Data Collective runs Speaking Fast and Slow, a competition to transform natural paced English speech into slower learner friendly speech while preserving the speaker voice. Each submitted clip runs about 1.7 times as long as the original. Prizes are $5,000 for first, $3,000 for second, and $2,000 for third, and the competition ends January 19, 2027 at 11:59 p.m. UTC. Prize rules require pretrained model weights that are freely and publicly available to all participants, models that run locally, and no third party hosted model APIs. External data you use must be publishable on Mozilla Data Collective by the end. Winners are chosen by listening, after a leaderboard ranks speaker similarity and naturalness. You build the system on open weights you run yourself, and the same local system can later serve language teachers who adapt real recordings. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 Mozilla Data Collective first prize with one submitted system by January 19, 2027.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted system by January 19, 2027.",
    "confidence": "medium, based on the Mozilla Data Collective competition page for the prizes, the January 19, 2027 deadline, and the local open weights rules, with your build still untested",
    "impacts": {
     "Financial": "You chase a $5,000 cash first prize with a system you keep.",
@@ -14634,7 +14542,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 Mozilla Data Collective first prize with one submitted system by January 19, 2027."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted system by January 19, 2027."
     }
    ],
    "grades": [
@@ -14663,7 +14571,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 Mozilla Data Collective first prize with one submitted system by January 19, 2027.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted system by January 19, 2027.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Mozilla Data Collective competition page"
@@ -17518,8 +17426,8 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "both",
-   "why": "Cassava Technologies and the AI Skills and Compute Africa Foundation launched the Africa AiPreneur Prize on December 15, 2026. Applications close January 22, 2027, and ten finalists pitch in Kigali on March 22, 2027. The winner receives $200,000 in cash and $100,000 in computing power. The runner-up receives $50,000 in cash and $50,000 in Cassava tokens. The prize is open to legally registered African companies building with AI at the core of their work, in Africa and for Africa, and applications are accepted in English and French. You send this call to one such company that builds on open source or open weights models, so the cash and the compute land on a team that keeps its models runnable by others. You send it only to a company that commits to releasing or running one open source or open weights model.",
-   "likelihood": "Very likely (about 90%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI.",
+   "why": "Cassava Technologies and the AI Skills and Compute Africa Foundation launched the Africa AiPreneur Prize on December 15, 2026. Applications close January 22, 2027, and ten finalists pitch in Kigali on March 22, 2027. The winner receives $200,000 in cash and $100,000 in computing power. The runner-up receives $50,000 in cash and $50,000 in Cassava tokens. The prize is open to legally registered African companies building with AI at the core of their work, in Africa and for Africa, and applications are accepted in English and French. You send this call to one such company that builds on open source or open weights models, so the cash and the compute land on a team that keeps its models runnable by others. You send it only to a company that commits to releasing or running one open source or open weights model. You find one through an African founder community or accelerator list and you send the prize page there.",
+   "likelihood": "Likely (about 70%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI.",
    "confidence": "high, based on the Cassava Technologies prize page for the amounts, the deadline, and the eligibility gate",
    "impacts": {
     "Financial": "You help one company reach $200,000 in cash and $100,000 in computing power if that company wins. You keep a named contact at a funded team that builds on open models.",
@@ -17574,7 +17482,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI."
+     "text": "Likely (about 70%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI."
     }
    ],
    "grades": [
@@ -17603,7 +17511,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very likely (about 90%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI.",
+     "claim": "Likely (about 70%) you can complete the Share step today by sending the prize page to one registered African company that builds with AI.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Cassava Technologies Africa AiPreneur Prize page"
@@ -17820,8 +17728,8 @@
    "title": "Send the Nebius PhD Fellowship to a PhD student by January 15: up to $120,000 for open post-training and inference work",
    "decision": "Share",
    "openness": "both",
-   "why": "Nebius offers a PhD Fellowship of up to 120,000 dollars per award, internship included. Applications are due January 15, and the fellowship period runs September 2027 to May 2028. Applicants must be full-time PhD students at an accredited university, starting in the second year or later. Fellows complete a mandatory 3-month internship, remote or in the Bay Area. Nebius names inference optimization, post-training, agentic systems, confidential AI computing, and agent security as research areas. Nebius states work that makes post-training pipelines more reproducible and open is especially valued. Nebius states no open source release mandate on the program page, so you present the fellowship as funding that values open work, never as a promise of open releases. You send the program page to one PhD student whose work keeps models runnable by others. You send it only to a student who commits to publishing post-training weights, code, and data openly.",
-   "likelihood": "Very likely (about 90%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student.",
+   "why": "Nebius offers a PhD Fellowship of up to 120,000 dollars per award, internship included. Applications are due January 15, and the fellowship period runs September 2027 to May 2028. Applicants must be full-time PhD students at an accredited university, starting in the second year or later. Fellows complete a mandatory 3-month internship, remote or in the Bay Area. Nebius names inference optimization, post-training, agentic systems, confidential AI computing, and agent security as research areas. Nebius states work that makes post-training pipelines more reproducible and open is especially valued. Nebius states no open source release mandate on the program page, so you present the fellowship as funding that values open work, never as a promise of open releases. You send the program page to one PhD student whose work keeps models runnable by others. You send it only to a student who commits to publishing post-training weights, code, and data openly. You find one through a university lab page or a PhD community list and you send the fellowship page there.",
+   "likelihood": "Likely (about 70%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student.",
    "confidence": "medium, based on the Nebius program page for the amount, the deadline, and the eligibility rules, with the January 15 year read from the September 2027 fellowship start on the same page",
    "impacts": {
     "Financial": "You help one PhD student reach up to 120,000 dollars in fellowship funding. You keep a named contact in a research lab that works in the open.",
@@ -17878,7 +17786,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student."
+     "text": "Likely (about 70%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student."
     }
    ],
    "grades": [
@@ -17913,7 +17821,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very likely (about 90%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student.",
+     "claim": "Likely (about 70%) you can complete the Share step today by sending the Nebius PhD Fellowship page to one eligible PhD student.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Nebius PhD Fellowship Program page"
@@ -18482,7 +18390,7 @@
     "amount_usd": 2000
    },
    "why": "AMD and Zindi run a challenge where you predict contact risk from simulated robot sensor data. The prize pool is $10,000 cash: $5,000 for first place, $3,000 for second, and $2,000 for third. The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone. Prize eligibility also requires the free ROCm Certified Associate certification, AMD hardware or software such as ROCm in your solution, and registration on Zindi. AMD lists Phase One through February 14, 2027, and the same page says Phase 1 submissions close January 31, 2027, so you submit by January 31 to be safe. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable safety work in a separate open project. Eligible participants can also apply for $100 in AMD Developer Cloud credits, which is credits, not cash. You build on one fully open pretrained model, and you publish your weights and recipe in the separate open project. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted model by January 31.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by January 31.",
    "confidence": "high, based on the AMD challenge page for prizes, dates, and eligibility and the Zindi rules for open source tools and copyright assignment",
    "impacts": {
     "Financial": "AMD and Zindi pay you $5,000 cash if your robot safety model takes first place. You keep the ROCm certification and a safety demo you show small robot builders.",
@@ -18539,7 +18447,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted model by January 31."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by January 31."
     }
    ],
    "grades": [
@@ -18574,7 +18482,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $5,000 first prize with one submitted model by January 31.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by January 31.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the AMD challenge page"
@@ -23485,7 +23393,7 @@
    "decision": "Share",
    "openness": "both",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "MassTech will fund Massachusetts teams that develop, fine-tune, or adapt AI models in priority sectors. Applications close January 29, 2027, and the lead applicant must be a Massachusetts college, university, or nonprofit. A respondent may request up to $1,000,000 for capital work, with a 25 percent match, and every awardee must share at least one public artifact. The program names release of models under open-source licenses as a benefit, and it does not require that release on every project. You send this call to one Massachusetts nonprofit and you ask that team to commit in its proposal to release the model, the training data it can share, and the code under an open source license.",
+   "why": "MassTech will fund Massachusetts teams that develop, fine-tune, or adapt AI models in priority sectors. Applications close January 29, 2027, and the lead applicant must be a Massachusetts college, university, or nonprofit. A respondent may request up to $1,000,000 for capital work, with a 25 percent match, and every awardee must share at least one public artifact. The program names release of models under open-source licenses as a benefit, and it does not require that release on every project. You send this call to one Massachusetts nonprofit and you ask that team to commit in its proposal to release the model, the training data it can share, and the code under an open source license. You find one through a Massachusetts nonprofit directory and you send the call there.",
    "url": "https://aihub.masstech.org/massachusetts-ai-models-innovation-challenge",
    "evidence": {
     "primary": true,
@@ -23493,7 +23401,7 @@
     "label": "MassTech challenge page"
    },
    "sourced_from": "MassTech challenge page",
-   "likelihood": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit.",
+   "likelihood": "Likely (about 70%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit.",
    "confidence": "high, based on the MassTech challenge page for the deadline, the lead applicant rule, the amount, the match, and the public artifact rule",
    "impacts": {
     "Financial": "You keep a path to grant-funded open model work you cannot lead yourself.",
@@ -23538,7 +23446,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit."
+     "text": "Likely (about 70%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit."
     }
    ],
    "grades": [
@@ -23567,7 +23475,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very likely (about 90%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit.",
+     "claim": "Likely (about 70%) you can complete the Share step by January 10, 2027 by sending this call to one Massachusetts nonprofit.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -24917,7 +24825,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Vesuvius Challenge offers $150,000 for the best model that detects ink directly in a 3D CT volume, with a deadline of January 10, 2027. Your method takes one crop of at most 2.5 millimeters per side and uses no segmentation or outside crop information. The organizers expect a winning method to reveal at least ten consecutive letters in at least five reserved scroll regions. Your code, model weights, and training data must reach the public under an open license by the deadline, and the prize page accepts noncommercial licenses, so you release yours under a permissive license to keep the model fully open. You start from the public checkpoints and data the rules allow, and you submit through the official form before the deadline. You enter only if you already hold a working ink detection checkpoint and a team that can run it, because a cold start cannot plausibly reach the winning bar by January 10.",
+   "why": "Vesuvius Challenge offers $150,000 for the best model that detects ink directly in a 3D CT volume, with a deadline of January 10, 2027. Your method takes one crop of at most 2.5 millimeters per side and uses no segmentation or outside crop information. The organizers expect a winning method to reveal at least ten consecutive letters in at least five reserved scroll regions. Your code, model weights, and training data must reach the public under an open license by the deadline, and the prize page accepts noncommercial licenses, so you release yours under a permissive license to keep the model fully open. You start from the public checkpoints and data the rules allow, and you submit through the official form before the deadline. You enter only if you already hold a working ink detection checkpoint and a team that can run it, because a cold start cannot plausibly reach the winning bar by January 10. The money total counts none of the $150,000, because one winner takes it and no typical tier exists.",
    "likelihood": "Remote (about 3%) you complete the Exploit step by winning the Vesuvius prize by January 10 starting today, because existing scroll teams hold the lead and a cold start cannot plausibly reach the winning bar in 18 days.",
    "confidence": "medium, based on the Vesuvius Challenge prize page and announcement for the amount, the deadline, and the open release rule, with your model quality against other teams untested",
    "impacts": {
@@ -25003,11 +24911,7 @@
      "source_name": "analyst judgment based on the Vesuvius Challenge prize page"
     }
    ],
-   "featured": false,
-   "money": {
-    "kind": "cash",
-    "amount_usd": 150000
-   }
+   "featured": false
   },
   {
    "title": "Build one open source crop model for a classic ESP32 in the FarmEdge challenge for a $400 top prize",
@@ -25015,11 +24919,11 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 prize pool, open to all, solo or in a team of up to four. The rules require open source languages, tools, and publicly available open source packages only. Pretrained models must stay openly available to everyone, and you train only on the supplied training files under CC BY 4.0. The top five entrants advance to a hardware evaluation on a physical classic ESP32. You build one small crop model with an open stack, you submit up to three Markdown transcripts, and you keep the firmware project reproducible from a clean copy. The challenge closes March 1, 2027 with prizes of $400, $300, and $300. Winners assign winning code copyright to Zindi, so you keep a separate open project of your own. The top prize is $400, so the money total counts $400, not the $1,000 pool.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field.",
+   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 prize pool, open to all, solo or in a team of up to four. The rules require open source languages, tools, and publicly available open source packages only. Pretrained models must stay openly available to everyone, and you train only on the supplied training files under CC BY 4.0. The top five entrants advance to a hardware evaluation on a physical classic ESP32. You build one small crop model with an open stack, you submit up to three Markdown transcripts, and you keep the firmware project reproducible from a clean copy. The challenge closes March 1, 2027 with prizes of $400, $300, and $300. Winners assign winning code copyright to Zindi, so you keep a separate open project of your own. The prizes are $400, $300, and $300, so the money total counts the $300 tier, not the $400 top prize or the $1,000 pool.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a $300 FarmEdge prize tier, because your firmware must rebuild cleanly and your transcript score must top the field.",
    "confidence": "medium, based on the Zindi FarmEdge rules page for the prize pool, the open stack rule, and the ESP32 evaluation, with your transcript score against other entrants untested",
    "impacts": {
-    "Financial": "Zindi pays you $400 cash if your crop model takes the top FarmEdge prize. You keep a reproducible ESP32 firmware project small farms can hire you to adapt.",
+    "Financial": "Zindi pays you $300 cash if your crop model takes a $300 FarmEdge prize tier, and $400 if it takes the top prize. You keep a reproducible ESP32 firmware project small farms can hire you to adapt.",
     "Social": "You show farm and hardware teams a crop model running on a classic ESP32. You build bridging ties with teams that need open edge models.",
     "Health": "You let a small chip watch crops instead of walking fields to check every plant. You keep farm data on local hardware and protect your time.",
     "Moral": "You build with open source packages and openly available pretrained models only. You prove a fully open stack can run where a closed cloud model cannot reach."
@@ -25067,7 +24971,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a $300 FarmEdge prize tier, because your firmware must rebuild cleanly and your transcript score must top the field."
     }
    ],
    "grades": [
@@ -25090,7 +24994,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning the $400 top prize, because your firmware must rebuild cleanly and your transcript score must top the field.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by winning a $300 FarmEdge prize tier, because your firmware must rebuild cleanly and your transcript score must top the field.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the Zindi FarmEdge rules page"
@@ -26904,7 +26808,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant that runs on your own computer. The card licenses it under Apache 2.0, and it is built on Qwen3.8-27B, also Apache 2.0. This is open weights, a subset of open source: no training data release is stated, so you cannot rebuild it end to end, and the card calls this a first checkpoint while training continues. It earns its place over a fully open pick on size alone: a 27B class assistant fits next to your other apps on a laptop. It needs a patched llama.cpp build, not stock llama.cpp, and its benchmarks are maker reported. You install it for people who want an assistant that keeps their questions on their own machine, and you test it on their real tasks before you charge. Your customer type is privacy conscious professionals and small offices. Their recurring pain is plain: drafting, questions, and document help need answers without sending material to hosted services. You reach them through local outreach and referrals, with no enterprise sales cycle. You test a price of $300 to $600 for setup, and you charge only after a paid pilot proves quality on their real work.",
+   "why": "Loyal 6GB is a 26.90B parameter ternary model in one 6.16 GB GGUF file with a 262K context window, built for a personal assistant that runs on your own computer. The card licenses it under Apache 2.0, and it is built on Qwen3.8-27B, also Apache 2.0. This is open weights, a subset of open source: no training data release is stated, so you cannot rebuild it end to end, and the card calls this a first checkpoint while training continues. Its size fits this job, and a fully open model stays the default elsewhere: a 27B class assistant fits next to your other apps on a laptop. It needs a patched llama.cpp build, not stock llama.cpp, and its benchmarks are maker reported. You install it for people who want an assistant that keeps their questions on their own machine, and you test it on their real tasks before you charge. Your customer type is privacy conscious professionals and small offices. Their recurring pain is plain: drafting, questions, and document help need answers without sending material to hosted services. You reach them through local outreach and referrals, with no enterprise sales cycle. You test a price of $300 to $600 for setup, and you charge only after a paid pilot proves quality on their real work.",
    "likelihood": "Even chance (about 45%) you complete the Exploit step this quarter by landing one paying client among privacy conscious professionals and small offices through local outreach and referrals.",
    "confidence": "medium, based on the Loyal 6GB model card for the size, the Apache 2.0 license, and the patched llama.cpp run path, with maker benchmark claims still to test on your work",
    "impacts": {
@@ -27011,7 +26915,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "Perplexity released Hydra 1 Flash weights under the MIT license on December 16, 2026. It is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for single agent and multi agent web research, with a Rust harness and CLI from Perplexity. This is open weights, a subset of open source: no training data release is stated on the card, so you cannot rebuild it end to end. It earns its place over a fully open pick on checked quality: independent Vals AI evaluations on the card rank it the top open weight model on Legal Research Bench v2 as of December 16, 2026. The weights are server class, so you rent GPU capacity or use a hosted endpoint, run the harness on client questions, and sell reports you check yourself before delivery. Your customer type is consultants and small professional firms. Their recurring pain is plain: research and report preparation take slow billable hours every week. You reach them through Upwork and local professional outreach, with no enterprise sales cycle. You test a price of $250 to $600 per checked report, and you charge only after a paid pilot proves quality on their real work.",
+   "why": "Perplexity released Hydra 1 Flash weights under the MIT license on December 16, 2026. It is a 321B parameter mixture of experts model, 8 of 288 experts active per token, post trained from GLM-5.3-Flash for single agent and multi agent web research, with a Rust harness and CLI from Perplexity. This is open weights, a subset of open source: no training data release is stated on the card, so you cannot rebuild it end to end. Its checked quality fits this job, and a fully open model stays the default elsewhere: independent Vals AI evaluations on the card rank it the top open weight model on Legal Research Bench v2 as of December 16, 2026. The weights are server class, so you rent GPU capacity or use a hosted endpoint, run the harness on client questions, and sell reports you check yourself before delivery. Your customer type is consultants and small professional firms. Their recurring pain is plain: research and report preparation take slow billable hours every week. You reach them through Upwork and local professional outreach, with no enterprise sales cycle. You test a price of $250 to $600 per checked report, and you charge only after a paid pilot proves quality on their real work.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying client among consultants and small professional firms through Upwork and local professional outreach.",
    "confidence": "medium, based on the Hydra 1 Flash model card for the MIT weights, the size, and the independent Vals AI results it reports, with your own report quality still to test",
    "impacts": {
@@ -28159,7 +28063,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "MyJellyLabs released Swan 1.0 on December 13, 2026 under Apache-2.0. Swan 1.0 is a 2 billion parameter voice model that makes 48 kHz speech and targets Hindi, Hinglish, and Indian English while keeping 30 base languages. The card names training corpora under CC-BY-4.0 and Apache-2.0, and it gives a Tesla T4 path plus edge and CPU paths. The card does not release the full training code and recipe, so Swan 1.0 is open weights, a subset of open source, not 7/7 rebuildable open source. The Hindi and Hinglish fit is the reason to pick it over a fully open model with weaker Hindi. You run Swan 1.0 on client hardware, you use only voices the client has consent to use, and you sell the private voice setup. Your customer type is Indian creators, training providers, and small businesses serving Hindi or Hinglish customers. Their recurring pain is plain: voiceover and announcements need repeated recording in the right language mix. You reach them through Fiverr, Upwork, and Indian creator or business communities, with no enterprise sales cycle. You test a price of $150 to $500 per project or $400 to $1,000 for a private setup, and you charge only after a paid pilot proves quality on their real work.",
+   "why": "MyJellyLabs released Swan 1.0 on December 13, 2026 under Apache-2.0. Swan 1.0 is a 2 billion parameter voice model that makes 48 kHz speech and targets Hindi, Hinglish, and Indian English while keeping 30 base languages. The card names training corpora under CC-BY-4.0 and Apache-2.0, and it gives a Tesla T4 path plus edge and CPU paths. The card does not release the full training code and recipe, so Swan 1.0 is open weights, a subset of open source, not 7/7 rebuildable open source. The Hindi and Hinglish fit is the reason to pick these open weights for this Hindi job, with a fully open model as the default elsewhere. You run Swan 1.0 on client hardware, you use only voices the client has consent to use, and you sell the private voice setup. Your customer type is Indian creators, training providers, and small businesses serving Hindi or Hinglish customers. Their recurring pain is plain: voiceover and announcements need repeated recording in the right language mix. You reach them through Fiverr, Upwork, and Indian creator or business communities, with no enterprise sales cycle. You test a price of $150 to $500 per project or $400 to $1,000 for a private setup, and you charge only after a paid pilot proves quality on their real work.",
    "url": "https://huggingface.co/myjellylabs/Swan-1.0",
    "evidence": {
     "primary": true,
@@ -29299,7 +29203,7 @@
    "title": "Enter the Spark local agent challenge by January 3 for a $100 prize: run Spark-X2.6-1.7B on your own machine",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "The HER Hack-Astron #10 challenge pays one winner $100 and entry is free worldwide. You run an official Spark-X2.6 model locally through SparkACEHarness for one identifiable step, and the organizers recommend Spark-X2.6-1.7B. Spark-X2.6-1.7B weights carry an Apache-2.0 license, so you keep the workflow you build and you can sell it later. You turn sample support tickets into a checked spreadsheet, or you pick another repeated task one person needs done. You publish the full project in the Hugging Face Discussions area for the model you ran. You register the direct link in a comment on the challenge issue by January 3, 2027 at 23:59 UTC. Applying is not winning: one entry wins, and the honest gain is the $100 chance plus a public demo you reuse with clients.",
+   "why": "The HER Hack-Astron #10 challenge pays one winner $100 and entry is free worldwide. You run an official Spark-X2.6 model locally through SparkACEHarness for one identifiable step, and the organizers recommend Spark-X2.6-1.7B. Spark-X2.6-1.7B weights carry an Apache-2.0 license, so you keep the workflow you build and you can sell it later. You turn sample support tickets into a checked spreadsheet, or you pick another repeated task one person needs done. You publish the full project in the Hugging Face Discussions area for the model you ran. You register the direct link in a comment on the challenge issue by January 3, 2027 at 23:59 UTC. Applying is not winning: one entry wins, and the honest gain is the $100 chance plus a public demo you reuse with clients. The money total counts none of the $100, because one winner takes it and no typical tier exists.",
    "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
    "evidence": {
     "primary": true,
@@ -29395,11 +29299,7 @@
      "label": "Spark-X2.6-1.7B model card",
      "url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B"
     }
-   ],
-   "money": {
-    "kind": "cash",
-    "amount_usd": 100
-   }
+   ]
   },
   {
    "title": "Sell private stem separation to indie musicians with Inworld Voice Isolator v1.5",
