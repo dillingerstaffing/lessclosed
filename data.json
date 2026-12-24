@@ -451,6 +451,204 @@
    "links": [],
    "scripts": {},
    "featured": false,
+   "question_type": "estimative",
+   "title": "Sell checked Tibetan OCR batches to one Buddhist text archive with TrOCR-base",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "billingsmoore published a TrOCR-base checkpoint on December 23, 2026 for line-level OCR of typeset and woodblock-printed Tibetan text, under Apache-2.0. The checkpoint has 281.6M parameters, reads one line image at a time, and ships with public training and inference code. On its own held-out test split of 3,852 lines the maker reports a character error rate of 0.0406, so a human still checks every batch before an archive trusts it. Training data carries one open question: KhyentseWangpo is ODC-By, and the Karmapa8 dataset page states no license, so you name that gap before a client pays and you sell checked transcription work, never the dataset. This is open weights, a subset of open source, not fully open source, because the full training data terms do not all ship clean. Your customer type is a Buddhist text archive, a university Tibetan studies group, or a dharma publisher with scanned pages nobody has transcribed. You reach that archive through direct outreach to digitization leads with one measured batch on its own pages. You test a price of $500 to $2,000 for the first checked batch, the archive keeps the model and the text, and you sell the next volume only after the error rate holds on its pages.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Buddhist text archive for a checked TrOCR-base Tibetan OCR batch.",
+   "confidence": "medium, based on the TrOCR-base Tibetan OCR model card, with archive demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $2,000 for one checked Tibetan OCR batch on the archive's own pages. You earn more when the archive orders the next volume at the same checked rate.",
+    "Social": "You build bridging ties with archives and Tibetan studies groups who hold untranscribed scans. You become the person who states the dataset license gap before the sale.",
+    "Health": "You let the model draft each line so a checker corrects text instead of typing every syllable by hand. You keep your own hours on checking, not on retyping.",
+    "Moral": "You help an archive keep its texts readable on weights it can run without your permission. You defend honest terms by naming the Karmapa8 license gap up front."
+   },
+   "sourced_from": "TrOCR-base Tibetan OCR model card, billingsmoore",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/billingsmoore/trocr-base-tibetan-ocr-khyentsewangpo-karmapa8",
+    "label": "TrOCR-base Tibetan OCR model card"
+   },
+   "url": "https://huggingface.co/billingsmoore/trocr-base-tibetan-ocr-khyentsewangpo-karmapa8",
+   "hypotheses": [
+    "One Buddhist text archive pays you for a checked Tibetan OCR batch and orders the next volume.",
+    "The Karmapa8 license gap, line preparation work, or error rate stops every archive you reach, and nobody pays you."
+   ],
+   "diagnostic_evidence": "A paid batch with a measured error rate on archive pages supports the first hypothesis. Archives choosing manual transcription after seeing the license gap and error rate support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Buddhist text archive with untranscribed scans and a batch budget.",
+     "test": "Offer one measured batch to five such archives and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "One archive pays for a checked batch",
+    "The archive orders a second volume",
+    "Karmapa8 gains a stated license"
+   ],
+   "reroute_if": "One archive pays and orders more: stay Exploit and sell the next volume. The error rate fails on archive pages: move to Ensure and retest before you sell again.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "billingsmoore published a TrOCR-base checkpoint on December 23, 2026 for line-level Tibetan OCR under Apache-2.0, with 281.6M parameters and public training and inference code."
+    },
+    {
+     "type": "fact",
+     "text": "On its held-out test split of 3,852 lines the maker reports a character error rate of 0.0406."
+    },
+    {
+     "type": "fact",
+     "text": "KhyentseWangpo is ODC-By and the Karmapa8 dataset page states no license."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Buddhist text archive with untranscribed scans and a batch budget."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Buddhist text archive for a checked TrOCR-base Tibetan OCR batch."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "billingsmoore published a TrOCR-base checkpoint on December 23, 2026 for line-level Tibetan OCR under Apache-2.0, with 281.6M parameters and public training and inference code.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TrOCR-base Tibetan OCR model card"
+    },
+    {
+     "claim": "On its held-out test split of 3,852 lines the maker reports a character error rate of 0.0406.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TrOCR-base Tibetan OCR model card"
+    },
+    {
+     "claim": "KhyentseWangpo is ODC-By and the Karmapa8 dataset page states no license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "TrOCR-base Tibetan OCR model card"
+    },
+    {
+     "claim": "You can reach one Buddhist text archive with untranscribed scans and a batch budget.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Buddhist text archive for a checked TrOCR-base Tibetan OCR batch.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the TrOCR-base Tibetan OCR model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "title": "Sell one on-device depth pilot to an indie Android app maker with Depth-NPU-ONNX",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "why": "Jens-Duttke published Depth-NPU-ONNX on December 23, 2026: Depth Anything V2 Small and MiDaS v2.1 Small rewritten for the Qualcomm Snapdragon NPU through ONNX Runtime's QNN provider. The Depth Anything file is 26 MB under Apache-2.0 and the MiDaS file is 18 MB under MIT. Output is relative inverse depth, near reads high, with no physical units. On 14 photos the maker reports wrong depth order on 3.1% of point pairs for Depth Anything and 8.9% for MiDaS. The conversion was tried on one tablet with a Snapdragon 888, other Snapdragons stay untested, and a first session compiles the graph on device, about 4 seconds for MiDaS and close to 2 minutes for Depth Anything. These are open weights, a subset of open source, not fully open source, because no training data or rebuild recipe ships with the converted files. Your customer type is an indie Android photo or camera app maker who wants lens blur, background separation, or selection by distance with no cloud bill and no photo leaving the phone. You reach that maker through Android developer communities and freelance marketplaces with one measured pilot on the maker's own photos and target phone. You test a price of $750 to $2,500 for the pilot, you name the relative depth limit and the one tested chip before anyone pays, and you sell the second feature only after the pilot holds up on the maker's device.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Android app maker for an on-device Depth-NPU-ONNX depth pilot.",
+   "confidence": "medium, based on the Depth-NPU-ONNX model card and its license table, with client demand and other Snapdragon chips untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one measured depth pilot on the maker's own phone. You earn more when the maker orders the second depth feature in the same app.",
+    "Social": "You build bridging ties with indie Android makers who want camera features with no cloud bill. You become the person who states the relative depth limit before the sale.",
+    "Health": "You keep user photos on the phone so nobody uploads a face to a depth server. You keep your support hours free of a hosted inference bill.",
+    "Moral": "You ship open weights a maker can inspect, keep, and run without your permission. You defend honest limits by naming the one tested chip up front."
+   },
+   "sourced_from": "Depth-NPU-ONNX model card, Jens-Duttke",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Jens-Duttke/Depth-NPU-ONNX",
+    "label": "Depth-NPU-ONNX model card"
+   },
+   "url": "https://huggingface.co/Jens-Duttke/Depth-NPU-ONNX",
+   "hypotheses": [
+    "One indie Android maker pays you for an on-device depth pilot and ships the feature.",
+    "Untested chips, first compile time, or relative depth quality stops every maker you reach, and nobody pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot measured on the maker's target phone supports the first hypothesis. Makers choosing a hosted depth API after seeing chip and quality limits support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie Android maker with a camera feature and a pilot budget.",
+     "test": "Offer one measured pilot to five such makers and count paid replies, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "One maker pays for a depth pilot",
+    "The maker reports the feature running on a second Snapdragon chip",
+    "A fully open depth model ships with training data and code"
+   ],
+   "reroute_if": "One maker pays and ships the feature: stay Exploit and sell the second depth feature. The pilot fails on the maker's chip: move to Ensure and retest before you sell again.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Jens-Duttke published Depth-NPU-ONNX on December 23, 2026, with Depth Anything V2 Small at 26 MB under Apache-2.0 and MiDaS v2.1 Small at 18 MB under MIT."
+    },
+    {
+     "type": "fact",
+     "text": "The output is relative inverse depth with no physical units, and the maker reports wrong depth order on 3.1% of point pairs for Depth Anything and 8.9% for MiDaS on 14 photos."
+    },
+    {
+     "type": "fact",
+     "text": "The conversion was tried on one Snapdragon 888 tablet, other Snapdragons stay untested, and first session compile took about 4 seconds for MiDaS and close to 2 minutes for Depth Anything."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie Android maker with a camera feature and a pilot budget."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Android app maker for an on-device Depth-NPU-ONNX depth pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Jens-Duttke published Depth-NPU-ONNX on December 23, 2026, with Depth Anything V2 Small at 26 MB under Apache-2.0 and MiDaS v2.1 Small at 18 MB under MIT.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Depth-NPU-ONNX model card"
+    },
+    {
+     "claim": "The output is relative inverse depth with no physical units, and the maker reports wrong depth order on 3.1% of point pairs for Depth Anything and 8.9% for MiDaS on 14 photos.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Depth-NPU-ONNX model card"
+    },
+    {
+     "claim": "The conversion was tried on one Snapdragon 888 tablet, other Snapdragons stay untested, and first session compile took about 4 seconds for MiDaS and close to 2 minutes for Depth Anything.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Depth-NPU-ONNX model card"
+    },
+    {
+     "claim": "You can reach one indie Android maker with a camera feature and a pilot budget.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Android app maker for an on-device Depth-NPU-ONNX depth pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Depth-NPU-ONNX model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
    "question_type": "warning",
    "title": "Do not sell a client deployment on UniMerge-Qwen3.5-9B until two merged checkpoints declare a license",
    "decision": "Ignore",
