@@ -446,6 +446,194 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one IndicOCR install on the client machine to one Indian publisher, never hosted",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Bodhan AI and AI4Bharat publish IndicOCR as a 33 million parameter layout model plus a 0.8 billion parameter block OCR model, about 1.83 GB in the repository. The card states printed recognition for English and 22 Indian languages and handwriting for English and 12 Indian languages, with reading-ordered Markdown, tables, and math. The maker reports 86.2 overall printed word accuracy and 66.7 overall handwriting word accuracy on its own IndicOCR sets, and the card states handwriting quality is still a work in progress. The Indic Open Model License version 1.0 permits commercial self-hosting at any scale with credit and the same license on derivatives you hand over. The same license requires Bodhan written sign-off before you run it as an API or hosted service other companies call directly, unless an exception applies, so you sell an install on the client machine and never hosted access. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone. Your customer type is an Indian textbook publisher, coaching chain, or edtech firm digitizing printed and handwritten pages in regional languages. You reach them through edtech communities, publisher contacts, and Upwork document work. You score a sample of their own pages first, you show the printed and handwriting scores separately, and you install only after the sample passes. You test a price of $1,500 to $2,500 for the install.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Indian publisher, coaching chain, or edtech firm for an IndicOCR install on its own machine.",
+   "confidence": "medium, based on the IndicOCR model card for size, languages, license terms, and maker reported accuracy, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $2,500 for one IndicOCR install after a scored sample of client pages passes. You keep support fees when the client digitizes new pages on its own machine.",
+    "Social": "You build bridging ties with Indian publishers and coaching chains that digitize regional language pages. You become the person who scores handwriting honestly before an install.",
+    "Health": "You keep client pages on a machine the client controls during every OCR run. You check scored batches in planned hours and keep your week free of page emergencies.",
+    "Moral": "You give the client weights it can keep and run under the license Bodhan states. You name the hosted API limit and the handwriting limit plainly before you quote."
+   },
+   "sourced_from": "IndicOCR model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/bodhan-ai/indic-ocr",
+    "label": "IndicOCR model card"
+   },
+   "url": "https://huggingface.co/bodhan-ai/indic-ocr",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One Indian publisher, coaching chain, or edtech firm pays for an IndicOCR install after a scored sample of its own pages passes.",
+    "Handwriting accuracy, license terms, or a cheap hosted page price eats the value, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a scored client sample supports the first hypothesis. Sample failures or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Indian publisher, coaching chain, or edtech firm that digitizes printed or handwritten pages in regional languages and wants them kept on its own machine.",
+     "test": "Offer one scored IndicOCR sample and install to five Indian publishers, coaching chains, or edtech firms and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your scored sample passes on printed client pages in the client language",
+    "One publisher or coaching chain pays for an install",
+    "Bodhan publishes training code and data for a full rebuild"
+   ],
+   "reroute_if": "Your sample passes and one firm pays: stay Exploit and sell installs. Handwriting or license terms block the sale: move to Ignore until a stronger checkpoint or clearer terms land.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Bodhan AI and AI4Bharat publish IndicOCR as a 33 million parameter layout model plus a 0.8 billion parameter block OCR model for English and 22 Indian languages in print and English and 12 Indian languages in handwriting."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 86.2 overall printed word accuracy and 66.7 overall handwriting word accuracy on its own IndicOCR sets, and the card states handwriting quality is still a work in progress."
+    },
+    {
+     "type": "fact",
+     "text": "The Indic Open Model License version 1.0 permits commercial self-hosting with credit and the same license on derivatives, and requires Bodhan written sign-off before hosted API service for other companies unless an exception applies."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Indian publisher, coaching chain, or edtech firm that digitizes printed or handwritten pages in regional languages and wants them kept on its own machine."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Indian publisher, coaching chain, or edtech firm for an IndicOCR install on its own machine."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Bodhan AI and AI4Bharat publish IndicOCR as a 33 million parameter layout model plus a 0.8 billion parameter block OCR model for English and 22 Indian languages in print and English and 12 Indian languages in handwriting.",
+     "source": "A",
+     "information": "1",
+     "source_name": "IndicOCR model card"
+    },
+    {
+     "claim": "The maker reports 86.2 overall printed word accuracy and 66.7 overall handwriting word accuracy on its own IndicOCR sets, and the card states handwriting quality is still a work in progress.",
+     "source": "A",
+     "information": "2",
+     "source_name": "IndicOCR model card, accuracy measured by the maker"
+    },
+    {
+     "claim": "The Indic Open Model License version 1.0 permits commercial self-hosting with credit and the same license on derivatives, and requires Bodhan written sign-off before hosted API service for other companies unless an exception applies.",
+     "source": "A",
+     "information": "1",
+     "source_name": "IndicOCR model card license summary"
+    },
+    {
+     "claim": "You can reach one Indian publisher, coaching chain, or edtech firm that digitizes printed or handwritten pages in regional languages and wants them kept on its own machine.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying Indian publisher, coaching chain, or edtech firm for an IndicOCR install on its own machine.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the IndicOCR model card"
+    }
+   ]
+  },
+  {
+   "title": "Do not sell video clips or setups on EverWorld-Omni-1.0 in the USA, EU, UK, or Republic of Korea",
+   "decision": "Ignore",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "EverWorld publishes EverWorld-Omni-1.0 as one 33 billion parameter checkpoint that generates 24 fps video and synchronized 32 kHz stereo sound from text, a first frame, keyframes, or references. The transformer alone is 61.73 GiB, and the card states a fresh install with shared MiniMax-H3 components is about 134 GiB. The card states the weights are a derivative of MiniMax-H3 under the MiniMax H3 Community License Agreement. The card states the Applicable Territory excludes the EU, UK, Republic of Korea, and USA, and downloading confirms you are inside the territory. You call it open weights, a subset of open source, not fully open source, because the card does not establish a full rebuild from released training code and data alone and the license limits where you may use it. A reader in an excluded territory has no lawful paid video service to sell from these weights without a separate license. You check the territory line before any download or client quote, and you pick a model whose license permits your territory for paid work.",
+   "likelihood": "Very likely (about 90%) you complete the Ignore step this quarter by skipping EverWorld-Omni-1.0 for any paid video work in the USA, EU, UK, or Republic of Korea.",
+   "confidence": "high, based on the EverWorld-Omni-1.0 model card for size, license, and territory terms",
+   "impacts": {
+    "Financial": "You keep your money by skipping a 134 GiB install you cannot sell from in an excluded territory. You spend the same hours on a video model whose license permits your client work.",
+    "Social": "You build bridging ties with video clients by naming license limits before a quote. You become the person who checks territory terms before a download.",
+    "Health": "You avoid long downloads and GPU runs for weights you cannot use in paid work. You keep your week for clips you can lawfully deliver.",
+    "Moral": "You respect the license the maker states while you defend models readers can lawfully use. You show clients the territory line instead of hiding it."
+   },
+   "sourced_from": "EverWorld-Omni-1.0 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0",
+    "label": "EverWorld-Omni-1.0 model card"
+   },
+   "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0",
+   "links": [],
+   "question_type": "warning",
+   "hypotheses": [
+    "A reader in an excluded territory who skips EverWorld-Omni-1.0 avoids building paid work on weights the license excludes there.",
+    "MiniMax grants a separate license or widens the territory, and paid work in an excluded territory becomes lawful."
+   ],
+   "diagnostic_evidence": "The territory line on the card supports the first hypothesis. A published territory change or separate license supports the second.",
+   "assumptions": [
+    {
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the EverWorld-Omni-1.0 card states the territory excludes you.",
+     "test": "Check your territory and each client territory against the card before any download or quote.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The card territory line still excludes the USA, EU, UK, and Republic of Korea",
+    "MiniMax publishes a wider territory or a separate license path",
+    "A client asks for EverWorld-Omni-1.0 clips from an excluded territory"
+   ],
+   "reroute_if": "The territory still excludes you: stay Ignore for paid work there. MiniMax widens the territory or grants you a license: move to Ensure and test one clip before you sell.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "EverWorld publishes EverWorld-Omni-1.0 as one 33 billion parameter checkpoint that generates 24 fps video and synchronized 32 kHz stereo sound, with a 61.73 GiB transformer and about 134 GiB on a fresh install."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the weights are a MiniMax-H3 derivative under the MiniMax H3 Community License Agreement and the Applicable Territory excludes the EU, UK, Republic of Korea, and USA."
+    },
+    {
+     "type": "assumption",
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the EverWorld-Omni-1.0 card states the territory excludes you."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you complete the Ignore step this quarter by skipping EverWorld-Omni-1.0 for any paid video work in the USA, EU, UK, or Republic of Korea."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "EverWorld publishes EverWorld-Omni-1.0 as one 33 billion parameter checkpoint that generates 24 fps video and synchronized 32 kHz stereo sound, with a 61.73 GiB transformer and about 134 GiB on a fresh install.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EverWorld-Omni-1.0 model card"
+    },
+    {
+     "claim": "The card states the weights are a MiniMax-H3 derivative under the MiniMax H3 Community License Agreement and the Applicable Territory excludes the EU, UK, Republic of Korea, and USA.",
+     "source": "A",
+     "information": "1",
+     "source_name": "EverWorld-Omni-1.0 model card"
+    },
+    {
+     "claim": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the EverWorld-Omni-1.0 card states the territory excludes you.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you complete the Ignore step this quarter by skipping EverWorld-Omni-1.0 for any paid video work in the USA, EU, UK, or Republic of Korea.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the EverWorld-Omni-1.0 model card"
+    }
+   ]
+  },
+  {
    "title": "Sell one private ticket triage pilot with NVIDIA Nemotron 3.5 Decision 8B to one small support team",
    "decision": "Exploit",
    "date": "2026-12-24",
@@ -8492,7 +8680,7 @@
    "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small research or consulting firm for a cited report pilot.",
    "confidence": "medium, based on the Ai2 model card and its reported benchmark results",
    "impacts": {
-    "Financial": "You sell cited research reports from a model you run yourself. You keep the margin a closed research API would take per seat. You test a price of $300 to $1,500 for one cited report pilot.",
+    "Financial": "You sell cited research reports from a model you run yourself. You keep the margin a closed research API would take per seat. You test a price of $150 to $400 for one cited report pilot.",
     "Social": "You publish one niche environment or report method other builders can copy. You build a bridging tie to clients who need research they can inspect.",
     "Health": "You let the agent read sources overnight instead of skimming tabs past midnight. You check citations in the morning with fresh eyes.",
     "Moral": "You show research with sources anyone can open and verify. You defend creating, using, and distributing open source AI by shipping inspectable work."
