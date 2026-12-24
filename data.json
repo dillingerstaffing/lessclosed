@@ -10350,7 +10350,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "The National Science Foundation funds small businesses that turn high risk technology into products people buy. Phase I pays up to $305,000 for 6 to 18 months of research and development. You first send a project pitch, and NSF invites you to send a full proposal only if staff accept the pitch. The next full proposal deadline is March 4, 2027, so you pitch now and leave time for the reply. Your firm must qualify as a small business concern with 500 employees or fewer, counting affiliates. You pitch one named fully open model product, with weights, training data, and code released so anyone can rebuild it.",
+   "why": "The National Science Foundation funds small businesses that turn high risk technology into products people buy. Phase I pays up to $305,000 for 6 to 18 months of research and development. You first send a project pitch, and NSF invites you to send a full proposal only if staff accept the pitch. The next full proposal deadline is March 4, 2027, so you pitch now and leave time for the reply. Your firm must qualify as a small business concern with 500 employees or fewer, counting affiliates. You pitch one named fully open model product, with weights, training data, and code released so anyone can rebuild it. NSF names a ceiling, not a typical award tier, so the stated ceiling is not counted in the money totals until a typical award tier is named.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning an NSF SBIR Phase I award, because a pitch invitation and a full proposal both stand before any award.",
    "confidence": "medium, based on the NSF SBIR solicitation for the Phase I amount, the pitch first rule, the March 4, 2027 deadline, and the no equity terms",
    "impacts": {
@@ -10449,11 +10449,7 @@
      "information": "3",
      "source_name": "NSF SBIR solicitation nsf26-510"
     }
-   ],
-   "money": {
-    "kind": "grant",
-    "amount_usd": 305000
-   }
+   ]
   },
   {
    "title": "Send this NAIRR Pilot call to a US research team that can win 12 months of compute to create an open source foundation model",
@@ -18758,7 +18754,7 @@
     "label": "Hugging Face Spaces overview"
    },
    "sourced_from": "Hugging Face Spaces overview",
-   "likelihood": "Likely (about 70%) you can complete the Exploit step this month by publishing one open model Space and applying for a community GPU grant from its Settings tab.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by receiving a Hugging Face community GPU grant for one open model Space, because Hugging Face publishes no approval rate. Applying is not receiving.",
    "confidence": "high, based on the Hugging Face Spaces overview for the grant route, with approval left to Hugging Face",
    "impacts": {
     "Financial": "You run a public open model demo without paying the GPU upgrade yourself if Hugging Face grants it. You turn demo visitors into private setup clients.",
@@ -18799,7 +18795,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you can complete the Exploit step this month by publishing one open model Space and applying for a community GPU grant from its Settings tab."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by receiving a Hugging Face community GPU grant for one open model Space, because Hugging Face publishes no approval rate. Applying is not receiving."
     }
    ],
    "grades": [
@@ -18822,7 +18818,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you can complete the Exploit step this month by publishing one open model Space and applying for a community GPU grant from its Settings tab.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by receiving a Hugging Face community GPU grant for one open model Space, because Hugging Face publishes no approval rate. Applying is not receiving.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the cited source and the stated gates"
@@ -22377,7 +22373,7 @@
    },
    "date": "2026-12-18",
    "question_type": "estimative",
-   "likelihood": "Likely (about 70%) you complete the Exploit step by submitting one working MiniCPM build by January 15 if the hardware is already in your hands. Winning the one Mac mini grand prize is a separate and much smaller chance.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the one Mac mini M6 grand prize, because every other working build competes for the same single prize. Submitting a build is not winning.",
    "confidence": "medium, based on the OpenBMB hardware track page for the dates, the eligible models, and the prizes, with your build and the judging untested",
    "grades": [
     {
@@ -22411,7 +22407,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you complete the Exploit step by submitting one working MiniCPM build by January 15 if the hardware is already in your hands. Winning the one Mac mini grand prize is a separate and much smaller chance.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the one Mac mini M6 grand prize, because every other working build competes for the same single prize. Submitting a build is not winning.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on OpenBMB hardware track page"
@@ -22453,7 +22449,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you complete the Exploit step by submitting one working MiniCPM build by January 15 if the hardware is already in your hands. Winning the one Mac mini grand prize is a separate and much smaller chance."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the one Mac mini M6 grand prize, because every other working build competes for the same single prize. Submitting a build is not winning."
     }
    ],
    "hypotheses": [
@@ -29216,6 +29212,95 @@
      "source_name": "analyst judgment, demand untested"
     }
    ]
+  },
+  {
+   "title": "Sell one private Neutrino-2 coding setup on a 16 GB Mac to a shop under the license thresholds",
+   "decision": "Exploit",
+   "date": "2026-12-23",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Fermion Research published Neutrino-2 on December 23, 2026. The model card describes a 26.4 billion parameter reasoning model compressed to 4.80 GB, running on a fanless 16 GB MacBook Air, with a 131,072 token context in 6.3 GB of RAM using Fermion-KV. Those speed and accuracy figures are vendor reported, so you test them on the client own repo before you claim them. The weights carry the Fermion Community License 1.1, not a standard open license: research, education, and personal use are free, organisations under US$1M revenue and under US$1M funding raised are free after they register once, and larger organisations need a commercial licence. Fermion-KV ships as a compiled binary with source promised later, and no training data to rebuild the checkpoint is published, so this is open weights under a conditional license, not fully open source. Your customer type is a small software shop or solo consultancy under both thresholds that wants private coding help without sending code to a hosted API. You reach that shop through direct outreach to small dev shops and Mac using consultants, with no enterprise sales cycle. You sell one paid setup first: you check the client against both license thresholds in writing, you register the client once, you install the local runtime and coding agent on its Mac, and you score the setup on real repo tasks before the shop relies on it. You never sell this setup to a client at or above either threshold without a Fermion commercial licence. You test a price of $750 to $2,500 for the setup.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software shop for a Neutrino-2 private coding setup, because the license threshold narrows the buyer pool and the speed and accuracy figures are vendor reported.",
+   "confidence": "low, based on the Neutrino-2 model card for license, size, and hardware claims, with vendor reported benchmarks only and client demand untested",
+   "impacts": {
+    "Financial": "You earn a $750 to $2,500 setup fee from one small software shop. That shop saves hosted model spend on coding help it runs on its own Mac.",
+    "Social": "You build bridging ties with small dev shops that want private coding help. You become the person who checks the license before the install, not after.",
+    "Health": "You test the setup in planned sittings on one bounded repo task set. Shop staff keep coding help local instead of waiting on a hosted queue.",
+    "Moral": "You run open weights only inside the Fermion Community License 1.1 thresholds and you state the conditional license plainly. You never call Neutrino-2 open source."
+   },
+   "sourced_from": "Neutrino-2 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "label": "Neutrino-2 model card"
+   },
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small software shop under both license thresholds pays for a setup after Neutrino-2 passes its real repo tasks on a 16 GB Mac.",
+    "Vendor reported speed or accuracy misses on real repo work, or buyers sit above the thresholds, and shops keep hosted coding help."
+   ],
+   "diagnostic_evidence": "A paid setup after scoring real repo tasks on the client Mac supports the first hypothesis. Shops rejecting the scored results, or failing the threshold check, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can install Neutrino-2 on a 16 GB Mac and score it against a small shop real repo tasks before selling.",
+     "test": "Install the fermion command line on a 16 GB Mac, run the local coding agent on sample repo tasks, and record speed and pass rate before you list the offer.",
+     "review_date": "2027-01-23"
+    }
+   ],
+   "indicators": [
+    "Your local run passes sample repo tasks on a 16 GB Mac",
+    "One small software shop under both thresholds pays for the setup",
+    "Fermion Research publishes Fermion-KV source or changes the community license terms"
+   ],
+   "reroute_if": "Your scored test convinces one shop under both thresholds and a client pays: stay Exploit and sell setups. Vendor figures miss on real repo work or buyers sit above the thresholds: move to Ignore until terms or evidence change.",
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fermion Research published Neutrino-2 on December 23, 2026 as a 26.4 billion parameter reasoning model compressed to 4.80 GB for a 16 GB MacBook Air."
+    },
+    {
+     "type": "fact",
+     "text": "Neutrino-2 weights carry the Fermion Community License 1.1: organisations under US$1M revenue and under US$1M funding raised are free after they register once, and larger organisations need a commercial licence."
+    },
+    {
+     "type": "assumption",
+     "text": "You can install Neutrino-2 on a 16 GB Mac and score it against a small shop real repo tasks before selling."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software shop for a Neutrino-2 private coding setup, because the license threshold narrows the buyer pool and the speed and accuracy figures are vendor reported."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fermion Research published Neutrino-2 on December 23, 2026 as a 26.4 billion parameter reasoning model compressed to 4.80 GB for a 16 GB MacBook Air.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Neutrino-2 model card"
+    },
+    {
+     "claim": "Neutrino-2 weights carry the Fermion Community License 1.1: organisations under US$1M revenue and under US$1M funding raised are free after they register once, and larger organisations need a commercial licence.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Neutrino-2 model card"
+    },
+    {
+     "claim": "You can install Neutrino-2 on a 16 GB Mac and score it against a small shop real repo tasks before selling.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software shop for a Neutrino-2 private coding setup, because the license threshold narrows the buyer pool and the speed and accuracy figures are vendor reported.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Neutrino-2 model card"
+    }
+   ],
+   "featured": false
   }
  ],
  "capital_definitions": {
