@@ -447,6 +447,204 @@
  "opportunities": [
   {
    "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Do not sell forecast batches on BB-POP or BB-DOP checkpoints under a noncommercial license",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Brightband published BB-POP and BB-DOP, two weather forecast models that forecast observations directly in 6 hour steps. The inference code is under Apache 2.0, and the checkpoints are released separately under CC BY-NC-SA 4.0, which is noncommercial. The demo downloads a checkpoint of about 1.1 GB and runs on a laptop, so the temptation to sell forecast batches to a farm, logistics firm, or energy trader is real. The checkpoint license blocks that sale, so you keep BB-POP and BB-DOP to research and internal evaluation until Brightband grants commercial terms in writing. This is open weights, a subset of open source, not fully open source, because the checkpoints carry a noncommercial license and you cannot rebuild them from released training data alone.",
+   "likelihood": "Likely (about 70%) you complete the Ignore step this quarter by keeping BB-POP and BB-DOP out of every paid forecast offer.",
+   "confidence": "high, based on the bb-pop repository license section",
+   "impacts": {
+    "Financial": "You keep the money you would spend building a forecast service you cannot legally sell. You spend it instead on a model whose license permits paid work.",
+    "Social": "You warn farms and logistics firms before they build plans on a noncommercial checkpoint. You build bridging ties with buyers who value a straight license answer.",
+    "Health": "You run the laptop demo for learning in one sitting. You keep your week free of a client dispute over forecast rights.",
+    "Moral": "You refuse to sell what the checkpoint license does not grant. You defend honest licensing for open models by honoring the terms a maker chose."
+   },
+   "sourced_from": "bb-pop repository, Brightband",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/brightbandtech/bb-pop",
+    "label": "bb-pop repository"
+   },
+   "url": "https://github.com/brightbandtech/bb-pop",
+   "hypotheses": [
+    "Brightband keeps the checkpoints noncommercial and paid forecast work stays blocked.",
+    "Brightband grants commercial checkpoint terms and a paid forecast pilot becomes legal."
+   ],
+   "diagnostic_evidence": "The repository license section naming CC BY-NC-SA 4.0 for checkpoints supports the first hypothesis. A written commercial license from Brightband supports the second.",
+   "assumptions": [
+    {
+     "text": "Farms, logistics firms, and energy traders would ask a solo builder for paid forecast batches from a laptop demo.",
+     "test": "Show the demo to three local operators, name the noncommercial limit first, and count who asks for commercial terms.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Brightband changes the checkpoint license",
+    "Brightband publishes commercial terms",
+    "A buyer asks for a paid forecast batch"
+   ],
+   "reroute_if": "Brightband grants commercial checkpoint terms in writing: move to Ensure and test one paid forecast pilot. The noncommercial license stands: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Brightband published BB-POP and BB-DOP as weather forecast models that forecast observations directly in 6 hour steps."
+    },
+    {
+     "type": "fact",
+     "text": "The bb-pop inference code is under Apache 2.0 and the checkpoints are under CC BY-NC-SA 4.0, which is noncommercial."
+    },
+    {
+     "type": "fact",
+     "text": "The bb-pop demo downloads a checkpoint of about 1.1 GB and runs on a laptop."
+    },
+    {
+     "type": "assumption",
+     "text": "Farms, logistics firms, and energy traders would ask a solo builder for paid forecast batches from a laptop demo."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ignore step this quarter by keeping BB-POP and BB-DOP out of every paid forecast offer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Brightband published BB-POP and BB-DOP as weather forecast models that forecast observations directly in 6 hour steps.",
+     "source": "A",
+     "information": "1",
+     "source_name": "bb-pop repository README"
+    },
+    {
+     "claim": "The bb-pop inference code is under Apache 2.0 and the checkpoints are under CC BY-NC-SA 4.0, which is noncommercial.",
+     "source": "A",
+     "information": "1",
+     "source_name": "bb-pop repository license section"
+    },
+    {
+     "claim": "The bb-pop demo downloads a checkpoint of about 1.1 GB and runs on a laptop.",
+     "source": "A",
+     "information": "1",
+     "source_name": "bb-pop repository demo section"
+    },
+    {
+     "claim": "Farms, logistics firms, and energy traders would ask a solo builder for paid forecast batches from a laptop demo.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ignore step this quarter by keeping BB-POP and BB-DOP out of every paid forecast offer.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the bb-pop repository license section"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "title": "Test ZAYA1.5-8B-Diffusion on one rented H200 before you sell a private coding setup to a small software shop",
+   "decision": "Ensure",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "why": "Zyphra published ZAYA1.5-8B-Diffusion, an 8.8B total and 1.3B active parameter model with a 131,072 token context under Apache 2.0. Zyphra reports 61.1 percent on the SWE-bench test set and up to 2.1 times faster decoding, and every score on the card is vendor reported with a technical report still to follow. The speedup needs the vLLM zaya image on NVIDIA Blackwell, H200, or DGX Spark, or on AMD Instinct MI355X, so you rent one H200 and prove it on one small shop repo first. Your customer type is a small software shop that wants private coding help without sending its code to a hosted model. You sell a tested private setup only after your own repo test passes, and you name the hardware bill before the shop pays. This is open weights, a subset of open source, not fully open source, because Zyphra says the training data was filtered and augmented in house and the synthetic data was generated in house, so you cannot rebuild it from released data alone.",
+   "likelihood": "Unlikely (about 30%) you complete the Ensure step this quarter by proving ZAYA1.5-8B-Diffusion on one small shop repo on a rented H200.",
+   "confidence": "medium, based on the ZAYA1.5-8B-Diffusion model card and its vendor reported eval table",
+   "impacts": {
+    "Financial": "You charge $750 to $2,500 for one tested private coding setup after the rented H200 test passes. You earn more when the shop adds a second team or repo.",
+    "Social": "You give small software shops a private coding option they can inspect and run. You build bridging ties with shops that keep code on their own machines.",
+    "Health": "You run the test on one rented GPU for a fixed window. You keep your week free of a permanent server bill while you learn whether it works.",
+    "Moral": "You tell the shop the scores are vendor reported before the shop pays. You defend private coding tools a shop can own and audit."
+   },
+   "sourced_from": "ZAYA1.5-8B-Diffusion model card, Zyphra",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+    "label": "ZAYA1.5-8B-Diffusion model card"
+   },
+   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+   "hypotheses": [
+    "One small software shop pays for a private coding setup after ZAYA1.5-8B-Diffusion passes a test on its own repo.",
+    "The vendor reported scores do not hold on real shop code and the sale ends at the test."
+   ],
+   "diagnostic_evidence": "A rented H200 test on the shop own repo with usable checked patches supports the first hypothesis. Repeated failed patches on core shop tasks support the second.",
+   "assumptions": [
+    {
+     "text": "Small software shops will pay a solo builder for a private coding setup on ZAYA1.5-8B-Diffusion after a repo test.",
+     "test": "Pitch five small software shops with a fixed price repo test on a rented H200 and count replies.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Zyphra publishes the technical report",
+    "A shop repo test produces usable checked patches",
+    "A shop asks for a second team setup"
+   ],
+   "reroute_if": "Repo tests keep failing on core shop tasks: stay Ensure and retest on the next checkpoint. A shop pays and ships it: move to Exploit and sell the next setup.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Zyphra published ZAYA1.5-8B-Diffusion as an 8.8B total and 1.3B active parameter model with a 131,072 token context under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "Zyphra reports 61.1 percent on the SWE-bench test set and up to 2.1 times faster decoding, with a technical report still to follow."
+    },
+    {
+     "type": "fact",
+     "text": "The speedup needs the vLLM zaya image on NVIDIA Blackwell, H200, or DGX Spark, or on AMD Instinct MI355X."
+    },
+    {
+     "type": "assumption",
+     "text": "Small software shops will pay a solo builder for a private coding setup on ZAYA1.5-8B-Diffusion after a repo test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Ensure step this quarter by proving ZAYA1.5-8B-Diffusion on one small shop repo on a rented H200."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Zyphra published ZAYA1.5-8B-Diffusion as an 8.8B total and 1.3B active parameter model with a 131,072 token context under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZAYA1.5-8B-Diffusion model card"
+    },
+    {
+     "claim": "Zyphra reports 61.1 percent on the SWE-bench test set and up to 2.1 times faster decoding, with a technical report still to follow.",
+     "source": "A",
+     "information": "2",
+     "source_name": "ZAYA1.5-8B-Diffusion model card eval and throughput tables"
+    },
+    {
+     "claim": "The speedup needs the vLLM zaya image on NVIDIA Blackwell, H200, or DGX Spark, or on AMD Instinct MI355X.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ZAYA1.5-8B-Diffusion model card quickstart and limitations"
+    },
+    {
+     "claim": "Small software shops will pay a solo builder for a private coding setup on ZAYA1.5-8B-Diffusion after a repo test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Ensure step this quarter by proving ZAYA1.5-8B-Diffusion on one small shop repo on a rented H200.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ZAYA1.5-8B-Diffusion model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "capital": "Financial, Social bonding, Health, Moral",
    "links": [
     {

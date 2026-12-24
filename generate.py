@@ -634,7 +634,7 @@ redirects={
  "run-bienenelfe-mini-on-one-gpu-and-sell-private-english-and-german-document-work":"",
  "run-fm-pochi-32b-on-rented-gpus-and-sell-checked-proof-drafting":"",
  "run-zgcm-1-5-27b-on-one-gpu-and-sell-a-private-office-agent":"",
- "run-zaya1-5-8b-diffusion-on-one-gpu-and-sell-fast-private-coding-agent-work":"",
+ "run-zaya1-5-8b-diffusion-on-one-gpu-and-sell-fast-private-coding-agent-work":"test-zaya1-5-8b-diffusion-on-one-rented-h200-before-you-sell-a-private-coding-setup-to-a-small-software-shop",
  "run-nanbeige4-3-3b-on-your-own-machine-and-sell-private-office-and-coding-agent-setups":"",
  "run-grafana-gavel-1-flash-on-one-24-gb-gpu-and-sell-private-agent-session-grading":"",
  "build-a-private-in-browser-image-tool-with-diffusers-js-and-bonsai-image-then-sell-it-to-client-sites":"",
