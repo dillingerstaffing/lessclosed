@@ -446,6 +446,120 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "Uni-Merge-Qwen3.5-2B Apache 2.0 checkpoint",
+     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "warning",
+   "title": "Do not sell a Uni-Merge-Qwen3.5-4B document pilot to a client over the $2M line or as a competing service",
+   "decision": "Ignore",
+   "openness": "open weights",
+   "why": "inclusionAI published Uni-Merge-Qwen3.5-4B-General-10in1 on December 22, 2026. The checkpoint merges ten Qwen3.5-4B specialists for coding, document OCR, GUI grounding, and reasoning into one bfloat16 model. One local model for document work is a clean pitch to a small accounting or import firm. The license tag reads other, and the card says downstream use must comply with all upstream licenses. One merged specialist, llamaindex/OCRia-1, carries a modified OpenRAIL-M license that restricts non-research commercial use for organizations with over $2M in prior-year revenue or over $2M in total funding, and it prohibits competing services. A second merged specialist, inclusionAI/ZoomGain-4B, declares no explicit checkpoint license tag upstream. You check the client revenue and funding line before you quote, and you never sell this checkpoint as a competing document parsing service. The maker points you to the 9B or 2B checkpoints for permissive releases without the OCRia-1 restrictions, and the 2B card declares Apache 2.0. This is open weights, a subset of open source, not fully open source, because no training data or rebuild recipe ships with the merged weights.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ignore step today by skipping a Uni-Merge-Qwen3.5-4B sale to any client over the $2M line and skipping any competing service sale on it.",
+   "confidence": "high, based on the Uni-Merge-Qwen3.5-4B model card license section and the Apache 2.0 tag on the 2B card",
+   "impacts": {
+    "Financial": "You keep a $750 to $1,500 document pilot sale on weights you may sell. You avoid refunding a deployment a client over the $2M line cannot lawfully use.",
+    "Social": "You give small firms a straight answer about which merged checkpoints carry which terms. You build bridging ties with buyers who check licenses before they pay.",
+    "Health": "You skip a deployment you might have to tear down after a license objection. You keep your support hours for work that stays sold.",
+    "Moral": "You defend honest labeling of merged weights and their upstream terms. You exercise open weights rights only where each maker granted them."
+   },
+   "sourced_from": "Uni-Merge-Qwen3.5-4B-General-10in1 model card, inclusionAI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
+    "label": "Uni-Merge-Qwen3.5-4B model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
+   "hypotheses": [
+    "You skip the restricted sale and sell the same document workflow on the Apache 2.0 2B checkpoint.",
+    "inclusionAI republishes the 4B merge without the OCRia-1 specialist, and the checkpoint becomes sellable without the $2M line."
+   ],
+   "diagnostic_evidence": "A republished 4B card with a permissive license tag supports the second hypothesis. The current license other tag and upstream notice support the first.",
+   "assumptions": [
+    {
+     "text": "A small accounting or import firm client may cross the $2M revenue line, so you must ask before quoting this checkpoint.",
+     "test": "Ask each document pilot prospect for a revenue band before you name a checkpoint in the quote.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "inclusionAI republishes the 4B merge without OCRia-1",
+    "inclusionAI/ZoomGain-4B declares a checkpoint license",
+    "llamaindex changes the OCRia-1 license terms"
+   ],
+   "reroute_if": "The 4B merge ships with a permissive license chain: move to Ensure and test one document pilot. The restrictions stay: stay Ignore for clients over the line and sell the 2B checkpoint instead.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "inclusionAI published Uni-Merge-Qwen3.5-4B-General-10in1 on December 22, 2026, merging ten Qwen3.5-4B specialists into one bfloat16 checkpoint."
+    },
+    {
+     "type": "fact",
+     "text": "The card license tag reads other, and the card says downstream use must comply with all upstream licenses."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the OCRia-1 license restricts non-research commercial use for organizations with over $2M in prior-year revenue or over $2M in total funding, and prohibits competing services."
+    },
+    {
+     "type": "fact",
+     "text": "The card states inclusionAI/ZoomGain-4B declares no explicit checkpoint license tag upstream, and the maker points readers to the 9B or 2B checkpoints for permissive releases."
+    },
+    {
+     "type": "assumption",
+     "text": "A small accounting or import firm client may cross the $2M revenue line, so you must ask before quoting this checkpoint."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ignore step today by skipping a Uni-Merge-Qwen3.5-4B sale to any client over the $2M line and skipping any competing service sale on it."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "inclusionAI published Uni-Merge-Qwen3.5-4B-General-10in1 on December 22, 2026, merging ten Qwen3.5-4B specialists into one bfloat16 checkpoint.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Uni-Merge-Qwen3.5-4B model card"
+    },
+    {
+     "claim": "The card license tag reads other, and the card says downstream use must comply with all upstream licenses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Uni-Merge-Qwen3.5-4B model card license section"
+    },
+    {
+     "claim": "The card states the OCRia-1 license restricts non-research commercial use for organizations with over $2M in prior-year revenue or over $2M in total funding, and prohibits competing services.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Uni-Merge-Qwen3.5-4B model card license section"
+    },
+    {
+     "claim": "The card states inclusionAI/ZoomGain-4B declares no explicit checkpoint license tag upstream, and the maker points readers to the 9B or 2B checkpoints for permissive releases.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Uni-Merge-Qwen3.5-4B model card license section"
+    },
+    {
+     "claim": "A small accounting or import firm client may cross the $2M revenue line, so you must ask before quoting this checkpoint.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ignore step today by skipping a Uni-Merge-Qwen3.5-4B sale to any client over the $2M line and skipping any competing service sale on it.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Uni-Merge-Qwen3.5-4B model card"
+    }
+   ]
+  },
+  {
    "title": "Sell one offline Japanese read aloud install with chibi-tts, a 3.1 MB browser voice, to one indie language app or visual novel maker",
    "decision": "Exploit",
    "date": "2026-12-25",
