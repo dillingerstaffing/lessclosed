@@ -39878,6 +39878,94 @@
      "source_name": "analyst judgment based on the model card license section"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked searchable dispatch log pilot with ScanScribe v1.1.0 to one scanner app maker or local newsroom",
+   "why": "The ScanScribe Public Safety Radio v1.1.0 model card was published on December 24, 2026. The maker fine tuned English whisper-small.en for police, fire, EMS, and dispatch radio, with 242 million parameters. The weights use the MIT License, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the maker calls the training corpus proprietary and publishes no data that rebuilds the checkpoint. The maker reports 30.66 percent raw word error and 20.85 percent normalized word error on a held out split of 327 clips, against 43.44 percent raw for the untuned base. The maker also states regional street names and callsigns may miss, and automated output must never serve as an authoritative or life safety record without human verification. Your customer type is one indie scanner app maker or local newsroom that already records dispatch feeds and loses stories because the audio is not searchable. Their recurring pain is staff scrubbing audio by hand while unit IDs, 10 codes, and street numbers must come out as digits. You reach them by direct outreach to scanner app makers and local newsrooms. You test a price of $1,000 for one bounded pilot: you transcribe recorded feed audio the customer picks on a machine you control, a human checks the log, and the customer judges it against its own feed. You sell a searchable log only, and you sell no alerts and no authoritative record.",
+   "likelihood": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying scanner app maker or local newsroom for a human checked ScanScribe searchable log pilot on its own recorded dispatch feed.",
+   "confidence": "low, based on the ScanScribe v1.1.0 model card for license, size, and maker word error scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 for one bounded pilot after the customer checks the log against its own recorded feed. You keep repeat batches when new feed audio arrives.",
+    "Social": "You build bridging ties with scanner app makers and local newsrooms that record dispatch feeds. You become the person who makes their radio audio searchable.",
+    "Health": "You run one bounded batch of recorded audio at a desk pace you set. You keep live alert duty out of the pilot.",
+    "Moral": "You name the 30.66 percent raw word error, the regional vocabulary limit, and the human check plainly before you quote. You defend open weights by selling checked text, not benchmark claims."
+   },
+   "sourced_from": "ScanScribe Public Safety Radio v1.1.0 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/xxbubziexx/scanscribe-public-safety-radio-v1.1.0",
+    "label": "ScanScribe v1.1.0 model card"
+   },
+   "url": "https://huggingface.co/xxbubziexx/scanscribe-public-safety-radio-v1.1.0",
+   "hypotheses": [
+    "One scanner app maker or local newsroom pays for a pilot after your checked log beats hand scrubbing on its own recorded feed.",
+    "The word error rate hides missed unit IDs on real feeds, or no customer trusts the log enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a checked batch on customer feed audio supports the first hypothesis. Missed unit IDs the customer catches first, or no paid reply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one scanner app maker or local newsroom with a recorded dispatch feed that will share a bounded batch for a paid pilot.",
+     "test": "Offer one checked batch and one paid pilot to five scanner app makers or local newsrooms and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your checked log matches what dispatchers said on the customer feed",
+    "One scanner app maker or local newsroom pays for a ScanScribe pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next recorded batch. Your log misses unit IDs dispatchers said: move to Ignore until independent scores land.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ScanScribe v1.1.0 has 242 million parameters and MIT weights, and the maker calls the training corpus proprietary."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 30.66 percent raw word error on a held out split of 327 clips, against 43.44 percent raw for the untuned base."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one scanner app maker or local newsroom with a recorded dispatch feed that will share a bounded batch for a paid pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying scanner app maker or local newsroom for a human checked ScanScribe searchable log pilot on its own recorded dispatch feed."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ScanScribe v1.1.0 has 242 million parameters and MIT weights, and the maker calls the training corpus proprietary.",
+     "source": "B",
+     "information": "2",
+     "source_name": "ScanScribe v1.1.0 model card"
+    },
+    {
+     "claim": "The maker reports 30.66 percent raw word error on a held out split of 327 clips, against 43.44 percent raw for the untuned base.",
+     "source": "B",
+     "information": "3",
+     "source_name": "ScanScribe v1.1.0 model card"
+    },
+    {
+     "claim": "You can reach one scanner app maker or local newsroom with a recorded dispatch feed that will share a bounded batch for a paid pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying scanner app maker or local newsroom for a human checked ScanScribe searchable log pilot on its own recorded dispatch feed.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card and untested demand"
+    }
+   ]
   }
  ],
  "capital_definitions": {
