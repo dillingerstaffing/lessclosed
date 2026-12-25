@@ -83,7 +83,8 @@ def review_box(items,dec,with_ids=False):
 # Reviewed featured cards stay full. Unreviewed featured cards collapse
 # into one quiet row; opening it scrolls inside, each row deep-links.
 featured_reviewed=[o for o in opps if o.get("featured") and not o.get("review")]
-featured_unreviewed=[o for o in reversed(opps) if o.get("featured") and o.get("review")]
+# data.json is newest first; render in data order so newest sits at top of each group.
+featured_unreviewed=[o for o in opps if o.get("featured") and o.get("review")]
 featured_html="".join(feat_item(o) for o in featured_reviewed)+review_box(featured_unreviewed,"Ensure")
 assert featured_html, "featured section needs at least one featured opportunity in data.json"
 decnav="".join(f'<button type="button" data-dec="{x}" aria-pressed="false">{x} <b>{sum(1 for o in opps if o["decision"]==x)}</b></button>' for x in order)+'<button type="button" class="clear">Clear</button>'
@@ -186,7 +187,7 @@ for o in opps:
     if "osaidefense" in o.get("sourced_from",""):
         assert o.get("links"), f"osaidefense-sourced card needs links back: {o['title']}"
 for dec in order:
-    group=[o for o in reversed(opps) if o["decision"]==dec]
+    group=[o for o in opps if o["decision"]==dec]
     if not group: continue
     meaning={"Exploit":"Take it now.","Ensure":"Act now so you can take it later.","Share":"Send it to someone who can use it.","Ignore":"Skip it. Here is why."}[dec]
     opp_html+=f'<h2 id="{dec.lower()}" data-dec="{dec}">{dec} <span>{meaning}</span> <button class="copylink" aria-live="polite" data-anchor="{dec.lower()}" type="button">copy link</button> <span class="count">{len(group)}</span></h2>\n'

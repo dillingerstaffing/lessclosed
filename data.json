@@ -451,6 +451,99 @@
    "question_type": "estimative",
    "links": [
     {
+     "label": "Squeez release post",
+     "url": "https://huggingface.co/blog/adaamko/squeez"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one tool output pruning install with Squeez-2B to one small coding agent shop",
+   "why": "KR Labs released Squeez-2B under Apache 2.0, with its dataset and code under Apache 2.0 too. Squeez-2B is open weights, a subset of open source, not fully open source, because its Qwen 3.5 2B base cannot be rebuilt end to end from open training material. The 2B model reads one focused query and one raw tool observation, then returns the smallest verbatim evidence block, so test, grep, and log lines stay exact instead of paraphrased. KR Labs reports 0.86 recall at 92% compression on 618 held out examples across 27 tool types, and the model still drops about one relevant line in seven, so you keep the full output one step away and never sell pruning as deletion. Loading the model with transformers runs Python code from the repository, so you pin a revision you have read. Your customer type is one small coding agent shop that pays per token for a closed coding model and watches tool output eat its context budget on every run. You reach that shop through agent builder communities with a sample report on logs the shop picks first. You test a price of $500 to $1,500 for one install that pipes its test and log output through Squeez-2B on its own machine and reports kept lines against the full output. The Apache 2.0 license permits you to sell that work, and you keep a fully open model as your default pick for jobs a fully open model already does well.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small coding agent shop for a Squeez-2B tool output pruning install measured on its own logs.",
+   "confidence": "low, based on the Squeez-2B model card and release post for license, size, and limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one install after the shop checks kept lines against its own full logs. You keep a repeat fee when the shop adds a new tool type and needs a fresh sample check.",
+    "Social": "You build bridging ties with small coding agent shops that share context cost pain every week. You become the person who cuts log noise without sending logs away.",
+    "Health": "You run pruning batches on one small model at a desk pace you set. You bound each install to the agreed log sample and stop at that count.",
+    "Moral": "You put Apache 2.0 open weights to checkable work a shop can rerun without you. You name the open weights limit and the dropped lines plainly before you quote."
+   },
+   "sourced_from": "Squeez-2B model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/KRLabsOrg/squeez-2b",
+    "label": "Squeez-2B model card"
+   },
+   "url": "https://github.com/KRLabsOrg/squeez",
+   "hypotheses": [
+    "One small coding agent shop pays for a pruning install after Squeez-2B keeps the lines its team needs on its own logs.",
+    "Dropped lines on real shop logs make pruning untrusted, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a sample log check supports the first hypothesis. Kept lines that miss the failure block or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small coding agent shop that will share sample tool logs for a paid Squeez-2B pruning install.",
+     "test": "Offer one sample log report and one paid install to five small coding agent shops and count paid installs, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your install keeps the failure block in most sample logs at a compression the shop accepts",
+    "One small coding agent shop pays for a Squeez-2B pruning install"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell the next tool type. Real logs prove too lossy to trust: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "KR Labs released Squeez-2B under Apache 2.0, with its dataset and code under Apache 2.0 too, and the 2B model returns verbatim evidence lines from one raw tool observation."
+    },
+    {
+     "type": "fact",
+     "text": "KR Labs reports 0.86 recall at 92% compression on 618 held out examples across 27 tool types."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small coding agent shop that will share sample tool logs for a paid Squeez-2B pruning install."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small coding agent shop for a Squeez-2B tool output pruning install measured on its own logs."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "KR Labs released Squeez-2B under Apache 2.0, with its dataset and code under Apache 2.0 too, and the 2B model returns verbatim evidence lines from one raw tool observation.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Squeez-2B model card"
+    },
+    {
+     "claim": "KR Labs reports 0.86 recall at 92% compression on 618 held out examples across 27 tool types.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Squeez-2B model card"
+    },
+    {
+     "claim": "You can reach one small coding agent shop that will share sample tool logs for a paid Squeez-2B pruning install.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small coding agent shop for a Squeez-2B tool output pruning install measured on its own logs.",
+     "source": "F",
+     "information": "3",
+     "source_name": "analyst judgment from the cited model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
      "label": "Grafana Labs announcement",
      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
     }
