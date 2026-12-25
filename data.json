@@ -446,6 +446,108 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one offline Japanese read aloud install with chibi-tts, a 3.1 MB browser voice, to one indie language app or visual novel maker",
+   "decision": "Exploit",
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "simulacra-inc published chibi-tts, a 4.5 million parameter Japanese speech synthesizer with two fixed voices, yamato and mio, at 24 kHz. The int4 browser file is 3.1 MB and runs through chibi-runtime, and reading text also needs the separate chibi-yomi checkpoint for readings and accents, so you install the pair together and say so in the quote. The weights, the base files, and the code are under Apache 2.0, so you may sell the install and keep the fee. The training sentences are CC0 and every training clip is speech of a larger teacher model, so this is open weights, a subset of open source, not fully open source, because you cannot rebuild the teacher or the voices from released data alone. The maker reports a phoneme error rate under 1 percent on held out sentences and speech over 100 times faster than real time in Chrome on an Apple M5, and those are maker measurements. Your customer type is one indie Japanese language app, visual novel, or reading app maker who pays per character for hosted speech or cannot send user text to a server. Their recurring pain is a voice bill on every lesson or scene, plus no offline voice at all. You reach them through indie visual novel and language app communities and Upwork browser audio gigs. You test a price of $500 to $1,500 for one offline install with a checked sample pack on the client own text, two fixed voices only, and no voice cloning claim.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Japanese language app, visual novel, or reading app maker for a chibi-tts install.",
+   "confidence": "medium, based on the chibi-tts model card for license, file sizes, and maker measurements, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one offline Japanese read aloud install and checked sample pack. You keep the fee without per character bills, because the voice runs in the client browser.",
+    "Social": "You build bridging ties with indie Japanese language app and visual novel makers who need an offline voice. You become the person they call when a new scene batch needs audio.",
+    "Health": "You generate lesson and scene audio in the browser instead of recording and editing voice takes by hand. You keep your evenings for work you choose.",
+    "Moral": "You put a Japanese voice anyone can download and run into a real product. You prove open weights serve small makers the large hosted services price out."
+   },
+   "sourced_from": "chibi-tts model card, simulacra-inc",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/simulacra-inc/chibi-tts",
+    "label": "chibi-tts model card"
+   },
+   "url": "https://huggingface.co/simulacra-inc/chibi-tts",
+   "links": [
+    {
+     "label": "chibi-yomi readings checkpoint",
+     "url": "https://huggingface.co/simulacra-inc/chibi-yomi"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One indie Japanese language app or visual novel maker pays for a chibi-tts install after a checked sample on its own text.",
+    "Voice quality, reading errors, or the two fixed voices fail the client test, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a checked sample pack supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie Japanese language app, visual novel, or reading app maker who pays for hosted speech or ships no offline Japanese voice.",
+     "test": "Offer one chibi-tts install pilot to five indie makers and count paid replies, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your sample pack passes a human ear check on one client text set",
+    "One client pays for an install",
+    "simulacra-inc publishes a new checkpoint or runtime release"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next scene or lesson batch. Quality fails the test: move to Ignore for chibi-tts and sell a larger open speech model the client can run.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "chibi-tts is a 4.5 million parameter Japanese speech synthesizer with two fixed voices, a 3.1 MB int4 browser file, and a separate chibi-yomi checkpoint for readings."
+    },
+    {
+     "type": "fact",
+     "text": "The chibi-tts weights, base files, and code are under Apache 2.0, and the training sentences are CC0."
+    },
+    {
+     "type": "judgment",
+     "text": "An indie Japanese language app or visual novel maker gains an offline voice without per character bills."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie Japanese language app, visual novel, or reading app maker who pays for hosted speech or ships no offline Japanese voice."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Japanese language app, visual novel, or reading app maker for a chibi-tts install."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "chibi-tts is a 4.5 million parameter Japanese speech synthesizer with two fixed voices, a 3.1 MB int4 browser file, and a separate chibi-yomi checkpoint for readings.",
+     "source": "A",
+     "information": "1",
+     "source_name": "chibi-tts model card"
+    },
+    {
+     "claim": "The chibi-tts weights, base files, and code are under Apache 2.0, and the training sentences are CC0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "chibi-tts model card license and training data sections"
+    },
+    {
+     "claim": "An indie Japanese language app or visual novel maker gains an offline voice without per character bills.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    },
+    {
+     "claim": "You can reach one indie Japanese language app, visual novel, or reading app maker who pays for hosted speech or ships no offline Japanese voice.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie Japanese language app, visual novel, or reading app maker for a chibi-tts install.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the chibi-tts model card"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
@@ -1104,7 +1206,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one human checked historical manuscript transcription pilot with Rediscover CC-BY checkpoints to one archive",
-   "why": "The Rediscover commercial tier model card lists historical handwriting checkpoints with a per model license table, and the German Kurrent and Gothic Latin checkpoints carry CC-BY-4.0, so you may sell work built on those named checkpoints with attribution intact. The card separates them from noncommercial specialists and from CC-BY-SA checkpoints, and the source code is Apache-2.0. This is open weights, a subset of open source, not fully open source, because the card documents training corpora and provenance but publishes no full recipe to rebuild each checkpoint. The maker reports 10.87 percent character error on held out Gothic Latin against 17.33 percent zero shot, so you sell checked pages and never the benchmark. Your customer type is one small archive, genealogy digitization shop, or library vendor with recurring German Kurrent or medieval Latin pages that general OCR reads badly. Their recurring pain is staff transcribing hard pages by hand while scans stay unsearchable. You reach them through archive and genealogy communities and direct outreach to small digitization shops. You test a price of $750 to $2,500 for one pilot batch: you run the named CC-BY checkpoint locally on pages the customer picks, you check every line by hand, and you hand back searchable text the customer can judge before it pays for more batches.",
+   "why": "The Rediscover commercial tier model card lists historical handwriting checkpoints with a per model license table, and the German Kurrent file german_kurrent_ft.mlmodel and the Gothic Latin file latin_gothic_mufi_ppocrv6_ft.safetensors carry CC-BY-4.0, so you may sell work built on those two named files with attribution intact, and you never grab a share-alike or noncommercial file from the same repository by mistake. The card separates them from noncommercial specialists and from CC-BY-SA checkpoints, and the source code is Apache-2.0. This is open weights, a subset of open source, not fully open source, because the card documents training corpora and provenance but publishes no full recipe to rebuild each checkpoint. The maker reports 10.87 percent character error on held out Gothic Latin against 17.33 percent zero shot, so you sell checked pages and never the benchmark. Your customer type is one small archive, genealogy digitization shop, or library vendor with recurring German Kurrent or medieval Latin pages that general OCR reads badly. Their recurring pain is staff transcribing hard pages by hand while scans stay unsearchable. You reach them through archive and genealogy communities and direct outreach to small digitization shops. You test a price of $750 to $2,500 for one pilot batch: you run the named CC-BY checkpoint locally on pages the customer picks, you check every line by hand, and you hand back searchable text the customer can judge before it pays for more batches.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying archive or digitization shop for a human checked Rediscover transcription pilot on its own pages.",
    "confidence": "low, based on the Rediscover model card for per checkpoint licenses and self reported held out scores, with client demand untested",
    "impacts": {
@@ -1379,7 +1481,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one BrainToken EEG tokenization pilot to one small neurotech team, reconstruction checked, no clinical claims",
-   "why": "The Beijing Academy of Artificial Intelligence released BrainToken in December 2026. Four models turn brain and behavior recordings into discrete tokens. The human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters. The code and model weights use the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the repository publishes code and weights without the training data and recipe to rebuild the models. The maker says systematic evaluation is underway and full results will come with the BrainMU 1.0 technical report. The included example encodes one 64-channel EEG trial into 1,328 tokens on CPU or GPU and reconstructs the waveform. Your customer type is one small neurotech team that already plans a token based pipeline for its EEG recordings. Their recurring pain is preparing the same recordings again for each new analysis, and they want one token format they can reuse. You reach them by direct outreach to lab managers and small device teams. You test a price of $750 to $1,500 for one pilot that tokenizes one sample dataset, shows the reconstruction error beside the original signal, and hands back a script the team can rerun. You make no diagnosis and no clinical claim.",
+   "why": "The Beijing Academy of Artificial Intelligence released BrainToken in December 2026. Four models turn brain and behavior recordings into discrete tokens. The human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters. The code and model weights use the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the repository publishes code and weights without the training data and recipe to rebuild the models. The maker says systematic evaluation is underway and full results will come with the BrainMU 1.0 technical report. The included example encodes one 64-channel EEG trial into 1,328 tokens on CPU or GPU and reconstructs the waveform. Your customer type is one small neurotech research team that already plans a token based pipeline and holds non-clinical sample EEG data it may lawfully share with you. Their recurring pain is preparing the same recordings again for each new analysis, and they want one token format they can reuse. You reach them by direct outreach to lab managers and small device teams. You test a price of $750 to $1,500 for one pilot that tokenizes one shared sample dataset and delivers a reconstruction error report beside the original signal, and nothing more. You make no diagnosis and no clinical claim.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small neurotech team for a BrainToken EEG tokenization pilot checked against its own recordings.",
    "confidence": "low, based on the BrainToken repository for license, model size, and the unfinished evaluation, with client demand untested",
    "impacts": {
@@ -2851,7 +2953,7 @@
    "decision": "Exploit",
    "openness": "open source",
    "title": "Train two tiny offline crop models for one ESP32 and enter FarmEdge for a share of the $1,000 prize pool",
-   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total does not count this prize until the official page confirms the split and date. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project and publish your weights and recipe there. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
+   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total does not count this prize until the official page confirms the split and date. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project, and you publish those weights and recipe only after submissions close, because shared code during the challenge must go to all participants through the platform. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning one FarmEdge prize with one submitted ESP32 firmware project.",
    "confidence": "medium, based on the official Zindi challenge rules for entry, tools, data, and code assignment, with the prize split and closing date reported by secondary listings",
    "impacts": {
@@ -3058,7 +3160,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Build one weekly use tool on gpt-oss through Lightchain by January 30 for a typical $100 to $500 reward",
-   "why": "Lightchain runs Build with Lightchain for anyone with a plan. Approved builders get an API key with 1,000 LCAI in free credits, and the credits pay only for Lightchain model calls and cannot be withdrawn. The network serves open models such as gpt-oss and Qwen3, open weights, a subset of open source, not fully open source with a complete rebuild path. You build one new tool where a live gpt-oss model does real work for one community you belong to, such as a weekly chat digest for your Discord group. You publish the code on GitHub under the MIT License or a similar permissive license, and you arrange to transfer the repository to the Lightchain DAO GitHub organization, win or lose. You submit your GitHub link, a short demo, fresh install instructions, and a real job ID by January 30, 2027 at 23:59 UTC. Winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project. The tradeoff is plain: the credits and the reward are real, and the repository ends up owned by the DAO, so you build work you are glad to give away. The money total does not count this reward, because the program states no payout form.",
+   "why": "Lightchain runs Build with Lightchain for anyone with a plan, and everyone taking part must be a member of the Lightchain Discord. Approved builders get an API key with 1,000 LCAI in free credits, and the credits pay only for Lightchain model calls, have no cash value, and cannot be withdrawn. The program may end early if its budget runs out, so you submit as soon as your tool works. The network serves open models such as gpt-oss and Qwen3, open weights, a subset of open source, not fully open source with a complete rebuild path. You build one new tool where a live gpt-oss model does real work for one community you belong to, such as a weekly chat digest for your Discord group. You publish the code on GitHub under the MIT License or a similar permissive license, and you arrange to transfer the repository to the Lightchain DAO GitHub organization, win or lose. You submit your GitHub link, a short demo, fresh install instructions, and a real job ID by January 30, 2027 at 23:59 UTC. Winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project. The tradeoff is plain: the credits and the reward are real, and the repository ends up owned by the DAO, so you build work you are glad to give away. The money total does not count this reward, because the program states no payout form.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted Build with Lightchain tool by January 30, 2027, because the program team picks the winners and submitting guarantees nothing.",
    "confidence": "medium, based on the Lightchain program guide and program page for credits, deadline, license, and reward terms, with winner odds unstated",
    "impacts": {
@@ -39435,7 +39537,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one human checked moment finding pilot with LLaVA-OneVision-2.5-4B to one youth sports academy, recorded video the academy owns only",
-   "why": "The LLaVA-OneVision-2.5-4B-Instruct model card was published on December 25, 2026. The model has 5.25 billion parameters in total, a 4 billion parameter language model plus a vision tower, and the bfloat16 weights take about 9.9 GB. It reads images and video, it finds moments in time, and the maker reports a TimeLens Charades score of 61.3 and a QVHighlights score of 70.3 for temporal grounding. Those scores are the maker scores from single runs, and the card states each side reports its best score over the settings tried. The weights use the Apache 2.0 license. This is open weights, a subset of open source, not fully open source, because the model card does not publish the training data and recipe to rebuild the model. The modeling code ships with the weights, so you run it with trust_remote_code on a machine you control and you read that code before a client run. Your customer type is one youth sports academy or coaching business that records sessions and owns the footage. Their recurring pain is staff hours spent scrubbing recorded video to find the moments a coach asked for. You reach them by direct outreach to local academies and coaching businesses. You test a price of $400 to $900 for one bounded batch of recorded sessions, you return timestamps a human checked, and the footage stays on your machine or theirs. You sell no live monitoring and you make no claim about children beyond finding moments the coach named in footage the academy owns.",
+   "why": "The LLaVA-OneVision-2.5-4B-Instruct model card was published on December 25, 2026. The model has 5.25 billion parameters in total, a 4 billion parameter language model plus a vision tower, and the bfloat16 weights take about 9.9 GB. It reads images and video, it finds moments in time, and the maker reports a TimeLens Charades score of 61.3 and a QVHighlights score of 70.3 for temporal grounding. Those scores are the maker scores from single runs, and the card states each side reports its best score over the settings tried. The weights use the Apache 2.0 license. This is open weights, a subset of open source, not fully open source, because the model card does not publish the training data and recipe to rebuild the model. The modeling code ships with the weights, so you run it with trust_remote_code on a machine you control and you read that code before a client run. Your customer type is one youth sports academy or coaching business that records sessions and owns the footage. Their recurring pain is staff hours spent scrubbing recorded video to find the moments a coach asked for. You reach them by direct outreach to local academies and coaching businesses. You test a price of $400 to $900 for one bounded batch of recorded sessions, you run the model on the academy machine only under written academy consent that covers the processing, you return timestamps a human checked and nothing else, and you delete every copy you made after delivery. You sell no live monitoring and you make no claim about children beyond finding moments the coach named in footage the academy owns.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying youth sports academy or coaching business for a human checked moment finding pilot on recorded video it owns.",
    "confidence": "low, based on the LLaVA-OneVision-2.5-4B-Instruct model card for size, license, and maker scores, with client demand untested",
    "impacts": {
