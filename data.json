@@ -449,6 +449,120 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
+   "links": [
+    {
+     "label": "Ark-1 release announcement from Mycel",
+     "url": "https://mycel-ai.de/en/blog/announcements/ark-1-released-with-open-weights-on-hugging-face"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked funding brief pilot with Ark-1-8B to one small innovation consultancy, records cited",
+   "why": "Ark-1-8B reached Hugging Face on December 24, 2026 as Apache 2.0 open weights from Mycel in Berlin. It is an 8.9 billion parameter specialist built on Ministral 3 8B Instruct, and it writes sourced funding shortlists, comparisons, and briefs in English or German inside an agent that searches funding records. You call it open weights, a subset of open source, not fully open source, because the release holds weights and documentation while the tool definitions and system prompt stay out. The maker blind review credited Ark-1 on 38 of 44 synthetic requests against its untuned base, with two project team reviewers, and the maker states plainly that no real applicants or live traffic have tested it yet. Search is its weakest task, naming exactly the expected records in about half of search cases at best, so you sell briefs and comparisons on named calls first and a human checks every date, amount, and eligibility line against the original call. It was tested on one NVIDIA H100 with vLLM, so you price rented GPU time into the pilot instead of promising a laptop install. Your customer type is one small innovation consultancy or university research office that scans European and German funding calls every month for clients or labs. Their recurring pain is plain: staff rebuild the same shortlists and briefs by hand each cycle, and one missed deadline or wrong eligibility line costs a client a real application. You reach them through direct outreach to small consultancies and research offices, with no enterprise sales cycle. You test a price of $1,000 to $3,000 for one pilot batch of human checked briefs on named live calls, and you quote a monthly retainer only after the client checks your briefs against its own hand work.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small innovation consultancy or research office for a human checked Ark-1 funding brief pilot tested on its own live calls.",
+   "confidence": "low, based on the Ark-1 model page and the Mycel release announcement for license, size, limits, and maker run results, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $3,000 for one pilot batch of human checked funding briefs after a sample on named live calls wins the job. You keep monthly fees when the client sends the next funding cycle.",
+    "Social": "You build bridging ties with small innovation consultancies and research offices that track European funding. You become the person who shows cited records and checked dates before quoting a retainer.",
+    "Health": "You run brief batches in planned GPU hours you rent and switch off after each batch. You check dates and amounts at a desk pace you set.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and run on its own machines. You name the open weights limit, the synthetic testing, and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Ark-1 model page and Mycel release announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/mycel-ai/Ark-1-8B",
+    "label": "Ark-1 model page"
+   },
+   "url": "https://huggingface.co/mycel-ai/Ark-1-8B",
+   "hypotheses": [
+    "One small innovation consultancy or research office pays for a pilot batch after your human checked briefs on named live calls beat its hand work on time and cited dates.",
+    "Synthetic-only testing, weak search, or missing tool definitions make real briefs too costly to check, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a client check on named live calls supports the first hypothesis. Brief errors the client rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small innovation consultancy or research office that will share live funding questions for a paid pilot test.",
+     "test": "Offer one checked sample brief and one paid pilot to five small innovation consultancies or research offices and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample brief passes the client date, amount, and eligibility check on named live calls",
+    "One small innovation consultancy or research office pays for a funding brief pilot",
+    "Mycel publishes the tool definitions, system prompt, or results from real applicant use"
+   ],
+   "reroute_if": "Your sample wins and one client pays: stay Exploit and sell monthly brief batches. Real calls prove too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ark-1-8B reached Hugging Face on December 24, 2026 as Apache 2.0 open weights, with 8.9 billion parameters built on Ministral 3 8B Instruct."
+    },
+    {
+     "type": "fact",
+     "text": "The release holds weights and documentation while the tool definitions and system prompt stay out, so Ark-1 is open weights, a subset of open source, not fully open source with a complete rebuild path."
+    },
+    {
+     "type": "fact",
+     "text": "The maker blind review credited Ark-1 on 38 of 44 synthetic requests against its untuned base, and the maker states no real applicants or live traffic have tested it yet."
+    },
+    {
+     "type": "fact",
+     "text": "Search is its weakest task, naming exactly the expected records in about half of search cases at best, and it was tested on one NVIDIA H100 with vLLM."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small innovation consultancy or research office that will share live funding questions for a paid pilot test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small innovation consultancy or research office for a human checked Ark-1 funding brief pilot tested on its own live calls."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ark-1-8B reached Hugging Face on December 24, 2026 as Apache 2.0 open weights, with 8.9 billion parameters built on Ministral 3 8B Instruct.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Ark-1 model page"
+    },
+    {
+     "claim": "The release holds weights and documentation while the tool definitions and system prompt stay out, so Ark-1 is open weights, a subset of open source, not fully open source with a complete rebuild path.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Ark-1 model page"
+    },
+    {
+     "claim": "The maker blind review credited Ark-1 on 38 of 44 synthetic requests against its untuned base, and the maker states no real applicants or live traffic have tested it yet.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Ark-1 model page"
+    },
+    {
+     "claim": "Search is its weakest task, naming exactly the expected records in about half of search cases at best, and it was tested on one NVIDIA H100 with vLLM.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Ark-1 model page"
+    },
+    {
+     "claim": "You can reach one small innovation consultancy or research office that will share live funding questions for a paid pilot test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small innovation consultancy or research office for a human checked Ark-1 funding brief pilot tested on its own live calls.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Ark-1 model page and Mycel release announcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
    "links": [],
    "scripts": {},
    "featured": false,
