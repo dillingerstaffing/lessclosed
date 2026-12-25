@@ -8955,7 +8955,7 @@
    "title": "Apply by January 8 for a $100,000 RJI fellowship to build open source AI for newsrooms",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
-   "why": "The Reynolds Journalism Institute will pay a $100,000 stipend to one Emerging Technology Fellow, in three payments based on deliverables. First-round applications close on January 8, 2027. The fellowship begins on June 28, 2027, runs eight months, and stays remote with a couple of visits to RJI, and RJI covers the cost of those trips. Anyone can apply, anywhere, at any age or background, and you need not be a journalist. Your project must solve a journalism problem in a way that would not be possible without the emerging technology. You build, test, and launch the tool during the fellowship. The tool must be free, accessible, and open-source for journalists, newsrooms, and the public, and any journalist in the US must be able to use it at launch. You build with a fully open source model at 7/7, such as Apertus 8B or Olmo 3 7B, so a newsroom can run private document search on its own machines, inspect the model, and rebuild it. A 6/7 open weights model gives a newsroom downloadable weights with no rebuild, so you do not pick it here. You name your model, its size, and your serving cost in the proposal, and you keep reader and source documents inside the newsroom.",
+   "why": "The Reynolds Journalism Institute will pay a $100,000 stipend to one Emerging Technology Fellow, in three payments based on deliverables. First-round applications close on January 8, 2027. The fellowship begins on June 28, 2027, runs eight months, and stays remote with a couple of visits to RJI, and RJI covers the cost of those trips. Anyone can apply, anywhere, at any age or background, and you need not be a journalist. Your project must solve a journalism problem in a way that would not be possible without the emerging technology. You build, test, and launch the tool during the fellowship. The tool must be free, accessible, and open-source for journalists, newsrooms, and the public, and any journalist in the US must be able to use it at launch. You build with a fully open source model at 7/7, such as Apertus 8B or Olmo 3 7B, so a newsroom can run private document search on its own machines, inspect the model, and rebuild it. A 6/7 open weights model gives a newsroom downloadable weights with no rebuild, so you do not pick it here. You name your model, its size, and your serving cost in the proposal, and you keep reader and source documents inside the newsroom. The money total does not count this stipend, because RJI pays it to one fellow and no typical tier exists for a typical reader.",
    "url": "https://rjionline.org/about-rji-fellowships/",
    "evidence": {
     "primary": true,
@@ -9046,11 +9046,7 @@
    "diagnostic_evidence": "A second-round invitation supports the first hypothesis and weakens the second. A pass supports the second. An invitation followed by no finalist place weakens the first hypothesis and supports the second. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by January 8, 2027 supports neither hypothesis and moves the card per its reroute rule. Silence with no invitation before 2027-03-01 weakens both hypotheses and keeps the card at Exploit. Silence with no invitation and no pass on 2027-03-01 moves the card to Share per its reroute rule.",
    "links": [],
    "scripts": {},
-   "openness": "open source",
-   "money": {
-    "kind": "grant",
-    "amount_usd": 100000
-   }
+   "openness": "open source"
   },
   {
    "title": "Oppose the SAFE AI Act draft before introduction",
@@ -17348,7 +17344,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Kaggle and Google DeepMind committed $5 million across 2026 to 2027 for new AI benchmarks, and applications are open now on a rolling basis. The $5 million is the whole fund, not one team award, and Kaggle publishes no per team amount. You apply on the sponsorship track for universities and nonprofits or the partnerships track for companies, with open tasks and open scoring code that put fully open models on the board beside closed ones. Accepted teams also get free inference and compute, and Kaggle maintains the leaderboard as new models release.",
+   "why": "Kaggle and Google DeepMind committed $5 million across 2026 to 2027 for new AI benchmarks, and applications are open now on a rolling basis. The $5 million is the whole fund, not one team award, and Kaggle publishes no per team amount. You apply through a university or nonprofit on the sponsorship track or through a company on the partnerships track, so a solo reader joins one of those teams first, with open tasks and open scoring code that put fully open models on the board beside closed ones. Accepted teams also get free inference and compute, and Kaggle maintains the leaderboard as new models release.",
    "likelihood": "Very unlikely (about 10%) you receive Kaggle Benchmark Fund money after submitting a benchmark proposal, because submitting is not funding.",
    "confidence": "medium, based on the Kaggle Benchmark Fund post and fund page for the total, tracks, and rolling applications, with your proposal fit untested",
    "impacts": {
@@ -22184,7 +22180,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "open source",
-   "why": "Vultr runs an Open Source Credits Program for projects with 100 or more GitHub stars. You apply for cloud credits from $500 a year up to $30,000, and the credits are not cash. You spend them on builds, tests, demos, and project infrastructure for the open source AI code you maintain, on compute and GPUs you control. You keep your project portable and your releases public, so the credits buy runway without locking your stack to a hosted closed model. You apply only for a project that releases one fully open model, and you spend the credits hosting, training, or distributing those weights and a live demo of that model. The program starts at $500 a year and requires 100 or more GitHub stars. Higher tiers exist, and this card counts only the starting tier. The stated amount is not counted in the money totals, because the 100 star gate excludes a typical reader who has not met it yet.",
+   "why": "Vultr runs an Open Source Credits Program for projects with 100 or more GitHub stars. You apply for cloud credits from $500 a year up to $30,000, and the credits are not cash. You spend them on builds, tests, demos, and project infrastructure for the open source AI code you maintain, on compute and GPUs you control. You keep your project portable and your releases public, so the credits buy runway without locking your stack to a hosted closed model. You apply only for a project that releases one fully open model, and you spend the credits hosting, training, or distributing those weights and a live demo of that model. The program starts at $500 a year and requires 100 or more GitHub stars. Higher tiers exist. The stated amount is not counted in the money totals, because the 100 star gate excludes a typical reader who has not met it yet.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step this month by winning Vultr starting credits, because your project must already carry 100 or more GitHub stars.",
    "confidence": "high, based on the Vultr open source page for the star gate, the credit range, and the allowed uses",
    "impacts": {
@@ -36176,6 +36172,100 @@
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the Alderson model page"
+    }
+   ]
+  },
+  {
+   "title": "Do not sell robot practice video on MoRA-World weights in the USA, EU, UK, or Republic of Korea",
+   "decision": "Ignore",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Morphi AI released MoRA-World code, a technical report, and four adapters on December 23, 2026. MoRA-World predicts robot manipulation video from a starting image, robot actions, and camera motion, and each adapter is 5.18 GB or 6.35 GB on top of a MiniMax H3 backbone you download after requesting access. The repository license line reads Apache 2.0, and that line covers the original source code only. The same repository states model weights follow the MiniMax H3 Community License Agreement and upstream terms, including territorial restrictions, and that agreement excludes the European Union, the United Kingdom, the Republic of Korea, and the United States of America from its Applicable Territory. You call it open weights, a subset of open source, not fully open source, because the weights carry a territory limit and the release does not establish a full rebuild from released training data and code alone. A reader in an excluded territory has no lawful paid robot video service to sell from these weights without a separate license. You check which license covers the weights, not only the code, before any download or client quote, and you pick a robot model whose license permits your territory for paid work.",
+   "likelihood": "Very likely (about 90%) you complete the Ignore step this quarter by skipping MoRA-World for any paid robot video work in the USA, EU, UK, or Republic of Korea.",
+   "confidence": "high, based on the MoRA-World repository license section and the MiniMax H3 Community License Agreement territory definitions",
+   "impacts": {
+    "Financial": "You keep your money by skipping adapter downloads and GPU runs you cannot sell from in an excluded territory. You spend the same hours on a robot model whose license permits your client work.",
+    "Social": "You build bridging ties with robotics clients by naming weight license limits before a quote. You become the person who checks territory terms before a download.",
+    "Health": "You avoid long downloads and rollout runs for weights you cannot use in paid work. You keep your week for video you can lawfully deliver.",
+    "Moral": "You respect the license the maker states while you defend models readers can lawfully use. You show clients the territory line instead of hiding it behind the code license."
+   },
+   "sourced_from": "MoRA-World repository, GitHub",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/morphi-ai/MoRA-World",
+    "label": "MoRA-World repository"
+   },
+   "url": "https://github.com/morphi-ai/MoRA-World",
+   "links": [
+    {
+     "label": "MiniMax H3 Community License Agreement text",
+     "url": "https://huggingface.co/yniw/MiniMax-H3-mmh3/blob/main/LICENSE"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "A reader in an excluded territory who skips MoRA-World avoids building paid work on weights the license excludes there.",
+    "MiniMax grants a separate license or widens the territory, and paid work in an excluded territory becomes lawful."
+   ],
+   "diagnostic_evidence": "The repository license section and the territory definitions support the first hypothesis. A published territory change or separate license supports the second.",
+   "assumptions": [
+    {
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you.",
+     "test": "Check your territory and each client territory against the license before any download or quote.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The repository still states weights follow the MiniMax H3 Community License Agreement",
+    "MiniMax publishes a wider territory or a separate license path",
+    "A client asks for MoRA-World robot video from an excluded territory"
+   ],
+   "reroute_if": "The territory still excludes you: stay Ignore for paid work there. MiniMax widens the territory or grants you a license: move to Ensure and test one rollout before you sell.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Morphi AI released MoRA-World code, a technical report, and four adapters on December 23, 2026, each adapter 5.18 GB or 6.35 GB on top of a MiniMax H3 backbone."
+    },
+    {
+     "type": "fact",
+     "text": "The repository states Apache 2.0 covers the original source code and model weights follow the MiniMax H3 Community License Agreement, which excludes the European Union, the United Kingdom, the Republic of Korea, and the United States of America from its Applicable Territory."
+    },
+    {
+     "type": "assumption",
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you complete the Ignore step this quarter by skipping MoRA-World for any paid robot video work in the USA, EU, UK, or Republic of Korea."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Morphi AI released MoRA-World code, a technical report, and four adapters on December 23, 2026, each adapter 5.18 GB or 6.35 GB on top of a MiniMax H3 backbone.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MoRA-World repository"
+    },
+    {
+     "claim": "The repository states Apache 2.0 covers the original source code and model weights follow the MiniMax H3 Community License Agreement, which excludes the European Union, the United Kingdom, the Republic of Korea, and the United States of America from its Applicable Territory.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MoRA-World repository and MiniMax H3 Community License Agreement"
+    },
+    {
+     "claim": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you complete the Ignore step this quarter by skipping MoRA-World for any paid robot video work in the USA, EU, UK, or Republic of Korea.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the MoRA-World repository license section"
     }
    ]
   }
