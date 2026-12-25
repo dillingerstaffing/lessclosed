@@ -448,6 +448,99 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
+     "label": "Uni-Merge toolkit repository",
+     "url": "https://github.com/inclusionAI/Uni-merge"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private label and packing slip triage pilot with Uni-Merge-Qwen3.5-0.8B to one small warehouse, human checked",
+   "why": "inclusionAI released Uni-Merge-Qwen3.5-0.8B-General-10in1 on December 24, 2026 under the Apache License 2.0. It fuses ten Apache 2.0 specialists built on Qwen3.5-0.8B, including general vision and OCR, document OCR, and GUI grounding checkpoints, into one 1.75 GB bfloat16 checkpoint you run on a laptop with transformers or vLLM. This is open weights, a subset of open source, not fully open source, because the card publishes merged weights without the training data and recipe to rebuild the base. The maker scores MMBench-EN 81.50 against 62.70 for the base and MMLU 37.47, so you claim narrow label and document triage only, never a general assistant, and a human checks every field. Your customer type is one small warehouse, shop, or importer that photographs labels, packing slips, and shelf tags daily and cannot send them to a cloud API. Their recurring pain is staff reading and retyping short label fields by hand. You reach them by direct local outreach with a demo on their own photos. You test a price of $500 to $1,500 for the install plus the first checked batch, and the client keeps the model on its own machine under Apache 2.0.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small warehouse or shop for a human checked Uni-Merge-Qwen3.5-0.8B label triage pilot tested on its own photos.",
+   "confidence": "low, based on the Uni-Merge model card for license, size, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one pilot after the warehouse checks your spreadsheet against its own labels. You keep a monthly support fee when the next photo batch arrives.",
+    "Social": "You build bridging ties with small warehouses and shops that handle labels every day. You become the person who keeps their photos inside their own building.",
+    "Health": "You install the model once and check one bounded batch at a desk pace you set. You stop at the agreed photo count and leave the rest of your week intact.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and run on its own machines. You name the open weights limit, the maker scores, and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Uni-Merge-Qwen3.5-0.8B-General-10in1 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+    "label": "Uni-Merge model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "hypotheses": [
+    "One small warehouse pays for a pilot after your human checked spreadsheet beats hand entry on its own label photos.",
+    "Label field errors on real photos make checking too slow, and no warehouse pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a warehouse check on its own photos supports the first hypothesis. Rejected fields or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small warehouse or shop that will share sample label photos for a paid pilot test.",
+     "test": "Offer one checked sample batch and one paid pilot to five small warehouses and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your sample spreadsheet passes the warehouse field check on its own label photos",
+    "One small warehouse or shop pays for a label triage pilot"
+   ],
+   "reroute_if": "Your sample wins and one warehouse pays: stay Exploit and sell monthly photo batches. Real photos prove too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "inclusionAI released Uni-Merge-Qwen3.5-0.8B-General-10in1 on December 24, 2026 under the Apache License 2.0 as one 1.75 GB bfloat16 checkpoint fusing ten Apache 2.0 specialists built on Qwen3.5-0.8B."
+    },
+    {
+     "type": "fact",
+     "text": "The maker scores Uni-Merge-Qwen3.5-0.8B-General-10in1 at MMBench-EN 81.50 against 62.70 for the base, with MMLU 37.47."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small warehouse or shop that will share sample label photos for a paid pilot test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small warehouse or shop for a human checked Uni-Merge-Qwen3.5-0.8B label triage pilot tested on its own photos."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "inclusionAI released Uni-Merge-Qwen3.5-0.8B-General-10in1 on December 24, 2026 under the Apache License 2.0 as one 1.75 GB bfloat16 checkpoint fusing ten Apache 2.0 specialists built on Qwen3.5-0.8B.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Uni-Merge model card"
+    },
+    {
+     "claim": "The maker scores Uni-Merge-Qwen3.5-0.8B-General-10in1 at MMBench-EN 81.50 against 62.70 for the base, with MMLU 37.47.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Uni-Merge model card"
+    },
+    {
+     "claim": "You can reach one small warehouse or shop that will share sample label photos for a paid pilot test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small warehouse or shop for a human checked Uni-Merge-Qwen3.5-0.8B label triage pilot tested on its own photos.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Uni-Merge model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {},
    "featured": false,
