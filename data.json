@@ -6139,9 +6139,9 @@
    "openness": "both",
    "question_type": "warning",
    "review": "Not yet reviewed",
-   "why": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and the enrolled text is listed at GovInfo with a last action date of December 22, 2026. Most of the bill covers chip export licenses, and section 6 covers large scale adversarial distillation from closed models. Section 6 requires a public AI Model Extraction Attackers List that names persons of concern and models derived from extraction attacks. The text states no ban on downloading, hosting, using, or redistributing a listed model, and it calls authorized training that follows a closed model terms a legitimate research method. You read and discuss the bill at osaidefense.org first, then you ask your members of Congress to press Commerce for one express statement in any list, guidance, or rule: listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models.",
+   "why": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and the enrolled text is listed at GovInfo with a last action date of December 22, 2026. Most of the bill covers chip export licenses, and section 6 covers large scale adversarial distillation from closed models. Section 6 requires a public AI Model Extraction Attackers List that names persons of concern and models derived from extraction attacks. The text states no ban on downloading, hosting, using, or redistributing a listed model, and it calls authorized training that follows a closed model terms a legitimate research method. On December 24, 2026, the President said he will sign the bill and will not veto it, as NBC News reported, and no signature was recorded as of December 25. Signing starts the clock for the first list, so you ask before Commerce writes its guidance. You read and discuss the bill at osaidefense.org first, then you ask your members of Congress to press Commerce for one express statement in any list, guidance, or rule: listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org campaign page and asking your members of Congress to press Commerce for the express open weights statement.",
-   "confidence": "medium, based on the enrolled S. 6088 text at GovInfo for the list and the authorized training finding, with signature status and Commerce guidance still open",
+   "confidence": "medium, based on the enrolled S. 6088 text at GovInfo for the list and the authorized training finding, and NBC News reporting of the December 24 signing pledge, with the signature and Commerce guidance still open",
    "impacts": {
     "Financial": "You protect the public model downloads your paid work depends on. You keep selling setups on open weights without a listing scare freezing your buyers.",
     "Social": "You join the readers who track S. 6088 at osaidefense.org. If one reader replies to your message in the forum, you build a bridging tie outside your usual circle.",
@@ -6180,6 +6180,10 @@
     },
     {
      "type": "fact",
+     "text": "On December 24, 2026, the President said he will sign S. 6088 and will not veto it, as NBC News reported, and no signature was recorded as of December 25."
+    },
+    {
+     "type": "fact",
      "text": "Section 6 of S. 6088 requires a public AI Model Extraction Attackers List naming persons of concern and models derived from extraction attacks."
     },
     {
@@ -6205,6 +6209,12 @@
      "source": "A",
      "information": "1",
      "source_name": "enrolled S. 6088 record at GovInfo"
+    },
+    {
+     "claim": "On December 24, 2026, the President said he will sign S. 6088 and will not veto it, as NBC News reported, and no signature was recorded as of December 25.",
+     "source": "C",
+     "information": "3",
+     "source_name": "NBC News reporting of the December 24 signing pledge"
     },
     {
      "claim": "Section 6 of S. 6088 requires a public AI Model Extraction Attackers List naming persons of concern and models derived from extraction attacks.",
