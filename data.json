@@ -448,6 +448,105 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "title": "Do not sell a security triage pilot on Delvix-Cyber-Decision-8B weights under a noncommercial research license",
+   "why": "Delvix AI Research published Delvix-Cyber-Decision-8B-NVFP4 on December 25, 2026, an 8.49 billion parameter decision model post-trained from NVIDIA Nemotron-3.5-Decision-8B for security alert triage and phishing inspection. The maker reports 96.88% all-track accuracy on its own benchmark, so the temptation to sell a triage pilot to a small MSP is real. The checkpoint license is open weights for noncommercial research and educational use, on top of the upstream OpenMDW-1.1 terms. That license blocks a paid pilot, so you keep Delvix to research and evaluation until Delvix grants commercial terms in writing. This is open weights, a subset of open source, not fully open source, because the weights carry a noncommercial license and the card does not publish the training data and recipe to rebuild it.",
+   "likelihood": "Likely (about 70%) you complete the Ignore step this quarter by keeping Delvix-Cyber-Decision-8B weights out of every paid security offer.",
+   "confidence": "high, based on the Delvix model card license line",
+   "impacts": {
+    "Financial": "You keep the money you would spend building a triage product you cannot legally sell. You spend it instead on a model whose license permits paid work.",
+    "Social": "You warn small MSPs before they build plans on noncommercial weights. You build bridging ties with buyers who value a straight license answer.",
+    "Health": "You run Delvix for learning in bounded sessions you set. You keep your week free of a client dispute over security model rights.",
+    "Moral": "You refuse to sell what the noncommercial license does not grant. You defend honest licensing for open models by honoring the terms a maker chose."
+   },
+   "sourced_from": "Delvix-Cyber-Decision-8B-NVFP4 model card, Delvix AI Research",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/DelvixAI/Delvix-Cyber-Decision-8B-NVFP4",
+    "label": "Delvix model card"
+   },
+   "url": "https://huggingface.co/DelvixAI/Delvix-Cyber-Decision-8B-NVFP4",
+   "hypotheses": [
+    "Delvix keeps the checkpoint noncommercial and paid triage work stays blocked.",
+    "Delvix grants commercial terms and a paid triage pilot becomes legal."
+   ],
+   "diagnostic_evidence": "The model card license line naming noncommercial research use supports the first hypothesis. Written commercial terms from Delvix support the second.",
+   "assumptions": [
+    {
+     "text": "Small MSPs would ask a solo builder for paid security triage setups after seeing the Delvix results.",
+     "test": "Show the card to three local MSPs, name the noncommercial limit first, and count who asks for commercial terms.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Delvix changes the checkpoint license",
+    "Delvix publishes commercial terms",
+    "A buyer asks for a paid Delvix triage setup"
+   ],
+   "reroute_if": "Delvix grants commercial terms in writing: move to Ensure and test one paid triage pilot. The noncommercial license stands: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Delvix AI Research published Delvix-Cyber-Decision-8B-NVFP4 on December 25, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The checkpoint is an 8.49 billion parameter decision model for security alert triage and phishing inspection."
+    },
+    {
+     "type": "fact",
+     "text": "The checkpoint license is open weights for noncommercial research and educational use, on top of upstream OpenMDW-1.1 terms."
+    },
+    {
+     "type": "assumption",
+     "text": "Small MSPs would ask a solo builder for paid security triage setups after seeing the Delvix results."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ignore step this quarter by keeping Delvix-Cyber-Decision-8B weights out of every paid security offer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Delvix AI Research published Delvix-Cyber-Decision-8B-NVFP4 on December 25, 2026.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Delvix model card and repository timestamp"
+    },
+    {
+     "claim": "The checkpoint is an 8.49 billion parameter decision model for security alert triage and phishing inspection.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Delvix model card overview"
+    },
+    {
+     "claim": "The checkpoint license is open weights for noncommercial research and educational use, on top of upstream OpenMDW-1.1 terms.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Delvix model card license line"
+    },
+    {
+     "claim": "Small MSPs would ask a solo builder for paid security triage setups after seeing the Delvix results.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ignore step this quarter by keeping Delvix-Cyber-Decision-8B weights out of every paid security offer.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Delvix license line"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
    "links": [
     {
