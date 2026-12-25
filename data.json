@@ -24888,7 +24888,7 @@
    "openness": "both",
    "why": "Governor Mikie Sherrill unveiled a New Jersey AI safety framework on December 17, 2026, with Senate President Scutari and Assembly Speaker Coughlin, and the three leaders announced a joint effort to turn five principles into law and executive action in the coming months. The principles call for state kill procedures and shutdown authority, liability for frontier companies, government visibility into recursive self improvement with authority to slow development, and independent pre-deployment testing funded by fees on frontier developers. The framework names no exemption for open source software or open weight models, and no bill text sets thresholds yet. You contact your New Jersey state legislators through osaidefense.org now, before bill text hardens, and you ask them to oppose any bill from this framework unless it protects publication of open source software and open weight models, uses clear thresholds, and places duties on deployers who control use.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your New Jersey state legislators through osaidefense.org and asking them to protect open releases in any bill from this framework.",
-   "confidence": "high on the framework principles, based on the governor release, with bill text, thresholds, and exemptions still unwritten",
+   "confidence": "high, on the framework principles, based on the governor release, with bill text, thresholds, and exemptions still unwritten",
    "impacts": {
     "Financial": "You keep building and selling open models in New Jersey without pricing in testing fees and shutdown duties written for frontier labs. You spend your budget on models and users instead of compliance built for the largest companies.",
     "Social": "You contact your state legislators beside other open builders in New Jersey. You build a bonding tie with local developers who need the same exemption in writing.",
@@ -25306,7 +25306,7 @@
    "openness": "both",
    "why": "The Marin community released Atlantic-CC, a 17.1 trillion token open pretraining dataset built from Common Crawl. The team ran its curation cascade over 8.58 million WARCs from 2013 to 2026, kept 61.2 billion documents, and left 9.95 billion after global deduplication. The repository reproduces the dataset end to end. Code carries Apache 2.0, classifier weights carry OpenMDW 1.1, and Common Crawl distributes the data under its terms of use, so you read those terms before you train. You train one small model on a slice you can afford, and you publish your recipe, data slice, and scores so anyone can rebuild your result.",
    "likelihood": "Unlikely (about 35%) you can complete the Ensure step this month by training one small model on an Atlantic-CC slice and publishing a rebuildable recipe, because compute cost binds even when data is free.",
-   "confidence": "high on the dataset size, licenses, and reproduction path, based on the Atlantic-CC repository README, with your compute budget still untested",
+   "confidence": "high, on the dataset size, licenses, and reproduction path, based on the Atlantic-CC repository README, with your compute budget still untested",
    "impacts": {
     "Financial": "You train on a public slice instead of buying a proprietary corpus. You keep your cash for compute and client work.",
     "Social": "You publish a recipe other builders can check and rerun. You build bridging ties with teams who train models in the open.",
@@ -38400,6 +38400,94 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the MoRA-World repository license section"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one supervised offline robot task planning pilot with Phai-E1 to one small robotics integrator, simulator first, human reviewed",
+   "why": "Phancy released Phai-E1 on December 25, 2026. The model has 4 billion parameters and the weights take about 9.1 GB. It reads camera frames, a task instruction, and executor feedback. It breaks one robot task into steps and hands each step to an executor as a structured tool call. It plans on the device and it never drives motors directly. The maker reports that adding Phai-E1 on top of an unmodified Pi0.5 lifted the LIBERO-Pro total average from 0.53 to 0.75. Those scores are the maker scores and no independent check is stated. The weights use the Apache 2.0 license, subject to the base model license, so you check that base license before you quote paid work. This is open weights, a subset of open source, not fully open source, because the release publishes weights without the training data and recipe to rebuild the model. Your customer type is one small robotics integrator or lab that wires multi-step tasks by hand. Their recurring pain is plan order and recovery when one step fails. You reach them by direct outreach to small integrators and university robot labs. You test a price of $1,500 to $3,000 for one pilot that runs in a simulator first, keeps a human review step, and reports plan success on the client tasks. You put no plan on real hardware without the client safety fallback.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics integrator or lab for a supervised Phai-E1 planning pilot checked in a simulator first.",
+   "confidence": "low, based on the PhanthyMotus Phai-E1 page for size, license, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,000 for one pilot after the client checks plan success on its own tasks. You keep repeat work when the client adds a new task family.",
+    "Social": "You build bridging ties with small robotics integrators and labs that run robots offline. You become the person who adds a planner without a cloud call.",
+    "Health": "You run the pilot in a simulator at a desk pace you set. You keep real hardware behind the client safety check.",
+    "Moral": "You name the maker scores, the base license check, and the open weights limit plainly before you quote. You defend open weights by selling measured planning, not robot promises."
+   },
+   "sourced_from": "PhanthyMotus Phai-E1 page, Phancy",
+   "evidence": {
+    "primary": true,
+    "url": "https://motus.phanthy.com/en/updates/phai-e1",
+    "label": "Phai-E1 page"
+   },
+   "url": "https://motus.phanthy.com/en/updates/phai-e1",
+   "hypotheses": [
+    "One small robotics integrator or lab pays for a planning pilot after Phai-E1 plans its tasks well in a simulator.",
+    "The base license check, weak plans on client tasks, or safety review makes the pilot too costly to trust, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a simulator check on client tasks supports the first hypothesis. A failed simulator check or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small robotics integrator or lab that will share task examples for a paid Phai-E1 planning pilot.",
+     "test": "Offer one simulator check and one paid pilot to five small robotics integrators or labs and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your pilot plans pass the client simulator check on its own tasks",
+    "One small robotics integrator or lab pays for a Phai-E1 pilot"
+   ],
+   "reroute_if": "Your pilot wins and one client pays: stay Exploit and sell the next task family. The simulator check fails: move to Ignore until independent scores land.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Phai-E1 has 4 billion parameters, the weights take about 9.1 GB, and it hands each task step to an executor as a structured tool call without driving motors directly."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports a LIBERO-Pro total average of 0.75 for Phai-E1 with Pi0.5 against 0.53 for Pi0.5 alone, and the weights use Apache 2.0 subject to the base model license."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small robotics integrator or lab that will share task examples for a paid Phai-E1 planning pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics integrator or lab for a supervised Phai-E1 planning pilot checked in a simulator first."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Phai-E1 has 4 billion parameters, the weights take about 9.1 GB, and it hands each task step to an executor as a structured tool call without driving motors directly.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PhanthyMotus Phai-E1 page"
+    },
+    {
+     "claim": "The maker reports a LIBERO-Pro total average of 0.75 for Phai-E1 with Pi0.5 against 0.53 for Pi0.5 alone, and the weights use Apache 2.0 subject to the base model license.",
+     "source": "B",
+     "information": "3",
+     "source_name": "PhanthyMotus Phai-E1 page"
+    },
+    {
+     "claim": "You can reach one small robotics integrator or lab that will share task examples for a paid Phai-E1 planning pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics integrator or lab for a supervised Phai-E1 planning pilot checked in a simulator first.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the PhanthyMotus Phai-E1 page"
     }
    ]
   }
