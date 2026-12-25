@@ -446,6 +446,132 @@
  ],
  "opportunities": [
   {
+   "title": "Build a dbGaP study finder with a fully open model by January 15 for the $100,000 NIH SPARK first prize",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "date": "2026-12-24",
+   "why": "The National Institutes of Health will pay a separate $250,000 prize pool across two dbGaP study discovery tasks. Each task pays $100,000 for first place and $25,000 for second place. You submit a containerized application by January 15, 2027. One task maps study variables to standard ontology concepts. The other task answers cohort questions in plain language and names the matching studies. Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs. You build with a fully open source model at 7/7, such as Olmo 3 7B or Apertus 8B, so your entry fits the open weights rule and keeps the rebuild right. You pick one task, test it on public dbGaP study metadata, and state each model score plainly in the entry. You post your open entry where biomedical builders gather after you submit. Individual prize winners must be United States citizens or permanent residents and at least 18 years old. The money total counts the $25,000 second place tier, not the $100,000 first prize ceiling.",
+   "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-dbgap-challenge",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-dbgap-challenge",
+    "label": "NIH SPARK dbGaP challenge page"
+   },
+   "question_type": "estimative",
+   "likelihood": "Remote (under 5%) you complete the Exploit step by winning the counted $25,000 second place tier with one submitted dbGaP study finder.",
+   "confidence": "low, based on the NIH challenge page for prizes and rules, with your system unbuilt",
+   "indicators": [
+    "Your system maps sample dbGaP variables to standard concepts or names matching studies on a test set you build",
+    "NIH announces the placed entries"
+   ],
+   "reroute_if": "The container deadline closes on January 15, 2027 with no entry from you: move to Ignore for this prize. You submit a working entry by January 15, 2027: stay Exploit until NIH announces the placed entries. NIH announces the placed entries with no prize for you: move to Share and publish your open entry for other builders. Your entry places first or second: move to Share and publish your open entry and your test set for other builders.",
+   "impacts": {
+    "Financial": "You gain $100,000 for first place, or $25,000 for second, if NIH selects your entry.",
+    "Social": "You post your open entry where biomedical builders gather. If a researcher replies, you build a bridging tie outside your circle.",
+    "Health": "You bound the build to one task and one test set. You stop at the deadline and keep your evenings after it.",
+    "Moral": "You show a fully open 7/7 model doing checkable public work. You defend open source AI by shipping an entry anyone can rerun."
+   },
+   "sourced_from": "NIH SPARK dbGaP challenge page",
+   "hypotheses": [
+    "Your fully open entry places first or second on one task.",
+    "Your entry does not place, whether or not another open entry wins."
+   ],
+   "assumptions": [
+    {
+     "text": "You are a United States citizen or permanent resident and at least 18 years old.",
+     "test": "Check the eligibility rule on the challenge page before you build.",
+     "review_date": "2027-01-15"
+    },
+    {
+     "text": "You can build one dbGaP task system on a fully open 7/7 model before the container deadline.",
+     "test": "Run one mapping or cohort question end to end on your chosen model before January 15, 2027.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "diagnostic_evidence": "A working mapping or cohort answer on your test set weakens the second hypothesis and keeps the card at Exploit. A submitted entry that runs but scores below the placed entries supports the second hypothesis and moves the card to Share. No working system by January 15, 2027 supports the second. NIH announcing your entry in first or second place supports the first hypothesis.",
+   "links": [],
+   "scripts": {},
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NIH will pay a $250,000 prize pool across two dbGaP tasks, with $100,000 for first place and $25,000 for second place on each task, and the containerized application is due January 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs."
+    },
+    {
+     "type": "fact",
+     "text": "Individual prize winners must be United States citizens or permanent residents and at least 18 years old."
+    },
+    {
+     "type": "judgment",
+     "text": "A fully open source 7/7 model fits the open-weight rule and keeps the rebuild right, while a 6/7 open weights model gives you no rebuild."
+    },
+    {
+     "type": "assumption",
+     "text": "You are a United States citizen or permanent resident and at least 18 years old."
+    },
+    {
+     "type": "assumption",
+     "text": "You can build one dbGaP task system on a fully open 7/7 model before the container deadline."
+    },
+    {
+     "type": "judgment",
+     "text": "Remote (under 5%) you complete the Exploit step by winning the counted $25,000 second place tier with one submitted dbGaP study finder."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NIH will pay a $250,000 prize pool across two dbGaP tasks, with $100,000 for first place and $25,000 for second place on each task, and the containerized application is due January 15, 2027.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NIH SPARK dbGaP challenge page"
+    },
+    {
+     "claim": "Submitted systems may use only publicly available open-weight models and open source software, and they may not call proprietary frontier model APIs.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NIH SPARK dbGaP challenge page"
+    },
+    {
+     "claim": "Individual prize winners must be United States citizens or permanent residents and at least 18 years old.",
+     "source": "A",
+     "information": "2",
+     "source_name": "NIH SPARK dbGaP challenge page"
+    },
+    {
+     "claim": "A fully open source 7/7 model fits the open-weight rule and keeps the rebuild right, while a 6/7 open weights model gives you no rebuild.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIH SPARK dbGaP challenge page"
+    },
+    {
+     "claim": "You are a United States citizen or permanent resident and at least 18 years old.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "You can build one dbGaP task system on a fully open 7/7 model before the container deadline.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Remote (under 5%) you complete the Exploit step by winning the counted $25,000 second place tier with one submitted dbGaP study finder.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the NIH SPARK dbGaP challenge page"
+    }
+   ],
+   "openness": "both",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 25000
+   }
+  },
+  {
    "title": "Sell one private redline restoration install with shrike to one small law firm, human checked",
    "decision": "Exploit",
    "date": "2026-12-24",
