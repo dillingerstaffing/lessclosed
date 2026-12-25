@@ -454,6 +454,105 @@
    "decision": "Exploit",
    "openness": "open weights",
    "question_type": "estimative",
+   "title": "Sell one phishing triage pilot with IceWall-8B v4 to one small MSP, human confirms every verdict",
+   "why": "Blackfrost-Research published IceWall-8B v4 on December 24, 2026, an 8.49B non-generative security decision model under OpenMDW-1.1, with GGUF builds from 4.96 GiB that run in llama.cpp on edge hardware. The maker reports 91.50% accuracy on its 200-case phishing email set and 94.83% on a 116-case prompt injection set, and those numbers are maker reported with no independent run. You sell one fixed price pilot, around $750, to one small managed service provider that triages client phishing reports by hand. You run the model on the provider box against a labeled sample of its own past reports, you score it against the human verdicts, and a human confirms every verdict before anyone acts on it. The limits are hard: the model only scores and classifies, it writes nothing, the hosted 30B tier and evidence extraction stay commercial, and the NVFP4 build needs Blackwell hardware, so the pilot uses a GGUF build. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: one small decision model on hardware the provider already owns, tested on mail the provider already judged.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying MSP for an IceWall-8B phishing triage pilot this quarter.",
+   "confidence": "medium, based on the Blackfrost-Research model card license, format lineup, and maker reported benchmark tables",
+   "impacts": {
+    "Financial": "You earn a fixed pilot fee around $750 if one MSP pays for the measured test. You keep a repeatable triage test you can sell to the next small provider.",
+    "Social": "You build bridging ties with small providers who defend other small businesses. You become the person who scored the model on their own mail before charging for it.",
+    "Health": "You run one bounded pilot on a labeled sample at a pace you set. You skip live incident duty and leave every final call to the provider team.",
+    "Moral": "You name the maker reported numbers and the human confirms rule before you take payment. You defend open weights by selling honest measurement, not a security promise the card does not make."
+   },
+   "sourced_from": "IceWall-8B-NVFP4 model card, Blackfrost-Research",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Blackfrost-Research/IceWall-8B-NVFP4",
+    "label": "IceWall-8B v4 model card"
+   },
+   "url": "https://huggingface.co/Blackfrost-Research/IceWall-8B-NVFP4",
+   "hypotheses": [
+    "One small MSP pays for a measured phishing triage pilot scored against its own past verdicts.",
+    "Providers need a writing assistant or live blocking, and a score only model fits neither job."
+   ],
+   "diagnostic_evidence": "A paid pilot with accuracy scored on provider labeled mail supports the first hypothesis. Providers naming live blocking or reply drafting needs support the second.",
+   "assumptions": [
+    {
+     "text": "Small MSPs triage enough client phishing reports by hand to pay around $750 for a measured local triage pilot.",
+     "test": "Offer the fixed price pilot to five small MSPs, name the maker reported numbers and human confirms rule first, and count who pays.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "An MSP asks for the pilot on its own labeled mail",
+    "An independent run scores IceWall-8B on phishing or injection sets",
+    "The model card changes its license or format lineup"
+   ],
+   "reroute_if": "One MSP pays and the score holds on its mail: stay Exploit and sell the next pilot. No provider fits the score only limits: move to Ignore and keep the test method only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Blackfrost-Research published IceWall-8B v4 on December 24, 2026, an 8.49B non-generative security decision model under OpenMDW-1.1."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 91.50% accuracy on its 200-case phishing email set and 94.83% on a 116-case prompt injection set, with no independent run."
+    },
+    {
+     "type": "fact",
+     "text": "GGUF builds from 4.96 GiB run in llama.cpp, the NVFP4 build needs Blackwell hardware, and the hosted 30B tier stays commercial."
+    },
+    {
+     "type": "assumption",
+     "text": "Small MSPs triage enough client phishing reports by hand to pay around $750 for a measured local triage pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step by landing one paying MSP for an IceWall-8B phishing triage pilot this quarter."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Blackfrost-Research published IceWall-8B v4 on December 24, 2026, an 8.49B non-generative security decision model under OpenMDW-1.1.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Blackfrost-Research model card details table and repository timestamp"
+    },
+    {
+     "claim": "The maker reports 91.50% accuracy on its 200-case phishing email set and 94.83% on a 116-case prompt injection set, with no independent run.",
+     "source": "C",
+     "information": "3",
+     "source_name": "Blackfrost-Research model card benchmark tables, maker reported"
+    },
+    {
+     "claim": "GGUF builds from 4.96 GiB run in llama.cpp, the NVFP4 build needs Blackwell hardware, and the hosted 30B tier stays commercial.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Blackfrost-Research model card format lineup and product tier note"
+    },
+    {
+     "claim": "Small MSPs triage enough client phishing reports by hand to pay around $750 for a measured local triage pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step by landing one paying MSP for an IceWall-8B phishing triage pilot this quarter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Blackfrost-Research model card limits"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
    "title": "Sell one Qwen3.5-9B speed install with the SoloSpec adapter to one small shop running it on an RTX 4090",
    "why": "oneiron-dev published a 128.0 MiB SoloSpec LoRA adapter for Qwen3.5-9B under Apache 2.0, updated December 25, 2026. The maker timed one user at a time on one RTX 4090 with greedy text decoding and replies up to 128 tokens, and reports 297.18 tokens per second end to end against 183.68 without the adapter, with every emitted token matching its own plain path across 581 held out prompts. You sell one fixed price install test, around $400, to one small software shop that already runs Qwen3.5-9B on a 4090 for private single user work and feels the wait on short replies. You run the shop prompts plain and with the adapter, and you keep the adapter only if the speed gain holds on those prompts. The limits are hard: greedy decoding only, one user at a time, no sampling, long context, thinking mode, or images tested, no other GPU tested, and the adapter must never merge into the base weights. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild the adapter is published. The narrow pairing is the reason for this pick: it speeds a model the shop already runs, on hardware the shop already owns, with no second draft model in memory.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying shop for a SoloSpec speed install test this quarter.",
