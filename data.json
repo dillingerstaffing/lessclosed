@@ -454,6 +454,104 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one previz clip pack with PixRenderer to one indie game studio, human checked",
+   "why": "The PixRenderer makers released code and weights in December 2026 under Apache 2.0. PixRenderer is open weights, a subset of open source, not fully open source, because the Wan2.2-TI2V-5B backbone has no complete rebuild path a reader can rerun end to end. The 5B model turns a structure video, such as a grey box level, a depth pass, or a skeleton, into finished video 12 frames at a time in four steps, and a prompt plus a first frame set the look. You need a CUDA GPU with 24 GB of memory, or 32 GB for the offline model, and the first run downloads 10 GB of weights plus an 11 GB text encoder. The two GPU engine behind the paper speed figure is not in this release, so you do not promise real time rendering on one card. Your customer type is one indie game studio that already builds grey box levels and needs client facing previz clips at each milestone without a full render farm pass. You reach that studio through itch.io, Unity and Unreal Discord servers, and ComfyUI communities, where the makers ship ComfyUI nodes with no code needed. You test a price of $400 to $1,200 for one pack of short clips, human checked, scored on the studio own grey box clip before the studio commits. The Apache 2.0 license permits you to sell that work, and you keep the fully open model as your default pick for jobs a fully open model already does well.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie game studio for a human checked PixRenderer previz pack tested on its own grey box clip.",
+   "confidence": "low, based on the PixRenderer repository for license, inputs, and hardware needs, with quality figures author reported and client demand untested",
+   "impacts": {
+    "Financial": "You earn $400 to $1,200 for one previz pack after the studio checks your clips against its own grey box level. You keep a repeat fee at the next milestone when the studio sends fresh structure video.",
+    "Social": "You build bridging ties with indie studios and ComfyUI builders who share structure passes every week. You become the person who turns a grey box into a clip a client can judge.",
+    "Health": "You render short packs on one GPU at a desk pace you set. You bound each pack to the agreed clips and stop at that count.",
+    "Moral": "You put Apache 2.0 open weights to checkable work a studio can rerun without you. You name the open weights limit, the author reported quality, and the human checking step plainly before you quote."
+   },
+   "sourced_from": "PixRenderer repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/Enderfga/PixRenderer",
+    "label": "PixRenderer repository"
+   },
+   "url": "https://github.com/Enderfga/PixRenderer",
+   "hypotheses": [
+    "One indie game studio pays for a previz pack after your human checked clips hold the look on its own grey box level.",
+    "Temporal errors on real studio scenes make checking too slow, and no studio pays you."
+   ],
+   "diagnostic_evidence": "A paid pack after a studio check on its own grey box clip supports the first hypothesis. Rejected clips or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie game studio that will share a grey box clip for a paid previz test.",
+     "test": "Offer one checked sample clip and one paid pack to five indie studios and count paid packs, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your sample clip keeps the studio look and structure on its own grey box level",
+    "One indie game studio pays for a PixRenderer previz pack"
+   ],
+   "reroute_if": "Your sample wins and one studio pays: stay Exploit and sell the next milestone pack. Real scenes prove too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The PixRenderer makers released code and weights in December 2026 under Apache 2.0, and the 5B model turns structure video into finished video 12 frames at a time in four steps."
+    },
+    {
+     "type": "fact",
+     "text": "PixRenderer needs a CUDA GPU with 24 GB of memory, or 32 GB for the offline model, and the first run downloads 10 GB of weights plus an 11 GB text encoder."
+    },
+    {
+     "type": "fact",
+     "text": "The two GPU engine behind the paper speed figure is not part of this release."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie game studio that will share a grey box clip for a paid previz test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie game studio for a human checked PixRenderer previz pack tested on its own grey box clip."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The PixRenderer makers released code and weights in December 2026 under Apache 2.0, and the 5B model turns structure video into finished video 12 frames at a time in four steps.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PixRenderer repository"
+    },
+    {
+     "claim": "PixRenderer needs a CUDA GPU with 24 GB of memory, or 32 GB for the offline model, and the first run downloads 10 GB of weights plus an 11 GB text encoder.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PixRenderer repository"
+    },
+    {
+     "claim": "The two GPU engine behind the paper speed figure is not part of this release.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PixRenderer repository"
+    },
+    {
+     "claim": "You can reach one indie game studio that will share a grey box clip for a paid previz test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie game studio for a human checked PixRenderer previz pack tested on its own grey box clip.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the PixRenderer repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Build one weekly use tool on gpt-oss through Lightchain by January 30 for a typical $100 to $500 reward",
    "why": "Lightchain runs Build with Lightchain for anyone with a plan. Approved builders get an API key with 1,000 LCAI in free credits, and the credits pay only for Lightchain model calls and cannot be withdrawn. The network serves open models such as gpt-oss and Qwen3, open weights, a subset of open source, not fully open source with a complete rebuild path. You build one new tool where a live gpt-oss model does real work for one community you belong to, such as a weekly chat digest for your Discord group. You publish the code on GitHub under the MIT License or a similar permissive license, and you arrange to transfer the repository to the Lightchain DAO GitHub organization, win or lose. You submit your GitHub link, a short demo, fresh install instructions, and a real job ID by January 30, 2027 at 23:59 UTC. Winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project. The tradeoff is plain: the credits and the reward are real, and the repository ends up owned by the DAO, so you build work you are glad to give away. The money total does not count this reward, because the program states no payout form.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted Build with Lightchain tool by January 30, 2027, because the program team picks the winners and submitting guarantees nothing.",
