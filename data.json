@@ -454,6 +454,204 @@
    "decision": "Exploit",
    "openness": "open weights",
    "question_type": "estimative",
+   "title": "Register by December 30 to post-train Qwen3.5-4B in the AI4S challenge for a 1,000 yuan track prize",
+   "why": "The From Atoms to Galaxies AI4S Scientific Agent Post-Training Challenge runs registration through December 30, 2026, and every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit. You post-train the designated base model Qwen3.5-4B, an Apache 2.0 open weights model, with SFT, reinforcement learning, distillation, or data synthesis allowed, in one of five tracks: NMR structure inference, Lean 4 theorem proving, bridge design, celestial spectrum classification, or paper retrieval. Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, and this card counts the 1,000 yuan third prize tier, not the ceiling, because applying is not winning. Teams run 1 to 5 members with no restriction on school, nationality, or residence, the online competition runs to January 15, 2027, and winners are announced January 25, 2027. This is open weights, a subset of open source, not fully open source, because Qwen publishes weights under Apache 2.0 without the training data and recipe to rebuild the base. The narrow pairing is the reason for this pick: one small open base, provided compute and data, and a scored science task you can finish in three weeks.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by registering a team by December 30 and submitting a scored Qwen3.5-4B post-training entry by January 15.",
+   "confidence": "medium, based on the PyTRIO challenge page schedule, awards table, and eligibility answers",
+   "impacts": {
+    "Financial": "You keep 100 yuan in training credit and a month of WorkBuddy credits if your team registers. You earn 1,000 yuan if your entry takes third place in its track.",
+    "Social": "You build bridging ties with researchers and builders who post-train small open models in public. You meet teammates across fields while the leaderboard runs.",
+    "Health": "You work one bounded track with provided data and compute at a pace you set. You skip buying hardware and leave the rest of your week intact.",
+    "Moral": "You show a small open weights model doing real science work under its own name. You defend open models by entering, scoring, and publishing what you learn."
+   },
+   "sourced_from": "AI4S Scientific Agent Post-Training Challenge page, PyTRIO",
+   "evidence": {
+    "primary": true,
+    "url": "https://pytrio.com/blog/ai4s-scientific-agent-challenge-en/",
+    "label": "AI4S challenge page"
+   },
+   "url": "https://science.tencent.com/dayanAI4S/activity/4ifvqt",
+   "hypotheses": [
+    "One small team registers by December 30 and submits a scored entry that beats the track baseline.",
+    "The five science tracks need subject depth a solo builder cannot reach in three weeks."
+   ],
+   "diagnostic_evidence": "A submitted entry above the official baseline supports the first hypothesis. Entries stalling on track tools and scoring support the second.",
+   "assumptions": [
+    {
+     "text": "A solo builder or small team can register by December 30 and finish one scored track entry by January 15 with the provided data and compute.",
+     "test": "Register, pick the track with sample problems you can score locally first, and check the leaderboard baseline before training.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "Registration confirmation arrives with SDK and compute quota",
+    "Your first leaderboard score beats the official track baseline",
+    "The challenge page changes prizes, dates, or the designated base model"
+   ],
+   "reroute_if": "Your entry beats the baseline: stay Exploit and push for a track prize. Registration or scoring blocks a real entry: move to Ignore and keep the post-training method only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Registration runs through December 30, 2026, every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit, and teams run 1 to 5 members with no restriction on school, nationality, or residence."
+    },
+    {
+     "type": "fact",
+     "text": "Teams post-train the designated base model Qwen3.5-4B in one of five tracks, with SFT, reinforcement learning, distillation, or data synthesis allowed, and the online competition runs to January 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, with winners announced January 25, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "A solo builder or small team can register by December 30 and finish one scored track entry by January 15 with the provided data and compute."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step by registering a team by December 30 and submitting a scored Qwen3.5-4B post-training entry by January 15."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Registration runs through December 30, 2026, every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit, and teams run 1 to 5 members with no restriction on school, nationality, or residence.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PyTRIO challenge page schedule, awards, and eligibility sections"
+    },
+    {
+     "claim": "Teams post-train the designated base model Qwen3.5-4B in one of five tracks, with SFT, reinforcement learning, distillation, or data synthesis allowed, and the online competition runs to January 15, 2027.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PyTRIO challenge page task and track sections"
+    },
+    {
+     "claim": "Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, with winners announced January 25, 2027.",
+     "source": "B",
+     "information": "2",
+     "source_name": "PyTRIO challenge page awards and schedule sections"
+    },
+    {
+     "claim": "A solo builder or small team can register by December 30 and finish one scored track entry by January 15 with the provided data and compute.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step by registering a team by December 30 and submitting a scored Qwen3.5-4B post-training entry by January 15.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment from the cited challenge page and dates"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "title": "Sell one human checked pack of 25 draft props with TRELLIS.2 Turbo to one indie game studio",
+   "why": "Voyager published TRELLIS.2 Turbo weights under MIT, turning one product or prop photo into a textured 3D GLB, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident, so a 24 GB card is the practical floor. The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100, and that speed needs the Voyager fast export node, because weights alone in stock ComfyUI give no per asset speedup. You sell one pack of 25 cleaned GLB drafts, around $300, to one indie game studio or 3D print shop that needs draft props from reference photos. You set scale, you inspect every invented back side, and you flag broken thin parts and text before delivery, because the card states single objects only and thin structures can break. Two license catches stay plain: the required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, so you accept that license first, and you use the Voyager fast export path, which the maker says uses no NVIDIA noncommercial code. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: MIT weights on a card you own, sold as selection and cleanup a studio can judge in minutes.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying indie studio for a TRELLIS.2 Turbo draft prop pack this quarter.",
+   "confidence": "medium, based on the Voyager model card license section, file table, and maker reported ComfyUI timings",
+   "impacts": {
+    "Financial": "You earn a pack fee around $300 if one studio pays for 25 checked drafts. You keep a cleanup workflow you can sell to the next studio or print shop.",
+    "Social": "You build bridging ties with indie studios that ship small games on tight art budgets. You become the person who shows checked drafts before charging for them.",
+    "Health": "You run one bounded batch at a pace you set on your own card. You skip live deadlines and leave final art calls to the studio team.",
+    "Moral": "You name the invented back sides and the DINOv3 license catch before you take payment. You defend open weights by selling honest cleanup, not a finished asset promise the card does not make."
+   },
+   "sourced_from": "TRELLIS.2 Turbo model card, Voyager",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+    "label": "TRELLIS.2 Turbo model card"
+   },
+   "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+   "hypotheses": [
+    "One indie studio pays for 25 human checked draft props from its own reference photos.",
+    "Studios need finished game ready assets, and draft GLBs with invented back sides save them no time."
+   ],
+   "diagnostic_evidence": "A paid pack with back sides inspected supports the first hypothesis. Studios naming finished topology and rigging needs support the second.",
+   "assumptions": [
+    {
+     "text": "Indie game studios need enough draft props from reference photos to pay around $300 for 25 human checked GLB drafts.",
+     "test": "Offer the fixed price pack to five indie studios, show three checked samples with back sides first, and count who pays.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "A studio asks for a pack from its own reference photos",
+    "An independent run measures TRELLIS.2 Turbo quality or speed on a consumer card",
+    "The model card changes its license or dependency terms"
+   ],
+   "reroute_if": "One studio pays and uses the drafts: stay Exploit and sell the next pack. No studio fits the draft only limits: move to Ignore and keep the cleanup workflow only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Voyager published TRELLIS.2 Turbo weights under MIT, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100 with the Voyager fast export node, and weights alone in stock ComfyUI give no per asset speedup."
+    },
+    {
+     "type": "fact",
+     "text": "The required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, and single objects only with invented back sides are stated limits."
+    },
+    {
+     "type": "assumption",
+     "text": "Indie game studios need enough draft props from reference photos to pay around $300 for 25 human checked GLB drafts."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step by landing one paying indie studio for a TRELLIS.2 Turbo draft prop pack this quarter."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Voyager published TRELLIS.2 Turbo weights under MIT, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Voyager model card license section and file table"
+    },
+    {
+     "claim": "The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100 with the Voyager fast export node, and weights alone in stock ComfyUI give no per asset speedup.",
+     "source": "C",
+     "information": "3",
+     "source_name": "Voyager model card benchmark table, maker reported"
+    },
+    {
+     "claim": "The required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, and single objects only with invented back sides are stated limits.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Voyager model card license and limitations sections"
+    },
+    {
+     "claim": "Indie game studios need enough draft props from reference photos to pay around $300 for 25 human checked GLB drafts.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step by landing one paying indie studio for a TRELLIS.2 Turbo draft prop pack this quarter.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment from the cited model card and stated limits"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
    "title": "Sell one phishing triage pilot with IceWall-8B v4 to one small MSP, human confirms every verdict",
    "why": "Blackfrost-Research published IceWall-8B v4 on December 24, 2026, an 8.49B non-generative security decision model under OpenMDW-1.1, with GGUF builds from 4.96 GiB that run in llama.cpp on edge hardware. The maker reports 91.50% accuracy on its 200-case phishing email set and 94.83% on a 116-case prompt injection set, and those numbers are maker reported with no independent run. You sell one fixed price pilot, around $750, to one small managed service provider that triages client phishing reports by hand. You run the model on the provider box against a labeled sample of its own past reports, you score it against the human verdicts, and a human confirms every verdict before anyone acts on it. The limits are hard: the model only scores and classifies, it writes nothing, the hosted 30B tier and evidence extraction stay commercial, and the NVFP4 build needs Blackwell hardware, so the pilot uses a GGUF build. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: one small decision model on hardware the provider already owns, tested on mail the provider already judged.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying MSP for an IceWall-8B phishing triage pilot this quarter.",
