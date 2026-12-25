@@ -448,6 +448,182 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not sell music stem separation on Meta DeFormer weights: the weights are CC BY-NC 4.0 behind an access form",
+   "why": "The DeFormer model card was published on December 18, 2026. DeFormer separates a stereo song into 12 instrument stems in one pass, with checkpoints from 46.0 million to 155.8 million parameters that work on 44.1 kHz stereo audio. The maker reports cSDR scores on an internal held out set and on MoisesDB, and those scores are maker reported. A reader could pitch stem batches to one indie artist, producer, or karaoke shop. The card states the license plainly: the weights are CC BY-NC 4.0, and you accept an access form before you download them. Accepting the form does not make the weights commercial. This is open weights, a subset of open source, not fully open source, because the weights bar commercial use. You sell no stem separation built on these weights, and you pick a separation model whose weights license permits your client work.",
+   "likelihood": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid stem separation built on DeFormer weights under CC BY-NC 4.0.",
+   "confidence": "high, based on the license section of the DeFormer model card",
+   "impacts": {
+    "Financial": "You keep your money by skipping stem work you cannot lawfully sell. You spend the same hours on a model whose weights permit client work.",
+    "Social": "You build bridging ties with producers by naming the noncommercial weights before a quote. You become the person who reads the weights license before the download form.",
+    "Health": "You avoid long separation runs and client revisions for work you cannot deliver. You keep your week for batches you can lawfully ship.",
+    "Moral": "You respect the terms the maker states while you defend models readers can lawfully use. You show clients the CC BY-NC weights instead of hiding behind the access form."
+   },
+   "sourced_from": "DeFormer model card, facebook on Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/facebook/DeFormer",
+    "label": "DeFormer model card"
+   },
+   "url": "https://huggingface.co/facebook/DeFormer",
+   "hypotheses": [
+    "A reader who skips DeFormer avoids building paid stem separation on noncommercial weights.",
+    "The maker relicenses the weights for commercial use, and a scored stem test becomes lawful."
+   ],
+   "diagnostic_evidence": "The license section of the model card supports the first hypothesis. A published commercial weights license supports the second.",
+   "assumptions": [
+    {
+     "text": "You could otherwise reach one indie artist, producer, or karaoke shop that would pay for stem separation batches.",
+     "test": "Check the model card for a commercial weights license before any quote, and count lawful paid batches only after terms change.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "The maker publishes DeFormer weights terms that permit commercial use",
+    "A stem separation model with commercial weights reaches similar scores"
+   ],
+   "reroute_if": "The maker relicenses the weights for commercial use: move to Exploit and test one stem batch scored on client songs. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "DeFormer separates a stereo song into 12 instrument stems, with checkpoints from 46.0 million to 155.8 million parameters."
+    },
+    {
+     "type": "fact",
+     "text": "The DeFormer card states the weights are CC BY-NC 4.0 and download sits behind an access form."
+    },
+    {
+     "type": "assumption",
+     "text": "You could otherwise reach one indie artist, producer, or karaoke shop that would pay for stem separation batches."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid stem separation built on DeFormer weights under CC BY-NC 4.0."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "DeFormer separates a stereo song into 12 instrument stems, with checkpoints from 46.0 million to 155.8 million parameters.",
+     "source": "B",
+     "information": "2",
+     "source_name": "DeFormer model card"
+    },
+    {
+     "claim": "The DeFormer card states the weights are CC BY-NC 4.0 and download sits behind an access form.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DeFormer model card license section"
+    },
+    {
+     "claim": "You could otherwise reach one indie artist, producer, or karaoke shop that would pay for stem separation batches.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid stem separation built on DeFormer weights under CC BY-NC 4.0.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card license section"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not build a paid voice product on Meta GSLM2 and SpidR 2.0 weights: the checkpoints are CC BY-NC 4.0",
+   "why": "The GSLM2 90M model card was published on December 18, 2026. GSLM2 is a spoken language model over speech units from the SpidR 2.0 encoder, and the 90M checkpoint holds 96,309,504 parameters. Its output is speech unit IDs, not finished audio, so a voice product still needs separate duration and vocoder work. A reader could sink weeks into a voice app because the Meta name and ungated download read as buildable. The card lists the license plainly: Creative Commons Attribution-NonCommercial 4.0. This is open weights, a subset of open source, not fully open source, because the weights bar commercial use. You build no paid voice product on these checkpoints, and you pick a speech model whose weights license permits your client work.",
+   "likelihood": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid voice product built on GSLM2 and SpidR 2.0 weights under CC BY-NC 4.0.",
+   "confidence": "high, based on the license listing on the GSLM2 90M model card",
+   "impacts": {
+    "Financial": "You keep your money by skipping voice work you cannot lawfully sell. You spend the same weeks on a model whose weights permit client work.",
+    "Social": "You build bridging ties with voice builders by naming the noncommercial checkpoints before they plan a launch. You become the person who reads the license file, not only the release post.",
+    "Health": "You avoid weeks of vocoder and product work for a launch you cannot charge for. You keep your time for builds you can lawfully ship.",
+    "Moral": "You respect the terms the maker states while you defend models readers can lawfully use. You show partners the CC BY-NC license instead of assuming a Meta release is commercial."
+   },
+   "sourced_from": "GSLM2 90M model card, facebook on Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/facebook/gslm2-90m",
+    "label": "GSLM2 90M model card"
+   },
+   "url": "https://huggingface.co/facebook/gslm2-90m",
+   "hypotheses": [
+    "A reader who skips GSLM2 avoids building a paid voice product on noncommercial checkpoints.",
+    "The maker relicenses the checkpoints for commercial use, and a scored voice test becomes lawful."
+   ],
+   "diagnostic_evidence": "The license listing on the model card supports the first hypothesis. A published commercial weights license supports the second.",
+   "assumptions": [
+    {
+     "text": "You could otherwise reach one voice app maker or client that would pay for a spoken language product.",
+     "test": "Check the model card for a commercial weights license before any build, and count lawful paid work only after terms change.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "The maker publishes GSLM2 checkpoint terms that permit commercial use",
+    "A spoken language model with commercial weights reaches similar quality"
+   ],
+   "reroute_if": "The maker relicenses the checkpoints for commercial use: move to Exploit and test one voice batch scored on client audio. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GSLM2 is a spoken language model over speech units from the SpidR 2.0 encoder, and the 90M checkpoint holds 96,309,504 parameters."
+    },
+    {
+     "type": "fact",
+     "text": "The GSLM2 90M card lists its license as Creative Commons Attribution-NonCommercial 4.0."
+    },
+    {
+     "type": "assumption",
+     "text": "You could otherwise reach one voice app maker or client that would pay for a spoken language product."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid voice product built on GSLM2 and SpidR 2.0 weights under CC BY-NC 4.0."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GSLM2 is a spoken language model over speech units from the SpidR 2.0 encoder, and the 90M checkpoint holds 96,309,504 parameters.",
+     "source": "B",
+     "information": "2",
+     "source_name": "GSLM2 90M model card"
+    },
+    {
+     "claim": "The GSLM2 90M card lists its license as Creative Commons Attribution-NonCommercial 4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GSLM2 90M model card license listing"
+    },
+    {
+     "claim": "You could otherwise reach one voice app maker or client that would pay for a spoken language product.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid voice product built on GSLM2 and SpidR 2.0 weights under CC BY-NC 4.0.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card license listing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
    "links": [],
    "scripts": {},
