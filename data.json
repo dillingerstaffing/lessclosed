@@ -452,6 +452,105 @@
    "links": [],
    "scripts": {},
    "featured": false,
+   "decision": "Share",
+   "openness": "open weights",
+   "title": "Mirror the Apache 2.0 HWM-0 robot world model weights and send them to one robot lab",
+   "why": "Horizon Robotics published the HWM-0 checkpoint card on December 25, 2026, and the card states the model weights carry the Apache License 2.0, so you may download, mirror, and redistribute them with the license and attribution notices intact. The card gives a pinned download for revision v1.0 with a SHA256SUMS check. The maker reports this mid-training checkpoint runs LIBERO, LIBERO-Plus, and LIBERO-Pro directly and initializes post-training. This is open weights, a subset of open source, not fully open source, because the card publishes no training data or training code to rebuild it, and benchmark code and assets carry separate terms. You mirror the pinned weights with notices intact and send the card to one robot lab, integrator, or robotics student who tests robot world models, so that team can fetch the same checkpoint from a second source and judge it on its own setup. You sell nothing here, because a robot team needs its own hardware, fine-tuning, and safety checks before any paid work makes sense.",
+   "likelihood": "Likely (about 70%) you complete the Share step this week by sending the HWM-0 card to one robot lab or integrator and mirroring the Apache 2.0 weights with notices intact.",
+   "confidence": "high, based on the HWM-0 model card for the Apache 2.0 weights license, pinned download, and checksum, with lab uptake untested",
+   "impacts": {
+    "Financial": "You gain a robot lab contact who tests open world models on real hardware. You spend no money beyond storage you already own, and the mirror keeps a fetchable copy if the first host moves.",
+    "Social": "You build bridging ties with a robot lab or integrator that judges checkpoints on its own setup. You become the person who sends a pinned, checksummed copy instead of a rumor.",
+    "Health": "You mirror one pinned checkpoint in one sitting. You take on no robot, no deadline, and no safety duty that belongs to the lab.",
+    "Moral": "You defend your right to redistribute open weights under a standard license, with notices intact. You state plainly that HWM-0 is open weights, not fully open source, because no training data or code ships with it."
+   },
+   "sourced_from": "HWM-0 model card, Horizon Robotics",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/HorizonRobotics/HWM-0",
+    "label": "HWM-0 model card"
+   },
+   "url": "https://huggingface.co/HorizonRobotics/HWM-0",
+   "hypotheses": [
+    "One robot lab downloads HWM-0, checks the checksum, and tests it on LIBERO or its own setup.",
+    "No lab you reach tests the checkpoint, and the mirror sits unused."
+   ],
+   "diagnostic_evidence": "A lab reply naming a checksum check or a LIBERO run supports the first hypothesis. Silence from five labs supports the second.",
+   "assumptions": [
+    {
+     "text": "You know one robot lab, integrator, or robotics student who will download and test an Apache 2.0 world model checkpoint this month.",
+     "test": "Send the HWM-0 card to five robot labs or students and count checksum checks or test runs, not thanks.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Horizon Robotics publishes training code, training data, or a license file for the code repo",
+    "One lab reports a LIBERO or on-hardware test of the pinned checkpoint",
+    "The weights license or download revision changes on the card"
+   ],
+   "reroute_if": "Horizon Robotics publishes training code and data to rebuild HWM-0: move to Ensure and press for the fully open source release to stay complete. The license narrows or the download vanishes: move to Ignore and keep your mirror only where the Apache 2.0 terms allow.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Horizon Robotics releases the HWM-0 model weights under the Apache License 2.0, and redistributing the weights or derivatives requires the license, marked modified files, and retained copyright and attribution notices."
+    },
+    {
+     "type": "fact",
+     "text": "The HWM-0 card gives a download command for revision v1.0 with a SHA256SUMS check, and states benchmark code and assets have separate terms."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports the mid-training checkpoint runs LIBERO, LIBERO-Plus, and LIBERO-Pro directly and initializes HWM-0 post-training."
+    },
+    {
+     "type": "assumption",
+     "text": "You know one robot lab, integrator, or robotics student who will download and test an Apache 2.0 world model checkpoint this month."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Share step this week by sending the HWM-0 card to one robot lab or integrator and mirroring the Apache 2.0 weights with notices intact."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Horizon Robotics releases the HWM-0 model weights under the Apache License 2.0, and redistributing the weights or derivatives requires the license, marked modified files, and retained copyright and attribution notices.",
+     "source": "B",
+     "information": "2",
+     "source_name": "HWM-0 model card"
+    },
+    {
+     "claim": "The HWM-0 card gives a download command for revision v1.0 with a SHA256SUMS check, and states benchmark code and assets have separate terms.",
+     "source": "B",
+     "information": "2",
+     "source_name": "HWM-0 model card"
+    },
+    {
+     "claim": "The maker reports the mid-training checkpoint runs LIBERO, LIBERO-Plus, and LIBERO-Pro directly and initializes HWM-0 post-training.",
+     "source": "B",
+     "information": "3",
+     "source_name": "HWM-0 model card"
+    },
+    {
+     "claim": "You know one robot lab, integrator, or robotics student who will download and test an Apache 2.0 world model checkpoint this month.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Share step this week by sending the HWM-0 card to one robot lab or integrator and mirroring the Apache 2.0 weights with notices intact.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the HWM-0 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one human checked manga and novel continuity pack with Clotho-4B to one indie localization studio",
