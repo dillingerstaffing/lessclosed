@@ -54,6 +54,12 @@ act_urls=[o["url"] for o in opps]
 assert len(act_urls)==len(set(act_urls)), "duplicate opportunity: two cards share one act link"
 titles=[o["title"] for o in opps]
 assert len(titles)==len(set(titles)), "duplicate opportunity title"
+# Two titles can differ yet slugify to one slug, which would silently
+# overwrite a deep page and its preview, so reject slug collisions too.
+opp_slugs=[slug(t) for t in titles]
+assert len(opp_slugs)==len(set(opp_slugs)), "duplicate opportunity slug"
+norm_act=[u.lower().rstrip("/") for u in act_urls]
+assert len(norm_act)==len(set(norm_act)), "duplicate opportunity act link after normalization"
 order=["Exploit","Ensure","Share","Ignore"]
 # A mistyped decision would silently drop a card from the main list
 # while still counting in the total and preview, so reject it here.
