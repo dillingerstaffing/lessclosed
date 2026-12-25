@@ -35362,6 +35362,316 @@
      "source_name": "analyst judgment based on the Amazon Science release post and the Chronos-3 model card"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one local injection guard pilot with Axiomorph-Guard-v1 to one small agent builder, log and escalate only",
+   "why": "Axiomorph Research published Axiomorph-Guard-v1 on December 24, 2026 under Apache 2.0 as ONNX weights built on mmBERT-base, with an 8,192 token context and a 515.63 MB INT8 file that runs on CPU in about 30 milliseconds for short inputs. You call it open weights, a subset of open source, not fully open source, because you get weights you can run and sell with, not a complete rebuild path. One pass scores injection, tool and shell abuse, and policy jailbreak, and bundled thresholds route each input to block, escalate, or allow. The maker reports 63.2 percent recall on indirect injection in BIPIA, 77.2 percent recall on InjecAgent tool outputs, and a 2.06 percent benign false positive rate on NotInject, and the card itself says to run it as one layer beside permission controls and output validation. Your customer type is one small builder or agency shipping a tool using agent or chatbot for small business clients. Their recurring pain is plain: instructions hidden in emails, documents, and tool outputs reach the agent every week. You reach them through agent work you already sell, with no enterprise sales cycle. You test a price of $750 to $2,500 for one pilot that wires the guard in front of the agent, tunes thresholds on client traffic, and hands over a blocked and escalated log, and you claim detection and escalation only, never prevention.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agent builder for an Axiomorph-Guard-v1 pilot with a blocked and escalated log.",
+   "confidence": "medium, based on the Axiomorph-Guard-v1 model card for license, size, latency, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one guard pilot after the client reads the blocked and escalated log. You keep support fees when the client sends new traffic each month.",
+    "Social": "You build bridging ties with small agent builders who ship tools for clients. You become the person who shows recall numbers before quoting safety.",
+    "Health": "You run the guard on CPU in planned hours and keep client traffic on machines you control. You check the escalated log at a desk pace you set.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and run without sending prompts to a hosted classifier. You name the 63.2 percent indirect recall limit plainly before you quote."
+   },
+   "sourced_from": "Axiomorph-Guard-v1 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/axiomorph-research/Axiomorph-Guard-v1",
+    "label": "Axiomorph-Guard-v1 model card"
+   },
+   "url": "https://huggingface.co/axiomorph-research/Axiomorph-Guard-v1",
+   "hypotheses": [
+    "One small agent builder pays for a pilot after the guard catches injected instructions in its own traffic at a false positive rate the client accepts.",
+    "The guard misses too many indirect injections or blocks too much benign traffic on client data, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a log review on client traffic supports the first hypothesis. A log the client rejects as noisy or blind supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small agent builder whose clients send untrusted documents or tool outputs into an agent.",
+     "test": "Offer one guard pilot with a blocked and escalated log to five small agent builders and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "One small agent builder pays for an Axiomorph-Guard-v1 pilot",
+    "The maker publishes a stronger guard release or changes the license",
+    "Your pilot log shows a benign false positive rate the client rejects"
+   ],
+   "reroute_if": "One client pays and keeps the guard: stay Exploit and sell threshold tuning each month. The log is too noisy or too blind on client traffic: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Axiomorph-Guard-v1 was published December 24, 2026 under Apache 2.0 as ONNX weights built on mmBERT-base, with a 515.63 MB INT8 file and about 30 millisecond CPU latency for short inputs."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 63.2 percent recall on BIPIA indirect injection, 77.2 percent recall on InjecAgent tool outputs, and a 2.06 percent benign false positive rate on NotInject."
+    },
+    {
+     "type": "fact",
+     "text": "The model card says to run the guard as one layer beside permission controls and output validation, so the pilot claims detection and escalation only."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small agent builder whose clients send untrusted documents or tool outputs into an agent."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agent builder for an Axiomorph-Guard-v1 pilot with a blocked and escalated log."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Axiomorph-Guard-v1 was published December 24, 2026 under Apache 2.0 as ONNX weights built on mmBERT-base, with a 515.63 MB INT8 file and about 30 millisecond CPU latency for short inputs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Axiomorph-Guard-v1 model card"
+    },
+    {
+     "claim": "The maker reports 63.2 percent recall on BIPIA indirect injection, 77.2 percent recall on InjecAgent tool outputs, and a 2.06 percent benign false positive rate on NotInject.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Axiomorph-Guard-v1 model card, maker measured"
+    },
+    {
+     "claim": "The model card says to run the guard as one layer beside permission controls and output validation, so the pilot claims detection and escalation only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Axiomorph-Guard-v1 model card"
+    },
+    {
+     "claim": "You can reach one small agent builder whose clients send untrusted documents or tool outputs into an agent.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small agent builder for an Axiomorph-Guard-v1 pilot with a blocked and escalated log.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Axiomorph-Guard-v1 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one offline Russian developer dictation install with GigaAM-Dev to one Russian speaking software team, tested on its own terms",
+   "why": "helldweller published GigaAM-Dev on December 22, 2026 under the MIT License as a 255 MB Q8_0 GGUF file, a community fine-tune of GigaAM v4 for Russian speech full of developer and AI terms, model names, command line tools, and Russian English code switching. You call it open weights, a subset of open source, not fully open source, because you get weights you can run and sell with, not a complete rebuild path. The publisher reports exact technical term mentions rising from 75 of 293 for stock GigaAM v4 to 211 of 293 on real IT podcasts, and from 191 of 320 to 270 of 320 on short technical phrases, while everyday Russian word error rate moved from 3.47 percent to 3.66 percent on FLEURS. Training used 100 percent synthetic speech, and the card warns the model can prefer a technical spelling for an ambiguous ordinary Russian word. Your customer type is one Russian speaking software team, podcast producer, or indie dictation app maker whose members dictate technical Russian every day. Their recurring pain is plain: stock speech models butcher the exact terms they say most. You reach them through developer communities you already read, with no enterprise sales cycle. You test a price of $300 to $1,000 for one install tested first on the customer own technical vocabulary, using the recommended build and not the experimental 10K variant.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Russian speaking software team or dictation maker for a GigaAM-Dev install tested on its own terms.",
+   "confidence": "medium, based on the GigaAM-Dev model card for license, size, and publisher scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $300 to $1,000 for one dictation install after the customer checks transcripts of its own technical speech. You keep setup fees when the team adds new machines.",
+    "Social": "You build bridging ties with Russian speaking software teams and dictation makers. You become the person who tests vocabulary before quoting accuracy.",
+    "Health": "You run the model offline in planned hours and keep voice recordings on machines you control. You check transcripts at a desk pace you set.",
+    "Moral": "You give the customer MIT weights it can keep and run without sending audio to a hosted API. You name the technical spelling trade-off plainly before you quote."
+   },
+   "sourced_from": "GigaAM-Dev model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/helldweller/GigaAM-Dev-GGUF",
+    "label": "GigaAM-Dev model card"
+   },
+   "url": "https://huggingface.co/helldweller/GigaAM-Dev-GGUF",
+   "hypotheses": [
+    "One Russian speaking team pays for an install after GigaAM-Dev spells its own technical terms better than the stock model on its own recordings.",
+    "The customer vocabulary test shows too many forced technical spellings in ordinary speech, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a customer vocabulary test supports the first hypothesis. A test transcript the customer rejects supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Russian speaking software team, podcast producer, or dictation app maker that dictates technical Russian daily.",
+     "test": "Offer one vocabulary tested install to five such teams or makers and count paid installs, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "One Russian speaking team pays for a GigaAM-Dev install",
+    "The publisher ships a stronger build or upstream GigaAM closes the term gap",
+    "Your customer test shows forced technical spellings the customer rejects"
+   ],
+   "reroute_if": "One customer pays and keeps the install: stay Exploit and sell per machine setup. The vocabulary test fails on ordinary speech: move to Ignore until a stronger build lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "GigaAM-Dev was published December 22, 2026 under the MIT License as a 255 MB Q8_0 GGUF community fine-tune of GigaAM v4 for technical Russian speech."
+    },
+    {
+     "type": "fact",
+     "text": "The publisher reports exact technical term mentions rising from 75 of 293 to 211 of 293 on real IT podcasts, with everyday Russian FLEURS word error rate moving from 3.47 percent to 3.66 percent."
+    },
+    {
+     "type": "fact",
+     "text": "Training used 100 percent synthetic speech, and the card warns the model can prefer a technical spelling for an ambiguous ordinary Russian word."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Russian speaking software team, podcast producer, or dictation app maker that dictates technical Russian daily."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Russian speaking software team or dictation maker for a GigaAM-Dev install tested on its own terms."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "GigaAM-Dev was published December 22, 2026 under the MIT License as a 255 MB Q8_0 GGUF community fine-tune of GigaAM v4 for technical Russian speech.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GigaAM-Dev model card"
+    },
+    {
+     "claim": "The publisher reports exact technical term mentions rising from 75 of 293 to 211 of 293 on real IT podcasts, with everyday Russian FLEURS word error rate moving from 3.47 percent to 3.66 percent.",
+     "source": "B",
+     "information": "2",
+     "source_name": "GigaAM-Dev model card, publisher measured"
+    },
+    {
+     "claim": "Training used 100 percent synthetic speech, and the card warns the model can prefer a technical spelling for an ambiguous ordinary Russian word.",
+     "source": "A",
+     "information": "1",
+     "source_name": "GigaAM-Dev model card"
+    },
+    {
+     "claim": "You can reach one Russian speaking software team, podcast producer, or dictation app maker that dictates technical Russian daily.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Russian speaking software team or dictation maker for a GigaAM-Dev install tested on its own terms.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the GigaAM-Dev model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {
+    "Your Arizona lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. Arizona HB 2024 would require digital watermarks from covered providers, and its text counts a developer that licenses its system to others, with users counted through third-party services. A person who only publishes open weights does not run the service that makes the content and cannot watermark output they never see. Please exempt developers who only publish open weights and do not operate the generating service. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. HB 2024 could make the person who shares an open tool responsible for marking content made by services they do not run. Please protect people who only share open tools. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "decision": "Ensure",
+   "openness": "both",
+   "title": "Oppose Arizona HB 2024 watermark duties unless developers who only publish open weights are exempt",
+   "why": "Arizona HB 2024, prefiled for the 58th Legislature first regular session, requires a covered provider to embed a machine detectable digital watermark in image, video, or audio content its generative system creates or materially alters when that content leaves the system. A covered provider is a person or entity that develops or operates a generative system publicly accessible in Arizona with more than 100,000 monthly active users worldwide, and the text expressly includes a developer that licenses its system to another party when the licensed system meets the threshold. Monthly active users include people who reach the system through a third-party service or licensee, and open model releasers get no exemption, while cloud providers, internet providers, search engines, and primarily business to business systems are excluded. The attorney general enforces the duty with a civil penalty up to $5,000 per knowing violation after written notice and a chance to cure, and the act would take effect after December 31, 2027. A person who only publishes open weights does not operate the service that generates content and cannot watermark output they never see. You act through OSAIDefense and ask Arizona lawmakers to exempt developers who only publish open weights and do not operate the generating service.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting Arizona lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the HB 2024 introduced bill text for the covered provider definition, the licensee language, and the penalty",
+   "impacts": {
+    "Financial": "You help keep open weight publishers outside watermark engineering and penalty costs built for service operators. You spend one short message now instead of legal costs later.",
+    "Social": "You build bonding ties with builders who publish weights for anyone. You join the voices Arizona lawmakers hear before the session moves.",
+    "Health": "You make one planned contact and keep your evening. You avoid a rushed scramble if the bill moves in session.",
+    "Moral": "You defend distributing open source AI without duties only a service operator can meet. You keep faith with people who give models away."
+   },
+   "sourced_from": "Arizona HB 2024 introduced bill text, Arizona Legislature",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.azleg.gov/legtext/58leg/1R/bills/HB2024P.htm",
+    "label": "Arizona HB 2024 bill text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#arizona-hb-2024",
+   "hypotheses": [
+    "Lawmakers exempt developers who only publish open weights, and watermark duties land on the service operators who can actually meet them.",
+    "The bill passes as written, and open image, video, and audio model releasers face duties for output from services they do not run."
+   ],
+   "diagnostic_evidence": "An amendment exempting open weight publishers supports the first hypothesis. A releaser pausing Arizona distribution and citing HB 2024 supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open image, video, or audio models someone could host for Arizona users.",
+     "test": "You name one open model you depend on before you contact lawmakers.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "HB 2024 gets a committee hearing",
+    "An amendment exempts developers who only publish open weights",
+    "OSAIDefense adds HB 2024 to its tracker"
+   ],
+   "reroute_if": "An open weight publisher exemption lands: move to Share and send the amended text to other builders. The bill passes as written: stay Ensure and act through the OSAIDefense state campaign. The bill dies in committee: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "HB 2024 requires a covered provider to embed a machine detectable digital watermark in image, video, or audio content its generative system creates or materially alters when that content leaves the system."
+    },
+    {
+     "type": "fact",
+     "text": "HB 2024 counts a developer that licenses its system to another party as a covered provider when the licensed system passes 100,000 monthly active users, including users reached through a third-party service or licensee, with no exemption for open model releasers."
+    },
+    {
+     "type": "fact",
+     "text": "HB 2024 gives the attorney general enforcement with a civil penalty up to $5,000 per knowing violation after written notice and a chance to cure, effective after December 31, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open image, video, or audio models someone could host for Arizona users."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this month by contacting Arizona lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "HB 2024 requires a covered provider to embed a machine detectable digital watermark in image, video, or audio content its generative system creates or materially alters when that content leaves the system.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Arizona HB 2024 introduced bill text"
+    },
+    {
+     "claim": "HB 2024 counts a developer that licenses its system to another party as a covered provider when the licensed system passes 100,000 monthly active users, including users reached through a third-party service or licensee, with no exemption for open model releasers.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Arizona HB 2024 introduced bill text"
+    },
+    {
+     "claim": "HB 2024 gives the attorney general enforcement with a civil penalty up to $5,000 per knowing violation after written notice and a chance to cure, effective after December 31, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Arizona HB 2024 introduced bill text"
+    },
+    {
+     "claim": "You use, release, or sell work built on open image, video, or audio models someone could host for Arizona users.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this month by contacting Arizona lawmakers through the OSAIDefense state campaign.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the HB 2024 bill text"
+    }
+   ]
   }
  ],
  "capital_definitions": {
