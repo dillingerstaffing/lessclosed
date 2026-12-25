@@ -446,6 +446,115 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private CPU document conversion install with Myna OCR 1.1.0 to one small STEM publisher or archive, human checked",
+   "why": "Myna OCR 1.1.0 was published on December 24, 2026. It is a document parser built from 21 small ONNX networks with 11.1 million weights in total, and it runs on a CPU with no GPU. It reads PDFs and scans and returns HTML, Markdown, and JSON in reading order, with layout labels, HTML tables, math as LaTeX, a handwriting reader, and searchable PDF output. Code and weights are Apache 2.0, so you may sell work built on them. You call it open weights, a subset of open source, not fully open source, because the repository lists parts it cannot rebuild yet, including the layout and table record builders, a TabNet trainer, the 1.1.0 formula detector trainer, the Latin lexicon word list, and the exact flags and data mixes of the released runs. The maker measured an OmniParseBench headline of 84.0 and an olmOCR-Bench headline of 69.6, and the maker states plainly that those benchmarks helped choose between builds, so you read small leads with care and you state no score as your own result. Old scans remain weak at 29.5 on the olmOCR-Bench old scans split, so a human checks tables, formulas, and numbers on a sample batch before any quote. You pin the 1.1.0 code and the 1.1.0 models together, because the maker states the 1.0.0 package fails on some pages with the new models. Your customer type is one small STEM or textbook publisher, university department, or archive with backlist PDFs and scanned chapters it cannot upload to a cloud service. Their recurring pain is plain: every title and every semester brings more pages that staff now convert and check by hand, and one broken table or formula costs trust. You reach them through direct outreach to small publishers and department digitization staff, with no enterprise sales cycle. You test a price of $750 to $2,500 for one local install plus a first human checked batch, and you quote the rest of the backlist only after the sample passes on their own pages.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM publisher, university department, or archive for a private Myna OCR conversion install tested on its own pages.",
+   "confidence": "low, based on the Myna OCR model page and repository for license, size, rebuild gaps, and maker measured scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one local install and first checked batch after a sample on the client own pages wins the job. You keep fees when the client sends the next title or semester batch.",
+    "Social": "You build bridging ties with small publishers, university departments, and archives that hold STEM backlists. You become the person who shows checked tables and formulas before quoting the full backlist.",
+    "Health": "You run the parser on an ordinary CPU in planned batch hours, with no GPU server to babysit. You check samples at a desk pace you set.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and run on its own machines. You name the open weights rebuild limit and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Myna OCR model page and repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/greasebird/myna-ocr",
+    "label": "Myna OCR model page"
+   },
+   "url": "https://huggingface.co/greasebird/myna-ocr",
+   "hypotheses": [
+    "One small STEM publisher, university department, or archive pays for a local conversion install after a sample on its own pages beats hand conversion on time and table errors.",
+    "Old scans, broken tables, or formula errors in the real backlist eat the value, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid install after a client sample test supports the first hypothesis. Table or formula errors the client rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small STEM publisher, university department, or archive that will share sample pages for a test.",
+     "test": "Offer one checked sample batch and one paid install to five such publishers, departments, or archives and count paid installs, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample batch passes the client table and formula check on its own pages",
+    "One small STEM publisher, university department, or archive pays for a conversion install",
+    "Myna publishes the missing rebuild pieces or a newer release with recorded run flags"
+   ],
+   "reroute_if": "Your sample wins and one client pays: stay Exploit and sell checked batches. Real backlist pages prove too old or too broken for the parser: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Myna OCR 1.1.0 was published on December 24, 2026, uses 21 ONNX networks with 11.1 million weights in total, runs on a CPU with no GPU, and releases code and weights under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The repository lists parts it cannot rebuild yet, so Myna OCR is open weights, a subset of open source, not fully open source with a complete rebuild path."
+    },
+    {
+     "type": "fact",
+     "text": "The maker measured an OmniParseBench headline of 84.0 and an olmOCR-Bench headline of 69.6, states the benchmarks helped choose between builds, and reports old scans at 29.5 on the olmOCR-Bench old scans split."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states the 1.0.0 package fails on some pages with the 1.1.0 models, so code and model versions stay pinned together."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small STEM publisher, university department, or archive that will share sample pages for a test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM publisher, university department, or archive for a private Myna OCR conversion install tested on its own pages."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Myna OCR 1.1.0 was published on December 24, 2026, uses 21 ONNX networks with 11.1 million weights in total, runs on a CPU with no GPU, and releases code and weights under Apache 2.0.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Myna OCR model page"
+    },
+    {
+     "claim": "The repository lists parts it cannot rebuild yet, so Myna OCR is open weights, a subset of open source, not fully open source with a complete rebuild path.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Myna OCR repository"
+    },
+    {
+     "claim": "The maker measured an OmniParseBench headline of 84.0 and an olmOCR-Bench headline of 69.6, states the benchmarks helped choose between builds, and reports old scans at 29.5 on the olmOCR-Bench old scans split.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Myna OCR model page"
+    },
+    {
+     "claim": "The maker states the 1.0.0 package fails on some pages with the 1.1.0 models, so code and model versions stay pinned together.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Myna OCR model page"
+    },
+    {
+     "claim": "You can reach one small STEM publisher, university department, or archive that will share sample pages for a test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM publisher, university department, or archive for a private Myna OCR conversion install tested on its own pages.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Myna OCR model page and repository"
+    }
+   ]
+  },
+  {
    "title": "Build a dbGaP study finder with a fully open model by January 15 for the $100,000 NIH SPARK first prize",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
