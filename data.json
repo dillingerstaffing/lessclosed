@@ -6815,6 +6815,10 @@
     {
      "label": "Policy tracker",
      "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Read the Open Source Initiative statement on the TRACE Act",
+     "url": "https://opensource.org/blog/the-trace-act-would-chill-open-source-development-stifle-competition"
     }
    ],
    "scripts": {
@@ -35153,6 +35157,105 @@
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment from the model card and license"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Pitch one open model project for $1,000 CAD in TokCAN inference credits, Canada based builders only",
+   "why": "TokCAN gives $1,000 CAD in token credits to each of 101 selected projects, up to $101,000 CAD in total, and selected applicants receive the credit directly in their TokCAN account. The offer is open to Canada based individuals working in AI safety, AI for Science, or AI for Good. TokCAN serves open models including Qwen3.8 27B, GLM 5.3 Flash, and DeepSeek V4.1 Flash on GPUs in Canada with zero data retention. You pitch one project that runs or evaluates a named open model, for example a safety evaluation harness or a science literature triage tool, and you spend the credits only on that open model work. These are inference credits in Canadian dollars, not cash and not training compute, so this card does not count them in the dollar totals. Open weights fits here because the credits buy runs of published open models, and your evaluation code and findings can still be released openly.",
+   "likelihood": "Unlikely (about 20%) you receive TokCAN credits this quarter after pitching one specific open model project, because TokCAN picks 101 projects and decides who gets credit.",
+   "confidence": "medium, based on the TokCAN program page for the amount, eligibility, and model list, with selection odds unstated by TokCAN",
+   "impacts": {
+    "Financial": "You save up to $1,000 CAD in inference bills while you run and evaluate one open model. You keep your own money for the client work the prototype helps you win.",
+    "Social": "You build bridging ties with Canadian builders working on AI safety and science tools. You meet peers who run open models in public and share what they learn.",
+    "Health": "You save yourself the strain of paying per token while you test an open model at scale. You keep your energy for building and checking results.",
+    "Moral": "You help show that open models can serve safety and science work on infrastructure the user controls. You keep prompts and findings under terms you choose."
+   },
+   "sourced_from": "TokCAN 101 program page, tokcan.ca",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.tokcan.ca/#tok",
+    "label": "TokCAN 101 program page"
+   },
+   "url": "https://www.tokcan.ca/#tok",
+   "hypotheses": [
+    "A Canada based builder with one specific open model project in AI safety, science, or social good wins $1,000 CAD in credits and finishes a public evaluation or tool with them.",
+    "TokCAN picks projects with existing traction, so a solo builder without an audience is passed over and the credits never land."
+   ],
+   "diagnostic_evidence": "A credit landing in your TokCAN account supports the first hypothesis. A rejection or silence after one specific pitch supports the second.",
+   "assumptions": [
+    {
+     "text": "You are based in Canada and have one specific open model project in AI safety, AI for Science, or AI for Good.",
+     "test": "Write the one page pitch naming the open model, the runs you will make, and what you will publish, then submit it.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "TokCAN names the 101 selected projects",
+    "TokCAN adds or removes open models from its served list",
+    "TokCAN states a deadline or closes pitches"
+   ],
+   "reroute_if": "TokCAN closes pitches or drops open models from its list: move to Ignore and spend the same hours on a model you host yourself. You win credits and finish the project: Share the public findings so other builders can repeat the runs.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "TokCAN gives $1,000 CAD in token credits to each of 101 selected projects, up to $101,000 CAD in total, paid as credit in the recipient TokCAN account."
+    },
+    {
+     "type": "fact",
+     "text": "The offer is open to Canada based individuals working in AI safety, AI for Science, or AI for Good."
+    },
+    {
+     "type": "fact",
+     "text": "TokCAN serves open models including Qwen3.8 27B, GLM 5.3 Flash, and DeepSeek V4.1 Flash on GPUs in Canada."
+    },
+    {
+     "type": "assumption",
+     "text": "You are based in Canada and have one specific open model project in AI safety, AI for Science, or AI for Good."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you receive TokCAN credits this quarter after pitching one specific open model project, because TokCAN picks 101 projects and decides who gets credit."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "TokCAN gives $1,000 CAD in token credits to each of 101 selected projects, up to $101,000 CAD in total, paid as credit in the recipient TokCAN account.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TokCAN 101 program page"
+    },
+    {
+     "claim": "The offer is open to Canada based individuals working in AI safety, AI for Science, or AI for Good.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TokCAN 101 program page"
+    },
+    {
+     "claim": "TokCAN serves open models including Qwen3.8 27B, GLM 5.3 Flash, and DeepSeek V4.1 Flash on GPUs in Canada.",
+     "source": "A",
+     "information": "1",
+     "source_name": "TokCAN model list"
+    },
+    {
+     "claim": "You are based in Canada and have one specific open model project in AI safety, AI for Science, or AI for Good.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you receive TokCAN credits this quarter after pitching one specific open model project, because TokCAN picks 101 projects and decides who gets credit.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the TokCAN 101 program page"
     }
    ]
   }
