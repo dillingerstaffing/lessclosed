@@ -451,6 +451,109 @@
    "question_type": "estimative",
    "links": [
     {
+     "label": "Ergo license",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one Ergo coding cost test to one small software shop that pays for closed coding models",
+   "why": "Amazon released Ergo on December 1, 2026 as an open weights model for software engineering and agent work. Ergo is open weights, a subset of open source, not fully open source, because Amazon does not publish the training material you would need to rebuild it. The model holds 1.1 trillion parameters in total and uses 55 billion for each token. Amazon serves Ergo on Bedrock at $1 per million input tokens and $3 per million output tokens, at over 400 output tokens per second. Amazon reports strong coding scores on its own held out tasks, and no independent test settles those claims yet, so you test Ergo on the shop tasks instead of quoting Amazon numbers. The Ergo license lets you run, fine tune, modify, redistribute, and build Ergo into commercial products for free under its acceptable use policy. The license adds one limit: a model as a service business with over $20 million in yearly revenue needs a separate Amazon agreement before it offers Ergo to third parties. Your customer type is one small software shop or agency that pays per token for a closed coding model every week. You reach that shop through local outreach and freelance marketplaces with a fixed scope test on tasks the shop picks. You test a price of $500 to $1,500 for one report that compares cost per accepted task, time per task, and failures against the model the shop pays for today. You run the test through Bedrock and never promise on premises hosting at this price, because self hosting Ergo needs large hardware. You keep a fully open model as your default pick for jobs a fully open model already does well, and you name Ergo as the open weights pick only where frontier coding strength decides the job.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software shop for an Ergo coding cost test on its own tasks.",
+   "confidence": "low, based on the Amazon release post and the Ergo license for price, size, and terms, with client demand and independent quality untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one cost test after the shop checks accepted tasks against its own records. You keep a repeat fee when the shop adds a new task set and needs a fresh comparison.",
+    "Social": "You build bridging ties with small software shops that share coding model cost pain every week. You become the person who prices a model on accepted work, not on a benchmark chart.",
+    "Health": "You run a bounded task set at a desk pace you set. You stop each test at the agreed task count and report failures plainly.",
+    "Moral": "You put open weights to checkable work and name the rebuild limit before you quote. You give the shop a self host exit path a closed model cannot offer."
+   },
+   "sourced_from": "Amazon Ergo release post",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "label": "Amazon Ergo release post"
+   },
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "hypotheses": [
+    "One small software shop pays for an Ergo cost test after Ergo finishes its sample tasks at a lower cost per accepted task.",
+    "Ergo fails enough real shop tasks that no shop pays you, whatever Amazon reports."
+   ],
+   "diagnostic_evidence": "A paid test after a sample task run supports the first hypothesis. Failed tasks, higher cost per accepted task, or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small software shop that will share sample coding tasks for a paid Ergo cost test.",
+     "test": "Offer one sample task run and one paid cost test to five small software shops and count paid tests, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Ergo finishes most sample shop tasks at a cost per accepted task under the closed model price",
+    "One small software shop pays for an Ergo coding cost test"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell the next task set. Real tasks prove too weak or too costly: move to Ignore until an independent test or a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Amazon released Ergo on December 1, 2026 as an open weights model with 1.1 trillion parameters in total and 55 billion active for each token."
+    },
+    {
+     "type": "fact",
+     "text": "Amazon serves Ergo on Bedrock at $1 per million input tokens and $3 per million output tokens, at over 400 output tokens per second."
+    },
+    {
+     "type": "fact",
+     "text": "The Ergo license permits commercial use for free and requires a separate Amazon agreement only for a model as a service business over $20 million in yearly revenue."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small software shop that will share sample coding tasks for a paid Ergo cost test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software shop for an Ergo coding cost test on its own tasks."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Amazon released Ergo on December 1, 2026 as an open weights model with 1.1 trillion parameters in total and 55 billion active for each token.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Amazon Ergo release post"
+    },
+    {
+     "claim": "Amazon serves Ergo on Bedrock at $1 per million input tokens and $3 per million output tokens, at over 400 output tokens per second.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Amazon Ergo release post"
+    },
+    {
+     "claim": "The Ergo license permits commercial use for free and requires a separate Amazon agreement only for a model as a service business over $20 million in yearly revenue.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ergo license file"
+    },
+    {
+     "claim": "You can reach one small software shop that will share sample coding tasks for a paid Ergo cost test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software shop for an Ergo coding cost test on its own tasks.",
+     "source": "F",
+     "information": "3",
+     "source_name": "analyst judgment from the cited release post and license"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
      "label": "Squeez release post",
      "url": "https://huggingface.co/blog/adaamko/squeez"
     }
