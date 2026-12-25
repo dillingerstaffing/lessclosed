@@ -448,6 +448,182 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one supervised Spirit v1.8-Franka evaluation pilot to one small robotics lab that owns a Franka arm, offline replay first",
+   "why": "Spirit AI published Spirit v1.8-Franka on December 7, 2026, a vision language action checkpoint fine-tuned on DROID data for the Franka robot, built on a Qwen3-VL-4B-Instruct backbone with a Mixture-of-Transformers action expert. The weights carry an Apache 2.0 license tag, so you may sell evaluation work built on them. This is open weights, a subset of open source, not fully open source, because the release publishes weights and code without the training data and recipe to rebuild the model. The code repository provides the inference API plus Franka server and client commands. Your customer type is one small robotics lab, university lab, or integrator that already owns a Franka arm and DROID style cameras. Their recurring pain is engineer weeks spent checking whether a new checkpoint works on their own tasks. You reach them through Franka and DROID user communities and direct outreach to local integrators. You test a price of $1,500 to $4,000 for one pilot that replays recorded scenes offline first, then runs one supervised task set on the arm with a human holding the stop, and hands back a written success table. You sell the measured result on the client tasks, and you make no production or autonomy claim.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics lab for a supervised Spirit v1.8-Franka evaluation pilot on its own Franka arm.",
+   "confidence": "low, based on the Spirit v1.8-Franka model card and its Apache 2.0 license tag for the checkpoint, backbone, and Franka target, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one pilot after the lab checks the success table on its own tasks. You keep repeat work when the lab adds a new task set.",
+    "Social": "You build bridging ties with small robotics labs that own Franka arms. You become the person who measures a checkpoint before anyone trusts it.",
+    "Health": "You run offline replay first at a desk pace you set. You keep every on-arm run supervised with a human holding the stop.",
+    "Moral": "You name the open weights limit and the missing training data plainly before you quote. You defend open weights by selling honest measurement, not robot promises."
+   },
+   "sourced_from": "Spirit v1.8-Franka model card, Spirit AI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka",
+    "label": "Spirit v1.8-Franka model card"
+   },
+   "url": "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka",
+   "hypotheses": [
+    "One small robotics lab pays for a supervised evaluation pilot after offline replay looks sane on its recorded scenes.",
+    "Camera setup, safety review, or weak task success makes the pilot too costly to trust, and no lab pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot with a success table on client tasks supports the first hypothesis. A failed replay check or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small robotics lab that owns a Franka arm and will share recorded scenes for a paid evaluation pilot.",
+     "test": "Offer offline replay plus one supervised task set to five Franka-owning labs and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your offline replay runs on the lab recorded scenes",
+    "One small robotics lab pays for a Spirit v1.8-Franka evaluation pilot"
+   ],
+   "reroute_if": "Your pilot wins and one lab pays: stay Exploit and sell the next task set evaluation. Replay or supervised runs fail the lab check: move to Ignore until a stronger checkpoint lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Spirit v1.8-Franka is a vision language action checkpoint fine-tuned on DROID data for the Franka robot, built on Qwen3-VL-4B-Instruct, and its weights carry an Apache 2.0 license tag."
+    },
+    {
+     "type": "fact",
+     "text": "The code repository provides the inference API plus Franka server and client commands, and the release publishes no training data to rebuild the model."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small robotics lab that owns a Franka arm and will share recorded scenes for a paid evaluation pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics lab for a supervised Spirit v1.8-Franka evaluation pilot on its own Franka arm."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Spirit v1.8-Franka is a vision language action checkpoint fine-tuned on DROID data for the Franka robot, built on Qwen3-VL-4B-Instruct, and its weights carry an Apache 2.0 license tag.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Spirit v1.8-Franka model card"
+    },
+    {
+     "claim": "The code repository provides the inference API plus Franka server and client commands, and the release publishes no training data to rebuild the model.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Spirit v1.8-Franka model card"
+    },
+    {
+     "claim": "You can reach one small robotics lab that owns a Franka arm and will share recorded scenes for a paid evaluation pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics lab for a supervised Spirit v1.8-Franka evaluation pilot on its own Franka arm.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Spirit v1.8-Franka model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked Southern African language call triage pilot with click-asr-omni-300m to one small call center, first pass only",
+   "why": "Olaotse07 published click-asr-omni-300m on December 23, 2026, an Apache 2.0 speech model of about 325 million parameters covering 13 Southern African languages in one checkpoint, including all 11 official South African languages. A 312 MB INT8 ONNX file runs on CPU at about 150 milliseconds per 5 second clip, so the pilot runs on one machine the client already owns and call audio stays on site. This is open weights, a subset of open source, not fully open source, because raw training audio is not redistributed. The card reports about 33 percent word error and about 7.5 percent character error on 8 kHz telephony test audio, and it states plainly that output is not verbatim human ready text. Your customer type is one small South African call center, BPO, or voice agent builder handling isiZulu, isiXhosa, or Sesotho calls. Their recurring pain is mainstream speech services handling these languages poorly while sending call audio off site. You reach them by direct outreach to local BPOs and voice agent shops. You test a price of $750 to $2,000 for one pilot that tags language, roughly transcribes a fixed batch of recorded calls for keyword and intent routing, and hands back an error table on the client own audio, with a human confirming every record that matters. You never sell verbatim transcription.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small South African call center for a click-asr-omni-300m first pass triage pilot checked on its own recorded calls.",
+   "confidence": "low, based on the click-asr-omni-300m model card for license, languages, CPU file, and error rates, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one pilot after the call center checks the error table on its own recordings. You keep repeat work when the next call batch arrives.",
+    "Social": "You build bridging ties with small call centers that serve Southern African language callers. You become the person who keeps their call audio on their own machine.",
+    "Health": "You run one bounded call batch at a desk pace you set. You stop at the agreed batch and take on no live call duty.",
+    "Moral": "You name the word error rate and the first pass limit plainly before you quote. You defend open weights by selling honest triage, not transcript promises."
+   },
+   "sourced_from": "click-asr-omni-300m model card, Olaotse07",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Olaotse07/click-asr-omni-300m",
+    "label": "click-asr-omni-300m model card"
+   },
+   "url": "https://huggingface.co/Olaotse07/click-asr-omni-300m",
+   "hypotheses": [
+    "One small call center pays for a first pass triage pilot after the error table on its own recordings supports routing use.",
+    "Word error on real calls is too high even for routing, and no call center pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot with a routing grade error table on client audio supports the first hypothesis. A failed error check or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small South African call center that will share a recorded call batch for a paid triage pilot.",
+     "test": "Offer one fixed batch pilot with an error table to five small call centers and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your pilot error table passes the call center check on its own recordings",
+    "One small call center pays for a click-asr-omni-300m triage pilot"
+   ],
+   "reroute_if": "Your pilot wins and one call center pays: stay Exploit and sell the next call batch. The error check fails on client audio: move to Ignore until a stronger checkpoint lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "click-asr-omni-300m is an Apache 2.0 speech model of about 325 million parameters covering 13 Southern African languages, with a 312 MB INT8 ONNX file for CPU inference."
+    },
+    {
+     "type": "fact",
+     "text": "The card reports about 33 percent word error and about 7.5 percent character error on 8 kHz telephony test audio and states output is not verbatim human ready text."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small South African call center that will share a recorded call batch for a paid triage pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small South African call center for a click-asr-omni-300m first pass triage pilot checked on its own recorded calls."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "click-asr-omni-300m is an Apache 2.0 speech model of about 325 million parameters covering 13 Southern African languages, with a 312 MB INT8 ONNX file for CPU inference.",
+     "source": "B",
+     "information": "2",
+     "source_name": "click-asr-omni-300m model card"
+    },
+    {
+     "claim": "The card reports about 33 percent word error and about 7.5 percent character error on 8 kHz telephony test audio and states output is not verbatim human ready text.",
+     "source": "B",
+     "information": "3",
+     "source_name": "click-asr-omni-300m model card"
+    },
+    {
+     "claim": "You can reach one small South African call center that will share a recorded call batch for a paid triage pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small South African call center for a click-asr-omni-300m first pass triage pilot checked on its own recorded calls.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the click-asr-omni-300m model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "warning",
    "links": [
     {
@@ -1005,12 +1181,12 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one BrainToken EEG tokenization pilot to one small neurotech team, reconstruction checked, no clinical claims",
-   "why": "The Beijing Academy of Artificial Intelligence released BrainToken in December 2026. Four models turn brain and behavior recordings into discrete tokens. The human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters. The code and model weights use the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the repository publishes code and weights without the training data and recipe to rebuild the models. The maker says systematic evaluation is underway and full results will come with the BrainMU 1.0 technical report. The included example encodes one 64-channel EEG trial into 1,328 tokens on CPU or GPU and reconstructs the waveform. Your customer type is one small neurotech team or university lab that stores EEG recordings in messy formats. Their recurring pain is preparing the same recordings again for each new analysis. You reach them by direct outreach to lab managers and small device teams. You test a price of $750 to $1,500 for one pilot that tokenizes one sample dataset, shows the reconstruction error beside the original signal, and hands back a script the team can rerun. You make no diagnosis and no clinical claim.",
-   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings.",
+   "why": "The Beijing Academy of Artificial Intelligence released BrainToken in December 2026. Four models turn brain and behavior recordings into discrete tokens. The human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters. The code and model weights use the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the repository publishes code and weights without the training data and recipe to rebuild the models. The maker says systematic evaluation is underway and full results will come with the BrainMU 1.0 technical report. The included example encodes one 64-channel EEG trial into 1,328 tokens on CPU or GPU and reconstructs the waveform. Your customer type is one small neurotech team that already plans a token based pipeline for its EEG recordings. Their recurring pain is preparing the same recordings again for each new analysis, and they want one token format they can reuse. You reach them by direct outreach to lab managers and small device teams. You test a price of $750 to $1,500 for one pilot that tokenizes one sample dataset, shows the reconstruction error beside the original signal, and hands back a script the team can rerun. You make no diagnosis and no clinical claim.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small neurotech team for a BrainToken EEG tokenization pilot checked against its own recordings.",
    "confidence": "low, based on the BrainToken repository for license, model size, and the unfinished evaluation, with client demand untested",
    "impacts": {
     "Financial": "You earn $750 to $1,500 for one pilot after the team checks the reconstruction against its own recordings. You keep repeat work when the next dataset arrives in a new format.",
-    "Social": "You build bridging ties with small neurotech teams and labs that guard their own recordings. You become the person who makes their data portable without a hosted service.",
+    "Social": "You build bridging ties with small neurotech teams that guard their own recordings. You become the person who makes their data portable without a hosted service.",
     "Health": "You run one bounded dataset test at a desk pace you set. You stop at the agreed sample and take on no clinical duty.",
     "Moral": "You name the unfinished evaluation and the open weights limit plainly before you quote. You defend open weights by selling honest measurement, not medical promises."
    },
@@ -1022,20 +1198,20 @@
    },
    "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken",
    "hypotheses": [
-    "One small neurotech team or lab pays for a tokenization pilot after the reconstruction matches its own recordings closely enough for analysis prep.",
+    "One small neurotech team pays for a tokenization pilot after the reconstruction matches its own recordings closely enough for analysis prep.",
     "The unfinished evaluation and format work make the pilot too costly to trust, and no team pays you."
    ],
    "diagnostic_evidence": "A paid pilot after a reconstruction check on the team recordings supports the first hypothesis. A failed reconstruction check or no paid reply supports the second.",
    "assumptions": [
     {
-     "text": "You can reach one small neurotech team or lab that will share a sample EEG dataset for a paid tokenization pilot.",
-     "test": "Offer one sample run and one paid pilot to five small neurotech teams or labs and count paid pilots, not compliments.",
+     "text": "You can reach one small neurotech team that will share a sample EEG dataset for a paid tokenization pilot.",
+     "test": "Offer one sample run and one paid pilot to five small neurotech teams and count paid pilots, not compliments.",
      "review_date": "2027-01-25"
     }
    ],
    "indicators": [
     "Your pilot reconstruction passes the team check on its own recordings",
-    "One small neurotech team or lab pays for a BrainToken pilot"
+    "One small neurotech team pays for a BrainToken pilot"
    ],
    "reroute_if": "Your pilot wins and one team pays: stay Exploit and sell the next dataset conversion. The reconstruction check fails: move to Ignore until the BrainMU 1.0 technical report lands.",
    "claims": [
@@ -1049,11 +1225,11 @@
     },
     {
      "type": "assumption",
-     "text": "You can reach one small neurotech team or lab that will share a sample EEG dataset for a paid tokenization pilot."
+     "text": "You can reach one small neurotech team that will share a sample EEG dataset for a paid tokenization pilot."
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings."
+     "text": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small neurotech team for a BrainToken EEG tokenization pilot checked against its own recordings."
     }
    ],
    "grades": [
@@ -1070,13 +1246,13 @@
      "source_name": "BrainToken repository"
     },
     {
-     "claim": "You can reach one small neurotech team or lab that will share a sample EEG dataset for a paid tokenization pilot.",
+     "claim": "You can reach one small neurotech team that will share a sample EEG dataset for a paid tokenization pilot.",
      "source": "F",
      "information": "6",
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step this quarter by landing one paying small neurotech team for a BrainToken EEG tokenization pilot checked against its own recordings.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the BrainToken repository"
@@ -1586,8 +1762,8 @@
    "openness": "open weights",
    "question_type": "estimative",
    "title": "Register by December 30 to post-train Qwen3.5-4B in the AI4S challenge for a 1,000 yuan track prize",
-   "why": "The From Atoms to Galaxies AI4S Scientific Agent Post-Training Challenge runs registration through December 30, 2026, and every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit. You post-train the designated base model Qwen3.5-4B, an Apache 2.0 open weights model, with SFT, reinforcement learning, distillation, or data synthesis allowed, in one of five tracks: NMR structure inference, Lean 4 theorem proving, bridge design, celestial spectrum classification, or paper retrieval. Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, and this card counts the 1,000 yuan third prize tier, not the ceiling, because applying is not winning. Teams run 1 to 5 members with no restriction on school, nationality, or residence, the online competition runs to January 15, 2027, and winners are announced January 25, 2027. This is open weights, a subset of open source, not fully open source, because Qwen publishes weights under Apache 2.0 without the training data and recipe to rebuild the base. The narrow pairing is the reason for this pick: one small open base, provided compute and data, and a scored science task you can finish in three weeks.",
-   "likelihood": "Unlikely (about 30%) you complete the Exploit step by registering a team by December 30 and submitting a scored Qwen3.5-4B post-training entry by January 15.",
+   "why": "The From Atoms to Galaxies AI4S Scientific Agent Post-Training Challenge runs registration through December 30, 2026, and every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit. You post-train the designated base model Qwen3.5-4B, an Apache 2.0 open weights model, with SFT, reinforcement learning, distillation, or data synthesis allowed, in one of five tracks: NMR structure inference, Lean 4 theorem proving, bridge design, celestial spectrum classification, or paper retrieval. Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, and the money totals do not count this yuan prize, because applying is not winning. Teams run 1 to 5 members with no restriction on school, nationality, or residence, the online competition runs to January 15, 2027, and winners are announced January 25, 2027. This is open weights, a subset of open source, not fully open source, because Qwen publishes weights under Apache 2.0 without the training data and recipe to rebuild the base. The narrow pairing is the reason for this pick: one small open base, provided compute and data, and a scored science task you can finish in three weeks.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning third place or better in one AI4S track with a scored Qwen3.5-4B post-training entry by January 15.",
    "confidence": "medium, based on the PyTRIO challenge page schedule, awards table, and eligibility answers",
    "impacts": {
     "Financial": "You keep 100 yuan in training credit and a month of WorkBuddy credits if your team registers. You earn 1,000 yuan if your entry takes third place in its track.",
@@ -1639,7 +1815,7 @@
     },
     {
      "type": "judgment",
-     "text": "Unlikely (about 30%) you complete the Exploit step by registering a team by December 30 and submitting a scored Qwen3.5-4B post-training entry by January 15."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning third place or better in one AI4S track with a scored Qwen3.5-4B post-training entry by January 15."
     }
    ],
    "grades": [
@@ -1668,7 +1844,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Unlikely (about 30%) you complete the Exploit step by registering a team by December 30 and submitting a scored Qwen3.5-4B post-training entry by January 15.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning third place or better in one AI4S track with a scored Qwen3.5-4B post-training entry by January 15.",
      "source": "F",
      "information": "6",
      "source_name": "analyst judgment from the cited challenge page and dates"
@@ -1685,14 +1861,14 @@
    "openness": "open weights",
    "question_type": "estimative",
    "title": "Sell one human checked pack of 25 draft props with TRELLIS.2 Turbo to one indie game studio",
-   "why": "Voyager published TRELLIS.2 Turbo weights under MIT, turning one product or prop photo into a textured 3D GLB, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident, so a 24 GB card is the practical floor. The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100, and that speed needs the Voyager fast export node, because weights alone in stock ComfyUI give no per asset speedup. You sell one pack of 25 cleaned GLB drafts, around $300, to one indie game studio or 3D print shop that needs draft props from reference photos. You set scale, you inspect every invented back side, and you flag broken thin parts and text before delivery, because the card states single objects only and thin structures can break. Two license catches stay plain: the required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, so you accept that license first and check it permits paid delivery before you charge a studio, and you use the Voyager fast export path, which the maker says uses no NVIDIA noncommercial code. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: MIT weights on a card you own, sold as selection and cleanup a studio can judge in minutes.",
+   "why": "Voyager published TRELLIS.2 Turbo weights under MIT, turning one product or prop photo into a textured 3D GLB, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident, so a 24 GB card is the practical floor. The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100, and that speed needs the Voyager fast export node, because weights alone in stock ComfyUI give no per asset speedup. You sell one pack of 25 cleaned GLB drafts, around $300, to one indie game studio or 3D print shop that needs draft props from reference photos. You set scale, you inspect every invented back side, and you flag broken thin parts and text before delivery, because the card states single objects only and thin structures can break. Two license catches stay plain: the required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, and that license grants royalty free use with no noncommercial clause, so paid delivery of your checked GLB drafts is permitted when you accept its terms, keep the encoder itself out of the delivery, and avoid its banned military and weapons uses, and you use the Voyager fast export path, which the maker says uses no NVIDIA noncommercial code. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: MIT weights on a card you own, sold as selection and cleanup a studio can judge in minutes.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying indie studio for a TRELLIS.2 Turbo draft prop pack this quarter.",
    "confidence": "medium, based on the Voyager model card license section, file table, and maker reported ComfyUI timings",
    "impacts": {
     "Financial": "You earn a pack fee around $300 if one studio pays for 25 checked drafts. You keep a cleanup workflow you can sell to the next studio or print shop.",
     "Social": "You build bridging ties with indie studios that ship small games on tight art budgets. You become the person who shows checked drafts before charging for them.",
     "Health": "You run one bounded batch at a pace you set on your own card. You skip live deadlines and leave final art calls to the studio team.",
-    "Moral": "You name the invented back sides and the DINOv3 license catch before you take payment. You defend open weights by selling honest cleanup, not a finished asset promise the card does not make."
+    "Moral": "You name the invented back sides and the DINOv3 license terms before you take payment. You defend open weights by selling honest cleanup, not a finished asset promise the card does not make."
    },
    "sourced_from": "TRELLIS.2 Turbo model card, Voyager",
    "evidence": {
@@ -2476,14 +2652,14 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open source",
-   "title": "Train two tiny offline crop models for one ESP32 by March 1 and enter FarmEdge for the $400 overall prize",
+   "title": "Train two tiny offline crop models for one ESP32 and enter FarmEdge for a share of the $1,000 prize pool",
    "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total does not count this prize until the official page confirms the split and date. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project and publish your weights and recipe there. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning one FarmEdge prize with one submitted ESP32 firmware project.",
    "confidence": "medium, based on the official Zindi challenge rules for entry, tools, data, and code assignment, with the prize split and closing date reported by secondary listings",
    "impacts": {
-    "Financial": "You win $400 cash if your firmware takes the overall prize, and you keep a reusable offline crop model you can show to farm and sensor clients either way.",
+    "Financial": "You win one share of the $1,000 prize pool if your firmware takes a prize, and you keep a reusable offline crop model you can show to farm and sensor clients either way.",
     "Social": "You build bridging ties with TinyML and farm technology builders who ship models on cheap hardware. You become the person who made two models fit one ESP32.",
-    "Health": "You work at a desk pace you set, with a March 1 deadline you can plan around. You bound the build to two tiny models and stop at the submission limit.",
+    "Health": "You work at a desk pace you set and you confirm the closing date on the official page before you plan the build. You bound the work to two tiny models and stop at the submission limit.",
     "Moral": "You train on CC BY 4.0 data with open source tools and publish your recipe in your own open project. You name the code assignment term plainly before you enter."
    },
    "sourced_from": "FarmEdge TinyML Challenge rules, Zindi",
@@ -2534,7 +2710,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning one FarmEdge prize with one submitted ESP32 firmware project."
     }
    ],
    "grades": [
@@ -2569,7 +2745,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning one FarmEdge prize with one submitted ESP32 firmware project.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the FarmEdge rules"
@@ -2798,7 +2974,7 @@
     "url": "https://agilerl.com/blog/arena-credits-program",
     "label": "AgileRL Arena Credits Program page"
    },
-   "url": "https://agilerl.com/blog/arena-credits-program",
+   "url": "https://agilerl.com/arena-credits",
    "hypotheses": [
     "AgileRL grants your company credits and your fine-tuned open weights model beats your current setup on your own records.",
     "AgileRL passes on your company, or the fine-tuned model does not beat your current setup."
@@ -28636,7 +28812,7 @@
    "decision": "Share",
    "openness": "open weights",
    "why": "SGLang, Datawhale, AMD, and ModelScope run the Build on SGLang hackathon online from January 11 to January 17, 2027. Registration closes on January 4, 2027, and each team holds 3 to 5 members, so a solo reader cannot enter alone. AMD gives each team exclusive use of one Radeon PRO W7900D, and each team deploys an open weights large model on that card with SGLang. The rules recommend Qwen4-35B and DaisyRose-27B, and the inference track benchmarks the fixed Q4 quantized Qwen4-35B weights. Submissions close on January 15, 2027 at 24:00 Beijing time, and first place pays RMB 8,000 plus an AMD Radeon RX 9070 XT 16GB card. The event is open to developers in China, and overseas developers may join after registering on the ADP China site. You send this call to one team that can field 3 to 5 members, and that team registers before January 4.",
-   "url": "https://zero-to-sglang.datawhale.cc/eng/hackathon/rules.html",
+   "url": "https://modelscope.cn/events/451",
    "evidence": {
     "primary": true,
     "url": "https://zero-to-sglang.datawhale.cc/eng/hackathon/rules.html",
@@ -38973,16 +39149,16 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one supervised offline robot task planning pilot with Phai-E1 to one small robotics integrator, simulator first, human reviewed",
-   "why": "Phancy released Phai-E1 on December 25, 2026. The model has 4 billion parameters and the weights take about 9.1 GB. It reads camera frames, a task instruction, and executor feedback. It breaks one robot task into steps and hands each step to an executor as a structured tool call. It plans on the device and it never drives motors directly. The maker reports that adding Phai-E1 on top of an unmodified Pi0.5 lifted the LIBERO-Pro total average from 0.53 to 0.75. Those scores are the maker scores and no independent check is stated. The weights use the Apache 2.0 license, subject to the base model license, so you check that base license before you quote paid work. This is open weights, a subset of open source, not fully open source, because the release publishes weights without the training data and recipe to rebuild the model. Your customer type is one small robotics integrator or lab that wires multi-step tasks by hand. Their recurring pain is plan order and recovery when one step fails. You reach them by direct outreach to small integrators and university robot labs. You test a price of $1,500 to $3,000 for one pilot that runs in a simulator first, keeps a human review step, and reports plan success on the client tasks. You put no plan on real hardware without the client safety fallback.",
+   "why": "PhanthyMotus released Phai-E1 on December 25, 2026. The model has 4 billion parameters and the weights take about 9.1 GB. It reads camera frames, a task instruction, and executor feedback. It breaks one robot task into steps and hands each step to an executor as a structured tool call. It plans on the device and it never drives motors directly. The maker reports that adding Phai-E1 on top of an unmodified Pi0.5 lifted the LIBERO-Pro total average from 0.53 to 0.75. Those scores are the maker scores and no independent check is stated. The weights use the Apache 2.0 license, subject to the base model license, and the base is Qwen3.5-4B Instruct under Apache 2.0, so paid pilot work is permitted under both licenses. This is open weights, a subset of open source, not fully open source, because the release publishes weights without the training data and recipe to rebuild the model. Your customer type is one small robotics integrator or lab that wires multi-step tasks by hand. Their recurring pain is plan order and recovery when one step fails. You reach them by direct outreach to small integrators and university robot labs. You test a price of $1,500 to $3,000 for one pilot that runs in a simulator first, keeps a human review step, and reports plan success on the client tasks. You put no plan on real hardware without the client safety fallback.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small robotics integrator or lab for a supervised Phai-E1 planning pilot checked in a simulator first.",
    "confidence": "low, based on the PhanthyMotus Phai-E1 page for size, license, and maker scores, with client demand untested",
    "impacts": {
     "Financial": "You earn $1,500 to $3,000 for one pilot after the client checks plan success on its own tasks. You keep repeat work when the client adds a new task family.",
     "Social": "You build bridging ties with small robotics integrators and labs that run robots offline. You become the person who adds a planner without a cloud call.",
     "Health": "You run the pilot in a simulator at a desk pace you set. You keep real hardware behind the client safety check.",
-    "Moral": "You name the maker scores, the base license check, and the open weights limit plainly before you quote. You defend open weights by selling measured planning, not robot promises."
+    "Moral": "You name the maker scores, the Qwen3.5-4B base, and the open weights limit plainly before you quote. You defend open weights by selling measured planning, not robot promises."
    },
-   "sourced_from": "PhanthyMotus Phai-E1 page, Phancy",
+   "sourced_from": "PhanthyMotus Phai-E1 page",
    "evidence": {
     "primary": true,
     "url": "https://motus.phanthy.com/en/updates/phai-e1",
@@ -39147,7 +39323,7 @@
    "scripts": {},
    "featured": false,
    "decision": "Ignore",
-   "openness": "open weights",
+   "openness": "unlicensed",
    "title": "Do not sell tactile labeling batches on FeelFormer-Base weights: the Touch-AoE dataset license grants no rights to model weights",
    "why": "The Touch-AoE dataset page on Hugging Face includes FeelFormer-Base weights in the full download, and FeelFormer predicts hand pose, contact, and relative tactile response from egocentric video. A reader could pitch tactile and contact labeling for egocentric manipulation video to one small robot data shop. The Touch-AoE Dataset License on the same page states in section 8 that the dataset license grants no rights to source code or model weights, and it tells readers to consult the applicable terms for those components separately. The page states no separate weights license. You call this open weights only in the loose sense that weights download, a subset of open source at best, not fully open source, because no license grant for the weights is stated and no rebuild path is established. You sell no labeling batch on these weights until Ant publishes weights terms that permit the sale, and you pick a tactile model whose license permits your client work.",
    "likelihood": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid tactile labeling batch built on FeelFormer-Base weights until a weights license is published.",

@@ -67,9 +67,9 @@ for o in opps:
     assert o["decision"] in order, f"decision must be one of {order}: {o['title']}"
 def tape_html(o):
     return f'<div class="tape" aria-hidden="true">{esc(o["review"])}</div>' if o.get("review") else ""
-OPENNESS_LABELS={"open source":"Open source","open weights":"Open weights","both":"Open source + open weights"}
+OPENNESS_LABELS={"open source":"Open source","open weights":"Open weights","both":"Open source + open weights","unlicensed":"No weights license"}
 def kind_html(o):
-    assert o.get("openness") in OPENNESS_LABELS, f"opportunity needs openness open source, open weights, or both: {o['title']}"
+    assert o.get("openness") in OPENNESS_LABELS, f"opportunity needs a known openness label: {o['title']}"
     return f'<span class="kind-tape">{OPENNESS_LABELS[o["openness"]]}</span>'
 def feat_item(o):
     meta=esc(o["decision"])+(". "+esc(o["review"])+"." if o.get("review") else ".")
@@ -489,6 +489,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "train-two-tiny-offline-crop-models-for-one-esp32-by-march-1-and-enter-farmedge-for-the-400-overall-prize":"train-two-tiny-offline-crop-models-for-one-esp32-and-enter-farmedge-for-a-share-of-the-1-000-prize-pool",
  "send-a-two-to-five-person-earth-system-team-to-jena-by-january-26-to-fine-tune-the-open-source-weathergenerator-model":"send-a-two-to-five-person-earth-system-team-to-jena-this-week-while-places-remain-to-fine-tune-the-open-source-weathergenerator-model",
  "check-the-january-7-risc-v-mentorship-listings-for-a-paid-project-porting-one-fully-open-model":"",
  "apply-on-a-rolling-basis-for-up-to-30-000-in-koyeb-credits-to-run-a-fully-open-model-on-gpus":"",
