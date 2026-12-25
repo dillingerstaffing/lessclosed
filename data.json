@@ -454,6 +454,115 @@
    "decision": "Ignore",
    "openness": "open weights",
    "question_type": "estimative",
+   "title": "Skip self hosting Ling-3.3-flash for a client: MIT weights still need eight datacenter GPUs",
+   "why": "InclusionAI published Ling-3.3-flash on December 24, 2026, a multimodal mixture of experts model with 560 billion total parameters, 25 billion active per token, text, image, and video input, and a 1 million token context window. The repository metadata states MIT, and the repository carries no separate LICENSE file, so you confirm the terms in writing before any paid use. This is open weights, a subset of open source, not fully open source, because the card publishes weights and a training content summary without the training data and code to rebuild it. The maker reports 41 on the Artificial Analysis Intelligence Index v5.1.1 and discloses modified SkillsBench and Toolathlon tasks. The card serving recipes need eight 141GB class GPUs such as H200 or B200, or four GB300 cards. No small business customer pays a solo builder to install and support that cluster, and renting it to resell inference puts you in an enterprise sales and support motion. You skip the install, keep the model on a watch list, and spend the same week on an open model one client machine can run.",
+   "likelihood": "Likely (about 70%) you complete the Ignore step this quarter by keeping Ling-3.3-flash out of every client install plan until a hosted price or a small quantized build appears.",
+   "confidence": "medium, based on the Ling-3.3-flash model card for size, scores, and serving recipes, with the MIT term stated in repository metadata only",
+   "impacts": {
+    "Financial": "You keep the rental and setup money an eight GPU cluster would burn before one client pays. You spend that money on a model one client machine can run.",
+    "Social": "You warn other builders before they promise a client a 560 billion parameter install. You build bridging ties with buyers who value a straight hardware answer.",
+    "Health": "You keep your week at a desk pace you set instead of nursing a rented cluster. You stop at the watch list note and skip on call duty for a model you cannot house.",
+    "Moral": "You name the missing LICENSE file and the modified benchmark tasks plainly before anyone quotes. You defend open weights by refusing to sell hardware math that does not close."
+   },
+   "sourced_from": "Ling-3.3-flash model card, InclusionAI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "label": "Ling-3.3-flash model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "hypotheses": [
+    "Ling-3.3-flash stays a datacenter only model and no solo install offer closes.",
+    "A hosted price or a small quantized build appears and a client test becomes realistic."
+   ],
+   "diagnostic_evidence": "Serving recipes still naming eight 141GB class GPUs support the first hypothesis. A published hosted price or a quantized build that runs on one client machine supports the second.",
+   "assumptions": [
+    {
+     "text": "Readers see the MIT headline and plan client installs before they read the serving recipes.",
+     "test": "Show the card to three local builders, name the eight GPU recipe first, and count who still plans an install.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "A hosted Ling-3.3-flash price is published",
+    "A quantized Ling-3.3-flash build runs on one client machine",
+    "InclusionAI adds a LICENSE file to the repository"
+   ],
+   "reroute_if": "A hosted price or a one machine build appears: move to Ensure and test one supervised client workflow. The eight GPU recipe stands: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "InclusionAI published Ling-3.3-flash on December 24, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "Ling-3.3-flash has 560 billion total parameters, 25 billion active per token, and a 1 million token context window."
+    },
+    {
+     "type": "fact",
+     "text": "The repository metadata states MIT and the repository carries no separate LICENSE file."
+    },
+    {
+     "type": "fact",
+     "text": "The card serving recipes need eight 141GB class GPUs or four GB300 cards."
+    },
+    {
+     "type": "assumption",
+     "text": "Readers see the MIT headline and plan client installs before they read the serving recipes."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ignore step this quarter by keeping Ling-3.3-flash out of every client install plan until a hosted price or a small quantized build appears."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "InclusionAI published Ling-3.3-flash on December 24, 2026.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Ling-3.3-flash repository timestamp"
+    },
+    {
+     "claim": "Ling-3.3-flash has 560 billion total parameters, 25 billion active per token, and a 1 million token context window.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ling-3.3-flash model card overview"
+    },
+    {
+     "claim": "The repository metadata states MIT and the repository carries no separate LICENSE file.",
+     "source": "B",
+     "information": "2",
+     "source_name": "repository metadata and file list"
+    },
+    {
+     "claim": "The card serving recipes need eight 141GB class GPUs or four GB300 cards.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Ling-3.3-flash model card serving recipes"
+    },
+    {
+     "claim": "Readers see the MIT headline and plan client installs before they read the serving recipes.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ignore step this quarter by keeping Ling-3.3-flash out of every client install plan until a hosted price or a small quantized build appears.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the serving recipes"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "question_type": "estimative",
    "title": "Do not sell a security triage pilot on Delvix-Cyber-Decision-8B weights under a noncommercial research license",
    "why": "Delvix AI Research published Delvix-Cyber-Decision-8B-NVFP4 on December 25, 2026, an 8.49 billion parameter decision model post-trained from NVIDIA Nemotron-3.5-Decision-8B for security alert triage and phishing inspection. The maker reports 96.88% all-track accuracy on its own benchmark, so the temptation to sell a triage pilot to a small MSP is real. The checkpoint license is open weights for noncommercial research and educational use, on top of the upstream OpenMDW-1.1 terms. That license blocks a paid pilot, so you keep Delvix to research and evaluation until Delvix grants commercial terms in writing. This is open weights, a subset of open source, not fully open source, because the weights carry a noncommercial license and the card does not publish the training data and recipe to rebuild it.",
    "likelihood": "Likely (about 70%) you complete the Ignore step this quarter by keeping Delvix-Cyber-Decision-8B weights out of every paid security offer.",
