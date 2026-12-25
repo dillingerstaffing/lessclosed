@@ -38775,6 +38775,182 @@
      "source_name": "analyst judgment based on the PhanthyMotus Phai-E1 page"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked moment finding pilot with LLaVA-OneVision-2.5-4B to one youth sports academy, recorded video the academy owns only",
+   "why": "The LLaVA-OneVision-2.5-4B-Instruct model card was published on December 25, 2026. The model has 5.25 billion parameters in total, a 4 billion parameter language model plus a vision tower, and the bfloat16 weights take about 9.9 GB. It reads images and video, it finds moments in time, and the maker reports a TimeLens Charades score of 61.3 and a QVHighlights score of 70.3 for temporal grounding. Those scores are the maker scores from single runs, and the card states each side reports its best score over the settings tried. The weights use the Apache 2.0 license. This is open weights, a subset of open source, not fully open source, because the model card does not publish the training data and recipe to rebuild the model. The modeling code ships with the weights, so you run it with trust_remote_code on a machine you control and you read that code before a client run. Your customer type is one youth sports academy or coaching business that records sessions and owns the footage. Their recurring pain is staff hours spent scrubbing recorded video to find the moments a coach asked for. You reach them by direct outreach to local academies and coaching businesses. You test a price of $400 to $900 for one bounded batch of recorded sessions, you return timestamps a human checked, and the footage stays on your machine or theirs. You sell no live monitoring and you make no claim about children beyond finding moments the coach named in footage the academy owns.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying youth sports academy or coaching business for a human checked moment finding pilot on recorded video it owns.",
+   "confidence": "low, based on the LLaVA-OneVision-2.5-4B-Instruct model card for size, license, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $400 to $900 for one bounded batch after the academy checks your timestamps against its own footage. You keep repeat work when the academy records a new week of sessions.",
+    "Social": "You build bridging ties with local academies and coaches who record every session. You become the person who finds the moment without sending footage to a cloud service.",
+    "Health": "You run batches on recorded video at a desk pace you set. You keep live events and travel out of the pilot.",
+    "Moral": "You name the maker scores, the trust_remote_code step, and the open weights limit plainly before you quote. You defend open weights by selling checked timestamps, not surveillance."
+   },
+   "sourced_from": "LLaVA-OneVision-2.5-4B-Instruct model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
+    "label": "LLaVA-OneVision-2.5-4B-Instruct model card"
+   },
+   "url": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
+   "hypotheses": [
+    "One youth sports academy or coaching business pays for a moment finding pilot after your checked timestamps save staff scrubbing time on its own footage.",
+    "Weak moment finding on real session footage, the trust_remote_code step, or privacy review makes the pilot too costly to trust, and no academy pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a checked batch on academy footage supports the first hypothesis. Missed moments on that footage or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one youth sports academy or coaching business that owns recorded session footage and will share a bounded batch for a paid pilot.",
+     "test": "Offer one checked batch and one paid pilot to five local academies or coaching businesses and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your checked timestamps match the moments the coach named in academy footage",
+    "One youth sports academy or coaching business pays for a moment finding pilot"
+   ],
+   "reroute_if": "Your pilot wins and one academy pays: stay Exploit and sell the next recorded week. Your timestamps miss the named moments: move to Ignore until independent scores land.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LLaVA-OneVision-2.5-4B-Instruct has 5.25 billion parameters in total and the bfloat16 weights take about 9.9 GB."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports TimeLens Charades 61.3 and QVHighlights 70.3 for temporal grounding, the weights use Apache 2.0, and the modeling code ships with the weights so trust_remote_code is required."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one youth sports academy or coaching business that owns recorded session footage and will share a bounded batch for a paid pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying youth sports academy or coaching business for a human checked moment finding pilot on recorded video it owns."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LLaVA-OneVision-2.5-4B-Instruct has 5.25 billion parameters in total and the bfloat16 weights take about 9.9 GB.",
+     "source": "B",
+     "information": "2",
+     "source_name": "LLaVA-OneVision-2.5-4B-Instruct model card"
+    },
+    {
+     "claim": "The maker reports TimeLens Charades 61.3 and QVHighlights 70.3 for temporal grounding, the weights use Apache 2.0, and the modeling code ships with the weights so trust_remote_code is required.",
+     "source": "B",
+     "information": "3",
+     "source_name": "LLaVA-OneVision-2.5-4B-Instruct model card"
+    },
+    {
+     "claim": "You can reach one youth sports academy or coaching business that owns recorded session footage and will share a bounded batch for a paid pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying youth sports academy or coaching business for a human checked moment finding pilot on recorded video it owns.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not sell tactile labeling batches on FeelFormer-Base weights: the Touch-AoE dataset license grants no rights to model weights",
+   "why": "The Touch-AoE dataset page on Hugging Face includes FeelFormer-Base weights in the full download, and FeelFormer predicts hand pose, contact, and relative tactile response from egocentric video. A reader could pitch tactile and contact labeling for egocentric manipulation video to one small robot data shop. The Touch-AoE Dataset License on the same page states in section 8 that the dataset license grants no rights to source code or model weights, and it tells readers to consult the applicable terms for those components separately. The page states no separate weights license. You call this open weights only in the loose sense that weights download, a subset of open source at best, not fully open source, because no license grant for the weights is stated and no rebuild path is established. You sell no labeling batch on these weights until Ant publishes weights terms that permit the sale, and you pick a tactile model whose license permits your client work.",
+   "likelihood": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid tactile labeling batch built on FeelFormer-Base weights until a weights license is published.",
+   "confidence": "high, based on section 8 of the Touch-AoE Dataset License on the dataset page",
+   "impacts": {
+    "Financial": "You keep your money by skipping a large download and labeling runs you cannot lawfully sell. You spend the same hours on a model whose license permits client work.",
+    "Social": "You build bridging ties with robot data shops by naming the missing weights grant before a quote. You become the person who reads section 8 before a download.",
+    "Health": "You avoid long downloads and labeling runs for weights you cannot use in paid work. You keep your week for batches you can lawfully deliver.",
+    "Moral": "You respect the terms the maker states while you defend models readers can lawfully use. You show clients the missing grant instead of hiding it behind a dataset license."
+   },
+   "sourced_from": "Touch-AoE dataset page, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/datasets/inclusionAI/Touch-AoE",
+    "label": "Touch-AoE dataset page"
+   },
+   "url": "https://huggingface.co/datasets/inclusionAI/Touch-AoE",
+   "hypotheses": [
+    "A reader who skips FeelFormer-Base avoids building paid labeling work on weights with no stated license grant.",
+    "Ant publishes a weights license that permits commercial labeling, and a scored sell-a-service test becomes lawful."
+   ],
+   "diagnostic_evidence": "Section 8 of the dataset license supports the first hypothesis. A published weights license supports the second.",
+   "assumptions": [
+    {
+     "text": "You could otherwise reach one small robot data shop that would pay for tactile labeling batches from egocentric video.",
+     "test": "Check the dataset page for a published weights license before any quote, and count lawful paid batches only after terms appear.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Ant publishes FeelFormer weights terms on the dataset page or repository",
+    "A weights license appears that permits commercial labeling work"
+   ],
+   "reroute_if": "Ant publishes weights terms that permit the sale: move to Exploit and test one labeling batch scored on the client clips. No terms appear: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Touch-AoE full download includes FeelFormer-Base weights, and FeelFormer predicts hand pose, contact, and relative tactile response from egocentric video."
+    },
+    {
+     "type": "fact",
+     "text": "Section 8 of the Touch-AoE Dataset License states the dataset license grants no rights to source code or model weights."
+    },
+    {
+     "type": "assumption",
+     "text": "You could otherwise reach one small robot data shop that would pay for tactile labeling batches from egocentric video."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid tactile labeling batch built on FeelFormer-Base weights until a weights license is published."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Touch-AoE full download includes FeelFormer-Base weights, and FeelFormer predicts hand pose, contact, and relative tactile response from egocentric video.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Touch-AoE dataset page"
+    },
+    {
+     "claim": "Section 8 of the Touch-AoE Dataset License states the dataset license grants no rights to source code or model weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Touch-AoE Dataset License text"
+    },
+    {
+     "claim": "You could otherwise reach one small robot data shop that would pay for tactile labeling batches from egocentric video.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid tactile labeling batch built on FeelFormer-Base weights until a weights license is published.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the dataset license text"
+    }
+   ]
   }
  ],
  "capital_definitions": {
