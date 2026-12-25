@@ -449,6 +449,94 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Apply for up to $20,000 in AgileRL Arena credits to fine-tune one open weights model on your own task",
+   "why": "AgileRL launched the Arena Credits Program on October 19, 2026 and still lists applications as open. Qualifying companies can apply for $20,000 in Arena credits to fine-tune an open-weight model on their own task, and the credits cover training and inference for 30 days from the date they are granted. Open weights are a subset of open source, not fully open source, so you name the base model and its license before you train. AgileRL designs the program for ML and engineering teams at established businesses with a specific repeatable task, data ready for training, and the capacity to review results. You apply with one named task, such as routing support tickets or reviewing documents, and the labeled records that prove it repeats. Applying is not winning: AgileRL reviews every application and places are limited. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by winning AgileRL Arena credits and fine-tuning one open weights model on your own task, because AgileRL selects established businesses and places are limited.",
+   "confidence": "medium, based on the AgileRL program page for the credit amount, 30 day window, and eligibility, with acceptance untested",
+   "impacts": {
+    "Financial": "You win credits and you spend them fine-tuning a model on your own task instead of paying cash for training runs. You cut per call cost when your fine-tuned weights replace a rented model.",
+    "Social": "You build bridging ties with other operators when you show a fine-tuned open model beating your current setup on your own records. You become a name peers trust on owning the stack.",
+    "Health": "You train in planned runs inside the 30 day window and read eval results at a desk pace you set. You bound the work to one repeatable task.",
+    "Moral": "You fine-tune open weights on your own data and you keep the result on infrastructure you control. You name the open weights limit and the base model license plainly before you apply."
+   },
+   "sourced_from": "AgileRL Arena Credits Program page",
+   "evidence": {
+    "primary": true,
+    "url": "https://agilerl.com/blog/arena-credits-program",
+    "label": "AgileRL Arena Credits Program page"
+   },
+   "url": "https://agilerl.com/blog/arena-credits-program",
+   "hypotheses": [
+    "AgileRL grants your company credits and your fine-tuned open weights model beats your current setup on your own records.",
+    "AgileRL passes on your company, or the fine-tuned model does not beat your current setup."
+   ],
+   "diagnostic_evidence": "Granted credits plus a fine-tuned model that wins on your own records supports the first hypothesis. A rejection or weak eval results support the second.",
+   "assumptions": [
+    {
+     "text": "Your business is established, with one repeatable task, training ready data, and capacity to review results inside 30 days.",
+     "test": "Apply once with the task and data named and count granted credits, not application receipts.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "AgileRL grants your company Arena credits",
+    "Your fine-tuned open weights model beats your current setup on your own records"
+   ],
+   "reroute_if": "AgileRL grants credits and your model wins: stay Exploit and take the weights into production. AgileRL passes or the model fails: move to Ignore and train again when a stronger open base lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Qualifying companies can apply for $20,000 in Arena credits to fine-tune an open-weight model on their own task, covering training and inference for 30 days from the date they are granted."
+    },
+    {
+     "type": "fact",
+     "text": "AgileRL designs the program for ML and engineering teams at established businesses with a specific repeatable task, data ready for training, and the capacity to review results, and places are limited."
+    },
+    {
+     "type": "assumption",
+     "text": "Your business is established, with one repeatable task, training ready data, and capacity to review results inside 30 days."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by winning AgileRL Arena credits and fine-tuning one open weights model on your own task, because AgileRL selects established businesses and places are limited."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Qualifying companies can apply for $20,000 in Arena credits to fine-tune an open-weight model on their own task, covering training and inference for 30 days from the date they are granted.",
+     "source": "B",
+     "information": "2",
+     "source_name": "AgileRL Arena Credits Program page"
+    },
+    {
+     "claim": "AgileRL designs the program for ML and engineering teams at established businesses with a specific repeatable task, data ready for training, and the capacity to review results, and places are limited.",
+     "source": "B",
+     "information": "2",
+     "source_name": "AgileRL Arena Credits Program page"
+    },
+    {
+     "claim": "Your business is established, with one repeatable task, training ready data, and capacity to review results inside 30 days.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by winning AgileRL Arena credits and fine-tuning one open weights model on your own task, because AgileRL selects established businesses and places are limited.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the AgileRL Arena Credits Program page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
    "links": [
     {
      "label": "Paperless-ngx integration repository",
