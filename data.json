@@ -451,6 +451,376 @@
    "question_type": "estimative",
    "links": [
     {
+     "label": "Paperless-ngx integration repository",
+     "url": "https://github.com/klaracase/paperless-beleg-ocr"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private invoice entry pilot with Beleg OCR 0.8B to one German bookkeeping firm, human checked",
+   "why": "klaracase released Beleg OCR 0.8B on December 18, 2026 as Apache 2.0 open weights, a subset of open source, not fully open source, because the maker keeps its synthetic data generator private. The 711 MiB bundle runs offline on a laptop or GPU free server with about 1.5 GB of RAM and turns phone photos of German invoices, receipts, and bank statements into structured accounting JSON. The maker benchmark scores 86.7% booking ready JSON on 60 held out German invoices and 96.7% exact totals, so a human still checks every field before booking. Your customer type is one small German bookkeeping firm or accounting office that enters client receipts and invoices by hand every month. Their recurring pain is plain: staff retype totals and tax fields, and client documents cannot go to a cloud OCR service. You reach them through the Paperless-ngx community and direct local outreach, because the maker ships a free MIT Paperless-ngx integration you install inside their own stack. You test a price of 750 to 1,500 euros for setup plus the first 100 documents human checked, scored on the firm documents before the firm commits. The Apache 2.0 license permits standalone commercial use, and the optional paid OEM SDK is not required.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying German bookkeeping firm or accounting office for a human checked Beleg OCR pilot tested on its own documents.",
+   "confidence": "low, based on the Beleg OCR model page for license, size, and maker benchmark results, with client demand untested",
+   "impacts": {
+    "Financial": "You earn 750 to 1,500 euros for one pilot after the firm checks your JSON against its own documents. You keep a monthly support fee when the firm sends the next document queue.",
+    "Social": "You build bridging ties with bookkeeping firms that handle client documents every month. You become the person who keeps those documents inside the office.",
+    "Health": "You install the model once and check documents at a desk pace you set. You bound the pilot to 100 documents and stop at the agreed count.",
+    "Moral": "You give the firm Apache 2.0 weights it can keep and run on its own machines. You name the open weights limit, the maker benchmark, and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Beleg OCR model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/klaracase/beleg-ocr-0.8b",
+    "label": "Beleg OCR model page"
+   },
+   "url": "https://huggingface.co/klaracase/beleg-ocr-0.8b",
+   "hypotheses": [
+    "One German bookkeeping firm pays for a pilot after your human checked JSON beats hand entry on its own documents.",
+    "Field errors on real phone photos make checking too slow, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a firm check on its own documents supports the first hypothesis. Rejected fields or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one German bookkeeping firm or accounting office that will share sample documents for a paid pilot test.",
+     "test": "Offer one checked sample batch and one paid pilot to five bookkeeping firms and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample JSON passes the firm field and total check on its own documents",
+    "One German bookkeeping firm pays for an invoice entry pilot"
+   ],
+   "reroute_if": "Your sample wins and one firm pays: stay Exploit and sell monthly document batches. Real documents prove too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "klaracase released Beleg OCR 0.8B on December 18, 2026 as Apache 2.0 open weights in a 711 MiB bundle that runs offline with about 1.5 GB of RAM."
+    },
+    {
+     "type": "fact",
+     "text": "The maker benchmark scores Beleg OCR 86.7% booking ready JSON on 60 held out German invoices, with 96.7% exact totals."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one German bookkeeping firm or accounting office that will share sample documents for a paid pilot test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying German bookkeeping firm or accounting office for a human checked Beleg OCR pilot tested on its own documents."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "klaracase released Beleg OCR 0.8B on December 18, 2026 as Apache 2.0 open weights in a 711 MiB bundle that runs offline with about 1.5 GB of RAM.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Beleg OCR model page"
+    },
+    {
+     "claim": "The maker benchmark scores Beleg OCR 86.7% booking ready JSON on 60 held out German invoices, with 96.7% exact totals.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Beleg OCR model page"
+    },
+    {
+     "claim": "You can reach one German bookkeeping firm or accounting office that will share sample documents for a paid pilot test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying German bookkeeping firm or accounting office for a human checked Beleg OCR pilot tested on its own documents.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Beleg OCR model page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
+     "label": "Visk code and evaluation repository",
+     "url": "https://github.com/TheAndersMadsen/visk"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one Danish podcast transcript pilot with Visk Danglish Turbo to one podcast team, human checked",
+   "why": "Anders Madsen released Visk Danglish Turbo in December 2026 as MIT open weights, a subset of open source, not fully open source, because it fine-tunes Whisper large-v3-turbo and that base training data is not public. The 809M model transcribes Danish speech with English terms and product names mixed in, and the 874 MB whisper.cpp build runs on any Apple Silicon Mac. The maker benchmark on 461 held out clips from four Danish tech and business podcasts scores 70.1% of terms and names right at 2.51% word error, against 53.8% and 5.75% for stock Whisper large-v3-turbo. The maker states the limit plainly: one speaker close to the microphone, so you sell dictation and close mic podcast work, not far field meetings. Your customer type is one Danish tech or business podcast team, or one small Danish software firm, whose transcripts mangle English product names every episode. Their recurring pain is plain: a person fixes names and terms by hand before show notes can ship. You reach them through direct outreach to Danish podcast teams with a sample transcript of their own episode. You test a price of $750 for setup plus four human checked episodes, and you quote a per episode rate only after the team checks term accuracy on its own audio. The MIT license permits selling the service.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Danish podcast team or small Danish software firm for a human checked Visk Danglish Turbo transcript pilot tested on its own audio.",
+   "confidence": "low, based on the Visk Danglish Turbo model page for license, size, limits, and maker benchmark results, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 for setup plus four checked episodes after the team checks names on its own audio. You keep a per episode fee when the next recording lands.",
+    "Social": "You build bridging ties with Danish podcast teams that publish every week. You become the person who gets English product names right the first time.",
+    "Health": "You run transcripts on a Mac in planned batches and check names at a desk pace you set. You bound the pilot to four episodes and stop at the agreed count.",
+    "Moral": "You give the team MIT weights it can keep and run on its own machines. You name the open weights limit, the close mic limit, and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Visk Danglish Turbo model page",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/AndersdoesTech/visk-danglish-turbo",
+    "label": "Visk Danglish Turbo model page"
+   },
+   "url": "https://huggingface.co/AndersdoesTech/visk-danglish-turbo",
+   "hypotheses": [
+    "One Danish podcast team pays for a pilot after your human checked transcripts beat its current tool on names in its own audio.",
+    "Term accuracy on real episodes does not beat the current tool, and no team pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a team check on its own audio supports the first hypothesis. Mangled names the team rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Danish podcast team or small Danish software firm that will share one episode for a paid pilot test.",
+     "test": "Offer one checked sample transcript and one paid pilot to five Danish podcast teams and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample transcript passes the team name and term check on its own audio",
+    "One Danish podcast team pays for a transcript pilot"
+   ],
+   "reroute_if": "Your sample wins and one team pays: stay Exploit and sell per episode transcripts. Real audio proves too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Visk Danglish Turbo is an MIT licensed 809M Whisper large-v3-turbo fine-tune for Danish speech with English terms mixed in."
+    },
+    {
+     "type": "fact",
+     "text": "The maker benchmark scores Visk Danglish Turbo 70.1% of terms and names right at 2.51% word error on 461 held out Danish podcast clips, against 53.8% and 5.75% for stock Whisper large-v3-turbo."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Danish podcast team or small Danish software firm that will share one episode for a paid pilot test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Danish podcast team or small Danish software firm for a human checked Visk Danglish Turbo transcript pilot tested on its own audio."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Visk Danglish Turbo is an MIT licensed 809M Whisper large-v3-turbo fine-tune for Danish speech with English terms mixed in.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Visk Danglish Turbo model page"
+    },
+    {
+     "claim": "The maker benchmark scores Visk Danglish Turbo 70.1% of terms and names right at 2.51% word error on 461 held out Danish podcast clips, against 53.8% and 5.75% for stock Whisper large-v3-turbo.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Visk Danglish Turbo model page"
+    },
+    {
+     "claim": "You can reach one Danish podcast team or small Danish software firm that will share one episode for a paid pilot test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Danish podcast team or small Danish software firm for a human checked Visk Danglish Turbo transcript pilot tested on its own audio.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Visk Danglish Turbo model page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "both",
+   "title": "Apply for $1,000 to $10,000 in Wafer credits to evaluate open models against your current model",
+   "why": "Wafer offers startups $1,000 to $10,000 in free credits, and this card counts the $1,000 floor of the stated range, not the ceiling. Your coding agent runs your evals and shows how open models compare to your current model on quality, latency, and cost, so you spend the credits only on evaluating and running open models. Wafer states it prioritizes venture backed startups where AI is core to the product, usage is growing quickly, and the team has evals ready to run. You apply with a work email and company website, and you bring evals that name the open models you will test. Applying is not winning: Wafer chooses which startups get credits and how much each startup gets.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by winning Wafer credits and running your evals on open models, because Wafer prioritizes venture backed startups with evals ready.",
+   "confidence": "medium, based on the Wafer for Startups page for the credit range and stated priorities, with acceptance untested",
+   "impacts": {
+    "Financial": "You win at least $1,000 in credits and you spend them evaluating open models instead of paying cash for eval runs. You cut inference cost when an open model matches your current model on your own evals.",
+    "Social": "You build bridging ties with other builders when you show measured quality, latency, and cost numbers for open models on real work. You become a name peers trust on model choice.",
+    "Health": "You run evals in planned batches and read one comparison table at a desk pace you set. You bound the work to the evals you already have.",
+    "Moral": "You test open models on evidence instead of habit and you publish what you learn. You keep the option to run weights you control."
+   },
+   "sourced_from": "Wafer for Startups page",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.wafer.ai/startups",
+    "label": "Wafer for Startups page"
+   },
+   "url": "https://www.wafer.ai/startups",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 1000
+   },
+   "hypotheses": [
+    "Wafer grants your startup credits and your evals show one open model matching your current model on quality at lower cost.",
+    "Wafer passes on your startup, or no open model matches your current model on your evals."
+   ],
+   "diagnostic_evidence": "Granted credits plus a finished eval table supports the first hypothesis. A rejection or an eval table with no matching open model supports the second.",
+   "assumptions": [
+    {
+     "text": "Your startup has evals ready and usage growing fast enough for Wafer to prioritize your application.",
+     "test": "Apply once with your eval set named and count granted credits, not application receipts.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Wafer grants your startup credits",
+    "Your eval table names one open model that matches your current model on quality, latency, and cost"
+   ],
+   "reroute_if": "Wafer grants credits and one open model matches: stay Exploit and move that workload to weights you control. Wafer passes or no open model matches: move to Ignore and rerun evals when a stronger open release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Wafer offers startups $1,000 to $10,000 in free credits to run evals comparing open models to a current model on quality, latency, and cost."
+    },
+    {
+     "type": "fact",
+     "text": "Wafer states it prioritizes venture backed startups where AI is core to the product, usage is growing quickly, and the team has evals ready to run."
+    },
+    {
+     "type": "assumption",
+     "text": "Your startup has evals ready and usage growing fast enough for Wafer to prioritize your application."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by winning Wafer credits and running your evals on open models, because Wafer prioritizes venture backed startups with evals ready."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Wafer offers startups $1,000 to $10,000 in free credits to run evals comparing open models to a current model on quality, latency, and cost.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Wafer for Startups page"
+    },
+    {
+     "claim": "Wafer states it prioritizes venture backed startups where AI is core to the product, usage is growing quickly, and the team has evals ready to run.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Wafer for Startups page"
+    },
+    {
+     "claim": "Your startup has evals ready and usage growing fast enough for Wafer to prioritize your application.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by winning Wafer credits and running your evals on open models, because Wafer prioritizes venture backed startups with evals ready.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Wafer for Startups page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open source",
+   "title": "Apply for $10,000 in Oumi credits to fine-tune one fully open base model and keep the weights",
+   "why": "Oumi offers qualifying startups $10,000 in platform credits plus free Jumpstart service, and the credits expire after 12 months. You spend the credits only on one job: you fine-tune a fully open base model, you evaluate it on your own task, and you take the finished weights to run where you choose. Oumi states who qualifies: seed to Series A, founded in the last 5 years, AI at the core of your product, and new to paid Oumi plans, one per company. You answer a few questions about your use case, then you book a 30 minute call. Applying is not winning: Oumi reviews each startup before credits are set up.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by winning Oumi credits and fine-tuning one fully open base model you keep, because Oumi limits the offer to seed to Series A startups.",
+   "confidence": "medium, based on the Oumi offers page for the credit amount, eligibility, and expiry, with acceptance untested",
+   "impacts": {
+    "Financial": "You win $10,000 in credits and you spend them training a model you own instead of paying cash for training runs. You cut per call cost when your own weights replace a rented model.",
+    "Social": "You build bridging ties with other founders when you show a finished model built on a fully open base. You become a name peers trust on owning the stack.",
+    "Health": "You train in planned runs and read eval results at a desk pace you set. You bound the work to one task and one base model.",
+    "Moral": "You build on a fully open base model and you keep the weights you train. You can release, audit, and move your model without asking a vendor."
+   },
+   "sourced_from": "Oumi offers page",
+   "evidence": {
+    "primary": true,
+    "url": "https://oumi.ai/offers",
+    "label": "Oumi offers page"
+   },
+   "url": "https://oumi.ai/offers",
+   "money": {
+    "kind": "credits",
+    "amount_usd": 10000
+   },
+   "hypotheses": [
+    "Oumi grants your startup credits and you fine-tune one fully open base model that beats your current setup on your own evals.",
+    "Oumi passes on your startup, or the fine-tuned model does not beat your current setup."
+   ],
+   "diagnostic_evidence": "Granted credits plus a finished model you hold supports the first hypothesis. A rejection or weak eval results support the second.",
+   "assumptions": [
+    {
+     "text": "Your startup meets the seed to Series A, age, and AI core tests Oumi states, and one fully open base model fits your task.",
+     "test": "Apply once with your task and base model named and count granted credits, not application receipts.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Oumi grants your startup $10,000 in credits",
+    "You hold fine-tuned weights from one fully open base model that pass your own evals"
+   ],
+   "reroute_if": "Oumi grants credits and your model passes: stay Exploit and ship the weights you own. Oumi passes or the model fails your evals: move to Ignore and train again when a stronger open base lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Oumi offers qualifying startups $10,000 in platform credits plus free Jumpstart service, and the credits expire after 12 months."
+    },
+    {
+     "type": "fact",
+     "text": "Oumi states qualifying startups are seed to Series A, founded in the last 5 years, AI at the core of the product, and new to paid Oumi plans, one per company."
+    },
+    {
+     "type": "assumption",
+     "text": "Your startup meets the seed to Series A, age, and AI core tests Oumi states, and one fully open base model fits your task."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by winning Oumi credits and fine-tuning one fully open base model you keep, because Oumi limits the offer to seed to Series A startups."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Oumi offers qualifying startups $10,000 in platform credits plus free Jumpstart service, and the credits expire after 12 months.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Oumi offers page"
+    },
+    {
+     "claim": "Oumi states qualifying startups are seed to Series A, founded in the last 5 years, AI at the core of the product, and new to paid Oumi plans, one per company.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Oumi offers page"
+    },
+    {
+     "claim": "Your startup meets the seed to Series A, age, and AI core tests Oumi states, and one fully open base model fits your task.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by winning Oumi credits and fine-tuning one fully open base model you keep, because Oumi limits the offer to seed to Series A startups.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Oumi offers page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
      "label": "Unlimited-SVG repository",
      "url": "https://github.com/baidu/Unlimited-SVG"
     }
