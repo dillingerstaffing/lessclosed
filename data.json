@@ -451,6 +451,198 @@
    "question_type": "estimative",
    "links": [
     {
+     "label": "BackBox LLM page",
+     "url": "https://backbox.dev/en/backbox-llm.html"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one supervised BackBox LLM 1.0 9B terminal install to one small MSP, model unchanged, human checks every step",
+   "why": "BackBox Labs released BackBox LLM 1.0 on December 24, 2026 as one 5.68 GB GGUF file of about 9 billion parameters for security work at the terminal. It runs with llama.cpp on one 8 GB NVIDIA GPU and calls tools through an OpenAI compatible endpoint. The licence is CC BY-ND 4.0: you may use it for any purpose, work included, and share it unchanged with credit, and you may not share a modified version. This is open weights, a subset of open source, not fully open source, because the card publishes weights without the training data and recipe to rebuild it, and the NoDerivatives term bars sharing a fine-tune. The maker reports 91.8% on CyberMetric-500, 68.4% on CTI-MCQ, and 59.4% on CTI-RCM with no tools, and warns that multi-step work often ends unsolved or wrong and that the model does not always stay inside stated scope. Your customer type is one small MSP or IT shop that cannot send client logs and tool output to a hosted model. Their recurring pain is first-pass reading of tool output and log review at the terminal. You reach them by direct local outreach and security meetups. You test a price of $750 to $1,500 for the unchanged install, an isolated test setup, and one supervised workflow, and a human checks every step before anything touches a client system.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small MSP for a supervised BackBox LLM 1.0 9B terminal install tested on its own logs.",
+   "confidence": "low, based on the BackBox model card for licence, size, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one install after the MSP checks the workflow against its own logs. You keep a monthly support fee when the next tool workflow arrives.",
+    "Social": "You build bridging ties with small MSPs that guard other small businesses. You become the person who keeps client logs inside the client building.",
+    "Health": "You run one bounded install test at a desk pace you set. You stop at the agreed log sample and skip live incident duty.",
+    "Moral": "You name the NoDerivatives limit, the maker scores, and the scope warning plainly before you quote. You defend open weights by selling honest supervised measurement, not autonomous security."
+   },
+   "sourced_from": "BackBox LLM 1.0 9B model card, BackBox Labs",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+    "label": "BackBox model card"
+   },
+   "url": "https://huggingface.co/backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+   "hypotheses": [
+    "One small MSP pays for a supervised install after the workflow reads its own tool output correctly under human checking.",
+    "Scope drift and wrong multi-step results make checking too slow, and no MSP pays you."
+   ],
+   "diagnostic_evidence": "A paid install after an MSP check on its own logs supports the first hypothesis. Rejected steps or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small MSP that will share sample logs for a supervised paid install test.",
+     "test": "Offer one supervised sample run and one paid install to five small MSPs and count paid installs, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your supervised workflow passes the MSP check on its own logs",
+    "One small MSP pays for a BackBox terminal install"
+   ],
+   "reroute_if": "Your test wins and one MSP pays: stay Exploit and sell the next supervised workflow. Scope drift proves too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "BackBox Labs released BackBox LLM 1.0 on December 24, 2026 as one 5.68 GB GGUF file of about 9 billion parameters under CC BY-ND 4.0, for use including work, shared unchanged with credit."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 91.8% on CyberMetric-500, 68.4% on CTI-MCQ, and 59.4% on CTI-RCM with no tools, and warns multi-step work often ends unsolved or wrong."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small MSP that will share sample logs for a supervised paid install test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small MSP for a supervised BackBox LLM 1.0 9B terminal install tested on its own logs."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "BackBox Labs released BackBox LLM 1.0 on December 24, 2026 as one 5.68 GB GGUF file of about 9 billion parameters under CC BY-ND 4.0, for use including work, shared unchanged with credit.",
+     "source": "B",
+     "information": "2",
+     "source_name": "BackBox model card"
+    },
+    {
+     "claim": "The maker reports 91.8% on CyberMetric-500, 68.4% on CTI-MCQ, and 59.4% on CTI-RCM with no tools, and warns multi-step work often ends unsolved or wrong.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BackBox model card"
+    },
+    {
+     "claim": "You can reach one small MSP that will share sample logs for a supervised paid install test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small MSP for a supervised BackBox LLM 1.0 9B terminal install tested on its own logs.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the BackBox model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "review": "Not yet reviewed",
+   "decision": "Ensure",
+   "openness": "both",
+   "title": "Send one comment by January 31 on open weight duties in the India MeitY AI consultation",
+   "why": "India's Ministry of Electronics and Information Technology opened a consultation on December 24, 2026 on a regulatory framework for artificial intelligence, and comments close January 31, 2027. Question 13 asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India, and how duties should divide between original developers and people who modify, fine-tune, adapt, or redistribute such models, including openweight models. Question 15 asks what obligations should apply to openly released model weights, balancing openness, research, and competition against downstream modification and misuse. The paper is a consultation draft, not a final decision, and it invites comments from AI developers, start-ups, civil society, academia, and members of the public. You submit one short comment naming question 13 or 15, asking that duties fall on the actor who deploys a system for a consequential use, not on a person who releases open weights for anyone to inspect and run. Talk it through at osaidefense.org first, then submit through the MyGov portal or by email to ai.regulation@meity.gov.in.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step by January 31 by submitting one comment on question 13 or 15 through the MyGov portal or by email.",
+   "confidence": "high, based on the MeitY consultation paper and portal page for the questions, invitees, and January 31, 2027 closing date",
+   "impacts": {
+    "Financial": "You help keep open releases outside pre-release evaluation costs built for large deployers. You spend one short comment now instead of compliance costs later.",
+    "Social": "You build bonding ties with builders who publish weights for anyone. You join the voices MeitY hears before January 31.",
+    "Health": "You write one planned comment and keep your evening. You avoid a rushed scramble at the closing date.",
+    "Moral": "You defend distributing open source AI without a permission gate on release. You keep faith with people who give models away."
+   },
+   "sourced_from": "MeitY consultation paper on regulatory framework for artificial intelligence in India",
+   "evidence": {
+    "primary": true,
+    "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+    "label": "MeitY consultation paper"
+   },
+   "url": "https://innovateindia.mygov.in/ai-consultation/",
+   "hypotheses": [
+    "MeitY keeps duties on deployers of consequential systems, and open weight release stays free of a pre-release gate in India.",
+    "The framework puts evaluation duties on open weight releasers, and small builders stop distributing open models where India rules can reach them."
+   ],
+   "diagnostic_evidence": "A draft framework with a deployer duty and an open release carve-out supports the first hypothesis. A duty on releasers with no carve-out supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or sell work built on open models someone could download in India.",
+     "test": "You name one open model you depend on before you write the comment.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "MeitY publishes a summary of consultation comments",
+    "A draft framework names duties for openly released weights",
+    "OSAIDefense adds the India consultation to its tracker"
+   ],
+   "reroute_if": "A deployer duty with an open release carve-out lands: move to Share and send the text to other builders. Duties land on releasers with no carve-out: stay Ensure and act through osaidefense.org. The consultation closes with no framework: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MeitY opened the consultation on December 24, 2026 and comments close January 31, 2027, through the MyGov portal or ai.regulation@meity.gov.in."
+    },
+    {
+     "type": "fact",
+     "text": "Question 13 asks how duties should divide for models including openweight models, and question 15 asks what obligations should apply to openly released model weights."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or sell work built on open models someone could download in India."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step by January 31 by submitting one comment on question 13 or 15 through the MyGov portal or by email."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MeitY opened the consultation on December 24, 2026 and comments close January 31, 2027, through the MyGov portal or ai.regulation@meity.gov.in.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MeitY consultation portal page"
+    },
+    {
+     "claim": "Question 13 asks how duties should divide for models including openweight models, and question 15 asks what obligations should apply to openly released model weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MeitY consultation paper"
+    },
+    {
+     "claim": "You use, release, or sell work built on open models someone could download in India.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step by January 31 by submitting one comment on question 13 or 15 through the MyGov portal or by email.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the MeitY consultation paper"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
      "label": "Uni-Merge toolkit repository",
      "url": "https://github.com/inclusionAI/Uni-merge"
     }
