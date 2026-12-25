@@ -448,6 +448,204 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "title": "Sell one Qwen3.5-9B speed install with the SoloSpec adapter to one small shop running it on an RTX 4090",
+   "why": "oneiron-dev published a 128.0 MiB SoloSpec LoRA adapter for Qwen3.5-9B under Apache 2.0, updated December 25, 2026. The maker timed one user at a time on one RTX 4090 with greedy text decoding and replies up to 128 tokens, and reports 297.18 tokens per second end to end against 183.68 without the adapter, with every emitted token matching its own plain path across 581 held out prompts. You sell one fixed price install test, around $400, to one small software shop that already runs Qwen3.5-9B on a 4090 for private single user work and feels the wait on short replies. You run the shop prompts plain and with the adapter, and you keep the adapter only if the speed gain holds on those prompts. The limits are hard: greedy decoding only, one user at a time, no sampling, long context, thinking mode, or images tested, no other GPU tested, and the adapter must never merge into the base weights. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild the adapter is published. The narrow pairing is the reason for this pick: it speeds a model the shop already runs, on hardware the shop already owns, with no second draft model in memory.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying shop for a SoloSpec speed install test this quarter.",
+   "confidence": "medium, based on the oneiron-dev model card timing table, limits section, and Apache 2.0 license file",
+   "impacts": {
+    "Financial": "You earn a fixed install fee around $400 if one shop pays for the test. You keep a repeatable speed test you can sell to the next 4090 owner.",
+    "Social": "You build bridging ties with small shops running open models on their own cards. You become the person who measured the gain on their prompts before charging for it.",
+    "Health": "You run one bounded install test at a desk pace you set. You stop at the prompt set the shop gives you and skip open ended tuning.",
+    "Moral": "You name the greedy, single user, and 4090 only limits before you take payment. You defend open weights by selling honest measurement, not a promise the card does not make."
+   },
+   "sourced_from": "Qwen3.5-9B-SoloSpec-LoRA model card, oneiron-dev",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/oneiron-dev/Qwen3.5-9B-SoloSpec-LoRA",
+    "label": "SoloSpec adapter model card"
+   },
+   "url": "https://huggingface.co/oneiron-dev/Qwen3.5-9B-SoloSpec-LoRA",
+   "hypotheses": [
+    "One small shop running Qwen3.5-9B on an RTX 4090 pays for a measured speed install test.",
+    "Shops need sampling, several users, or long context, and the narrow adapter fits none of their work."
+   ],
+   "diagnostic_evidence": "A paid install test with a before and after timing on shop prompts supports the first hypothesis. Shops naming sampling or multi user needs support the second.",
+   "assumptions": [
+    {
+     "text": "Small shops running Qwen3.5-9B on an RTX 4090 feel the wait on short greedy replies enough to pay around $400 for a measured speed install.",
+     "test": "Offer the fixed price test to five local or online shops running local models, name the limits first, and count who pays.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "A shop asks for the speed test on its own prompts",
+    "llama.cpp, vLLM, or SGLang ships SoloSpec for this layout",
+    "The adapter card changes its license or limits"
+   ],
+   "reroute_if": "One shop pays and the gain holds on its prompts: stay Exploit and sell the next install. No shop fits the greedy single user limits: move to Ignore and keep the timing method only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "oneiron-dev published a 128.0 MiB SoloSpec LoRA adapter for Qwen3.5-9B under Apache 2.0, updated December 25, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 297.18 tokens per second end to end against 183.68 without the adapter on one RTX 4090, one user at a time, greedy decoding, replies up to 128 tokens, across 581 held out prompts."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the adapter must never merge into the base weights and that sampling, long context, thinking mode, images, and other GPUs were not tested."
+    },
+    {
+     "type": "assumption",
+     "text": "Small shops running Qwen3.5-9B on an RTX 4090 feel the wait on short greedy replies enough to pay around $400 for a measured speed install."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step by landing one paying shop for a SoloSpec speed install test this quarter."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "oneiron-dev published a 128.0 MiB SoloSpec LoRA adapter for Qwen3.5-9B under Apache 2.0, updated December 25, 2026.",
+     "source": "B",
+     "information": "2",
+     "source_name": "oneiron-dev model card changelog and license file listing"
+    },
+    {
+     "claim": "The maker reports 297.18 tokens per second end to end against 183.68 without the adapter on one RTX 4090, one user at a time, greedy decoding, replies up to 128 tokens, across 581 held out prompts.",
+     "source": "C",
+     "information": "3",
+     "source_name": "oneiron-dev model card timing table, maker reported, no independent run"
+    },
+    {
+     "claim": "The card states the adapter must never merge into the base weights and that sampling, long context, thinking mode, images, and other GPUs were not tested.",
+     "source": "B",
+     "information": "2",
+     "source_name": "oneiron-dev model card notes and limits sections"
+    },
+    {
+     "claim": "Small shops running Qwen3.5-9B on an RTX 4090 feel the wait on short greedy replies enough to pay around $400 for a measured speed install.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step by landing one paying shop for a SoloSpec speed install test this quarter.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the oneiron-dev model card limits"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "title": "Do not build a paid robot manipulation product on Versal weights under a noncommercial license",
+   "why": "LatentVerse published Versal 4B, 9B, and 16B robot manipulation models on December 24, 2026. The 9B card reports strong zero shot results across robot embodiments, so the temptation to sell a manipulation setup to a small warehouse or lab is real. The model and the accompanying codebase are licensed CC BY-NC 4.0, noncommercial use only, and the card states the released weights are intended for academic research and noncommercial evaluation only, with commercial licensing by contacting LatentVerseTech. That license blocks a paid product, so you keep Versal to research and evaluation until LatentVerse grants commercial terms in writing. This is open weights, a subset of open source, not fully open source, because the weights carry a noncommercial license and you cannot rebuild them from released training data alone.",
+   "likelihood": "Likely (about 70%) you complete the Ignore step this quarter by keeping Versal weights out of every paid robot offer.",
+   "confidence": "high, based on the Versal-9B model card license section",
+   "impacts": {
+    "Financial": "You keep the money you would spend building a robot product you cannot legally sell. You spend it instead on a model whose license permits paid work.",
+    "Social": "You warn small warehouses and labs before they build plans on noncommercial weights. You build bridging ties with buyers who value a straight license answer.",
+    "Health": "You run Versal for learning in bounded sessions you set. You keep your week free of a client dispute over robot model rights.",
+    "Moral": "You refuse to sell what the noncommercial license does not grant. You defend honest licensing for open models by honoring the terms a maker chose."
+   },
+   "sourced_from": "Versal-9B model card, LatentVerseTech",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LatentVerseTech/versal9b",
+    "label": "Versal-9B model card"
+   },
+   "url": "https://huggingface.co/LatentVerseTech/versal9b",
+   "hypotheses": [
+    "LatentVerse keeps Versal weights noncommercial and paid robot work stays blocked.",
+    "LatentVerse grants commercial terms and a paid manipulation pilot becomes legal."
+   ],
+   "diagnostic_evidence": "The model card license section naming CC BY-NC 4.0 supports the first hypothesis. Written commercial terms from LatentVerse support the second.",
+   "assumptions": [
+    {
+     "text": "Small warehouses and labs would ask a solo builder for paid robot manipulation setups after seeing the Versal results.",
+     "test": "Show the card to three local operators, name the noncommercial limit first, and count who asks for commercial terms.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "LatentVerse changes the Versal license",
+    "LatentVerse publishes commercial terms",
+    "A buyer asks for a paid Versal robot setup"
+   ],
+   "reroute_if": "LatentVerse grants commercial terms in writing: move to Ensure and test one paid manipulation pilot. The noncommercial license stands: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LatentVerse published Versal 4B, 9B, and 16B robot manipulation models on December 24, 2026."
+    },
+    {
+     "type": "fact",
+     "text": "The Versal model and codebase are licensed CC BY-NC 4.0, noncommercial use only, with commercial licensing by contacting LatentVerseTech."
+    },
+    {
+     "type": "fact",
+     "text": "The Versal-9B card states the released weights are intended for academic research and noncommercial evaluation only."
+    },
+    {
+     "type": "assumption",
+     "text": "Small warehouses and labs would ask a solo builder for paid robot manipulation setups after seeing the Versal results."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ignore step this quarter by keeping Versal weights out of every paid robot offer."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LatentVerse published Versal 4B, 9B, and 16B robot manipulation models on December 24, 2026.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Versal-9B model card and repository timestamp"
+    },
+    {
+     "claim": "The Versal model and codebase are licensed CC BY-NC 4.0, noncommercial use only, with commercial licensing by contacting LatentVerseTech.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Versal-9B model card license section"
+    },
+    {
+     "claim": "The Versal-9B card states the released weights are intended for academic research and noncommercial evaluation only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Versal-9B model card limitations section"
+    },
+    {
+     "claim": "Small warehouses and labs would ask a solo builder for paid robot manipulation setups after seeing the Versal results.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ignore step this quarter by keeping Versal weights out of every paid robot offer.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the Versal-9B license section"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
    "links": [
     {
