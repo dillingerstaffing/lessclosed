@@ -448,6 +448,204 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "title": "Fine-tune GLM-5.3-Flash for free on Fireworks by January 7 and test one skill file baked into the weights",
+   "why": "Fireworks says supervised fine tuning on GLM-5.3-Flash is free through January 7, with the latest Training SDK version 1.2.44, and its own example runs took at most 40 minutes and cost less than $2 each. GLM-5.3-Flash weights carry the MIT license, so you may use and sell work built on the base model. This is open weights, a subset of open source, not fully open source, because the training data and recipe to rebuild the base are not released. Fireworks trained LoRA adapters from rejection sampled answers and reports similar scores without the skill file on 16 held out questions, with serving cost estimates 42 to 51 percent lower, and those are maker estimates, not billing records. Serving a trained adapter is paid at base model serverless prices, and adapter export is not stated, so this card claims one free experiment only and counts no money. The narrow pairing is the reason for this pick: one MIT open weights model, one skill file you already use, and a free window that closes January 7.",
+   "likelihood": "Likely (about 70%) you complete the Exploit step by finishing one free GLM-5.3-Flash fine tune on Fireworks and scoring it against your skill file before January 7.",
+   "confidence": "medium, based on the Fireworks post for the free window, SDK version, run cost, and maker scores",
+   "impacts": {
+    "Financial": "You save the under $2 example run cost and learn whether a baked in skill cuts your serving bill. You keep a method you can sell as a checked fine tune pilot.",
+    "Social": "You build bridging ties with builders who fine tune open weights models in public. You share a scored result others can repeat.",
+    "Health": "You run one bounded training experiment at a pace you set. You stop at the scored adapter and take on no serving duty.",
+    "Moral": "You test an MIT open weights model under its own name and publish the score plainly. You defend open weights by showing the work, not by repeating maker claims."
+   },
+   "sourced_from": "Fireworks training post, December 7, 2026",
+   "evidence": {
+    "primary": true,
+    "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+    "label": "Fireworks free training post"
+   },
+   "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+   "hypotheses": [
+    "One builder finishes a free GLM-5.3-Flash fine tune and the adapter matches the skill file score on held out questions.",
+    "Account, SDK, or data prep friction eats the window and no scored adapter lands by January 7."
+   ],
+   "diagnostic_evidence": "A scored adapter beside the skill file baseline supports the first hypothesis. A blocked training run or an unscored adapter supports the second.",
+   "assumptions": [
+    {
+     "text": "You have one skill file or repeated instruction set worth baking into GLM-5.3-Flash and questions to score it on.",
+     "test": "Pick the skill, write 16 held out questions, and start the free run before January 5 so a retry fits.",
+     "review_date": "2027-01-07"
+    }
+   ],
+   "indicators": [
+    "Your free training run starts on Fireworks with SDK 1.2.44",
+    "Your adapter score lands beside the skill file baseline",
+    "Fireworks changes the free window, models, or SDK requirement"
+   ],
+   "reroute_if": "Your adapter matches the skill file: stay Exploit and offer the checked fine tune to one client. The adapter misses or export blocks reuse: move to Ignore after January 7 and keep the scoring method only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fireworks says supervised fine tuning on GLM-5.3-Flash is free through January 7 with Training SDK version 1.2.44, and its example runs took at most 40 minutes and cost less than $2 each."
+    },
+    {
+     "type": "fact",
+     "text": "GLM-5.3-Flash weights carry the MIT license, and serving a trained adapter on Fireworks is paid at base model serverless prices with adapter export not stated."
+    },
+    {
+     "type": "fact",
+     "text": "Fireworks reports similar scores without the skill file on 16 held out questions and serving cost estimates 42 to 51 percent lower, as maker estimates."
+    },
+    {
+     "type": "assumption",
+     "text": "You have one skill file or repeated instruction set worth baking into GLM-5.3-Flash and questions to score it on."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Exploit step by finishing one free GLM-5.3-Flash fine tune on Fireworks and scoring it against your skill file before January 7."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fireworks says supervised fine tuning on GLM-5.3-Flash is free through January 7 with Training SDK version 1.2.44, and its example runs took at most 40 minutes and cost less than $2 each.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Fireworks free training post"
+    },
+    {
+     "claim": "GLM-5.3-Flash weights carry the MIT license, and serving a trained adapter on Fireworks is paid at base model serverless prices with adapter export not stated.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Fireworks post and GLM-5.3-Flash license listings"
+    },
+    {
+     "claim": "Fireworks reports similar scores without the skill file on 16 held out questions and serving cost estimates 42 to 51 percent lower, as maker estimates.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Fireworks free training post results"
+    },
+    {
+     "claim": "You have one skill file or repeated instruction set worth baking into GLM-5.3-Flash and questions to score it on.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Exploit step by finishing one free GLM-5.3-Flash fine tune on Fireworks and scoring it against your skill file before January 7.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment from the cited primary source"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "question_type": "estimative",
+   "title": "Sell one private Racine-dense document search pilot to one small accounting firm, checked on its own files",
+   "why": "Linkup Research published Racine-dense on December 21, 2026, a 149 million parameter English dense retriever under Apache 2.0, so you may sell work built on it. It reads inputs up to 8,192 tokens, returns 768 dimension embeddings, and its BM25 style normalization stems words and removes stopwords and punctuation, which roughly halves token count and encoding cost against a standard tokenizer. The maker reports BEIR-15 at 56.2 and Finance retrieval at 71.1, and those scores are maker reported. This is open weights, a subset of open source, not fully open source, because the 100 billion token pretraining corpus is not shown as released, even though base and fine tuned checkpoints and the fine tuning dataset are linked. The narrow pairing is the reason for this pick: one small English retriever a firm can run on its own machine, sold as a checked pilot on its own archive, not as a general search replacement. Exact account numbers and quoted phrases can suffer from stemming and punctuation removal, so the pilot keeps exact match search beside it and tests both on client queries.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small accounting or professional services firm for a Racine-dense document search pilot checked on its own files.",
+   "confidence": "low, based on the Racine-dense model card for license, size, tokenizer behavior, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one pilot after the firm checks the query table on its own archive. You keep repeat work when the firm adds a new document set.",
+    "Social": "You build bridging ties with small firms that guard private client files. You become the person who makes their archive searchable without sending it out.",
+    "Health": "You run one bounded indexing and query test at a desk pace you set. You take on no live search duty for the firm.",
+    "Moral": "You name the English only limit, the stemming trade, and the open weights limit plainly before you quote. You defend open weights by selling honest measurement, not search promises."
+   },
+   "sourced_from": "Racine-dense model card, Linkup Research",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Linkup-Platform/linkup-racine-dense",
+    "label": "Racine-dense model card"
+   },
+   "url": "https://huggingface.co/Linkup-Platform/linkup-racine-dense",
+   "hypotheses": [
+    "One small firm pays for a private Racine-dense search pilot after a checked query set beats its current folder search.",
+    "Stemming and punctuation removal hurt exact identifiers enough that the firm keeps its current search and pays nothing."
+   ],
+   "diagnostic_evidence": "A paid pilot with a query table on client files supports the first hypothesis. Missed exact identifiers or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small accounting or professional services firm with a private English archive and recurring pain finding clauses, figures, and prior work.",
+     "test": "Offer one checked query set on the firm archive to five local firms, with exact match search kept beside Racine-dense.",
+     "review_date": "2027-03-25"
+    }
+   ],
+   "indicators": [
+    "One firm shares a document sample and real queries for the pilot",
+    "Your query table beats folder search on the firm archive",
+    "The model card changes license, size, or tokenizer terms"
+   ],
+   "reroute_if": "Your pilot wins and one firm pays: stay Exploit and sell the next document set. Exact identifier misses sink the query table: move to Ignore for finance archives and keep the method only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Linkup Research published Racine-dense on December 21, 2026, a 149 million parameter English dense retriever under Apache 2.0 with 8,192 token inputs and 768 dimension embeddings."
+    },
+    {
+     "type": "fact",
+     "text": "Its BM25 style normalization stems words and removes stopwords and punctuation, roughly halving token count, and loading it needs trust_remote_code with PyStemmer and bm25s."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports BEIR-15 at 56.2 and Finance retrieval at 71.1, and the pretraining corpus is not shown as released."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small accounting or professional services firm with a private English archive and recurring pain finding clauses, figures, and prior work."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small accounting or professional services firm for a Racine-dense document search pilot checked on its own files."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Linkup Research published Racine-dense on December 21, 2026, a 149 million parameter English dense retriever under Apache 2.0 with 8,192 token inputs and 768 dimension embeddings.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Racine-dense model card"
+    },
+    {
+     "claim": "Its BM25 style normalization stems words and removes stopwords and punctuation, roughly halving token count, and loading it needs trust_remote_code with PyStemmer and bm25s.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Racine-dense model card tokenizer and usage sections"
+    },
+    {
+     "claim": "The maker reports BEIR-15 at 56.2 and Finance retrieval at 71.1, and the pretraining corpus is not shown as released.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Racine-dense model card results table"
+    },
+    {
+     "claim": "You can reach one small accounting or professional services firm with a private English archive and recurring pain finding clauses, figures, and prior work.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small accounting or professional services firm for a Racine-dense document search pilot checked on its own files.",
+     "source": "F",
+     "information": "6",
+     "source_name": "analyst judgment from the cited primary source"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
    "links": [],
    "scripts": {},
