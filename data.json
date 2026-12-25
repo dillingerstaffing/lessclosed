@@ -451,6 +451,113 @@
    "question_type": "estimative",
    "links": [
     {
+     "label": "NII technical blog",
+     "url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/"
+    },
+    {
+     "label": "Published SFT data",
+     "url": "https://huggingface.co/datasets/llm-jp/llm-jp-4.2-thinking-sft-data"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private Japanese document reasoning pilot with llm-jp-4.2-8b-thinking to one small importer or translation firm, human checked",
+   "why": "Japan National Institute of Informatics published llm-jp-4.2-8b-thinking on December 25, 2026. The model is open weights, a subset of open source, not fully open source, because some training corpora stay withheld under licensing limits and you cannot rebuild it ingredient for ingredient. The dense model holds about 8.6 billion parameters and reads 65,536 tokens at once. The maker publishes official FP8 and GGUF builds under Apache License 2.0, so you run the model on the firm own machine and sell the setup work. The maker also publishes the post-training data that licensing allows, so you can inspect much of the recipe. The maker warns plainly that these are research models, not models for direct use in production services, and that outputs can still be wrong. Your pilot stays bounded and human checked for that reason. The maker reports an overall score of 67.14 across knowledge, reasoning, coding, instruction following, and agent tasks, up from 55.45, and the maker ran that test at high reasoning effort, so you test the model on the firm own documents instead of quoting the score. Your customer type is one small importer, translation firm, or office that handles Japanese documents every week and sends them to a closed service today. You reach that firm through local outreach and freelance marketplaces. You test a price of $750 to $1,500 for one fixed scope pilot that sorts, summarizes, and drafts answers from the firm own Japanese and English documents, with a person checking every output before use. You keep a fully open model as your default pick where one already does the job, and you name this model as the open weights pick where Japanese document strength at a size a small firm can run decides the job.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small importer or translation firm for a human checked llm-jp-4.2-8b-thinking pilot on its own documents.",
+   "confidence": "low, based on the NII announcement, technical blog, and official GGUF card for size, license, and the research warning, with client demand and document quality untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one pilot after the firm checks outputs against its own documents. You keep a repeat fee when the firm adds a new document set or pays for support.",
+    "Social": "You build bridging ties with importers and translation firms that handle Japanese documents every week. You become the person who keeps client documents on the client machine.",
+    "Health": "You run a bounded document set at a desk pace you set. You stop each pilot at the agreed document count and report errors plainly.",
+    "Moral": "You put open weights to checkable work and name the rebuild limit and research warning before you quote. You give the firm a local exit path a closed service cannot offer."
+   },
+   "sourced_from": "NII LLMC announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+    "label": "NII LLMC announcement"
+   },
+   "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+   "hypotheses": [
+    "One small importer or translation firm pays for a pilot after the model handles its sample Japanese documents well enough with human checks.",
+    "The research model makes enough document errors that no firm pays you, whatever the maker score says."
+   ],
+   "diagnostic_evidence": "A paid pilot after a sample document run supports the first hypothesis. Frequent errors, slow local runs, or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small importer or translation firm that will share sample Japanese documents for a paid local pilot.",
+     "test": "Offer one sample document run and one paid pilot to five small importers or translation firms and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "The GGUF build answers most sample document questions correctly with human checks on hardware a small firm owns",
+    "One small importer or translation firm pays for a llm-jp-4.2-8b-thinking pilot"
+   ],
+   "reroute_if": "Your sample wins and one firm pays: stay Exploit and sell the next document set. Errors stay too frequent for checked work: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "NII published llm-jp-4.2-8b-thinking on December 25, 2026 as a dense model of about 8.6 billion parameters with a 65,536 token context."
+    },
+    {
+     "type": "fact",
+     "text": "The official GGUF and FP8 builds carry Apache License 2.0, and some training corpora stay withheld, so the model is open weights, not fully open source."
+    },
+    {
+     "type": "fact",
+     "text": "The maker warns the models are research models, not intended for direct use in production services."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small importer or translation firm that will share sample Japanese documents for a paid local pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small importer or translation firm for a human checked llm-jp-4.2-8b-thinking pilot on its own documents."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "NII published llm-jp-4.2-8b-thinking on December 25, 2026 as a dense model of about 8.6 billion parameters with a 65,536 token context.",
+     "source": "A",
+     "information": "1",
+     "source_name": "NII LLMC announcement and technical blog"
+    },
+    {
+     "claim": "The official GGUF and FP8 builds carry Apache License 2.0, and some training corpora stay withheld, so the model is open weights, not fully open source.",
+     "source": "A",
+     "information": "1",
+     "source_name": "official llm-jp GGUF model card"
+    },
+    {
+     "claim": "The maker warns the models are research models, not intended for direct use in production services.",
+     "source": "A",
+     "information": "1",
+     "source_name": "official llm-jp model card"
+    },
+    {
+     "claim": "You can reach one small importer or translation firm that will share sample Japanese documents for a paid local pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small importer or translation firm for a human checked llm-jp-4.2-8b-thinking pilot on its own documents.",
+     "source": "F",
+     "information": "3",
+     "source_name": "analyst judgment from the cited announcement and model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
      "label": "Ergo license",
      "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
     }
