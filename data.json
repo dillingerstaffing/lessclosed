@@ -38951,6 +38951,182 @@
      "source_name": "analyst judgment based on the dataset license text"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked Kazakh and Russian call transcript pilot with Quraq-1.7B to one small call center",
+   "why": "The Quraq-1.7B model card was published on December 25, 2026. Unbatch fine tuned it from Qwen3-ASR-1.7B for Kazakh, Russian, and English speech that switches languages inside a sentence. It has 2.0 billion parameters, the bfloat16 weights take 4.1 GB, and it uses about 5 GB of GPU memory. The weights use the Apache 2.0 license, and the card lists 1,480.6 training hours under licenses that allow commercial use, with code, evaluation, and the final training run linked. This is open weights, a subset of open source, not fully open source, because the card documents data sources and stages but publishes no full recipe that rebuilds the exact checkpoint. The maker reports 26.1 percent word error on mixed Kazakh and Russian speech against 80.6 percent for Whisper large-v3-turbo, and 32.1 percent against 83.5 percent on simulated 8 kHz phone audio. The maker also states the mixed set has only 31 clips, mixed podcasts reach 59.1 percent word error, and you must not use it without human review for medical or legal decisions. Your customer type is one small call center, market research firm, or telecom reseller whose agents switch between Kazakh and Russian on recorded calls. Their recurring pain is staff retyping calls that general transcription reads as nonsense. You reach them by direct outreach to small call centers and research firms. You test a price of $750 for one bounded pilot: you transcribe recorded calls the customer picks on a machine you control, a human checks the text, and the customer judges it against its own calls. You sell no live captions and no unattended transcript.",
+   "likelihood": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying small call center or research firm for a human checked Quraq-1.7B transcript pilot on its own recorded calls.",
+   "confidence": "low, based on the Quraq-1.7B model card for license, size, and maker word error scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 for one bounded pilot after the customer checks the text against its own recorded calls. You keep repeat batches when new calls arrive.",
+    "Social": "You build bridging ties with small call centers and research firms that work in Kazakh and Russian. You become the person who makes their mixed language calls searchable.",
+    "Health": "You run one bounded batch of recorded calls at a desk pace you set. You keep live caption duty out of the pilot.",
+    "Moral": "You name the 31 clip mixed test set, the podcast error rate, and the human review limit plainly before you quote. You defend open weights by selling checked text, not benchmark claims."
+   },
+   "sourced_from": "Quraq-1.7B model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/unbatch/quraq-1.7b",
+    "label": "Quraq-1.7B model card"
+   },
+   "url": "https://huggingface.co/unbatch/quraq-1.7b",
+   "hypotheses": [
+    "One small call center or research firm pays for a pilot after your checked text beats its current transcript on its own mixed language calls.",
+    "The rough mixed speech scores hide errors on real calls, or no customer trusts the text enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a checked batch on customer calls supports the first hypothesis. Errors the customer catches first, or no paid reply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small call center or research firm with recorded Kazakh and Russian calls that will share a bounded batch for a paid pilot.",
+     "test": "Offer one checked batch and one paid pilot to five small call centers or research firms and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your checked text matches what agents said on the customer calls",
+    "One small call center or research firm pays for a Quraq-1.7B transcript pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next recorded batch. Your text misses what agents said: move to Ignore until independent scores land.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Quraq-1.7B has 2.0 billion parameters, 4.1 GB bfloat16 weights, about 5 GB GPU memory in use, and Apache 2.0 weights."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 26.1 percent word error on mixed Kazakh and Russian speech against 80.6 percent for Whisper large-v3-turbo, on a mixed set of only 31 clips."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small call center or research firm with recorded Kazakh and Russian calls that will share a bounded batch for a paid pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying small call center or research firm for a human checked Quraq-1.7B transcript pilot on its own recorded calls."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Quraq-1.7B has 2.0 billion parameters, 4.1 GB bfloat16 weights, about 5 GB GPU memory in use, and Apache 2.0 weights.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Quraq-1.7B model card"
+    },
+    {
+     "claim": "The maker reports 26.1 percent word error on mixed Kazakh and Russian speech against 80.6 percent for Whisper large-v3-turbo, on a mixed set of only 31 clips.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Quraq-1.7B model card"
+    },
+    {
+     "claim": "You can reach one small call center or research firm with recorded Kazakh and Russian calls that will share a bounded batch for a paid pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying small call center or research firm for a human checked Quraq-1.7B transcript pilot on its own recorded calls.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not sell Luau renaming cleanup on Fae-2 weights: the weights are CC BY-NC 4.0 and only the inference code is MIT",
+   "why": "The Fae-2 model card was published on December 25, 2026. Fae-2 restores readable local variable names in decompiled or minified Luau, with 14.4 million parameters and 18 MB int8 weights that run on CPU by default. The maker reports 42.8 percent exact names on held out locals and 63.7 percent in the top five, and states about half of the names differ from the original. A reader could pitch script cleanup to one Roblox studio or Luau contractor. The card states the license plainly: weights under CC BY-NC 4.0, inference code under MIT. The MIT code does not make the weights commercial. This is open weights, a subset of open source, not fully open source, because training data is not released and the weights bar commercial use. You sell no renaming cleanup built on these weights, and you pick a renaming model whose weights license permits your client work.",
+   "likelihood": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid Luau renaming cleanup built on Fae-2 weights under CC BY-NC 4.0.",
+   "confidence": "high, based on the license section of the Fae-2 model card",
+   "impacts": {
+    "Financial": "You keep your money by skipping cleanup work you cannot lawfully sell. You spend the same hours on a model whose weights permit client work.",
+    "Social": "You build bridging ties with Luau contractors by naming the noncommercial weights before a quote. You become the person who reads the weights license, not only the code license.",
+    "Health": "You avoid renaming runs and client revisions for work you cannot deliver. You keep your week for batches you can lawfully ship.",
+    "Moral": "You respect the terms the maker states while you defend models readers can lawfully use. You show clients the CC BY-NC weights instead of hiding behind the MIT code."
+   },
+   "sourced_from": "Fae-2 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/mspaint-oss/Fae-2",
+    "label": "Fae-2 model card"
+   },
+   "url": "https://huggingface.co/mspaint-oss/Fae-2",
+   "hypotheses": [
+    "A reader who skips Fae-2 avoids building paid Luau cleanup on noncommercial weights.",
+    "The maker relicenses the weights for commercial use, and a scored cleanup test becomes lawful."
+   ],
+   "diagnostic_evidence": "The license section of the model card supports the first hypothesis. A published commercial weights license supports the second.",
+   "assumptions": [
+    {
+     "text": "You could otherwise reach one Roblox studio or Luau contractor that would pay for renaming cleanup on decompiled scripts.",
+     "test": "Check the model card for a commercial weights license before any quote, and count lawful paid batches only after terms change.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "The maker publishes Fae-2 weights terms that permit commercial use",
+    "A renaming model with commercial weights reaches similar scores"
+   ],
+   "reroute_if": "The maker relicenses the weights for commercial use: move to Exploit and test one cleanup batch scored on client scripts. Terms stay noncommercial: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Fae-2 restores local variable names in decompiled or minified Luau, with 14.4 million parameters and 18 MB int8 weights."
+    },
+    {
+     "type": "fact",
+     "text": "The Fae-2 card states weights under CC BY-NC 4.0 and inference code under MIT, and training data is not released."
+    },
+    {
+     "type": "assumption",
+     "text": "You could otherwise reach one Roblox studio or Luau contractor that would pay for renaming cleanup on decompiled scripts."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid Luau renaming cleanup built on Fae-2 weights under CC BY-NC 4.0."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Fae-2 restores local variable names in decompiled or minified Luau, with 14.4 million parameters and 18 MB int8 weights.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Fae-2 model card"
+    },
+    {
+     "claim": "The Fae-2 card states weights under CC BY-NC 4.0 and inference code under MIT, and training data is not released.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Fae-2 model card license section"
+    },
+    {
+     "claim": "You could otherwise reach one Roblox studio or Luau contractor that would pay for renaming cleanup on decompiled scripts.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid Luau renaming cleanup built on Fae-2 weights under CC BY-NC 4.0.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card license section"
+    }
+   ]
   }
  ],
  "capital_definitions": {
