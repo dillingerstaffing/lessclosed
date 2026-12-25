@@ -4,7 +4,7 @@
   "domain": "lessclosed.com",
   "author": "@superpager",
   "author_url": "https://x.com/superpager",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "question": "How open is it, exactly?",
   "policy_link": {
    "label": "osaidefense.org",
@@ -445,6 +445,105 @@
   }
  ],
  "opportunities": [
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Build one weekly use tool on gpt-oss through Lightchain by January 30 for a typical $100 to $500 reward",
+   "why": "Lightchain runs Build with Lightchain for anyone with a plan. Approved builders get an API key with 1,000 LCAI in free credits, and the credits pay only for Lightchain model calls and cannot be withdrawn. The network serves open models such as gpt-oss and Qwen3, open weights, a subset of open source, not fully open source with a complete rebuild path. You build one new tool where a live gpt-oss model does real work for one community you belong to, such as a weekly chat digest for your Discord group. You publish the code on GitHub under the MIT License or a similar permissive license, and you arrange to transfer the repository to the Lightchain DAO GitHub organization, win or lose. You submit your GitHub link, a short demo, fresh install instructions, and a real job ID by January 30, 2027 at 23:59 UTC. Winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project. The tradeoff is plain: the credits and the reward are real, and the repository ends up owned by the DAO, so you build work you are glad to give away. The money total does not count this reward, because the program states no payout form.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted Build with Lightchain tool by January 30, 2027, because the program team picks the winners and submitting guarantees nothing.",
+   "confidence": "medium, based on the Lightchain program guide and program page for credits, deadline, license, and reward terms, with winner odds unstated",
+   "impacts": {
+    "Financial": "You win a typical $100 to $500 reward if the program team picks your tool, and you spend the 1,000 LCAI credits on gpt-oss calls instead of paying for inference while you build.",
+    "Social": "You ship one tool your community uses every week and you build bridging ties with the builders who review, fork, and maintain it with you.",
+    "Health": "You bound the build to one small tool and one January 30 deadline. You stop at the deadline and keep your evenings after it.",
+    "Moral": "You put an open weights model to checkable weekly work and you release the code under a permissive license anyone can rerun."
+   },
+   "sourced_from": "Build with Lightchain program guide",
+   "evidence": {
+    "primary": true,
+    "url": "https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools",
+    "label": "Build with Lightchain program guide"
+   },
+   "url": "https://build-with-lightchain.vercel.app/",
+   "hypotheses": [
+    "Your submitted tool wins a typical $100 to $500 reward and your community keeps using it each week.",
+    "Your tool does not win a reward, whether or not another open weights build wins."
+   ],
+   "diagnostic_evidence": "A submitted tool with a real job ID and weekly users supports the first hypothesis. No submission by January 30, 2027, or no reward, supports the second.",
+   "assumptions": [
+    {
+     "text": "Lightchain approves your application and the program budget lasts until January 30, 2027.",
+     "test": "Apply once with the community, the problem, and the gpt-oss feature named, and count an approved key, not an application receipt.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "Lightchain approves your application and sends your API key",
+    "Your tool answers one real weekly job and prints a job ID reviewers can check",
+    "Lightchain announces the winning projects"
+   ],
+   "reroute_if": "Lightchain approves your key and your community uses the tool weekly: stay Exploit and submit by January 30, 2027. The program ends early or your application is refused: move to Ignore for this reward and keep the tool on weights you run yourself. You submit and win nothing: move to Share and publish the build for other communities.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Approved Build with Lightchain builders get an API key with 1,000 LCAI in free credits that pay only for Lightchain model calls and cannot be withdrawn."
+    },
+    {
+     "type": "fact",
+     "text": "Builds are due January 30, 2027 at 23:59 UTC, winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project."
+    },
+    {
+     "type": "fact",
+     "text": "Program code goes on GitHub under the MIT License or a similar permissive license, and the repository transfers to the Lightchain DAO GitHub organization."
+    },
+    {
+     "type": "assumption",
+     "text": "Lightchain approves your application and the program budget lasts until January 30, 2027."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted Build with Lightchain tool by January 30, 2027, because the program team picks the winners and submitting guarantees nothing."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Approved Build with Lightchain builders get an API key with 1,000 LCAI in free credits that pay only for Lightchain model calls and cannot be withdrawn.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Build with Lightchain program guide"
+    },
+    {
+     "claim": "Builds are due January 30, 2027 at 23:59 UTC, winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Build with Lightchain program page"
+    },
+    {
+     "claim": "Program code goes on GitHub under the MIT License or a similar permissive license, and the repository transfers to the Lightchain DAO GitHub organization.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Build with Lightchain program page"
+    },
+    {
+     "claim": "Lightchain approves your application and the program budget lasts until January 30, 2027.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted Build with Lightchain tool by January 30, 2027, because the program team picks the winners and submitting guarantees nothing.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Build with Lightchain program guide"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -18578,108 +18677,6 @@
    "money": {
     "kind": "credits",
     "amount_usd": 1000
-   }
-  },
-  {
-   "title": "Apply for a $100,000 goose grant to distribute and evaluate one fully open model for 12 months",
-   "decision": "Exploit",
-   "date": "2026-12-17",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "openness": "open source",
-   "why": "The goose grant program pays $100,000 per grant for 12 months of work, with milestone payouts each quarter. Anyone can apply, alone or in a small team, from any country, as long as an employer or client does not already fund the work. Proposals are reviewed on a rolling basis with no fixed deadline. You propose one clear piece of open source agent work, pair goose with a fully open model you run yourself, and name quarterly deliverables a reviewer can check. The tradeoff is plain: the money is real and large, and the field is open to everyone, so your proposal must name work only you can show. Your proposal makes distributing, evaluating, or fine-tuning one named fully open model through goose the deliverable.",
-   "likelihood": "Very unlikely (about 8%) you win a goose grant in this cycle, because the program funds as many strong projects as resources allow and publishes no acceptance rate.",
-   "confidence": "medium, based on the goose grant page for the amount, term, and rolling review, with no acceptance rate published",
-   "impacts": {
-    "Financial": "You earn $100,000 in grant funding over 12 months if goose picks your proposal. You keep the open source work and sell support after.",
-    "Social": "You join the goose builder community in public each quarter. You build a bridging tie to reviewers who see your milestones.",
-    "Health": "You work at a steady pace on funded time each week. You sleep on your normal schedule instead of building at night.",
-    "Moral": "You defend open source by shipping agent work anyone can inspect and run. You show your milestones in the open."
-   },
-   "sourced_from": "goose grant page",
-   "evidence": {
-    "primary": true,
-    "url": "https://goose.vcorp.ai/grants/",
-    "label": "grant page"
-   },
-   "url": "https://goose.vcorp.ai/grants/",
-   "links": [],
-   "question_type": "estimative",
-   "hypotheses": [
-    "Your proposal names checkable quarterly work, and goose funds it for 12 months.",
-    "Stronger proposals take the cycle, and you reuse the proposal elsewhere."
-   ],
-   "diagnostic_evidence": "A funded milestone schedule supports the first hypothesis. A rejection with no schedule supports the second.",
-   "assumptions": [
-    {
-     "text": "You can name one piece of agent work with quarterly deliverables a reviewer can check.",
-     "test": "You write the four quarterly deliverables before you apply.",
-     "review_date": "2027-01-31"
-    }
-   ],
-   "indicators": [
-    "Your proposal is submitted in the current review cycle",
-    "Goose replies with a milestone schedule or a rejection"
-   ],
-   "reroute_if": "Goose funds you: stay Exploit and ship the quarterly milestones. Goose passes: move to Share and send the proposal to another funder.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The goose grant program pays $100,000 per grant for a 12 month project, with milestone payouts made quarterly."
-    },
-    {
-     "type": "fact",
-     "text": "Anyone can apply, alone or in a small team, from any country, and proposals are reviewed on a rolling basis with no fixed deadline."
-    },
-    {
-     "type": "judgment",
-     "text": "You can pair goose with a fully open model you run yourself, so the funded work stays yours to distribute."
-    },
-    {
-     "type": "assumption",
-     "text": "You can name one piece of agent work with quarterly deliverables a reviewer can check."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 8%) you win a goose grant in this cycle, because the program funds as many strong projects as resources allow and publishes no acceptance rate."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The goose grant program pays $100,000 per grant for a 12 month project, with milestone payouts made quarterly.",
-     "source": "A",
-     "information": "2",
-     "source_name": "goose grant page"
-    },
-    {
-     "claim": "Anyone can apply, alone or in a small team, from any country, and proposals are reviewed on a rolling basis with no fixed deadline.",
-     "source": "A",
-     "information": "2",
-     "source_name": "goose grant page"
-    },
-    {
-     "claim": "You can pair goose with a fully open model you run yourself, so the funded work stays yours to distribute.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the goose grant page"
-    },
-    {
-     "claim": "You can name one piece of agent work with quarterly deliverables a reviewer can check.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 8%) you win a goose grant in this cycle, because the program funds as many strong projects as resources allow and publishes no acceptance rate.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the goose grant page"
-    }
-   ],
-   "scripts": {},
-   "featured": false,
-   "money": {
-    "kind": "grant",
-    "amount_usd": 100000
    }
   },
   {
