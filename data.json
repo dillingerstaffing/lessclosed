@@ -34618,6 +34618,105 @@
      "source_name": "analyst judgment from the model card and the named customer type"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Skip hosting Tencent Hy4.1 Flash yourself: the INT4 build needs server hardware most readers do not own",
+   "why": "Tencent published Hy4.1 Flash open weights on Hugging Face on December 24, 2026. The model holds 220 billion parameters with about 12 billion active per token, reads text and images, and carries a 1 million token context. The Tencent Hy License allows commercial use, and only a model hosting business above $50 million in yearly revenue or a product above 100 million monthly users needs a separate license, so the license does not block a small builder. The hardware does: the official INT4 build takes about 215 GB on disk and serving recipes use multiple server GPUs. You gain by skipping the download and the rental bill, and you spend that time and money on a smaller open model you can run and support for one paying client.",
+   "likelihood": "Very likely (about 90%) you complete the Ignore step this quarter by skipping a Hy4.1 Flash hosting build and putting the same hours into a model you can run.",
+   "confidence": "medium, based on the Tencent model card and license text for size and terms, with benchmark claims still maker reported",
+   "impacts": {
+    "Financial": "You save the GPU rental and storage cost a 215 GB server build would burn each month. You keep that money for a smaller open model setup one client can pay for.",
+    "Social": "You build bridging ties with builders who share honest hardware numbers for open models. You become the person who warns peers before they rent servers they cannot fill.",
+    "Health": "You save yourself nights of babysitting a fragile multi GPU serving stack. You keep your energy for client work you can finish and support.",
+    "Moral": "You help readers judge an open weights release by what they can actually run and control. You keep attention on open models small builders can own end to end."
+   },
+   "sourced_from": "Hy4.1 Flash model card and Tencent Hy License, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "label": "Hy4.1 Flash model card"
+   },
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "hypotheses": [
+    "Skipping Hy4.1 Flash hosting saves a solo builder rental cost and support time with no client lost, because no reachable client needs a 220 billion parameter model on private hardware this quarter.",
+    "A reachable client appears who will pay for private Hy4.1 Flash hosting and covers the server cost, making the skip a missed sale."
+   ],
+   "diagnostic_evidence": "No client asks for private Hy4.1 Flash hosting while smaller model work sells supports the first hypothesis. A signed client covering server cost supports the second.",
+   "assumptions": [
+    {
+     "text": "You own no multi GPU server and no client has offered to cover one for Hy4.1 Flash.",
+     "test": "Ask five past or likely clients whether they would pay for private Hy4.1 Flash hosting at server cost plus your fee, and count signed yes answers.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Tencent ships a small Hy model that fits one desktop GPU",
+    "A client offers to cover server cost for private Hy4.1 Flash hosting",
+    "Serving recipes drop to hardware a solo builder already owns"
+   ],
+   "reroute_if": "A client covers the server cost in writing: move to Exploit and sell the private setup. A small Hy release fits your hardware: judge that model on its own card.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tencent published Hy4.1 Flash open weights on Hugging Face, last modified December 24, 2026, with 220 billion parameters and about 12 billion active per token."
+    },
+    {
+     "type": "fact",
+     "text": "The Tencent Hy License requires a separate license only above $50 million in yearly model hosting revenue or 100 million monthly users."
+    },
+    {
+     "type": "fact",
+     "text": "The official INT4 build takes about 215 GB on disk, so serving needs server class hardware."
+    },
+    {
+     "type": "assumption",
+     "text": "You own no multi GPU server and no client has offered to cover one for Hy4.1 Flash."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you complete the Ignore step this quarter by skipping a Hy4.1 Flash hosting build and putting the same hours into a model you can run."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tencent published Hy4.1 Flash open weights on Hugging Face, last modified December 24, 2026, with 220 billion parameters and about 12 billion active per token.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Hy4.1 Flash model card"
+    },
+    {
+     "claim": "The Tencent Hy License requires a separate license only above $50 million in yearly model hosting revenue or 100 million monthly users.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Tencent Hy License text"
+    },
+    {
+     "claim": "The official INT4 build takes about 215 GB on disk, so serving needs server class hardware.",
+     "source": "C",
+     "information": "3",
+     "source_name": "model card file listing and serving recipes"
+    },
+    {
+     "claim": "You own no multi GPU server and no client has offered to cover one for Hy4.1 Flash.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you complete the Ignore step this quarter by skipping a Hy4.1 Flash hosting build and putting the same hours into a model you can run.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model card and license"
+    }
+   ]
   }
  ],
  "capital_definitions": {
