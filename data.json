@@ -554,7 +554,7 @@
    "openness": "open weights",
    "question_type": "estimative",
    "title": "Sell one human checked pack of 25 draft props with TRELLIS.2 Turbo to one indie game studio",
-   "why": "Voyager published TRELLIS.2 Turbo weights under MIT, turning one product or prop photo into a textured 3D GLB, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident, so a 24 GB card is the practical floor. The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100, and that speed needs the Voyager fast export node, because weights alone in stock ComfyUI give no per asset speedup. You sell one pack of 25 cleaned GLB drafts, around $300, to one indie game studio or 3D print shop that needs draft props from reference photos. You set scale, you inspect every invented back side, and you flag broken thin parts and text before delivery, because the card states single objects only and thin structures can break. Two license catches stay plain: the required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, so you accept that license first, and you use the Voyager fast export path, which the maker says uses no NVIDIA noncommercial code. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: MIT weights on a card you own, sold as selection and cleanup a studio can judge in minutes.",
+   "why": "Voyager published TRELLIS.2 Turbo weights under MIT, turning one product or prop photo into a textured 3D GLB, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident, so a 24 GB card is the practical floor. The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100, and that speed needs the Voyager fast export node, because weights alone in stock ComfyUI give no per asset speedup. You sell one pack of 25 cleaned GLB drafts, around $300, to one indie game studio or 3D print shop that needs draft props from reference photos. You set scale, you inspect every invented back side, and you flag broken thin parts and text before delivery, because the card states single objects only and thin structures can break. Two license catches stay plain: the required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, so you accept that license first and check it permits paid delivery before you charge a studio, and you use the Voyager fast export path, which the maker says uses no NVIDIA noncommercial code. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: MIT weights on a card you own, sold as selection and cleanup a studio can judge in minutes.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying indie studio for a TRELLIS.2 Turbo draft prop pack this quarter.",
    "confidence": "medium, based on the Voyager model card license section, file table, and maker reported ComfyUI timings",
    "impacts": {
@@ -1069,7 +1069,7 @@
     "Financial": "You earn $500 to $1,500 for one cost test after the shop checks accepted tasks against its own records. You keep a repeat fee when the shop adds a new task set and needs a fresh comparison.",
     "Social": "You build bridging ties with small software shops that share coding model cost pain every week. You become the person who prices a model on accepted work, not on a benchmark chart.",
     "Health": "You run a bounded task set at a desk pace you set. You stop each test at the agreed task count and report failures plainly.",
-    "Moral": "You put open weights to checkable work and name the rebuild limit before you quote. You give the shop a self host exit path a closed model cannot offer."
+    "Moral": "You put open weights to checkable work and name the rebuild limit before you quote. You name the hosting cost plainly, because a 1.1 trillion parameter model needs large hardware to run yourself."
    },
    "sourced_from": "Amazon Ergo release post",
    "evidence": {
@@ -1346,8 +1346,8 @@
    "decision": "Exploit",
    "openness": "open source",
    "title": "Train two tiny offline crop models for one ESP32 by March 1 and enter FarmEdge for the $400 overall prize",
-   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total counts the $400 overall prize, the one tier a typical reader can claim. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project and publish your weights and recipe there. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
+   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total does not count this prize until the official page confirms the split and date. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project and publish your weights and recipe there. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
    "confidence": "medium, based on the official Zindi challenge rules for entry, tools, data, and code assignment, with the prize split and closing date reported by secondary listings",
    "impacts": {
     "Financial": "You win $400 cash if your firmware takes the overall prize, and you keep a reusable offline crop model you can show to farm and sensor clients either way.",
@@ -1362,10 +1362,6 @@
     "label": "FarmEdge TinyML Challenge rules"
    },
    "url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
-   "money": {
-    "kind": "cash",
-    "amount_usd": 400
-   },
    "hypotheses": [
     "Your two tiny models fit one ESP32 and score well enough on the reserved test set to win the overall prize.",
     "Stronger TinyML entries take the top five hardware spots, and your entry wins no prize."
@@ -1407,7 +1403,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027."
     }
    ],
    "grades": [
@@ -1442,7 +1438,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the FarmEdge rules"
