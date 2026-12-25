@@ -448,6 +448,94 @@
   {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one BrainToken EEG tokenization pilot to one small neurotech team, reconstruction checked, no clinical claims",
+   "why": "The Beijing Academy of Artificial Intelligence released BrainToken in December 2026. Four models turn brain and behavior recordings into discrete tokens. The human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters. The code and model weights use the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the repository publishes code and weights without the training data and recipe to rebuild the models. The maker says systematic evaluation is underway and full results will come with the BrainMU 1.0 technical report. The included example encodes one 64-channel EEG trial into 1,328 tokens on CPU or GPU and reconstructs the waveform. Your customer type is one small neurotech team or university lab that stores EEG recordings in messy formats. Their recurring pain is preparing the same recordings again for each new analysis. You reach them by direct outreach to lab managers and small device teams. You test a price of $750 to $1,500 for one pilot that tokenizes one sample dataset, shows the reconstruction error beside the original signal, and hands back a script the team can rerun. You make no diagnosis and no clinical claim.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings.",
+   "confidence": "low, based on the BrainToken repository for license, model size, and the unfinished evaluation, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one pilot after the team checks the reconstruction against its own recordings. You keep repeat work when the next dataset arrives in a new format.",
+    "Social": "You build bridging ties with small neurotech teams and labs that guard their own recordings. You become the person who makes their data portable without a hosted service.",
+    "Health": "You run one bounded dataset test at a desk pace you set. You stop at the agreed sample and take on no clinical duty.",
+    "Moral": "You name the unfinished evaluation and the open weights limit plainly before you quote. You defend open weights by selling honest measurement, not medical promises."
+   },
+   "sourced_from": "BrainToken repository, Beijing Academy of Artificial Intelligence",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken",
+    "label": "BrainToken repository"
+   },
+   "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken",
+   "hypotheses": [
+    "One small neurotech team or lab pays for a tokenization pilot after the reconstruction matches its own recordings closely enough for analysis prep.",
+    "The unfinished evaluation and format work make the pilot too costly to trust, and no team pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a reconstruction check on the team recordings supports the first hypothesis. A failed reconstruction check or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small neurotech team or lab that will share a sample EEG dataset for a paid tokenization pilot.",
+     "test": "Offer one sample run and one paid pilot to five small neurotech teams or labs and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your pilot reconstruction passes the team check on its own recordings",
+    "One small neurotech team or lab pays for a BrainToken pilot"
+   ],
+   "reroute_if": "Your pilot wins and one team pays: stay Exploit and sell the next dataset conversion. The reconstruction check fails: move to Ignore until the BrainMU 1.0 technical report lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "BrainToken has four models, the human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters, and the code and model weights use the Apache 2.0 license."
+    },
+    {
+     "type": "fact",
+     "text": "The maker says systematic evaluation is underway, and the included example encodes one 64-channel EEG trial into 1,328 tokens and reconstructs the waveform."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small neurotech team or lab that will share a sample EEG dataset for a paid tokenization pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "BrainToken has four models, the human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters, and the code and model weights use the Apache 2.0 license.",
+     "source": "B",
+     "information": "2",
+     "source_name": "BrainToken repository"
+    },
+    {
+     "claim": "The maker says systematic evaluation is underway, and the included example encodes one 64-channel EEG trial into 1,328 tokens and reconstructs the waveform.",
+     "source": "B",
+     "information": "3",
+     "source_name": "BrainToken repository"
+    },
+    {
+     "claim": "You can reach one small neurotech team or lab that will share a sample EEG dataset for a paid tokenization pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the BrainToken repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {},
    "featured": false,
