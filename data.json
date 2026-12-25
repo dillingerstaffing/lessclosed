@@ -449,6 +449,99 @@
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
+   "links": [
+    {
+     "label": "Grafana Labs announcement",
+     "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private agent review queue pilot with Grafana Gavel-1 Flash to one small agent shop",
+   "why": "Grafana Labs released Gavel-1 Flash in December 2026 under Apache 2.0. Gavel-1 Flash is open weights, a subset of open source, not fully open source, because Grafana JudgeBench training sessions stay closed and you cannot rebuild the judge end to end. The 4.67B model reads one captured agent session and returns fail, partial, and pass probabilities, and it writes no text. You need a CUDA GPU with 24 GB of memory, a 32,768 token window bounds each session, and loading the model runs Python code from the repository, so you pin a revision you have read. Grafana reports a 64.2 score on its held out synthetic test set and states plainly that the model passes 27% of bad sessions, so you sell a review queue that sends doubtful sessions to a person, never a pass or fail gate. Your customer type is one small agent shop that already ships a support or coding agent and pays people to read sessions or sends every session to a commercial judge. You reach that shop through agent builder communities and local software meetups with a sample report on sessions the shop labels first. You test a price of $750 to $2,000 for one pilot that scores a labelled sample, sets a threshold from that sample, and hands over a queue the shop runs on its own machine. The Apache 2.0 license permits you to sell that work, and you keep a fully open model as your default pick for jobs a fully open model already does well.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small agent shop for a private Gavel-1 Flash review queue pilot tested on its own labelled sessions.",
+   "confidence": "low, based on the Grafana model card and Grafana announcement for license, size, and limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one pilot after the shop checks the queue against sessions it labelled itself. You keep a repeat fee when the shop adds a new agent and needs a fresh threshold.",
+    "Social": "You build bridging ties with small agent shops that share session review pain every week. You become the person who finds failed sessions without sending them away.",
+    "Health": "You run scoring batches on one GPU at a desk pace you set. You bound each pilot to the agreed sample and stop at that count.",
+    "Moral": "You put Apache 2.0 open weights to checkable work a shop can rerun without you. You name the open weights limit, the missed failures, and the human review step plainly before you quote."
+   },
+   "sourced_from": "Grafana Gavel-1 Flash model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://grafana.com/ai/models/",
+    "label": "Grafana AI models page"
+   },
+   "url": "https://huggingface.co/grafanalabs/gavel-1-flash",
+   "hypotheses": [
+    "One small agent shop pays for a review queue pilot after Gavel-1 Flash flags its labelled failures well enough to cut reading time.",
+    "Missed failures on real shop sessions make the queue untrusted, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a labelled sample check supports the first hypothesis. A queue that passes known failures or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small agent shop that will share labelled sessions for a paid Gavel-1 Flash pilot.",
+     "test": "Offer one labelled sample report and one paid pilot to five small agent shops and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your queue flags most labelled failures in the shop sample at a threshold the shop accepts",
+    "One small agent shop pays for a Gavel-1 Flash review queue pilot"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell the next agent queue. Real sessions prove too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Grafana Labs released Gavel-1 Flash in December 2026 under Apache 2.0, and the 4.67B model returns fail, partial, and pass probabilities for one captured agent session."
+    },
+    {
+     "type": "fact",
+     "text": "Gavel-1 Flash needs a CUDA GPU with 24 GB of memory, reads up to 32,768 tokens, and passes 27% of bad sessions on Grafana held out synthetic test set."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small agent shop that will share labelled sessions for a paid Gavel-1 Flash pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small agent shop for a private Gavel-1 Flash review queue pilot tested on its own labelled sessions."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Grafana Labs released Gavel-1 Flash in December 2026 under Apache 2.0, and the 4.67B model returns fail, partial, and pass probabilities for one captured agent session.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Grafana Gavel-1 Flash model card"
+    },
+    {
+     "claim": "Gavel-1 Flash needs a CUDA GPU with 24 GB of memory, reads up to 32,768 tokens, and passes 27% of bad sessions on Grafana held out synthetic test set.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Grafana Gavel-1 Flash model card"
+    },
+    {
+     "claim": "You can reach one small agent shop that will share labelled sessions for a paid Gavel-1 Flash pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small agent shop for a private Gavel-1 Flash review queue pilot tested on its own labelled sessions.",
+     "source": "F",
+     "information": "3",
+     "source_name": "analyst judgment from the cited model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
    "links": [],
    "scripts": {},
    "featured": false,
