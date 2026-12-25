@@ -446,6 +446,95 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one private redline restoration install with shrike to one small law firm, human checked",
+   "decision": "Exploit",
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The maker published shrike on December 11, 2026: two gradient-boosted tree ensembles in 820 KB of JSON that mark each word in a PDF as struck through, underlined, both, or neither, running in plain Python on a CPU at about 50 ms per born-digital page. Apache 2.0 covers the model, and the training recipe is in the repository, but no training dataset artifact is released, so you call it open weights, a subset of open source, not fully open source. The maker reports word-level F1 of 1.000 for strikeout and underline on 332 fresh pages of 2025-26 Washington bills, and large ParseBench-2 gains for nine parsers. The maker states the limits plainly: scans are much weaker than born-digital PDFs, large financial tables can get whole rows falsely underlined, and wavy or hand-drawn marks are not handled. Your customer type is a small law firm, legislative tracking shop, or contract administration consultancy that converts redlined contracts or bills to searchable text and loses the deletion and insertion marks in ordinary parsers, which flips the meaning. You reach them through local bar and legal operations groups and direct outreach. You sell one install on the firm machine that restores the marks in their parser output, and a person checks the first batch against the original pages. You test a price of $750 to $2,000 for the install and first checked batch, then $250 to $600 per matter batch.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm for a private shrike redline restoration install.",
+   "confidence": "medium, based on the shrike model card for license, scores, and limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one private redline restoration install and first checked batch. You earn $250 to $600 per matter batch when the firm keeps sending redlines.",
+    "Social": "You build bridging ties with small law firms and legislative tracking shops. You become the person who keeps deleted and inserted language readable on hardware the firm owns.",
+    "Health": "You give reviewers marked text they can search in planned sittings instead of eyeballing every redline page late at night. A human still checks the marks before anyone relies on them.",
+    "Moral": "You run Apache 2.0 weights the firm can keep and redistribute. You state the scan and financial table limits in writing, so no one treats restored marks as proof without a human check."
+   },
+   "sourced_from": "shrike model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/greasebird/shrike",
+    "label": "shrike model card"
+   },
+   "url": "https://github.com/BevinV/shrike",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small law firm pays for a private install after restored marks match human checking on its own redlines.",
+    "Firms find their redlines are mostly scans or tables where the marks fail, and no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid install checked against the firm own born-digital redlines supports the first hypothesis. Human checking that rejects the restored marks supports the second.",
+   "assumptions": [
+    {
+     "text": "A small law firm converts enough born-digital redlines to searchable text to feel the lost-marks pain and cannot send client documents to a hosted parser.",
+     "test": "Ask one firm how many redlined documents it converts each month and what checking costs today.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "The model card still states Apache 2.0",
+    "A firm agrees to a paid install on its own redlines",
+    "The maker publishes stronger scan results"
+   ],
+   "reroute_if": "One firm pays and human checking trusts the marks: stay Exploit and sell the next matter batch. Checking rejects the marks: move to Ignore for law firm sales and keep shrike for your own documents.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "shrike is two gradient-boosted tree ensembles in 820 KB of JSON, runs in plain Python on a CPU at about 50 ms per born-digital page, and Apache 2.0 covers the model."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports word-level F1 of 1.000 for strikeout and underline on 332 fresh pages of 2025-26 Washington bills, and states scans are much weaker and large financial tables can get whole rows falsely underlined."
+    },
+    {
+     "type": "assumption",
+     "text": "A small law firm converts enough born-digital redlines to searchable text to feel the lost-marks pain and cannot send client documents to a hosted parser."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm for a private shrike redline restoration install."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "shrike is two gradient-boosted tree ensembles in 820 KB of JSON, runs in plain Python on a CPU at about 50 ms per born-digital page, and Apache 2.0 covers the model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "shrike model card"
+    },
+    {
+     "claim": "The maker reports word-level F1 of 1.000 for strikeout and underline on 332 fresh pages of 2025-26 Washington bills, and states scans are much weaker and large financial tables can get whole rows falsely underlined.",
+     "source": "A",
+     "information": "2",
+     "source_name": "shrike model card"
+    },
+    {
+     "claim": "A small law firm converts enough born-digital redlines to searchable text to feel the lost-marks pain and cannot send client documents to a hosted parser.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small law firm for a private shrike redline restoration install.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the shrike model card"
+    }
+   ]
+  },
+  {
    "title": "Sell one private AI-text screening pilot with ARGOS v5.3 0.6B to one small publisher, human reviewed, never as proof",
    "decision": "Exploit",
    "date": "2026-12-24",
