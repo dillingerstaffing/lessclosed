@@ -452,6 +452,94 @@
    "links": [],
    "scripts": {},
    "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked historical manuscript transcription pilot with Rediscover CC-BY checkpoints to one archive",
+   "why": "The Rediscover commercial tier model card lists historical handwriting checkpoints with a per model license table, and the German Kurrent and Gothic Latin checkpoints carry CC-BY-4.0, so you may sell work built on those named checkpoints with attribution intact. The card separates them from noncommercial specialists and from CC-BY-SA checkpoints, and the source code is Apache-2.0. This is open weights, a subset of open source, not fully open source, because the card documents training corpora and provenance but publishes no full recipe to rebuild each checkpoint. The maker reports 10.87 percent character error on held out Gothic Latin against 17.33 percent zero shot, so you sell checked pages and never the benchmark. Your customer type is one small archive, genealogy digitization shop, or library vendor with recurring German Kurrent or medieval Latin pages that general OCR reads badly. Their recurring pain is staff transcribing hard pages by hand while scans stay unsearchable. You reach them through archive and genealogy communities and direct outreach to small digitization shops. You test a price of $750 to $2,500 for one pilot batch: you run the named CC-BY checkpoint locally on pages the customer picks, you check every line by hand, and you hand back searchable text the customer can judge before it pays for more batches.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying archive or digitization shop for a human checked Rediscover transcription pilot on its own pages.",
+   "confidence": "low, based on the Rediscover model card for per checkpoint licenses and self reported held out scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one pilot batch after the customer checks the text against its own pages. You keep repeat batches when new scans arrive.",
+    "Social": "You build bridging ties with archivists and digitization shops. You become the person who makes their hard pages searchable.",
+    "Health": "You run one bounded batch on a machine you own. You stop at the agreed pages and take on no deadline you cannot check by hand.",
+    "Moral": "You name the exact CC-BY checkpoint, keep attribution, and skip the noncommercial specialists plainly before you quote. You defend open weights by selling honest checking, not benchmark claims."
+   },
+   "sourced_from": "Rediscover commercial tier model card, frohrweck",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/frohrweck/rediscover-models",
+    "label": "Rediscover commercial tier model card"
+   },
+   "url": "https://huggingface.co/frohrweck/rediscover-models",
+   "hypotheses": [
+    "One archive or digitization shop pays for a pilot after the checked batch matches its own reading of the pages.",
+    "The self reported scores hide errors on real holdings, and no customer trusts the text enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot batch after a check against the customer reading supports the first hypothesis. Line errors the customer catches first support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one archive or digitization shop that will share sample German Kurrent or Gothic Latin pages for a paid transcription test.",
+     "test": "Offer one sample batch and one paid pilot to five archives or digitization shops and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your checked batch matches the customer reading of its own pages",
+    "One archive or digitization shop pays for a Rediscover transcription pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next batch. The page check fails: move to Ignore until independent tests on real holdings appear.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Rediscover card lists German Kurrent and Gothic Latin checkpoints at CC-BY-4.0, separates noncommercial specialists, and states Apache-2.0 source code."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 10.87 percent character error on held out Gothic Latin against 17.33 percent zero shot."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one archive or digitization shop that will share sample German Kurrent or Gothic Latin pages for a paid transcription test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying archive or digitization shop for a human checked Rediscover transcription pilot on its own pages."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Rediscover card lists German Kurrent and Gothic Latin checkpoints at CC-BY-4.0, separates noncommercial specialists, and states Apache-2.0 source code.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Rediscover commercial tier model card"
+    },
+    {
+     "claim": "The maker reports 10.87 percent character error on held out Gothic Latin against 17.33 percent zero shot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Rediscover commercial tier model card"
+    },
+    {
+     "claim": "You can reach one archive or digitization shop that will share sample German Kurrent or Gothic Latin pages for a paid transcription test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying archive or digitization shop for a human checked Rediscover transcription pilot on its own pages.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Rediscover model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
    "decision": "Share",
    "openness": "open weights",
    "title": "Mirror the Apache 2.0 HWM-0 robot world model weights and send them to one robot lab",
