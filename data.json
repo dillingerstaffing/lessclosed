@@ -35258,6 +35258,110 @@
      "source_name": "analyst judgment based on the TokCAN 101 program page"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
+     "label": "Chronos-3 release post from Amazon Science",
+     "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one private demand forecast pilot with Chronos-3 Mini or Small to one small retailer or distributor, backtested first",
+   "why": "Amazon released Chronos-3 on December 4, 2026 as open weights under the Apache 2.0 license, in five sizes from 25 million to 1.5 billion parameters. You call it open weights, a subset of open source, not fully open source, because you get weights you can run and sell with, not a complete rebuild path. Chronos-3 Mini at 46 million parameters and Chronos-3 Small at 156 million parameters run on CPU, so the client sales history never leaves its own machines. Fine-tuning is listed as coming soon, so you sell zero-shot forecasting only and you promise no training. Text steering needs a separate translator model and the maker example calls a closed model, so you use numeric sales history and covariates only and keep the pilot inside open models. Your customer type is one small retailer or distributor that orders stock every week or month. Their recurring pain is plain: stockouts lose sales and overstock ties up cash every ordering cycle. You reach them through direct local outreach, with no enterprise sales cycle. You backtest the forecast on the client past sales first, you show where it beats the client current reorder rule and where it does not, and you test a price of $1,000 to $2,500 for one backtested pilot before any reorder advice.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small retailer or distributor for a Chronos-3 forecast pilot backtested on its own sales history.",
+   "confidence": "medium, based on the Amazon Science release post and the Chronos-3 model card for license, sizes, and limits, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $2,500 for one backtested forecast pilot after the client checks the backtest on its own sales history. You keep monthly fees when the client sends each new ordering cycle.",
+    "Social": "You build bridging ties with small retailers and distributors who order stock on a cycle. You become the person who shows a backtest before quoting advice.",
+    "Health": "You run the pilot on CPU in planned hours and keep client data on machines you control. You check forecast errors at a desk pace you set.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and run without sending sales history to a hosted API. You name the open weights limit and the backtest misses plainly before you quote."
+   },
+   "sourced_from": "Amazon Science release post and Chronos-3 model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/amazon/chronos-3-base",
+    "label": "Chronos-3 model card"
+   },
+   "url": "https://huggingface.co/amazon/chronos-3-base",
+   "hypotheses": [
+    "One small retailer or distributor pays for a pilot after your backtest on its own sales history beats its current reorder rule on stockouts or overstock.",
+    "The backtest shows no gain over the client current rule, or the sales history is too messy to use, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a client checked backtest supports the first hypothesis. A backtest with no gain or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small retailer or distributor that will share sales history for a paid backtest pilot.",
+     "test": "Offer one backtest and one paid pilot to five small retailers or distributors and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your backtest beats the client current reorder rule on its own past sales",
+    "One small retailer or distributor pays for a Chronos-3 forecast pilot",
+    "Amazon ships Chronos-3 fine-tuning or changes the license"
+   ],
+   "reroute_if": "Your backtest wins and one client pays: stay Exploit and sell monthly forecast runs. The backtest shows no gain: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Amazon released Chronos-3 on December 4, 2026 as open weights under the Apache 2.0 license, in five sizes from 25 million to 1.5 billion parameters."
+    },
+    {
+     "type": "fact",
+     "text": "Chronos-3 Mini at 46 million parameters and Chronos-3 Small at 156 million parameters run on CPU, and fine-tuning is listed as coming soon, so the pilot sells zero-shot forecasting only."
+    },
+    {
+     "type": "fact",
+     "text": "Text steering needs a separate translator model, and the maker example calls a closed model, so this pilot uses numeric sales history and covariates only."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small retailer or distributor that will share sales history for a paid backtest pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small retailer or distributor for a Chronos-3 forecast pilot backtested on its own sales history."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Amazon released Chronos-3 on December 4, 2026 as open weights under the Apache 2.0 license, in five sizes from 25 million to 1.5 billion parameters.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Amazon Science release post"
+    },
+    {
+     "claim": "Chronos-3 Mini at 46 million parameters and Chronos-3 Small at 156 million parameters run on CPU, and fine-tuning is listed as coming soon, so the pilot sells zero-shot forecasting only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Chronos-3 model card"
+    },
+    {
+     "claim": "Text steering needs a separate translator model, and the maker example calls a closed model, so this pilot uses numeric sales history and covariates only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Chronos-3 model card"
+    },
+    {
+     "claim": "You can reach one small retailer or distributor that will share sales history for a paid backtest pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small retailer or distributor for a Chronos-3 forecast pilot backtested on its own sales history.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Amazon Science release post and the Chronos-3 model card"
+    }
+   ]
   }
  ],
  "capital_definitions": {
