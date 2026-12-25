@@ -451,6 +451,187 @@
    "question_type": "estimative",
    "links": [
     {
+     "label": "Unlimited-SVG repository",
+     "url": "https://github.com/baidu/Unlimited-SVG"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one local logo and diagram redraw pilot with Unlimited-SVG to one print or sign shop, human checked",
+   "why": "Baidu released Unlimited-SVG on December 1, 2026 as MIT licensed open weights with inference code, a subset of open source, not fully open source, because no training data or training code release is stated. The model redraws an image as structured, editable SVG, activates about 0.5B parameters per token, and reads images up to 2048 by 2048. The maker benchmark on December 16, 2026 scores it 68.6 of 100, third of eight models, with layout its strongest dimension and attributes its weakest, so you sell flat artwork first, such as logos, charts, and diagrams, and a human checks text, colors, and edges before delivery. The official recipe runs on x86-64 Linux with a BF16 capable NVIDIA GPU, so you install on a shop machine that has one or you run batches on rented GPU time. Your customer type is one print shop, sign shop, or small publisher that rebuilds customer artwork by hand every week. Their recurring pain is plain: staff trace low resolution logos and diagrams by hand before printing, and one wrong letter or color costs a reprint. You reach them through direct local outreach with a sample redraw of their own artwork, with no enterprise sales cycle. You test a price of $750 to $1,250 for one pilot batch of human checked redraws, and you quote per batch pricing only after the shop checks your files against its hand work. The MIT license covers the model and code, not rights in the customer image, so the shop confirms it may use each image it sends you.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying print shop, sign shop, or small publisher for a human checked Unlimited-SVG redraw pilot tested on its own artwork.",
+   "confidence": "low, based on the Unlimited-SVG model page and repository for license, size, and maker benchmark results, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,250 for one pilot batch of human checked redraws after a sample on the shop artwork wins the job. You keep per batch fees when the shop sends the next artwork queue.",
+    "Social": "You build bridging ties with print shops, sign shops, and small publishers that rebuild artwork weekly. You become the person who shows checked files before quoting batch pricing.",
+    "Health": "You run redraw batches in planned GPU hours and check files at a desk pace you set. You bound the pilot to flat artwork and stop at the agreed batch size.",
+    "Moral": "You give the shop MIT licensed weights it can keep and run on its own machines. You name the open weights limit, the maker benchmark, and the human checking step plainly before you quote."
+   },
+   "sourced_from": "Unlimited-SVG model page and repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "label": "Unlimited-SVG model page"
+   },
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "hypotheses": [
+    "One print shop, sign shop, or small publisher pays for a pilot batch after your human checked redraws beat its hand tracing on time and checked letters and colors.",
+    "Weak attributes, wrong text, or GPU setup cost makes redraws too costly to check, and no shop pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a shop check on its own artwork supports the first hypothesis. Redraw errors the shop rejects or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one print shop, sign shop, or small publisher that will share flat artwork for a paid pilot test.",
+     "test": "Offer one checked sample redraw and one paid pilot to five print shops, sign shops, or small publishers and count paid pilots, not compliments.",
+     "review_date": "2027-01-24"
+    }
+   ],
+   "indicators": [
+    "Your sample redraw passes the shop letter, color, and edge check on its own artwork",
+    "One print shop, sign shop, or small publisher pays for a redraw pilot"
+   ],
+   "reroute_if": "Your sample wins and one shop pays: stay Exploit and sell per batch redraws. Real artwork proves too weak or too costly to check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Baidu released Unlimited-SVG on December 1, 2026 as MIT licensed open weights with inference code, activating about 0.5B parameters per token."
+    },
+    {
+     "type": "fact",
+     "text": "The maker benchmark scores Unlimited-SVG 68.6 of 100, third of eight models, with layout strongest and attributes weakest."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one print shop, sign shop, or small publisher that will share flat artwork for a paid pilot test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying print shop, sign shop, or small publisher for a human checked Unlimited-SVG redraw pilot tested on its own artwork."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Baidu released Unlimited-SVG on December 1, 2026 as MIT licensed open weights with inference code, activating about 0.5B parameters per token.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Unlimited-SVG model page and repository"
+    },
+    {
+     "claim": "The maker benchmark scores Unlimited-SVG 68.6 of 100, third of eight models, with layout strongest and attributes weakest.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Unlimited-SVG model page"
+    },
+    {
+     "claim": "You can reach one print shop, sign shop, or small publisher that will share flat artwork for a paid pilot test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying print shop, sign shop, or small publisher for a human checked Unlimited-SVG redraw pilot tested on its own artwork.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on Unlimited-SVG model page and repository"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Enter the Patram Innovision hackathon by December 28: build document reading on Patram 1.5 open weights for a 10,000 rupee award tier",
+   "why": "BharatGen runs the Patram Innovision hackathon from December 18 to December 28, 2026, with a 200,000 rupee prize pool. One grand winner receives 100,000 rupees. Five most innovative builds and five most well executed builds receive 10,000 rupees each, so the typical award tier is 10,000 rupees, not the grand prize. Patram 1.5 is a 7B open weight document model, a subset of open source, not fully open source with a complete rebuild path. Patram must do the document reading in every track. You pick one track, build with the Patram 1.5 open weights from Hugging Face, and submit through HackerEarth with a video up to 3 minutes, a write-up up to 2 pages, a public repository, and evaluation evidence. Full BF16 weights need a GPU with more than 20 GB, so you rent GPU time or use the no code Playground track. You use synthetic, public, or permitted documents only. The money total does not count this prize, because the award pays in rupees and no dollar amount is stated.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning one 10,000 rupee award tier with a submitted Patram 1.5 build by December 28, 2026.",
+   "confidence": "medium, based on the BharatGen hackathon page for dates, prizes, tracks, and submission rules, with your build unmade and judging untested",
+   "impacts": {
+    "Financial": "You gain 10,000 rupees if judges pick your build for one award tier, or 100,000 rupees if your build wins the grand prize.",
+    "Social": "You publish your repository and evaluation where document AI builders gather. If a builder replies, you build a bridging tie outside your circle.",
+    "Health": "You bound the build to one track and one test set. You stop at the December 28 deadline and keep your evenings after it.",
+    "Moral": "You show an open weight model doing checkable document work. You defend open source AI by shipping a build anyone can rerun."
+   },
+   "sourced_from": "BharatGen Patram Innovision hackathon page",
+   "evidence": {
+    "primary": true,
+    "url": "https://bharatgen.hackerearth.com/",
+    "label": "BharatGen Patram Innovision hackathon page"
+   },
+   "url": "https://bharatgen.hackerearth.com/",
+   "hypotheses": [
+    "Your submitted Patram 1.5 build wins one 10,000 rupee award tier or the grand prize.",
+    "Your build does not place, whether or not another open weight build wins."
+   ],
+   "diagnostic_evidence": "A submitted build with reproducible evaluation supports the first hypothesis. No submission by December 28, 2026, or no award, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can register on HackerEarth and submit by December 28, 2026.",
+     "test": "Register and check the exact submission timing on the HackerEarth event page before you build.",
+     "review_date": "2026-12-28"
+    }
+   ],
+   "indicators": [
+    "Your build reads sample documents and prints evaluation results from one script",
+    "BharatGen announces the award winners"
+   ],
+   "reroute_if": "The hackathon closes on December 28, 2026 with no entry from you: move to Ignore for this prize. You submit a working build by December 28, 2026: stay Exploit until BharatGen announces the winners. BharatGen announces the winners with no award for you: move to Share and publish your build for other builders.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Patram Innovision hackathon runs December 18 to 28, 2026, with a 200,000 rupee prize pool, one 100,000 rupee grand winner, and ten 10,000 rupee award tiers."
+    },
+    {
+     "type": "fact",
+     "text": "Patram 1.5 is a 7B open weight document model, and Patram must do the document reading in every track."
+    },
+    {
+     "type": "assumption",
+     "text": "You can register on HackerEarth and submit by December 28, 2026."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning one 10,000 rupee award tier with a submitted Patram 1.5 build by December 28, 2026."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Patram Innovision hackathon runs December 18 to 28, 2026, with a 200,000 rupee prize pool, one 100,000 rupee grand winner, and ten 10,000 rupee award tiers.",
+     "source": "B",
+     "information": "2",
+     "source_name": "BharatGen hackathon page"
+    },
+    {
+     "claim": "Patram 1.5 is a 7B open weight document model, and Patram must do the document reading in every track.",
+     "source": "B",
+     "information": "2",
+     "source_name": "BharatGen hackathon page"
+    },
+    {
+     "claim": "You can register on HackerEarth and submit by December 28, 2026.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning one 10,000 rupee award tier with a submitted Patram 1.5 build by December 28, 2026.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on BharatGen Patram Innovision hackathon page"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
      "label": "Ark-1 release announcement from Mycel",
      "url": "https://mycel-ai.de/en/blog/announcements/ark-1-released-with-open-weights-on-hugging-face"
     }
