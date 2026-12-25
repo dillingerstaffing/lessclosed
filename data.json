@@ -454,6 +454,94 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked manga and novel continuity pack with Clotho-4B to one indie localization studio",
+   "why": "ImLinze published Clotho-4B on December 21, 2026, a 4B multimodal model built on Qwen3.5-4B under the Apache 2.0 license, so you may sell work built on it. The card ships BF16 weights at about 8.8 GB and an Apple Silicon MLX 4-bit build at about 2.9 GB that runs on a 16 GB M4. It reads manga pages in English, Japanese, and Chinese with speech bubble OCR, and it tracks character names, aliases, dialogue attribution, and plot state across novel chapters. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The maker reports strong scores on small held out sets, 44 narrative cases and 4 real manga pages, so you sell checked output and never the benchmark. Your customer type is one indie manga or web novel localization studio. Their recurring pain is editors rechecking names, aliases, and plot state by hand for every new volume. You reach them through localization communities and direct outreach to small studios. You test a price of $400 to $900 for one volume batch: you run one chapter the studio picks, you check every name and line attribution by hand, and you hand back a continuity pack the studio can judge before it pays for the volume.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie manga or web novel localization studio for a human checked Clotho-4B continuity pack on its own chapter.",
+   "confidence": "low, based on the Clotho-4B model card for license, size, and small self reported tests, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $400 to $900 for one volume batch after the studio checks the pack against its own chapter. You keep repeat work when the next volume lands.",
+    "Social": "You build bridging ties with indie localization studios and editors. You become the person who keeps their character names straight across volumes.",
+    "Health": "You run one bounded chapter test on a machine you own. You stop at the agreed batch and take on no deadline you cannot check by hand.",
+    "Moral": "You name the small self reported tests and the open weights limit plainly before you quote. You defend open weights by selling honest checking, not benchmark claims."
+   },
+   "sourced_from": "Clotho-4B model card, ImLinze",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ImLinze/Clotho-4B",
+    "label": "Clotho-4B model card"
+   },
+   "url": "https://huggingface.co/ImLinze/Clotho-4B",
+   "hypotheses": [
+    "One indie localization studio pays for a continuity pack after the checked chapter matches its own editor notes.",
+    "The small tests hide errors on real volumes, and no studio trusts the pack enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid volume batch after a chapter check against studio editor notes supports the first hypothesis. Name or attribution errors the studio catches first support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie manga or web novel localization studio that will share one chapter for a paid continuity test.",
+     "test": "Offer one sample chapter run and one paid volume batch to five indie localization studios and count paid batches, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your checked chapter pack matches the studio editor notes on names and attribution",
+    "One indie localization studio pays for a Clotho-4B continuity pack"
+   ],
+   "reroute_if": "Your pack wins and one studio pays: stay Exploit and sell the next volume batch. The chapter check fails: move to Ignore until independent tests on real volumes appear.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Clotho-4B is a 4B multimodal model built on Qwen3.5-4B under Apache 2.0, with BF16 weights at about 8.8 GB and an MLX 4-bit build at about 2.9 GB for a 16 GB M4."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports manga bubble OCR in English, Japanese, and Chinese and novel narrative tracking, tested on 44 held out cases and 4 real manga pages."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie manga or web novel localization studio that will share one chapter for a paid continuity test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie manga or web novel localization studio for a human checked Clotho-4B continuity pack on its own chapter."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Clotho-4B is a 4B multimodal model built on Qwen3.5-4B under Apache 2.0, with BF16 weights at about 8.8 GB and an MLX 4-bit build at about 2.9 GB for a 16 GB M4.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Clotho-4B model card"
+    },
+    {
+     "claim": "The maker reports manga bubble OCR in English, Japanese, and Chinese and novel narrative tracking, tested on 44 held out cases and 4 real manga pages.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Clotho-4B model card"
+    },
+    {
+     "claim": "You can reach one indie manga or web novel localization studio that will share one chapter for a paid continuity test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie manga or web novel localization studio for a human checked Clotho-4B continuity pack on its own chapter.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Clotho-4B model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one BrainToken EEG tokenization pilot to one small neurotech team, reconstruction checked, no clinical claims",
    "why": "The Beijing Academy of Artificial Intelligence released BrainToken in December 2026. Four models turn brain and behavior recordings into discrete tokens. The human model covers EEG, iEEG, MEG, fNIRS, and fMRI at 785 million parameters. The code and model weights use the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the repository publishes code and weights without the training data and recipe to rebuild the models. The maker says systematic evaluation is underway and full results will come with the BrainMU 1.0 technical report. The included example encodes one 64-channel EEG trial into 1,328 tokens on CPU or GPU and reconstructs the waveform. Your customer type is one small neurotech team or university lab that stores EEG recordings in messy formats. Their recurring pain is preparing the same recordings again for each new analysis. You reach them by direct outreach to lab managers and small device teams. You test a price of $750 to $1,500 for one pilot that tokenizes one sample dataset, shows the reconstruction error beside the original signal, and hands back a script the team can rerun. You make no diagnosis and no clinical claim.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small neurotech team or lab for a BrainToken EEG tokenization pilot checked against its own recordings.",
