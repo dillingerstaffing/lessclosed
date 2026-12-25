@@ -453,6 +453,119 @@
    "scripts": {},
    "featured": false,
    "decision": "Exploit",
+   "openness": "open source",
+   "title": "Train two tiny offline crop models for one ESP32 by March 1 and enter FarmEdge for the $400 overall prize",
+   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total counts the $400 overall prize, the one tier a typical reader can claim. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project and publish your weights and recipe there. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
+   "confidence": "medium, based on the official Zindi challenge rules for entry, tools, data, and code assignment, with the prize split and closing date reported by secondary listings",
+   "impacts": {
+    "Financial": "You win $400 cash if your firmware takes the overall prize, and you keep a reusable offline crop model you can show to farm and sensor clients either way.",
+    "Social": "You build bridging ties with TinyML and farm technology builders who ship models on cheap hardware. You become the person who made two models fit one ESP32.",
+    "Health": "You work at a desk pace you set, with a March 1 deadline you can plan around. You bound the build to two tiny models and stop at the submission limit.",
+    "Moral": "You train on CC BY 4.0 data with open source tools and publish your recipe in your own open project. You name the code assignment term plainly before you enter."
+   },
+   "sourced_from": "FarmEdge TinyML Challenge rules, Zindi",
+   "evidence": {
+    "primary": true,
+    "url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+    "label": "FarmEdge TinyML Challenge rules"
+   },
+   "url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 400
+   },
+   "hypotheses": [
+    "Your two tiny models fit one ESP32 and score well enough on the reserved test set to win the overall prize.",
+    "Stronger TinyML entries take the top five hardware spots, and your entry wins no prize."
+   ],
+   "diagnostic_evidence": "A shortlist place and a physical ESP32 score support the first hypothesis. A transcript score outside the top five supports the second.",
+   "assumptions": [
+    {
+     "text": "You can train and quantize two tiny models that fit one classic ESP32 with open source tools.",
+     "test": "Build the firmware project from a clean copy and run both models in the supplied simulator before you submit a transcript.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "The official page still lists the $1,000 pool and open entry",
+    "Your firmware rebuilds from a clean copy and runs both models offline",
+    "Your transcript score reaches the top five shortlist"
+   ],
+   "reroute_if": "Your firmware fits and scores: stay Exploit and submit before March 1, 2027. The models cannot fit one ESP32 or the official page drops the prize: move to Ignore and keep the open project only.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four, with at most three Markdown transcript submissions."
+    },
+    {
+     "type": "fact",
+     "text": "The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services."
+    },
+    {
+     "type": "fact",
+     "text": "The top five entries advance to a physical classic ESP32 evaluation, and winners assign copyright in the winning solution code to Zindi."
+    },
+    {
+     "type": "fact",
+     "text": "Secondary listings report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027."
+    },
+    {
+     "type": "assumption",
+     "text": "You can train and quantize two tiny models that fit one classic ESP32 with open source tools."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four, with at most three Markdown transcript submissions.",
+     "source": "B",
+     "information": "2",
+     "source_name": "FarmEdge TinyML Challenge rules, Zindi"
+    },
+    {
+     "claim": "The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services.",
+     "source": "B",
+     "information": "2",
+     "source_name": "FarmEdge TinyML Challenge rules, Zindi"
+    },
+    {
+     "claim": "The top five entries advance to a physical classic ESP32 evaluation, and winners assign copyright in the winning solution code to Zindi.",
+     "source": "B",
+     "information": "2",
+     "source_name": "FarmEdge TinyML Challenge rules, Zindi"
+    },
+    {
+     "claim": "Secondary listings report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027.",
+     "source": "C",
+     "information": "3",
+     "source_name": "secondary challenge listings, not the official page"
+    },
+    {
+     "claim": "You can train and quantize two tiny models that fit one classic ESP32 with open source tools.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $400 overall prize with one submitted FarmEdge ESP32 firmware project by March 1, 2027.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the FarmEdge rules"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one previz clip pack with PixRenderer to one indie game studio, human checked",
    "why": "The PixRenderer makers released code and weights in December 2026 under Apache 2.0. PixRenderer is open weights, a subset of open source, not fully open source, because the Wan2.2-TI2V-5B backbone has no complete rebuild path a reader can rerun end to end. The 5B model turns a structure video, such as a grey box level, a depth pass, or a skeleton, into finished video 12 frames at a time in four steps, and a prompt plus a first frame set the look. You need a CUDA GPU with 24 GB of memory, or 32 GB for the offline model, and the first run downloads 10 GB of weights plus an 11 GB text encoder. The two GPU engine behind the paper speed figure is not in this release, so you do not promise real time rendering on one card. Your customer type is one indie game studio that already builds grey box levels and needs client facing previz clips at each milestone without a full render farm pass. You reach that studio through itch.io, Unity and Unreal Discord servers, and ComfyUI communities, where the makers ship ComfyUI nodes with no code needed. You test a price of $400 to $1,200 for one pack of short clips, human checked, scored on the studio own grey box clip before the studio commits. The Apache 2.0 license permits you to sell that work, and you keep the fully open model as your default pick for jobs a fully open model already does well.",
@@ -20844,7 +20957,7 @@
    "openness": "both",
    "review": "Not yet reviewed",
    "featured": true,
-   "why": "Senator Tom Cotton introduced the Open Source AI Leadership Act on December 10, 2026. The bill is the Senate companion to H.R. 10152. The bill tells the Secretary of Commerce to support adoption of open models made by United States persons. The bill also tells the Secretary to publish risks of foreign adversary models. Section 4 says nothing in the bill lets the Secretary ban, restrict, or make unavailable an open model. Section 5 counts a model as open when its weights are publicly released, or when an open license permits use, modification, and redistribution of source code and weights. You read the campaign at osaidefense.org. You join the OSAIDefense forum. You contact your senators through osaidefense.org and ask them to pass the bill only with Section 4 kept word for word.",
+   "why": "Senator Tom Cotton introduced the Open Source AI Leadership Act (S. 5896) on December 10, 2026. The bill is the Senate companion to H.R. 10152. The bill tells the Secretary of Commerce to support adoption of open models made by United States persons. The bill also tells the Secretary to publish risks of foreign adversary models. Section 4 says nothing in the bill lets the Secretary ban, restrict, or make unavailable an open model. Section 5 counts a model as open when its weights are publicly released, or when an open license permits use, modification, and redistribution of source code and weights. You read the campaign at osaidefense.org. You join the OSAIDefense forum. You contact your senators through osaidefense.org and ask them to pass the bill only with Section 4 kept word for word.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your senators through osaidefense.org and asking them to pass the bill with Section 4 kept.",
    "confidence": "high, based on the sponsor bill text for Sections 2, 4, and 5 and the sponsor release dated December 10, 2026 for the companion status",
    "impacts": {
@@ -20886,7 +20999,7 @@
    "claims": [
     {
      "type": "fact",
-     "text": "Senator Tom Cotton introduced the Open Source AI Leadership Act on December 10, 2026 as the Senate companion to H.R. 10152."
+     "text": "Senator Tom Cotton introduced the Open Source AI Leadership Act (S. 5896) on December 10, 2026 as the Senate companion to H.R. 10152."
     },
     {
      "type": "fact",
@@ -20911,7 +21024,7 @@
    ],
    "grades": [
     {
-     "claim": "Senator Tom Cotton introduced the Open Source AI Leadership Act on December 10, 2026 as the Senate companion to H.R. 10152.",
+     "claim": "Senator Tom Cotton introduced the Open Source AI Leadership Act (S. 5896) on December 10, 2026 as the Senate companion to H.R. 10152.",
      "source": "B",
      "information": "2",
      "source_name": "sponsor release dated December 10, 2026"
