@@ -449,6 +449,105 @@
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "warning",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "scripts": {},
+   "featured": true,
+   "decision": "Ensure",
+   "openness": "both",
+   "review": "Not yet reviewed",
+   "title": "Respond by January 14 so UK product liability keeps noncommercial open model releases outside the regime",
+   "why": "The Law Commission for England and Wales opened a product liability consultation on October 8, 2026, and responses close on January 14, 2027. Its provisional proposals would treat AI systems as products whether they are embedded in a device or supplied digitally, treat a product as supplied however it is delivered including by download, clarify liability where a product is substantially modified after supply, and add new categories of potentially liable persons. The project page names no protection for a person who releases open model weights for free, and the final report is expected in late 2027. You send one short response through the online form asking for two lines in the final recommendations: a genuinely noncommercial open model release stays outside the regime, and liability follows the actor who substantially modifies a model or puts it into a commercial product or service, not the upstream publisher who only made the weights available. You read and discuss this at osaidefense.org first through the tracker and forum links. You then send the response to the body that takes it.",
+   "likelihood": "Almost certain (over 95%) you can complete the Ensure step by January 14, 2027 by sending one consultation response that asks the Law Commission to keep noncommercial open model releases outside product liability.",
+   "confidence": "high, based on the Law Commission project page for the proposals, the download wording, and the January 14, 2027 closing date, with the final recommendations unwritten",
+   "impacts": {
+    "Financial": "You help keep free open releases outside liability costs built for commercial products. You spend one short response now instead of legal review costs on every release later.",
+    "Social": "You build bridging ties with UK builders and model publishers who answer the same consultation. You meet people who release and download open models in that market.",
+    "Health": "You send one planned response from your desk before the deadline. You keep your evenings and skip a rushed scramble in January.",
+    "Moral": "You defend giving open models away without taking on a product maker's liability for strangers. You keep faith with people who publish weights for anyone."
+   },
+   "sourced_from": "Law Commission product liability project page",
+   "evidence": {
+    "primary": true,
+    "url": "https://lawcom.gov.uk/project/product-liability/",
+    "label": "Law Commission product liability project page"
+   },
+   "url": "https://consult.justice.gov.uk/law-commission/product-liability/",
+   "hypotheses": [
+    "The final recommendations protect genuinely noncommercial open model release and place liability on the commercial actor who modifies or deploys a model.",
+    "The final recommendations treat a free model download as a product supplied by its publisher, and small open releases carry product liability in England and Wales."
+   ],
+   "diagnostic_evidence": "A final report naming a noncommercial open release protection supports the first hypothesis. A draft bill naming download publishers as producers with no such protection supports the second.",
+   "assumptions": [
+    {
+     "text": "You release, use, or sell work built on open models that someone could download in England and Wales.",
+     "test": "You name one open model you depend on before you write the response.",
+     "review_date": "2027-01-14"
+    }
+   ],
+   "indicators": [
+    "Your response is submitted before January 14, 2027",
+    "The Law Commission publishes its final report in late 2027",
+    "A draft bill names who counts as producer of a downloaded model"
+   ],
+   "reroute_if": "The final recommendations protect noncommercial open release: move to Share and send the text to other builders. Download publishers are named as producers with no protection: stay Ensure and answer the next stage. The consultation closes with no report: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Law Commission consultation opened October 8, 2026 and responses close January 14, 2027, with a final report expected in late 2027."
+    },
+    {
+     "type": "fact",
+     "text": "The provisional proposals treat AI systems as products supplied digitally, treat supply as including download, clarify liability after substantial modification, and add new categories of potentially liable persons."
+    },
+    {
+     "type": "assumption",
+     "text": "You release, use, or sell work built on open models that someone could download in England and Wales."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you can complete the Ensure step by January 14, 2027 by sending one consultation response that asks the Law Commission to keep noncommercial open model releases outside product liability."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Law Commission consultation opened October 8, 2026 and responses close January 14, 2027, with a final report expected in late 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Law Commission product liability project page"
+    },
+    {
+     "claim": "The provisional proposals treat AI systems as products supplied digitally, treat supply as including download, clarify liability after substantial modification, and add new categories of potentially liable persons.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Law Commission product liability project page"
+    },
+    {
+     "claim": "You release, use, or sell work built on open models that someone could download in England and Wales.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you can complete the Ensure step by January 14, 2027 by sending one consultation response that asks the Law Commission to keep noncommercial open model releases outside product liability.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the project page and the open response form"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
    "links": [],
    "scripts": {},
    "featured": false,
