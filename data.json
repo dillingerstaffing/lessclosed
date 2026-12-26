@@ -454,6 +454,105 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked offline Yoruba and Nigerian Pidgin voice install with MIST-TTS-Mini-1.0 to one small African edtech or radio app maker",
+   "why": "Olaverse released MIST-TTS-Mini-1.0 on December 25, 2026 under Apache 2.0, so you may sell work built on it and you keep the Kyutai attribution the card requires for Pocket TTS and its Mimi codec. You call it open weights, a subset of open source, not fully open source, because the card names openly licensed training data but releases no training recipe you can rebuild from. It is an 89M parameter voice plus a 20M codec, 0.4 GB in total, and it runs about real time or faster on two CPU cores with no GPU, so it ships inside an app and works offline with no per character bill. It speaks Yoruba, Hausa, Igbo, Nigerian Pidgin, Ewe, Akan, Swahili, Luganda, Kinyarwanda, and English with 55 built-in invented voices, and it reads Yoruba tone marks directly. Your customer type is one small Nigerian, Ghanaian, or Kenyan edtech, news, or radio app maker who pays per character for hosted speech that mangles Yoruba tones and Nigerian Pidgin, or who re-records a voice artist for every lesson and announcement update. Their recurring pain is plain: every new lesson, headline, or announcement costs money or studio time again, and offline playback fails when the network does. You reach them through African app maker and diaspora language communities and direct outreach to apps with visible text only lessons, with no enterprise sales cycle. You sell one narrow pilot only: short human checked lessons and announcements in two of their languages, built-in voices only, no voice cloning, numbers and dates written as words, and sample audio on their own scripts judged before payment. You test a price of $500 to $1,500 for the install and sample pack, against the hosted speech bill and re-recording cost it removes. You state the limit plainly: the maker test averaged 10.4% word errors over seven languages, Igbo reached 18.2% and Kinyarwanda 15.5%, and neither maker test measures naturalness, so the client script test decides.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small African edtech or radio app maker for a human checked MIST-TTS-Mini-1.0 voice install tested on its own scripts.",
+   "confidence": "low, based on the MIST-TTS-Mini-1.0 model card for license, size, languages, and maker run error rates, with naturalness unmeasured and client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,500 for one install after sample audio on the client own scripts wins the job. You keep fees when the maker adds languages or a second app.",
+    "Social": "You build bridging ties with African edtech and radio app makers who ship in local languages. You become the person who gives their app a voice it owns offline.",
+    "Health": "You test voices on two CPU cores in planned hours, with no GPU rental and no server to babysit. You listen and adjust at a pace you set.",
+    "Moral": "You give the maker Apache 2.0 weights it can keep, run, and ship offline in its own languages. You state plainly that voices are built-in and invented, naturalness is unmeasured, and generated speech is never presented as a real recording."
+   },
+   "sourced_from": "MIST-TTS-Mini-1.0 model card, Olaverse",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/olaverse/MIST-TTS-Mini-1.0",
+    "label": "MIST-TTS-Mini-1.0 model card"
+   },
+   "url": "https://huggingface.co/olaverse/MIST-TTS-Mini-1.0",
+   "hypotheses": [
+    "One small African edtech or radio app maker pays for an install after sample audio in two of its languages passes on its own short scripts and the offline file removes its speech bill.",
+    "The voices sound too synthetic or err on tones in real scripts, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid install after sample audio acceptance on the maker own scripts supports the first hypothesis. Sample rejection on tone or naturalness, or no paid reply from reachable makers, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small African edtech or radio app maker who will judge sample audio on its own short scripts before paying.",
+     "test": "Offer sample audio and one paid install to five such makers and count paid installs, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "The maker accepts sample audio in two languages without asking for voice cloning",
+    "The maker compares the install price against its hosted speech bill or re-recording cost",
+    "One small African edtech or radio app maker pays for a voice install"
+   ],
+   "reroute_if": "Your sample wins and one maker pays: stay Exploit and sell added languages. Tone or naturalness fails the sample test: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Olaverse released MIST-TTS-Mini-1.0 on December 25, 2026 under Apache 2.0, an 89M parameter text to speech model plus a 20M Mimi codec, 0.4 GB with the codec, speaking Yoruba, Hausa, Igbo, Nigerian Pidgin, Ewe, Akan, Swahili, Luganda, Kinyarwanda, and English with 55 built-in invented voices."
+    },
+    {
+     "type": "fact",
+     "text": "The model card states it runs about real time or faster on two CPU cores with no GPU, reads Yoruba tone marks directly, and was distilled from MIST-TTS-1.0 on 693 hours of openly licensed speech, with Pocket TTS and its Mimi codec by Kyutai under CC-BY-4.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker Higgs-Multilingual-Eval run averaged 10.4% word errors over seven languages, with Igbo at 18.2% and Kinyarwanda at 15.5%, and the card states both of its tests ignore tone marks and do not measure naturalness."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small African edtech or radio app maker who will judge sample audio on its own short scripts before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small African edtech or radio app maker for a human checked MIST-TTS-Mini-1.0 voice install tested on its own scripts."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Olaverse released MIST-TTS-Mini-1.0 on December 25, 2026 under Apache 2.0, an 89M parameter text to speech model plus a 20M Mimi codec, 0.4 GB with the codec, speaking Yoruba, Hausa, Igbo, Nigerian Pidgin, Ewe, Akan, Swahili, Luganda, Kinyarwanda, and English with 55 built-in invented voices.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MIST-TTS-Mini-1.0 model card, Olaverse"
+    },
+    {
+     "claim": "The model card states it runs about real time or faster on two CPU cores with no GPU, reads Yoruba tone marks directly, and was distilled from MIST-TTS-1.0 on 693 hours of openly licensed speech, with Pocket TTS and its Mimi codec by Kyutai under CC-BY-4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MIST-TTS-Mini-1.0 model card, Olaverse"
+    },
+    {
+     "claim": "The maker Higgs-Multilingual-Eval run averaged 10.4% word errors over seven languages, with Igbo at 18.2% and Kinyarwanda at 15.5%, and the card states both of its tests ignore tone marks and do not measure naturalness.",
+     "source": "B",
+     "information": "2",
+     "source_name": "MIST-TTS-Mini-1.0 model card evaluation tables, maker run"
+    },
+    {
+     "claim": "You can reach one small African edtech or radio app maker who will judge sample audio on its own short scripts before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small African edtech or radio app maker for a human checked MIST-TTS-Mini-1.0 voice install tested on its own scripts.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, hardware, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked funding and new security leader headline pilot with Signalchase Reader to one small outbound agency",
    "why": "KissingTeeth published Signalchase Reader on December 24, 2026, a 400M model fine-tuned from OpenDecider-nano on Ettin-encoder-400m and released under Apache 2.0, with the base under MIT, so you may sell work built on it. It runs on a CPU and takes about 13 ms per story on a gaming GPU, so headlines can stay on a machine the client controls. This is open weights, a subset of open source, not fully open source, because the training data and a rebuild recipe are not published as a rebuildable release. It reads English news headlines for two signals only: money events such as a completed funding round, and new security leaders such as a permanent CISO hire. On the maker Set C test of 45 real 2026 headlines collected after training, it scored 45 of 45 on headlines and 44 of 45 on headline plus first words, ahead of keyword rules at 39. The maker states the limits plainly: AI wrote both the 1,942 synthetic training signals and the test labels, only 13 of the 45 test stories are about security, each story is about 2 points, it is English only, and its confidence is no use for spotting its own mistakes. You sell the two signals only, never general intent data or CRM note reading. Your customer type is one small outbound agency or cybersecurity vendor marketing team that already pays a person or a paid model to scan news for funding rounds and new CISO appointments. Their recurring pain is staff time on every news batch and late outreach when a signal sits unseen. You reach them through LinkedIn, agency directories, and outbound communities you can message directly. You test a price of $750 for one pilot on 500 of the client headlines: the model flags, a human checks every flag, and you score it on 100 client labeled headlines before you quote repeat work.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small outbound agency for a human checked Signalchase Reader funding and new security leader headline pilot on its own headlines.",
