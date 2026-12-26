@@ -446,6 +446,118 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one human checked ConCor-2-0.8B video tagging pilot to one small stock, sports, or product video catalog team",
+   "decision": "Exploit",
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The ConCor team published ConCor-2-0.8B on December 24, 2026. You give the model an image or a video plus a caption, a referring expression, or a list of category names. One forward pass returns object masks on every frame and action time segments, and the model generates no text. The weights and the code in the repository are under Apache 2.0, and the Qwen3.5-0.8B backbone is also Apache 2.0, so you may sell the pilot and keep the fee. This is open weights, a subset of open source, not fully open source, because the card does not show that you can rebuild this checkpoint from released data and code alone. Name the limits in your quote: this checkpoint is step 40,000 of a 50,000 step schedule, it loads with trust_remote_code so you pin and read the repository code first, the examples assume a CUDA GPU, and long tail scores are weak, with LVIS-minival JointF1 28.6 and LV-VIS JointF1 40.9 on the maker table. Your customer type is one small stock video, sports highlight, or product video catalog team that tags objects and actions with timestamps by hand. Their recurring pain is hours of manual tagging on every new clip batch. You reach them through video catalog and sports media communities and Upwork video tagging gigs. You test a price of $750 to $2,000 for one pilot batch of about 50 clips with labels, masks, and action start and end times, on common objects and actions only, and the client checks every label before you get paid.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small stock, sports, or product video catalog team for a ConCor-2-0.8B tagging pilot.",
+   "confidence": "medium, based on the ConCor-2-0.8B model card for license, limits, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one human checked pilot batch of about 50 clips. You keep the fee without a per clip platform bill, because the model runs on hardware you control.",
+    "Social": "You build bridging ties with small video catalog teams that tag clips by hand. You become the person they call when a new clip batch lands.",
+    "Health": "You check model labels at a desk in short passes instead of scrubbing every clip by hand for hours. You keep your evenings for work you choose.",
+    "Moral": "You put open weights anyone can download into a real catalog workflow. You prove a small team can own its tagging tool instead of renting one."
+   },
+   "sourced_from": "ConCor-2-0.8B model card, UWGZQ",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/UWGZQ/ConCor-2-0.8B",
+    "label": "ConCor-2-0.8B model card"
+   },
+   "url": "https://huggingface.co/UWGZQ/ConCor-2-0.8B",
+   "links": [
+    {
+     "label": "ConCor code",
+     "url": "https://github.com/RAIVNLab/ConCor"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small video catalog team pays for a ConCor-2-0.8B tagging pilot after checking labels on its own clips.",
+    "Weak long tail scores, the mid training checkpoint, or the CUDA setup fail the client test, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a client checked sample batch supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small stock, sports, or product video catalog team that tags objects and actions by hand.",
+     "test": "Offer one ConCor-2-0.8B tagging pilot to five small catalog teams and count paid replies, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your sample batch passes a human label check on one client clip set",
+    "One client pays for a pilot batch",
+    "The ConCor team publishes the finished 50,000 step checkpoint"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next clip batch. Quality fails the test: move to Ignore for ConCor-2-0.8B and sell a larger open grounding model the client can run.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ConCor-2-0.8B takes an image or video plus text and returns object masks per frame and action time segments in one forward pass, with no text generation."
+    },
+    {
+     "type": "fact",
+     "text": "The ConCor-2-0.8B weights and code are under Apache 2.0, and the Qwen3.5-0.8B backbone is also Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "This checkpoint is step 40,000 of a 50,000 step schedule, loads with trust_remote_code, and scores LVIS-minival JointF1 28.6 and LV-VIS JointF1 40.9 on the maker table."
+    },
+    {
+     "type": "judgment",
+     "text": "A small video catalog team gains checked labels, masks, and action times without tagging every clip by hand."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small stock, sports, or product video catalog team that tags objects and actions by hand."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small stock, sports, or product video catalog team for a ConCor-2-0.8B tagging pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ConCor-2-0.8B takes an image or video plus text and returns object masks per frame and action time segments in one forward pass, with no text generation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ConCor-2-0.8B model card"
+    },
+    {
+     "claim": "The ConCor-2-0.8B weights and code are under Apache 2.0, and the Qwen3.5-0.8B backbone is also Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ConCor-2-0.8B model card license section"
+    },
+    {
+     "claim": "This checkpoint is step 40,000 of a 50,000 step schedule, loads with trust_remote_code, and scores LVIS-minival JointF1 28.6 and LV-VIS JointF1 40.9 on the maker table.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ConCor-2-0.8B model card summary and results table"
+    },
+    {
+     "claim": "A small video catalog team gains checked labels, masks, and action times without tagging every clip by hand.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    },
+    {
+     "claim": "You can reach one small stock, sports, or product video catalog team that tags objects and actions by hand.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small stock, sports, or product video catalog team for a ConCor-2-0.8B tagging pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the ConCor-2-0.8B model card"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [
