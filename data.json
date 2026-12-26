@@ -447,6 +447,94 @@
  "opportunities": [
   {
    "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked Persian Ezafe correction pilot with Persian-Ezafe-ParsBERT to one diaspora audiobook or language app maker",
+   "why": "Nimruz published Persian-Ezafe-ParsBERT on December 25, a 117.7M parameter Persian BERT token classifier under Apache 2.0 for the weights and the inference code, fine-tuned from the Apache 2.0 HooshvareLab bert-fa-zwnj-base, so you may sell work built on it. The model marks unwritten Ezafe links in Iranian Persian text before a text to speech voice reads the sentence, and it runs on a CPU in about 15.7 ms per sentence in the maker test. This is open weights, a subset of open source, not fully open source, because the training sentences are not published and you cannot rebuild the weights from the card alone. Paired with the Apache 2.0 Negara G2P model, the maker reports 84.39% Ezafe F1 on the external SentenceBench set of 400 gold sentences with no training overlap, and 96.7% accuracy on contrastive minimal pairs where the same words take Ezafe in one frame and drop it in another. The maker also states the limit plainly: rare literary homographs score 60.8%, below larger rival systems, so you sell Ezafe correction only and never general Persian pronunciation. Your customer type is one diaspora Persian audiobook producer, one language learning app maker, or one voice bot maker whose voice mispronounces Ezafe links and who pays a person to fix pronunciation by hand on every title. Their recurring pain is wrong sounding narration that listeners notice at once, plus manual correction time on each new script. You reach them through diaspora publishers and indie app makers you can email, and you prove the pilot on 20 pages of the customer own script against their current pipeline before you quote rollout. You test a price of $750 to $2,500 for one fixed pilot: you wire the Ezafe layer into the client speech front end on a machine the client controls, and a human checks every corrected page before it enters production. You state the limits before you quote: Iranian Persian only, Ezafe links only, and homograph heavy literary text still needs a human ear.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying diaspora audiobook producer, language app maker, or voice bot maker for a human checked Persian Ezafe correction pilot on its own script.",
+   "confidence": "low, based on the Persian-Ezafe-ParsBERT model card for license, size, and maker run scores on an external benchmark, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one fixed pilot. You keep repeat work when each new title needs the same Ezafe pass.",
+    "Social": "You build bridging ties with diaspora Persian publishers and app makers. You become the person who makes their voice sound right.",
+    "Health": "You run one bounded script batch on a CPU you control. You stop at pages a human can check by ear.",
+    "Moral": "You sell Ezafe correction with the homograph limit stated plainly. You defend open weights with honest work."
+   },
+   "sourced_from": "Persian-Ezafe-ParsBERT model card, Nimruz",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Nimruz/Persian-Ezafe-ParsBERT",
+    "label": "Persian-Ezafe-ParsBERT model card"
+   },
+   "url": "https://huggingface.co/Nimruz/Persian-Ezafe-ParsBERT",
+   "hypotheses": [
+    "One diaspora audiobook producer or language app maker pays for a pilot after Ezafe corrections on its own script beat its current voice pipeline.",
+    "The niche is too small to reach, or homograph errors on real scripts eat the gain, and no customer pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a check on the customer own script supports the first hypothesis. Homograph errors or silence from reachable producers supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one diaspora Persian audiobook producer, language app maker, or voice bot maker that fixes Ezafe pronunciation by hand and will share sample pages for a paid test.",
+     "test": "Offer one sample correction and one paid pilot to five diaspora producers or app makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "Your Ezafe corrections match a human check on the customer own Persian script",
+    "One diaspora producer or app maker pays for a Persian-Ezafe-ParsBERT pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next title. The script check fails: move to Ignore until independent scores appear.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Persian-Ezafe-ParsBERT card lists a 117.7M parameter model published December 25, 2026 under Apache 2.0 for weights and inference code, fine-tuned from the Apache 2.0 HooshvareLab bert-fa-zwnj-base, with training sentences not published."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 84.39% Ezafe F1 on the external SentenceBench set of 400 gold sentences with no training overlap when paired with Negara G2P, 96.7% on contrastive minimal pairs, about 15.7 ms per sentence on CPU, and 60.8% on rare literary homographs."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one diaspora Persian audiobook producer, language app maker, or voice bot maker that fixes Ezafe pronunciation by hand and will share sample pages for a paid test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying diaspora audiobook producer, language app maker, or voice bot maker for a human checked Persian Ezafe correction pilot on its own script."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Persian-Ezafe-ParsBERT card lists a 117.7M parameter model published December 25, 2026 under Apache 2.0 for weights and inference code, fine-tuned from the Apache 2.0 HooshvareLab bert-fa-zwnj-base, with training sentences not published.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Persian-Ezafe-ParsBERT model card"
+    },
+    {
+     "claim": "The maker reports 84.39% Ezafe F1 on the external SentenceBench set of 400 gold sentences with no training overlap when paired with Negara G2P, 96.7% on contrastive minimal pairs, about 15.7 ms per sentence on CPU, and 60.8% on rare literary homographs.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Persian-Ezafe-ParsBERT model card"
+    },
+    {
+     "claim": "You can reach one diaspora Persian audiobook producer, language app maker, or voice bot maker that fixes Ezafe pronunciation by hand and will share sample pages for a paid test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying diaspora audiobook producer, language app maker, or voice bot maker for a human checked Persian Ezafe correction pilot on its own script.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Persian-Ezafe-ParsBERT model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "links": [],
    "title": "Train one open HVAC control model for the SMART Buildings competition by January 15 and license your winning code CC-BY for a counted $2,500 tier",
    "decision": "Exploit",
