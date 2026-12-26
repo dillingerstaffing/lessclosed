@@ -446,6 +446,105 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "featured": false,
+   "review": "Not yet reviewed",
+   "decision": "Ensure",
+   "openness": "both",
+   "title": "Comment by January 17 so Japan treats mere open weight release as no high performance AI service",
+   "why": "Japan's Cabinet Office opened comments on December 18, 2026 on a draft plan for AI rules, and online comments close on January 17, 2027 at 11:00 Japan time. The draft says a provider that builds a service on a downloaded open weight model may face the same duties as a closed AI service, depending on the risk. The draft also says Japan should keep studying issues that come from developing and distributing open weight models. You send one short comment, or you send the text below to one Japanese builder who can file it. Your comment asks for one line: publishing or downloading open weights is not by itself providing a covered service, and duties sit on the operator who runs the deployed service. Each comment stays under 400 Japanese characters and names the section, page, and line it answers. One comment text that fits the limit: オープンウェイトモデルの公開やダウンロード自体は、高性能AIサービスの提供ではありません。義務は、実際にサービスを運用し、利用者を管理する事業者に課してください。非営利の公開や流通に新たな義務を課さないでください。 You read and discuss this at osaidefense.org first through the tracker and forum links. You then file on the Cabinet Office page.",
+   "likelihood": "Even chance (about 50%) you complete the Ensure step by January 17, 2027 by filing one short Japanese comment or sending the text to one Japanese builder who files it.",
+   "confidence": "high, based on the Cabinet Office consultation page for the January 17, 2027 closing time and 400 character limit, and on the draft itself for the open weight service passage",
+   "impacts": {
+    "Financial": "You help keep free open releases outside service compliance costs built for large operators. You spend one short comment now instead of legal review on every release later.",
+    "Social": "You build bridging ties with Japanese builders who publish and download open models. You become a voice they can point to when duties get drawn.",
+    "Health": "You send one planned comment from your desk before the deadline. You keep your evenings and skip a rushed scramble in January.",
+    "Moral": "You defend giving open models away without becoming a regulated service by that act alone. You keep faith with people who publish weights for anyone."
+   },
+   "sourced_from": "Cabinet Office of Japan consultation page and working group draft",
+   "evidence": {
+    "primary": true,
+    "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai/seido_wg_2612_draft.pdf",
+    "label": "Cabinet Office working group draft (PDF, in Japanese)"
+   },
+   "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+   "hypotheses": [
+    "Japan keeps duties on the operator who runs a high performance service, and mere open weight release stays outside the regime.",
+    "Japan extends duties toward open weight development and distribution, and small publishers carry service duties for weights anyone can download."
+   ],
+   "diagnostic_evidence": "A final plan naming the service operator as the duty holder supports the first hypothesis. A final plan naming open weight publishers or distributors as duty holders supports the second.",
+   "assumptions": [
+    {
+     "text": "You release, use, or sell work built on open models that someone could download in Japan.",
+     "test": "You name one open model you depend on before you write the comment.",
+     "review_date": "2027-01-17"
+    }
+   ],
+   "indicators": [
+    "The Cabinet Office publishes a summary of consultation comments",
+    "A final plan names duties for open weight development or distribution",
+    "OSAIDefense adds the Japan consultation to its tracker"
+   ],
+   "reroute_if": "The final plan puts duties only on service operators: move to Share and send the text to other builders. Duties land on publishers or distributors: stay Ensure and act through osaidefense.org. The consultation closes with no plan: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Cabinet Office opened comments on December 18, 2026 and online comments close on January 17, 2027 at 11:00 Japan time, under 400 Japanese characters each."
+    },
+    {
+     "type": "fact",
+     "text": "The draft says a provider using a downloaded open weight model may face the same duties as a closed AI service, and flags open weight development and distribution for further study."
+    },
+    {
+     "type": "assumption",
+     "text": "You release, use, or sell work built on open models that someone could download in Japan."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 50%) you complete the Ensure step by January 17, 2027 by filing one short Japanese comment or sending the text to one Japanese builder who files it."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Cabinet Office opened comments on December 18, 2026 and online comments close on January 17, 2027 at 11:00 Japan time, under 400 Japanese characters each.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cabinet Office consultation page"
+    },
+    {
+     "claim": "The draft says a provider using a downloaded open weight model may face the same duties as a closed AI service, and flags open weight development and distribution for further study.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Cabinet Office working group draft"
+    },
+    {
+     "claim": "You release, use, or sell work built on open models that someone could download in Japan.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 50%) you complete the Ensure step by January 17, 2027 by filing one short Japanese comment or sending the text to one Japanese builder who files it.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Cabinet Office consultation page"
+    }
+   ],
+   "scripts": {}
+  },
+  {
    "title": "Sell one supervised Japanese conversation practice pilot with LLM-jp-Live-v1 to one language school or conversation app maker",
    "decision": "Exploit",
    "date": "2026-12-25",
