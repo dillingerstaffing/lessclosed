@@ -40168,6 +40168,182 @@
      "source_name": "analyst judgment based on the model card and untested demand"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one offline English and French autocorrect integration pilot with Type to one indie keyboard or notes app maker",
+   "why": "The OddBitLab Type model card was published on December 24, 2026. It is a 40.7 million parameter model in int8 ONNX files totaling about 50 MB. It scores up to 12 candidate words a host keyboard proposes and only changes a word when the best candidate beats the typed word by a clear margin. The weights carry the Apache 2.0 license, so you may sell work built on them. This is open weights, a subset of open source, not fully open source, because the training sources are listed but no training code or rebuildable corpus is published. No fully open source model on this board does offline English and French autocorrect scoring, and that is the plain reason for this open weights pick. The maker reports simulated held-out messages where mistyped words fixed rose from 75.9 percent to 82.6 percent in English and 65.2 percent to 77.9 percent in French, with almost no rise in correct words changed by mistake. The maker states plainly that real-phone results are unmeasured and this is a first version. Your customer type is one indie keyboard, notes, or messaging app maker serving English or French users. Their recurring pain is that keystroke text is sensitive, so they cannot send it to a cloud corrector, and they cannot match the big platform keyboards alone. You reach them in indie app communities. You test a price of $750 to $2,000 for one pilot: you integrate the ONNX scorer behind the customer candidate generator, you keep the margin rule, and you measure on the customer typo set before any rollout. You sell an integration pilot measured on customer data, and you never sell a standalone corrector or a proven accuracy claim.",
+   "likelihood": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying indie keyboard, notes, or messaging app maker for an offline Type autocorrect integration pilot measured on its own typo set.",
+   "confidence": "low, based on the Type model card for license, size, and simulated scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one integration pilot after the customer checks the scorer on its own typo set. You keep repeat work when the maker tunes the margin rule for new languages or layouts.",
+    "Social": "You build bridging ties with indie app makers who ship offline typing tools. You become the person who adds private autocorrect without a cloud round trip.",
+    "Health": "You integrate one small ONNX scorer at a desk pace you set. You keep live user keystrokes out of your pilot data.",
+    "Moral": "You name the simulated evidence and the unmeasured real-phone results plainly before you quote. You defend open weights by selling measured privacy, not accuracy claims."
+   },
+   "sourced_from": "OddBitLab Type model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/OddBitLab/type",
+    "label": "Type model card"
+   },
+   "url": "https://huggingface.co/OddBitLab/type",
+   "hypotheses": [
+    "One indie app maker pays for a pilot after the scorer improves fixes on its own typo set without changing correct words more often.",
+    "The simulated gains vanish on real typing, or no indie maker trusts a first version enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a measured run on customer typo data supports the first hypothesis. Flat results on real typing, or no paid reply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie keyboard, notes, or messaging app maker serving English or French users that wants offline autocorrect and will share a typo set for a paid pilot.",
+     "test": "Offer one measured pilot to five indie keyboard, notes, or messaging app makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your pilot fixes more mistyped words on the customer typo set without changing correct words more often",
+    "One indie app maker pays for a Type integration pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell tuning on the next layout or language. Your scorer fails on real typing: move to Ignore until real-phone scores land.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Type has 40.7 million parameters in int8 ONNX files totaling about 50 MB, scores up to 12 candidate words from a host keyboard, and carries Apache 2.0 weights for English and French offline typing correction."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports simulated held-out messages where mistyped words fixed rose from 75.9 percent to 82.6 percent in English and 65.2 percent to 77.9 percent in French, states real-phone results are unmeasured, and states this is a first version that needs a host keyboard to propose candidates."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie keyboard, notes, or messaging app maker serving English or French users that wants offline autocorrect and will share a typo set for a paid pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying indie keyboard, notes, or messaging app maker for an offline Type autocorrect integration pilot measured on its own typo set."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Type has 40.7 million parameters in int8 ONNX files totaling about 50 MB, scores up to 12 candidate words from a host keyboard, and carries Apache 2.0 weights for English and French offline typing correction.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Type model card"
+    },
+    {
+     "claim": "The maker reports simulated held-out messages where mistyped words fixed rose from 75.9 percent to 82.6 percent in English and 65.2 percent to 77.9 percent in French, states real-phone results are unmeasured, and states this is a first version that needs a host keyboard to propose candidates.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Type model card"
+    },
+    {
+     "claim": "You can reach one indie keyboard, notes, or messaging app maker serving English or French users that wants offline autocorrect and will share a typo set for a paid pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 35%) you complete the Exploit step this quarter by landing one paying indie keyboard, notes, or messaging app maker for an offline Type autocorrect integration pilot measured on its own typo set.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one offline Indian-language voice install with VANI-1 to one small IVR, course, or app maker paying per character today",
+   "why": "The VANI-1 model card was published on December 25, 2026. It packages Zyphra ZONOS3-Mini, a 0.8B sparse mixture model with about 100M active parameters per token, in GGUF files totaling about 1.1 GB. It covers 11 Indian languages natively, clones voices, and serves an OpenAI-compatible API. The weights carry the Apache 2.0 license and the runtime code carries MIT, so you may sell installs built on them, and you keep the optional GPL-3.0 phonemizer optional or disclose it. This is open weights, a subset of open source, not fully open source, because no training data or rebuild recipe is published. It runs on one consumer GPU or on CPU, unlike larger voice models that need a rented datacenter card, and that is the plain reason for this open weights pick. The maker reports 5.33 seconds of audio in about 0.5 seconds on an RTX 5060 Ti and roughly 5 to 6 seconds per sentence on CPU. The maker states plainly that its comparison against the closed rival used 55 sentences, one voice, and best-of-4 sampling against single-shot, with human blind votes pending, so you sell no benchmark claim. Your customer type is one small Indian IVR, course, or app maker now paying per character for a hosted voice, which the card lists at 2 rupees per 1,000 characters for the closed rival. Their recurring pain is a voice bill that grows with every call and lesson. You reach them through Indian indie app and course communities. You test a price of $600 to $1,800 for one install: you install on hardware the customer owns, you clone only voices the customer has rights to, and the customer human-checks a sample set in its languages before you quote volume. You sell the install and the language check, and you never sell new training or benchmark superiority.",
+   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill.",
+   "confidence": "low, based on the VANI-1 model card for license, size, speed, and rival price, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $600 to $1,800 for one install after the customer human-checks voices in its languages. You keep repeat work when the customer adds languages or call flows.",
+    "Social": "You build bridging ties with small Indian app and course makers who need local-language voices. You become the person who removes their per-character voice bill.",
+    "Health": "You install one small model on customer hardware at a desk pace you set. You keep live call traffic out of your sample checks.",
+    "Moral": "You name the repackaged base, the small self-run comparison, and the optional GPL-3.0 phonemizer plainly before you quote. You defend open weights by selling a checked install, not a benchmark."
+   },
+   "sourced_from": "VANI-1 model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/parthpandeyhumanist/vani-1",
+    "label": "VANI-1 model card"
+   },
+   "url": "https://huggingface.co/parthpandeyhumanist/vani-1",
+   "hypotheses": [
+    "One small maker pays for an install after human checks pass in its languages and the per-character bill it replaces is real.",
+    "Voice quality fails human checks in the customer languages, or no maker trusts a repackaged checkpoint enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid install after passed human checks supports the first hypothesis. Failed language checks, or no paid reply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Indian IVR, course, or app maker now paying per character for a hosted voice in one of the 11 Indian languages, and it will human-check a sample set before paying for an install.",
+     "test": "Offer one checked sample set and one paid install to five small Indian IVR, course, or app makers and count paid installs, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your sample voices pass human checks in the customer languages",
+    "One small maker pays for a VANI-1 install"
+   ],
+   "reroute_if": "Your install wins and one customer pays: stay Exploit and sell the next language or call flow. Your voices fail human checks: move to Ignore until independent scores land.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "VANI-1 packages Zyphra ZONOS3-Mini, a 0.8B sparse mixture model with about 100M active parameters per token, as Apache 2.0 weights with GGUF files totaling about 1.1 GB, 11 Indian languages native, voice cloning, and an OpenAI-compatible API."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 5.33 seconds of audio in about 0.5 seconds on an RTX 5060 Ti and roughly 5 to 6 seconds per sentence on CPU, states its comparison against the closed rival used 55 sentences and best-of-4 sampling with human blind votes pending, and lists that rival at 2 rupees per 1,000 characters."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Indian IVR, course, or app maker now paying per character for a hosted voice in one of the 11 Indian languages, and it will human-check a sample set before paying for an install."
+    },
+    {
+     "type": "judgment",
+     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "VANI-1 packages Zyphra ZONOS3-Mini, a 0.8B sparse mixture model with about 100M active parameters per token, as Apache 2.0 weights with GGUF files totaling about 1.1 GB, 11 Indian languages native, voice cloning, and an OpenAI-compatible API.",
+     "source": "B",
+     "information": "2",
+     "source_name": "VANI-1 model card"
+    },
+    {
+     "claim": "The maker reports 5.33 seconds of audio in about 0.5 seconds on an RTX 5060 Ti and roughly 5 to 6 seconds per sentence on CPU, states its comparison against the closed rival used 55 sentences and best-of-4 sampling with human blind votes pending, and lists that rival at 2 rupees per 1,000 characters.",
+     "source": "B",
+     "information": "3",
+     "source_name": "VANI-1 model card"
+    },
+    {
+     "claim": "You can reach one small Indian IVR, course, or app maker now paying per character for a hosted voice in one of the 11 Indian languages, and it will human-check a sample set before paying for an install.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card and untested demand"
+    }
+   ]
   }
  ],
  "capital_definitions": {
