@@ -446,6 +446,220 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one supervised Japanese conversation practice pilot with LLM-jp-Live-v1 to one language school or conversation app maker",
+   "decision": "Exploit",
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "The LLM-jp team published LLM-jp-Live-v1 on December 25, 2026, a Japanese full duplex voice model that listens and speaks every 80 milliseconds, so it can backchannel, stop when interrupted, and resume after silence in one model. The trained parts in the repository, about 0.96 billion parameters, are under Apache 2.0, with attribution owed for a Depth Transformer further trained from Kyutai Moshi weights under CC BY 4.0. The frozen base LLM, the Whisper large-v3 encoder, and the Mimi codec are not in the repository and arrive under their own terms, so you check each term before you quote. This is open weights, a subset of open source, not fully open source, because the full training path is not shown as rebuildable from released data alone. Name the limits in your quote: the maker calls it a prototype, spoken questions score below typed ones with proper nouns and numbers weakest, text llm-jp-eval averages 0.442 against 0.519 for its base, timing can fail both ways, and one fictional voice is the only voice. Sell practice, never bookings, payments, or advice. Your customer type is one Japanese language school, tutoring service, or conversation app maker whose learners need natural timing, interruption, and backchannels that turn based bots cannot give. You reach them through language school and tutoring communities and direct outreach. You test a price of $2,000 to $5,000 for one supervised pilot with a human teacher reviewing transcripts, and the client pays only if learners hold longer conversations than with their current tool.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying language school or conversation app maker for a supervised LLM-jp-Live-v1 practice pilot.",
+   "confidence": "medium, based on the LLM-jp-Live-v1 model card for license, limits, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $2,000 to $5,000 for one supervised conversation practice pilot. You keep the fee without a per minute voice platform bill, because the model runs on hardware you control.",
+    "Social": "You build bridging ties with Japanese language schools and conversation app makers. You become the person they call when voice timing matters.",
+    "Health": "You review practice transcripts at a desk in short passes instead of staffing every practice call yourself. You keep your evenings for work you choose.",
+    "Moral": "You put open weights anyone can download into a real language practice workflow. You prove a small school can own its voice tool instead of renting one."
+   },
+   "sourced_from": "LLM-jp-Live-v1 model card, LLM-jp",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/llm-jp/llm-jp-live-v1",
+    "label": "LLM-jp-Live-v1 model card"
+   },
+   "url": "https://huggingface.co/llm-jp/llm-jp-live-v1",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One language school or conversation app maker pays for a supervised LLM-jp-Live-v1 practice pilot after learners hold longer conversations.",
+    "Prototype errors, the single fixed voice, or weak numbers and proper nouns fail the client test, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a supervised learner test supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Japanese language school, tutoring service, or conversation app maker that wants natural voice timing for learners.",
+     "test": "Offer one supervised practice pilot to five language schools or app makers and count paid replies, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Learners hold longer conversations than with the current tool in one supervised test",
+    "One client pays for a pilot",
+    "The LLM-jp team publishes a stronger checkpoint or a voice choice"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the next class cohort. Quality fails the test: move to Ignore for LLM-jp-Live-v1 and sell a turn based open voice pipeline the client can run.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The LLM-jp team published LLM-jp-Live-v1 on December 25, 2026, a Japanese full duplex voice model that listens and speaks every 80 milliseconds and handles backchannels and interruptions in one model."
+    },
+    {
+     "type": "fact",
+     "text": "The trained parts in the repository are about 0.96 billion parameters under Apache 2.0, with attribution owed for a Depth Transformer further trained from Kyutai Moshi weights under CC BY 4.0, and the base LLM, Whisper large-v3 encoder, and Mimi codec download separately under their own terms."
+    },
+    {
+     "type": "fact",
+     "text": "The maker calls it a prototype: spoken questions score below typed ones, proper nouns and numbers are weakest, text llm-jp-eval averages 0.442 against 0.519 for its base, and one fictional voice is the only voice."
+    },
+    {
+     "type": "judgment",
+     "text": "One language school or conversation app maker pays for a supervised LLM-jp-Live-v1 practice pilot after learners hold longer conversations."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Japanese language school, tutoring service, or conversation app maker that wants natural voice timing for learners."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying language school or conversation app maker for a supervised LLM-jp-Live-v1 practice pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The LLM-jp team published LLM-jp-Live-v1 on December 25, 2026, a Japanese full duplex voice model that listens and speaks every 80 milliseconds and handles backchannels and interruptions in one model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LLM-jp-Live-v1 model card"
+    },
+    {
+     "claim": "The trained parts in the repository are about 0.96 billion parameters under Apache 2.0, with attribution owed for a Depth Transformer further trained from Kyutai Moshi weights under CC BY 4.0, and the base LLM, Whisper large-v3 encoder, and Mimi codec download separately under their own terms.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LLM-jp-Live-v1 model card"
+    },
+    {
+     "claim": "The maker calls it a prototype: spoken questions score below typed ones, proper nouns and numbers are weakest, text llm-jp-eval averages 0.442 against 0.519 for its base, and one fictional voice is the only voice.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LLM-jp-Live-v1 model card"
+    },
+    {
+     "claim": "One language school or conversation app maker pays for a supervised LLM-jp-Live-v1 practice pilot after learners hold longer conversations.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    },
+    {
+     "claim": "You can reach one Japanese language school, tutoring service, or conversation app maker that wants natural voice timing for learners.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying language school or conversation app maker for a supervised LLM-jp-Live-v1 practice pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    }
+   ]
+  },
+  {
+   "title": "Sell one private code and document search pilot with inf-retriever-v1-1.5b-pro to one small software firm that cannot send its codebase out",
+   "decision": "Exploit",
+   "date": "2026-12-25",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Infly published inf-retriever-v1-1.5b-pro on December 25, 2026, a 1.5 billion parameter dense retrieval model built on Qwen2.5-1.5B-Instruct under Apache 2.0, so you may sell work built on it. It returns 1536 dimension embeddings for code, documents, and tables in Chinese and English, with inputs up to 32,768 tokens. The maker reports 77.18 average NDCG at 10 on MTEB Code v1, below Qwen3-Embedding-4B at 80.07, at a smaller size that fits one modest GPU. This is open weights, a subset of open source, not fully open source, because the training data mixture is not shown as released. Name the limits in your quote: loading needs trust_remote_code and a pinned transformers 4.51.0, so you read and pin the repository code before it touches a client machine, and the headline score is maker reported. Your customer type is one small software firm or agency whose private codebase or client documents cannot go to a hosted embedding API and whose current search misses the right code. You reach them through local software shops, agencies, and Upwork search gigs. You test a price of $1,500 to $4,000 for one private pilot that indexes their corpus on their machine and scores it against queries they already know, side by side with their current search, and they pay only if it finds more of the right passages.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software firm for a private inf-retriever-v1-1.5b-pro search pilot.",
+   "confidence": "medium, based on the inf-retriever-v1-1.5b-pro model card for license, size, and maker scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $4,000 for one private search pilot on the client corpus. You keep the fee without a per query platform bill, because the model runs on hardware the client controls.",
+    "Social": "You build bridging ties with small software firms that guard private codebases. You become the person they call when search quality matters.",
+    "Health": "You score search results at a desk in short passes instead of hunting through code by hand for hours. You keep your evenings for work you choose.",
+    "Moral": "You put open weights anyone can download into a real private search workflow. You prove a small firm can own its search tool instead of renting one."
+   },
+   "sourced_from": "inf-retriever-v1-1.5b-pro model card, Infly",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/infly/inf-retriever-v1-1.5b-pro",
+    "label": "inf-retriever-v1-1.5b-pro model card"
+   },
+   "url": "https://huggingface.co/infly/inf-retriever-v1-1.5b-pro",
+   "links": [],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One small software firm pays for a private inf-retriever-v1-1.5b-pro pilot after it beats current search on its own queries.",
+    "The custom code audit, the pinned library version, or a same size rival matching it on the client corpus ends the sale, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a client query test supports the first hypothesis. Pilot rejections or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small software firm that cannot send its codebase or client documents to a hosted embedding API.",
+     "test": "Offer one private search pilot to five small software firms and count paid replies, not compliments.",
+     "review_date": "2027-01-25"
+    }
+   ],
+   "indicators": [
+    "Your pilot beats current search on one client query set",
+    "One client pays for a pilot",
+    "Infly publishes the training data or a code free loading path"
+   ],
+   "reroute_if": "A client pays: stay Exploit and sell the support month. Quality or the code audit fails: move to Ignore for inf-retriever-v1-1.5b-pro and sell a larger open embedding model the client can run.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Infly published inf-retriever-v1-1.5b-pro on December 25, 2026, a 1.5 billion parameter dense retrieval model built on Qwen2.5-1.5B-Instruct under Apache 2.0, with 1536 dimension embeddings and inputs up to 32,768 tokens."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 77.18 average NDCG at 10 on MTEB Code v1, below Qwen3-Embedding-4B at 80.07 and Qwen3-Embedding-8B at 80.69."
+    },
+    {
+     "type": "fact",
+     "text": "Loading the model needs trust_remote_code and a pinned transformers 4.51.0."
+    },
+    {
+     "type": "judgment",
+     "text": "One small software firm pays for a private inf-retriever-v1-1.5b-pro pilot after it beats current search on its own queries."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small software firm that cannot send its codebase or client documents to a hosted embedding API."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software firm for a private inf-retriever-v1-1.5b-pro search pilot."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Infly published inf-retriever-v1-1.5b-pro on December 25, 2026, a 1.5 billion parameter dense retrieval model built on Qwen2.5-1.5B-Instruct under Apache 2.0, with 1536 dimension embeddings and inputs up to 32,768 tokens.",
+     "source": "A",
+     "information": "1",
+     "source_name": "inf-retriever-v1-1.5b-pro model card"
+    },
+    {
+     "claim": "The maker reports 77.18 average NDCG at 10 on MTEB Code v1, below Qwen3-Embedding-4B at 80.07 and Qwen3-Embedding-8B at 80.69.",
+     "source": "A",
+     "information": "1",
+     "source_name": "inf-retriever-v1-1.5b-pro model card"
+    },
+    {
+     "claim": "Loading the model needs trust_remote_code and a pinned transformers 4.51.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "inf-retriever-v1-1.5b-pro model card"
+    },
+    {
+     "claim": "One small software firm pays for a private inf-retriever-v1-1.5b-pro pilot after it beats current search on its own queries.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    },
+    {
+     "claim": "You can reach one small software firm that cannot send its codebase or client documents to a hosted embedding API.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small software firm for a private inf-retriever-v1-1.5b-pro search pilot.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    }
+   ]
+  },
+  {
    "title": "Sell one human checked ConCor-2-0.8B video tagging pilot to one small stock, sports, or product video catalog team",
    "decision": "Exploit",
    "date": "2026-12-25",
