@@ -454,6 +454,104 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked funding and new security leader headline pilot with Signalchase Reader to one small outbound agency",
+   "why": "KissingTeeth published Signalchase Reader on December 24, 2026, a 400M model fine-tuned from OpenDecider-nano on Ettin-encoder-400m and released under Apache 2.0, with the base under MIT, so you may sell work built on it. It runs on a CPU and takes about 13 ms per story on a gaming GPU, so headlines can stay on a machine the client controls. This is open weights, a subset of open source, not fully open source, because the training data and a rebuild recipe are not published as a rebuildable release. It reads English news headlines for two signals only: money events such as a completed funding round, and new security leaders such as a permanent CISO hire. On the maker Set C test of 45 real 2026 headlines collected after training, it scored 45 of 45 on headlines and 44 of 45 on headline plus first words, ahead of keyword rules at 39. The maker states the limits plainly: AI wrote both the 1,942 synthetic training signals and the test labels, only 13 of the 45 test stories are about security, each story is about 2 points, it is English only, and its confidence is no use for spotting its own mistakes. You sell the two signals only, never general intent data or CRM note reading. Your customer type is one small outbound agency or cybersecurity vendor marketing team that already pays a person or a paid model to scan news for funding rounds and new CISO appointments. Their recurring pain is staff time on every news batch and late outreach when a signal sits unseen. You reach them through LinkedIn, agency directories, and outbound communities you can message directly. You test a price of $750 for one pilot on 500 of the client headlines: the model flags, a human checks every flag, and you score it on 100 client labeled headlines before you quote repeat work.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small outbound agency for a human checked Signalchase Reader funding and new security leader headline pilot on its own headlines.",
+   "confidence": "low, based on the Signalchase Reader model card for license, size, and the 45 story maker test, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 for one headline pilot. You keep repeat work when each new news batch needs the same two signal pass.",
+    "Social": "You build bridging ties with small outbound agencies and security vendor marketers. You become the person who clears their funding and CISO headline queue locally.",
+    "Health": "You run one bounded headline batch on a machine the client controls. You stop at flags a human can check.",
+    "Moral": "You sell two named signals with the small AI labeled test stated plainly. You defend open weights with honest work."
+   },
+   "sourced_from": "Signalchase Reader model card, KissingTeeth",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/KissingTeeth/signalchase-reader",
+    "label": "Signalchase Reader model card"
+   },
+   "url": "https://huggingface.co/KissingTeeth/signalchase-reader",
+   "hypotheses": [
+    "One small outbound agency pays for a pilot after Signalchase Reader flags on its own headlines beat keyword rules with human checked flags.",
+    "The 45 story AI labeled test does not hold on a real client feed, or the agency already gets these signals cheaply, and no customer pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a shadow run on the client own headlines supports the first hypothesis. Accuracy loss on client labeled headlines or silence from reachable agencies supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small outbound agency that scans news for funding rounds and new security leaders by hand and will share 500 headlines for a paid shadow test.",
+     "test": "Offer one shadow run and one paid pilot to five outbound agencies or security vendor marketing teams and count paid pilots, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "Signalchase Reader flags match a human check on the client own English headlines",
+    "One small outbound agency pays for a Signalchase Reader headline pilot"
+   ],
+   "reroute_if": "Client labeled accuracy holds and a second agency pays: stay Exploit and raise the pilot price. Accuracy falls on real feeds: move to Ignore and stop selling the two signal claim.",
+   "claims": [
+    {
+     "text": "Signalchase Reader is a 400M model released December 24, 2026 under Apache 2.0, fine-tuned from OpenDecider-nano on an MIT base.",
+     "type": "fact"
+    },
+    {
+     "text": "On the maker Set C test of 45 real 2026 headlines, it scored 45 of 45 on headlines and 44 of 45 on headline plus first words.",
+     "type": "fact"
+    },
+    {
+     "text": "AI wrote both the training signals and the test labels, only 13 test stories are about security, and the model covers two English headline signals only.",
+     "type": "fact"
+    },
+    {
+     "text": "You can reach one small outbound agency that scans news for funding rounds and new security leaders by hand and will share 500 headlines for a paid shadow test.",
+     "type": "assumption"
+    },
+    {
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small outbound agency for a human checked Signalchase Reader funding and new security leader headline pilot on its own headlines.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Signalchase Reader is a 400M model released December 24, 2026 under Apache 2.0, fine-tuned from OpenDecider-nano on an MIT base.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Signalchase Reader model card"
+    },
+    {
+     "claim": "On the maker Set C test of 45 real 2026 headlines, it scored 45 of 45 on headlines and 44 of 45 on headline plus first words.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Signalchase Reader model card, maker reported test"
+    },
+    {
+     "claim": "AI wrote both the training signals and the test labels, only 13 test stories are about security, and the model covers two English headline signals only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Signalchase Reader model card limits section"
+    },
+    {
+     "claim": "You can reach one small outbound agency that scans news for funding rounds and new security leaders by hand and will share 500 headlines for a paid shadow test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small outbound agency for a human checked Signalchase Reader funding and new security leader headline pilot on its own headlines.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked Chinese and English promo and safety triage pilot with SiftJev-4B to one cross border seller or community operator",
    "why": "hellokaton published SiftJev-4B on December 25, 2026, a bilingual Chinese and English decision model built on Qwen3.5-4B and released as GGUF weights under Apache 2.0, subject to the upstream Qwen3.5-4B terms, so you may sell work built on it. The Q4_K_M file is 2.55 GiB, needs about 3.7 GB of RAM, and runs locally through llama.cpp, Ollama, or LM Studio with no post leaving the client machine. This is open weights, a subset of open source, not fully open source, because the training data and a rebuild recipe are not published. On the maker locked blind promo, ad, and safety guard suite of 150 items, the Q4_K_M build scored 92.00%, ahead of the 84.67% base model score on the same suite. The maker states the limits plainly: text only, training context of 1,024 tokens, weak engagement prediction, and a real chronological business slice where the Q4_K_M build scored 74.0%, so you sell promo and safety triage only and never engagement prediction or general moderation. Your customer type is one small cross border seller or community operator handling Chinese and English posts, who pays staff to sort promo, ad, and safety items by hand and will not send those posts to a hosted model. Their recurring pain is queue time on every batch plus promo and unsafe posts sitting visible while staff catch up. You reach them through seller communities, Discord servers, and Shopify app makers you can message directly. You test a price of $750 to $1,500 for one shadow pilot on 1,000 of the customer own posts: the model sorts, a human confirms every verdict, and you score it against the customer current queue before you quote rollout.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying cross border seller or community operator for a human checked SiftJev-4B promo and safety triage pilot on its own posts.",
@@ -8883,7 +8981,7 @@
     }
    ],
    "scripts": {
-    "Your Missouri lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. Missouri SB 614 and HB 539 can treat publishing open weights as deployment with frontier reporting and audit duties. Please exempt open source and open weight releases, so people who give models away for anyone to inspect are not regulated like closed frontier labs. Thank you."
+    "Your Missouri lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. Missouri SB 226, SB 614, and HB 539 can treat publishing open weights as deployment with frontier reporting and audit duties. Please exempt open source and open weight releases, so people who give models away for anyone to inspect are not regulated like closed frontier labs. Thank you."
    },
    "featured": false,
    "title": "Ask Missouri lawmakers to exempt open weight releases from SB 614 and HB 539 before the 2027 session",
@@ -8891,9 +8989,9 @@
    "openness": "both",
    "question_type": "warning",
    "review": "Not yet reviewed",
-   "why": "Missouri HB 539, introduced December 14, 2026, creates the Transparency in Frontier Artificial Intelligence Act, and SB 614 was introduced December 21, 2026 for the 2027 session. The template follows the California and New York frontier laws, and the deploy definition covers making a model available to a third party for use, modification, or copying, so publishing open weights can count as deployment with transparency and audit duties attached. No open source or open weights exemption appears in the bill summaries. You act through OSAIDefense and ask Missouri lawmakers to exempt open weight releases before the 2027 session takes the bills up. OSAIDefense lists both bills on its Missouri tracker page and has not hand-reviewed Missouri yet, so you read the tracker there first.",
+   "why": "Missouri HB 539, introduced December 14, 2026, creates the Transparency in Frontier Artificial Intelligence Act, and SB 614 was introduced December 21, 2026 for the 2027 session. The template follows the California and New York frontier laws, and the deploy definition covers making a model available to a third party for use, modification, or copying, so publishing open weights can count as deployment with transparency and audit duties attached. Missouri SB 226, prefiled December 1, 2026, adds a third frontier bill, the Frontier Artificial Intelligence Transparency and Safety Act, with framework, transparency report, incident reporting, and audit duties for large frontier developers from January 1, 2028, and it applies to a developer that makes a frontier model available to persons in Missouri. Its summary states no open weight carve out and no deploy definition, though a court order under it may not require deletion or disclosure of model weights. No open source or open weights exemption appears in the bill summaries. You act through OSAIDefense and ask Missouri lawmakers to exempt open weight releases before the 2027 session takes the bills up. OSAIDefense lists both bills on its Missouri tracker page and has not hand-reviewed Missouri yet, so you read the tracker there first.",
    "likelihood": "Likely (about 70%) you complete the Ensure step this month by contacting Missouri lawmakers through the OSAIDefense tracker.",
-   "confidence": "medium, based on the HB 539 bill page and the OSAIDefense Missouri tracker listing",
+   "confidence": "medium, based on the HB 539 bill page, the Missouri Senate SB 226 page, and the OSAIDefense Missouri tracker listing",
    "impacts": {
     "Financial": "You help keep open weight releases outside audit and reporting costs built for frontier labs. You spend one short message now instead of legal costs later.",
     "Social": "You build bonding ties with builders who publish weights for anyone. You join the voices Missouri lawmakers hear before the 2027 session.",
@@ -8920,6 +9018,7 @@
     }
    ],
    "indicators": [
+    "SB 226 gets a committee hearing",
     "SB 614 or HB 539 gets a committee hearing",
     "An amendment exempts open weight releases",
     "OSAIDefense hand-reviews the Missouri bills"
@@ -8933,6 +9032,10 @@
     {
      "type": "fact",
      "text": "Missouri SB 614 was introduced December 21, 2026 and is listed on the OSAIDefense Missouri tracker page."
+    },
+    {
+     "text": "Missouri SB 226 was prefiled December 1, 2026 and applies frontier duties to a developer that makes a frontier model available to persons in Missouri, with no open weight carve out in its summary.",
+     "type": "fact"
     },
     {
      "type": "fact",
@@ -8959,6 +9062,12 @@
      "source": "B",
      "information": "2",
      "source_name": "OSAIDefense Missouri tracker feed"
+    },
+    {
+     "claim": "Missouri SB 226 was prefiled December 1, 2026 and applies frontier duties to a developer that makes a frontier model available to persons in Missouri, with no open weight carve out in its summary.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Missouri Senate SB 226 bill page"
     },
     {
      "claim": "No open source or open weights exemption appears in the SB 614 and HB 539 bill summaries.",
