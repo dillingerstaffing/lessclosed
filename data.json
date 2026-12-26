@@ -454,6 +454,94 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one offline fixed command pilot with Minico M1.1, thinking off, to one indie app maker under the $10 million revenue cap",
+   "why": "Minico M1.1 was published on December 25, 2026. It is a 350M parameter model built on LiquidAI LFM2.5-350M, with GGUF, MLX, and ONNX builds and a browser demo that runs on your own GPU with WebGPU, so user text can stay on the user device. It ships under the LFM Open License v1.0, and that license allows commercial use only while you and your client stay under $10 million in annual revenue, so you check the client against that cap in writing before you quote and you never sell this install to a client over the cap. This is open weights, a subset of open source, not fully open source, because the full training data and rebuild recipe are not released. You run it with thinking off only: the maker reports 31 of 31 tool calls fully right and 8 of 8 correct no-tool answers with thinking off, on small test sets also used during development, and warns that thinking on can end without an answer, facts are often wrong, English only was tested, and tool calls can mis-trigger. Your customer type is one indie browser extension, notes app, or voice command app maker under the revenue cap who pays per API call today or cannot send user text to a server. Their recurring pain is per call API cost and privacy exposure for simple fixed commands. You reach them through indie developer communities and direct outreach to small extension makers, and you prove the pilot on the client own fixed command list before you claim anything wider. You test a price of $1,000 to $2,500 for one fixed pilot: you wire one named command set to run offline in the browser or app, thinking off, and a human checks every command on the client list before it ships. You state the limits before you quote: one fixed English command set only, no general chat, no advice, and no facts the client cannot check.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie app maker under the $10 million revenue cap for one offline fixed command pilot with Minico M1.1, thinking off, checked on the client own command list.",
+   "confidence": "low, based on the Minico M1.1 model card and its LFM Open License v1.0 text for size, builds, license cap, and maker run scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 to $2,500 for one fixed command pilot. You keep repeat work when the checked commands stay right.",
+    "Social": "You build bridging ties with indie app makers. You become the person who keeps user text on the device.",
+    "Health": "You run one small model on hardware you control. You stop at a command list you can check by hand.",
+    "Moral": "You sell checked offline commands with the revenue cap stated plainly. You defend open weights with honest work."
+   },
+   "sourced_from": "Minico M1.1 model card and license, Mincofficial",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Mincofficial/Minico-M1.1",
+    "label": "Minico M1.1 model card"
+   },
+   "url": "https://huggingface.co/Mincofficial/Minico-M1.1",
+   "hypotheses": [
+    "One indie app maker under the revenue cap pays for a pilot after checked fixed commands on its own list beat per call API cost.",
+    "The fixed commands mis-trigger on real user phrasing, fixing eats the savings, and no maker trusts the pilot enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a check on the client own fixed command list supports the first hypothesis. Mis-triggered commands or heavy fixing on real phrasing supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie browser extension, notes app, or voice command app maker under the $10 million revenue cap that pays per API call today and will share its fixed command list for a paid test.",
+     "test": "Offer one command list check and one paid pilot to five indie app makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "Your checked commands fire right on the client own fixed command list with thinking off",
+    "One indie app maker under the revenue cap pays for a Minico M1.1 pilot"
+   ],
+   "reroute_if": "Your pilot wins and one maker pays: stay Exploit and sell the next install. The command check fails: move to Ignore until independent scores appear.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Minico M1.1 card lists a 350M parameter model built on LiquidAI LFM2.5-350M with GGUF, MLX, and ONNX builds and a WebGPU browser demo, released under the LFM Open License v1.0."
+    },
+    {
+     "type": "fact",
+     "text": "The LFM Open License v1.0 text sets the commercial use threshold at $10 million in annual revenue, and the maker reports 31 of 31 tool calls fully right with thinking off on small test sets also used during development."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie browser extension, notes app, or voice command app maker under the $10 million revenue cap that pays per API call today and will share its fixed command list for a paid test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie app maker under the $10 million revenue cap for one offline fixed command pilot with Minico M1.1, thinking off, checked on the client own command list."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Minico M1.1 card lists a 350M parameter model built on LiquidAI LFM2.5-350M with GGUF, MLX, and ONNX builds and a WebGPU browser demo, released under the LFM Open License v1.0.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Minico M1.1 model card"
+    },
+    {
+     "claim": "The LFM Open License v1.0 text sets the commercial use threshold at $10 million in annual revenue, and the maker reports 31 of 31 tool calls fully right with thinking off on small test sets also used during development.",
+     "source": "B",
+     "information": "3",
+     "source_name": "LFM Open License v1.0 text and Minico M1.1 model card"
+    },
+    {
+     "claim": "You can reach one indie browser extension, notes app, or voice command app maker under the $10 million revenue cap that pays per API call today and will share its fixed command list for a paid test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying indie app maker under the $10 million revenue cap for one offline fixed command pilot with Minico M1.1, thinking off, checked on the client own command list.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Minico M1.1 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked offline invoice and table reading install with Indra Tiny to one small contractor or accounting firm, clean printed pages only",
    "why": "Datalab published Indra Tiny on December 15, six ONNX models with 975 KB of weights between them, under Apache 2.0 for the tiny weights and the indra-ocr code, so you may sell work built on the tiny variant. The set finds and reads printed Latin script text lines, fixes rotation and skew, labels 10 layout block kinds, sets reading order, and rebuilds ruled tables as HTML. It runs on a CPU with ONNX Runtime 1.19 or later, with no PyTorch and no GPU, and Datalab reports about 200 to 250 ms per page on an Apple Silicon laptop, so client pages never leave the client machine. This is open weights, a subset of open source, not fully open source, because the training data is not released and you cannot rebuild the weights from the card alone. Datalab reports an English score of 66.22 on its own held out OmniParseBench run of 2,937 pages, and states plainly that most of the gap over small text line engines is layout and tables, with a text score of 0.398, a table score of 0.716, and a layout score of 0.893, so you sell a human checked first pass and never the benchmark. Your customer type is one small contractor, one accounting firm, or one indie scanner app maker that retypes printed invoices, forms, or bid tables. Their recurring pain is manual retyping, per page cloud OCR fees, and client pages leaving their building on every batch. You reach them through local firms and indie app makers you can email or meet, and you prove the install on 50 to 100 of the customer own clean printed pages before you quote rollout. You test a price of $750 to $2,500 for one fixed pilot: you install the offline reader on the client machine or in the client web app, and a human checks every table before it enters their records. You state the limits before you quote: clean printed Latin script pages only, no handwriting, no math, no non-Latin scripts, no badly degraded scans, and no deeply nested borderless tables. You pin the Apache 2.0 tiny weights by name, because the default Indra OCR models carry their own separate license and swapping them in breaks the claim you sold.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small contractor, accounting firm, or indie scanner app maker for a human checked offline invoice and table reading install on its own clean printed pages.",
@@ -3756,7 +3844,7 @@
    "decision": "Exploit",
    "openness": "open source",
    "title": "Train two tiny offline crop models for one ESP32 and enter FarmEdge for a share of the $1,000 prize pool",
-   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total does not count this prize until the official page confirms the split and date. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project, and you publish those weights and recipe only after submissions close, because shared code during the challenge must go to all participants through the platform. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation.",
+   "why": "Zindi lists the FarmEdge TinyML Challenge with a $1,000 cash prize pool, open to all, solo or in a team of up to four. You train two tiny offline models on the supplied crop data, one naming a maize or cowpea growth stage from a photo and one predicting yield from sensor readings, and both run together in one classic ESP32 firmware project. The rules require open source languages, tools, and packages only, pretrained models only when openly available to everyone, and the supplied CC BY 4.0 data only, with no AutoML and no paid services. Listings of the challenge report a $400 Overall Best prize, a $300 Best African prize, and a $300 Best Undergraduate prize, with submissions closing March 1, 2027, so you confirm the split and date on the official page before you build. The money total does not count this prize until the official page confirms the split and date. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable tiny model work in a separate open project, and you publish those weights and recipe only after submissions close, because shared code during the challenge must go to all participants through the platform. You submit at most three Markdown transcripts, and the top five entries advance to a physical ESP32 evaluation. The open source tag on this card describes the models you train and release yourself, not a model Zindi has already released.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning one FarmEdge prize with one submitted ESP32 firmware project.",
    "confidence": "medium, based on the official Zindi challenge rules for entry, tools, data, and code assignment, with the prize split and closing date reported by secondary listings",
    "impacts": {
@@ -3963,7 +4051,7 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Build one weekly use tool on gpt-oss through Lightchain by January 30 for a typical $100 to $500 reward",
-   "why": "Lightchain runs Build with Lightchain for anyone with a plan, and everyone taking part must be a member of the Lightchain Discord. Approved builders get an API key with 1,000 LCAI in free credits, and the credits pay only for Lightchain model calls, have no cash value, and cannot be withdrawn. The program may end early if its budget runs out, so you submit as soon as your tool works. The network serves open models such as gpt-oss and Qwen3, open weights, a subset of open source, not fully open source with a complete rebuild path. You build one new tool where a live gpt-oss model does real work for one community you belong to, such as a weekly chat digest for your Discord group. You publish the code on GitHub under the MIT License or a similar permissive license, and you arrange to transfer the repository to the Lightchain DAO GitHub organization, win or lose. You submit your GitHub link, a short demo, fresh install instructions, and a real job ID by January 30, 2027 at 23:59 UTC. Winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project. The tradeoff is plain: the credits and the reward are real, and the repository ends up owned by the DAO, so you build work you are glad to give away. The money total does not count this reward, because the program states no payout form.",
+   "why": "Lightchain runs Build with Lightchain for anyone with a plan, and everyone taking part must be a member of the Lightchain Discord. Approved builders get an API key with 1,000 LCAI in free credits, and the credits pay only for Lightchain model calls, have no cash value, and cannot be withdrawn. The program may end early if its budget runs out, so you submit as soon as your tool works. The program page does not name the models it serves, so you confirm in writing that a named open model such as gpt-oss or Qwen3 is selectable before you build, and you skip the program if no named open model is selectable. Open weights is a subset of open source, not fully open source with a complete rebuild path. You build one new tool where a live gpt-oss model does real work for one community you belong to, such as a weekly chat digest for your Discord group. You publish the code on GitHub under the MIT License or a similar permissive license, and you arrange to transfer the repository to the Lightchain DAO GitHub organization, win or lose. You submit your GitHub link, a short demo, fresh install instructions, and a real job ID by January 30, 2027 at 23:59 UTC. Winning projects share a $5,500 reward pool, and a typical reward is $100 to $500 per winning project. The tradeoff is plain: the credits and the reward are real, and the repository ends up owned by the DAO, so you build work you are glad to give away. The money total does not count this reward, because the program states no payout form.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step by winning a typical $100 to $500 reward with one submitted Build with Lightchain tool by January 30, 2027, because the program team picks the winners and submitting guarantees nothing.",
    "confidence": "medium, based on the Lightchain program guide and program page for credits, deadline, license, and reward terms, with winner odds unstated",
    "impacts": {
@@ -40957,7 +41045,7 @@
    "openness": "open weights",
    "title": "Sell one offline Indian-language voice install with VANI-1 to one small IVR, course, or app maker paying per character today",
    "why": "The VANI-1 model card was published on December 25, 2026. It packages Zyphra ZONOS3-Mini, a 0.8B sparse mixture model with about 100M active parameters per token, in GGUF files totaling about 1.1 GB. It covers 11 Indian languages natively, clones voices, and serves an OpenAI-compatible API. The weights carry the Apache 2.0 license and the runtime code carries MIT, so you may sell installs built on them, and you keep the optional GPL-3.0 phonemizer optional or disclose it. This is open weights, a subset of open source, not fully open source, because no training data or rebuild recipe is published. It runs on one consumer GPU or on CPU, unlike larger voice models that need a rented datacenter card, and that is the plain reason for this open weights pick. The maker reports 5.33 seconds of audio in about 0.5 seconds on an RTX 5060 Ti and roughly 5 to 6 seconds per sentence on CPU. The maker states plainly that its comparison against the closed rival used 55 sentences, one voice, and best-of-4 sampling against single-shot, with human blind votes pending, so you sell no benchmark claim. Your customer type is one small Indian IVR, course, or app maker now paying per character for a hosted voice, which the card lists at 2 rupees per 1,000 characters for the closed rival. Their recurring pain is a voice bill that grows with every call and lesson. You reach them through Indian indie app and course communities. You test a price of $600 to $1,800 for one install: you install on hardware the customer owns, you clone only voices the customer has rights to, and the customer human-checks a sample set in its languages before you quote volume. You sell the install and the language check, and you never sell new training or benchmark superiority.",
-   "likelihood": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill.",
    "confidence": "low, based on the VANI-1 model card for license, size, speed, and rival price, with client demand untested",
    "impacts": {
     "Financial": "You earn $600 to $1,800 for one install after the customer human-checks voices in its languages. You keep repeat work when the customer adds languages or call flows.",
@@ -41004,7 +41092,7 @@
     },
     {
      "type": "judgment",
-     "text": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill."
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill."
     }
    ],
    "grades": [
@@ -41027,7 +41115,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Even chance (about 40%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill.",
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying small Indian IVR, course, or app maker for an offline VANI-1 voice install that replaces a per-character hosted voice bill.",
      "source": "C",
      "information": "3",
      "source_name": "analyst judgment based on the model card and untested demand"
