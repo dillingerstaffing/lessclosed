@@ -454,6 +454,94 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked offline Turkish and English transcript pilot with zipformer-asr-turkish-v2 to one podcast team or small call center",
+   "why": "oayk published zipformer-asr-turkish-v2 on December 24, a 20.7M streaming speech model for Turkish with English words mixed in, under Apache-2.0 for weights and code, so you may sell work built on it. The ONNX int8 build runs in real time on one CPU core at 640 ms latency through sherpa-onnx, so you transcribe on a machine you own and send no call or podcast audio to a cloud service. This is open weights, a subset of open source, not fully open source, because the Turkish and code switched training data is not released and you cannot rebuild the checkpoint from the card alone. The maker reports 6.50 percent word error on FLEURS Turkish and 10.22 percent on LibriSpeech English in the on device setting, and 17 percent lower error than v1 across 12 degraded phone and noise conditions, so you sell checked transcripts and never the benchmark. Your customer type is one Turkish podcast team, one small call center, or one dictation app maker whose audio mixes English words into Turkish. Their recurring pain is cloud transcription fees, call audio leaving their building, and Turkish only models dropping the English words their speakers actually say. You reach them through Turkish podcast and creator communities and direct outreach to small call centers, and you test on the customer own recordings before you quote. You test a price of $750 to $2,000 for one pilot: you install the offline model, you transcribe one bounded batch, a human checks every transcript, and the customer judges the result before it pays for more. You state the limits before you quote: output is lowercase spoken form with no punctuation and numbers as words, so punctuation and number formatting is a separate step you add, clean Turkish only audio belongs on v1, and no public code switch test set exists yet.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Turkish podcast team, small call center, or dictation app maker for a human checked offline transcript pilot on its own recordings.",
+   "confidence": "low, based on the zipformer-asr-turkish-v2 model card for license, size, and maker run scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,000 for one pilot batch. You keep repeat work when transcripts stay clean.",
+    "Social": "You build bridging ties with Turkish podcast and call teams. You become the person who keeps audio private.",
+    "Health": "You run one bounded batch on your own machine. You stop at a batch you can check by hand.",
+    "Moral": "You sell checked transcripts with limits stated plainly. You defend open weights with honest work."
+   },
+   "sourced_from": "zipformer-asr-turkish-v2 model card, oayk",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/oayk/zipformer-asr-turkish-v2",
+    "label": "zipformer-asr-turkish-v2 model card"
+   },
+   "url": "https://huggingface.co/oayk/zipformer-asr-turkish-v2",
+   "hypotheses": [
+    "One podcast team or small call center pays for a pilot after checked transcripts keep the English words its speakers say.",
+    "Spoken form output and unmeasured code switch gains leave too much fixing, and no customer trusts the draft enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a check on the customer own recordings supports the first hypothesis. English words dropped or heavy fixing on real audio supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one Turkish podcast team, small call center, or dictation app maker whose recordings mix English words into Turkish and who will share sample audio for a paid test.",
+     "test": "Offer one sample transcript and one paid pilot to five Turkish podcast teams or small call centers and count paid pilots, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "Your checked transcripts keep English words inside Turkish sentences on the customer own audio",
+    "One Turkish podcast team or small call center pays for a zipformer-asr-turkish-v2 pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next batch. The transcript check fails: move to Ignore until a public code switch test appears.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The zipformer-asr-turkish-v2 card lists a 20.7M Apache-2.0 streaming Turkish and English speech model, ONNX int8 in real time on one CPU core at 640 ms latency, with Turkish training data not released."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 6.50 percent FLEURS Turkish word error and 10.22 percent LibriSpeech English word error on device, 17 percent lower error than v1 across 12 degraded conditions, and spoken form output with no punctuation."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one Turkish podcast team, small call center, or dictation app maker whose recordings mix English words into Turkish and who will share sample audio for a paid test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Turkish podcast team, small call center, or dictation app maker for a human checked offline transcript pilot on its own recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The zipformer-asr-turkish-v2 card lists a 20.7M Apache-2.0 streaming Turkish and English speech model, ONNX int8 in real time on one CPU core at 640 ms latency, with Turkish training data not released.",
+     "source": "B",
+     "information": "2",
+     "source_name": "zipformer-asr-turkish-v2 model card"
+    },
+    {
+     "claim": "The maker reports 6.50 percent FLEURS Turkish word error and 10.22 percent LibriSpeech English word error on device, 17 percent lower error than v1 across 12 degraded conditions, and spoken form output with no punctuation.",
+     "source": "B",
+     "information": "3",
+     "source_name": "zipformer-asr-turkish-v2 model card"
+    },
+    {
+     "claim": "You can reach one Turkish podcast team, small call center, or dictation app maker whose recordings mix English words into Turkish and who will share sample audio for a paid test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Turkish podcast team, small call center, or dictation app maker for a human checked offline transcript pilot on its own recordings.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the zipformer-asr-turkish-v2 model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked feishengmt chapter pilot to one rights holder",
    "why": "hsilvosa published feishengmt v2.6, a 1.79B model that translates Chinese wuxia, xianxia, and web novel chapters into 12 languages on consumer hardware, under Apache-2.0, so you may sell work built on it. The GGUF build is 970 MB to 1.13 GB and the browser build is about 933 MB, so you run it on a machine you own and send no manuscript to a cloud service. This is open weights, a subset of open source, not fully open source, because the card describes training stages but publishes no full data and recipe to rebuild the checkpoint. The maker reports an English holdout COMET score of 78.33 and 98.6 percent on cultivation terms in author run tests, so you sell checked chapters and never the benchmark. Your customer type is one small licensed web novel publisher, or one indie author who holds Chinese to English translation rights and publishes chapters weekly. Their recurring pain is names, sects, honorifics, and cultivation terms drifting across hundreds of chapters while editors fix drafts by hand. You reach them through web novel publisher and author communities and direct outreach to small licensed publishers, and you sell only to a rights holder, never to an unlicensed fan translation site. You test a price of $600 to $1,500 for one pilot: you build a per novel character and sect glossary first, you draft 20 chapters with previous paragraph context, a human editor checks every chapter, and the customer judges the result before it pays for more. You state the limits before you quote: strict idiom accuracy is low, the model is untested outside Chinese web fiction, and human editing stays in the offer.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying rights holder for a human checked feishengmt chapter pilot on its own licensed chapters.",
