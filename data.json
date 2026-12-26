@@ -454,6 +454,94 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked Chinese and English promo and safety triage pilot with SiftJev-4B to one cross border seller or community operator",
+   "why": "hellokaton published SiftJev-4B on December 25, 2026, a bilingual Chinese and English decision model built on Qwen3.5-4B and released as GGUF weights under Apache 2.0, subject to the upstream Qwen3.5-4B terms, so you may sell work built on it. The Q4_K_M file is 2.55 GiB, needs about 3.7 GB of RAM, and runs locally through llama.cpp, Ollama, or LM Studio with no post leaving the client machine. This is open weights, a subset of open source, not fully open source, because the training data and a rebuild recipe are not published. On the maker locked blind promo, ad, and safety guard suite of 150 items, the Q4_K_M build scored 92.00%, ahead of the 84.67% base model score on the same suite. The maker states the limits plainly: text only, training context of 1,024 tokens, weak engagement prediction, and a real chronological business slice where the Q4_K_M build scored 74.0%, so you sell promo and safety triage only and never engagement prediction or general moderation. Your customer type is one small cross border seller or community operator handling Chinese and English posts, who pays staff to sort promo, ad, and safety items by hand and will not send those posts to a hosted model. Their recurring pain is queue time on every batch plus promo and unsafe posts sitting visible while staff catch up. You reach them through seller communities, Discord servers, and Shopify app makers you can message directly. You test a price of $750 to $1,500 for one shadow pilot on 1,000 of the customer own posts: the model sorts, a human confirms every verdict, and you score it against the customer current queue before you quote rollout.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying cross border seller or community operator for a human checked SiftJev-4B promo and safety triage pilot on its own posts.",
+   "confidence": "low, based on the SiftJev-4B model card for license, size, and maker locked blind scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one shadow pilot. You keep repeat work when each new post batch needs the same triage pass.",
+    "Social": "You build bridging ties with cross border sellers and community operators. You become the person who clears their Chinese and English queue locally.",
+    "Health": "You run one bounded post batch on a machine the client controls. You stop at verdicts a human can confirm.",
+    "Moral": "You sell promo and safety triage with the text only and context limits stated plainly. You defend open weights with honest work."
+   },
+   "sourced_from": "SiftJev-4B model card, hellokaton",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/hellokaton/SiftJev-4B-GGUF",
+    "label": "SiftJev-4B model card"
+   },
+   "url": "https://huggingface.co/hellokaton/SiftJev-4B-GGUF",
+   "hypotheses": [
+    "One cross border seller or community operator pays for a pilot after SiftJev-4B triage on its own posts beats hand sorting on time with human confirmed verdicts.",
+    "The niche is too small to reach, or real post accuracy falls below the maker suite, and no customer pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a shadow run on the customer own posts supports the first hypothesis. Accuracy loss on real posts or silence from reachable sellers supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one cross border seller or community operator that sorts Chinese and English promo and safety posts by hand and will share 1,000 posts for a paid shadow test.",
+     "test": "Offer one shadow run and one paid pilot to five cross border sellers or community operators and count paid pilots, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "SiftJev-4B verdicts match a human check on the customer own Chinese and English posts",
+    "One cross border seller or community operator pays for a SiftJev-4B triage pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next batch. The shadow run fails on real posts: move to Ignore until independent scores appear.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The SiftJev-4B card lists weights published December 25, 2026 under Apache 2.0 subject to upstream Qwen3.5-4B terms, a 2.55 GiB Q4_K_M file needing about 3.7 GB of RAM, local llama.cpp, Ollama, or LM Studio serving, and no published training data or rebuild recipe."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 92.00% for the Q4_K_M build on a locked blind promo, ad, and safety guard suite of 150 items, text only operation, 1,024 token training context, weak engagement prediction, and 74.0% on a 100 item real chronological business slice."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one cross border seller or community operator that sorts Chinese and English promo and safety posts by hand and will share 1,000 posts for a paid shadow test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying cross border seller or community operator for a human checked SiftJev-4B promo and safety triage pilot on its own posts."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The SiftJev-4B card lists weights published December 25, 2026 under Apache 2.0 subject to upstream Qwen3.5-4B terms, a 2.55 GiB Q4_K_M file needing about 3.7 GB of RAM, local llama.cpp, Ollama, or LM Studio serving, and no published training data or rebuild recipe.",
+     "source": "B",
+     "information": "2",
+     "source_name": "SiftJev-4B model card"
+    },
+    {
+     "claim": "The maker reports 92.00% for the Q4_K_M build on a locked blind promo, ad, and safety guard suite of 150 items, text only operation, 1,024 token training context, weak engagement prediction, and 74.0% on a 100 item real chronological business slice.",
+     "source": "B",
+     "information": "3",
+     "source_name": "SiftJev-4B model card"
+    },
+    {
+     "claim": "You can reach one cross border seller or community operator that sorts Chinese and English promo and safety posts by hand and will share 1,000 posts for a paid shadow test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying cross border seller or community operator for a human checked SiftJev-4B promo and safety triage pilot on its own posts.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the SiftJev-4B model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked Persian Ezafe correction pilot with Persian-Ezafe-ParsBERT to one diaspora audiobook or language app maker",
    "why": "Nimruz published Persian-Ezafe-ParsBERT on December 25, a 117.7M parameter Persian BERT token classifier under Apache 2.0 for the weights and the inference code, fine-tuned from the Apache 2.0 HooshvareLab bert-fa-zwnj-base, so you may sell work built on it. The model marks unwritten Ezafe links in Iranian Persian text before a text to speech voice reads the sentence, and it runs on a CPU in about 15.7 ms per sentence in the maker test. This is open weights, a subset of open source, not fully open source, because the training sentences are not published and you cannot rebuild the weights from the card alone. Paired with the Apache 2.0 Negara G2P model, the maker reports 84.39% Ezafe F1 on the external SentenceBench set of 400 gold sentences with no training overlap, and 96.7% accuracy on contrastive minimal pairs where the same words take Ezafe in one frame and drop it in another. The maker also states the limit plainly: rare literary homographs score 60.8%, below larger rival systems, so you sell Ezafe correction only and never general Persian pronunciation. Your customer type is one diaspora Persian audiobook producer, one language learning app maker, or one voice bot maker whose voice mispronounces Ezafe links and who pays a person to fix pronunciation by hand on every title. Their recurring pain is wrong sounding narration that listeners notice at once, plus manual correction time on each new script. You reach them through diaspora publishers and indie app makers you can email, and you prove the pilot on 20 pages of the customer own script against their current pipeline before you quote rollout. You test a price of $750 to $2,500 for one fixed pilot: you wire the Ezafe layer into the client speech front end on a machine the client controls, and a human checks every corrected page before it enters production. You state the limits before you quote: Iranian Persian only, Ezafe links only, and homograph heavy literary text still needs a human ear.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying diaspora audiobook producer, language app maker, or voice bot maker for a human checked Persian Ezafe correction pilot on its own script.",
