@@ -489,6 +489,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "build-a-robot-safety-risk-model-with-open-source-tools-by-january-31-for-a-5-000-first-prize-from-amd-and-zindi":"build-a-robot-safety-risk-model-with-open-source-tools-by-february-14-for-a-5-000-first-prize-from-amd-and-zindi",
  "train-two-tiny-offline-crop-models-for-one-esp32-by-march-1-and-enter-farmedge-for-the-400-overall-prize":"train-two-tiny-offline-crop-models-for-one-esp32-and-enter-farmedge-for-a-share-of-the-1-000-prize-pool",
  "send-a-two-to-five-person-earth-system-team-to-jena-by-january-26-to-fine-tune-the-open-source-weathergenerator-model":"send-a-two-to-five-person-earth-system-team-to-jena-while-places-remain-to-fine-tune-the-open-source-weathergenerator-model",
  "send-a-two-to-five-person-earth-system-team-to-jena-this-week-while-places-remain-to-fine-tune-the-open-source-weathergenerator-model":"send-a-two-to-five-person-earth-system-team-to-jena-while-places-remain-to-fine-tune-the-open-source-weathergenerator-model",

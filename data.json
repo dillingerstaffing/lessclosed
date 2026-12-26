@@ -25078,8 +25078,13 @@
   },
   {
    "date": "2026-12-17",
-   "links": [],
-   "title": "Build a robot safety risk model with open source tools by January 31 for a $5,000 first prize from AMD and Zindi",
+   "links": [
+    {
+     "label": "Read the AMD staff date confirmation",
+     "url": "https://devcommunity.amd.com/t/amd-global-physical-ai-behavioral-safety-challenge/1509"
+    }
+   ],
+   "title": "Build a robot safety risk model with open source tools by February 14 for a $5,000 first prize from AMD and Zindi",
    "decision": "Exploit",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
@@ -25087,9 +25092,9 @@
     "kind": "cash",
     "amount_usd": 2000
    },
-   "why": "AMD and Zindi run a challenge where you predict contact risk from simulated robot sensor data. The prize pool is $10,000 cash: $5,000 for first place, $3,000 for second, and $2,000 for third. The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone. Prize eligibility also requires the free ROCm Certified Associate certification, AMD hardware or software such as ROCm in your solution, and registration on Zindi. AMD lists Phase One through February 14, 2027, and the same page says Phase 1 submissions close January 31, 2027, so you submit by January 31 to be safe. Winners assign copyright in the winning solution code to Zindi, so you keep your reusable safety work in a separate open project. Eligible participants can also apply for $100 in AMD Developer Cloud credits, which is credits, not cash. You build on one fully open pretrained model, and you publish your weights and recipe in the separate open project. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by January 31.",
-   "confidence": "high, based on the AMD challenge page for prizes, dates, and eligibility and the Zindi rules for open source tools and copyright assignment",
+   "why": "AMD and Zindi run a challenge where you predict contact risk from simulated robot sensor data. The prize pool is $10,000 cash: $5,000 for first place, $3,000 for second, and $2,000 for third, and only those three teams get paid. The rules require open source languages, tools, and packages only, and pretrained models must be openly available to everyone. Prize eligibility also requires the free ROCm Certified Associate certification, AMD hardware or software such as ROCm in your solution, and registration on Zindi. Phase One closes February 14, 2027. AMD staff confirmed that date in the AMD Developer Community thread and said AMD will ask the Zindi team to correct the January 31 date that still appears on the challenge pages. Winners assign copyright in the winning solution code to Zindi, and the rules do not require an open release of the winning model, so you keep your reusable safety work in a separate open project. Eligible participants can also apply for $100 in AMD Developer Cloud credits, which is credits, not cash. You build on one fully open pretrained model, and you publish your weights and recipe in the separate open project. The money total counts the $2,000 third prize tier, not the $5,000 first prize ceiling.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by February 14.",
+   "confidence": "high, based on the AMD challenge page for prizes and eligibility, the AMD Developer Community thread for the February 14 closing date, and the Zindi rules for open source tools and copyright assignment",
    "impacts": {
     "Financial": "AMD and Zindi pay you $2,000 at the counted tier, and $5,000 cash if your robot safety model takes first place. You keep the ROCm certification and a safety demo you show small robot builders.",
     "Social": "You join a worldwide field of robot safety builders on Zindi. You build a bridging tie to teams working on physical AI with open tools.",
@@ -25113,13 +25118,13 @@
     {
      "text": "You can train a small risk model on simulated sensor data with open source tools.",
      "test": "You file one baseline submission before you commit more time.",
-     "review_date": "2027-01-31"
+     "review_date": "2027-02-14"
     }
    ],
    "indicators": [
     "Your public leaderboard rank",
-    "Zindi confirms the Phase One closing date",
-    "You finish the ROCm Certified Associate certification"
+    "You finish the ROCm Certified Associate certification",
+    "Zindi corrects the January 31 date on its page"
    ],
    "reroute_if": "You reach the top 40: stay Exploit and build the Phase Two closed-loop entry. Your score stalls far below the top 40: move to Share and publish your open approach for other builders. The rules drop the open source tool requirement: move to Ignore and keep your safety work in your own open project.",
    "claims": [
@@ -25133,7 +25138,7 @@
     },
     {
      "type": "fact",
-     "text": "AMD lists Phase One through February 14, 2027 and also says Phase 1 submissions close January 31, 2027."
+     "text": "Phase One closes February 14, 2027, as AMD staff confirmed in the AMD Developer Community thread."
     },
     {
      "type": "fact",
@@ -25145,7 +25150,7 @@
     },
     {
      "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by January 31."
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by February 14."
     }
    ],
    "grades": [
@@ -25162,10 +25167,10 @@
      "source_name": "Zindi challenge rules"
     },
     {
-     "claim": "AMD lists Phase One through February 14, 2027 and also says Phase 1 submissions close January 31, 2027.",
+     "claim": "Phase One closes February 14, 2027, as AMD staff confirmed in the AMD Developer Community thread.",
      "source": "A",
-     "information": "2",
-     "source_name": "AMD challenge page"
+     "information": "1",
+     "source_name": "AMD Developer Community thread"
     },
     {
      "claim": "Winners assign copyright in the winning solution code to Zindi.",
@@ -25180,7 +25185,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by January 31.",
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,000 third prize tier with one submitted model by February 14.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the AMD challenge page"
