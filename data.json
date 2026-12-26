@@ -447,6 +447,117 @@
  "opportunities": [
   {
    "date": "2026-12-26",
+   "links": [],
+   "title": "Train one open HVAC control model for the SMART Buildings competition by January 15 and license your winning code CC-BY for a counted $2,500 tier",
+   "decision": "Exploit",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open source",
+   "money": {
+    "kind": "cash",
+    "amount_usd": 2500
+   },
+   "why": "The University of Washington sponsors the SMART Buildings competition on Kaggle. You train one HVAC control policy that keeps unseen buildings comfortable while it cuts energy cost and carbon emissions. The organizers score your policy on 6 unseen buildings across 5 unseen weather stations, and lower loss wins. The main leaderboard pays $25,000 in cash by the January 15, 2027 deadline in the rules: $5,750 for first place, $3,750 for second, $3,000 for third, and $2,500 each for fourth through eighth. A separate final paper track pays its own prizes, and this card does not count that track. If you win, you license your winning submission and the source code that generated it under CC-BY 4.0, and the rules state that this license does not limit commercial use of the code or the model. You also deliver training code, inference code, and a description of the computing setup, so other builders can reproduce your result. The competition data stays under CC-BY-NC-SA 4.0 for noncommercial and academic use only, so you never redistribute that data and you never claim a commercial right in it. You build a policy you can license yourself, and you avoid pretrained models whose license blocks the CC-BY grant. The rules put the entry and team merger dates on the competition timeline page, so you check that page before you start and you enter early. Entering is not winning: only eight leaderboard places pay. The money total counts the $2,500 lowest leaderboard tier, not the $40,000 total prize pool.",
+   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,500 leaderboard tier with one submitted HVAC control model by January 15.",
+   "confidence": "high, based on the official Kaggle competition rules for the sponsor, prizes, deadline, data license, and winner license, and on the competition overview for the scoring setup",
+   "impacts": {
+    "Financial": "The University of Washington pays you $2,500 at the counted tier, and $5,750 cash if your control model takes first place. You keep a reusable building controls skill you can sell to small building operators after the competition.",
+    "Social": "You join a field of building controls and reinforcement learning builders on Kaggle. You build a bridging tie to the University of Washington and NeurIPS competition community.",
+    "Health": "You train and test in simulation, so you learn building control without rooftop work or live equipment risk. You finish in bounded sittings before one clear deadline.",
+    "Moral": "You publish a winning model and its training code under CC-BY, so anyone can inspect and reuse your work. You state the noncommercial data limit plainly, so your open claim stays honest."
+   },
+   "sourced_from": "Official Kaggle competition rules and overview, University of Washington SMART Buildings competition",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/rules",
+    "label": "SMART Buildings competition rules"
+   },
+   "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+   "question_type": "estimative",
+   "hypotheses": [
+    "Your control policy generalizes to the unseen buildings and weather stations well enough to reach the eight paid leaderboard places.",
+    "Other teams generalize better, and you keep the reusable controls skill and code without a prize."
+   ],
+   "diagnostic_evidence": "A public leaderboard rank inside the top eight supports the first hypothesis. A rank far below eighth after steady submissions supports the second.",
+   "assumptions": [
+    {
+     "text": "You can train a small HVAC control policy in the competition simulator with tools you can license under CC-BY.",
+     "test": "You file one baseline submission before you commit more time.",
+     "review_date": "2027-01-15"
+    }
+   ],
+   "indicators": [
+    "Your public leaderboard rank",
+    "The competition timeline page entry and team merger dates",
+    "Your policy score on held-out building and weather pairs"
+   ],
+   "reroute_if": "You reach the top eight: stay Exploit and polish the final submission and paper. Your score stalls far below eighth: move to Share and publish your open approach for other builders. The rules drop the CC-BY winner license: move to Ignore and keep your controls work in your own open project.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The University of Washington sponsors the SMART Buildings competition, and the main leaderboard pays $25,000 with $2,500 each for fourth through eighth place by January 15, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "A winner licenses the winning submission and its source code under CC-BY 4.0, and that license does not limit commercial use of the code or model."
+    },
+    {
+     "type": "fact",
+     "text": "The competition data is CC-BY-NC-SA 4.0 for noncommercial and academic use only."
+    },
+    {
+     "type": "fact",
+     "text": "The organizers score a policy on 6 unseen buildings across 5 unseen weather stations, and lower loss wins."
+    },
+    {
+     "type": "assumption",
+     "text": "You can train a small HVAC control policy in the competition simulator with tools you can license under CC-BY."
+    },
+    {
+     "type": "judgment",
+     "text": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,500 leaderboard tier with one submitted HVAC control model by January 15."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The University of Washington sponsors the SMART Buildings competition, and the main leaderboard pays $25,000 with $2,500 each for fourth through eighth place by January 15, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Official Kaggle competition rules"
+    },
+    {
+     "claim": "A winner licenses the winning submission and its source code under CC-BY 4.0, and that license does not limit commercial use of the code or model.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Official Kaggle competition rules"
+    },
+    {
+     "claim": "The competition data is CC-BY-NC-SA 4.0 for noncommercial and academic use only.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Official Kaggle competition rules"
+    },
+    {
+     "claim": "The organizers score a policy on 6 unseen buildings across 5 unseen weather stations, and lower loss wins.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Competition overview"
+    },
+    {
+     "claim": "You can train a small HVAC control policy in the competition simulator with tools you can license under CC-BY.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning the counted $2,500 leaderboard tier with one submitted HVAC control model by January 15.",
+     "source": "B",
+     "information": "3",
+     "source_name": "analyst judgment based on the competition rules"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
    "links": [],
