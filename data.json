@@ -454,6 +454,94 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one human checked offline invoice and table reading install with Indra Tiny to one small contractor or accounting firm, clean printed pages only",
+   "why": "Datalab published Indra Tiny on December 15, six ONNX models with 975 KB of weights between them, under Apache 2.0 for the tiny weights and the indra-ocr code, so you may sell work built on the tiny variant. The set finds and reads printed Latin script text lines, fixes rotation and skew, labels 10 layout block kinds, sets reading order, and rebuilds ruled tables as HTML. It runs on a CPU with ONNX Runtime 1.19 or later, with no PyTorch and no GPU, and Datalab reports about 200 to 250 ms per page on an Apple Silicon laptop, so client pages never leave the client machine. This is open weights, a subset of open source, not fully open source, because the training data is not released and you cannot rebuild the weights from the card alone. Datalab reports an English score of 66.22 on its own held out OmniParseBench run of 2,937 pages, and states plainly that most of the gap over small text line engines is layout and tables, with a text score of 0.398, a table score of 0.716, and a layout score of 0.893, so you sell a human checked first pass and never the benchmark. Your customer type is one small contractor, one accounting firm, or one indie scanner app maker that retypes printed invoices, forms, or bid tables. Their recurring pain is manual retyping, per page cloud OCR fees, and client pages leaving their building on every batch. You reach them through local firms and indie app makers you can email or meet, and you prove the install on 50 to 100 of the customer own clean printed pages before you quote rollout. You test a price of $750 to $2,500 for one fixed pilot: you install the offline reader on the client machine or in the client web app, and a human checks every table before it enters their records. You state the limits before you quote: clean printed Latin script pages only, no handwriting, no math, no non-Latin scripts, no badly degraded scans, and no deeply nested borderless tables. You pin the Apache 2.0 tiny weights by name, because the default Indra OCR models carry their own separate license and swapping them in breaks the claim you sold.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small contractor, accounting firm, or indie scanner app maker for a human checked offline invoice and table reading install on its own clean printed pages.",
+   "confidence": "low, based on the Indra Tiny model card and Datalab launch post for license, size, and maker run scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $2,500 for one fixed pilot install. You keep repeat work when checked tables stay clean.",
+    "Social": "You build bridging ties with local contractors and accounting firms. You become the person who keeps client pages on site.",
+    "Health": "You run one bounded page batch on a CPU you control. You stop at a batch you can check by hand.",
+    "Moral": "You sell checked table reading with limits stated plainly. You defend open weights with honest work."
+   },
+   "sourced_from": "Indra Tiny model card and launch post, Datalab",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/datalab-to/indra-tiny",
+    "label": "Indra Tiny model card"
+   },
+   "url": "https://huggingface.co/datalab-to/indra-tiny",
+   "hypotheses": [
+    "One small contractor or accounting firm pays for a pilot after checked tables on its own clean printed pages beat retyping by hand.",
+    "The text score is too weak on real invoices, fixing eats the savings, and no customer trusts the draft enough to pay you."
+   ],
+   "diagnostic_evidence": "A paid pilot after a check on the customer own clean printed pages supports the first hypothesis. Misread amounts or heavy table fixing on real pages supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small contractor, accounting firm, or indie scanner app maker that retypes printed invoice tables by hand and will share clean sample pages for a paid test.",
+     "test": "Offer one sample read and one paid pilot to five small contractors or accounting firms and count paid pilots, not compliments.",
+     "review_date": "2027-01-26"
+    }
+   ],
+   "indicators": [
+    "Your checked tables match the amounts on the customer own clean printed invoices",
+    "One small contractor or accounting firm pays for an Indra Tiny install pilot"
+   ],
+   "reroute_if": "Your pilot wins and one customer pays: stay Exploit and sell the next install. The table check fails: move to Ignore until independent scores appear.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Indra Tiny card lists six ONNX models with 975 KB of weights under Apache 2.0 for the tiny weights and code, running on CPU with ONNX Runtime 1.19 or later, with the default Indra OCR models under their own license."
+    },
+    {
+     "type": "fact",
+     "text": "Datalab reports an English score of 66.22 on 2,937 held out OmniParseBench pages, with text 0.398, tables 0.716, and layout 0.893, and limits the tiny set to printed Latin script pages."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small contractor, accounting firm, or indie scanner app maker that retypes printed invoice tables by hand and will share clean sample pages for a paid test."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small contractor, accounting firm, or indie scanner app maker for a human checked offline invoice and table reading install on its own clean printed pages."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Indra Tiny card lists six ONNX models with 975 KB of weights under Apache 2.0 for the tiny weights and code, running on CPU with ONNX Runtime 1.19 or later, with the default Indra OCR models under their own license.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Indra Tiny model card"
+    },
+    {
+     "claim": "Datalab reports an English score of 66.22 on 2,937 held out OmniParseBench pages, with text 0.398, tables 0.716, and layout 0.893, and limits the tiny set to printed Latin script pages.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Indra Tiny model card and Datalab launch post"
+    },
+    {
+     "claim": "You can reach one small contractor, accounting firm, or indie scanner app maker that retypes printed invoice tables by hand and will share clean sample pages for a paid test.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small contractor, accounting firm, or indie scanner app maker for a human checked offline invoice and table reading install on its own clean printed pages.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the Indra Tiny model card"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked offline Turkish and English transcript pilot with zipformer-asr-turkish-v2 to one podcast team or small call center",
    "why": "oayk published zipformer-asr-turkish-v2 on December 24, a 20.7M streaming speech model for Turkish with English words mixed in, under Apache-2.0 for weights and code, so you may sell work built on it. The ONNX int8 build runs in real time on one CPU core at 640 ms latency through sherpa-onnx, so you transcribe on a machine you own and send no call or podcast audio to a cloud service. This is open weights, a subset of open source, not fully open source, because the Turkish and code switched training data is not released and you cannot rebuild the checkpoint from the card alone. The maker reports 6.50 percent word error on FLEURS Turkish and 10.22 percent on LibriSpeech English in the on device setting, and 17 percent lower error than v1 across 12 degraded phone and noise conditions, so you sell checked transcripts and never the benchmark. Your customer type is one Turkish podcast team, one small call center, or one dictation app maker whose audio mixes English words into Turkish. Their recurring pain is cloud transcription fees, call audio leaving their building, and Turkish only models dropping the English words their speakers actually say. You reach them through Turkish podcast and creator communities and direct outreach to small call centers, and you test on the customer own recordings before you quote. You test a price of $750 to $2,000 for one pilot: you install the offline model, you transcribe one bounded batch, a human checks every transcript, and the customer judges the result before it pays for more. You state the limits before you quote: output is lowercase spoken form with no punctuation and numbers as words, so punctuation and number formatting is a separate step you add, clean Turkish only audio belongs on v1, and no public code switch test set exists yet.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying Turkish podcast team, small call center, or dictation app maker for a human checked offline transcript pilot on its own recordings.",
