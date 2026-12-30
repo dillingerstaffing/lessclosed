@@ -3931,105 +3931,6 @@
    "decision": "Exploit",
    "openness": "open weights",
    "question_type": "estimative",
-   "title": "Register by December 30 to post-train Qwen3.5-4B in the AI4S challenge for a 1,000 yuan track prize",
-   "why": "The From Atoms to Galaxies AI4S Scientific Agent Post-Training Challenge runs registration through December 30, 2026, and every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit. You post-train the designated base model Qwen3.5-4B, an Apache 2.0 open weights model, with SFT, reinforcement learning, distillation, or data synthesis allowed, in one of five tracks: NMR structure inference, Lean 4 theorem proving, bridge design, celestial spectrum classification, or paper retrieval. Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, and the money totals do not count this yuan prize, because applying is not winning. Teams run 1 to 5 members with no restriction on school, nationality, or residence, the online competition runs to January 15, 2027, and winners are announced January 25, 2027. This is open weights, a subset of open source, not fully open source, because Qwen publishes weights under Apache 2.0 without the training data and recipe to rebuild the base. The narrow pairing is the reason for this pick: one small open base, provided compute and data, and a scored science task you can finish in three weeks.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning third place or better in one AI4S track with a scored Qwen3.5-4B post-training entry by January 15.",
-   "confidence": "medium, based on the PyTRIO challenge page schedule, awards table, and eligibility answers",
-   "impacts": {
-    "Financial": "You keep 100 yuan in training credit and a month of WorkBuddy credits if your team registers. You earn 1,000 yuan if your entry takes third place in its track.",
-    "Social": "You build bridging ties with researchers and builders who post-train small open models in public. You meet teammates across fields while the leaderboard runs.",
-    "Health": "You work one bounded track with provided data and compute at a pace you set. You skip buying hardware and leave the rest of your week intact.",
-    "Moral": "You show a small open weights model doing real science work under its own name. You defend open models by entering, scoring, and publishing what you learn."
-   },
-   "sourced_from": "AI4S Scientific Agent Post-Training Challenge page, PyTRIO",
-   "evidence": {
-    "primary": true,
-    "url": "https://pytrio.com/blog/ai4s-scientific-agent-challenge-en/",
-    "label": "AI4S challenge page"
-   },
-   "url": "https://science.tencent.com/dayanAI4S/activity/4ifvqt",
-   "hypotheses": [
-    "One small team registers by December 30 and submits a scored entry that beats the track baseline.",
-    "The five science tracks need subject depth a solo builder cannot reach in three weeks."
-   ],
-   "diagnostic_evidence": "A submitted entry above the official baseline supports the first hypothesis. Entries stalling on track tools and scoring support the second.",
-   "assumptions": [
-    {
-     "text": "A solo builder or small team can register by December 30 and finish one scored track entry by January 15 with the provided data and compute.",
-     "test": "Register, pick the track with sample problems you can score locally first, and check the leaderboard baseline before training.",
-     "review_date": "2027-01-15"
-    }
-   ],
-   "indicators": [
-    "Registration confirmation arrives with SDK and compute quota",
-    "Your first leaderboard score beats the official track baseline",
-    "The challenge page changes prizes, dates, or the designated base model"
-   ],
-   "reroute_if": "Your entry beats the baseline: stay Exploit and push for a track prize. Registration or scoring blocks a real entry: move to Ignore and keep the post-training method only.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Registration runs through December 30, 2026, every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit, and teams run 1 to 5 members with no restriction on school, nationality, or residence."
-    },
-    {
-     "type": "fact",
-     "text": "Teams post-train the designated base model Qwen3.5-4B in one of five tracks, with SFT, reinforcement learning, distillation, or data synthesis allowed, and the online competition runs to January 15, 2027."
-    },
-    {
-     "type": "fact",
-     "text": "Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, with winners announced January 25, 2027."
-    },
-    {
-     "type": "assumption",
-     "text": "A solo builder or small team can register by December 30 and finish one scored track entry by January 15 with the provided data and compute."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning third place or better in one AI4S track with a scored Qwen3.5-4B post-training entry by January 15."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Registration runs through December 30, 2026, every registered team receives one month of WorkBuddy Standard with 4,000 credits plus 100 yuan in PyTRIO training credit, and teams run 1 to 5 members with no restriction on school, nationality, or residence.",
-     "source": "B",
-     "information": "2",
-     "source_name": "PyTRIO challenge page schedule, awards, and eligibility sections"
-    },
-    {
-     "claim": "Teams post-train the designated base model Qwen3.5-4B in one of five tracks, with SFT, reinforcement learning, distillation, or data synthesis allowed, and the online competition runs to January 15, 2027.",
-     "source": "B",
-     "information": "2",
-     "source_name": "PyTRIO challenge page task and track sections"
-    },
-    {
-     "claim": "Track prizes pay 3,000 yuan for first, 2,000 yuan for second, and 1,000 yuan for third in each track, with winners announced January 25, 2027.",
-     "source": "B",
-     "information": "2",
-     "source_name": "PyTRIO challenge page awards and schedule sections"
-    },
-    {
-     "claim": "A solo builder or small team can register by December 30 and finish one scored track entry by January 15 with the provided data and compute.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning third place or better in one AI4S track with a scored Qwen3.5-4B post-training entry by January 15.",
-     "source": "F",
-     "information": "6",
-     "source_name": "analyst judgment from the cited challenge page and dates"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "links": [],
-   "scripts": {},
-   "featured": false,
-   "decision": "Exploit",
-   "openness": "open weights",
-   "question_type": "estimative",
    "title": "Sell one human checked pack of 25 draft props with TRELLIS.2 Turbo to one indie game studio",
    "why": "Voyager published TRELLIS.2 Turbo weights under MIT, turning one product or prop photo into a textured 3D GLB, with a 5.3 GB int8 ComfyUI file and about 18 GB peak VRAM with all models resident, so a 24 GB card is the practical floor. The maker reports up to 4.55 times faster than stock TRELLIS.2 in ComfyUI at 1024 on an H100, and that speed needs the Voyager fast export node, because weights alone in stock ComfyUI give no per asset speedup. You sell one pack of 25 cleaned GLB drafts, around $300, to one indie game studio or 3D print shop that needs draft props from reference photos. You set scale, you inspect every invented back side, and you flag broken thin parts and text before delivery, because the card states single objects only and thin structures can break. Two license catches stay plain: the required DINOv3 image encoder is not in the download and sits under Meta DINOv3 License, not MIT, and that license grants royalty free use with no noncommercial clause, so paid delivery of your checked GLB drafts is permitted when you accept its terms, keep the encoder itself out of the delivery, and avoid its banned military and weapons uses, and you use the Voyager fast export path, which the maker says uses no NVIDIA noncommercial code. This is open weights, a subset of open source, not fully open source, because no training data or recipe to rebuild it is published. The narrow pairing is the reason for this pick: MIT weights on a card you own, sold as selection and cleanup a studio can judge in minutes.",
    "likelihood": "Unlikely (about 30%) you complete the Exploit step by landing one paying indie studio for a TRELLIS.2 Turbo draft prop pack this quarter.",
@@ -37022,14 +36923,14 @@
    "date": "2026-12-23",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open weights",
-   "why": "TinyASR turns speech into text on the device itself, with punctuation, capitalization, and word timestamps. Each language pack is about 30 to 38 MiB and loads in about 46 MB of RAM, and the packs cover 75 languages on a phone, a desktop, or in a browser. The maker publishes float32 checkpoints, training and fine-tuning recipes, and the training corpus name, and licenses the library and the models under GPL-3.0-or-later, so you call TinyASR open weights, a subset of open source, not fully open source: the maker names YODAS v3 as the primary training corpus, and the exact full training mix is not released, so you cannot rebuild it exactly. You release your app source if you distribute an app with it, as the GPL requires. In maker benchmarks English word error is 7.8 percent on FLEURS and 13.5 percent on Common Voice, so a human still checks names and numbers. You sell one offline setup to a journalist, podcaster, or small creator team who now pays per minute for cloud transcription or cannot send recordings out, at $300 to $800 for installation and configuration on machines the client already owns. You reach buyers by direct local outreach to professional offices and creator communities, with no enterprise sales cycle for one office.",
+   "why": "TinyASR turns speech into text on the device itself, with punctuation, capitalization, and word timestamps. Each language pack is about 30 to 38 MiB and takes about 100 MiB of RAM, and the packs cover 75 languages on a phone, a desktop, or in a browser. The maker publishes float32 checkpoints, training and fine-tuning recipes, and the training corpus name, and licenses the library, the quantized models, and the float32 checkpoints under Apache 2.0, checked December 30, 2026, so you call TinyASR open weights, a subset of open source, not fully open source: the maker names YODAS v3 as the primary training corpus, and the exact full training mix is not released, so you cannot rebuild it exactly. You keep the Apache 2.0 notices and the YODAS v3 CC BY 3.0 attribution when you ship it inside a paid app. In maker benchmarks English word error is 7.8 percent on FLEURS and 13.5 percent on Common Voice, so a human still checks names and numbers. You sell one offline setup to a journalist, podcaster, or small creator team who now pays per minute for cloud transcription or cannot send recordings out, at $300 to $800 for installation and configuration on machines the client already owns. You reach buyers by direct local outreach to professional offices and creator communities, with no enterprise sales cycle for one office.",
    "likelihood": "Unlikely (about 30%) you can complete the Exploit step by landing one paid offline transcription setup in the next two months.",
-   "confidence": "medium, based on the TinyASR model card for the GPL-3.0-or-later license, pack sizes, language count, and benchmarks, with quality numbers run by the maker",
+   "confidence": "medium, based on the TinyASR model card for the Apache 2.0 license, pack sizes, language count, and benchmarks, with quality numbers run by the maker",
    "impacts": {
     "Financial": "You earn $300 to $800 from one office for an offline setup. You then sell support and extra language packs the office can budget.",
     "Social": "You build bridging ties with clinics, law offices, and podcasters. You become the person who keeps their recordings on their own machines.",
     "Health": "You run transcription on the client device in bounded batches. You keep sensitive audio private and your schedule in your hands.",
-    "Moral": "You run open weights under a standard license and state the error rates and the rebuild limit plainly. You release your app source if you distribute an app with it."
+    "Moral": "You run open weights under a standard license and state the error rates and the rebuild limit plainly. You keep the Apache 2.0 notices and training data attribution in every paid install."
    },
    "sourced_from": "TinyASR model card, Hugging Face",
    "evidence": {
@@ -37070,11 +36971,11 @@
    "claims": [
     {
      "type": "fact",
-     "text": "TinyASR language packs are about 30 to 38 MiB, load in about 46 MB of RAM, and cover 75 languages on phone, desktop, and browser."
+     "text": "TinyASR language packs are about 30 to 38 MiB, take about 100 MiB of RAM, and cover 75 languages on phone, desktop, and browser."
     },
     {
      "type": "fact",
-     "text": "The maker publishes float32 checkpoints and training recipes and licenses the library and models under GPL-3.0-or-later."
+     "text": "The maker publishes float32 checkpoints and training recipes and licenses the library, quantized models, and float32 checkpoints under Apache 2.0."
     },
     {
      "type": "fact",
@@ -37091,13 +36992,13 @@
    ],
    "grades": [
     {
-     "claim": "TinyASR language packs are about 30 to 38 MiB, load in about 46 MB of RAM, and cover 75 languages on phone, desktop, and browser.",
+     "claim": "TinyASR language packs are about 30 to 38 MiB, take about 100 MiB of RAM, and cover 75 languages on phone, desktop, and browser.",
      "source": "A",
      "information": "2",
      "source_name": "TinyASR model card"
     },
     {
-     "claim": "The maker publishes float32 checkpoints and training recipes and licenses the library and models under GPL-3.0-or-later.",
+     "claim": "The maker publishes float32 checkpoints and training recipes and licenses the library, quantized models, and float32 checkpoints under Apache 2.0.",
      "source": "A",
      "information": "1",
      "source_name": "TinyASR model card"

@@ -489,6 +489,7 @@ for o in opps:
 # Old slugs from renamed titles redirect to the current page, so an old
 # shared link never shows superseded copy or an old preview.
 redirects={
+ "register-by-december-30-to-post-train-qwen3-5-4b-in-the-ai4s-challenge-for-a-1-000-yuan-track-prize":"",
  "enter-the-patram-innovision-hackathon-by-december-28-build-document-reading-on-patram-1-5-open-weights-for-a-10-000-rupee-award-tier":"",
  "build-a-robot-safety-risk-model-with-open-source-tools-by-january-31-for-a-5-000-first-prize-from-amd-and-zindi":"build-a-robot-safety-risk-model-with-open-source-tools-by-february-14-for-a-5-000-first-prize-from-amd-and-zindi",
  "train-two-tiny-offline-crop-models-for-one-esp32-by-march-1-and-enter-farmedge-for-the-400-overall-prize":"train-two-tiny-offline-crop-models-for-one-esp32-and-enter-farmedge-for-a-share-of-the-1-000-prize-pool",
