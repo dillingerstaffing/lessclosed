@@ -448,6 +448,404 @@
   {
    "date": "2026-12-30",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked expressive narration batch with Sophon-TTS to one small indie game or audiobook maker who needs laughter and sighs performed, not skipped",
+   "why": "Adventists AI released Sophon-TTS 1.0.0 on December 28, 2026, and the card states code and weights are Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card does not release the full training data or a rebuild recipe. The model performs sound tags such as laughter, sighs, coughs, and stress inside the voice, and the maker reports tagged sounds are heard about 70 percent of the time in English where tag unaware systems score about zero. Your customer type is one small indie game studio, visual novel maker, or audiobook producer paying per character to a hosted voice service that cannot perform those sounds. Their pain recurs at every script revision and every new episode, when flat lines need another paid render. You reach them through indie game communities with one sample made from their own script. You sell one narrow pilot only: one expressive batch with a consented narrator voice or a stock voice, human checked line by line, judged on their own script before more work follows. You test a price of $750 for the pilot batch. You state the limits plainly: about three tagged sounds in ten are missed, deployment takes two environments on one GPU host, and any cloned voice needs documented consent from its owner, so you sell expressive batches, never a general voice install.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small indie game or audiobook maker for a human checked Sophon-TTS expressive batch judged on its own script.",
+   "confidence": "low, based on the official Sophon-TTS card for license, release date, and maker reported tag scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 for one pilot batch after the maker hears its own script performed with laughter and sighs. You keep per batch fees when the next chapter or quest line ships.",
+    "Social": "You build bridging ties with small game and audiobook makers who need expressive lines. You become the person who renders the sounds their hosted voice skips.",
+    "Health": "You run one bounded batch render and check lines at a pace you set, with no live deadline. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the maker Apache-2.0 weights it can keep and run without a per character meter. You state plainly that tags land about seven times in ten and a human checks every line."
+   },
+   "sourced_from": "Sophon-TTS model card, Adventists AI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/adventists-ai/Sophon-TTS",
+    "label": "Sophon-TTS model card"
+   },
+   "url": "https://huggingface.co/adventists-ai/Sophon-TTS",
+   "hypotheses": [
+    "One small indie game or audiobook maker pays for an expressive Sophon-TTS batch after hearing its own script performed.",
+    "The missed tags or flat lines fail the maker listening test, or no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the maker accepts lines from its own script supports the first hypothesis. Rejected lines or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small indie game, visual novel, or audiobook maker who needs performed laughter, sighs, and stress in rendered lines and will judge a sample batch before paying.",
+     "test": "Offer one sample from their own script and one paid $750 pilot to five such makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The maker accepts lines rendered from its own script",
+    "The maker compares the pilot price against its per character voice spend",
+    "One small game or audiobook maker pays for the pilot batch"
+   ],
+   "reroute_if": "Your batch passes on their own script and one maker pays: stay Exploit and sell the next batch. The tags miss too often on real lines: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Adventists AI released Sophon-TTS 1.0.0 on December 28, 2026, with code and 6.8 GB of weights under Apache-2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports tagged sounds are heard 70.2 percent of the time in English and 71.0 percent in Chinese, and written forms are read correctly about 95 percent of the time in both languages."
+    },
+    {
+     "type": "fact",
+     "text": "The card states deployment takes two environments on one GPU host, and speaker similarity trails rival systems on its own tables."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small indie game, visual novel, or audiobook maker who needs performed laughter, sighs, and stress in rendered lines and will judge a sample batch before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small indie game or audiobook maker for a human checked Sophon-TTS expressive batch judged on its own script."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Adventists AI released Sophon-TTS 1.0.0 on December 28, 2026, with code and 6.8 GB of weights under Apache-2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sophon-TTS model card, Adventists AI"
+    },
+    {
+     "claim": "The maker reports tagged sounds are heard 70.2 percent of the time in English and 71.0 percent in Chinese, and written forms are read correctly about 95 percent of the time in both languages.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sophon-TTS model card, Adventists AI"
+    },
+    {
+     "claim": "The card states deployment takes two environments on one GPU host, and speaker similarity trails rival systems on its own tables.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Sophon-TTS model card, Adventists AI"
+    },
+    {
+     "claim": "You can reach one small indie game, visual novel, or audiobook maker who needs performed laughter, sighs, and stress in rendered lines and will judge a sample batch before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small indie game or audiobook maker for a human checked Sophon-TTS expressive batch judged on its own script.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one offline Mandarin read aloud pilot with mili-tts to one small language app or course maker, judged on its own lesson text",
+   "why": "kevinzhow released mili-tts on December 29, 2026 and retrained the voices in v0.2.0 on December 30, and the card states all weights are Apache-2.0 for commercial use, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card does not release a full rebuild recipe for the voices. One voice file takes 4.82 MiB, the polyphone frontend takes 2.86 MiB, and the maker reports synthesis at about 29 times real time on one CPU core, small enough to ship inside an app. Your customer type is one small Mandarin learning app maker, Chinese ebook publisher, or language school adding read aloud to lessons. Their pain recurs with every lesson pack: cloud speech bills per character and sends learner text to a server, while larger offline models bloat the app bundle. You reach them through indie app maker communities with one sample read from their own lesson text, including polyphone heavy sentences. You sell one narrow pilot only: one offline integration in their app or course player, tested on their own text before more work follows. You test a price of $500 for the pilot. You state the limits plainly: Mandarin only, three synthetic voices, no human listening test published, and the male voice still carries some low frequency buzz, so you lead with a female voice and let their own text decide.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Mandarin learning app or course maker for an offline mili-tts read aloud pilot judged on its own lesson text.",
+   "confidence": "low, based on the official mili-tts card for license, dates, size, and maker reported error rates, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 for one pilot integration after the maker hears its own lessons read offline. You keep fees when the next lesson pack needs the same voice.",
+    "Social": "You build bridging ties with small Mandarin learning makers who pay cloud speech bills today. You become the person who keeps their read aloud inside their own app.",
+    "Health": "You run one bounded integration and test it on lesson text at a pace you set. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the maker Apache-2.0 weights it can ship and keep without a per character meter. You state plainly that the scores are maker reported and their own text is the test."
+   },
+   "sourced_from": "mili-tts model card, kevinzhow",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/kevinzhow/mili-tts",
+    "label": "mili-tts model card"
+   },
+   "url": "https://huggingface.co/kevinzhow/mili-tts",
+   "hypotheses": [
+    "One small Mandarin learning maker pays for an offline mili-tts pilot after hearing its own lesson text read aloud.",
+    "The voice quality fails the maker listening test, or no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the maker accepts read aloud from its own lesson text supports the first hypothesis. Rejected audio or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Mandarin learning app maker or course publisher paying per character for cloud speech that will judge offline read aloud on its own lesson text before paying.",
+     "test": "Offer one sample from their own lesson text and one paid $500 pilot to five such makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The maker accepts read aloud made from its own lesson text",
+    "The maker compares the pilot price against its cloud speech bills",
+    "One small Mandarin learning maker pays for the pilot"
+   ],
+   "reroute_if": "Your pilot passes on their own text and one maker pays: stay Exploit and sell the next integration. The voice fails on real lessons: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "kevinzhow released mili-tts v0.1.0 on December 29, 2026 and v0.2.0 on December 30, 2026, with all weights under Apache-2.0 for commercial use."
+    },
+    {
+     "type": "fact",
+     "text": "The card states one Q8_0 voice file takes 4.82 MiB, the polyphone frontend takes 2.86 MiB, and synthesis runs 28.8 to 30.5 times real time on one CPU core."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports Mandarin character error rates of 1.493 to 1.704 percent across the three voices on Seed-TTS-eval, and notes residual low frequency buzz on the male voice."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Mandarin learning app maker or course publisher paying per character for cloud speech that will judge offline read aloud on its own lesson text before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Mandarin learning app or course maker for an offline mili-tts read aloud pilot judged on its own lesson text."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "kevinzhow released mili-tts v0.1.0 on December 29, 2026 and v0.2.0 on December 30, 2026, with all weights under Apache-2.0 for commercial use.",
+     "source": "A",
+     "information": "1",
+     "source_name": "mili-tts model card, kevinzhow"
+    },
+    {
+     "claim": "The card states one Q8_0 voice file takes 4.82 MiB, the polyphone frontend takes 2.86 MiB, and synthesis runs 28.8 to 30.5 times real time on one CPU core.",
+     "source": "A",
+     "information": "1",
+     "source_name": "mili-tts model card, kevinzhow"
+    },
+    {
+     "claim": "The maker reports Mandarin character error rates of 1.493 to 1.704 percent across the three voices on Seed-TTS-eval, and notes residual low frequency buzz on the male voice.",
+     "source": "A",
+     "information": "1",
+     "source_name": "mili-tts model card, kevinzhow"
+    },
+    {
+     "claim": "You can reach one small Mandarin learning app maker or course publisher paying per character for cloud speech that will judge offline read aloud on its own lesson text before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Mandarin learning app or course maker for an offline mili-tts read aloud pilot judged on its own lesson text.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one Kanti Tiny firmware voice pilot to one small ESP32 hardware maker whose product must speak names set after the factory, judged on its own phrase list",
+   "why": "Kanti Tiny puts a complete English voice, engine, dictionary, and rules in 260,241 bytes of plain C99, and the repository states code, weights, and docs are Apache-2.0, so you may sell work built on it when you ship the NOTICE and dictionary license files. You call it open weights, a subset of open source, not fully open source, because the training audio dataset stays proprietary. The maker measured 0.5 seconds of work per second of speech on a real ESP32-P4, while a real ESP32-C3 needed 6 seconds per second, so board choice decides the claim. Your customer type is one small hardware maker shipping an ESP32-S3 or ESP32-P4 appliance, sensor hub, kiosk, or assistive device that must speak room names, sensor labels, or user entered names it did not know at the factory. Their pain recurs at every firmware revision: prerecorded clips cannot say new names, and a cloud voice adds a per unit cost plus a network dependency. You reach them through maker forums with their own phrase list spoken on a bench board. You sell one narrow pilot only: one firmware integration on their board, pronunciation fixes for their product vocabulary, and latency measured on their silicon. You test a price of $1,000 for the pilot. You state the limits plainly: English only, one voice, about one in five rare words wrong in maker tests, and no promise for slow boards, so their own phrase list sounding acceptable gates the sale.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small ESP32 hardware maker for a Kanti Tiny firmware voice pilot judged on its own phrase list.",
+   "confidence": "low, based on the official Kanti Tiny repository for license, size, and measured board speeds, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 for one pilot after the maker hears its own phrase list spoken on its board. You keep fees when the next product needs the same voice.",
+    "Social": "You build bridging ties with small hardware makers who ship ESP32 products. You become the person who gives their device a voice with no cloud bill.",
+    "Health": "You run one bounded bench pilot at a pace you set, with no production deadline. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the maker Apache-2.0 code and weights it can ship in every unit without a per unit voice fee. You state plainly which boards are too slow and let their phrase list decide."
+   },
+   "sourced_from": "Kanti Tiny repository, kantiai",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/kantiai/kanti-tts",
+    "label": "Kanti Tiny repository"
+   },
+   "url": "https://github.com/kantiai/kanti-tts",
+   "hypotheses": [
+    "One small ESP32 hardware maker pays for a Kanti Tiny pilot after hearing its own phrase list on its board.",
+    "The voice or latency fails on their board, or no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the maker accepts its own phrase list on its board supports the first hypothesis. Rejected audio, slow latency, or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small hardware maker shipping an ESP32-S3 or ESP32-P4 product that must speak names and labels set after the factory, and that will judge a voice pilot on its own phrase list before paying.",
+     "test": "Offer their own phrase list spoken on a bench board and one paid $1,000 pilot to five such makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The maker accepts its own phrase list spoken on its board",
+    "The maker compares the pilot price against a cloud voice contract or a larger chip",
+    "One small hardware maker pays for the pilot"
+   ],
+   "reroute_if": "Your pilot passes on their board and one maker pays: stay Exploit and sell the next integration. The voice fails their phrase list: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Kanti Tiny repository states code, weights, and docs are Apache-2.0, with NOTICE and CMUDICT-LICENSE shipped with the product and the Kanti name not licensed."
+    },
+    {
+     "type": "fact",
+     "text": "The repository states the complete English voice, engine, dictionary, and rules take 260,241 bytes in plain C99 with no memory allocation, made for ESP32-S3 with PSRAM."
+    },
+    {
+     "type": "fact",
+     "text": "The repository states measured speed is 0.5 seconds of work per second of speech on a real ESP32-P4 and 6 seconds per second on a real ESP32-C3, and about one in five rare words came out wrong in maker tests."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small hardware maker shipping an ESP32-S3 or ESP32-P4 product that must speak names and labels set after the factory, and that will judge a voice pilot on its own phrase list before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small ESP32 hardware maker for a Kanti Tiny firmware voice pilot judged on its own phrase list."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Kanti Tiny repository states code, weights, and docs are Apache-2.0, with NOTICE and CMUDICT-LICENSE shipped with the product and the Kanti name not licensed.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kanti Tiny repository, kantiai"
+    },
+    {
+     "claim": "The repository states the complete English voice, engine, dictionary, and rules take 260,241 bytes in plain C99 with no memory allocation, made for ESP32-S3 with PSRAM.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kanti Tiny repository, kantiai"
+    },
+    {
+     "claim": "The repository states measured speed is 0.5 seconds of work per second of speech on a real ESP32-P4 and 6 seconds per second on a real ESP32-C3, and about one in five rare words came out wrong in maker tests.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Kanti Tiny repository, kantiai"
+    },
+    {
+     "claim": "You can reach one small hardware maker shipping an ESP32-S3 or ESP32-P4 product that must speak names and labels set after the factory, and that will judge a voice pilot on its own phrase list before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small ESP32 hardware maker for a Kanti Tiny firmware voice pilot judged on its own phrase list.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "scripts": {
+    "U.S. Representative": "Hi, my name is [name] and I live in [town], ZIP [zip]. I am calling about the February 9 Energy and Commerce hearing with AI company CEOs. I build with open source AI that anyone can download, study, modify, and share. The witness list names five large companies and no one who publishes open models. Please ask the committee to add one open model builder to the witness list or to questions for the record. Please also state on the record that any guardrails must not create a license or registration duty for publishing open weights. Thank you."
+   },
+   "featured": false,
+   "question_type": "warning",
+   "decision": "Ensure",
+   "openness": "both",
+   "title": "Before the February 9 House AI hearing, ask for one open model builder voice and no publish license for open weights",
+   "why": "Incoming Energy and Commerce Chairman Frank Pallone, Jr. announced on December 29, 2026 that the committee will hold a February 9, 2027 hearing with the CEOs of Anthropic, Google and Alphabet, Meta, OpenAI, and SpaceX. The announcement promises strong, enforceable guardrails, and the witness list names no one who publishes open source or open weights models. You read and discuss this at osaidefense.org first through the tracker and forum links, then you send one short message to your representative and the committee. Your message asks for two concrete things: add one open model builder to the witness list or to questions for the record, and state on the record that any guardrails must not create a license or registration duty for publishing open weights. You gain even when the witness list stays closed, because your message puts a small builder on the record before rules get drafted around five large companies. You do not endorse the guardrails program itself. You defend one line only: publishing open weights stays free of a government permission step.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step before February 9, 2027 by sending one message through osaidefense.org asking for an open model builder voice at the hearing and no publish license for open weights.",
+   "confidence": "high, based on the committee announcement for the February 9, 2027 date, witness list, and guardrails framing",
+   "impacts": {
+    "Financial": "You help keep publishing open weights free of license and registration costs built for large companies. You spend one short message now instead of compliance work on every release later.",
+    "Social": "You build bridging ties with other small builders asking for a seat at the hearing. You become a voice your representative can point to when duties get drawn.",
+    "Health": "You send one planned message from your desk well before February 9. You keep your evenings and skip a rushed scramble before the hearing.",
+    "Moral": "You defend giving open models away without asking government permission first. You keep faith with people who publish weights for anyone."
+   },
+   "sourced_from": "Energy and Commerce Committee announcement, December 29, 2026",
+   "evidence": {
+    "primary": true,
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "label": "Committee hearing announcement"
+   },
+   "url": "https://osaidefense.org/take-action/find-your-representatives/#feb-9-ai-ceo-hearing",
+   "hypotheses": [
+    "The committee adds an open model builder voice or questions, and no publish license for open weights enters the record.",
+    "Guardrails get drafted around five large companies, and a publish license or registration duty for open weights follows."
+   ],
+   "diagnostic_evidence": "A witness list or question set naming an open model builder supports the first hypothesis. Draft text with a publish license or registration duty supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, use, or sell work on open models that a publish license or registration duty would burden.",
+     "test": "You name one open model you depend on before you send the message.",
+     "review_date": "2027-02-09"
+    }
+   ],
+   "indicators": [
+    "The committee publishes a witness list or agenda for February 9",
+    "An open model builder joins the witness list or questions for the record",
+    "OSAIDefense adds the hearing to its tracker"
+   ],
+   "reroute_if": "An open builder voice lands and no publish license appears: move to Share and send the record to other builders. A publish license or registration duty appears in draft text: stay Ensure and act through osaidefense.org. The hearing passes with no follow up: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Incoming Energy and Commerce Chairman Frank Pallone, Jr. announced on December 29, 2026 a February 9, 2027 hearing with the CEOs of Anthropic, Google and Alphabet, Meta, OpenAI, and SpaceX."
+    },
+    {
+     "type": "fact",
+     "text": "The announcement frames the hearing around strong, enforceable guardrails and names no open source or open weights builder on the witness list."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, use, or sell work on open models that a publish license or registration duty would burden."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step before February 9, 2027 by sending one message through osaidefense.org asking for an open model builder voice at the hearing and no publish license for open weights."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Incoming Energy and Commerce Chairman Frank Pallone, Jr. announced on December 29, 2026 a February 9, 2027 hearing with the CEOs of Anthropic, Google and Alphabet, Meta, OpenAI, and SpaceX.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Energy and Commerce Committee announcement"
+    },
+    {
+     "claim": "The announcement frames the hearing around strong, enforceable guardrails and names no open source or open weights builder on the witness list.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Energy and Commerce Committee announcement"
+    },
+    {
+     "claim": "You build, use, or sell work on open models that a publish license or registration duty would burden.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step before February 9, 2027 by sending one message through osaidefense.org asking for an open model builder voice at the hearing and no publish license for open weights.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ],
+   "review": "Not yet reviewed"
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
    "links": [],
    "scripts": {},
