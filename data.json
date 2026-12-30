@@ -4,7 +4,7 @@
   "domain": "lessclosed.com",
   "author": "@superpager",
   "author_url": "https://x.com/superpager",
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "question": "How open is it, exactly?",
   "policy_link": {
    "label": "osaidefense.org",
@@ -445,6 +445,303 @@
   }
  ],
  "opportunities": [
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked offline table and formula conversion pilot with DT-OCR-1.0 to one small STEM course maker, cropped elements first",
+   "why": "Ant Digital Technologies released DT-OCR-1.0, a 0.8B document model fine-tuned from Qwen3.5, under Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card states no training data composition or training parameters you can rebuild from. The checkpoint alone reads cropped text, table, and formula elements, and full-page parsing needs the separate PP-DocLayoutV4 layout stage, whose terms you check before you sell full pages. Your customer type is one small STEM course maker, tutoring publisher, or engineering training firm with scanned worksheets, manuals, tables, and formulas. Their recurring pain is plain: staff retype tables and formulas by hand or send private documents to a cloud service, then still fix broken table structure and LaTeX. You reach them by direct outreach with a fixed sample batch from their own pages, with no enterprise sales cycle. You sell one narrow pilot only: human checked cropped tables and formulas converted to Markdown and JSON on a machine you control, judged on table cells and formulas in a held-out sample the client picks. You test a price of $750 to $1,500 for the pilot, against the retyping hours it removes. You state the limit plainly: the 97.83 OmniDocBench score is maker reported, and the card warns that characters, digits, and formulas can still come out wrong, so a human check stays in the price.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM course maker for a human checked DT-OCR-1.0 table and formula pilot judged on its own pages.",
+   "confidence": "low, based on the DT-OCR-1.0 model card for license, element tasks, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one pilot after a sample batch on the client own pages wins the job. You keep fees when the maker sends the next book or manual.",
+    "Social": "You build bridging ties with small STEM course makers who hold scanned tables and formulas. You become the person who turns their pages into files they can reuse.",
+    "Health": "You run one bounded batch at a pace you set, with a human check on cells and formulas. You finish the batch and leave the rest of your week intact.",
+    "Moral": "You give the maker Apache-2.0 weights it can keep and run on its own documents. You state plainly that the checkpoint reads cropped elements, the layout stage is separate, and every value still needs a check."
+   },
+   "sourced_from": "DT-OCR-1.0 model card, inclusionAI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "label": "DT-OCR-1.0 model card"
+   },
+   "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+   "hypotheses": [
+    "One small STEM course maker pays for a pilot after a sample batch passes on its own tables and formulas.",
+    "Table cells or formulas fail the client sample, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after sample acceptance on the maker own pages supports the first hypothesis. Sample rejection on cells or formulas, or no paid reply, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small STEM course maker who will judge a sample batch on its own pages before paying.",
+     "test": "Offer a sample batch and one paid pilot to five such makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The maker accepts a sample batch judged on its own tables and formulas",
+    "The maker compares the pilot price against its retyping hours",
+    "One small STEM course maker pays for a conversion pilot"
+   ],
+   "reroute_if": "Your sample wins and one maker pays: stay Exploit and sell the next batch. Cells or formulas fail the sample test: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Ant Digital Technologies released DT-OCR-1.0 as a 0.8B vision-language model fine-tuned from Qwen3.5, under Apache-2.0, with third-party dependencies and materials under their own licenses."
+    },
+    {
+     "type": "fact",
+     "text": "The checkpoint alone recognizes cropped text, table, and formula elements, and full-page parsing pairs it with the separate PP-DocLayoutV4 layout model to export Markdown and structured JSON."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 97.83 overall on OmniDocBench v1.6 and warns that OCR may omit characters, split digits, misread formulas, or order regions wrong, so important values need a check against the source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small STEM course maker who will judge a sample batch on its own pages before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM course maker for a human checked DT-OCR-1.0 table and formula pilot judged on its own pages."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Ant Digital Technologies released DT-OCR-1.0 as a 0.8B vision-language model fine-tuned from Qwen3.5, under Apache-2.0, with third-party dependencies and materials under their own licenses.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DT-OCR-1.0 model card, inclusionAI"
+    },
+    {
+     "claim": "The checkpoint alone recognizes cropped text, table, and formula elements, and full-page parsing pairs it with the separate PP-DocLayoutV4 layout model to export Markdown and structured JSON.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DT-OCR-1.0 model card, inclusionAI"
+    },
+    {
+     "claim": "The maker reports 97.83 overall on OmniDocBench v1.6 and warns that OCR may omit characters, split digits, misread formulas, or order regions wrong, so important values need a check against the source.",
+     "source": "B",
+     "information": "2",
+     "source_name": "DT-OCR-1.0 model card benchmark and limitations, maker run"
+    },
+    {
+     "claim": "You can reach one small STEM course maker who will judge a sample batch on its own pages before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM course maker for a human checked DT-OCR-1.0 table and formula pilot judged on its own pages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, hardware, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked offline Kashmiri phrase pack with Vaakh-TTS to one small Kashmiri language app maker",
+   "why": "Vaakh-TTS was released on December 28, 2026, and its code and fine-tuned acoustic weights carry the MIT license, so you may sell work built on it and you keep the dataset credit the card requires. You call it open weights, a subset of open source, not fully open source, because the training recordings sit separately with AI4Bharat and the base checkpoint came from another project. It reads Kashmiri in the Perso-Arabic script, runs locally on a CPU, and comes with six voices across two accents, so it ships inside an app and works offline with no per character bill. Your customer type is one small Kashmiri language learning app, diaspora radio app, or announcement maker. Their recurring pain is plain: hosted speech catalogs rarely cover Kashmiri in Perso-Arabic script, so makers skip audio or pay a human reader again for every phrase change. You reach them through Kashmiri language app makers and diaspora media projects, a small findable set, with no enterprise sales cycle. You sell one narrow pilot only: a fixed pack of human checked lesson sentences or menu prompts, rendered offline and signed off by a native listener before delivery. You test a price of $500 to $1,200 for the phrase pack and install, against the reader fees it removes. You state the limit plainly: pronunciation still needs a listener, and the synthetic voices can resemble individual speakers, so you never use them to impersonate someone or imply endorsement.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small Kashmiri language app maker for a human checked Vaakh-TTS phrase pack judged by a native listener.",
+   "confidence": "low, based on the Vaakh-TTS model card for license, voices, and stated limits, with pronunciation and client demand untested",
+   "impacts": {
+    "Financial": "You earn $500 to $1,200 for one phrase pack and install after a native listener sign-off wins the job. You keep fees when the maker adds lessons or prompts.",
+    "Social": "You build bridging ties with Kashmiri language app makers and diaspora media projects. You become the person who gives their app a Kashmiri voice it owns offline.",
+    "Health": "You render fixed phrases on a CPU in planned hours, with no server to babysit. You listen, fix, and deliver at a pace you set.",
+    "Moral": "You give the maker MIT licensed weights it can keep, run, and ship offline. You state plainly that the voices are synthetic, a listener checks every phrase, and no voice impersonates a real person."
+   },
+   "sourced_from": "Vaakh-TTS model card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Jibby1729/Vaakh-TTS",
+    "label": "Vaakh-TTS model card"
+   },
+   "url": "https://huggingface.co/Jibby1729/Vaakh-TTS",
+   "hypotheses": [
+    "One small Kashmiri language app maker pays after a native listener accepts a fixed phrase pack.",
+    "Pronunciation fails the listener check, or the maker pool is too small to reach, and no client pays you."
+   ],
+   "diagnostic_evidence": "A paid phrase pack after listener acceptance supports the first hypothesis. Listener rejection, or no paid reply from reachable makers, supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Kashmiri language app maker who will judge a fixed phrase pack with a native listener before paying.",
+     "test": "Offer a fixed phrase pack and one paid install to five such makers and count paid installs, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "A native listener accepts the fixed phrase pack without impersonation concerns",
+    "The maker compares the price against its human reader fees",
+    "One small Kashmiri language app maker pays for a phrase pack"
+   ],
+   "reroute_if": "Your phrase pack wins and one maker pays: stay Exploit and sell added lessons. Pronunciation fails the listener check: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Vaakh-TTS was released December 28, 2026, reads Kashmiri in the Perso-Arabic script, runs locally on a CPU, and comes with six voices across two accents."
+    },
+    {
+     "type": "fact",
+     "text": "Vaakh code and fine-tuned acoustic weights are released under the MIT license, the bundled Vocos weights use Apache 2.0, and the IndicVoices dataset is credited to AI4Bharat under CC BY 4.0."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the synthetic voices can resemble individual speakers, must not impersonate someone or imply endorsement, and pronunciation quality still needs a listener."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Kashmiri language app maker who will judge a fixed phrase pack with a native listener before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small Kashmiri language app maker for a human checked Vaakh-TTS phrase pack judged by a native listener."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Vaakh-TTS was released December 28, 2026, reads Kashmiri in the Perso-Arabic script, runs locally on a CPU, and comes with six voices across two accents.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Vaakh-TTS model card"
+    },
+    {
+     "claim": "Vaakh code and fine-tuned acoustic weights are released under the MIT license, the bundled Vocos weights use Apache 2.0, and the IndicVoices dataset is credited to AI4Bharat under CC BY 4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Vaakh-TTS model card license section"
+    },
+    {
+     "claim": "The card states the synthetic voices can resemble individual speakers, must not impersonate someone or imply endorsement, and pronunciation quality still needs a listener.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Vaakh-TTS model card limitations"
+    },
+    {
+     "claim": "You can reach one small Kashmiri language app maker who will judge a fixed phrase pack with a native listener before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small Kashmiri language app maker for a human checked Vaakh-TTS phrase pack judged by a native listener.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, hardware, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not sell client video on MAGI-2 weights: commercial use needs a separate written license at any scale",
+   "why": "Sand AI released MAGI-2 weights under the MAGI Model Community License Agreement v1.0, and the card states the trap in plain words: commercial use needs a separate written license, whatever the scale. That bar covers any use by a for-profit organization, internal evaluation included, and offering MAGI-2 to others as a hosted service. You also may not train, fine-tune, or distill other models on MAGI-2 or its outputs without written permission. The hardware closes the door anyway for most readers: the transformer is about 965 GB in bf16 and inference needs 8 GPUs with about 240 GB of memory each. Non-commercial use is free for personal learning, non-profit teaching, and academic research, and that is where this release belongs. If a client wants paid video, you write to Sand AI for a written license first or you pick a model whose license permits the sale, and you never call MAGI-2 open source in a pitch.",
+   "likelihood": "Almost certain (about 95%) you complete the Ignore step today by refusing paid MAGI-2 work and keeping client video on a model whose license permits the sale.",
+   "confidence": "high, based on the MAGI-2 model card license section for the commercial bar and the hardware figures",
+   "impacts": {
+    "Financial": "You keep your money by refusing a paid build the license forbids and selling client video only on a model that permits the sale. You save the rental bill for 8 large GPUs.",
+    "Social": "You build bridging ties with creators who trust a straight license reading before a pitch. You become the person who stops a client from buying a claim it cannot use.",
+    "Health": "You spend minutes reading one license section instead of days setting up 8 GPUs. You keep your evenings for work you can sell.",
+    "Moral": "You defend open source AI by naming a conditional license as conditional, never as open source. You keep faith with clients who pay for rights they can actually use."
+   },
+   "sourced_from": "MAGI-2 model card, Sand AI",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/sand-ai/MAGI-2",
+    "label": "MAGI-2 model card"
+   },
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "hypotheses": [
+    "Readers skip paid MAGI-2 work, or get a written license first, and no client buys an unlawful build.",
+    "A reader sells MAGI-2 clips as open source work and a client inherits a license breach."
+   ],
+   "diagnostic_evidence": "No paid MAGI-2 offers, or a written license before any sale, supports the first hypothesis. A paid offer naming MAGI-2 as open source supports the second.",
+   "assumptions": [
+    {
+     "text": "A small video agency or monetized creator who hears MAGI-2 called open will ask for paid clips before reading the license.",
+     "test": "Watch client requests and public offers naming MAGI-2 for paid work, and answer each with the license section.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "Sand AI publishes commercial license terms or a price",
+    "A smaller MAGI-2 build with a permissive license appears",
+    "Paid offers name MAGI-2 as open source work"
+   ],
+   "reroute_if": "Sand AI grants you a written commercial license: move to Exploit and price the hardware honestly. The license stays conditional: stay Ignore for every paid use.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "MAGI-2 is a 482B parameter audio-video model, about 27B active per token, and its transformer weights are about 965 GB in bf16."
+    },
+    {
+     "type": "fact",
+     "text": "The MAGI-2 weights are released under the MAGI Model Community License Agreement v1.0, and commercial use needs a separate written license whatever the scale, including any use by a for-profit organization and internal evaluation."
+    },
+    {
+     "type": "fact",
+     "text": "MAGI-2 and its outputs may not be used to train, fine-tune, or distill other models without written permission, and inference needs 8 GPUs with about 240 GB of memory each."
+    },
+    {
+     "type": "assumption",
+     "text": "A small video agency or monetized creator who hears MAGI-2 called open will ask for paid clips before reading the license."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (about 95%) you complete the Ignore step today by refusing paid MAGI-2 work and keeping client video on a model whose license permits the sale."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "MAGI-2 is a 482B parameter audio-video model, about 27B active per token, and its transformer weights are about 965 GB in bf16.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MAGI-2 model card, Sand AI"
+    },
+    {
+     "claim": "The MAGI-2 weights are released under the MAGI Model Community License Agreement v1.0, and commercial use needs a separate written license whatever the scale, including any use by a for-profit organization and internal evaluation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MAGI-2 model card license section, Sand AI"
+    },
+    {
+     "claim": "MAGI-2 and its outputs may not be used to train, fine-tune, or distill other models without written permission, and inference needs 8 GPUs with about 240 GB of memory each.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MAGI-2 model card, Sand AI"
+    },
+    {
+     "claim": "A small video agency or monetized creator who hears MAGI-2 called open will ask for paid clips before reading the license.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (about 95%) you complete the Ignore step today by refusing paid MAGI-2 work and keeping client video on a model whose license permits the sale.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the MAGI-2 license terms"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "capital": "Financial, Social bridging, Health, Moral",
@@ -5179,94 +5476,6 @@
    "date": "2026-12-24",
    "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "estimative",
-   "links": [],
-   "scripts": {},
-   "featured": false,
-   "decision": "Exploit",
-   "openness": "open weights",
-   "title": "Enter the Patram Innovision hackathon by December 28: build document reading on Patram 1.5 open weights for a 10,000 rupee award tier",
-   "why": "BharatGen runs the Patram Innovision hackathon from December 18 to December 28, 2026, with a 200,000 rupee prize pool. One grand winner receives 100,000 rupees. Five most innovative builds and five most well executed builds receive 10,000 rupees each, so the typical award tier is 10,000 rupees, not the grand prize. Patram 1.5 is a 7B open weight document model, a subset of open source, not fully open source with a complete rebuild path. Patram must do the document reading in every track. You pick one track, build with the Patram 1.5 open weights from Hugging Face, and submit through HackerEarth with a video up to 3 minutes, a write-up up to 2 pages, a public repository, and evaluation evidence. Full BF16 weights need a GPU with more than 20 GB, so you rent GPU time or use the no code Playground track. You use synthetic, public, or permitted documents only. The money total does not count this prize, because the award pays in rupees and no dollar amount is stated.",
-   "likelihood": "Very unlikely (about 10%) you complete the Exploit step by winning one 10,000 rupee award tier with a submitted Patram 1.5 build by December 28, 2026.",
-   "confidence": "medium, based on the BharatGen hackathon page for dates, prizes, tracks, and submission rules, with your build unmade and judging untested",
-   "impacts": {
-    "Financial": "You gain 10,000 rupees if judges pick your build for one award tier, or 100,000 rupees if your build wins the grand prize.",
-    "Social": "You publish your repository and evaluation where document AI builders gather. If a builder replies, you build a bridging tie outside your circle.",
-    "Health": "You bound the build to one track and one test set. You stop at the December 28 deadline and keep your evenings after it.",
-    "Moral": "You show an open weight model doing checkable document work. You defend open source AI by shipping a build anyone can rerun."
-   },
-   "sourced_from": "BharatGen Patram Innovision hackathon page",
-   "evidence": {
-    "primary": true,
-    "url": "https://bharatgen.hackerearth.com/",
-    "label": "BharatGen Patram Innovision hackathon page"
-   },
-   "url": "https://bharatgen.hackerearth.com/",
-   "hypotheses": [
-    "Your submitted Patram 1.5 build wins one 10,000 rupee award tier or the grand prize.",
-    "Your build does not place, whether or not another open weight build wins."
-   ],
-   "diagnostic_evidence": "A submitted build with reproducible evaluation supports the first hypothesis. No submission by December 28, 2026, or no award, supports the second.",
-   "assumptions": [
-    {
-     "text": "You can register on HackerEarth and submit by December 28, 2026.",
-     "test": "Register and check the exact submission timing on the HackerEarth event page before you build.",
-     "review_date": "2026-12-28"
-    }
-   ],
-   "indicators": [
-    "Your build reads sample documents and prints evaluation results from one script",
-    "BharatGen announces the award winners"
-   ],
-   "reroute_if": "The hackathon closes on December 28, 2026 with no entry from you: move to Ignore for this prize. You submit a working build by December 28, 2026: stay Exploit until BharatGen announces the winners. BharatGen announces the winners with no award for you: move to Share and publish your build for other builders.",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The Patram Innovision hackathon runs December 18 to 28, 2026, with a 200,000 rupee prize pool, one 100,000 rupee grand winner, and ten 10,000 rupee award tiers."
-    },
-    {
-     "type": "fact",
-     "text": "Patram 1.5 is a 7B open weight document model, and Patram must do the document reading in every track."
-    },
-    {
-     "type": "assumption",
-     "text": "You can register on HackerEarth and submit by December 28, 2026."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you complete the Exploit step by winning one 10,000 rupee award tier with a submitted Patram 1.5 build by December 28, 2026."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The Patram Innovision hackathon runs December 18 to 28, 2026, with a 200,000 rupee prize pool, one 100,000 rupee grand winner, and ten 10,000 rupee award tiers.",
-     "source": "B",
-     "information": "2",
-     "source_name": "BharatGen hackathon page"
-    },
-    {
-     "claim": "Patram 1.5 is a 7B open weight document model, and Patram must do the document reading in every track.",
-     "source": "B",
-     "information": "2",
-     "source_name": "BharatGen hackathon page"
-    },
-    {
-     "claim": "You can register on HackerEarth and submit by December 28, 2026.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you complete the Exploit step by winning one 10,000 rupee award tier with a submitted Patram 1.5 build by December 28, 2026.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on BharatGen Patram Innovision hackathon page"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "question_type": "estimative",
    "links": [
     {
      "label": "Ark-1 release announcement from Mycel",
@@ -8452,9 +8661,9 @@
    "openness": "both",
    "question_type": "warning",
    "review": "Not yet reviewed",
-   "why": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and the enrolled text is listed at GovInfo with a last action date of December 22, 2026. Most of the bill covers chip export licenses, and section 6 covers large scale adversarial distillation from closed models. Section 6 requires a public AI Model Extraction Attackers List that names persons of concern and models derived from extraction attacks. The text states no ban on downloading, hosting, using, or redistributing a listed model, and it calls authorized training that follows a closed model terms a legitimate research method. On December 24, 2026, the President said he will sign the bill and will not veto it, as NBC News reported, and no signature was recorded as of December 25. Signing starts the clock for the first list, so you ask before Commerce writes its guidance. You read and discuss the bill at osaidefense.org first, then you ask your members of Congress to press Commerce for one express statement in any list, guidance, or rule: listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models.",
+   "why": "Congress passed S. 6088, the Export Controls Modernization Act of 2026, and the enrolled text is listed at GovInfo with a last action date of December 22, 2026. Most of the bill covers chip export licenses, and section 6 covers large scale adversarial distillation from closed models. Section 6 requires a public AI Model Extraction Attackers List that names persons of concern and models derived from extraction attacks. The text states no ban on downloading, hosting, using, or redistributing a listed model, and it calls authorized training that follows a closed model terms a legitimate research method. On December 27, 2026, the President said he will not sign the bill but will allow it to move forward, reversing his December 24 statement to NBC News that he would sign it. A bill neither signed nor returned within ten days, Sundays excepted, becomes law, and that clock runs out on January 1, 2027. Enactment starts the clock for the first list, so you ask before Commerce writes its guidance. You read and discuss the bill at osaidefense.org first, then you ask your members of Congress to press Commerce for one express statement in any list, guidance, or rule: listing a model does not restrict downloading, hosting, using, or redistributing publicly available open source or open weights models.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step today by reading the osaidefense.org campaign page and asking your members of Congress to press Commerce for the express open weights statement.",
-   "confidence": "medium, based on the enrolled S. 6088 text at GovInfo for the list and the authorized training finding, and NBC News reporting of the December 24 signing pledge, with the signature and Commerce guidance still open",
+   "confidence": "medium, based on the enrolled S. 6088 text at GovInfo for the list and the authorized training finding, and reporting of the December 27 statement that the bill will become law without a signature, with Commerce guidance still open",
    "impacts": {
     "Financial": "You protect the public model downloads your paid work depends on. You keep selling setups on open weights without a listing scare freezing your buyers.",
     "Social": "You join the readers who track S. 6088 at osaidefense.org. If one reader replies to your message in the forum, you build a bridging tie outside your usual circle.",
@@ -8481,7 +8690,7 @@
     }
    ],
    "indicators": [
-    "S. 6088 is signed or vetoed",
+    "S. 6088 becomes law on January 1, 2027 without a signature, or is returned",
     "Commerce publishes the first extraction list",
     "Commerce guidance states the open weights protection or omits it"
    ],
@@ -8493,7 +8702,7 @@
     },
     {
      "type": "fact",
-     "text": "On December 24, 2026, the President said he will sign S. 6088 and will not veto it, as NBC News reported, and no signature was recorded as of December 25."
+     "text": "On December 27, 2026, the President said he will not sign S. 6088 but will allow it to move forward, reversing his December 24 statement to NBC News that he would sign it, and the ten day clock runs out on January 1, 2027."
     },
     {
      "type": "fact",
@@ -8524,10 +8733,10 @@
      "source_name": "enrolled S. 6088 record at GovInfo"
     },
     {
-     "claim": "On December 24, 2026, the President said he will sign S. 6088 and will not veto it, as NBC News reported, and no signature was recorded as of December 25.",
+     "claim": "On December 27, 2026, the President said he will not sign S. 6088 but will allow it to move forward, reversing his December 24 statement to NBC News that he would sign it, and the ten day clock runs out on January 1, 2027.",
      "source": "C",
      "information": "3",
-     "source_name": "NBC News reporting of the December 24 signing pledge"
+     "source_name": "December 27 presidential statement as reported by NBC News and the Associated Press"
     },
     {
      "claim": "Section 6 of S. 6088 requires a public AI Model Extraction Attackers List naming persons of concern and models derived from extraction attacks.",
