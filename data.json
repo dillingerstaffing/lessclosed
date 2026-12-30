@@ -15424,7 +15424,7 @@
    "featured": true,
    "capital": "Financial, Social bonding, Health, Moral",
    "openness": "both",
-   "why": "Assemblymember Rebecca Bauer-Kahan introduced the ASSURE Act, AB 1, on December 7, 2026. The sponsor page says frontier developers must assess models for catastrophic risk before internal use and release. The page says large frontier developers get state-assigned embedded evaluators, and the California Office of Emergency Services can issue emergency orders. The sponsor page names no open source carve-out for a developer who releases weights openly. You read and discuss at osaidefense.org. If you live in California, you contact your state senator and assemblymember through osaidefense.org now and ask them to oppose AB 1 unless it clearly protects creating, using, and distributing open source AI.",
+   "why": "Assemblymember Rebecca Bauer-Kahan introduced the ASSURE Act, AB 1, on December 7, 2026. The author explainer says a frontier developer spent more than $10 million on frontier AI research in the last 12 months, and a large frontier developer spent more than $100 million, so a small builder is not covered today. The explainer says frontier developers must assess models for catastrophic risk before internal use and release, large frontier developers get state-assigned embedded evaluators, and the California Office of Emergency Services can issue emergency orders. The bill text names no open source carve-out for a developer who releases weights openly, and the annual definition review can move the thresholds. You read and discuss at osaidefense.org. If you live in California, you contact your state senator and assemblymember through osaidefense.org now and ask them to oppose AB 1 unless it clearly protects creating, using, and distributing open source AI and keeps small open releasers outside its duties.",
    "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/",
    "evidence": {
     "primary": true,
@@ -15434,7 +15434,7 @@
    "date": "2026-12-16",
    "question_type": "warning",
    "likelihood": "Likely (about 70%) you can complete the Ensure step today by contacting your California state senator and assemblymember through osaidefense.org if you live in California, and asking them to oppose AB 1 unless it clearly protects open model releases.",
-   "confidence": "medium, based on the Bauer-Kahan sponsor page for the assessment, evaluator, and emergency order powers, with committee movement still unconfirmed",
+   "confidence": "medium, based on the Bauer-Kahan sponsor page and the author explainer for thresholds, assessment, evaluator, and emergency order powers, with committee movement still unconfirmed",
    "hypotheses": [
     "AB 1 moves with pre-release assessment and emergency orders and no open source carve-out, and open frontier releases from California slow or stop.",
     "AB 1 stalls, or sponsors add a clear open source carve-out before it moves."
@@ -15467,6 +15467,10 @@
     {
      "label": "Join the OSAIDefense forum",
      "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Read the author explainer for AB 1",
+     "url": "https://assureact.org/bill/section-by-section/"
     }
    ],
    "scripts": {
@@ -15474,7 +15478,7 @@
     "California State Senator": "Hi, my name is [name] from [town], ZIP [zip]. I am calling about AB 1. Open models keep AI open, affordable, and competitive, and in many hands instead of a few. If AB 1 reaches the Senate, please oppose it unless it clearly protects people who release open models. Thank you.",
     "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open tools, and I want to keep downloading and sharing open source AI. A new California bill could slow or stop open model releases with no named protection for open source. Please oppose AB 1 unless it clearly protects open source AI. Thank you."
    },
-   "sourced_from": "Bauer-Kahan sponsor page; action routed through osaidefense.org",
+   "sourced_from": "Bauer-Kahan sponsor page and author explainer; action routed through osaidefense.org",
    "claims": [
     {
      "type": "fact",
@@ -15485,8 +15489,12 @@
      "text": "The sponsor page says frontier developers must assess their models for catastrophic risk before internal use and release, large frontier developers get state-assigned embedded evaluators, and the California Office of Emergency Services can issue emergency orders."
     },
     {
+     "type": "fact",
+     "text": "The author explainer sets the frontier developer line above $10 million in frontier AI research spending in 12 months and the large frontier developer line above $100 million, so a small builder is not covered today."
+    },
+    {
      "type": "judgment",
-     "text": "The sponsor page names no open source carve-out, so a developer who releases a frontier model openly could face the same pre-release assessment as a closed lab."
+     "text": "The bill text names no open source carve-out, so a covered developer who releases a frontier model openly could face the same pre-release assessment as a closed lab."
     },
     {
      "type": "assumption",
@@ -15511,10 +15519,16 @@
      "source_name": "Bauer-Kahan sponsor page summary of AB 1"
     },
     {
-     "claim": "The sponsor page names no open source carve-out, so a developer who releases a frontier model openly could face the same pre-release assessment as a closed lab.",
+     "claim": "The author explainer sets the frontier developer line above $10 million in frontier AI research spending in 12 months and the large frontier developer line above $100 million, so a small builder is not covered today.",
+     "source": "B",
+     "information": "2",
+     "source_name": "author explainer at assureact.org"
+    },
+    {
+     "claim": "The bill text names no open source carve-out, so a covered developer who releases a frontier model openly could face the same pre-release assessment as a closed lab.",
      "source": "B",
      "information": "3",
-     "source_name": "analyst judgment based on the Bauer-Kahan sponsor page"
+     "source_name": "analyst judgment based on the AB 1 bill text and author explainer"
     },
     {
      "claim": "Your California state senator and assemblymember will hear a constituent concern about open model releases before any committee hearing.",
