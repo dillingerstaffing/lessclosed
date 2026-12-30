@@ -448,6 +448,110 @@
   {
    "date": "2026-12-30",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "D-FINE-seg code on GitHub",
+     "url": "https://github.com/ArgoHA/D-FINE-seg"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked form review pilot with D-FINE-seg-pose to one small fitness app or coaching studio, recorded video only",
+   "why": "ArgoSA published D-FINE-seg-pose on December 26, 2026 with code and weights under Apache 2.0, so you may sell work built on it with no revenue cap and no territory limit. You call it open weights, a subset of open source, not fully open source, because the weights trained on COCO annotations and nobody can rebuild the exact model from released material alone. That plain license is the reason for this open weights pick: the card positions it as an Apache 2.0 alternative to Ultralytics YOLO pose models, whose terms can force a paid commercial license or open sourcing for a closed product. The S size holds 13.46 million parameters, returns person boxes plus 17 keypoints with presence and visibility scores, and exports to TensorRT, ONNX, OpenVINO, and CoreML, so a laptop or phone at the client site runs it and no video leaves the building. The maker reports 66.68 keypoint AP on COCO val2017 and 1.97 milliseconds end to end on an RTX 5070 Ti, and you treat both as maker numbers until the client judges its own sessions. Your customer type is one small fitness app maker, online coaching studio, or physio practice where a coach scrubs client form video by hand every week. Their pain recurs at every session review, when coach time goes to counting reps and checking joint angles frame by frame. You reach them through indie fitness app communities and local studios with one sample run on a recorded session they own. You sell one narrow pilot only: the model drafts rep counts and joint angle overlays on recorded sessions, a human checks every result, and you make no medical diagnosis claim. You test a price of $750 to $1,500 for setup plus a first checked batch.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small fitness app or coaching studio for a human checked D-FINE-seg-pose form review pilot judged on its own recorded sessions.",
+   "confidence": "low, based on the official D-FINE-seg-pose card for license, sizes, exports, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one checked pilot after the studio sees its own recorded sessions drafted with rep counts and joint angles. You keep per seat or per location fees when the pilot sticks.",
+    "Social": "You build bridging ties with small fitness app makers and coaching studios who still scrub form video by hand. You become the person who cuts their review time without sending client video to a cloud service.",
+    "Health": "You run one bounded pilot on recorded sessions and check flagged frames at a pace you set, with no live class duty. You finish the batch and leave the rest of your week intact.",
+    "Moral": "You give the studio Apache 2.0 code and weights it can keep and inspect, with client video staying on its own machines. You state plainly that a human checks every result and the tool never diagnoses anyone."
+   },
+   "sourced_from": "D-FINE-seg-pose model card, ArgoSA",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ArgoSA/D-FINE-seg-pose",
+    "label": "D-FINE-seg-pose model card"
+   },
+   "url": "https://huggingface.co/ArgoSA/D-FINE-seg-pose",
+   "hypotheses": [
+    "One small fitness app or coaching studio pays for a human checked form review pilot after seeing its own recorded sessions drafted.",
+    "Keypoints fail on real gym video, or no studio pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the studio accepts drafted counts and angles from its own sessions supports the first hypothesis. Failed keypoints on real video or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small fitness app maker, online coaching studio, or physio practice that reviews client form video by hand and will judge a checked pilot on its own recorded sessions before paying.",
+     "test": "Offer one sample on their own recorded session and one paid $750 to $1,500 pilot to five such studios and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The studio accepts drafted rep counts and joint angles from its own sessions",
+    "The studio measures coach review time saved after human checking",
+    "One small fitness app or coaching studio pays for the pilot"
+   ],
+   "reroute_if": "Your pilot saves coach review time on their own sessions and one studio pays: stay Exploit and sell the next studio. Keypoints fail on real gym video: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "ArgoSA published D-FINE-seg-pose on December 26, 2026 with code and weights under Apache 2.0, trained on COCO annotations under CC BY 4.0."
+    },
+    {
+     "type": "fact",
+     "text": "The S size holds 13.46 million parameters, returns person boxes plus 17 keypoints, and exports to TensorRT, ONNX, OpenVINO, and CoreML."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 66.68 keypoint AP on COCO val2017 and 1.97 milliseconds end to end on an RTX 5070 Ti for the S size."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small fitness app maker, online coaching studio, or physio practice that reviews client form video by hand and will judge a checked pilot on its own recorded sessions before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small fitness app or coaching studio for a human checked D-FINE-seg-pose form review pilot judged on its own recorded sessions."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "ArgoSA published D-FINE-seg-pose on December 26, 2026 with code and weights under Apache 2.0, trained on COCO annotations under CC BY 4.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "D-FINE-seg-pose model card, ArgoSA"
+    },
+    {
+     "claim": "The S size holds 13.46 million parameters, returns person boxes plus 17 keypoints, and exports to TensorRT, ONNX, OpenVINO, and CoreML.",
+     "source": "A",
+     "information": "1",
+     "source_name": "D-FINE-seg-pose model card, ArgoSA"
+    },
+    {
+     "claim": "The maker reports 66.68 keypoint AP on COCO val2017 and 1.97 milliseconds end to end on an RTX 5070 Ti for the S size.",
+     "source": "A",
+     "information": "2",
+     "source_name": "D-FINE-seg-pose model card, ArgoSA"
+    },
+    {
+     "claim": "You can reach one small fitness app maker, online coaching studio, or physio practice that reviews client form video by hand and will judge a checked pilot on its own recorded sessions before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small fitness app or coaching studio for a human checked D-FINE-seg-pose form review pilot judged on its own recorded sessions.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [],
    "scripts": {},
    "featured": false,
