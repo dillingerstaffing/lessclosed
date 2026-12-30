@@ -448,6 +448,100 @@
   {
    "date": "2026-12-30",
    "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "AlphaBrain2.0 RoboCasa365 code repository",
+     "url": "https://github.com/AlphaBrainGroup/AlphaBrain2_0_RoboCasa365"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "unlicensed",
+   "title": "Do not sell a robot manipulation pilot on AlphaBrain 2.0 RoboCasa365 weights: the release is eval only and the weights list license other with no commercial grant",
+   "why": "AI2 Robotics XLab published AlphaBrain2.0 RoboCasa365 weights on December 24, 2026, for a 50 task kitchen benchmark. The weights card lists license other and states no commercial grant. The code repository calls the release eval only, and its MIT license text covers the software and documentation files. A small robotics integrator could hear this called open source and quote a paid manipulation pilot on these weights. You call this open weights only in the loose sense that weights download, a subset of open source at best, not fully open source, because no weights license grant is stated and no rebuild path is established. The maker reports 64.67 percent overall in simulation, with 47.96 percent on unseen composite tasks, so the score does not settle a client job either. You sell no pilot, integration, or hosted demo on the RoboCasa365 weights until AI2 Robotics publishes weights terms that permit the sale, and you offer a supervised pilot on a robot model whose weights license permits client work.",
+   "likelihood": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid robot manipulation pilot built on AlphaBrain 2.0 RoboCasa365 weights until a weights license is published.",
+   "confidence": "high, based on the AlphaBrain2.0 RoboCasa365 weights card license field and the eval only code repository readme and license text",
+   "impacts": {
+    "Financial": "You keep your money by skipping GPU evaluation runs and integration hours you cannot lawfully sell. You spend the same hours on a robot model whose weights license permits client work.",
+    "Social": "You build bridging ties with small robotics integrators by naming the missing weights grant before a quote. You become the person who reads the weights card, not only the announcement.",
+    "Health": "You avoid long simulator setup and evaluation runs for weights you cannot use in paid work. You keep your week for pilots you can lawfully deliver.",
+    "Moral": "You respect the terms the maker states while you defend models readers can lawfully use. You show clients the missing grant instead of hiding it behind an open source headline."
+   },
+   "sourced_from": "AlphaBrain2.0 RoboCasa365 weights card and code repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/AlphaBrain2/AlphaBrain2_0_RoboCasa365",
+    "label": "AlphaBrain2.0 RoboCasa365 weights card"
+   },
+   "url": "https://huggingface.co/AlphaBrain2/AlphaBrain2_0_RoboCasa365",
+   "hypotheses": [
+    "A reader who skips the RoboCasa365 weights avoids building paid robot work on weights with no stated license grant.",
+    "AI2 Robotics publishes weights terms that permit commercial pilots, and a scored sell a service test becomes lawful."
+   ],
+   "diagnostic_evidence": "The weights card license field and the eval only readme support the first hypothesis. A published weights license supports the second.",
+   "assumptions": [
+    {
+     "text": "You could otherwise reach one small robotics integrator or robot shop that would pay for a manipulation pilot.",
+     "test": "Check the weights card for a published weights license before any quote, and count lawful paid pilots only after terms appear.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "AI2 Robotics publishes AlphaBrain 2.0 weights terms on the weights card or repository",
+    "A weights license appears that permits commercial pilot work",
+    "The weights package leaves the card or stays eval only"
+   ],
+   "reroute_if": "AI2 Robotics publishes weights terms that permit the sale: move to Exploit and test one supervised pilot scored on the client tasks. No terms appear: stay Ignore.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AI2 Robotics XLab published AlphaBrain2.0 RoboCasa365 weights on December 24, 2026, and the weights card lists license other with no commercial grant stated."
+    },
+    {
+     "type": "fact",
+     "text": "The code repository calls the release eval only, its MIT license text covers the software and documentation files, and the maker reports 64.67 percent overall and 47.96 percent on unseen composite tasks in simulation."
+    },
+    {
+     "type": "assumption",
+     "text": "You could otherwise reach one small robotics integrator or robot shop that would pay for a manipulation pilot."
+    },
+    {
+     "type": "judgment",
+     "text": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid robot manipulation pilot built on AlphaBrain 2.0 RoboCasa365 weights until a weights license is published."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AI2 Robotics XLab published AlphaBrain2.0 RoboCasa365 weights on December 24, 2026, and the weights card lists license other with no commercial grant stated.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AlphaBrain2.0 RoboCasa365 weights card"
+    },
+    {
+     "claim": "The code repository calls the release eval only, its MIT license text covers the software and documentation files, and the maker reports 64.67 percent overall and 47.96 percent on unseen composite tasks in simulation.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AlphaBrain2.0 RoboCasa365 code repository and weights card"
+    },
+    {
+     "claim": "You could otherwise reach one small robotics integrator or robot shop that would pay for a manipulation pilot.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Almost certain (over 95%) you complete the Ignore step today by skipping any paid robot manipulation pilot built on AlphaBrain 2.0 RoboCasa365 weights until a weights license is published.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the weights card and repository terms"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
    "links": [
     {
      "label": "LibreYOLO26 code on GitHub",
