@@ -450,6 +450,120 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [
     {
+     "label": "LibreYOLO26 code on GitHub",
+     "url": "https://github.com/LibreYOLO/libreyolo26"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked fine tuned detection pilot with LibreYOLO26m to one small warehouse or farm operator, judged on its own camera frames",
+   "why": "LibreYOLO published LibreYOLO26 on December 28, 2026 with code and weights under Apache 2.0, so you may sell work built on it with no revenue cap and no territory limit. You call it open weights, a subset of open source, not fully open source, because the backbone starts from a D-FINE Objects365 checkpoint that itself started from PaddleClas ImageNet weights, and nobody can rebuild the exact model from released material alone. That plain license is the reason for this open weights pick: a closed product built on it owes no AGPL license toll and no paid commercial license. The medium size holds 12.37 million parameters, finds the 80 COCO classes in 640 by 640 frames, and ships as a 50.0 MB file, so a small machine at the client site runs it and no camera frames leave the building. The maker reports 52.4 box mAP on COCO and 60.2 mAP on RF100-VL fine tuning, and you treat both as maker numbers until the client judges its own frames. Your customer type is one small warehouse, retail stockroom, or farm operator where staff count boxes, pallets, or produce by eye from camera frames every week. Their pain recurs at every stock count, when staff time goes to scanning frames and tallying items by hand. You reach them through local operator groups and trade counters with one sample run on frames they own. You sell one narrow pilot only: you fine tune the model on their labeled frames, it drafts counts and boxes, and a human checks every result before anyone acts on it. You test a price of $750 to $1,500 for setup plus a first checked batch.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small warehouse or farm operator for a human checked LibreYOLO26m detection pilot judged on its own camera frames.",
+   "confidence": "low, based on the official LibreYOLO26m card for license, size, training data, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one checked pilot after the operator sees its own frames drafted with counts and boxes. You keep per site fees when the pilot sticks.",
+    "Social": "You build bridging ties with small warehouse and farm operators who still count stock by eye. You become the person who cuts their counting time without sending camera frames to a cloud service.",
+    "Health": "You run one bounded pilot on recorded frames and check flagged results at a pace you set, with no live monitoring duty. You finish the batch and leave the rest of your week intact.",
+    "Moral": "You give the operator Apache 2.0 code and weights it can keep and inspect, with its frames staying on its own machines. You state plainly that a human checks every result before anyone acts on it."
+   },
+   "sourced_from": "LibreYOLO26m model card, LibreYOLO",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/LibreYOLO/LibreYOLO26m",
+    "label": "LibreYOLO26m model card"
+   },
+   "url": "https://huggingface.co/LibreYOLO/LibreYOLO26m",
+   "hypotheses": [
+    "One small warehouse or farm operator pays for a human checked detection pilot after seeing its own frames drafted.",
+    "Detection fails on real site frames, or no operator pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the operator accepts drafted counts from its own frames supports the first hypothesis. Failed detection on real frames or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small warehouse, retail stockroom, or farm operator that counts stock by eye from camera frames and will judge a checked pilot on its own frames before paying.",
+     "test": "Offer one sample on their own frames and one paid $750 to $1,500 pilot to five such operators and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The operator accepts drafted counts and boxes from its own frames",
+    "The operator measures counting time saved after human checking",
+    "One small warehouse or farm operator pays for the pilot"
+   ],
+   "reroute_if": "Your pilot saves counting time on their own frames and one operator pays: stay Exploit and sell the next operator. Detection fails on real site frames: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LibreYOLO published LibreYOLO26m on December 28, 2026 with weights under Apache 2.0 and credits in a NOTICE file."
+    },
+    {
+     "type": "fact",
+     "text": "The medium size holds 12.37 million parameters, finds the 80 COCO classes in 640 by 640 frames, and ships as a 50.0 MB file."
+    },
+    {
+     "type": "fact",
+     "text": "The backbone starts from a D-FINE Objects365 checkpoint that itself started from PaddleClas ImageNet weights, then trained on Objects365 v2 and fine tuned on COCO train2017."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 52.4 box mAP on COCO and 60.2 mAP on RF100-VL fine tuning for the medium size."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small warehouse, retail stockroom, or farm operator that counts stock by eye from camera frames and will judge a checked pilot on its own frames before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small warehouse or farm operator for a human checked LibreYOLO26m detection pilot judged on its own camera frames."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LibreYOLO published LibreYOLO26m on December 28, 2026 with weights under Apache 2.0 and credits in a NOTICE file.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LibreYOLO26m model card, LibreYOLO"
+    },
+    {
+     "claim": "The medium size holds 12.37 million parameters, finds the 80 COCO classes in 640 by 640 frames, and ships as a 50.0 MB file.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LibreYOLO26m model card, LibreYOLO"
+    },
+    {
+     "claim": "The backbone starts from a D-FINE Objects365 checkpoint that itself started from PaddleClas ImageNet weights, then trained on Objects365 v2 and fine tuned on COCO train2017.",
+     "source": "A",
+     "information": "1",
+     "source_name": "LibreYOLO26m model card, LibreYOLO"
+    },
+    {
+     "claim": "The maker reports 52.4 box mAP on COCO and 60.2 mAP on RF100-VL fine tuning for the medium size.",
+     "source": "A",
+     "information": "2",
+     "source_name": "LibreYOLO26m model card, LibreYOLO"
+    },
+    {
+     "claim": "You can reach one small warehouse, retail stockroom, or farm operator that counts stock by eye from camera frames and will judge a checked pilot on its own frames before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small warehouse or farm operator for a human checked LibreYOLO26m detection pilot judged on its own camera frames.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
      "label": "AtOCR code on GitHub",
      "url": "https://github.com/atdev-company/AtOCR"
     }
