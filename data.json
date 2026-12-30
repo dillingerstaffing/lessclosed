@@ -42723,6 +42723,100 @@
      "source_name": "analyst judgment based on the model card and untested demand"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "MiniMax H3 Community License Agreement text",
+     "url": "https://huggingface.co/yniw/MiniMax-H3-mmh3/blob/main/LICENSE"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not sell paid avatar calls on Duo 1.2 weights in the USA, EU, UK, or Republic of Korea: the Apache badge covers the code, not the weights",
+   "why": "inclusionAI scheduled the Duo 1.2 weights for December 28, 2026, with causal base, distilled, and quantized variants for real-time full-duplex audiovisual conversation. The GitHub repository carries an Apache 2.0 badge, and its license section says the project is released under Apache 2.0. The weights card says something narrower: these weights were initialized from MiniMax H3 and then trained by the Duo team, and it points readers to its LICENSE and NOTICE files for the applicable terms. The MiniMax H3 Community License Agreement excludes the European Union, the United Kingdom, the Republic of Korea, and the United States of America from its Applicable Territory. The supplied serving profile also wants eight NVIDIA GPUs, so a solo builder rents serious hardware before the first paid call. You call this open weights, a subset of open source, not fully open source, because the weights carry a territory limit and no full rebuild is established. You skip paid avatar calls on these weights in an excluded territory, and you pick an avatar model whose weights license permits your territory before you quote a client.",
+   "likelihood": "Very likely (about 90%) you complete the Ignore step this quarter by skipping Duo 1.2 for any paid avatar call work in the USA, EU, UK, or Republic of Korea.",
+   "confidence": "high, based on the Duo repository license section, the Duo 1.2 weights card license note, and the MiniMax H3 Community License Agreement territory definitions",
+   "impacts": {
+    "Financial": "You keep your money by skipping eight-GPU serving runs you cannot sell from in an excluded territory. You spend the same hours on an avatar model whose weights permit your client work.",
+    "Social": "You build bridging ties with avatar clients by naming the badge and weights mismatch before a quote. You become the person who reads the weights license, not only the code badge.",
+    "Health": "You avoid long downloads and serving setup for weights you cannot use in paid work. You keep your week for calls you can lawfully deliver.",
+    "Moral": "You respect the terms the weights carry while you defend models readers can lawfully use. You show clients the territory line instead of hiding it behind an Apache badge."
+   },
+   "sourced_from": "Duo repository and Duo 1.2 causal base weights card",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+    "label": "Duo 1.2 causal base weights card"
+   },
+   "url": "https://github.com/inclusionAI/Duo",
+   "hypotheses": [
+    "A reader in an excluded territory who skips Duo 1.2 avoids building paid avatar calls on weights the MiniMax H3 terms exclude there.",
+    "MiniMax or inclusionAI publishes wider territory terms or a separate license, and paid work in an excluded territory becomes lawful."
+   ],
+   "diagnostic_evidence": "The weights card license note and the territory definitions support the first hypothesis. A published territory change or separate license supports the second.",
+   "assumptions": [
+    {
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you.",
+     "test": "Check your territory and each client territory against the weights license before any download or quote.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The weights card still points to MiniMax H3 terms for the applicable license",
+    "MiniMax publishes a wider territory or a separate license path",
+    "A client asks for Duo 1.2 avatar calls from an excluded territory"
+   ],
+   "reroute_if": "The territory still excludes you: stay Ignore for paid work there. Terms widen or you gain a license: move to Ensure and test one call on rented hardware before you sell.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "inclusionAI scheduled Duo 1.2 weights for December 28, 2026, and the supplied serving profile wants eight NVIDIA GPUs."
+    },
+    {
+     "type": "fact",
+     "text": "The Duo repository license section says the project is released under Apache 2.0, while the Duo 1.2 weights card says the weights were initialized from MiniMax H3 and points to its LICENSE and NOTICE files, and the MiniMax H3 Community License Agreement excludes the European Union, the United Kingdom, the Republic of Korea, and the United States of America from its Applicable Territory."
+    },
+    {
+     "type": "assumption",
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you complete the Ignore step this quarter by skipping Duo 1.2 for any paid avatar call work in the USA, EU, UK, or Republic of Korea."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "inclusionAI scheduled Duo 1.2 weights for December 28, 2026, and the supplied serving profile wants eight NVIDIA GPUs.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Duo repository"
+    },
+    {
+     "claim": "The Duo repository license section says the project is released under Apache 2.0, while the Duo 1.2 weights card says the weights were initialized from MiniMax H3 and points to its LICENSE and NOTICE files, and the MiniMax H3 Community License Agreement excludes the European Union, the United Kingdom, the Republic of Korea, and the United States of America from its Applicable Territory.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Duo repository, Duo 1.2 weights card, and MiniMax H3 Community License Agreement"
+    },
+    {
+     "claim": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you complete the Ignore step this quarter by skipping Duo 1.2 for any paid avatar call work in the USA, EU, UK, or Republic of Korea.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the weights license terms"
+    }
+   ]
   }
  ],
  "capital_definitions": {
