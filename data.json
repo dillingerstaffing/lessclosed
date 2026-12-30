@@ -454,6 +454,105 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one offline Brazilian Portuguese transcription install with Bem-te-vi v2.0 to one small podcast or course maker, punctuation included, human checked first batch",
+   "why": "Marcelo Lauxen published Bem-te-vi v2.0, a 97.9 million parameter Brazilian Portuguese speech model, and the model card states the license is Apache 2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card names the training corpora but does not release the full training data or a recipe you can rebuild from. The deployed build takes 48.48 MiB with its language model, runs on a plain CPU with no PyTorch, and writes true casing, punctuation, and digits natively, so transcripts need less cleanup than lowercase output from small local models. Your customer type is one small Brazilian Portuguese podcast team, course maker, or indie voice note app maker paying per minute for cloud transcription today. Their recurring pain is plain: every episode or lesson costs cloud fees, sends their audio to a vendor, and still comes back needing fixes. You reach them by direct outreach with one transcript made from their own recording, with no enterprise sales cycle. You sell one narrow pilot only: one offline install on the customer machine plus one human checked first batch, judged on their own audio before more work follows. You test a price of $350 for the pilot install and checked batch. You state the limit plainly: the maker reports 10.63 percent normalized word error across a 2,418 clip blind suite and 8.83 percent on FLEURS pt_br clean, those scores are maker reported, the model transcribes finished recordings rather than live speech, so you sell batch transcription and voice notes, never live captions.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Brazilian Portuguese podcast or course maker for an offline Bem-te-vi v2.0 transcription install judged on its own recordings.",
+   "confidence": "low, based on the official Bem-te-vi model card for license, size, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $350 for one pilot install and checked batch after the maker hears transcripts from its own recordings. You keep batch fees when the maker sends the next season or course.",
+    "Social": "You build bridging ties with small Brazilian Portuguese podcast and course makers who pay cloud fees today. You become the person who keeps their recordings on their own machine.",
+    "Health": "You run one bounded install and one checked batch at a pace you set, with no live deadline pressure. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the maker Apache 2.0 weights it can keep and run on its own recordings. You state plainly that the scores are maker reported and that a human checks the first batch."
+   },
+   "sourced_from": "Bem-te-vi model card, marcelolx",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/marcelolx/bemtevi",
+    "label": "Bem-te-vi model card"
+   },
+   "url": "https://huggingface.co/marcelolx/bemtevi",
+   "hypotheses": [
+    "One small Brazilian Portuguese podcast or course maker pays for an offline transcription install after hearing transcripts from its own recordings.",
+    "The transcripts fail the maker own listening test, or no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the maker accepts transcripts from its own recordings supports the first hypothesis. Rejected transcripts or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Brazilian Portuguese podcast or course maker paying for cloud transcription that will judge transcripts on its own recordings before paying.",
+     "test": "Offer one transcript from their own recording and one paid $350 pilot to five such makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The maker accepts transcripts made from its own recordings",
+    "The maker compares the pilot price against its cloud transcription fees",
+    "One small podcast or course maker pays for the pilot install"
+   ],
+   "reroute_if": "Your transcripts pass on their own recordings and one maker pays: stay Exploit and sell the next batch. The transcripts fail on real recordings: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The Bem-te-vi model card states the license is Apache 2.0 and describes v2.0 as a 97.9 million parameter Brazilian Portuguese on-device speech model with native true casing, punctuation, and digits."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the deployed v2.0 build takes 48.48 MiB with its optional language model and runs on CPU with no PyTorch required."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 10.63 percent normalized word error across a 2,418 clip blind suite and 8.83 percent on FLEURS pt_br clean, marked self-reported on the card."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Brazilian Portuguese podcast or course maker paying for cloud transcription that will judge transcripts on its own recordings before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Brazilian Portuguese podcast or course maker for an offline Bem-te-vi v2.0 transcription install judged on its own recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The Bem-te-vi model card states the license is Apache 2.0 and describes v2.0 as a 97.9 million parameter Brazilian Portuguese on-device speech model with native true casing, punctuation, and digits.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bem-te-vi model card license and model sections, marcelolx"
+    },
+    {
+     "claim": "The card states the deployed v2.0 build takes 48.48 MiB with its optional language model and runs on CPU with no PyTorch required.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Bem-te-vi model card footprint section, marcelolx"
+    },
+    {
+     "claim": "The maker reports 10.63 percent normalized word error across a 2,418 clip blind suite and 8.83 percent on FLEURS pt_br clean, marked self-reported on the card.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Bem-te-vi model card benchmark table, maker run"
+    },
+    {
+     "claim": "You can reach one small Brazilian Portuguese podcast or course maker paying for cloud transcription that will judge transcripts on its own recordings before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Brazilian Portuguese podcast or course maker for an offline Bem-te-vi v2.0 transcription install judged on its own recordings.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, size, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one supervised live camera support pilot with MiniCPM-o 5.5 to one small equipment repair or IT support firm, English only, human escalation",
    "why": "OpenBMB open sourced MiniCPM-o 5.5 on December 29, 2026, with code and model weights under Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the release gives you no training data or training recipe you can rebuild from. The 35B-A3B mixture of experts model watches live video and listens to audio while it speaks, reasons, and calls tools, and it runs through vLLM, SGLang, and llama.cpp, so you can host it on a machine you control. Your customer type is one small equipment repair or IT support firm whose field techs video call a senior tech to identify parts and next steps. Their recurring pain is plain: the senior tech is the bottleneck, and every stuck field call waits on one person. You reach them by direct outreach with a demo scored on their own recorded calls, with no enterprise sales cycle. You sell one narrow pilot only: a supervised assistant that watches the camera feed, talks through a checklist, and calls a manual lookup tool, with a human able to take over at any moment, in English only, judged on the firm own recorded calls. You test a price of $750 for a two week pilot on one product line. You state the limit plainly: the benchmark scores are maker reported with no independent replication yet, so you sell the scored evaluation, never an autonomous customer facing agent.",
    "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small repair or IT support firm for a supervised MiniCPM-o 5.5 live camera support pilot judged on its own recorded calls.",
