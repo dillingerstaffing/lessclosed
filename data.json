@@ -446,6 +446,118 @@
  ],
  "opportunities": [
   {
+   "title": "Ask four state legislatures to exempt open releases from the five governor AI framework",
+   "decision": "Ensure",
+   "date": "2026-12-30",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "openness": "both",
+   "why": "On December 30, 2026, Governors Josh Shapiro of Pennsylvania, Matt Meyer of Delaware, Abigail Spanberger of Virginia, and Wes Moore of Maryland joined Governor Mikie Sherrill of New Jersey in a joint AI framework, announced in a governor release that reprints their shared op-ed. The five governors call the framework a blueprint for policy in their states. It asks for immediate disclosure of imminent safety concerns, government kill procedures that can order a company to shut a system down, liability for harm, government oversight of recursive self improvement with authority to stop it, and independent safety testing of every new model before release and after it goes public, paid by the company. The framework names no exemption for open source software or open weight models, sets no thresholds, and publishes no bill text, so a testing duty written for frontier labs could reach a person who simply publishes weights. You read and discuss the framework at osaidefense.org first, then you contact your state legislators now, before bill text hardens, and you ask them to protect publication of open source software and open weight models, write clear thresholds, and place duties on deployers who control how a system is used.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step today by contacting your state legislators through osaidefense.org.",
+   "confidence": "high, on the framework principles, based on the governor release, with bill text, thresholds, and exemptions still unwritten",
+   "impacts": {
+    "Financial": "You keep selling open models in your state with no testing fees written for frontier labs. You spend your budget on models and users, not lab scale compliance.",
+    "Social": "You write your legislators beside other open builders in your state. You build a bonding tie with developers who need the same exemption.",
+    "Health": "You settle your position with one message today instead of tracking five state bill drafts nightly. You keep your evenings for rest and work you choose.",
+    "Moral": "You defend creating and distributing open source AI before a vote forces the choice. You keep faith with open release even if no one else sees the message."
+   },
+   "sourced_from": "Governor Sherrill joint AI safety announcement, December 30, 2026",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.nj.gov/governor/news/2026/20261230a.shtml",
+    "label": "Five governor framework release"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#five-governor-framework",
+   "links": [
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    }
+   ],
+   "question_type": "warning",
+   "hypotheses": [
+    "Bill text from the framework protects publication of open source software and open weight models with clear thresholds.",
+    "Bill text advances kill procedures, testing fees, and shutdown authority with no open release exemption."
+   ],
+   "diagnostic_evidence": "Introduced text naming open source and open weight publication supports the first hypothesis. Introduced text with duties and no exemption supports the second.",
+   "assumptions": [
+    {
+     "text": "You build, release, or use open models in Pennsylvania, Delaware, Virginia, or Maryland, or you sell to people who do.",
+     "test": "You name one open model you release or use before you write.",
+     "review_date": "2027-01-29"
+    }
+   ],
+   "indicators": [
+    "A bill from the framework gets a number in Harrisburg, Dover, Richmond, or Annapolis",
+    "Bill text names open source or open weight publication",
+    "A governor takes executive action on the framework"
+   ],
+   "reroute_if": "Open releases win an exemption: move to Exploit and build under clear thresholds. Duties advance with no exemption: stay Ensure and track committee votes. The framework stalls: stay Ensure and watch for the next draft.",
+   "featured": true,
+   "review": "Not yet reviewed",
+   "scripts": {
+    "State legislator ask": "I am asking you to protect open source developers in any AI bill that comes from the five governor framework. The framework calls for kill procedures, company paid safety testing before release, and shutdown authority, and it names no exemption for people who publish open source software or open weight models. Please write clear thresholds, protect publication, and place duties on deployers who control how a system is used.",
+    "Small builder point": "A two person shop cannot carry compliance built for frontier labs. Please make sure definitions and thresholds match real risk, so a volunteer project or a small business does not get swept in by accident."
+   },
+   "claims": [
+    {
+     "type": "fact",
+     "text": "On December 30, 2026, the governors of New Jersey, Pennsylvania, Delaware, Virginia, and Maryland announced a joint AI framework as a blueprint for policy in their states."
+    },
+    {
+     "type": "fact",
+     "text": "The framework calls for disclosure of imminent safety concerns, government kill procedures, liability for harm, oversight of recursive self improvement, and independent safety testing before release and after a model goes public, paid by the company."
+    },
+    {
+     "type": "fact",
+     "text": "The framework release names no exemption for open source software or open weight models, and it publishes no bill text or thresholds."
+    },
+    {
+     "type": "assumption",
+     "text": "You build, release, or use open models in Pennsylvania, Delaware, Virginia, or Maryland, or you sell to people who do."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step today by contacting your state legislators through osaidefense.org."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "On December 30, 2026, the governors of New Jersey, Pennsylvania, Delaware, Virginia, and Maryland announced a joint AI framework as a blueprint for policy in their states.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Sherrill joint AI safety announcement"
+    },
+    {
+     "claim": "The framework calls for disclosure of imminent safety concerns, government kill procedures, liability for harm, oversight of recursive self improvement, and independent safety testing before release and after a model goes public, paid by the company.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Sherrill joint AI safety announcement"
+    },
+    {
+     "claim": "The framework release names no exemption for open source software or open weight models, and it publishes no bill text or thresholds.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Governor Sherrill joint AI safety announcement"
+    },
+    {
+     "claim": "You build, release, or use open models in Pennsylvania, Delaware, Virginia, or Maryland, or you sell to people who do.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step today by contacting your state legislators through osaidefense.org.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the cited source and the stated gates"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [
@@ -24877,7 +24989,7 @@
    "date": "2026-12-17",
    "capital": "Financial, Social bridging, Health, Moral",
    "openness": "open source",
-   "why": "Kaggle runs Name That LLM, a featured code competition that pays $50,000 across ten equal cash prizes of $5,000 for places 1 to 10. You enter by January 6, 2027 and submit by January 13, 2027 a notebook that labels each short passage with one of 18 named frontier models, scored on balanced accuracy with the internet off. You build the classifier on open models and open code you can publish after the contest, so the result is provenance tooling anyone can rerun. The $5,000 figure is the prize one winning team earns, and the $50,000 is the whole pool. You publish the classifier weights and training data as one open model that anyone can rerun and redistribute.",
+   "why": "Kaggle runs Name That LLM, a featured code competition that pays $50,000 across ten equal cash prizes of $5,000 for places 1 to 10. You enter by January 6, 2027 and submit by January 13, 2027 a notebook that labels each short passage with one of 18 named frontier models, scored on balanced accuracy with the internet off. You build the classifier on open models and open code you can publish after the contest, so the result is provenance tooling anyone can rerun. The $5,000 figure is the prize one winning team earns, and the $50,000 is the whole pool. Only the top ten teams win cash and no typical tier exists, so none of it is counted in the money totals. You publish the classifier weights and training data as one open model that anyone can rerun and redistribute.",
    "likelihood": "Very unlikely (about 10%) you complete the Exploit step by placing in the top 10 and winning $5,000 with one submitted model attribution classifier by January 13.",
    "confidence": "medium, based on the Kaggle competition page for the prize pool and task, with the split and dates from competition coverage checked against Kaggle",
    "impacts": {
@@ -24913,10 +25025,6 @@
     "Final places and prizes post after January 13, 2027"
    ],
    "reroute_if": "You place in the top ten: stay Exploit and publish the winning code openly. You miss the prizes: move to Share and send the classifier to builders who need attribution. Entry closes before you join: move to Ignore for this competition.",
-   "money": {
-    "kind": "cash",
-    "amount_usd": 5000
-   },
    "claims": [
     {
      "type": "fact",
@@ -31130,7 +31238,7 @@
    "openness": "open weights",
    "capital": "Financial, Social bridging, Health, Moral",
    "why": "The Department of Energy announced up to $20 million for Genesis Mission Platform projects, with individual awards up to $2 million. Topic Area 1 pays to develop open weight science models, so the open model is the funded work itself. Applications need a lead institution and at least one collaborating institution, projects must build on existing products or tools, and applications are due January 15, 2027 at 5:00 p.m. Eastern. The announcement names no licence for the weights, so you ask the team to state an open licence in the proposal. You send this call to one US research team that can lead, and you offer to join as the builder who ships the open release.",
-   "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+   "url": "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
    "evidence": {
     "primary": true,
     "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
