@@ -454,6 +454,105 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one supervised DM1-Flash bench evaluation to one small robotics integrator, simulation first",
+   "why": "Dexmal released DM1-Flash, a 5B robot policy model, and the model card states the weights and the Qwen3.5-4B backbone are both licensed under Apache 2.0, so you may sell work built on the weights. You call it open weights, a subset of open source, not fully open source, because the card releases no training data or training recipe you can rebuild from. One checkpoint carries nine robot profiles, including Franka, ALOHA, SO-101, and PiperX, and the maker tested inference on one RTX 4090 with 24 GB, so a lab can judge the same weights on the arm it already owns. Your customer type is one small robotics integrator or lab with a supported arm and a supported GPU that pays staff to hand program each new pick, sort, or kitting task. Their recurring pain is plain: every new task costs engineer time before anyone learns whether a learned policy can do it at all. You reach them by direct outreach with a scored plan for their own tasks, with no enterprise sales cycle. You sell one narrow pilot only: a supervised bench evaluation, simulation or offline replay first, then controlled trials with a human able to stop motion, scored by success rate on the client own tasks before any rollout follows. You test a price of $1,500 to $3,500 for the evaluation. You state the limits plainly: the maker reports 62.92 percent success across 178 real tasks in Thinking mode and 35.00 percent on RoboChallenge Zero, both maker reported, RTX 4090 D, H100 PCIe, and H200 are unsupported, and you confirm the runtime terms in writing before you charge for a deployment, so you sell the measured evaluation, never unsupervised actuation or a production success promise.",
+   "likelihood": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying small robotics integrator for a supervised DM1-Flash bench evaluation scored on its own tasks.",
+   "confidence": "low, based on the official DM1-Flash model card for license, profiles, hardware, and maker reported scores, with client demand and runtime terms untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,500 for one supervised bench evaluation after the integrator accepts a scored plan for its own tasks. You keep follow-on fees when the lab pays to judge the next task set.",
+    "Social": "You build bridging ties with small robotics integrators and labs that own supported arms. You become the person who measures a learned policy on their bench before they commit engineer weeks.",
+    "Health": "You run one bounded bench evaluation in simulation and controlled trials at a pace you set. You keep a human able to stop motion and you leave unsupervised running out of the work.",
+    "Moral": "You give the integrator Apache 2.0 weights it can keep, inspect, and run on its own bench. You state plainly that the scores are maker reported and that the public benchmark figure is far lower."
+   },
+   "sourced_from": "DM1-Flash model card, Dexmal",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Dexmal/DM1-Flash",
+    "label": "DM1-Flash model card"
+   },
+   "url": "https://huggingface.co/Dexmal/DM1-Flash",
+   "hypotheses": [
+    "One small robotics integrator pays for a supervised DM1-Flash bench evaluation scored on its own tasks.",
+    "The evaluation fails on the client own tasks, the runtime terms block a paid deployment, or no integrator pays you."
+   ],
+   "diagnostic_evidence": "A paid evaluation scored on the client own arm and tasks supports the first hypothesis. Failed trials, blocked runtime terms, or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small robotics integrator that owns a supported arm and GPU and will judge DM1-Flash on its own tasks before paying for more.",
+     "test": "Offer one scored bench evaluation to five such integrators and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The integrator confirms its arm profile and GPU are both supported",
+    "The integrator accepts simulation or offline replay before controlled trials",
+    "One small robotics integrator pays for the bench evaluation"
+   ],
+   "reroute_if": "Your evaluation scores well on the client own tasks and one integrator pays: stay Exploit and sell the next task set. The trials fail, the runtime terms block paid use, or no integrator pays: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "text": "The DM1-Flash model card states the weights and the Qwen3.5-4B backbone are both licensed under Apache 2.0.",
+     "type": "fact"
+    },
+    {
+     "text": "The card lists nine supported robot profiles and states RTX 4090 D, H100 PCIe, and H200 are unsupported, with inference tested on one RTX 4090 with 24 GB.",
+     "type": "fact"
+    },
+    {
+     "text": "The maker reports 62.92 percent success across 178 real tasks in Thinking mode and 35.00 percent on RoboChallenge Zero.",
+     "type": "fact"
+    },
+    {
+     "text": "You can reach one small robotics integrator that owns a supported arm and GPU and will judge DM1-Flash on its own tasks before paying for more.",
+     "type": "assumption"
+    },
+    {
+     "text": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying small robotics integrator for a supervised DM1-Flash bench evaluation scored on its own tasks.",
+     "type": "judgment"
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The DM1-Flash model card states the weights and the Qwen3.5-4B backbone are both licensed under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DM1-Flash model card license section, Dexmal"
+    },
+    {
+     "claim": "The card lists nine supported robot profiles and states RTX 4090 D, H100 PCIe, and H200 are unsupported, with inference tested on one RTX 4090 with 24 GB.",
+     "source": "A",
+     "information": "1",
+     "source_name": "DM1-Flash model card hardware and client sections, Dexmal"
+    },
+    {
+     "claim": "The maker reports 62.92 percent success across 178 real tasks in Thinking mode and 35.00 percent on RoboChallenge Zero.",
+     "source": "B",
+     "information": "2",
+     "source_name": "DM1-Flash model card evaluation tables, maker run"
+    },
+    {
+     "claim": "You can reach one small robotics integrator that owns a supported arm and GPU and will judge DM1-Flash on its own tasks before paying for more.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very unlikely (about 15%) you complete the Exploit step this quarter by landing one paying small robotics integrator for a supervised DM1-Flash bench evaluation scored on its own tasks.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, hardware burden, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one offline Brazilian Portuguese transcription install with Bem-te-vi v2.0 to one small podcast or course maker, punctuation included, human checked first batch",
    "why": "Marcelo Lauxen published Bem-te-vi v2.0, a 97.9 million parameter Brazilian Portuguese speech model, and the model card states the license is Apache 2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card names the training corpora but does not release the full training data or a recipe you can rebuild from. The deployed build takes 48.48 MiB with its language model, runs on a plain CPU with no PyTorch, and writes true casing, punctuation, and digits natively, so transcripts need less cleanup than lowercase output from small local models. Your customer type is one small Brazilian Portuguese podcast team, course maker, or indie voice note app maker paying per minute for cloud transcription today. Their recurring pain is plain: every episode or lesson costs cloud fees, sends their audio to a vendor, and still comes back needing fixes. You reach them by direct outreach with one transcript made from their own recording, with no enterprise sales cycle. You sell one narrow pilot only: one offline install on the customer machine plus one human checked first batch, judged on their own audio before more work follows. You test a price of $350 for the pilot install and checked batch. You state the limit plainly: the maker reports 10.63 percent normalized word error across a 2,418 clip blind suite and 8.83 percent on FLEURS pt_br clean, those scores are maker reported, the model transcribes finished recordings rather than live speech, so you sell batch transcription and voice notes, never live captions.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Brazilian Portuguese podcast or course maker for an offline Bem-te-vi v2.0 transcription install judged on its own recordings.",
