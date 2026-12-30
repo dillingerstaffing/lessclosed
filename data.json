@@ -448,6 +448,120 @@
   {
    "date": "2026-12-30",
    "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
+     "label": "Peel Listen 1 docs",
+     "url": "https://peel.bot"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one offline English transcription setup with Peel Listen 1 to one podcaster, church, or local media maker, judged on its own recordings",
+   "why": "BananaPeelLabs published Peel Listen 1, a 65 million parameter English speech to text model you may use, change, and sell under Apache License 2.0, with the SpeedASR base under the same license. You call it open weights, a subset of open source, not fully open source, because the base model training data stays unpublished and nobody can rebuild the exact model from released material alone. That plain license is the reason for this open weights pick: you sell the setup and keep the fee, with no revenue cap and no per minute cloud bill. The 71 MB version runs on an ordinary processor with no graphics card and works without internet after the first download, so recordings stay on the client machine. The maker reports 93.5 percent average accuracy on seven public English tests from its own runs, and you treat that as a maker number until the client judges its own recordings. Your customer type is one podcaster, church, or local media maker that records English speech every week and pays a cloud service or types transcripts by hand. Their pain recurs with every episode or service, when show notes, captions, and archives wait on slow or costly transcription. You reach them through local creator and church media groups with one sample run on a recording they own. You sell one narrow setup only: a local transcription folder with hotwords for their names and terms, judged on clean single speaker English recordings, because the model handles English only and can write down a background voice. You test a price of $499 for setup, or $49 a month for a maintained local transcription folder.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying podcaster, church, or local media maker for an offline Peel Listen 1 transcription setup judged on its own recordings.",
+   "confidence": "low, based on the Peel Listen 1 model card for license, size, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $499 for one setup, or $49 a month for a maintained folder, after the maker sees its own recordings transcribed offline. You keep the fee because the Apache 2.0 license charges no toll.",
+    "Social": "You build bridging ties with podcasters, churches, and local media makers who record every week. You become the person who cuts their transcription bill without sending recordings to a cloud service.",
+    "Health": "You run one bounded setup on recorded files at a pace you set, with no live monitoring duty. You finish the install and leave the rest of your week intact.",
+    "Moral": "You give the client Apache 2.0 weights it can keep and inspect, with recordings staying on its own machine. You state plainly that the model handles English only and can write down a background voice."
+   },
+   "sourced_from": "Peel Listen 1 model card, BananaPeelLabs",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+    "label": "Peel Listen 1 model card"
+   },
+   "url": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+   "hypotheses": [
+    "One podcaster, church, or local media maker pays for an offline transcription setup after seeing its own recordings transcribed.",
+    "Accuracy on real recordings disappoints, or no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid setup after the client accepts transcripts from its own recordings supports the first hypothesis. Poor transcripts on real recordings or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one podcaster, church, or local media maker that records English speech every week and will judge an offline transcription setup on its own recordings before paying.",
+     "test": "Offer one sample on their own recording and one paid $499 setup to five such makers and count paid setups, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The client accepts transcripts from its own recordings",
+    "The client measures transcription time and cloud fees saved",
+    "One podcaster, church, or local media maker pays for the setup"
+   ],
+   "reroute_if": "Your setup saves time on their own recordings and one maker pays: stay Exploit and sell the next maker. Accuracy fails on real recordings: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "BananaPeelLabs published Peel Listen 1, a 65 million parameter English speech to text model, with 46 MB and 71 MB downloads that run on an ordinary processor with no graphics card."
+    },
+    {
+     "type": "fact",
+     "text": "The maker states you can use, change, and sell the model under Apache License 2.0, and the SpeedASR base model carries the same license."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 93.5 percent average accuracy for the 71 MB version on seven public English tests, from its own runs, not official leaderboard entries."
+    },
+    {
+     "type": "fact",
+     "text": "Peel Listen 1 handles English only, it can write down a background voice, and the base model training data stays unpublished, so nobody can rebuild the exact model from released material alone."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one podcaster, church, or local media maker that records English speech every week and will judge an offline transcription setup on its own recordings before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying podcaster, church, or local media maker for an offline Peel Listen 1 transcription setup judged on its own recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "BananaPeelLabs published Peel Listen 1, a 65 million parameter English speech to text model, with 46 MB and 71 MB downloads that run on an ordinary processor with no graphics card.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Peel Listen 1 model card, BananaPeelLabs"
+    },
+    {
+     "claim": "The maker states you can use, change, and sell the model under Apache License 2.0, and the SpeedASR base model carries the same license.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Peel Listen 1 model card, BananaPeelLabs"
+    },
+    {
+     "claim": "The maker reports 93.5 percent average accuracy for the 71 MB version on seven public English tests, from its own runs, not official leaderboard entries.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Peel Listen 1 model card, BananaPeelLabs"
+    },
+    {
+     "claim": "Peel Listen 1 handles English only, it can write down a background voice, and the base model training data stays unpublished, so nobody can rebuild the exact model from released material alone.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Peel Listen 1 model card, BananaPeelLabs"
+    },
+    {
+     "claim": "You can reach one podcaster, church, or local media maker that records English speech every week and will judge an offline transcription setup on its own recordings before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying podcaster, church, or local media maker for an offline Peel Listen 1 transcription setup judged on its own recordings.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
    "question_type": "warning",
    "links": [
     {
