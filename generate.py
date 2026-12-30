@@ -120,6 +120,8 @@ for o in opps:
         assert re.search(r"\byou\b",v.lower()), f"capital line needs a named actor: {o['title']} {cap}"
         assert re.search(r"\b(gain|keep|earn|build|avoid|protect|spend|save|finish|check|join|show|send|meet|start|leave|hold|defend|credit|preserve|stay|return|price|tell|discuss|introduce|reply|replies|answer|trust|use|run|download|seed|serve|contact|give|take|pay|work|sleep|name|ask|help|pass|put|close|set|watch|scan)\b",v.lower()), f"capital line needs a verb: {o['title']} {cap}"
     assert re.search(r"\b(bonding|bridging)\b",o["impacts"]["Social"].lower()), f"social line must name bonding or bridging: {o['title']}"
+    _social_kind=re.search(r"\b(bonding|bridging)\b",o["capital"].lower())
+    assert _social_kind and _social_kind.group(1) in o["impacts"]["Social"].lower(), f"capital field and social line disagree on bonding or bridging: {o['title']}"
     labels=("almost certain","very likely","likely","even chance","unlikely","very unlikely","remote")
     assert "%" in lik and any(t in lik for t in labels), f"likelihood not calibrated: {o['title']}"
     # Consistent format everywhere: every percentage carries its label
