@@ -450,6 +450,110 @@
    "capital": "Financial, Social bridging, Health, Moral",
    "links": [
     {
+     "label": "AtOCR code on GitHub",
+     "url": "https://github.com/atdev-company/AtOCR"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked nested table and checkbox pilot with AtOCR to one small course publisher or archive, judged on its own pages",
+   "why": "atdev-company published AtOCR with code, weights, and serving engine under Apache 2.0, so you may sell work built on it with no revenue cap and no territory limit. You call it open weights, a subset of open source, not fully open source, because the training kit is published but the training data is not, so nobody can rebuild the exact model from released material alone. The model holds 853 million parameters at 1.7 GB, takes one page image with one fixed prompt, and returns Markdown with HTML tables. You sell only the part plain OCR drops: tables inside tables, merged cells, checkbox tags, and stamp tags, converted to searchable Markdown a client can keep. The maker reports 17 tested languages and admits its nested table test is its own and mostly synthetic, so you treat every score as a maker number until the client judges its own pages. Your customer type is one small course publisher, training firm, or local archive digitizing scanned manuals and forms that plain OCR mangles and cloud OCR bills per page. Their pain recurs with every batch of pages whose tables and checkboxes come back as flat text someone must rebuild by hand. You reach them through local publisher and archive contacts with one sample run on pages they own. You sell one narrow pilot only: a first checked batch of their pages, a human checks every nested table and checkbox, and pages stay on machines you or the client control. You test a price of $750 to $1,500 for the pilot batch.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small course publisher, training firm, or archive for a human checked AtOCR pilot on its own pages with nested tables, checkboxes, and stamps.",
+   "confidence": "low, based on the official AtOCR card for license, size, output format, and maker reported scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 to $1,500 for one checked pilot batch after the publisher or archive sees its own nested tables and checkboxes come back as searchable Markdown. You keep per batch fees when the pilot sticks.",
+    "Social": "You build bridging ties with small course publishers, training firms, and archives that still rebuild mangled tables by hand. You become the person who digitizes their hardest pages without sending them to a cloud service.",
+    "Health": "You run one bounded batch at a pace you set and check flagged tables and checkboxes before delivery. You finish the batch and leave the rest of your week intact.",
+    "Moral": "You give the client Apache 2.0 code and weights it can keep and inspect, with its pages staying on machines it controls. You state plainly that a human checks every result and maker scores do not replace its own pages."
+   },
+   "sourced_from": "AtOCR model card, atdev-company",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/atdev-company/AtOCR",
+    "label": "AtOCR model card"
+   },
+   "url": "https://huggingface.co/atdev-company/AtOCR",
+   "hypotheses": [
+    "One small course publisher, training firm, or archive pays for a human checked AtOCR pilot after seeing its own nested tables, checkboxes, and stamps converted.",
+    "Nested tables fail on real client pages, or no publisher or archive pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the client accepts converted nested tables and checkboxes from its own pages supports the first hypothesis. Failed tables on real pages or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small course publisher, training firm, or local archive that digitizes scanned manuals or forms with nested tables, checkboxes, and stamps, and will judge a checked pilot on its own pages before paying.",
+     "test": "Offer one sample on their own pages and one paid $750 to $1,500 pilot to five such publishers or archives and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The client accepts converted nested tables and checkboxes from its own pages",
+    "The client measures hand rebuilding time saved after human checking",
+    "One small course publisher, training firm, or archive pays for the pilot"
+   ],
+   "reroute_if": "Your pilot saves hand rebuilding time on their own pages and one client pays: stay Exploit and sell the next publisher or archive. Nested tables fail on real pages: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "AtOCR is an 853 million parameter document model, 1.7 GB in bf16, with code, weights, and serving engine under Apache 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "AtOCR takes one page image with one fixed prompt and returns Markdown with HTML tables, including tables inside cells, plus checkbox and stamp tags."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 17 tested languages and admits its nested table test is its own and mostly synthetic, so scores are maker numbers until a client judges its own pages."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small course publisher, training firm, or local archive that digitizes scanned manuals or forms with nested tables, checkboxes, and stamps, and will judge a checked pilot on its own pages before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small course publisher, training firm, or archive for a human checked AtOCR pilot on its own pages with nested tables, checkboxes, and stamps."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "AtOCR is an 853 million parameter document model, 1.7 GB in bf16, with code, weights, and serving engine under Apache 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AtOCR model card, atdev-company"
+    },
+    {
+     "claim": "AtOCR takes one page image with one fixed prompt and returns Markdown with HTML tables, including tables inside cells, plus checkbox and stamp tags.",
+     "source": "A",
+     "information": "1",
+     "source_name": "AtOCR model card, atdev-company"
+    },
+    {
+     "claim": "The maker reports 17 tested languages and admits its nested table test is its own and mostly synthetic, so scores are maker numbers until a client judges its own pages.",
+     "source": "A",
+     "information": "2",
+     "source_name": "AtOCR model card, atdev-company"
+    },
+    {
+     "claim": "You can reach one small course publisher, training firm, or local archive that digitizes scanned manuals or forms with nested tables, checkboxes, and stamps, and will judge a checked pilot on its own pages before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small course publisher, training firm, or archive for a human checked AtOCR pilot on its own pages with nested tables, checkboxes, and stamps.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [
+    {
      "label": "D-FINE-seg code on GitHub",
      "url": "https://github.com/ArgoHA/D-FINE-seg"
     }
