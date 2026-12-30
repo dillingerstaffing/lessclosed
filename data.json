@@ -453,6 +453,204 @@
    "featured": false,
    "question_type": "estimative",
    "decision": "Exploit",
+   "openness": "open source",
+   "title": "Sell one human confirmed PlateLite plate prefill pilot to one small Indian parking or fleet operator, never for fines or access control",
+   "why": "Mithil Maske published PlateLite under Apache 2.0, and the card states the plate generator, training script, and full method are public and the model trained on generated plates with no real training photos, so you may sell work built on it and rebuild it from the public recipe. The maker reports 80 of 106 real Indian plates read fully correctly from close crops, and at confidence 0.9 or higher it answered 70 plates and got 3 wrong, on a small test that also chose the final model. Your customer type is one small Indian parking operator, fleet yard, or vehicle service business where staff type plate numbers from phone photos by hand every day. Their pain recurs at every vehicle entry, when one mistyped character breaks the record they search later. You reach them through local operator and fleet communities with one sample run on their own cropped plate photos. You sell one narrow pilot only: the model drafts each plate number offline and a human confirms every entry before it saves, judged on their own photos before more work follows. You test a price of $750 for the pilot. You state the limits plainly: cropped Indian plates only, a separate step must crop each plate, about one plate in four needs a human fix, and you never sell it for fines, access control, or any unattended decision.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Indian parking or fleet operator for a human confirmed PlateLite prefill pilot judged on its own plate photos.",
+   "confidence": "low, based on the official PlateLite card for license, training method, and maker reported plate scores, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $750 for one supervised pilot after the operator sees its own plate photos drafted for human confirmation. You keep support fees when the next yard or gate adopts the same flow.",
+    "Social": "You build bridging ties with small parking and fleet operators who still type plates by hand. You become the person who cuts their entry typing without hiding the error rate.",
+    "Health": "You run one bounded offline pilot and review flagged reads at a pace you set, with no live gate duty. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the operator Apache 2.0 code and weights it can keep, inspect, and rebuild from the public generator. You state plainly that a human confirms every plate and the tool never decides fines or access."
+   },
+   "sourced_from": "PlateLite model card, Mithil Maske",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/Mithil-AI/platelite",
+    "label": "PlateLite model card"
+   },
+   "url": "https://huggingface.co/Mithil-AI/platelite",
+   "hypotheses": [
+    "One small Indian parking or fleet operator pays for a human confirmed prefill pilot after seeing its own plate photos drafted.",
+    "The fix rate on real photos eats the typing savings, or no operator pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the operator accepts drafted plates from its own photos supports the first hypothesis. A high fix rate or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Indian parking operator, fleet yard, or vehicle service business that types plate numbers by hand and will judge a supervised prefill pilot on its own photos before paying.",
+     "test": "Offer one sample on their own cropped plate photos and one paid $750 pilot to five such operators and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The operator accepts drafted plates from its own photos",
+    "The operator measures typing time saved after human confirmation",
+    "One small Indian parking or fleet operator pays for the pilot"
+   ],
+   "reroute_if": "Your pilot saves typing time on their own photos and one operator pays: stay Exploit and sell the next yard. The fix rate eats the savings: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mithil Maske published PlateLite under Apache 2.0 with its plate generator, training script, and full method public, trained on generated plates with no real training photos."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 80 of 106 real Indian plates read fully correctly from close crops, and 70 answered at confidence 0.9 or higher with 3 wrong."
+    },
+    {
+     "type": "fact",
+     "text": "The card states PlateLite reads a cropped plate photo only, does not find plates in a full photo, and must not be used on its own for fines or access control."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Indian parking operator, fleet yard, or vehicle service business that types plate numbers by hand and will judge a supervised prefill pilot on its own photos before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Indian parking or fleet operator for a human confirmed PlateLite prefill pilot judged on its own plate photos."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mithil Maske published PlateLite under Apache 2.0 with its plate generator, training script, and full method public, trained on generated plates with no real training photos.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PlateLite model card, Mithil Maske"
+    },
+    {
+     "claim": "The maker reports 80 of 106 real Indian plates read fully correctly from close crops, and 70 answered at confidence 0.9 or higher with 3 wrong.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PlateLite model card, Mithil Maske"
+    },
+    {
+     "claim": "The card states PlateLite reads a cropped plate photo only, does not find plates in a full photo, and must not be used on its own for fines or access control.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PlateLite model card, Mithil Maske"
+    },
+    {
+     "claim": "You can reach one small Indian parking operator, fleet yard, or vehicle service business that types plate numbers by hand and will judge a supervised prefill pilot on its own photos before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Indian parking or fleet operator for a human confirmed PlateLite prefill pilot judged on its own plate photos.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked offline printed Urdu batch with PG-OCR Urdu v1 to one small Urdu publisher or archive, judged on its own scans",
+   "why": "loay published PG-OCR Urdu v1 on December 26, 2026, and the card states the release and its shared full page runtime are Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card does not release the full training data or a rebuild recipe. The maker reports 1.87 percent micro character error on 160 printed Urdu pages at 1.89 seconds per page on CPU, against 25.47 percent for Tesseract in the same table, and that score is maker run and not yet replicated by others. Your customer type is one small Urdu publisher, archive, or digitization shop whose printed Nastaliq backlist stays unsearchable because standard OCR reads it badly. Their pain recurs with every title they reissue and every scan batch a reader asks to search. You reach them through publisher and archive communities with one sample made from their own scans. You sell one narrow pilot only: an offline CPU install plus one human checked batch of printed pages turned into searchable text, judged on their own scans before more work follows. You test a price of $1,000 for the pilot. You state the limits plainly: printed pages only, no free form handwriting, and a human checks the batch, so you sell a checked conversion, never a promise that every page reads itself.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Urdu publisher or archive for a human checked PG-OCR Urdu v1 printed page batch judged on its own scans.",
+   "confidence": "low, based on the official PG-OCR Urdu v1 card for license, release date, and maker reported error rates, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $1,000 for one pilot batch after the publisher sees its own printed pages become searchable text. You keep per batch fees when the next title in the backlist ships.",
+    "Social": "You build bridging ties with small Urdu publishers and archives holding printed backlists. You become the person who makes their Nastaliq pages searchable offline.",
+    "Health": "You run one bounded offline batch on CPU and check pages at a pace you set, with no live deadline. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the publisher Apache-2.0 weights it can keep and run without sending its archive to a hosted service. You state plainly that the error score is maker run and a human checks every batch."
+   },
+   "sourced_from": "PG-OCR Urdu v1 model card, loay",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/loay/pg-ocr-urdu-v1",
+    "label": "PG-OCR Urdu v1 model card"
+   },
+   "url": "https://huggingface.co/loay/pg-ocr-urdu-v1",
+   "hypotheses": [
+    "One small Urdu publisher or archive pays for a human checked printed page batch after seeing its own scans converted.",
+    "The maker run score does not hold on the customer scans, or no publisher pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the publisher accepts converted pages from its own scans supports the first hypothesis. Rejected pages or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small Urdu publisher, archive, or digitization shop with printed backlists that will judge a sample batch on its own scans before paying.",
+     "test": "Offer one sample from their own scans and one paid $1,000 pilot to five such publishers or archives and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The publisher accepts converted pages from its own scans",
+    "The publisher compares the pilot price against manual retyping cost",
+    "One small Urdu publisher or archive pays for the pilot batch"
+   ],
+   "reroute_if": "Your batch passes on their own scans and one publisher pays: stay Exploit and sell the next batch. The error rate fails on real pages: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "loay published PG-OCR Urdu v1 on December 26, 2026, and the card states the release and its shared full page runtime are Apache-2.0."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports 1.87 percent micro character error on 160 printed Urdu pages at 1.89 seconds per page on CPU, against 25.47 percent for Tesseract 5.5.0 in the same table."
+    },
+    {
+     "type": "fact",
+     "text": "The card states the 21.6 MB INT8 model reads printed Nastaliq and Naskh Urdu and is not intended for free form cursive handwriting."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small Urdu publisher, archive, or digitization shop with printed backlists that will judge a sample batch on its own scans before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Urdu publisher or archive for a human checked PG-OCR Urdu v1 printed page batch judged on its own scans."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "loay published PG-OCR Urdu v1 on December 26, 2026, and the card states the release and its shared full page runtime are Apache-2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PG-OCR Urdu v1 model card, loay"
+    },
+    {
+     "claim": "The maker reports 1.87 percent micro character error on 160 printed Urdu pages at 1.89 seconds per page on CPU, against 25.47 percent for Tesseract 5.5.0 in the same table.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PG-OCR Urdu v1 model card, loay"
+    },
+    {
+     "claim": "The card states the 21.6 MB INT8 model reads printed Nastaliq and Naskh Urdu and is not intended for free form cursive handwriting.",
+     "source": "A",
+     "information": "1",
+     "source_name": "PG-OCR Urdu v1 model card, loay"
+    },
+    {
+     "claim": "You can reach one small Urdu publisher, archive, or digitization shop with printed backlists that will judge a sample batch on its own scans before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small Urdu publisher or archive for a human checked PG-OCR Urdu v1 printed page batch judged on its own scans.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one human checked expressive narration batch with Sophon-TTS to one small indie game or audiobook maker who needs laughter and sighs performed, not skipped",
    "why": "Adventists AI released Sophon-TTS 1.0.0 on December 28, 2026, and the card states code and weights are Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card does not release the full training data or a rebuild recipe. The model performs sound tags such as laughter, sighs, coughs, and stress inside the voice, and the maker reports tagged sounds are heard about 70 percent of the time in English where tag unaware systems score about zero. Your customer type is one small indie game studio, visual novel maker, or audiobook producer paying per character to a hosted voice service that cannot perform those sounds. Their pain recurs at every script revision and every new episode, when flat lines need another paid render. You reach them through indie game communities with one sample made from their own script. You sell one narrow pilot only: one expressive batch with a consented narrator voice or a stock voice, human checked line by line, judged on their own script before more work follows. You test a price of $750 for the pilot batch. You state the limits plainly: about three tagged sounds in ten are missed, deployment takes two environments on one GPU host, and any cloned voice needs documented consent from its owner, so you sell expressive batches, never a general voice install.",
