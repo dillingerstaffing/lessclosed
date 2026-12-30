@@ -454,6 +454,204 @@
    "featured": false,
    "decision": "Exploit",
    "openness": "open weights",
+   "title": "Sell one supervised live camera support pilot with MiniCPM-o 5.5 to one small equipment repair or IT support firm, English only, human escalation",
+   "why": "OpenBMB open sourced MiniCPM-o 5.5 on December 29, 2026, with code and model weights under Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the release gives you no training data or training recipe you can rebuild from. The 35B-A3B mixture of experts model watches live video and listens to audio while it speaks, reasons, and calls tools, and it runs through vLLM, SGLang, and llama.cpp, so you can host it on a machine you control. Your customer type is one small equipment repair or IT support firm whose field techs video call a senior tech to identify parts and next steps. Their recurring pain is plain: the senior tech is the bottleneck, and every stuck field call waits on one person. You reach them by direct outreach with a demo scored on their own recorded calls, with no enterprise sales cycle. You sell one narrow pilot only: a supervised assistant that watches the camera feed, talks through a checklist, and calls a manual lookup tool, with a human able to take over at any moment, in English only, judged on the firm own recorded calls. You test a price of $750 for a two week pilot on one product line. You state the limit plainly: the benchmark scores are maker reported with no independent replication yet, so you sell the scored evaluation, never an autonomous customer facing agent.",
+   "likelihood": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small repair or IT support firm for a supervised MiniCPM-o 5.5 live camera support pilot judged on its own recorded calls.",
+   "confidence": "low, based on the official MiniCPM-o repository for license, release date, and maker reported benchmarks, with client demand and shop floor performance untested",
+   "impacts": {
+    "Financial": "You earn $750 for one two week pilot after a demo scored on the firm own recorded calls wins the job. You keep fees when the firm adds a second product line.",
+    "Social": "You build bridging ties with small repair and IT support firms that lean on one senior tech. You become the person who gives their field techs a second pair of eyes.",
+    "Health": "You run one bounded supervised pilot at a pace you set, with a human able to take over every call. You finish the pilot and leave the rest of your week intact.",
+    "Moral": "You give the firm Apache-2.0 weights it can keep and run on its own calls. You state plainly that the benchmarks are maker reported and that a human stays in charge of every call."
+   },
+   "sourced_from": "MiniCPM-o repository, OpenBMB",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "label": "MiniCPM-o repository"
+   },
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "hypotheses": [
+    "One small repair or IT support firm pays for a supervised pilot after a demo passes on its own recorded calls.",
+    "The model fails on real recorded calls, or no firm pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after demo acceptance on the firm own recorded calls supports the first hypothesis. Demo rejection or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small repair or IT support firm that will judge a demo on its own recorded calls before paying.",
+     "test": "Offer a scored demo and one paid pilot to five such firms and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The firm accepts a demo scored on its own recorded calls",
+    "The firm compares the pilot price against senior tech hours saved",
+    "One small repair or IT support firm pays for a supervised pilot"
+   ],
+   "reroute_if": "Your demo passes on recorded calls and one firm pays: stay Exploit and sell the next product line. The model fails on real calls: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "OpenBMB open sourced MiniCPM-o 5.5 on December 29, 2026, and states code and model weights are released under Apache-2.0."
+    },
+    {
+     "type": "fact",
+     "text": "MiniCPM-o 5.5 is a 35B-A3B mixture of experts model that continuously processes live video and audio while speaking, reasoning, and calling tools, and it runs on vLLM, SGLang, and llama.cpp."
+    },
+    {
+     "type": "fact",
+     "text": "OpenBMB reports MiniCPM-o 5.5 scores 76.6 on Omni-StreamingEval and leads sub-100B omni-modal models on its chosen benchmarks."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small repair or IT support firm that will judge a demo on its own recorded calls before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small repair or IT support firm for a supervised MiniCPM-o 5.5 live camera support pilot judged on its own recorded calls."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "OpenBMB open sourced MiniCPM-o 5.5 on December 29, 2026, and states code and model weights are released under Apache-2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM-o repository news line and license section, OpenBMB"
+    },
+    {
+     "claim": "MiniCPM-o 5.5 is a 35B-A3B mixture of experts model that continuously processes live video and audio while speaking, reasoning, and calling tools, and it runs on vLLM, SGLang, and llama.cpp.",
+     "source": "A",
+     "information": "1",
+     "source_name": "MiniCPM-o repository model section, OpenBMB"
+    },
+    {
+     "claim": "OpenBMB reports MiniCPM-o 5.5 scores 76.6 on Omni-StreamingEval and leads sub-100B omni-modal models on its chosen benchmarks.",
+     "source": "B",
+     "information": "2",
+     "source_name": "MiniCPM-o repository evaluation section, maker run"
+    },
+    {
+     "claim": "You can reach one small repair or IT support firm that will judge a demo on its own recorded calls before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 20%) you complete the Exploit step this quarter by landing one paying small repair or IT support firm for a supervised MiniCPM-o 5.5 live camera support pilot judged on its own recorded calls.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, hardware, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one human checked stem pack batch with Meta Stem Fission v1-Large to one small label or sync library that owns its recordings, ten tracks first",
+   "why": "Meta released Stem Fission on December 23, 2026, with code and weights under the MIT license, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the release gives you no training data or training recipe you can rebuild from. The v1-Large model splits one song into vocals, drums, bass, and other stems as float WAV files, needs 4.1 GB of storage and 7 GB of video memory, and runs on one consumer graphics card you already own. Your customer type is one small indie label or sync library that owns its recordings but lost the multitracks, so it cannot license an instrumental or a remix version today. Their recurring pain is plain: a sync buyer asks for stems or an instrumental, and the label has only the finished mix. You reach them by direct outreach with one separated track from their own catalog, with no enterprise sales cycle. You sell one narrow batch only: ten tracks separated and human spot checked, for the rights holder only, judged on the label own ears before the rest of the catalog follows. You test a price of $299 for the ten track pilot, then $29 to $49 per track. You state the limit plainly: Meta reports human listeners rate the stems as highly as ground truth stems on average, that result is maker reported, and the MIT license grants no rights in anyone recordings, so you separate only tracks the client owns or controls.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small label or sync library for a human checked Stem Fission stem pack batch judged on its own recordings.",
+   "confidence": "low, based on the official Stem Fission repository for license, model size, and maker reported listening results, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $299 for one ten track pilot after the label hears stems from its own recordings. You keep per track fees when the label sends the next batch of its catalog.",
+    "Social": "You build bridging ties with small labels and sync libraries that sit on catalogs without multitracks. You become the person who makes their old recordings licensable again.",
+    "Health": "You run one bounded batch on your own machine at a pace you set, with a short human check per stem. You finish the batch and leave the rest of your week intact.",
+    "Moral": "You give the label MIT weights it can keep and run on recordings it owns. You state plainly that the listening result is maker reported and that you separate only tracks the client controls."
+   },
+   "sourced_from": "Stem Fission repository, facebookresearch",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "label": "Stem Fission repository"
+   },
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "hypotheses": [
+    "One small label or sync library pays for a stem pack batch after hearing stems from its own recordings.",
+    "The stems fail the label own listening test, or no label pays you."
+   ],
+   "diagnostic_evidence": "A paid batch after the label accepts stems from its own tracks supports the first hypothesis. Rejected stems or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one small label or sync library that owns recordings without multitracks and will judge stems on its own tracks before paying.",
+     "test": "Offer one separated track and one paid ten track batch to five such labels and count paid batches, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The label accepts stems separated from its own recordings",
+    "The label compares the batch price against a lost sync placement",
+    "One small label or sync library pays for a stem pack batch"
+   ],
+   "reroute_if": "Your stems pass the label listening test and one label pays: stay Exploit and sell the next batch. Stems fail on real catalog tracks: move to Ignore until a stronger release lands.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Meta released Stem Fission with code and weights under the MIT license, and the derived audio encoder weights are also MIT."
+    },
+    {
+     "type": "fact",
+     "text": "The v1-Large model splits a song into vocals, drums, bass, and other stems, holds 1,034M parameters, needs 4.1 GB of storage and 7 GB of video memory at bf16, and writes 32-bit float WAV files."
+    },
+    {
+     "type": "fact",
+     "text": "Meta reports human listeners rate Stem Fission stems just as highly as ground truth stems on average."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one small label or sync library that owns recordings without multitracks and will judge stems on its own tracks before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small label or sync library for a human checked Stem Fission stem pack batch judged on its own recordings."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Meta released Stem Fission with code and weights under the MIT license, and the derived audio encoder weights are also MIT.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Stem Fission repository license section, facebookresearch"
+    },
+    {
+     "claim": "The v1-Large model splits a song into vocals, drums, bass, and other stems, holds 1,034M parameters, needs 4.1 GB of storage and 7 GB of video memory at bf16, and writes 32-bit float WAV files.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Stem Fission repository model table and usage section"
+    },
+    {
+     "claim": "Meta reports human listeners rate Stem Fission stems just as highly as ground truth stems on average.",
+     "source": "B",
+     "information": "2",
+     "source_name": "Stem Fission repository summary, maker reported listening result"
+    },
+    {
+     "claim": "You can reach one small label or sync library that owns recordings without multitracks and will judge stems on its own tracks before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small label or sync library for a human checked Stem Fission stem pack batch judged on its own recordings.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from license, hardware, and untested demand"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "decision": "Exploit",
+   "openness": "open weights",
    "title": "Sell one human checked offline table and formula conversion pilot with DT-OCR-1.0 to one small STEM course maker, cropped elements first",
    "why": "Ant Digital Technologies released DT-OCR-1.0, a 0.8B document model fine-tuned from Qwen3.5, under Apache-2.0, so you may sell work built on it. You call it open weights, a subset of open source, not fully open source, because the card states no training data composition or training parameters you can rebuild from. The checkpoint alone reads cropped text, table, and formula elements, and full-page parsing needs the separate PP-DocLayoutV4 layout stage, whose terms you check before you sell full pages. Your customer type is one small STEM course maker, tutoring publisher, or engineering training firm with scanned worksheets, manuals, tables, and formulas. Their recurring pain is plain: staff retype tables and formulas by hand or send private documents to a cloud service, then still fix broken table structure and LaTeX. You reach them by direct outreach with a fixed sample batch from their own pages, with no enterprise sales cycle. You sell one narrow pilot only: human checked cropped tables and formulas converted to Markdown and JSON on a machine you control, judged on table cells and formulas in a held-out sample the client picks. You test a price of $750 to $1,500 for the pilot, against the retyping hours it removes. You state the limit plainly: the 97.83 OmniDocBench score is maker reported, and the card warns that characters, digits, and formulas can still come out wrong, so a human check stays in the price.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small STEM course maker for a human checked DT-OCR-1.0 table and formula pilot judged on its own pages.",
