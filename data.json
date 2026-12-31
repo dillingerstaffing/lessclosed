@@ -43565,6 +43565,189 @@
      "source_name": "analyst judgment based on the weights license terms"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "MiniMax H3 Community License Agreement text",
+     "url": "https://huggingface.co/yniw/MiniMax-H3-mmh3/blob/main/LICENSE"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "decision": "Ignore",
+   "openness": "open weights",
+   "title": "Do not sell live avatar pilots on Joi C1-Avatar Turbo weights in the USA, EU, UK, or Republic of Korea: the Apache license covers the code and upscaler, not the Turbo backbone",
+   "why": "Tencent published Joi C1-Avatar Turbo inference weights that stream a lip-synced avatar in real time at a claimed 29 frames per second on one RTX 4090, so the hardware barrier is low and the temptation to sell is real. The weights card splits the licenses plainly. The Turbo backbone checkpoint is a MiniMax H3 derivative under the MiniMax H3 Community License Agreement, and that agreement excludes the EU, UK, Republic of Korea, and US from its applicable territory. The Apache 2.0 parts are the accompanying code and the optional 720p upscaler weights, and the card states the Apache code license does not cover H3-derived weights. You call this open weights, a subset of open source, not fully open source, because the backbone carries a territory limit and no full rebuild is established. You skip paid avatar pilots on these weights in an excluded territory, and you pick an avatar model whose weights license permits your territory before you quote a client.",
+   "likelihood": "Very likely (about 90%) you complete the Ignore step this quarter by skipping Joi C1-Avatar Turbo for any paid avatar work in the USA, EU, UK, or Republic of Korea.",
+   "confidence": "high, based on the Joi C1-Avatar weights card license section and the MiniMax H3 Community License Agreement territory definitions",
+   "impacts": {
+    "Financial": "You keep your money by skipping a pilot you cannot lawfully sell from an excluded territory. You spend the same GPU hours on an avatar model whose weights permit your client work.",
+    "Social": "You build bridging ties with avatar clients by naming the code and weights license split before a quote. You become the person who reads the weights license, not only the Apache badge.",
+    "Health": "You avoid long setup and tuning for weights you cannot use in paid work. You keep your week for avatar work you can lawfully deliver.",
+    "Moral": "You respect the terms the weights carry while you defend models readers can lawfully use. You show clients the territory line instead of hiding it behind an Apache badge."
+   },
+   "sourced_from": "Joi C1-Avatar weights card on Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+    "label": "Joi C1-Avatar Turbo weights card"
+   },
+   "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "hypotheses": [
+    "A reader in an excluded territory who skips Joi C1-Avatar Turbo avoids building paid avatar pilots on weights the MiniMax H3 terms exclude there.",
+    "MiniMax or Tencent publishes wider territory terms or a separate license, and paid work in an excluded territory becomes lawful."
+   ],
+   "diagnostic_evidence": "The weights card license section and the territory definitions support the first hypothesis. A published territory change or separate license supports the second.",
+   "assumptions": [
+    {
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you.",
+     "test": "Check your territory and each client territory against the weights license before any download or quote.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The weights card still licenses the Turbo backbone under MiniMax H3 terms",
+    "MiniMax publishes a wider territory or a separate license path",
+    "A client asks for a Joi C1-Avatar pilot from an excluded territory"
+   ],
+   "reroute_if": "The territory still excludes you: stay Ignore for paid work there. Terms widen or you gain a license: move to Ensure and test one stream on your own GPU before you sell.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Tencent published Joi C1-Avatar Turbo weights for one RTX 4090 at a claimed 29 frames per second, and the Turbo backbone is a MiniMax H3 derivative under the MiniMax H3 Community License Agreement excluding the EU, UK, Republic of Korea, and US."
+    },
+    {
+     "type": "fact",
+     "text": "The Apache 2.0 parts are the accompanying code and the optional 720p upscaler weights, and the weights card states the Apache code license does not cover H3-derived weights."
+    },
+    {
+     "type": "assumption",
+     "text": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you."
+    },
+    {
+     "type": "judgment",
+     "text": "Very likely (about 90%) you complete the Ignore step this quarter by skipping Joi C1-Avatar Turbo for any paid avatar work in the USA, EU, UK, or Republic of Korea."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Tencent published Joi C1-Avatar Turbo weights for one RTX 4090 at a claimed 29 frames per second, and the Turbo backbone is a MiniMax H3 derivative under the MiniMax H3 Community License Agreement excluding the EU, UK, Republic of Korea, and US.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Joi C1-Avatar weights card"
+    },
+    {
+     "claim": "The Apache 2.0 parts are the accompanying code and the optional 720p upscaler weights, and the weights card states the Apache code license does not cover H3-derived weights.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Joi C1-Avatar weights card"
+    },
+    {
+     "claim": "You or a client you serve sits in the USA, EU, UK, or Republic of Korea, where the MiniMax H3 license territory excludes you.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Very likely (about 90%) you complete the Ignore step this quarter by skipping Joi C1-Avatar Turbo for any paid avatar work in the USA, EU, UK, or Republic of Korea.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the weights license terms"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "question_type": "estimative",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {},
+   "featured": false,
+   "review": "Not yet reviewed",
+   "decision": "Ensure",
+   "openness": "both",
+   "title": "Comment by February 3 so Abu Dhabi keeps open source model release outside new AI company duties",
+   "why": "The ADGM Registration Authority in Abu Dhabi published a discussion paper on the regulatory governance of AI companies, and it names your kind of work directly. The paper targets businesses that develop, adapt, or fine-tune AI models and businesses that release AI models under open-source licences, and it seeks feedback on open-source models, training data and intellectual property, and how responsibility splits across the AI supply chain. No preferred approach is set and no new rules are proposed yet, so a comment now costs little and lands before duties harden. You read and discuss the paper at osaidefense.org first, then you submit through the ADGM RA Consultation Portal by February 3, 2027. Your comment asks for one narrow line: mere open release of a model creates no licensing, incident, or assurance duty for the releaser, and responsibility follows the party who controls a deployment. You ask for no new regulation on anyone. Views are welcome from all interested parties, in ADGM or elsewhere, and responses may be published unless you expressly request confidentiality.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step by filing one comment through the ADGM RA Consultation Portal by February 3, 2027.",
+   "confidence": "high, based on the ADGM Registration Authority announcement naming open-source model releasers, the February 3, 2027 feedback date, and the portal route",
+   "impacts": {
+    "Financial": "You keep one more incorporation and sales jurisdiction open for a business that releases open models. You avoid future compliance cost if ADGM decides mere release carries no duty.",
+    "Social": "You build bridging ties with other open model builders by filing in a consultation that expressly invites views from outside ADGM. You point peers to osaidefense.org to read and discuss before they file.",
+    "Health": "You spend one short sitting on a comment while no rules exist yet. You avoid a longer fight after duties harden around open release.",
+    "Moral": "You defend the right to release a model openly without asking a regulator first. You ask that responsibility follow control, not openness."
+   },
+   "sourced_from": "ADGM Registration Authority discussion paper announcement",
+   "evidence": {
+    "primary": true,
+    "url": "https://www.adgm.com/media/announcements/adgm-registration-authority-publishes-discussion-paper-on-the-regulatory-governance-of-artificial-intelligence-ai-companies",
+    "label": "ADGM Registration Authority announcement"
+   },
+   "url": "https://www.adgm.com/legal-framework/public-consultations",
+   "hypotheses": [
+    "ADGM keeps mere open source release outside new AI company duties when builders comment early and narrowly.",
+    "ADGM treats open model releasers as a regulated class with licensing or assurance duties."
+   ],
+   "diagnostic_evidence": "The announcement states no preferred approach is determined, which supports the first hypothesis if comments arrive. A later proposal naming releaser duties supports the second.",
+   "assumptions": [
+    {
+     "text": "You may incorporate, sell, or release models into a market where ADGM precedent matters to you or your clients.",
+     "test": "Check whether you or a client sells AI services into the UAE or weighs ADGM incorporation before you file.",
+     "review_date": "2027-02-03"
+    }
+   ],
+   "indicators": [
+    "ADGM publishes a summary of responses or a preferred approach",
+    "ADGM proposes duties naming open source model releasers",
+    "OSAIDefense tracks the ADGM paper on its policy tracker"
+   ],
+   "reroute_if": "ADGM proposes releaser duties: stay Ensure and comment again against the specific duty. ADGM keeps release outside duties: move to Ignore and keep the precedent for other consultations.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "The ADGM Registration Authority discussion paper targets businesses that release AI models under open-source licences, seeks feedback on open-source models and supply chain responsibility, sets no preferred approach, and invites feedback by February 3, 2027 through the RA Consultation Portal."
+    },
+    {
+     "type": "assumption",
+     "text": "You may incorporate, sell, or release models into a market where ADGM precedent matters to you or your clients."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you complete the Ensure step by filing one comment through the ADGM RA Consultation Portal by February 3, 2027."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "The ADGM Registration Authority discussion paper targets businesses that release AI models under open-source licences, seeks feedback on open-source models and supply chain responsibility, sets no preferred approach, and invites feedback by February 3, 2027 through the RA Consultation Portal.",
+     "source": "A",
+     "information": "1",
+     "source_name": "ADGM Registration Authority announcement"
+    },
+    {
+     "claim": "You may incorporate, sell, or release models into a market where ADGM precedent matters to you or your clients.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you complete the Ensure step by filing one comment through the ADGM RA Consultation Portal by February 3, 2027.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the open consultation route"
+    }
+   ]
   }
  ],
  "capital_definitions": {
