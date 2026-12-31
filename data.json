@@ -446,6 +446,110 @@
  ],
  "opportunities": [
   {
+   "title": "Sell finished Mundus Dev backdrop scenes to one indie game team, and never host the model for them",
+   "decision": "Exploit",
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "Speridlabs released Mundus Dev in December 2026, a 3D world model that turns text, one to four photos, or a panorama into an explorable Gaussian splat scene on your own machine. The fast variant takes about a minute on one 24 GB RTX 4090, and the dev variant takes 11 to 15 minutes and also generates what the starting point hides. The maker calls it open source, and the license is the Mundus Dev Open Weights License Agreement, a conditional license, not an open source license, and no training data release is stated, so this is open weights, a subset of open source, not fully open source. You may use the scenes you generate commercially when you and your affiliates stay under $5 million in revenue and you run the model on systems you control. Hosting the model as a service or API, embedding it in a product you give to others, or distributing it commercially needs a separate commercial license at any revenue. Most dev scenes hold up within 0.5 to 1.5 meters of the starting point, hidden areas are generated and not measured, and scenes are static. Your customer type is indie game developers and small marketing studios that need a walkable backdrop or concept scene without a 3D artist for every idea. Their recurring pain is plain: concept scenes eat artist days before anyone knows whether the look works. You reach them through indie game communities and Upwork, with no enterprise sales cycle. You sell finished scenes you generate on your own GPU, never access to the model, and you disclose that the scenes are AI generated where the law requires it. You test a price of $250 to $1,500 for one backdrop scene pack, and you charge only after the client approves a first scene from their own prompt or photos.",
+   "likelihood": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game team or small studio for a finished Mundus Dev backdrop scene pack.",
+   "confidence": "medium, based on the Mundus Dev model card for inputs, hardware, timing, limits, and license terms, with client demand untested",
+   "impacts": {
+    "Financial": "You earn $250 to $1,500 for one finished backdrop scene pack you generate on your own GPU. You keep the fee with no per scene API bill.",
+    "Social": "You build bridging ties with indie game teams and small studios who need scenes fast. You show them a model they can inspect and run themselves.",
+    "Health": "You work from your own desk on your own schedule. You skip travel and long on site shoots for a concept scene.",
+    "Moral": "You sell only what the license plainly allows and you say so up front. You keep faith with people who release weights for anyone to inspect."
+   },
+   "sourced_from": "Mundus Dev model card, Hugging Face",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/speridlabs/mundus-dev",
+    "label": "Mundus Dev model card"
+   },
+   "url": "https://huggingface.co/speridlabs/mundus-dev",
+   "links": [
+    {
+     "label": "Mundus Dev code on GitHub",
+     "url": "https://github.com/speridlabs/mundus-dev"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One indie game team pays for a finished backdrop scene pack after approving a first scene from its own prompt or photos.",
+    "Scenes break down past the starting point often enough that cleanup eats the fee, and no team pays you."
+   ],
+   "diagnostic_evidence": "A paid scene pack after a client approved first scene supports the first hypothesis. Rejections for stretched surfaces or no paid reply support the second.",
+   "assumptions": [
+    {
+     "text": "You own or can rent one 24 GB NVIDIA GPU and you can reach one indie game team that needs backdrop scenes.",
+     "test": "Offer one finished Mundus Dev backdrop scene to five indie game teams and count paid replies, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "Your first scene from a client prompt holds up at the starting point",
+    "One team pays for a scene pack",
+    "Speridlabs changes the license or ships a smaller variant"
+   ],
+   "reroute_if": "A client approves a first scene and pays: stay Exploit and sell finished scenes. Cleanup eats the fee or no team pays: move to Ignore until a stronger variant lands.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "Mundus Dev turns text, one to four photos, or a panorama into an explorable Gaussian splat scene, with fast at about a minute and dev at 11 to 15 minutes on one 24 GB RTX 4090."
+    },
+    {
+     "type": "fact",
+     "text": "The license allows commercial use of generated scenes under $5 million in revenue on systems you control, and hosting, embedding, or commercial distribution needs a separate commercial license."
+    },
+    {
+     "type": "fact",
+     "text": "Most dev scenes hold up within 0.5 to 1.5 meters of the starting point, hidden areas are generated and not measured, and scenes are static."
+    },
+    {
+     "type": "assumption",
+     "text": "You own or can rent one 24 GB NVIDIA GPU and you can reach one indie game team that needs backdrop scenes."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game team or small studio for a finished Mundus Dev backdrop scene pack."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "Mundus Dev turns text, one to four photos, or a panorama into an explorable Gaussian splat scene, with fast at about a minute and dev at 11 to 15 minutes on one 24 GB RTX 4090.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mundus Dev model card"
+    },
+    {
+     "claim": "The license allows commercial use of generated scenes under $5 million in revenue on systems you control, and hosting, embedding, or commercial distribution needs a separate commercial license.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mundus Dev model card license summary"
+    },
+    {
+     "claim": "Most dev scenes hold up within 0.5 to 1.5 meters of the starting point, hidden areas are generated and not measured, and scenes are static.",
+     "source": "A",
+     "information": "2",
+     "source_name": "Mundus Dev model card limitations"
+    },
+    {
+     "claim": "You own or can rent one 24 GB NVIDIA GPU and you can reach one indie game team that needs backdrop scenes.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 30%) you complete the Exploit step this quarter by landing one paying indie game team or small studio for a finished Mundus Dev backdrop scene pack.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment from the model card and the named customer type"
+    }
+   ]
+  },
+  {
    "title": "Ask four state legislatures to exempt open releases from the five governor AI framework",
    "decision": "Ensure",
    "date": "2026-12-30",
@@ -20431,7 +20535,7 @@
    "openness": "both",
    "featured": true,
    "review": "Not yet reviewed",
-   "why": "Illinois Public Act 104-538, the Artificial Intelligence Safety Measures Act, takes effect January 1, 2027. The act counts a model trained above 10^26 operations as a frontier model, and it defines deploy as making a model available to a third party for use, modification, copying, or combination with other software. An open release does exactly that. The act never mentions open source. From January 1, 2028, large frontier developers owe a published framework and a yearly independent audit, and penalties reach $1 million for a first violation and $3 million after that. You contact your Illinois lawmakers through OSAIDefense and ask for an open release protection before the 2028 duties land.",
+   "why": "Illinois Public Act 104-538, the Artificial Intelligence Safety Measures Act, takes effect January 1, 2027. The act counts a model trained above 10^26 operations as a frontier model, and coverage compute includes fine-tuning. It defines deploy as making a model available to a third party for use, modification, copying, or combination with other software. An open release does exactly that. The act never mentions open source. Large frontier developers file disclosure statements and pay fees from January 1, 2027. From January 1, 2028, large frontier developers owe a published framework and a yearly independent audit, and penalties reach $1 million for a first violation and $3 million after that. The text does not say whether a fine-tuner must count the original training run. You contact your Illinois lawmakers through OSAIDefense and ask for an open release protection, and a clear line that a small fine-tune does not make you a frontier developer, before the 2028 duties land.",
    "likelihood": "Likely (about 70%) you can complete the Ensure step this month by contacting your Illinois lawmakers through the OSAIDefense state campaign.",
    "confidence": "high, based on the Illinois act text on the General Assembly site for the January 1, 2027 start, the deploy definition, the 2028 framework and audit duties, and the penalties",
    "impacts": {
@@ -20455,6 +20559,10 @@
     {
      "label": "Check the policy tracker at osaidefense.org",
      "url": "https://osaidefense.org/policy-tracker/"
+    },
+    {
+     "label": "Read the SB 315 tracker page at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/il-2026-sb-315/"
     }
    ],
    "question_type": "warning",
@@ -33884,124 +33992,6 @@
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on European Commission work programme"
-    }
-   ]
-  },
-  {
-   "title": "Ask Illinois lawmakers to clarify that publishing open weights is not deployment under SB 315 before duties start January 1, 2027",
-   "decision": "Ensure",
-   "openness": "both",
-   "featured": true,
-   "review": "Not yet reviewed",
-   "date": "2026-12-18",
-   "capital": "Financial, Social bonding, Health, Moral",
-   "why": "Illinois SB 315 is enacted law as Public Act 104-0538, not a proposal. The enrolled text never mentions open source or open weight models. Coverage turns on compute over 10^26 operations including fine-tuning, and large frontier developer status turns on over $500,000,000 in annual gross revenue with affiliates. Large developers must file disclosure statements and pay fees from January 1, 2027, and publish frameworks with annual third-party audits from January 1, 2028. The deploy definition may count publishing weights for anyone to download, and the text does not say whether a fine-tuner must count the original training run. You read the SB 315 tracker page at osaidefense.org. You contact your Illinois lawmakers through osaidefense.org and ask them to clarify that publishing open weights is not deployment and that a small fine-tune does not make you a frontier developer.",
-   "url": "https://osaidefense.org/take-action/#il-sb-315",
-   "evidence": {
-    "primary": true,
-    "url": "https://osaidefense.org/policy-tracker/il-2026-sb-315/",
-    "label": "osaidefense.org SB 315 tracker checked against the enrolled text"
-   },
-   "sourced_from": "osaidefense.org policy tracker",
-   "likelihood": "Almost certain (over 95%) you can complete the Ensure step today by contacting your Illinois lawmakers through osaidefense.org and asking them to clarify that publishing open weights is not deployment.",
-   "confidence": "medium, based on the osaidefense.org tracker checked against the enrolled SB 315 text on December 17, 2026, with the deploy reading still untested in court or agency guidance",
-   "impacts": {
-    "Financial": "You keep downloading, fine-tuning, and publishing open models for paid work with no filing question hanging over a release. You save the legal review a vague deploy definition forces on every Illinois release.",
-    "Social": "You ask one Illinois builder what their lawmaker replied. If that builder replies, you compare replies and build a bonding tie.",
-    "Health": "You send the message in one short sitting during the day. You keep your evening free from bill news.",
-    "Moral": "You defend the right to publish open weights before a vague definition hardens into a gate. You keep faith with open release even if no one else sees the message."
-   },
-   "hypotheses": [
-    "Illinois lawmakers or the agency clarify that publishing open weights is not deployment and small fine-tunes stay outside frontier developer status.",
-    "The vague deploy wording stands, and large developers release fewer models openly to avoid the filing and audit duties."
-   ],
-   "diagnostic_evidence": "A clarification bill or agency guidance naming open weights supports the first hypothesis. Silence through January 1, 2027 with fewer open releases supports the second.",
-   "assumptions": [
-    {
-     "text": "Illinois lawmakers can still clarify the deploy and fine-tuning questions before the January 1, 2027 duties start.",
-     "test": "You check the osaidefense.org policy tracker for clarification bills or agency guidance each month.",
-     "review_date": "2027-01-15"
-    }
-   ],
-   "indicators": [
-    "A clarification bill or agency guidance names publishing open weights",
-    "The January 1, 2027 disclosure duties start with no clarification",
-    "A large developer cites SB 315 when withholding an open release"
-   ],
-   "reroute_if": "Lawmakers clarify that publishing open weights is not deployment: move to Ignore with indicators standing. Duties start with no clarification: stay Ensure and ask again with the first filing deadline named.",
-   "question_type": "warning",
-   "links": [
-    {
-     "label": "Join the OSAIDefense forum",
-     "url": "https://forum.osaidefense.org"
-    }
-   ],
-   "scripts": {
-    "Illinois lawmaker": "Hi, my name is [name] and I live in [town], ZIP [zip]. I build and use open source AI. SB 315 is now law, and its text never mentions open source or open weight models. The deploy definition could be read to count publishing weights for anyone to download, and the text does not say whether a small fine-tune of a large open model counts the original training run. Please clarify both points before the January 1, 2027 duties start: publishing open weights is not deployment, and a small fine-tuner is not a frontier developer. Thank you.",
-    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools that anyone can download and run. Please make clear that sharing an open model for download is not the same as deploying a frontier model, so small builders and schools keep access. Thank you."
-   },
-   "claims": [
-    {
-     "type": "fact",
-     "text": "Illinois SB 315 is enacted law as Public Act 104-0538, and the enrolled text does not mention open source or open weight models."
-    },
-    {
-     "type": "fact",
-     "text": "Coverage turns on compute over 10^26 operations including fine-tuning, and large frontier developer status turns on over $500,000,000 in annual gross revenue with affiliates."
-    },
-    {
-     "type": "fact",
-     "text": "Large frontier developers must file disclosure statements and pay fees from January 1, 2027, and publish frameworks with annual third-party audits from January 1, 2028."
-    },
-    {
-     "type": "judgment",
-     "text": "The deploy definition may count publishing weights for anyone to download, and the text does not say whether a fine-tuner must count the original training run."
-    },
-    {
-     "type": "assumption",
-     "text": "Illinois lawmakers can still clarify the deploy and fine-tuning questions before the January 1, 2027 duties start."
-    },
-    {
-     "type": "judgment",
-     "text": "Almost certain (over 95%) you can complete the Ensure step today by contacting your Illinois lawmakers through osaidefense.org and asking them to clarify that publishing open weights is not deployment."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "Illinois SB 315 is enacted law as Public Act 104-0538, and the enrolled text does not mention open source or open weight models.",
-     "source": "B",
-     "information": "2",
-     "source_name": "osaidefense.org policy tracker checked against the enrolled text"
-    },
-    {
-     "claim": "Coverage turns on compute over 10^26 operations including fine-tuning, and large frontier developer status turns on over $500,000,000 in annual gross revenue with affiliates.",
-     "source": "B",
-     "information": "2",
-     "source_name": "osaidefense.org policy tracker checked against the enrolled text"
-    },
-    {
-     "claim": "Large frontier developers must file disclosure statements and pay fees from January 1, 2027, and publish frameworks with annual third-party audits from January 1, 2028.",
-     "source": "B",
-     "information": "2",
-     "source_name": "osaidefense.org policy tracker checked against the enrolled text"
-    },
-    {
-     "claim": "The deploy definition may count publishing weights for anyone to download, and the text does not say whether a fine-tuner must count the original training run.",
-     "source": "B",
-     "information": "3",
-     "source_name": "osaidefense.org analysis of SB 315"
-    },
-    {
-     "claim": "Illinois lawmakers can still clarify the deploy and fine-tuning questions before the January 1, 2027 duties start.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Almost certain (over 95%) you can complete the Ensure step today by contacting your Illinois lawmakers through osaidefense.org and asking them to clarify that publishing open weights is not deployment.",
-     "source": "B",
-     "information": "3",
-     "source_name": "analyst judgment based on the osaidefense.org take-action page"
     }
    ]
   },
