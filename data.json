@@ -446,6 +446,120 @@
  ],
  "opportunities": [
   {
+   "title": "Sell one tinytranslate language pair pilot to one indie app maker, judged on its own messages",
+   "decision": "Exploit",
+   "date": "2026-12-30",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "openness": "open weights",
+   "why": "dkaraush published tinytranslate on December 28, 2026, a quantized on device translation model covering 82 languages on mobile, desktop, and web, and the maker licenses tinytranslate including the model files under Apache License 2.0, so you may use, change, and sell your setup and keep the fee. You call it open weights, a subset of open source, not fully open source, because the maker lists training sources but publishes no training recipe or data that lets anyone rebuild the exact model. That plain license is the reason for this open weights pick: a client downloads only 45 MiB for its first language pair and about 10 MiB for each added source language, and translation runs on the device with no per character cloud bill and no user text leaving the phone. The maker says the project is in early development, so you sell one narrow pilot only: one language pair inside one app, judged on the app maker own message samples, with its current paid translation service kept as fallback for pairs or messages the pilot handles badly. Your customer type is one indie chat, notes, travel, or community app maker that pays per character for translation today or cannot send user text to a cloud translator. Their pain recurs with every translated message, when the bill grows with use and offline readers get nothing. You reach them through indie app maker communities with one sample run on messages they own. You test a price of $750 for the one pair pilot, or $1,500 when you also wire the fallback and the language pack downloads.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie app maker for a one language pair tinytranslate pilot judged on its own messages.",
+   "confidence": "low, based on the tinytranslate repository for license, size, and language count, with client demand and translation quality untested",
+   "impacts": {
+    "Financial": "You earn $750 for one language pair pilot, or $1,500 with fallback and pack downloads wired in, after the maker judges translations of its own messages. You keep the fee because the Apache 2.0 license charges no toll.",
+    "Social": "You build bridging ties with indie app makers who pay per character for translation today. You become the person who moves that cost onto the device they already ship to.",
+    "Health": "You run one bounded pilot on message samples at a pace you set, with no live service to watch. You finish the install and leave the rest of your week intact.",
+    "Moral": "You give the maker Apache 2.0 weights it can keep and inspect, with user text staying on the device. You state plainly that the project is in early development and you keep a paid fallback in place."
+   },
+   "sourced_from": "tinytranslate repository, dkaraush",
+   "evidence": {
+    "primary": true,
+    "url": "https://github.com/dkaraush/tinytranslate",
+    "label": "tinytranslate repository"
+   },
+   "url": "https://github.com/dkaraush/tinytranslate",
+   "links": [
+    {
+     "label": "tinytranslate live web demo",
+     "url": "https://dkaraush.github.io/tinytranslate/web/"
+    }
+   ],
+   "question_type": "estimative",
+   "hypotheses": [
+    "One indie app maker pays for a one language pair on device translation pilot after judging its own messages.",
+    "Translation quality or early development rough edges disappoint, or no maker pays you."
+   ],
+   "diagnostic_evidence": "A paid pilot after the maker accepts translations of its own messages supports the first hypothesis. Poor translations on real messages or no paid reply supports the second.",
+   "assumptions": [
+    {
+     "text": "You can reach one indie app maker that pays per character for translation or cannot send user text to a cloud translator, and will judge one language pair on its own messages before paying.",
+     "test": "Offer one sample on their own messages and one paid $750 pilot to five such makers and count paid pilots, not compliments.",
+     "review_date": "2027-01-30"
+    }
+   ],
+   "indicators": [
+    "The maker accepts translations of its own messages for one language pair",
+    "The maker measures per character fees saved against the pilot",
+    "One indie app maker pays for the pilot"
+   ],
+   "reroute_if": "The pilot translates their own messages well and one maker pays: stay Exploit and sell the next maker. Quality fails on real messages: move to Ignore until the project matures.",
+   "scripts": {},
+   "featured": false,
+   "claims": [
+    {
+     "type": "fact",
+     "text": "dkaraush published tinytranslate on December 28, 2026, a quantized on device translation model covering 82 languages on mobile, desktop, and web."
+    },
+    {
+     "type": "fact",
+     "text": "The maker licenses tinytranslate including the model files under Apache License 2.0."
+    },
+    {
+     "type": "fact",
+     "text": "A client downloads 45 MiB for its first language pair and about 10 MiB for each added source language, and the maker says the project is in early development."
+    },
+    {
+     "type": "fact",
+     "text": "The maker lists training sources but publishes no training recipe or data that lets anyone rebuild the exact model, so the release is open weights, not fully open source."
+    },
+    {
+     "type": "assumption",
+     "text": "You can reach one indie app maker that pays per character for translation or cannot send user text to a cloud translator, and will judge one language pair on its own messages before paying."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie app maker for a one language pair tinytranslate pilot judged on its own messages."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "dkaraush published tinytranslate on December 28, 2026, a quantized on device translation model covering 82 languages on mobile, desktop, and web.",
+     "source": "A",
+     "information": "1",
+     "source_name": "tinytranslate repository, dkaraush"
+    },
+    {
+     "claim": "The maker licenses tinytranslate including the model files under Apache License 2.0.",
+     "source": "A",
+     "information": "1",
+     "source_name": "tinytranslate repository, dkaraush"
+    },
+    {
+     "claim": "A client downloads 45 MiB for its first language pair and about 10 MiB for each added source language, and the maker says the project is in early development.",
+     "source": "A",
+     "information": "1",
+     "source_name": "tinytranslate repository, dkaraush"
+    },
+    {
+     "claim": "The maker lists training sources but publishes no training recipe or data that lets anyone rebuild the exact model, so the release is open weights, not fully open source.",
+     "source": "A",
+     "information": "2",
+     "source_name": "tinytranslate repository, dkaraush"
+    },
+    {
+     "claim": "You can reach one indie app maker that pays per character for translation or cannot send user text to a cloud translator, and will judge one language pair on its own messages before paying.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying indie app maker for a one language pair tinytranslate pilot judged on its own messages.",
+     "source": "F",
+     "information": "6",
+     "source_name": "Board judgment from primary source and untested demand"
+    }
+   ]
+  },
+  {
    "title": "Sell finished Mundus Dev backdrop scenes to one indie game team, and never host the model for them",
    "decision": "Exploit",
    "date": "2026-12-30",
