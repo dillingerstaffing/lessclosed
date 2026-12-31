@@ -446,6 +446,118 @@
  ],
  "opportunities": [
   {
+   "date": "2026-12-31",
+   "capital": "Financial, Social bonding, Health, Moral",
+   "question_type": "warning",
+   "links": [
+    {
+     "label": "Join the OSAIDefense forum",
+     "url": "https://forum.osaidefense.org"
+    },
+    {
+     "label": "Check the policy tracker at osaidefense.org",
+     "url": "https://osaidefense.org/policy-tracker/"
+    }
+   ],
+   "scripts": {
+    "Your California lawmaker": "Hi, my name is [name] from [town], ZIP [zip]. I build with open source AI models. From January 1, 2027, California law bars a hosting platform from knowingly making a generative system available for download if it does not place latent disclosures in image, video, or audio content. That definition reaches downloadable source code and model weights, paid or free, with no open source exemption. A person who only publishes open weights does not run the service that makes content and cannot mark output they never see. Please exempt downloadable open model releases and the repositories that host them. Thank you.",
+    "If you are not technical": "Hi, my name is [name] from [town], ZIP [zip]. I use open AI tools I can inspect and run myself. A California rule taking effect January 1 could make websites drop downloadable open tools because the person who shared the tool cannot mark content made later by other people. Please protect people who only share open tools and the sites that host them. Thank you."
+   },
+   "featured": true,
+   "review": "Not yet reviewed",
+   "decision": "Ensure",
+   "openness": "both",
+   "title": "Ask California lawmakers to exempt downloadable open models from the January 1 hosting platform disclosure duty",
+   "why": "California law defines a GenAI hosting platform as a website or application that makes source code or model weights downloadable by a California resident, paid or free. From January 1, 2027, section 22757.3.2 bars such a platform from knowingly making available a GenAI system that does not place latent disclosures in image, video, or audio content, naming the provider, the system and version, the time and date, and a unique identifier in a form permanent or extraordinarily difficult to remove. A covered provider is a person who creates, codes, or otherwise produces a GenAI system publicly accessible in California, with no user threshold in the text, and a violator faces a civil penalty of $5,000 per violation. These sections state no open source exemption, so a host that wants to stay safe can drop downloadable open image, video, and audio models for California instead of checking each one. This card covers image, video, and audio models only, because the disclosure duty is written for those outputs. You act through OSAIDefense and ask California lawmakers to exempt downloadable open model releases and the repositories that host them, and you check any model you host before January 1 so a host does not drop it without warning.",
+   "likelihood": "Likely (about 70%) you can complete the Ensure step this week by contacting California lawmakers through the OSAIDefense state campaign.",
+   "confidence": "high, based on the California Business and Professions Code text for the hosting platform definition, the January 1, 2027 operative date, and the penalty",
+   "impacts": {
+    "Financial": "You help keep downloadable open models listed for California instead of paying for disclosure engineering built for service operators. You spend one short message now instead of rebuilding a release later.",
+    "Social": "You build bonding ties with builders who publish weights for anyone. You join the voices California lawmakers hear as the duty takes effect.",
+    "Health": "You make one planned contact and keep your evening. You avoid a rushed scramble if a host drops a model you depend on.",
+    "Moral": "You defend distributing open source AI without duties only a service operator can meet. You keep faith with people who give models away."
+   },
+   "sourced_from": "California Business and Professions Code chapter 25, California Legislative Information",
+   "evidence": {
+    "primary": true,
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=BPC&division=8.&title&part&chapter=25.&article",
+    "label": "California AI Transparency Act code text"
+   },
+   "url": "https://osaidefense.org/campaigns/protect-open-source-in-the-states/#california-hosting-platform-duty",
+   "hypotheses": [
+    "Lawmakers exempt downloadable open model releases and their hosts, and disclosure duties land on the service operators who can actually meet them.",
+    "Hosts drop or restrict California downloads of open image, video, and audio models that carry no latent disclosure."
+   ],
+   "diagnostic_evidence": "An amendment exempting downloadable open releases supports the first hypothesis. A repository restricting California downloads and citing this duty supports the second.",
+   "assumptions": [
+    {
+     "text": "You use, release, or host open image, video, or audio models that a California resident could download.",
+     "test": "You name one open model you depend on before you contact lawmakers.",
+     "review_date": "2027-01-31"
+    }
+   ],
+   "indicators": [
+    "A hosting platform restricts California downloads of an open model",
+    "An amendment exempts downloadable open model releases",
+    "OSAIDefense adds this duty to its tracker"
+   ],
+   "reroute_if": "An open model exemption lands: move to Share and send the amended text to other builders. Hosts start dropping California downloads: stay Ensure and act through the OSAIDefense state campaign. Courts or guidance place downloadable weights outside the duty: move to Ignore and stop tracking it.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "California Business and Professions Code section 22757.1(h) defines a GenAI hosting platform as a website or application that makes source code or model weights downloadable by a California resident, paid or free."
+    },
+    {
+     "type": "fact",
+     "text": "Section 22757.3.2 bars a GenAI hosting platform from knowingly making available a GenAI system that does not place the latent disclosures section 22757.3 requires in image, video, or audio content, and that section becomes operative on January 1, 2027."
+    },
+    {
+     "type": "fact",
+     "text": "Section 22757.1(e) defines a covered provider with no user threshold, and section 22757.4 sets a civil penalty of $5,000 per violation, with no open source exemption in these sections."
+    },
+    {
+     "type": "assumption",
+     "text": "You use, release, or host open image, video, or audio models that a California resident could download."
+    },
+    {
+     "type": "judgment",
+     "text": "Likely (about 70%) you can complete the Ensure step this week by contacting California lawmakers through the OSAIDefense state campaign."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "California Business and Professions Code section 22757.1(h) defines a GenAI hosting platform as a website or application that makes source code or model weights downloadable by a California resident, paid or free.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California Business and Professions Code section 22757.1"
+    },
+    {
+     "claim": "Section 22757.3.2 bars a GenAI hosting platform from knowingly making available a GenAI system that does not place the latent disclosures section 22757.3 requires in image, video, or audio content, and that section becomes operative on January 1, 2027.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California Business and Professions Code sections 22757.3 and 22757.3.2"
+    },
+    {
+     "claim": "Section 22757.1(e) defines a covered provider with no user threshold, and section 22757.4 sets a civil penalty of $5,000 per violation, with no open source exemption in these sections.",
+     "source": "A",
+     "information": "1",
+     "source_name": "California Business and Professions Code sections 22757.1 and 22757.4"
+    },
+    {
+     "claim": "You use, release, or host open image, video, or audio models that a California resident could download.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Likely (about 70%) you can complete the Ensure step this week by contacting California lawmakers through the OSAIDefense state campaign.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the California code text"
+    }
+   ]
+  },
+  {
    "title": "Sell one tinytranslate language pair pilot to one indie app maker, judged on its own messages",
    "decision": "Exploit",
    "date": "2026-12-30",
@@ -990,6 +1102,10 @@
     {
      "label": "LibreYOLO26 code on GitHub",
      "url": "https://github.com/LibreYOLO/libreyolo26"
+    },
+    {
+     "label": "Objects365 dataset terms",
+     "url": "https://www.objects365.org/download.html"
     }
    ],
    "scripts": {},
@@ -998,9 +1114,9 @@
    "decision": "Exploit",
    "openness": "open weights",
    "title": "Sell one human checked fine tuned detection pilot with LibreYOLO26m to one small warehouse or farm operator, judged on its own camera frames",
-   "why": "LibreYOLO published LibreYOLO26 on December 28, 2026 with code and weights under Apache 2.0, so you may sell work built on it with no revenue cap and no territory limit. You call it open weights, a subset of open source, not fully open source, because the backbone starts from a D-FINE Objects365 checkpoint that itself started from PaddleClas ImageNet weights, and nobody can rebuild the exact model from released material alone. That plain license is the reason for this open weights pick: a closed product built on it owes no AGPL license toll and no paid commercial license. The medium size holds 12.37 million parameters, finds the 80 COCO classes in 640 by 640 frames, and ships as a 50.0 MB file, so a small machine at the client site runs it and no camera frames leave the building. The maker reports 52.4 box mAP on COCO and 60.2 mAP on RF100-VL fine tuning, and you treat both as maker numbers until the client judges its own frames. Your customer type is one small warehouse, retail stockroom, or farm operator where staff count boxes, pallets, or produce by eye from camera frames every week. Their pain recurs at every stock count, when staff time goes to scanning frames and tallying items by hand. You reach them through local operator groups and trade counters with one sample run on frames they own. You sell one narrow pilot only: you fine tune the model on their labeled frames, it drafts counts and boxes, and a human checks every result before anyone acts on it. You test a price of $750 to $1,500 for setup plus a first checked batch.",
+   "why": "LibreYOLO published LibreYOLO26 on December 28, 2026 with code and weights under Apache 2.0, with no revenue cap and no territory limit in that license. The Objects365 download page says that dataset is available for the academic purpose only, and this model trained on Objects365 v2 before its COCO fine tune, so whether that limit reaches the trained weights is unsettled and the Apache 2.0 label alone is not clearance to sell. You get the maker's written position on the Objects365 terms before you sell a pilot, or you rebuild the same pilot from a COCO only or customer data only checkpoint. You call it open weights, a subset of open source, not fully open source, because the backbone starts from a D-FINE Objects365 checkpoint that itself started from PaddleClas ImageNet weights, and nobody can rebuild the exact model from released material alone. That plain license is the reason for this open weights pick once the dataset question is settled: a closed product built on it owes no AGPL license toll and no paid commercial license. The medium size holds 12.37 million parameters, finds the 80 COCO classes in 640 by 640 frames, and ships as a 50.0 MB file, so a small machine at the client site runs it and no camera frames leave the building. The maker reports 52.4 box mAP on COCO and 60.2 mAP on RF100-VL fine tuning, and you treat both as maker numbers until the client judges its own frames. Your customer type is one small warehouse, retail stockroom, or farm operator where staff count boxes, pallets, or produce by eye from camera frames every week. Their pain recurs at every stock count, when staff time goes to scanning frames and tallying items by hand. You reach them through local operator groups and trade counters with one sample run on frames they own. You sell one narrow pilot only: you fine tune the model on their labeled frames, it drafts counts and boxes, and a human checks every result before anyone acts on it. You test a price of $750 to $1,500 for setup plus a first checked batch.",
    "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small warehouse or farm operator for a human checked LibreYOLO26m detection pilot judged on its own camera frames.",
-   "confidence": "low, based on the official LibreYOLO26m card for license, size, training data, and maker reported scores, with client demand untested",
+   "confidence": "low, based on the official LibreYOLO26m card for license, size, training data, and maker reported scores and the Objects365 download page for its academic purpose only terms, with client demand untested and dataset terms inheritance into weights unsettled",
    "impacts": {
     "Financial": "You earn $750 to $1,500 for one checked pilot after the operator sees its own frames drafted with counts and boxes. You keep per site fees when the pilot sticks.",
     "Social": "You build bridging ties with small warehouse and farm operators who still count stock by eye. You become the person who cuts their counting time without sending camera frames to a cloud service.",
@@ -1050,6 +1166,10 @@
      "text": "The maker reports 52.4 box mAP on COCO and 60.2 mAP on RF100-VL fine tuning for the medium size."
     },
     {
+     "type": "fact",
+     "text": "The Objects365 download page says the Objects365 dataset is available for the academic purpose only, and the model card says the full detector trained on Objects365 v2 before the COCO fine tune."
+    },
+    {
      "type": "assumption",
      "text": "You can reach one small warehouse, retail stockroom, or farm operator that counts stock by eye from camera frames and will judge a checked pilot on its own frames before paying."
     },
@@ -1082,6 +1202,12 @@
      "source": "A",
      "information": "2",
      "source_name": "LibreYOLO26m model card, LibreYOLO"
+    },
+    {
+     "claim": "The Objects365 download page says the Objects365 dataset is available for the academic purpose only, and the model card says the full detector trained on Objects365 v2 before the COCO fine tune.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Objects365 download page and LibreYOLO26m model card"
     },
     {
      "claim": "You can reach one small warehouse, retail stockroom, or farm operator that counts stock by eye from camera frames and will judge a checked pilot on its own frames before paying.",
