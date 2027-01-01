@@ -446,6 +446,95 @@
  ],
  "opportunities": [
   {
+   "date": "2027-01-01",
+   "capital": "Financial, Social bridging, Health, Moral",
+   "links": [],
+   "scripts": {},
+   "featured": false,
+   "question_type": "estimative",
+   "decision": "Exploit",
+   "openness": "open weights",
+   "title": "Sell one LastKV-Qwen4-Preview evaluation pilot to one small AI product team, judged on its own long context workload",
+   "why": "Zefan Cai released LastKV-Qwen4-Preview on December 30, 2026, a post-training retrofit of Qwen4-35B-A3B that shares one global KV cache layer instead of ten. The checkpoint is released under Apache 2.0 and the LastKV code is MIT, so you can sell work built on it. You call it open weights, a subset of open source, not fully open source, because nobody can rebuild the exact model from released material alone. The maker reports global KV cache falling from 20 to 2 KiB per token in BF16, about 70 GB of GPU-resident weights in BF16, and 2.25 times higher 256K serving throughput on one H100 80GB. You treat every maker number as unproven until the client judges its own workload. Your customer type is one small AI product team or software consultancy that rents one H100 and runs long context coding or document agents for its own clients. Their pain recurs every month, when GPU memory caps how many long sessions run at once and the rental bill stays fixed. You reach them through builder communities and consultancy networks with one fixed scope offer. You sell one evaluation pilot only: you review the custom serving code before you run it, you serve the checkpoint on one rented H100, and you compare quality, latency, and concurrent sessions against the model they run today on tasks they choose. A human checks the outputs before anyone acts on them, and you promise no savings before the measurement. You test a price of $1,500 to $3,000 for the pilot, with GPU rental passed through at cost.",
+   "likelihood": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small AI product team for a LastKV-Qwen4-Preview evaluation pilot judged on its own long context workload.",
+   "confidence": "low, based on the official checkpoint card and code repository for license, size, and maker reported serving numbers, with client demand and quality retention on customer workloads untested",
+   "impacts": {
+    "Financial": "You earn $1,500 to $3,000 for one evaluation pilot after the team sees its own workload measured on one rented H100. You keep follow-on deployment fees when the measurement holds up.",
+    "Social": "You build bridging ties with small AI product teams that rent GPUs and watch memory cap their sessions. You become the person who measures open weights serving claims instead of repeating them.",
+    "Health": "You run one bounded pilot on rented hardware and read one comparison table at a desk pace you set. You carry no on-call duty for the client system.",
+    "Moral": "You test an Apache 2.0 checkpoint the client can keep and inspect, and you publish what the measurement showed. You state plainly that maker numbers stay unproven until the client workload judges them."
+   },
+   "sourced_from": "LastKV-Qwen4-Preview checkpoint card and LastKV code repository",
+   "evidence": {
+    "primary": true,
+    "url": "https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview",
+    "label": "LastKV-Qwen4-Preview checkpoint card"
+   },
+   "url": "https://github.com/Zefan-Cai/LastKV",
+   "hypotheses": [
+    "The checkpoint holds quality on the client workload while one H100 runs more long sessions at once.",
+    "Quality drops or the custom serving code costs more support time than the memory saving returns."
+   ],
+   "diagnostic_evidence": "A client-judged comparison table with quality, latency, and concurrent sessions supports the first hypothesis. A quality drop on client tasks or repeated serving faults supports the second.",
+   "assumptions": [
+    {
+     "text": "One small AI product team renting an H100 will pay for a measured comparison before it changes its serving stack.",
+     "test": "Offer the fixed scope pilot to five such teams and count paid pilots, not replies.",
+     "review_date": "2027-02-01"
+    }
+   ],
+   "indicators": [
+    "A paid pilot from one small AI product team",
+    "A comparison table naming quality, latency, and concurrent sessions on client tasks",
+    "Serving faults traced to the custom overlay code"
+   ],
+   "reroute_if": "The measurement holds: stay Exploit and sell the deployment step. Quality drops on client tasks: move to Ignore and keep the comparison table as your evidence. The maker ships a maintained serving path: rerun the pilot offer with lower support risk.",
+   "claims": [
+    {
+     "type": "fact",
+     "text": "LastKV-Qwen4-Preview is a post-training retrofit of Qwen4-35B-A3B released under Apache 2.0, and the LastKV code is MIT."
+    },
+    {
+     "type": "fact",
+     "text": "The maker reports global KV cache falling from 20 to 2 KiB per token in BF16 and 2.25 times higher 256K serving throughput on one H100 80GB."
+    },
+    {
+     "type": "assumption",
+     "text": "One small AI product team renting an H100 will pay for a measured comparison before it changes its serving stack."
+    },
+    {
+     "type": "judgment",
+     "text": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small AI product team for a LastKV-Qwen4-Preview evaluation pilot judged on its own long context workload."
+    }
+   ],
+   "grades": [
+    {
+     "claim": "LastKV-Qwen4-Preview is a post-training retrofit of Qwen4-35B-A3B released under Apache 2.0, and the LastKV code is MIT.",
+     "source": "A",
+     "information": "1",
+     "source_name": "Checkpoint card and code repository"
+    },
+    {
+     "claim": "The maker reports global KV cache falling from 20 to 2 KiB per token in BF16 and 2.25 times higher 256K serving throughput on one H100 80GB.",
+     "source": "B",
+     "information": "3",
+     "source_name": "Checkpoint card, maker reported and unreplicated"
+    },
+    {
+     "claim": "One small AI product team renting an H100 will pay for a measured comparison before it changes its serving stack.",
+     "source": "F",
+     "information": "6",
+     "source_name": "no source, analyst assumption in the register"
+    },
+    {
+     "claim": "Unlikely (about 25%) you complete the Exploit step this quarter by landing one paying small AI product team for a LastKV-Qwen4-Preview evaluation pilot judged on its own long context workload.",
+     "source": "C",
+     "information": "3",
+     "source_name": "analyst judgment based on the checkpoint card"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "capital": "Financial, Social bonding, Health, Moral",
    "question_type": "warning",
@@ -11287,17 +11376,17 @@
    ],
    "scripts": {},
    "featured": false,
-   "title": "Mirror MELD and PatientGen before the Interoperability Institute closes on December 31, then evaluate Apertus on synthetic patient records",
+   "title": "Mirror MELD and PatientGen now that the Interoperability Institute has closed, then evaluate Apertus on synthetic patient records",
    "decision": "Ensure",
    "openness": "open source",
    "question_type": "warning",
-   "why": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 as open source healthcare data tools for training, fine-tuning, and evaluating AI models on realistic synthetic patient histories with no real patient records. MELD and PatientGen are available through Hugging Face and GitHub under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0, plus dataset cards, version histories, and persistent identifiers. The institute will conclude operations on December 31, 2026, so you download and mirror the collection this week while the maker still answers questions. You then run Apertus, the fully open source model, against the synthetic records and you publish the result with the dataset version named. You sell nothing into clinical care from this card. You keep a privacy-safe test bed alive after its maker shuts down.",
-   "likelihood": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31.",
+   "why": "The Interoperability Institute released MELD and PatientGen on December 22, 2026 as open source healthcare data tools for training, fine-tuning, and evaluating AI models on realistic synthetic patient histories with no real patient records. MELD and PatientGen are available through Hugging Face and GitHub under Apache 2.0, with eligible datasets under Creative Commons Attribution 4.0, plus dataset cards, version histories, and persistent identifiers. The institute concluded operations on December 31, 2026, so you download and mirror the collection now and you keep your own copy with its cards and versions intact. You then run Apertus, the fully open source model, against the synthetic records and you publish the result with the dataset version named. You sell nothing into clinical care from this card. You keep a privacy-safe test bed alive after its maker shut down.",
+   "likelihood": "Likely (about 70%) you complete the Ensure step this month by mirroring MELD and PatientGen and running one Apertus evaluation on synthetic patient records.",
    "confidence": "high, based on the Interoperability Institute release announcement",
    "impacts": {
     "Financial": "You save the cost of building synthetic patient histories yourself before you test an open model. You keep a free test bed you can reuse on the next client pilot.",
-    "Social": "You give other builders a mirror and a named evaluation they can repeat. You build bridging ties with health data builders who lose their host on December 31.",
-    "Health": "You finish one download and one evaluation run in a single sitting. You avoid a rushed scramble after the institute closes.",
+    "Social": "You give other builders a mirror and a named evaluation they can repeat. You build bridging ties with health data builders whose host closed on December 31.",
+    "Health": "You finish one download and one evaluation run in a single sitting. You work at a desk pace you set, with no deadline scramble.",
     "Moral": "You preserve open training and evaluation data a small builder can inspect. You defend testing open models on synthetic records instead of real patient records."
    },
    "sourced_from": "Interoperability Institute release announcement",
@@ -11308,15 +11397,15 @@
    },
    "url": "https://huggingface.co/datasets/Health-Datasets-Evals/patientgen-2500-1year",
    "hypotheses": [
-    "Builders mirror MELD and PatientGen and the synthetic test bed stays usable after December 31.",
-    "The collection scatters when the institute closes and later builders cannot find a complete copy."
+    "Builders mirror MELD and PatientGen and the synthetic test bed stays usable after the institute closed.",
+    "The collection scatters now that the institute has closed and later builders cannot find a complete copy."
    ],
    "diagnostic_evidence": "A public mirror with dataset cards and versions intact supports the first hypothesis. Dead links and missing dataset versions in January support the second.",
    "assumptions": [
     {
      "text": "You use or evaluate an open model where synthetic patient histories give you a privacy-safe test you cannot run on real records.",
      "test": "Name one open model and one synthetic history task before you download the collection.",
-     "review_date": "2026-12-31"
+     "review_date": "2027-01-31"
     }
    ],
    "indicators": [
@@ -11336,7 +11425,7 @@
     },
     {
      "type": "fact",
-     "text": "The Interoperability Institute will conclude operations on December 31, 2026."
+     "text": "The Interoperability Institute concluded operations on December 31, 2026."
     },
     {
      "type": "assumption",
@@ -11344,7 +11433,7 @@
     },
     {
      "type": "judgment",
-     "text": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31."
+     "text": "Likely (about 70%) you complete the Ensure step this month by mirroring MELD and PatientGen and running one Apertus evaluation on synthetic patient records."
     }
    ],
    "grades": [
@@ -11361,7 +11450,7 @@
      "source_name": "Interoperability Institute release announcement"
     },
     {
-     "claim": "The Interoperability Institute will conclude operations on December 31, 2026.",
+     "claim": "The Interoperability Institute concluded operations on December 31, 2026.",
      "source": "A",
      "information": "1",
      "source_name": "Interoperability Institute release announcement"
@@ -11373,7 +11462,7 @@
      "source_name": "no source, analyst assumption in the register"
     },
     {
-     "claim": "Likely (about 70%) you complete the Ensure step this week by mirroring MELD and PatientGen and running one open model evaluation before December 31.",
+     "claim": "Likely (about 70%) you complete the Ensure step this month by mirroring MELD and PatientGen and running one Apertus evaluation on synthetic patient records.",
      "source": "B",
      "information": "3",
      "source_name": "analyst judgment based on the release announcement"
@@ -14692,133 +14781,6 @@
     }
    ],
    "openness": "open source"
-  },
-  {
-   "title": "Apply to the Research Software Catalyst Fund for up to $50,000, proposals due December 31",
-   "decision": "Exploit",
-   "capital": "Financial, Social bridging, Health, Moral",
-   "why": "The Research Software Catalyst Fund pays exploratory grants up to $50,000 for three to six months of work. You apply as an individual, not as a company, because the fund bars LLCs and other for-profit organisations. You propose a verification tool for fully open models, such as a checker that traces one 7/7 release through its data, code, and checkpoints. The fund names agentic verification tools as a fit and requires an open license on the output. You write five plain pages and you submit them by December 31, 2026. Your checker shows which files exist and match. It does not retrain the model. The stated ceiling is not counted in the money totals until a typical award tier is named in a primary source.",
-   "url": "https://researchsoftwarecatalyst.fund/apply/",
-   "evidence": {
-    "primary": true,
-    "url": "https://researchsoftwarecatalyst.fund/what-we-fund/",
-    "label": "Catalyst Fund, what we fund"
-   },
-   "date": "2026-12-16",
-   "question_type": "estimative",
-   "likelihood": "Very unlikely (about 10%) you receive Research Software Catalyst Fund money after submitting a proposal by December 31, because submitting is not funding.",
-   "confidence": "low, based on the Catalyst Fund apply and what-we-fund pages for the amount, deadline, and individual eligibility, with your project fit still untested",
-   "claims": [
-    {
-     "type": "fact",
-     "text": "The Catalyst Fund offers exploratory grants up to $50,000 for three to six months, with proposals due December 31, 2026."
-    },
-    {
-     "type": "fact",
-     "text": "Individuals anywhere in the world can apply with no institutional affiliation, and LLCs, companies, and other for-profit organisations cannot."
-    },
-    {
-     "type": "judgment",
-     "text": "A verification tool for fully open 7/7 models fits the fund, because the fund names agentic verification tools and requires an open license on the output."
-    },
-    {
-     "text": "You can write and submit five plain pages by December 31, 2026.",
-     "type": "assumption"
-    },
-    {
-     "type": "assumption",
-     "text": "Your proposal benefits the research community beyond you, so it clears the fund bar on private benefit."
-    },
-    {
-     "type": "judgment",
-     "text": "Very unlikely (about 10%) you receive Research Software Catalyst Fund money after submitting a proposal by December 31, because submitting is not funding."
-    },
-    {
-     "type": "assumption",
-     "text": "Your checker shows which files exist and match. It does not retrain the model."
-    }
-   ],
-   "grades": [
-    {
-     "claim": "The Catalyst Fund offers exploratory grants up to $50,000 for three to six months, with proposals due December 31, 2026.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Catalyst Fund what-we-fund page"
-    },
-    {
-     "claim": "Individuals anywhere in the world can apply with no institutional affiliation, and LLCs, companies, and other for-profit organisations cannot.",
-     "source": "A",
-     "information": "2",
-     "source_name": "Catalyst Fund apply page"
-    },
-    {
-     "claim": "A verification tool for fully open 7/7 models fits the fund, because the fund names agentic verification tools and requires an open license on the output.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on Catalyst Fund what-we-fund page"
-    },
-    {
-     "claim": "You can write and submit five plain pages by December 31, 2026.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Your proposal benefits the research community beyond you, so it clears the fund bar on private benefit.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    },
-    {
-     "claim": "Very unlikely (about 10%) you receive Research Software Catalyst Fund money after submitting a proposal by December 31, because submitting is not funding.",
-     "source": "C",
-     "information": "3",
-     "source_name": "analyst judgment based on the Catalyst Fund apply and what-we-fund pages"
-    },
-    {
-     "claim": "Your checker shows which files exist and match. It does not retrain the model.",
-     "source": "F",
-     "information": "6",
-     "source_name": "no source, analyst assumption in the register"
-    }
-   ],
-   "hypotheses": [
-    "The panel sees a community verification tool in your proposal and funds it by mid-March 2027.",
-    "The panel passes, or your proposal reads as private benefit and stops before funding."
-   ],
-   "assumptions": [
-    {
-     "text": "You can write and submit five plain pages by December 31, 2026.",
-     "test": "Draft the five pages and name the outside users before you submit.",
-     "review_date": "2026-12-31"
-    },
-    {
-     "text": "Your proposal benefits the research community beyond you, so it clears the fund bar on private benefit.",
-     "test": "Name the outside users and the open output in the first page before you submit.",
-     "review_date": "2026-12-31"
-    },
-    {
-     "text": "Your checker shows which files exist and match. It does not retrain the model.",
-     "test": "Run your checker on one fully open 7/7 model and record which files it verifies and which it cannot.",
-     "review_date": "2026-12-31"
-    }
-   ],
-   "diagnostic_evidence": "A funding offer by mid-March 2027 supports the first hypothesis. A rejection by mid-March 2027 supports the second. A request to revise leaves the card at Exploit while you revise. Silence with no decision by 2027-03-15 supports the second hypothesis. Receipt confirmation alone keeps the card at Exploit until its dated backstop. No submission by December 31, 2026 supports neither hypothesis and moves the card per its reroute rule.",
-   "indicators": [
-    "The fund confirms your submission before December 31, 2026",
-    "The panel asks you to revise, or funds you, by mid-March 2027",
-    "Rejection received"
-   ],
-   "reroute_if": "You miss the December 31, 2026 deadline: move to Ignore for this round. The fund confirms your submission before December 31, 2026: stay Exploit and wait for the panel. The fund asks you to revise: stay Exploit and revise. A rejection by 2027-03-15: move to Ignore for this round. Silence with no decision by 2027-03-15: move to Ignore with indicators standing. The fund offers you a grant by 2027-03-15: stay Exploit, accept on the stated open license terms, and post the checker plan.",
-   "impacts": {
-    "Financial": "You gain up to $50,000 from the Catalyst Fund if the panel selects you. You fund three to six months of open building with a named payer.",
-    "Social": "If the panel selects you, you work with research software reviewers and users. You build bridging ties with people who check AI tools for a living.",
-    "Health": "If the panel selects you, you work one funded project for up to six months. You plan your weeks around shipping the checker and keep your evenings for rest.",
-    "Moral": "If the panel selects you, you ship a checker under an open license that anyone can run. You defend the right to create, use, and distribute open source AI with shipped work."
-   },
-   "sourced_from": "Research Software Catalyst Fund apply and what-we-fund pages",
-   "openness": "open source",
-   "links": []
   },
   {
    "title": "Spot audit one fully open model end to end, then share the check",
